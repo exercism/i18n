@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "أنقذ البقرة",
   "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات.",
   "exercise:parallel-letter-frequency:name": "تكرار الحروف بالتوازي",
-  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية."
+  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية.",
+  "exercise:bank-account:name": "حساب بنكي",
+  "exercise:bank-account:blurb": "حاكِ حسابًا بنكيًا يدعم الفتح والإغلاق وسحب الأموال وإيداعها. احترس من المعاملات المتزامنة!"
 }

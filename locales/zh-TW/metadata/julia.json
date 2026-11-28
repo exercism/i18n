@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "拯救乳牛",
   "exercise:save-the-cow:blurb": "實作一個猜字遊戲。",
   "exercise:parallel-letter-frequency:name": "平行字母頻率",
-  "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。"
+  "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。",
+  "exercise:bank-account:name": "銀行帳戶",
+  "exercise:bank-account:blurb": "模擬一個銀行帳戶，支援開戶／關戶、提款和存款。小心並行交易！"
 }

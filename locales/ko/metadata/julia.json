@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "소를 구해요",
   "exercise:save-the-cow:blurb": "단어 맞히기 게임을 구현해요.",
   "exercise:parallel-letter-frequency:name": "병렬 문자 빈도",
-  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요."
+  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요.",
+  "exercise:bank-account:name": "은행 계좌",
+  "exercise:bank-account:blurb": "개설/해지, 출금, 입금을 지원하는 은행 계좌를 시뮬레이션해요. 동시 트랜잭션에 주의해요!"
 }

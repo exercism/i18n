@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "Mentsd meg a tehenet",
   "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot.",
   "exercise:parallel-letter-frequency:name": "Párhuzamos betűgyakoriság",
-  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással."
+  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással.",
+  "exercise:bank-account:name": "Bankszámla",
+  "exercise:bank-account:blurb": "Szimulálj egy banki számlát, amely támogatja a nyitást/zárást, a pénzfelvételt és a befizetést. Vigyázz a párhuzamos tranzakciókra!"
 }

@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "Врятуйте корову",
   "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів.",
   "exercise:parallel-letter-frequency:name": "Паралельний підрахунок частоти літер",
-  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення."
+  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення.",
+  "exercise:bank-account:name": "Банківський рахунок",
+  "exercise:bank-account:blurb": "Змоделюйте банківський рахунок, який підтримує відкриття й закриття, зняття та внесення коштів. Обережно з конкурентними транзакціями!"
 }

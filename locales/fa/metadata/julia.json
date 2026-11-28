@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "گاو را نجات دهید",
   "exercise:save-the-cow:blurb": "یک بازی حدس کلمه پیاده‌سازی کنید.",
   "exercise:parallel-letter-frequency:name": "فراوانی موازی حروف",
-  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید."
+  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید.",
+  "exercise:bank-account:name": "حساب بانکی",
+  "exercise:bank-account:blurb": "حساب بانکی‌ای را شبیه‌سازی کنید که باز کردن و بستن، برداشت و واریز پول را پشتیبانی می‌کند. مراقب تراکنش‌های همزمان باشید!"
 }

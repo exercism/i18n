@@ -61,6 +61,11 @@ This page is generated from [the index](../../json/pt-PT/julia.json) by `scripts
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/baffling-birthdays/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/ca/ba/ea6e30937d1741ebd054a23b0f907f6b6baa.md)
   - [`d4076381c6`](../../../locales/pt-PT/content/d4/07/6381c6eb2ac8e9005e6a44a247a2927c7ea1.md)
 
+### Bank Account (Conta bancária)
+
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/bank-account/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/73/98/fbea1882dcf62be8957af20bc28779a93cbd.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/bank-account/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/65/0b/5d9c46f00d99296ce5cb86ae7df14e3c1302.md)
+
 ### Binary Search (Pesquisa binária)
 
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/binary-search/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/12/f4/358ebcd8c63ffc623eca661c55da4419e410.md)

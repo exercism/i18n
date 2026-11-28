@@ -479,5 +479,7 @@
   "exercise:save-the-cow:name": "গরুকে বাঁচান",
   "exercise:save-the-cow:blurb": "একটি শব্দ-অনুমান গেম ইমপ্লিমেন্ট করুন।",
   "exercise:parallel-letter-frequency:name": "প্যারালাল অক্ষর ফ্রিকোয়েন্সি",
-  "exercise:parallel-letter-frequency:blurb": "প্যারালাল কম্পিউটেশন ব্যবহার করে টেক্সটে অক্ষরগুলোর ফ্রিকোয়েন্সি গণনা করুন।"
+  "exercise:parallel-letter-frequency:blurb": "প্যারালাল কম্পিউটেশন ব্যবহার করে টেক্সটে অক্ষরগুলোর ফ্রিকোয়েন্সি গণনা করুন।",
+  "exercise:bank-account:name": "ব্যাংক অ্যাকাউন্ট",
+  "exercise:bank-account:blurb": "খোলা/বন্ধ করা, টাকা তোলা ও জমা সমর্থন করে এমন একটি ব্যাংক অ্যাকাউন্ট সিমুলেট করুন। একসাথে চলতে থাকা লেনদেন সম্পর্কে সাবধান থাকুন!"
 }
