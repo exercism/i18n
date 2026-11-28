@@ -338,5 +338,7 @@
   "doc:tests:title": "C++トラックでのテスト",
   "doc:tests:blurb": "ExercismでC++の演習をテストする方法を学びます。",
   "doc:resources:title": "役に立つC++のリソース",
-  "doc:resources:blurb": "C++の習得に役立つリソースのまとめ"
+  "doc:resources:blurb": "C++の習得に役立つリソースのまとめ",
+  "exercise:connect:name": "コネクト",
+  "exercise:connect:blurb": "Hex / Polygonの対戦結果を計算します。"
 }

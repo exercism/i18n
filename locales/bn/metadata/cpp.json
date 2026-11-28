@@ -338,5 +338,7 @@
   "doc:tests:title": "C++ ট্র্যাকের টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার C++ অনুশীলনী কীভাবে টেস্ট করবেন তা জানুন",
   "doc:resources:title": "C++-এর প্রয়োজনীয় রিসোর্স",
-  "doc:resources:blurb": "C++-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "C++-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের একটি সংগ্রহ",
+  "exercise:connect:name": "কানেক্ট",
+  "exercise:connect:blurb": "Hex / Polygon খেলার ফলাফল গণনা করুন।"
 }

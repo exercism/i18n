@@ -338,5 +338,7 @@
   "exercise:lasagna:blurb": "Apprends les bases du C++ en cuisinant des lasagnes",
   "exercise:freelancer-rates:blurb": "Apprends les entiers et les nombres à virgule flottante en aidant un freelance à communiquer avec un chef de projet au sujet de la facturation.",
   "exercise:last-will:blurb": "Apprends les espaces de noms en exécutant un testament.",
-  "exercise:pacman-rules:blurb": "Apprends les booléens en implémentant les règles du jeu Pac-Man."
+  "exercise:pacman-rules:blurb": "Apprends les booléens en implémentant les règles du jeu Pac-Man.",
+  "exercise:connect:name": "Connecte",
+  "exercise:connect:blurb": "Calcule le résultat d'une partie de Hex / Polygon."
 }

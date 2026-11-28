@@ -338,5 +338,7 @@
   "doc:tests:title": "C++ ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "सीखिए कि Exercism पर अपने C++ अभ्यासों को कैसे टेस्ट करें।",
   "doc:resources:title": "C++ के लिए उपयोगी संसाधन",
-  "doc:resources:blurb": "C++ सीखने में मदद करने वाले उपयोगी संसाधनों का संग्रह।"
+  "doc:resources:blurb": "C++ सीखने में मदद करने वाले उपयोगी संसाधनों का संग्रह।",
+  "exercise:connect:name": "कनेक्ट",
+  "exercise:connect:blurb": "Hex / Polygon के एक खेल का नतीजा निकालिए।"
 }

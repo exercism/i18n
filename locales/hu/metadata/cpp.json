@@ -338,5 +338,7 @@
   "doc:tests:title": "Tesztelés a C++ kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a C++ feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos C++-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a C++-t"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a C++-t",
+  "exercise:connect:name": "Connect",
+  "exercise:connect:blurb": "Számítsd ki egy Hex / Polygon játék eredményét."
 }

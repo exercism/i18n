@@ -105,6 +105,10 @@ This page is generated from [the index](../../json/hu/cpp.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
   - [`50b19aedff`](../../../locales/hu/content/50/b1/9aedff6171cfffa9400416645af344ea019a.md)
 
+### Connect
+
+- `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/connect/.docs/instructions.md)): [Latest](../../../locales/hu/content/7f/34/bfa817f0d0c1d360892d0cbaaa1d5347b0cd.md)
+
 ### Crypto Square (Kriptonégyzet)
 
 - `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)

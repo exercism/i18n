@@ -338,5 +338,7 @@
   "doc:tests:title": "Тестування на треку C++",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з C++ на Exercism",
   "doc:resources:title": "Корисні ресурси з C++",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати C++"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати C++",
+  "exercise:connect:name": "Зʼєднання",
+  "exercise:connect:blurb": "Обчисліть результат гри в Hex / Polygon."
 }

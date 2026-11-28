@@ -87,6 +87,10 @@ This page is generated from [the index](../../json/ko/cpp.json) by `scripts/buil
 
 - `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/ko/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
 
+### Connect
+
+- `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/connect/.docs/instructions.md)): [Latest](../../../locales/ko/content/7f/34/bfa817f0d0c1d360892d0cbaaa1d5347b0cd.md)
+
 ### Crypto Square (암호 사각형)
 
 - `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/ko/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)

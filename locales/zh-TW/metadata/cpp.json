@@ -338,5 +338,7 @@
   "doc:tests:title": "在 C++ track 上測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 C++ 練習。",
   "doc:resources:title": "實用的 C++ 資源",
-  "doc:resources:blurb": "一系列實用資源，幫助你精通 C++。"
+  "doc:resources:blurb": "一系列實用資源，幫助你精通 C++。",
+  "exercise:connect:name": "連線",
+  "exercise:connect:blurb": "計算一局 Hex / Polygon 的結果。"
 }

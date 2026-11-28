@@ -338,5 +338,7 @@
   "doc:tests:title": "Δοκιμές στη διαδρομή C++",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου στη C++ στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη C++",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη C++"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη C++",
+  "exercise:connect:name": "Connect",
+  "exercise:connect:blurb": "Υπολόγισε το αποτέλεσμα για ένα παιχνίδι Hex / Polygon."
 }

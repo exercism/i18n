@@ -338,5 +338,7 @@
   "doc:tests:title": "الاختبار في مسار C++",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين C++ الخاصة بك على Exercism.",
   "doc:resources:title": "مصادر مفيدة عن C++",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان C++."
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان C++.",
+  "exercise:connect:name": "وصل",
+  "exercise:connect:blurb": "احسب نتيجة مباراة في لعبة Hex / Polygon."
 }
