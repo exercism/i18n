@@ -14,7 +14,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Affine Cipher (アフィン暗号)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
+  - [`1603dbbce9`](../../../locales/ja/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base
 
@@ -77,7 +78,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 ### Collatz Conjecture (コラッツ予想)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (コンウェイのライフゲーム)
 
@@ -90,7 +92,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### D&D Character (D&Dのキャラクター)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/ja/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (ダーツ)
@@ -167,7 +170,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Intergalactic Transmission (銀河間通信)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/ja/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/ja/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/ja/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/ja/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 
 ### ISBN Verifier (ISBN検証)
@@ -205,7 +209,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### List Ops (配列操作)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ja/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ja/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/ja/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 - `instructions.append.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/04/0d/f68ffce2a9ac3c61568e3cd4d0bccbe1c321.md)
 
 ### Luhn
@@ -243,7 +248,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### OCR Numbers (OCR数字)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/ja/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/ja/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Palindrome Products (回文の積)
@@ -257,8 +263,10 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Pascal's Triangle (パスカルの三角形)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ja/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/ja/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ja/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/ja/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (完全数)
 
@@ -271,7 +279,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Pig Latin (ピッグ・ラテン)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ja/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ja/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/ja/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/ja/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker (ポーカー)
@@ -310,7 +319,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Rational Numbers (有理数)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/ja/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### Rectangles (長方形)
 
@@ -326,7 +336,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Resistor Color Trio (抵抗器カラートリオ)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (文字列の反転)
 
@@ -344,8 +355,10 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Roman Numerals (ローマ数字)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (回転暗号)
 
@@ -357,7 +370,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Satellite (人工衛星)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/ja/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/ja/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/ja/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Save the Cow (牛を救え)
 
@@ -385,12 +399,14 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Sieve (ふるい)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ja/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ja/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/ja/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/ja/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (単純な暗号)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/ja/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Space Age (宇宙の年齢)
 
@@ -468,8 +484,10 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Arithmetic (算術)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/ja/content/54/a6/3018826c661c7ffb9d65e266f23722046b73.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/ja/content/9a/ee/746bc456fd517582b841260938a7a436cbcc.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/ja/content/58/de/104a78dff39e50dbd3f37dff61f22f4fd8db.md)
+  - [`54a6301882`](../../../locales/ja/content/54/a6/3018826c661c7ffb9d65e266f23722046b73.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/ja/content/68/72/fdcd3d4897773ad2b76ea0fe1208a3e8a289.md)
+  - [`9aee746bc4`](../../../locales/ja/content/9a/ee/746bc456fd517582b841260938a7a436cbcc.md)
 
 ### Arrays (配列)
 
@@ -525,8 +543,10 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Variables (変数)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/ja/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/ja/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/ja/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
+  - [`13534020cf`](../../../locales/ja/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/ja/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
+  - [`ed1d8962d5`](../../../locales/ja/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
 
 ## Track docs
 
