@@ -78,7 +78,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 ### Collatz Conjecture (Гіпотеза Коллатца)
 
 - `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/uk/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (Гра життя Конвея)
 
@@ -91,7 +92,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### D&D Character (Персонаж D&D)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/uk/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/uk/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/uk/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/uk/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (Дартс)
@@ -187,7 +189,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### List Ops (Операції з масивом)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/uk/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/uk/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/uk/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -227,8 +230,10 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Pascal's Triangle (Трикутник Паскаля)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/uk/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/uk/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/uk/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/uk/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/uk/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/uk/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Досконалі числа)
 
@@ -241,7 +246,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Pig Latin (Поросяча латина)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/uk/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/uk/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/uk/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/uk/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (Прості множники)
@@ -285,7 +291,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Resistor Color Trio (Тріо кольорів резистора)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Перевернутий рядок)
 
@@ -307,8 +314,10 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Roman Numerals (Римські цифри)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/uk/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/uk/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/uk/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/uk/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/uk/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/uk/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Обертальний шифр)
 
@@ -344,7 +353,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Sieve (Решето)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/uk/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/uk/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/uk/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/uk/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Linked List (Простий звʼязаний список)
@@ -369,7 +379,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### State of Tic-Tac-Toe (Стан гри у хрестики-нулики)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/uk/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/uk/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/uk/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
 ### Strain (Відбір)
 
