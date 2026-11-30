@@ -2602,5 +2602,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "エディターを終了するには、Escapeを押してからTabを押してください",
+    "exitPrompts.default.second": "エディターを終了するには、EscapeのあとにTabを押してください",
+    "exitPrompts.default.third": "Escapeに続けてTabを押すと、エディターを終了できます",
+    "exitPrompts.default.fourth": "エディターを終了したいときは、Escapeを押してからTabを押してください",
+    "exitPrompts.default.fifth": "エディターを終了するために、Escapeを押してからTabを押してください",
+    "exitPrompts.vim.first": "エディターを終了するには、Escapeを2回押してからTabを押してください",
+    "exitPrompts.vim.second": "エディターを終了するには、Escapeを2回押したあとにTabを押してください",
+    "exitPrompts.vim.third": "Escapeを2回押し、続けてTabを押すと、エディターを終了できます",
+    "exitPrompts.vim.fourth": "エディターを終了したいときは、Escapeを2回押してからTabを押してください",
+    "exitPrompts.vim.fifth": "エディターを終了するために、Escapeを2回押してからTabを押してください",
+    "vimModes.normal": "ノーマルモード",
+    "vimModes.insert": "インサートモード",
+    "vimModes.visual": "ビジュアルモード",
+    "vimModes.visualLine": "ビジュアルラインモード",
+    "vimModes.visualBlock": "ビジュアルブロックモード",
+    "vimModes.replace": "置換モード"
   }
 }

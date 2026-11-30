@@ -2671,5 +2671,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "برای خروج از ویرایشگر، Escape را فشار دهید و سپس Tab را بزنید.",
+    "exitPrompts.default.second": "برای خروج از ویرایشگر، Escape و سپس Tab را فشار دهید.",
+    "exitPrompts.default.third": "Escape را فشار دهید و بعد Tab را بزنید تا از ویرایشگر خارج شوید.",
+    "exitPrompts.default.fourth": "اگر می‌خواهید از ویرایشگر خارج شوید، Escape و سپس Tab را فشار دهید.",
+    "exitPrompts.default.fifth": "برای اینکه از ویرایشگر خارج شوید، Escape را فشار دهید و سپس Tab را بزنید.",
+    "exitPrompts.vim.first": "برای خروج از ویرایشگر، Escape را دو بار فشار دهید و سپس Tab را بزنید.",
+    "exitPrompts.vim.second": "برای خروج از ویرایشگر، Escape را دو بار و سپس Tab را فشار دهید.",
+    "exitPrompts.vim.third": "Escape را دو بار فشار دهید و بعد Tab را بزنید تا از ویرایشگر خارج شوید.",
+    "exitPrompts.vim.fourth": "اگر می‌خواهید از ویرایشگر خارج شوید، Escape را دو بار و سپس Tab را فشار دهید.",
+    "exitPrompts.vim.fifth": "برای اینکه از ویرایشگر خارج شوید، Escape را دو بار فشار دهید و سپس Tab را بزنید.",
+    "vimModes.normal": "حالت عادی",
+    "vimModes.insert": "حالت درج",
+    "vimModes.visual": "حالت بصری",
+    "vimModes.visualLine": "حالت خط بصری",
+    "vimModes.visualBlock": "حالت بلوک بصری",
+    "vimModes.replace": "حالت جایگزینی"
   }
 }

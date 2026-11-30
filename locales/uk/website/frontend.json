@@ -2819,5 +2819,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "Натисніть Escape, а потім Tab, щоб вийти з редактора",
+    "exitPrompts.default.second": "Щоб вийти з редактора, натисніть Escape, а потім Tab",
+    "exitPrompts.default.third": "Спочатку натисніть Escape, а потім Tab, щоб вийти з редактора",
+    "exitPrompts.default.fourth": "Якщо треба вийти з редактора, натисніть Escape, а потім Tab",
+    "exitPrompts.default.fifth": "Для виходу з редактора натисніть Escape, а потім Tab",
+    "exitPrompts.vim.first": "Натисніть Escape двічі, а потім Tab, щоб вийти з редактора",
+    "exitPrompts.vim.second": "Щоб вийти з редактора, натисніть Escape двічі, а потім Tab",
+    "exitPrompts.vim.third": "Спочатку натисніть Escape двічі, а потім Tab, щоб вийти з редактора",
+    "exitPrompts.vim.fourth": "Якщо треба вийти з редактора, натисніть Escape двічі, а потім Tab",
+    "exitPrompts.vim.fifth": "Для виходу з редактора натисніть Escape двічі, а потім Tab",
+    "vimModes.normal": "Звичайний режим",
+    "vimModes.insert": "Режим вставлення",
+    "vimModes.visual": "Візуальний режим",
+    "vimModes.visualLine": "Візуальний режим рядків",
+    "vimModes.visualBlock": "Візуальний блоковий режим",
+    "vimModes.replace": "Режим заміни"
   }
 }

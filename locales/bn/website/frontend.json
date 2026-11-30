@@ -2671,5 +2671,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "এডিটর থেকে বের হতে Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.default.second": "এডিটর থেকে বেরোতে চাইলে Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.default.third": "এডিটর থেকে বের হতে Escape চেপে তার পরেই Tab চাপুন",
+    "exitPrompts.default.fourth": "আপনি যদি এডিটর থেকে বেরোতে চান, তবে Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.default.fifth": "এডিটর থেকে বেরোনোর জন্য Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.vim.first": "এডিটর থেকে বের হতে দুইবার Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.vim.second": "এডিটর থেকে বেরোতে চাইলে দুইবার Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.vim.third": "এডিটর থেকে বের হতে দুইবার Escape চেপে তার পরেই Tab চাপুন",
+    "exitPrompts.vim.fourth": "আপনি যদি এডিটর থেকে বেরোতে চান, তবে দুইবার Escape চেপে তারপর Tab চাপুন",
+    "exitPrompts.vim.fifth": "এডিটর থেকে বেরোনোর জন্য দুইবার Escape চেপে তারপর Tab চাপুন",
+    "vimModes.normal": "নরমাল মোড",
+    "vimModes.insert": "ইনসার্ট মোড",
+    "vimModes.visual": "ভিজুয়াল মোড",
+    "vimModes.visualLine": "ভিজুয়াল লাইন মোড",
+    "vimModes.visualBlock": "ভিজুয়াল ব্লক মোড",
+    "vimModes.replace": "রিপ্লেস মোড"
   }
 }

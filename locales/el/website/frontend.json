@@ -2677,5 +2677,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "Πάτησε Escape και μετά Tab για να βγεις από τον επεξεργαστή",
+    "exitPrompts.default.second": "Για να βγεις από τον επεξεργαστή, πάτησε Escape και μετά Tab",
+    "exitPrompts.default.third": "Πάτησε Escape και στη συνέχεια Tab για να βγεις από τον επεξεργαστή",
+    "exitPrompts.default.fourth": "Αν θέλεις να βγεις από τον επεξεργαστή, πάτησε Escape και μετά Tab",
+    "exitPrompts.default.fifth": "Για να βγεις από τον επεξεργαστή, χρειάζεται να πατήσεις Escape και μετά Tab",
+    "exitPrompts.vim.first": "Πάτησε Escape δύο φορές και μετά Tab για να βγεις από τον επεξεργαστή",
+    "exitPrompts.vim.second": "Για να βγεις από τον επεξεργαστή, πάτησε Escape δύο φορές και μετά Tab",
+    "exitPrompts.vim.third": "Πάτησε Escape δύο φορές και στη συνέχεια Tab για να βγεις από τον επεξεργαστή",
+    "exitPrompts.vim.fourth": "Αν θέλεις να βγεις από τον επεξεργαστή, πάτησε Escape δύο φορές και μετά Tab",
+    "exitPrompts.vim.fifth": "Για να βγεις από τον επεξεργαστή, χρειάζεται να πατήσεις Escape δύο φορές και μετά Tab",
+    "vimModes.normal": "Λειτουργία Normal",
+    "vimModes.insert": "Λειτουργία Insert",
+    "vimModes.visual": "Λειτουργία Visual",
+    "vimModes.visualLine": "Λειτουργία Visual line",
+    "vimModes.visualBlock": "Λειτουργία Visual block",
+    "vimModes.replace": "Λειτουργία Replace"
   }
 }

@@ -2671,5 +2671,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "एडिटर से बाहर निकलने के लिए Escape दबाइए और फिर Tab दबाइए।",
+    "exitPrompts.default.second": "एडिटर से बाहर निकलने के लिए Escape और फिर Tab दबाइए।",
+    "exitPrompts.default.third": "एडिटर से बाहर निकलने के लिए Escape के बाद Tab दबाइए।",
+    "exitPrompts.default.fourth": "अगर आप एडिटर से बाहर निकलना चाहते हैं, तो Escape और फिर Tab दबाइए।",
+    "exitPrompts.default.fifth": "एडिटर से बाहर निकलने के लिए Escape दबाइए, उसके बाद Tab दबाइए।",
+    "exitPrompts.vim.first": "एडिटर से बाहर निकलने के लिए Escape दो बार दबाइए और फिर Tab दबाइए।",
+    "exitPrompts.vim.second": "एडिटर से बाहर निकलने के लिए Escape दो बार और फिर Tab दबाइए।",
+    "exitPrompts.vim.third": "एडिटर से बाहर निकलने के लिए Escape दो बार दबाने के बाद Tab दबाइए।",
+    "exitPrompts.vim.fourth": "अगर आप एडिटर से बाहर निकलना चाहते हैं, तो Escape दो बार और फिर Tab दबाइए।",
+    "exitPrompts.vim.fifth": "एडिटर से बाहर निकलने के लिए Escape दो बार दबाइए, उसके बाद Tab दबाइए।",
+    "vimModes.normal": "सामान्य मोड",
+    "vimModes.insert": "इंसर्ट मोड",
+    "vimModes.visual": "विज़ुअल मोड",
+    "vimModes.visualLine": "विज़ुअल लाइन मोड",
+    "vimModes.visualBlock": "विज़ुअल ब्लॉक मोड",
+    "vimModes.replace": "रिप्लेस मोड"
   }
 }

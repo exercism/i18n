@@ -2740,5 +2740,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "Pulsa Escape y luego Tab para salir del editor",
+    "exitPrompts.default.second": "Para salir del editor, pulsa Escape y luego Tab",
+    "exitPrompts.default.third": "Pulsa Escape seguido de Tab para salir del editor",
+    "exitPrompts.default.fourth": "Si quieres salir del editor, pulsa Escape y luego Tab",
+    "exitPrompts.default.fifth": "Para salir del editor, pulsa primero Escape y luego Tab",
+    "exitPrompts.vim.first": "Pulsa Escape dos veces y luego Tab para salir del editor",
+    "exitPrompts.vim.second": "Para salir del editor, pulsa Escape dos veces y luego Tab",
+    "exitPrompts.vim.third": "Pulsa Escape dos veces seguido de Tab para salir del editor",
+    "exitPrompts.vim.fourth": "Si quieres salir del editor, pulsa Escape dos veces y luego Tab",
+    "exitPrompts.vim.fifth": "Para salir del editor, pulsa primero Escape dos veces y luego Tab",
+    "vimModes.normal": "Modo normal",
+    "vimModes.insert": "Modo inserción",
+    "vimModes.visual": "Modo visual",
+    "vimModes.visualLine": "Modo visual por líneas",
+    "vimModes.visualBlock": "Modo visual por bloques",
+    "vimModes.replace": "Modo reemplazo"
   }
 }

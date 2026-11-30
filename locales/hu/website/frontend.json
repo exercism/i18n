@@ -2690,5 +2690,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "Nyomd meg az Escape, majd a Tab billentyűt a szerkesztőből való kilépéshez",
+    "exitPrompts.default.second": "A szerkesztőből való kilépéshez nyomd meg az Escape, majd a Tab billentyűt",
+    "exitPrompts.default.third": "Az Escape, majd a Tab megnyomásával léphetsz ki a szerkesztőből",
+    "exitPrompts.default.fourth": "Ha ki szeretnél lépni a szerkesztőből, nyomd meg az Escape, majd a Tab billentyűt",
+    "exitPrompts.default.fifth": "A szerkesztőből való kilépés érdekében nyomd meg az Escape, majd a Tab billentyűt",
+    "exitPrompts.vim.first": "Nyomd meg kétszer az Escape-et, majd a Tab billentyűt a szerkesztőből való kilépéshez",
+    "exitPrompts.vim.second": "A szerkesztőből való kilépéshez nyomd meg kétszer az Escape-et, majd a Tab billentyűt",
+    "exitPrompts.vim.third": "Az Escape kétszeri, majd a Tab megnyomásával léphetsz ki a szerkesztőből",
+    "exitPrompts.vim.fourth": "Ha ki szeretnél lépni a szerkesztőből, nyomd meg kétszer az Escape-et, majd a Tab billentyűt",
+    "exitPrompts.vim.fifth": "A szerkesztőből való kilépés érdekében nyomd meg kétszer az Escape-et, majd a Tab billentyűt",
+    "vimModes.normal": "Normál mód",
+    "vimModes.insert": "Beszúró mód",
+    "vimModes.visual": "Vizuális mód",
+    "vimModes.visualLine": "Vizuális sor mód",
+    "vimModes.visualBlock": "Vizuális blokk mód",
+    "vimModes.replace": "Helyettesítő mód"
   }
 }

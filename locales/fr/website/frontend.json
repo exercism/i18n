@@ -2748,5 +2748,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "Appuie sur Échap puis sur Tab pour quitter l'éditeur",
+    "exitPrompts.default.second": "Pour quitter l'éditeur, appuie sur Échap puis sur Tab",
+    "exitPrompts.default.third": "Appuie sur Échap, puis sur Tab, pour quitter l'éditeur",
+    "exitPrompts.default.fourth": "Si tu veux quitter l'éditeur, appuie sur Échap puis sur Tab",
+    "exitPrompts.default.fifth": "Pour pouvoir quitter l'éditeur, appuie sur Échap puis sur Tab",
+    "exitPrompts.vim.first": "Appuie deux fois sur Échap puis sur Tab pour quitter l'éditeur",
+    "exitPrompts.vim.second": "Pour quitter l'éditeur, appuie deux fois sur Échap puis sur Tab",
+    "exitPrompts.vim.third": "Appuie deux fois sur Échap, puis sur Tab, pour quitter l'éditeur",
+    "exitPrompts.vim.fourth": "Si tu veux quitter l'éditeur, appuie deux fois sur Échap puis sur Tab",
+    "exitPrompts.vim.fifth": "Pour pouvoir quitter l'éditeur, appuie deux fois sur Échap puis sur Tab",
+    "vimModes.normal": "Mode normal",
+    "vimModes.insert": "Mode insertion",
+    "vimModes.visual": "Mode visuel",
+    "vimModes.visualLine": "Mode visuel par ligne",
+    "vimModes.visualBlock": "Mode visuel par bloc",
+    "vimModes.replace": "Mode remplacement"
   }
 }

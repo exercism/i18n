@@ -2602,5 +2602,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "按 Escape 再按 Tab 即可退出编辑器",
+    "exitPrompts.default.second": "要退出编辑器，按 Escape 再按 Tab",
+    "exitPrompts.default.third": "按 Escape，再按 Tab，即可退出编辑器",
+    "exitPrompts.default.fourth": "如果想退出编辑器，按 Escape 再按 Tab",
+    "exitPrompts.default.fifth": "若要退出编辑器，按 Escape 再按 Tab",
+    "exitPrompts.vim.first": "按两次 Escape 再按 Tab 即可退出编辑器",
+    "exitPrompts.vim.second": "要退出编辑器，按两次 Escape 再按 Tab",
+    "exitPrompts.vim.third": "按两次 Escape，再按 Tab，即可退出编辑器",
+    "exitPrompts.vim.fourth": "如果想退出编辑器，按两次 Escape 再按 Tab",
+    "exitPrompts.vim.fifth": "若要退出编辑器，按两次 Escape 再按 Tab",
+    "vimModes.normal": "普通模式",
+    "vimModes.insert": "插入模式",
+    "vimModes.visual": "可视模式",
+    "vimModes.visualLine": "可视行模式",
+    "vimModes.visualBlock": "可视块模式",
+    "vimModes.replace": "替换模式"
   }
 }

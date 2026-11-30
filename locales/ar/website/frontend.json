@@ -2947,5 +2947,23 @@
   "components/editor/RunTestsShortcutKeys.tsx": {
     "modifier": "Ctrl",
     "modifierMac": "⌘"
+  },
+  "components/misc/CodeMirror.tsx": {
+    "exitPrompts.default.first": "اضغط Escape ثم Tab للخروج من المحرر",
+    "exitPrompts.default.second": "للخروج من المحرر، اضغط Escape ثم Tab",
+    "exitPrompts.default.third": "اضغط Escape ثم Tab من بعده للخروج من المحرر",
+    "exitPrompts.default.fourth": "إذا أردت الخروج من المحرر، فاضغط Escape ثم Tab",
+    "exitPrompts.default.fifth": "من أجل الخروج من المحرر، اضغط Escape ثم Tab",
+    "exitPrompts.vim.first": "اضغط Escape مرتين ثم Tab للخروج من المحرر",
+    "exitPrompts.vim.second": "للخروج من المحرر، اضغط Escape مرتين ثم Tab",
+    "exitPrompts.vim.third": "اضغط Escape مرتين ثم Tab من بعده للخروج من المحرر",
+    "exitPrompts.vim.fourth": "إذا أردت الخروج من المحرر، فاضغط Escape مرتين ثم Tab",
+    "exitPrompts.vim.fifth": "من أجل الخروج من المحرر، اضغط Escape مرتين ثم Tab",
+    "vimModes.normal": "الوضع العادي",
+    "vimModes.insert": "وضع الإدراج",
+    "vimModes.visual": "الوضع المرئي",
+    "vimModes.visualLine": "وضع السطر المرئي",
+    "vimModes.visualBlock": "وضع الكتلة المرئية",
+    "vimModes.replace": "وضع الاستبدال"
   }
 }
