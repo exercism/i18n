@@ -626,8 +626,10 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### The Importance of Quoting (Az idézőjelek fontossága)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/hu/content/25/c3/b599a3473e2d346485e5c01b8958777709fe.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/hu/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/hu/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)
+  - [`25c3b599a3`](../../../locales/hu/content/25/c3/b599a3473e2d346485e5c01b8958777709fe.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/hu/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
+  - [`28875ee6a8`](../../../locales/hu/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
 
 ### Variables (Változók)
 
