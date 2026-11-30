@@ -484,9 +484,11 @@ This page is generated from [the index](../../json/pt-PT/bash.json) by `scripts/
 
 ### Arithmetic (Aritmética)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/pt-PT/content/58/de/104a78dff39e50dbd3f37dff61f22f4fd8db.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/pt-PT/content/29/16/190668bba042f61b5a0f5a1cbca63b46f004.md)
+  - [`58de104a78`](../../../locales/pt-PT/content/58/de/104a78dff39e50dbd3f37dff61f22f4fd8db.md)
   - [`54a6301882`](../../../locales/pt-PT/content/54/a6/3018826c661c7ffb9d65e266f23722046b73.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/pt-PT/content/68/72/fdcd3d4897773ad2b76ea0fe1208a3e8a289.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/pt-PT/content/a6/b9/918f69ff2cbd91294837d724110ba905ee26.md)
+  - [`6872fdcd3d`](../../../locales/pt-PT/content/68/72/fdcd3d4897773ad2b76ea0fe1208a3e8a289.md)
   - [`9aee746bc4`](../../../locales/pt-PT/content/9a/ee/746bc456fd517582b841260938a7a436cbcc.md)
 
 ### Arrays
@@ -503,8 +505,10 @@ This page is generated from [the index](../../json/pt-PT/bash.json) by `scripts/
 
 ### Conditionals (Condicionais)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/pt-PT/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/pt-PT/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/pt-PT/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
+  - [`d9ee6549b6`](../../../locales/pt-PT/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/pt-PT/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
+  - [`24ba758e67`](../../../locales/pt-PT/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
 
 ### Functions (Funções)
 
