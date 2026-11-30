@@ -2233,7 +2233,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "সর্বশেষবার টেস্ট রান করার পর থেকে আপনি কোনো পরিবর্তন করেননি",
-    "runTestsButton.runTests": "টেস্ট রান করুন"
+    "runTestsButton.runTests": "টেস্ট রান করুন",
+    "runTestsButton.shortcutHint": "{{shortcut}} দিয়ে টেস্টগুলো রান করুন",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "সাবমিট করুন",
@@ -2664,5 +2667,9 @@
     "conceptMakersButton.authors_other": "{{count}} জন লেখক",
     "conceptMakersButton.contributors_one": "{{count}} জন কন্ট্রিবিউটর",
     "conceptMakersButton.contributors_other": "{{count}} জন কন্ট্রিবিউটর"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

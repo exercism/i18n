@@ -2503,7 +2503,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "自上次运行测试以来，你还没有做任何改动",
-    "runTestsButton.runTests": "运行测试"
+    "runTestsButton.runTests": "运行测试",
+    "runTestsButton.shortcutHint": "使用 {{shortcut}} 运行测试",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "提交",
@@ -2595,5 +2598,9 @@
   },
   "components/ErrorBoundary.tsx": {
     "errorFallback.somethingWentWrong": "出了点问题。请再试一次。"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

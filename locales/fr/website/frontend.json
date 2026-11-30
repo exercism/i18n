@@ -1152,7 +1152,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "Tu n'as fait aucune modification depuis la dernière exécution des tests",
-    "runTestsButton.runTests": "Lancer les tests"
+    "runTestsButton.runTests": "Lancer les tests",
+    "runTestsButton.shortcutHint": "Lance les tests avec {{shortcut}}",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "Soumettre",
@@ -2741,5 +2744,9 @@
     "conceptMakersButton.contributors_one": "{{count}} contributeur",
     "conceptMakersButton.contributors_many": "{{count}} contributeurs",
     "conceptMakersButton.contributors_other": "{{count}} contributeurs"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

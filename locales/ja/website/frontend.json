@@ -2435,7 +2435,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "前回テストを実行してから、何も変更していません",
-    "runTestsButton.runTests": "テストを実行"
+    "runTestsButton.runTests": "テストを実行",
+    "runTestsButton.shortcutHint": "{{shortcut}}でテストを実行",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "提出",
@@ -2595,5 +2598,9 @@
     "exerciseMakersButton.contributors_other": "コントリビューター{{count}}人",
     "conceptMakersButton.authors_other": "作者{{count}}人",
     "conceptMakersButton.contributors_other": "コントリビューター{{count}}人"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

@@ -2410,7 +2410,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "마지막으로 테스트를 실행한 이후로 변경한 내용이 없어요",
-    "runTestsButton.runTests": "테스트 실행"
+    "runTestsButton.runTests": "테스트 실행",
+    "runTestsButton.shortcutHint": "{{shortcut}} 단축키로 테스트를 실행해요",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "제출",
@@ -2595,5 +2598,9 @@
     "exerciseMakersButton.contributors_other": "기여자 {{count}}명",
     "conceptMakersButton.authors_other": "작성자 {{count}}명",
     "conceptMakersButton.contributors_other": "기여자 {{count}}명"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

@@ -2669,7 +2669,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "З часу останнього запуску тестів змін не було",
-    "runTestsButton.runTests": "Запустити тести"
+    "runTestsButton.runTests": "Запустити тести",
+    "runTestsButton.shortcutHint": "Запустити тести за допомогою {{shortcut}}",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "Подати",
@@ -2812,5 +2815,9 @@
     "conceptMakersButton.contributors_few": "{{count}} контрибʼютори",
     "conceptMakersButton.contributors_many": "{{count}} контрибʼюторів",
     "conceptMakersButton.contributors_other": "{{count}} контрибʼютора"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

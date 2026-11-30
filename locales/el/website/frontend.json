@@ -2028,7 +2028,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "Δεν έχεις κάνει καμία αλλαγή από την τελευταία φορά που έτρεξες τα τεστ",
-    "runTestsButton.runTests": "Τρέξε τα τεστ"
+    "runTestsButton.runTests": "Τρέξε τα τεστ",
+    "runTestsButton.shortcutHint": "Τρέξε τα τεστ με {{shortcut}}",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "Υποβολή",
@@ -2670,5 +2673,9 @@
     "conceptMakersButton.authors_other": "{{count}} συγγραφείς",
     "conceptMakersButton.contributors_one": "{{count}} συνεισφέρων",
     "conceptMakersButton.contributors_other": "{{count}} συνεισφέροντες"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

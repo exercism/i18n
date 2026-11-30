@@ -2327,7 +2327,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "पिछली बार टेस्ट चलाने के बाद से आपने कोई बदलाव नहीं किया है",
-    "runTestsButton.runTests": "Run Tests"
+    "runTestsButton.runTests": "Run Tests",
+    "runTestsButton.shortcutHint": "{{shortcut}} से टेस्ट चलाइए",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "सबमिट करें",
@@ -2664,5 +2667,9 @@
     "conceptMakersButton.authors_other": "{{count}} लेखक",
     "conceptMakersButton.contributors_one": "{{count}} योगदानकर्ता",
     "conceptMakersButton.contributors_other": "{{count}} योगदानकर्ता"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

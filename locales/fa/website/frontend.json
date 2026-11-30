@@ -450,7 +450,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "از آخرین باری که تست‌ها را اجرا کردید، هیچ تغییری نداده‌اید",
-    "runTestsButton.runTests": "اجرای تست‌ها"
+    "runTestsButton.runTests": "اجرای تست‌ها",
+    "runTestsButton.shortcutHint": "تست‌ها را با {{shortcut}} اجرا کنید",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "ارسال",
@@ -2664,5 +2667,9 @@
     "conceptMakersButton.authors_other": "{{count}} نویسنده",
     "conceptMakersButton.contributors_one": "{{count}} مشارکت‌کننده",
     "conceptMakersButton.contributors_other": "{{count}} مشارکت‌کننده"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

@@ -1107,7 +1107,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "自從上次執行測試後，你還沒有做任何變更",
-    "runTestsButton.runTests": "執行測試"
+    "runTestsButton.runTests": "執行測試",
+    "runTestsButton.shortcutHint": "使用 {{shortcut}} 執行測試",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "提交",
@@ -2595,5 +2598,9 @@
     "exerciseMakersButton.contributors_other": "{{count}} 位貢獻者",
     "conceptMakersButton.authors_other": "{{count}} 位作者",
     "conceptMakersButton.contributors_other": "{{count}} 位貢獻者"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

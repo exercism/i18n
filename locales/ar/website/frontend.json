@@ -1814,7 +1814,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "لم تُجرِ أي تغييرات منذ آخر مرة شغّلت فيها الاختبارات",
-    "runTestsButton.runTests": "شغّل الاختبارات"
+    "runTestsButton.runTests": "شغّل الاختبارات",
+    "runTestsButton.shortcutHint": "شغّل الاختبارات باستخدام {{shortcut}}",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "إرسال",
@@ -2940,5 +2943,9 @@
     "conceptMakersButton.contributors_few": "{{count}} مساهمين",
     "conceptMakersButton.contributors_many": "{{count}} مساهمًا",
     "conceptMakersButton.contributors_other": "{{count}} مساهم"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }

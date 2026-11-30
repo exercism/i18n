@@ -640,7 +640,10 @@
   },
   "components/editor/RunTestsButton.tsx": {
     "runTestsButton.youHaveNotMadeChanges": "Nem módosítottál semmit, mióta legutóbb lefuttattad a teszteket",
-    "runTestsButton.runTests": "Tesztek futtatása"
+    "runTestsButton.runTests": "Tesztek futtatása",
+    "runTestsButton.shortcutHint": "Futtasd a teszteket a {{shortcut}} billentyűkombinációval",
+    "runTestsButton.shortcut": "Ctrl+Enter",
+    "runTestsButton.shortcutMac": "Cmd+Enter"
   },
   "components/editor/SubmitButton.tsx": {
     "submitButton.submit": "Beküldés",
@@ -2683,5 +2686,9 @@
     "conceptMakersButton.authors_other": "{{count}} szerző",
     "conceptMakersButton.contributors_one": "{{count}} közreműködő",
     "conceptMakersButton.contributors_other": "{{count}} közreműködő"
+  },
+  "components/editor/RunTestsShortcutKeys.tsx": {
+    "modifier": "Ctrl",
+    "modifierMac": "⌘"
   }
 }
