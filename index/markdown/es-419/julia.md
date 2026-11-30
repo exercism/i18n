@@ -175,6 +175,10 @@ This page is generated from [the index](../../json/es-419/julia.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/food-chain/.docs/instructions.md)): [Latest](../../../locales/es-419/content/12/58/20e321bd07292c3a17dc8b57a7a2cff09245.md)
 
+### Forth
+
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/forth/.docs/instructions.md)): [Latest](../../../locales/es-419/content/91/ad/26e6e9cbd2d45e452071e2daf79156cd7186.md)
+
 ### Gigasecond (Gigasegundo)
 
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/gigasecond/.docs/instructions.md)): [Latest](../../../locales/es-419/content/1e/20/f0022e47d16c84030db24f4c83f00b60652d.md)

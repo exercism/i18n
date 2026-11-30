@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "تكرار الحروف بالتوازي",
   "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية.",
   "exercise:bank-account:name": "حساب بنكي",
-  "exercise:bank-account:blurb": "حاكِ حسابًا بنكيًا يدعم الفتح والإغلاق وسحب الأموال وإيداعها. احترس من المعاملات المتزامنة!"
+  "exercise:bank-account:blurb": "حاكِ حسابًا بنكيًا يدعم الفتح والإغلاق وسحب الأموال وإيداعها. احترس من المعاملات المتزامنة!",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "نفّذ مُقيّمًا لمجموعة فرعية بسيطة جدًا من Forth."
 }

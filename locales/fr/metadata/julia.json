@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "Fréquence des lettres en parallèle",
   "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle.",
   "exercise:bank-account:name": "Compte bancaire",
-  "exercise:bank-account:blurb": "Simule un compte bancaire prenant en charge l'ouverture, la fermeture, les retraits et les dépôts d'argent. Attention aux transactions concurrentes !"
+  "exercise:bank-account:blurb": "Simule un compte bancaire prenant en charge l'ouverture, la fermeture, les retraits et les dépôts d'argent. Attention aux transactions concurrentes !",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "Implémente un évaluateur pour un sous-ensemble très simple de Forth."
 }

@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "समानांतर अक्षर आवृत्ति",
   "exercise:parallel-letter-frequency:blurb": "समानांतर गणना का इस्तेमाल करके टेक्स्टों में अक्षरों की आवृत्ति गिनिए।",
   "exercise:bank-account:name": "बैंक खाता",
-  "exercise:bank-account:blurb": "ऐसा बैंक खाता बनाइए जो खाता खोलना और बंद करना, पैसे निकालना और जमा करना संभाल सके, और एक साथ चलने वाले लेन-देन का ध्यान रखिए!"
+  "exercise:bank-account:blurb": "ऐसा बैंक खाता बनाइए जो खाता खोलना और बंद करना, पैसे निकालना और जमा करना संभाल सके, और एक साथ चलने वाले लेन-देन का ध्यान रखिए!",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "Forth के बहुत ही सरल उपसमुच्चय के लिए एक इवैल्यूएटर बनाइए।"
 }

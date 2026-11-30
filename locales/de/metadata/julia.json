@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "Parallele Buchstabenhäufigkeit",
   "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung.",
   "exercise:bank-account:name": "Bankkonto",
-  "exercise:bank-account:blurb": "Simuliere ein Bankkonto, das Öffnen und Schließen, Abhebungen und Einzahlungen unterstützt. Vorsicht vor gleichzeitigen Transaktionen!"
+  "exercise:bank-account:blurb": "Simuliere ein Bankkonto, das Öffnen und Schließen, Abhebungen und Einzahlungen unterstützt. Vorsicht vor gleichzeitigen Transaktionen!",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "Implementiere einen Evaluator für eine sehr einfache Teilmenge von Forth."
 }

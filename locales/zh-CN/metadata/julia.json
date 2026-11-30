@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "并行字母频率",
   "exercise:parallel-letter-frequency:blurb": "使用并行计算统计文本中字母出现的频率。",
   "exercise:bank-account:name": "银行账户",
-  "exercise:bank-account:blurb": "模拟一个支持开户/销户、取款和存款的银行账户。小心并发事务！"
+  "exercise:bank-account:blurb": "模拟一个支持开户/销户、取款和存款的银行账户。小心并发事务！",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "为 Forth 的一个非常简单的子集实现一个求值器。"
 }

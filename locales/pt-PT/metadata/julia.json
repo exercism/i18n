@@ -481,5 +481,7 @@
   "exercise:parallel-letter-frequency:name": "Frequência de letras em paralelo",
   "exercise:parallel-letter-frequency:blurb": "Conta a frequência das letras em textos recorrendo a computação paralela.",
   "exercise:bank-account:name": "Conta bancária",
-  "exercise:bank-account:blurb": "Simula uma conta bancária com abertura e fecho, levantamentos e depósitos de dinheiro. Atenção às transações concorrentes!"
+  "exercise:bank-account:blurb": "Simula uma conta bancária com abertura e fecho, levantamentos e depósitos de dinheiro. Atenção às transações concorrentes!",
+  "exercise:forth:name": "Forth",
+  "exercise:forth:blurb": "Implementa um avaliador para um subconjunto muito simples de Forth."
 }
