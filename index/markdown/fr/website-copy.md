@@ -282,6 +282,8 @@ This page is generated from [the index](../../json/fr/website-copy.json) by `scr
 ### gdscript
 
 - `gdlint/finding.md` ([English](https://github.com/exercism/website-copy/blob/main/analyzer-comments/gdscript/gdlint/finding.md)): [Latest](../../../locales/fr/content/8d/11/67a8fa283ffc48588f301ea61e3474572335.md)
+- `simplifiable_if/if_else.md` ([English](https://github.com/exercism/website-copy/blob/main/analyzer-comments/gdscript/simplifiable_if/if_else.md)): [Latest](../../../locales/fr/content/d6/fb/62856376dfb2b068e7bff2013a7c3b0c10b2.md)
+- `simplifiable_if/if_return.md` ([English](https://github.com/exercism/website-copy/blob/main/analyzer-comments/gdscript/simplifiable_if/if_return.md)): [Latest](../../../locales/fr/content/80/8f/0677928ff3edbf74e11a26dd18c5c0e7e303.md)
 
 ### go
 
