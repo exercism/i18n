@@ -277,7 +277,7 @@
   "exercise:circular-buffer:source": "Wikipedia",
   "exercise:flatten-array:blurb": "Возьміть вкладений масив і поверніть один масив з усіма значеннями, крім nil/null.",
   "exercise:flatten-array:source": "Питання зі співбесіди",
-  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі",
+  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі.",
   "exercise:intergalactic-transmission:source": "Ка Го",
   "exercise:palindrome-products:blurb": "Знайдіть паліндромні добутки в заданому діапазоні.",
   "exercise:palindrome-products:source": "Задача 4 з Project Euler",
