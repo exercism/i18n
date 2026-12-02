@@ -31,7 +31,8 @@ This page is generated from [the index](../../json/it/zig.json) by `scripts/buil
 ### Anagram (Anagramma)
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/it/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
-- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/it/content/08/7a/88f7a66a5aa987f003ff247856eb80ba30e0.md)
+- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/it/content/e4/13/83eea2b3ca6840fa5240968ea3bfea76742d.md)
+  - [`087a88f7a6`](../../../locales/it/content/08/7a/88f7a66a5aa987f003ff247856eb80ba30e0.md)
   - [`f6e5ba3856`](../../../locales/it/content/f6/e5/ba3856983ae8caa89b56aa5e103556dbba12.md)
 - `introduction.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/it/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
@@ -86,7 +87,8 @@ This page is generated from [the index](../../json/it/zig.json) by `scripts/buil
 ### Collatz Conjecture (Congettura di Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/it/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/it/content/c0/f8/2942ec7f8508acc7a09e5d37f5d526611120.md)
+- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/it/content/69/af/882d92df447c6adde9ebf5326ec4a0416c7a.md)
+  - [`c0f82942ec`](../../../locales/it/content/c0/f8/2942ec7f8508acc7a09e5d37f5d526611120.md)
 - `introduction.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/it/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Numeri complessi)
@@ -506,7 +508,8 @@ This page is generated from [the index](../../json/it/zig.json) by `scripts/buil
 
 ### How to learn Zig (Come imparare Zig)
 
-- `LEARNING.md` ([English](https://github.com/exercism/zig/blob/main/docs/LEARNING.md)): [Latest](../../../locales/it/content/9d/46/910fa9cc71f6185ead169146aaae57adf5f6.md)
+- `LEARNING.md` ([English](https://github.com/exercism/zig/blob/main/docs/LEARNING.md)): [Latest](../../../locales/it/content/80/aa/5f0ba6738125dca65726e134d1fcde232618.md)
+  - [`9d46910fa9`](../../../locales/it/content/9d/46/910fa9cc71f6185ead169146aaae57adf5f6.md)
 
 ### Installing Zig locally (Installare Zig in locale)
 

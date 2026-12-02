@@ -32,7 +32,8 @@ This page is generated from [the index](../../json/hu/zig.json) by `scripts/buil
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/hu/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
   - [`a7298485b3`](../../../locales/hu/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
-- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/08/7a/88f7a66a5aa987f003ff247856eb80ba30e0.md)
+- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/e4/13/83eea2b3ca6840fa5240968ea3bfea76742d.md)
+  - [`087a88f7a6`](../../../locales/hu/content/08/7a/88f7a66a5aa987f003ff247856eb80ba30e0.md)
   - [`f6e5ba3856`](../../../locales/hu/content/f6/e5/ba3856983ae8caa89b56aa5e103556dbba12.md)
 - `introduction.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/hu/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
@@ -91,7 +92,8 @@ This page is generated from [the index](../../json/hu/zig.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/c0/f8/2942ec7f8508acc7a09e5d37f5d526611120.md)
+- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/69/af/882d92df447c6adde9ebf5326ec4a0416c7a.md)
+  - [`c0f82942ec`](../../../locales/hu/content/c0/f8/2942ec7f8508acc7a09e5d37f5d526611120.md)
 - `introduction.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplex számok)
@@ -285,7 +287,7 @@ This page is generated from [the index](../../json/hu/zig.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/hu/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
 - `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/palindrome-products/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/53/62/4cc4e0ea9daeb06f99eda81c60999f271f17.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
   - [`d5698bc2a2`](../../../locales/hu/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
@@ -536,7 +538,8 @@ This page is generated from [the index](../../json/hu/zig.json) by `scripts/buil
 
 ### How to learn Zig (Hogyan tanulj meg Ziget)
 
-- `LEARNING.md` ([English](https://github.com/exercism/zig/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/9d/46/910fa9cc71f6185ead169146aaae57adf5f6.md)
+- `LEARNING.md` ([English](https://github.com/exercism/zig/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/80/aa/5f0ba6738125dca65726e134d1fcde232618.md)
+  - [`9d46910fa9`](../../../locales/hu/content/9d/46/910fa9cc71f6185ead169146aaae57adf5f6.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Installing Zig locally (A Zig helyi telepítése)
