@@ -661,7 +661,8 @@ This page is generated from [the index](../../json/hi/tcl.json) by `scripts/buil
 
 ### Installing Tcl locally (Tcl को अपने कंप्यूटर पर इंस्टॉल करना)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/tcl/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hi/content/c2/37/8416defacd72a54ab5114435783ef362a980.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/tcl/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hi/content/e0/a6/3b6c89c7960132effb43ae5827080bd6e152.md)
+  - [`c2378416de`](../../../locales/hi/content/c2/37/8416defacd72a54ab5114435783ef362a980.md)
   - [`2fe967060a`](../../../locales/hi/content/2f/e9/67060a2f25c59017b0096a5f87f8fe717314.md)
 
 ### Testing on the Tcl track (Tcl ट्रैक पर टेस्टिंग)

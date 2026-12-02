@@ -661,7 +661,8 @@ This page is generated from [the index](../../json/ko/tcl.json) by `scripts/buil
 
 ### Installing Tcl locally (로컬에 Tcl 설치하기)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/tcl/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ko/content/c2/37/8416defacd72a54ab5114435783ef362a980.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/tcl/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ko/content/e0/a6/3b6c89c7960132effb43ae5827080bd6e152.md)
+  - [`c2378416de`](../../../locales/ko/content/c2/37/8416defacd72a54ab5114435783ef362a980.md)
   - [`2fe967060a`](../../../locales/ko/content/2f/e9/67060a2f25c59017b0096a5f87f8fe717314.md)
 
 ### Testing on the Tcl track (Tcl 트랙에서의 테스트)
