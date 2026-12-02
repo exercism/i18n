@@ -137,7 +137,8 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### Crypto Square (क्रिप्टो स्क्वायर)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hi/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hi/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hi/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (कस्टम सेट)
 
@@ -145,7 +146,8 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### D&D Character (D&D पात्र)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/hi/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/hi/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/hi/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/hi/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (डार्ट्स)
@@ -173,7 +175,8 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/hi/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/hi/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/hi/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/84/e5/d4a4923cc67f64f79a8cdaeca7df5eca9b2e.md)
 
 ### Eliud's Eggs (Eliud के अंडे)
@@ -277,7 +280,8 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### Killer Sudoku Helper (किलर सुडोकू सहायक)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hi/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hi/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/hi/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (किंडरगार्टन बगीचा)
 

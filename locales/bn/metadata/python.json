@@ -358,7 +358,7 @@
   "exercise:variable-length-quantity:source": "একজন বেচারা Splice ডেভেলপার, যাকে MIDI এনকোডিং/ডিকোডিং বাস্তবায়ন করতে হয়েছিল।",
   "exercise:change:blurb": "সবচেয়ে কম সংখ্যক কয়েন ব্যবহার করে কত খুচরা টাকা ফেরত দিতে হবে তা সঠিকভাবে নির্ধারণ করুন।",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন",
+  "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন।",
   "exercise:killer-sudoku-helper:source": "Exercism-এর Julia ট্র্যাকের জন্য Sascha Mann, Jeremy Walker এবং BethanyG তৈরি করেছেন।",
   "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।",
   "exercise:rail-fence-cipher:blurb": "রেল ফেন্স সাইফারের জন্য এনকোডিং ও ডিকোডিং বাস্তবায়ন করুন।",

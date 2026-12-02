@@ -358,7 +358,7 @@
   "exercise:variable-length-quantity:source": "一位可憐的 Splice 開發者不得不實作 MIDI 編碼／解碼。",
   "exercise:change:blurb": "以最少的硬幣數量，正確算出應找回的零錢。",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具",
+  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具。",
   "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 為 Exercism 上的 Julia 學習路徑所建立。",
   "exercise:flower-field:blurb": "標出花園裡所有的花。",
   "exercise:rail-fence-cipher:blurb": "實作柵欄密碼的編碼與解碼。",

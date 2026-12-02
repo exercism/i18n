@@ -359,7 +359,7 @@
   "exercise:variable-length-quantity:source": "Ένας καημένος προγραμματιστής της Splice που έπρεπε να υλοποιήσει κωδικοποίηση/αποκωδικοποίηση MIDI.",
   "exercise:change:blurb": "Υπολόγισε σωστά τα ρέστα που πρέπει να δοθούν χρησιμοποιώντας τον μικρότερο αριθμό κερμάτων.",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Δημιουργήθηκε από τους Sascha Mann, Jeremy Walker και BethanyG για τη Julia στο Exercism.",
   "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο.",
   "exercise:rail-fence-cipher:blurb": "Υλοποίησε την κωδικοποίηση και την αποκωδικοποίηση για το κρυπτογράφημα Rail Fence.",

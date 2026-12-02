@@ -358,7 +358,7 @@
   "exercise:variable-length-quantity:source": "یک توسعه‌دهنده‌ی بیچاره در Splice که مجبور شده رمزگذاری و رمزگشایی MIDI را پیاده‌سازی کند.",
   "exercise:change:blurb": "پول خردی را که باید با کمترین تعداد سکه پرداخت شود، به‌درستی تعیین کنید.",
   "exercise:change:source": "Software Craftsmanship - کاتای Coin Change",
-  "exercise:killer-sudoku-helper:blurb": "ابزاری بنویسید که حل سودوکوی قاتل را آسان‌تر کند",
+  "exercise:killer-sudoku-helper:blurb": "ابزاری بنویسید که حل سودوکوی قاتل را آسان‌تر کند.",
   "exercise:killer-sudoku-helper:source": "ساخته‌شده توسط Sascha Mann، Jeremy Walker و BethanyG برای مسیر Julia در Exercism.",
   "exercise:flower-field:blurb": "همه‌ی گل‌های یک باغ را علامت بزنید.",
   "exercise:rail-fence-cipher:blurb": "رمزگذاری و رمزگشایی رمز حصار ریلی را پیاده‌سازی کنید.",

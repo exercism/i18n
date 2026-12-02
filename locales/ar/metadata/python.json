@@ -358,7 +358,7 @@
   "exercise:variable-length-quantity:source": "مطوّر مسكين في Splice اضطر إلى تنفيذ ترميز MIDI وفك ترميزه.",
   "exercise:change:blurb": "حدّد الباقي الواجب إرجاعه باستخدام أقل عدد ممكن من العملات.",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "اكتب أداة تسهّل حل ألغاز Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "اكتب أداة تسهّل حل ألغاز Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "أنشأه Sascha Mann وJeremy Walker وBethanyG لمسار Julia على Exercism.",
   "exercise:flower-field:blurb": "حدّد كل الأزهار في حديقة.",
   "exercise:rail-fence-cipher:blurb": "نفّذ الترميز وفك الترميز لشيفرة السياج.",

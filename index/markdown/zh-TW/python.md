@@ -137,7 +137,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### Crypto Square (加密方陣)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/zh-TW/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (自訂集合)
 
@@ -145,7 +146,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### D&D Character (D&D 角色)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/zh-TW/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (飛鏢)
@@ -173,7 +175,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/zh-TW/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/84/e5/d4a4923cc67f64f79a8cdaeca7df5eca9b2e.md)
 
 ### Eliud's Eggs (艾利烏的蛋)
@@ -277,7 +280,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### Killer Sudoku Helper (殺手數獨助手)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/zh-TW/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (幼兒園花園)
 

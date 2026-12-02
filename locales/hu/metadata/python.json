@@ -360,7 +360,7 @@
   "exercise:variable-length-quantity:source": "Egy szegény Splice-fejlesztő, akinek MIDI-kódolást/dekódolást kellett megvalósítania.",
   "exercise:change:blurb": "Határozd meg helyesen a visszajáró összeget a lehető legkevesebb érmével.",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "Írj egy eszközt, amely megkönnyíti a killer sudokuk megoldását",
+  "exercise:killer-sudoku-helper:blurb": "Írj egy eszközt, amely megkönnyíti a killer sudokuk megoldását.",
   "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker és BethanyG készítette az Exercism Julia-kurzusához.",
   "exercise:flower-field:blurb": "Jelöld meg a kert összes virágát.",
   "exercise:rail-fence-cipher:blurb": "Valósítsd meg a rail fence rejtjel kódolását és dekódolását.",

@@ -359,7 +359,7 @@
   "exercise:variable-length-quantity:source": "Un povero sviluppatore di Splice costretto a implementare la codifica e la decodifica MIDI.",
   "exercise:change:blurb": "Determina correttamente il resto da dare usando il minor numero di monete.",
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
-  "exercise:killer-sudoku-helper:blurb": "Scrivi uno strumento che semplifica la risoluzione dei Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Scrivi uno strumento che semplifica la risoluzione dei Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Creato da Sascha Mann, Jeremy Walker e BethanyG per la traccia Julia su Exercism.",
   "exercise:flower-field:blurb": "Segna tutti i fiori di un giardino.",
   "exercise:rail-fence-cipher:blurb": "Implementa la codifica e la decodifica del cifrario a recinzione.",
