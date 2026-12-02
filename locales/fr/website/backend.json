@@ -180,7 +180,8 @@
       "preferences": "Préférences",
       "communication_preferences": "Préférences de communication",
       "donations": "Dons",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "Tes données"
     },
     "about_nav": {
       "about_exercism": "À propos d'Exercism",
@@ -3237,6 +3238,14 @@
     "user_preferences": {
       "general_preferences": {
         "heading": "Préférences générales"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "Tes données",
+        "bootcamp_heading": "Données Bootcamp",
+        "bootcamp_description": "Télécharge le code que tu as soumis pour chaque exercice du Bootcamp.",
+        "download_bootcamp_data": "Télécharge les données Bootcamp"
       }
     }
   },

@@ -1730,7 +1730,8 @@
       "preferences": "प्राथमिकताएँ",
       "communication_preferences": "संचार प्राथमिकताएँ",
       "donations": "दान",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "आपका डेटा"
     },
     "site_header": {
       "announcement_bar": {
@@ -2200,6 +2201,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "संचार प्राथमिकताएँ"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "आपका डेटा",
+        "bootcamp_heading": "बूटकैंप डेटा",
+        "bootcamp_description": "हर बूटकैंप अभ्यास के लिए आपके द्वारा सबमिट किया गया कोड डाउनलोड कीजिए।",
+        "download_bootcamp_data": "बूटकैंप डेटा डाउनलोड करें"
       }
     }
   },

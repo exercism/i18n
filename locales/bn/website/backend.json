@@ -1941,7 +1941,8 @@
       "preferences": "পছন্দসমূহ",
       "communication_preferences": "যোগাযোগের পছন্দসমূহ",
       "donations": "অনুদান",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "আপনার ডেটা"
     },
     "site_header": {
       "announcement_bar": {
@@ -3537,6 +3538,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "যোগাযোগের পছন্দ"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "আপনার ডেটা",
+        "bootcamp_heading": "বুটক্যাম্প ডেটা",
+        "bootcamp_description": "প্রতিটি বুটক্যাম্প অনুশীলনীর জন্য আপনি যে কোড জমা দিয়েছেন তা ডাউনলোড করুন।",
+        "download_bootcamp_data": "বুটক্যাম্প ডেটা ডাউনলোড করুন"
       }
     }
   },

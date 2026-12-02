@@ -1677,7 +1677,8 @@
       "preferences": "Preferenze",
       "communication_preferences": "Preferenze di comunicazione",
       "donations": "Donazioni",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "I tuoi dati"
     },
     "site_header": {
       "announcement_bar": {
@@ -2394,6 +2395,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "Preferenze di comunicazione"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "I tuoi dati",
+        "bootcamp_heading": "Dati del Bootcamp",
+        "bootcamp_description": "Scarica il codice che hai inviato per ogni esercizio del bootcamp.",
+        "download_bootcamp_data": "Scarica i dati del Bootcamp"
       }
     }
   },

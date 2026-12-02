@@ -1997,7 +1997,8 @@
       "preferences": "偏好设置",
       "communication_preferences": "通信偏好设置",
       "donations": "捐赠",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "你的数据"
     },
     "site_header": {
       "announcement_bar": {
@@ -2684,6 +2685,14 @@
     "user_preferences": {
       "general_preferences": {
         "heading": "通用偏好设置"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "你的数据",
+        "bootcamp_heading": "Bootcamp 数据",
+        "bootcamp_description": "下载你为每个 Bootcamp 练习提交的代码。",
+        "download_bootcamp_data": "下载 Bootcamp 数据"
       }
     }
   },

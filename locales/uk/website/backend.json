@@ -2057,7 +2057,8 @@
       "preferences": "Уподобання",
       "communication_preferences": "Уподобання щодо комунікації",
       "donations": "Пожертви",
-      "insiders": "Інсайдери"
+      "insiders": "Інсайдери",
+      "your_data": "Ваші дані"
     },
     "community_solutions": {
       "share_solution_button": {
@@ -3315,6 +3316,14 @@
     "insiders": {
       "insiders": {
         "heading": "Insiders"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "Ваші дані",
+        "bootcamp_heading": "Дані Bootcamp",
+        "bootcamp_description": "Завантажте код, який ви надіслали для кожної вправи Bootcamp.",
+        "download_bootcamp_data": "Завантажити дані Bootcamp"
       }
     }
   },

@@ -549,7 +549,8 @@
       "preferences": "ترجیحات",
       "communication_preferences": "ترجیحات ارتباطی",
       "donations": "کمک‌های مالی",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "داده‌های شما"
     },
     "site_header": {
       "announcement_bar": {
@@ -3001,6 +3002,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "ترجیحات ارتباطی"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "داده‌های شما",
+        "bootcamp_heading": "داده‌های Bootcamp",
+        "bootcamp_description": "کدی را که برای هر یک از تمرین‌های Bootcamp ارسال کرده‌اید دانلود کنید.",
+        "download_bootcamp_data": "دانلود داده‌های Bootcamp"
       }
     }
   },

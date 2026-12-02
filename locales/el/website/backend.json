@@ -482,7 +482,8 @@
       "integrations": "Ενσωματώσεις",
       "github_syncer": "Συγχρονισμός GitHub",
       "preferences": "Προτιμήσεις",
-      "communication_preferences": "Προτιμήσεις επικοινωνίας"
+      "communication_preferences": "Προτιμήσεις επικοινωνίας",
+      "your_data": "Τα δεδομένα σου"
     },
     "site_header": {
       "announcement_bar": {
@@ -3522,6 +3523,14 @@
     "user_preferences": {
       "general_preferences": {
         "heading": "Γενικές προτιμήσεις"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "Τα δεδομένα σου",
+        "bootcamp_heading": "Δεδομένα Bootcamp",
+        "bootcamp_description": "Κατέβασε τον κώδικα που έχεις υποβάλει για κάθε άσκηση του Bootcamp.",
+        "download_bootcamp_data": "Κατέβασε τα δεδομένα του Bootcamp"
       }
     }
   },

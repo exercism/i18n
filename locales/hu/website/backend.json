@@ -2847,7 +2847,8 @@
       "preferences": "Preferenciák",
       "communication_preferences": "Kommunikációs preferenciák",
       "donations": "Adományok",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "Az adataid"
     },
     "site_header": {
       "announcement_bar": {
@@ -4118,6 +4119,14 @@
     "user_preferences": {
       "general_preferences": {
         "heading": "Általános beállítások"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "Az adataid",
+        "bootcamp_heading": "Bootcamp-adatok",
+        "bootcamp_description": "Töltsd le a kódot, amit az egyes Bootcamp-feladatokhoz beküldtél.",
+        "download_bootcamp_data": "Bootcamp-adatok letöltése"
       }
     }
   },

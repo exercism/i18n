@@ -1652,7 +1652,8 @@
       "preferences": "偏好設定",
       "communication_preferences": "通訊偏好設定",
       "donations": "捐款",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "你的資料"
     },
     "site_header": {
       "announcement_bar": {
@@ -2693,6 +2694,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "通訊偏好設定"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "你的資料",
+        "bootcamp_heading": "Bootcamp 資料",
+        "bootcamp_description": "下載你為每個 Bootcamp 練習提交的程式碼。",
+        "download_bootcamp_data": "下載 Bootcamp 資料"
       }
     }
   },

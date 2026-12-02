@@ -503,7 +503,8 @@
       "preferences": "التفضيلات",
       "communication_preferences": "تفضيلات التواصل",
       "donations": "التبرعات",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "بياناتك"
     },
     "site_header": {
       "announcement_bar": {
@@ -3755,6 +3756,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "تفضيلات التواصل"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "بياناتك",
+        "bootcamp_heading": "بيانات Bootcamp",
+        "bootcamp_description": "نزّل الكود الذي قدّمته لكل تمرين في Bootcamp.",
+        "download_bootcamp_data": "تنزيل بيانات Bootcamp"
       }
     }
   },

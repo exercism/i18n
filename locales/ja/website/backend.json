@@ -407,7 +407,8 @@
       "preferences": "環境設定",
       "communication_preferences": "コミュニケーション設定",
       "donations": "寄付",
-      "insiders": "Insiders"
+      "insiders": "Insiders",
+      "your_data": "自分のデータ"
     },
     "site_header": {
       "announcement_bar": {
@@ -928,6 +929,14 @@
     "communication_preferences": {
       "communication_preferences": {
         "heading": "コミュニケーションの設定"
+      }
+    },
+    "your_data": {
+      "your_data": {
+        "heading": "自分のデータ",
+        "bootcamp_heading": "Bootcampのデータ",
+        "bootcamp_description": "Bootcampの各演習で提出したコードをダウンロードできます。",
+        "download_bootcamp_data": "Bootcampのデータをダウンロード"
       }
     }
   },
