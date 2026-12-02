@@ -982,7 +982,8 @@
     "notifications.unableToLoad": "通知を読み込めません",
     "notifications.openNotifications": "通知を開く",
     "reputation.unableToRetrieve": "レピュテーショントークンを取得できません",
-    "trackMenu.trackOptions": "トラックのオプション"
+    "trackMenu.trackOptions": "トラックのオプション",
+    "dropdown.closeMenu": "メニューを閉じる"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "レピュテーションをどう獲得したかを見る",

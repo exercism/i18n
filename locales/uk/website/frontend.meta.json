@@ -325,6 +325,7 @@
     "components/dropdowns/track-menu:resetTrackModal.listItem5": "5d1dce84565e1cfc2e445176a2e8bf4dd4d00ce9",
     "components/dropdowns/track-menu:resetTrackModal.pleaseReadCarefully": "bfa98d033be8cc58677bb43facaa2dbd9be28c51",
     "components/dropdowns/track-menu:resetTrackModal.resetTrack": "926e8f39b575f27f03c4feceff67e74792361ae8",
+    "components/dropdowns:dropdown.closeMenu": "4a68bd3cbd7ba49916656b1b97babe425c0dce99",
     "components/dropdowns:notifications.openNotifications": "c0101863f16db8fec408a8678dcfff822550f951",
     "components/dropdowns:notifications.seeAllYourNotifications": "025e6f2eca2378c3fa403a9528276bd34354c1f2",
     "components/dropdowns:notifications.unableToLoad": "535bf8cfdc14d901c489d5bdbf34fb346e8c45e4",

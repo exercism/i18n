@@ -1548,7 +1548,8 @@
     "notifications.unableToLoad": "Δεν ήταν δυνατή η φόρτωση των ειδοποιήσεων",
     "notifications.openNotifications": "Άνοιγμα ειδοποιήσεων",
     "reputation.unableToRetrieve": "Δεν ήταν δυνατή η ανάκτηση των διακριτικών φήμης",
-    "trackMenu.trackOptions": "Επιλογές διαδρομής"
+    "trackMenu.trackOptions": "Επιλογές διαδρομής",
+    "dropdown.closeMenu": "Κλείσιμο μενού"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Δες πώς κέρδισες όλη τη φήμη σου",

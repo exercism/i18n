@@ -274,7 +274,8 @@
     "notifications.unableToLoad": "Nem sikerült betölteni az értesítéseket",
     "reputation.unableToRetrieve": "Nem sikerült lekérni a reputációs tokeneket",
     "notifications.openNotifications": "Nyisd meg az értesítéseket",
-    "trackMenu.trackOptions": "Kurzus beállításai"
+    "trackMenu.trackOptions": "Kurzus beállításai",
+    "dropdown.closeMenu": "Menü bezárása"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Nézd meg, hogyan szerezted az összes reputációdat",

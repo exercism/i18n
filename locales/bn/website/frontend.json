@@ -569,7 +569,8 @@
     "notifications.unableToLoad": "নোটিফিকেশন লোড করা যায়নি",
     "notifications.openNotifications": "নোটিফিকেশন খুলুন",
     "reputation.unableToRetrieve": "রেপুটেশন টোকেন আনা যায়নি",
-    "trackMenu.trackOptions": "ট্র্যাক অপশন"
+    "trackMenu.trackOptions": "ট্র্যাক অপশন",
+    "dropdown.closeMenu": "মেনু বন্ধ করুন"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "আপনি কীভাবে আপনার সব রেপুটেশন অর্জন করেছেন তা দেখুন",

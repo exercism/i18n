@@ -1986,7 +1986,8 @@
     "notifications.unableToLoad": "無法載入通知",
     "notifications.openNotifications": "開啟通知",
     "reputation.unableToRetrieve": "無法取得聲望代幣",
-    "trackMenu.trackOptions": "軌道選項"
+    "trackMenu.trackOptions": "軌道選項",
+    "dropdown.closeMenu": "關閉選單"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "看看你是如何獲得所有聲望的",

@@ -1029,7 +1029,8 @@
     "notifications.unableToLoad": "No se han podido cargar las notificaciones",
     "notifications.openNotifications": "Abrir notificaciones",
     "reputation.unableToRetrieve": "No se han podido obtener los tokens de reputación",
-    "trackMenu.trackOptions": "Opciones del track"
+    "trackMenu.trackOptions": "Opciones del track",
+    "dropdown.closeMenu": "Cerrar menú"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Descubre cómo has ganado toda tu reputación",

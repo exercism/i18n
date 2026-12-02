@@ -1647,7 +1647,8 @@
     "notifications.unableToLoad": "无法加载通知",
     "notifications.openNotifications": "打开通知",
     "reputation.unableToRetrieve": "无法获取声望代币",
-    "trackMenu.trackOptions": "学习路径选项"
+    "trackMenu.trackOptions": "学习路径选项",
+    "dropdown.closeMenu": "关闭菜单"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "查看你是如何获得全部声望的",

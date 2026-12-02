@@ -1935,7 +1935,8 @@
     "notifications.unableToLoad": "Benachrichtigungen können nicht geladen werden",
     "notifications.openNotifications": "Benachrichtigungen öffnen",
     "reputation.unableToRetrieve": "Reputationstokens konnten nicht abgerufen werden",
-    "trackMenu.trackOptions": "Track-Optionen"
+    "trackMenu.trackOptions": "Track-Optionen",
+    "dropdown.closeMenu": "Menü schließen"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Schau dir an, wie du deine ganze Reputation verdient hast",

@@ -1622,7 +1622,8 @@
     "notifications.unableToLoad": "Impossible de charger les notifications",
     "notifications.openNotifications": "Ouvre les notifications",
     "reputation.unableToRetrieve": "Impossible de récupérer les jetons de réputation",
-    "trackMenu.trackOptions": "Options du parcours"
+    "trackMenu.trackOptions": "Options du parcours",
+    "dropdown.closeMenu": "Fermer le menu"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Découvre comment tu as gagné toute ta réputation",

@@ -2394,7 +2394,8 @@
     "notifications.unableToLoad": "تعذّر تحميل الإشعارات",
     "notifications.openNotifications": "فتح الإشعارات",
     "reputation.unableToRetrieve": "تعذّر استرداد رموز السمعة",
-    "trackMenu.trackOptions": "خيارات المسار"
+    "trackMenu.trackOptions": "خيارات المسار",
+    "dropdown.closeMenu": "إغلاق القائمة"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "شاهد كيف كسبت كل سمعتك",

@@ -614,7 +614,8 @@
     "notifications.unableToLoad": "नोटिफिकेशन लोड नहीं हो सके",
     "notifications.openNotifications": "नोटिफिकेशन खोलें",
     "reputation.unableToRetrieve": "रेपुटेशन टोकन नहीं मिल सके",
-    "trackMenu.trackOptions": "ट्रैक के विकल्प"
+    "trackMenu.trackOptions": "ट्रैक के विकल्प",
+    "dropdown.closeMenu": "मेन्यू बंद करें"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "देखें कि आपने अपना सारा रेपुटेशन कैसे कमाया",

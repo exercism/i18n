@@ -848,7 +848,8 @@
     "notifications.unableToLoad": "Impossibile caricare le notifiche",
     "notifications.openNotifications": "Apri le notifiche",
     "reputation.unableToRetrieve": "Impossibile recuperare i token di reputazione",
-    "trackMenu.trackOptions": "Opzioni della traccia"
+    "trackMenu.trackOptions": "Opzioni della traccia",
+    "dropdown.closeMenu": "Chiudi il menu"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Scopri come hai guadagnato tutta la tua reputazione",

@@ -869,7 +869,8 @@
     "notifications.unableToLoad": "Не вдалося завантажити сповіщення",
     "notifications.openNotifications": "Відкрити сповіщення",
     "reputation.unableToRetrieve": "Не вдалося отримати токени репутації",
-    "trackMenu.trackOptions": "Параметри треку"
+    "trackMenu.trackOptions": "Параметри треку",
+    "dropdown.closeMenu": "Закрити меню"
   },
   "components/dropdowns/reputation": {
     "reputationMenu.seeHowYouEarned": "Переглянути, як накопичилася вся репутація",
