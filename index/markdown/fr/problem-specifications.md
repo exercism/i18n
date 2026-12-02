@@ -18,7 +18,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### Affine Cipher (Chiffrement affine)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/affine-cipher/description.md)): [Latest](../../../locales/fr/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/affine-cipher/description.md)): [Latest](../../../locales/fr/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`909e19545b`](../../../locales/fr/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
   - [`1603dbbce9`](../../../locales/fr/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`bc890882d3`](../../../locales/fr/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
   - [`eacf56dd79`](../../../locales/fr/content/ea/cf/56dd7948b580ef042a0db6ff9d299a2d76af.md)
@@ -137,7 +138,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### Crypto Square (Carré cryptographique)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/crypto-square/description.md)): [Latest](../../../locales/fr/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/crypto-square/description.md)): [Latest](../../../locales/fr/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/fr/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Ensemble personnalisé)
 
@@ -173,7 +175,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### DOT DSL
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/dot-dsl/description.md)): [Latest](../../../locales/fr/content/23/6b/a6d103dede4c17bf3573e43a3f46936be179.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/dot-dsl/description.md)): [Latest](../../../locales/fr/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`236ba6d103`](../../../locales/fr/content/23/6b/a6d103dede4c17bf3573e43a3f46936be179.md)
   - [`5e65ebef94`](../../../locales/fr/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 
 ### Eliud's Eggs (Les œufs d'Eliud)
@@ -570,7 +573,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### Secret Handshake (Poignée de main secrète)
 
-- `instructions.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/secret-handshake/instructions.md)): [Latest](../../../locales/fr/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/secret-handshake/instructions.md)): [Latest](../../../locales/fr/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/fr/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/secret-handshake/introduction.md)): [Latest](../../../locales/fr/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Séries)
@@ -579,7 +583,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### SGF Parsing (Analyse de SGF)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/sgf-parsing/description.md)): [Latest](../../../locales/fr/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/sgf-parsing/description.md)): [Latest](../../../locales/fr/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/fr/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 
 ### Sieve (Crible)
 
@@ -650,7 +655,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### Tree Building (Construction d'un arbre)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/tree-building/description.md)): [Latest](../../../locales/fr/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/tree-building/description.md)): [Latest](../../../locales/fr/content/05/55/d955292a0ed4cc11562cebe4de413f608e0b.md)
+  - [`0148e8a010`](../../../locales/fr/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
 
 ### Triangle
 
@@ -684,7 +690,8 @@ This page is generated from [the index](../../json/fr/problem-specifications.jso
 
 ### Word Search (Mots mêlés)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/word-search/description.md)): [Latest](../../../locales/fr/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/word-search/description.md)): [Latest](../../../locales/fr/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/fr/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy (Bavard)
 

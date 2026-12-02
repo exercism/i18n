@@ -91,7 +91,7 @@
   "exercise:grains:blurb": "Υπολόγισε τον αριθμό των κόκκων σιταριού σε μια σκακιέρα, δεδομένου ότι ο αριθμός σε κάθε τετράγωνο διπλασιάζεται.",
   "exercise:grains:source": "The CodeRanch Cattle Drive, άσκηση 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Αναζήτησε σε ένα αρχείο τις γραμμές που ταιριάζουν με ένα μοτίβο κανονικής έκφρασης.",
+  "exercise:grep:blurb": "Αναζήτησε σε αρχεία τις γραμμές που ταιριάζουν με ένα μοτίβο.",
   "exercise:grep:source": "Συζήτηση με τον Nate Foster.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Υπολόγισε την απόσταση Hamming ανάμεσα σε δύο κλώνους DNA.",

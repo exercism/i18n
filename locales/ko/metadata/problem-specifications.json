@@ -51,7 +51,7 @@
   "exercise:grains:blurb": "각 칸의 밀알 수가 두 배씩 늘어난다고 할 때, 체스판 위의 밀알 개수를 계산해요.",
   "exercise:grains:source": "CodeRanch Cattle Drive, 과제 6",
   "exercise:grep:title": "grep",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "두 DNA 가닥 사이의 해밍 거리를 계산해요.",

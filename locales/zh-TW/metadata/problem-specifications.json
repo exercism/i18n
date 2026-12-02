@@ -291,7 +291,7 @@
   "exercise:grains:blurb": "計算西洋棋盤上的麥粒總數，已知每一格的數量都是前一格的兩倍。",
   "exercise:grains:source": "CodeRanch 的 Cattle Drive，作業 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "在檔案中搜尋符合某個正規表達式模式的行。",
+  "exercise:grep:blurb": "在檔案中搜尋符合某個模式的行。",
   "exercise:grep:source": "與 Nate Foster 的對話。",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "計算兩條 DNA 鏈之間的漢明距離。",

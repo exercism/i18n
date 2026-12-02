@@ -131,7 +131,7 @@
   "exercise:grains:blurb": "Calcola il numero di chicchi di grano su una scacchiera, sapendo che il numero su ogni casella raddoppia.",
   "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Cerca in un file le righe che corrispondono a un modello di espressione regolare.",
+  "exercise:grep:blurb": "Cerca nei file le righe che corrispondono a un modello.",
   "exercise:grep:source": "Conversazione con Nate Foster.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Calcola la distanza di Hamming tra due filamenti di DNA.",

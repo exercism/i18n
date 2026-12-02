@@ -131,7 +131,7 @@
   "exercise:grains:blurb": "Calcule o número de grãos de trigo em um tabuleiro de xadrez, sabendo que a quantidade em cada casa dobra.",
   "exercise:grains:source": "The CodeRanch Cattle Drive, Tarefa 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Procure em um arquivo as linhas que correspondem a um padrão de expressão regular.",
+  "exercise:grep:blurb": "Procure em arquivos as linhas que correspondem a um padrão.",
   "exercise:grep:source": "Conversa com Nate Foster.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Calcule a distância de Hamming entre duas fitas de DNA.",

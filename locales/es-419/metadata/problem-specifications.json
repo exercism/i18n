@@ -211,7 +211,7 @@
   "exercise:grains:blurb": "Calcula la cantidad de granos de trigo en un tablero de ajedrez sabiendo que la cantidad en cada casilla se duplica.",
   "exercise:grains:source": "The CodeRanch Cattle Drive, Tarea 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Busca en un archivo las líneas que coincidan con un patrón de expresión regular.",
+  "exercise:grep:blurb": "Busca en los archivos las líneas que coincidan con un patrón.",
   "exercise:grep:source": "Conversación con Nate Foster.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Calcula la distancia de Hamming entre dos cadenas de ADN.",

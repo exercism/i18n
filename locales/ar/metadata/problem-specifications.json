@@ -291,7 +291,7 @@
   "exercise:grains:blurb": "احسب عدد حبوب القمح على رقعة شطرنج حيث يتضاعف العدد في كل خانة.",
   "exercise:grains:source": "The CodeRanch Cattle Drive، التكليف 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "ابحث في ملف عن الأسطر التي تطابق نمط تعبير نمطي.",
+  "exercise:grep:blurb": "ابحث في الملفات عن الأسطر التي تطابق نمط تعبير نمطي.",
   "exercise:grep:source": "محادثة مع Nate Foster.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "احسب مسافة Hamming بين خيطَي DNA.",

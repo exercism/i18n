@@ -331,7 +331,7 @@
   "exercise:grains:blurb": "Порахуйте кількість зерен пшениці на шахівниці, якщо кількість зерен на кожній клітинці подвоюється.",
   "exercise:grains:source": "The CodeRanch Cattle Drive, завдання 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Знайдіть у файлі рядки, що збігаються з регулярним виразом.",
+  "exercise:grep:blurb": "Знайдіть у файлах рядки, що збігаються зі зразком.",
   "exercise:grep:source": "Розмова з Нейтом Фостером.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Порахуйте відстань Геммінга між двома ланцюгами ДНК.",

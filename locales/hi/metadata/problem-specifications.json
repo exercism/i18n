@@ -251,7 +251,7 @@
   "exercise:grains:blurb": "शतरंज के बोर्ड पर गेहूँ के दानों की संख्या निकालिए, जहाँ हर खाने पर दानों की संख्या दोगुनी होती जाती है।",
   "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "दो DNA स्ट्रैंड के बीच Hamming दूरी निकालिए।",

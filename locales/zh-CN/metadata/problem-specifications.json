@@ -371,7 +371,7 @@
   "exercise:grains:blurb": "计算棋盘上的麦粒总数，已知每个方格里的麦粒数都会翻倍。",
   "exercise:grains:source": "The CodeRanch Cattle Drive 的第 6 次作业",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:hamming:title": "汉明",
   "exercise:hamming:blurb": "计算两条 DNA 链之间的汉明距离。",

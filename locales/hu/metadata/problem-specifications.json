@@ -112,7 +112,7 @@
   "exercise:grains:blurb": "Számítsd ki a sakktáblán lévő búzaszemek számát, feltéve, hogy a mezőkön lévő szemek száma megduplázódik.",
   "exercise:grains:source": "A CodeRanch Cattle Drive, 6. feladat",
   "exercise:grep:title": "Grep",
-  "exercise:grep:blurb": "Keresd meg egy fájlban azokat a sorokat, amelyek megfelelnek egy reguláris kifejezésmintának.",
+  "exercise:grep:blurb": "Keresd meg a fájlokban azokat a sorokat, amelyek megfelelnek egy mintának.",
   "exercise:grep:source": "Beszélgetés Nate Foster-rel.",
   "exercise:hamming:title": "Hamming",
   "exercise:hamming:blurb": "Számítsd ki két DNS-szál Hamming-távolságát.",
