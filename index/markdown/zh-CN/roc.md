@@ -608,7 +608,8 @@ This page is generated from [the index](../../json/zh-CN/roc.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/91/cb/b74fe7fc7564818914b76a6cdb981c2bf641.md)
-- `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/af/c5/026d19cb5ad2956a6f2040c351a2bd5bc61e.md)
+- `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/5f/b4/5335e086019411f364468dd4c2653375d256.md)
+  - [`afc5026d19`](../../../locales/zh-CN/content/af/c5/026d19cb5ad2956a6f2040c351a2bd5bc61e.md)
 
 ### Sieve (筛法)
 
