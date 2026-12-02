@@ -18,7 +18,8 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 ### Affine Cipher (아핀 암호)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ko/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ko/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
+  - [`1603dbbce9`](../../../locales/ko/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.append.md)): [Latest](../../../locales/ko/content/f8/d7/4235a7144859d3c0b3a021aa3c41bb934ca5.md)
 
 ### All Your Base
@@ -80,7 +81,8 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 ### Book Store (서점)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/ko/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/ko/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/ko/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Bottle Song (병 노래)
 
@@ -116,7 +118,8 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ko/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/ko/content/c6/98/511e253cf1e583fe7f2b5e0a34e308685105.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ko/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ko/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/ko/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (복소수)
 
@@ -405,7 +408,8 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ko/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ko/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/ko/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/ko/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Point Mutations (점 돌연변이)

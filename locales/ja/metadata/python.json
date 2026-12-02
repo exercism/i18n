@@ -415,7 +415,7 @@
   "exercise:two-bucket:source": "水差し問題",
   "exercise:dominoes:blurb": "ドミノの連鎖を作ります。",
   "exercise:satellite:blurb": "行きがけ順と通りがけ順の走査から、二分木を再構築します。",
-  "exercise:book-store:blurb": "人気の5冊シリーズの本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
+  "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:sgf-parsing:blurb": "Smart Game Formatの文字列を解析します。",
   "exercise:paasio:blurb": "ネットワークI/Oの統計を報告します。",
