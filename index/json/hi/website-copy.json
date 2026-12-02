@@ -259,7 +259,7 @@
     "analyzer-comments/elm/treasure-factory/incorrect_uniqueTreasures_signature.md": ["8a97efedf51b08b72cf38c9ca05560d35985b79e"],
     "analyzer-comments/elm/valentines-day/use_case_statement.md": ["d7fc1df5877f8119e2b3bb3b385f35560b23cdbd"],
     "analyzer-comments/elm/zebra-puzzle/do_not_hardcode_solution.md": ["34f119004cc1db99074c95019711d73e8ce4824e"],
-    "analyzer-comments/gdscript/gdlint/finding.md": ["8d1167a8fa283ffc48588f301ea61e3474572335"],
+    "analyzer-comments/gdscript/gdlint/finding.md": ["ba0c607963ccbe5b3b2069a30601860ca451ddfe","8d1167a8fa283ffc48588f301ea61e3474572335"],
     "analyzer-comments/gdscript/simplifiable_if/if_else.md": ["d6fb62856376dfb2b068e7bff2013a7c3b0c10b2"],
     "analyzer-comments/gdscript/simplifiable_if/if_return.md": ["808f0677928ff3edbf74e11a26dd18c5c0e7e303"],
     "analyzer-comments/go/general/avoid_init_function.md": ["9b43f5ccd6056e63721eba93c087f59ea7bdaab8"],
