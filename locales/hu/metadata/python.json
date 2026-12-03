@@ -378,7 +378,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner említett egy Boulderben tartott találkozót, amely minden hónap Wednesteenth napján kerül megrendezésre",
   "exercise:pascals-triangle:blurb": "Számítsd ki a Pascal-háromszöget egy adott számú sorig.",
   "exercise:pascals-triangle:source": "Pascal's Triangle a Wolfram Math World oldalon",
-  "exercise:grep:blurb": "Keresd meg egy fájlban azokat a sorokat, amelyek megfelelnek egy reguláris kifejezésmintának.",
+  "exercise:grep:blurb": "Keresd meg a fájlokban azokat a sorokat, amelyek megfelelnek egy mintának.",
   "exercise:grep:source": "Beszélgetés Nate Foster-rel.",
   "exercise:linked-list:blurb": "Valósíts meg egy kétszeresen láncolt listát.",
   "exercise:linked-list:source": "Klasszikus számítástudományi téma",

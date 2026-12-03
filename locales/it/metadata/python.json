@@ -377,7 +377,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner ha menzionato un incontro a Boulder che si tiene il «Wednesteenth» di ogni mese",
   "exercise:pascals-triangle:blurb": "Calcola il triangolo di Tartaglia fino a un numero di righe dato.",
   "exercise:pascals-triangle:source": "Pascal's Triangle su Wolfram Math World",
-  "exercise:grep:blurb": "Cerca in un file le righe che corrispondono a un modello di espressione regolare.",
+  "exercise:grep:blurb": "Cerca nei file le righe che corrispondono a un modello.",
   "exercise:grep:source": "Conversazione con Nate Foster.",
   "exercise:linked-list:blurb": "Implementa una lista doppiamente concatenata.",
   "exercise:linked-list:source": "Argomento classico dell'informatica",

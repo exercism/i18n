@@ -376,7 +376,7 @@
   "exercise:meetup:source": "جرمی هاینگاردنر به دورهمی‌ای در Boulder اشاره کرد که هر ماه در «Wednesteenth» برگزار می‌شود",
   "exercise:pascals-triangle:blurb": "مثلث خیام را تا تعداد مشخصی سطر محاسبه کنید.",
   "exercise:pascals-triangle:source": "مثلث خیام در Wolfram Math World",
-  "exercise:grep:blurb": "در یک فایل، خطوطی را جست‌وجو کنید که با الگوی یک عبارت باقاعده مطابقت دارند.",
+  "exercise:grep:blurb": "در فایل‌ها، خطوطی را جست‌وجو کنید که با یک الگو مطابقت دارند.",
   "exercise:grep:source": "گفت‌وگو با Nate Foster.",
   "exercise:linked-list:blurb": "یک لیست پیوندی دوطرفه پیاده‌سازی کنید.",
   "exercise:linked-list:source": "موضوعی کلاسیک در علوم کامپیوتر",

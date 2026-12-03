@@ -378,7 +378,7 @@
   "exercise:meetup:source": "Джеремі Гайнеґарднер згадав про зустріч у Боулдері, що відбувається на «Wednesteenth» кожного місяця",
   "exercise:pascals-triangle:blurb": "Обчисліть трикутник Паскаля до заданої кількості рядків.",
   "exercise:pascals-triangle:source": "Трикутник Паскаля на Wolfram Math World",
-  "exercise:grep:blurb": "Знайдіть у файлі рядки, що збігаються з регулярним виразом.",
+  "exercise:grep:blurb": "Знайдіть у файлах рядки, що збігаються зі зразком.",
   "exercise:grep:source": "Розмова з Нейтом Фостером.",
   "exercise:linked-list:blurb": "Реалізуйте двобічно звʼязаний список.",
   "exercise:linked-list:source": "Класична тема з інформатики",

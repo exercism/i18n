@@ -375,7 +375,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner erwähnte ein Boulder-Treffen, das am Wednesteenth eines jeden Monats stattfindet",
   "exercise:pascals-triangle:blurb": "Berechne das Pascalsche Dreieck bis zu einer gegebenen Anzahl von Zeilen.",
   "exercise:pascals-triangle:source": "Pascal's Triangle bei Wolfram Math World",
-  "exercise:grep:blurb": "Durchsuche eine Datei nach Zeilen, die einem regulären Ausdruck entsprechen.",
+  "exercise:grep:blurb": "Durchsuche Dateien nach Zeilen, die einem Muster entsprechen.",
   "exercise:grep:source": "Ein Gespräch mit Nate Foster.",
   "exercise:linked-list:blurb": "Implementiere eine doppelt verkettete Liste.",
   "exercise:linked-list:source": "Klassisches Thema der Informatik",

@@ -20,7 +20,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Affine Cipher (Affin-rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`909e19545b`](../../../locales/hu/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
   - [`1603dbbce9`](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/hu/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
   - [`4eff918de7`](../../../locales/hu/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
@@ -374,7 +375,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### List Ops (Listaműveletek)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
   - [`b5b20ff20a`](../../../locales/hu/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 
 ### Luhn
@@ -432,7 +434,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### OCR Numbers (OCR-számok)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
   - [`7beb257795`](../../../locales/hu/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
   - [`4086329bd8`](../../../locales/hu/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/2c/39/6b8883a351e6a3586de706a58f8323c8f825.md)
@@ -465,11 +468,13 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/hu/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/3b/23/6ae489fcc94e0ba19b5092da6e1da529a34b.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/hu/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/hints.md)): [Latest](../../../locales/hu/content/23/5e/786ff83e37d781c1a41dc001bbca420dac55.md)
 
@@ -506,7 +511,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### POV (Nézőpont)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/hu/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/hu/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/7b/16/ebbe897ddf11cc92b092d88821f646629a6a.md)
   - [`6ed3e72fcc`](../../../locales/hu/content/6e/d3/e72fcc364d6553eadf16bf3406a4d5d1704d.md)
 
@@ -553,7 +559,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Rational Numbers (Racionális számok)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/hu/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### React
@@ -587,11 +594,13 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### REST API
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/hu/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/c5/c91ee67091420872d1c3cd4137337f8e5679.md)
+  - [`e889b1bf20`](../../../locales/hu/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
 
 ### Reverse String (String megfordítása)
 
@@ -616,8 +625,10 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -639,7 +650,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Satellite (Műhold)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/92/8b/34d02d63a96937d00ea85cc121b617493d91.md)
 
 ### Say (Mondd)
@@ -664,7 +676,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
   - [`77136cf0f7`](../../../locales/hu/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/52/cf/3ce970ab17338a8ac247d9fb3dc4dfbd2017.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
@@ -677,18 +690,21 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### SGF Parsing (SGF-elemzés)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/hu/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/hu/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/hu/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/08/04/57bce7ab41fe00d394790a16cdc4ec0dd286.md)
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Egyszerű rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
   - [`337857442a`](../../../locales/hu/content/33/78/57442a34b3eaf503f48807ecf0af973a583e.md)
   - [`475af61828`](../../../locales/hu/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/e9/fb/2b7a00ded3be60a7a2446c656647009c81c4.md)
@@ -721,7 +737,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### State of Tic-Tac-Toe (Az amőba állása)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/28/d4/adffd91a145bc603279ea2cae2b6b9309dc0.md)
 
 ### Strain (Szűrés)
@@ -758,7 +775,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Tree Building (Faépítés)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/hu/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/hu/content/05/55/d955292a0ed4cc11562cebe4de413f608e0b.md)
+  - [`0148e8a010`](../../../locales/hu/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/4b/cc/8674a4b8c68657c292dded20505ff6865e3e.md)
 
 ### Triangle (Háromszög)
@@ -802,7 +820,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Word Search (Szókereső)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/hu/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/hu/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/hu/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy (Szószátyár)
 

@@ -376,7 +376,7 @@
   "exercise:meetup:source": "প্রতি মাসের Wednesteenth-এ হওয়া একটি Boulder মিটআপের কথা উল্লেখ করেছিলেন Jeremy Hinegardner",
   "exercise:pascals-triangle:blurb": "প্রদত্ত সংখ্যক সারি পর্যন্ত প্যাসকেলের ত্রিভুজ গণনা করুন।",
   "exercise:pascals-triangle:source": "Wolfram Math World-এ Pascal's Triangle",
-  "exercise:grep:blurb": "রেগুলার এক্সপ্রেশন প্যাটার্নের সাথে মেলে এমন লাইনের জন্য একটি ফাইল অনুসন্ধান করুন।",
+  "exercise:grep:blurb": "প্যাটার্নের সাথে মেলে এমন লাইনের জন্য ফাইলগুলোতে অনুসন্ধান করুন।",
   "exercise:grep:source": "Nate Foster-এর সাথে কথোপকথন।",
   "exercise:linked-list:blurb": "একটি ডাবলি লিংকড লিস্ট বাস্তবায়ন করুন।",
   "exercise:linked-list:source": "কম্পিউটার সায়েন্সের একটি চিরায়ত বিষয়",

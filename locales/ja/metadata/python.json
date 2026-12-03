@@ -377,7 +377,7 @@
   "exercise:meetup:source": "Jeremy Hinegardnerが、毎月Wednesteenthに開かれるBoulderのミートアップについて言及したのがきっかけです。",
   "exercise:pascals-triangle:blurb": "指定された行数までのパスカルの三角形を計算します。",
   "exercise:pascals-triangle:source": "Wolfram Math Worldのパスカルの三角形",
-  "exercise:grep:blurb": "ファイルから正規表現パターンに一致する行を検索します。",
+  "exercise:grep:blurb": "ファイルからパターンに一致する行を検索します。",
   "exercise:grep:source": "Nate Fosterとの会話",
   "exercise:linked-list:blurb": "双方向連結リストを実装します。",
   "exercise:linked-list:source": "コンピューターサイエンスの定番のテーマ",

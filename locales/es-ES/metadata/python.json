@@ -377,7 +377,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner mencionó una quedada en Boulder que tiene lugar el «Wednesteenth» de cada mes",
   "exercise:pascals-triangle:blurb": "Calcula el triángulo de Pascal hasta un número de filas dado.",
   "exercise:pascals-triangle:source": "Triángulo de Pascal en Wolfram Math World",
-  "exercise:grep:blurb": "Busca en un fichero las líneas que coincidan con un patrón de expresión regular.",
+  "exercise:grep:blurb": "Busca en los ficheros las líneas que coincidan con un patrón.",
   "exercise:grep:source": "Conversación con Nate Foster.",
   "exercise:linked-list:blurb": "Implementa una lista doblemente enlazada.",
   "exercise:linked-list:source": "Tema clásico de la informática",

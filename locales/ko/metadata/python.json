@@ -376,7 +376,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner가 매달 'Wednesteenth'에 열리는 Boulder 모임을 언급했어요",
   "exercise:pascals-triangle:blurb": "주어진 행 수까지 파스칼의 삼각형을 계산해요.",
   "exercise:pascals-triangle:source": "Wolfram Math World의 파스칼의 삼각형",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:linked-list:blurb": "이중 연결 리스트를 구현해요.",
   "exercise:linked-list:source": "고전적인 컴퓨터 과학 주제",

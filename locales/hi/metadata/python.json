@@ -377,7 +377,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner ने Boulder में होने वाले एक मीटअप का उल्लेख किया था, जो हर महीने के Wednesteenth को होता है",
   "exercise:pascals-triangle:blurb": "दी गई पंक्तियों की संख्या तक पास्कल का त्रिभुज निकालिए।",
   "exercise:pascals-triangle:source": "Wolfram Math World पर Pascal's Triangle",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:linked-list:blurb": "एक डबल लिंक्ड लिस्ट बनाइए।",
   "exercise:linked-list:source": "कंप्यूटर विज्ञान का एक क्लासिक विषय",

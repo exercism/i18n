@@ -18,7 +18,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Affine Cipher (Cifra afim)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`909e19545b`](../../../locales/pt-PT/content/90/9e/19545b8d19e0ffbd64b0d74af7643e5e05a8.md)
   - [`1603dbbce9`](../../../locales/pt-PT/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/affine-cipher/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/f8/d7/4235a7144859d3c0b3a021aa3c41bb934ca5.md)
 
@@ -322,7 +323,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### List Ops (Operações com listas)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/pt-PT/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -366,7 +368,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### OCR Numbers (Números OCR)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/pt-PT/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/2c/39/6b8883a351e6a3586de706a58f8323c8f825.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
@@ -394,9 +397,11 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Pascal's Triangle (Triângulo de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/pt-PT/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/3b/23/6ae489fcc94e0ba19b5092da6e1da529a34b.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/pt-PT/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pascals-triangle/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/23/5e/786ff83e37d781c1a41dc001bbca420dac55.md)
 
 ### Perfect Numbers (Números perfeitos)
@@ -426,7 +431,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### POV
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/pt-PT/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pov/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/7b/16/ebbe897ddf11cc92b092d88821f646629a6a.md)
 
 ### Prime Factors (Fatores primos)
@@ -465,7 +471,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Rational Numbers (Números racionais)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/pt-PT/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### React
 
@@ -496,11 +503,13 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Resistor Color Trio (Trio de cores de resistência)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/pt-PT/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### REST API
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/6c/c5/c91ee67091420872d1c3cd4137337f8e5679.md)
+  - [`e889b1bf20`](../../../locales/pt-PT/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
 
 ### Reverse String (String invertida)
 
@@ -522,8 +531,10 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/pt-PT/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/pt-PT/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifra rotativa)
 
@@ -541,7 +552,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Satellite (Satélite)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/pt-PT/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/satellite/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/92/8b/34d02d63a96937d00ea85cc121b617493d91.md)
 
 ### Say (Diz)
@@ -561,7 +573,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Secret Handshake (Aperto de mão secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/pt-PT/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/52/cf/3ce970ab17338a8ac247d9fb3dc4dfbd2017.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
@@ -572,17 +585,20 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### SGF Parsing (Análise de SGF)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/pt-PT/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sgf-parsing/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/08/04/57bce7ab41fe00d394790a16cdc4ec0dd286.md)
 
 ### Sieve (Crivo)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/pt-PT/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Cifra simples)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/pt-PT/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/simple-cipher/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/e9/fb/2b7a00ded3be60a7a2446c656647009c81c4.md)
 
 ### Simple Linked List (Lista ligada simples)
@@ -611,7 +627,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### State of Tic-Tac-Toe (Estado do jogo do galo)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/pt-PT/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/28/d4/adffd91a145bc603279ea2cae2b6b9309dc0.md)
 
 ### Strain (Filtragem)
@@ -643,7 +660,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Tree Building (Construção de Árvores)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/05/55/d955292a0ed4cc11562cebe4de413f608e0b.md)
+  - [`0148e8a010`](../../../locales/pt-PT/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/tree-building/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/4b/cc/8674a4b8c68657c292dded20505ff6865e3e.md)
 
 ### Triangle (Triângulo)
@@ -683,7 +701,8 @@ This page is generated from [the index](../../json/pt-PT/python.json) by `script
 
 ### Word Search (Sopa de Letras)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/pt-PT/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy
 

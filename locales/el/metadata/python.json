@@ -377,7 +377,7 @@
   "exercise:meetup:source": "Ο Jeremy Hinegardner ανέφερε μια συνάντηση στο Boulder που γίνεται τη \"Wednesteenth\" κάθε μήνα",
   "exercise:pascals-triangle:blurb": "Υπολόγισε το τρίγωνο του Πασκάλ μέχρι έναν δεδομένο αριθμό σειρών.",
   "exercise:pascals-triangle:source": "Το τρίγωνο του Πασκάλ στο Wolfram Math World",
-  "exercise:grep:blurb": "Αναζήτησε σε ένα αρχείο τις γραμμές που ταιριάζουν με ένα μοτίβο κανονικής έκφρασης.",
+  "exercise:grep:blurb": "Αναζήτησε σε αρχεία τις γραμμές που ταιριάζουν με ένα μοτίβο.",
   "exercise:grep:source": "Συζήτηση με τον Nate Foster.",
   "exercise:linked-list:blurb": "Υλοποίησε μια διπλά συνδεδεμένη λίστα.",
   "exercise:linked-list:source": "Κλασικό θέμα επιστήμης υπολογιστών",

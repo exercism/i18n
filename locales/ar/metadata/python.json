@@ -376,7 +376,7 @@
   "exercise:meetup:source": "ذكر Jeremy Hinegardner لقاءً في Boulder يحدث في Wednesteenth من كل شهر",
   "exercise:pascals-triangle:blurb": "احسب مثلث باسكال حتى عدد معطى من الصفوف.",
   "exercise:pascals-triangle:source": "مثلث باسكال في Wolfram Math World",
-  "exercise:grep:blurb": "ابحث في ملف عن الأسطر التي تطابق نمط تعبير نمطي.",
+  "exercise:grep:blurb": "ابحث في الملفات عن الأسطر التي تطابق نمط تعبير نمطي.",
   "exercise:grep:source": "محادثة مع Nate Foster.",
   "exercise:linked-list:blurb": "نفّذ قائمة مترابطة مزدوجة.",
   "exercise:linked-list:source": "موضوع كلاسيكي في علوم الحاسوب",

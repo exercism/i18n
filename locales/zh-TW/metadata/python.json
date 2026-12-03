@@ -376,7 +376,7 @@
   "exercise:meetup:source": "Jeremy Hinegardner 提到每個月在「Wednesteenth」舉行的 Boulder 聚會",
   "exercise:pascals-triangle:blurb": "計算巴斯卡三角形到指定的列數。",
   "exercise:pascals-triangle:source": "Wolfram Math World 上的 Pascal's Triangle",
-  "exercise:grep:blurb": "在檔案中搜尋符合某個正規表達式模式的行。",
+  "exercise:grep:blurb": "在檔案中搜尋符合某個模式的行。",
   "exercise:grep:source": "與 Nate Foster 的對話。",
   "exercise:linked-list:blurb": "實作一個雙向連結串列。",
   "exercise:linked-list:source": "經典的電腦科學主題",
