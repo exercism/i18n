@@ -420,5 +420,7 @@
   "concept:variables:name": "Variáveis",
   "concept:variables:blurb": "Aprenda como as variáveis do Tcl funcionam como vínculos sem tipo, quando passar um valor e quando passar o nome de uma variável, e como usar set, append, unset e const do Tcl 9.",
   "doc:history:title": "História do Tcl e 'Tudo é uma string'",
-  "doc:history:blurb": "Aprenda como o Tcl surgiu como uma linguagem de comandos incorporável e por que 'Tudo é uma string' molda seu modelo de dados."
+  "doc:history:blurb": "Aprenda como o Tcl surgiu como uma linguagem de comandos incorporável e por que 'Tudo é uma string' molda seu modelo de dados.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Aprenda como o Tcl lida com inteiros de precisão arbitrária e números de ponto flutuante usando expressões `expr` entre chaves, `incr` e `tcl::mathfunc`."
 }

@@ -420,5 +420,7 @@
   "concept:variables:name": "Variables",
   "concept:variables:blurb": "Découvre comment les variables Tcl fonctionnent comme des liaisons non typées, quand passer une valeur plutôt qu'un nom de variable, et comment utiliser `set`, `append`, `unset` et `const` de Tcl 9.",
   "doc:history:title": "Histoire de Tcl et de « Everything Is a String »",
-  "doc:history:blurb": "Découvre comment Tcl est né comme langage de commandes embarquable et pourquoi « Everything Is a String » façonne son modèle de données."
+  "doc:history:blurb": "Découvre comment Tcl est né comme langage de commandes embarquable et pourquoi « Everything Is a String » façonne son modèle de données.",
+  "concept:numbers:name": "Les nombres",
+  "concept:numbers:blurb": "Apprends comment Tcl gère les entiers à précision arbitraire et les nombres à virgule flottante grâce aux expressions expr entre accolades, à la commande incr et à tcl::mathfunc."
 }

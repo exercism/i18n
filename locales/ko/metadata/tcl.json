@@ -420,5 +420,7 @@
   "concept:variables:name": "변수",
   "concept:variables:blurb": "Tcl 변수가 타입 없는 바인딩으로 어떻게 동작하는지, 값과 변수 이름 중 언제 무엇을 전달하는지, 그리고 `set`, `append`, `unset`과 Tcl 9의 `const`를 어떻게 사용하는지 배워요.",
   "doc:history:title": "Tcl의 역사와 '모든 것은 문자열'",
-  "doc:history:blurb": "Tcl이 다른 프로그램에 내장할 수 있는 명령 언어로 어떻게 시작되었는지, 그리고 '모든 것은 문자열'이라는 원칙이 왜 Tcl의 데이터 모델을 만들어 냈는지 배워요."
+  "doc:history:blurb": "Tcl이 다른 프로그램에 내장할 수 있는 명령 언어로 어떻게 시작되었는지, 그리고 '모든 것은 문자열'이라는 원칙이 왜 Tcl의 데이터 모델을 만들어 냈는지 배워요.",
+  "concept:numbers:name": "숫자",
+  "concept:numbers:blurb": "중괄호로 묶은 expr 표현식과 incr, tcl::mathfunc을 사용해 Tcl이 임의 정밀도 정수와 실수를 다루는 방식을 배워요."
 }

@@ -420,5 +420,7 @@
   "concept:variables:name": "Variablen",
   "concept:variables:blurb": "Lerne, wie Tcl-Variablen als untypisierte Bindungen funktionieren, wann du einen Wert statt eines Variablennamens übergibst und wie du set, append, unset und const aus Tcl 9 verwendest.",
   "doc:history:title": "Die Geschichte von Tcl und „Everything Is a String“",
-  "doc:history:blurb": "Lerne, wie Tcl als einbettbare Befehlssprache entstand und warum „Everything Is a String“ sein Datenmodell prägt."
+  "doc:history:blurb": "Lerne, wie Tcl als einbettbare Befehlssprache entstand und warum „Everything Is a String“ sein Datenmodell prägt.",
+  "concept:numbers:name": "Zahlen",
+  "concept:numbers:blurb": "Lerne, wie Tcl Ganzzahlen mit beliebiger Genauigkeit und Gleitkommazahlen mithilfe von expr-Ausdrücken in geschweiften Klammern, incr und tcl::mathfunc verarbeitet."
 }

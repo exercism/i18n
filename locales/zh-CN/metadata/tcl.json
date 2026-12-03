@@ -420,5 +420,7 @@
   "concept:variables:name": "变量",
   "concept:variables:blurb": "了解 Tcl 变量如何作为无类型绑定工作，何时传递值而不是变量名，以及如何使用 set、append、unset 和 Tcl 9 const。",
   "doc:history:title": "Tcl 的历史与“Everything Is a String”",
-  "doc:history:blurb": "了解 Tcl 最初如何作为一种可嵌入的命令语言出现，以及“Everything Is a String”为何塑造了它的数据模型。"
+  "doc:history:blurb": "了解 Tcl 最初如何作为一种可嵌入的命令语言出现，以及“Everything Is a String”为何塑造了它的数据模型。",
+  "concept:numbers:name": "数字",
+  "concept:numbers:blurb": "了解 Tcl 如何借助花括号包裹的 expr 表达式、incr 和 tcl::mathfunc 来处理任意精度的整数和浮点数。"
 }

@@ -655,6 +655,11 @@ This page is generated from [the index](../../json/it/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/it/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/it/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
+### Numbers (Numeri)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/it/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/it/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
+
 ### Quoting and Substitution (Virgolette e sostituzione)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/it/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)

@@ -420,5 +420,7 @@
   "concept:variables:name": "變數",
   "concept:variables:blurb": "了解 Tcl 變數如何以無型別綁定運作、何時該傳入值而非變數名稱，以及如何使用 set、append、unset 和 Tcl 9 的 const。",
   "doc:history:title": "Tcl 的歷史與「一切都是字串」",
-  "doc:history:blurb": "了解 Tcl 最初是如何作為可嵌入的指令語言誕生，以及「一切都是字串」為何形塑了它的資料模型。"
+  "doc:history:blurb": "了解 Tcl 最初是如何作為可嵌入的指令語言誕生，以及「一切都是字串」為何形塑了它的資料模型。",
+  "concept:numbers:name": "數字",
+  "concept:numbers:blurb": "了解 Tcl 如何透過以大括號包住的 expr 運算式、incr 和 tcl::mathfunc 來處理任意精度整數與浮點數。"
 }

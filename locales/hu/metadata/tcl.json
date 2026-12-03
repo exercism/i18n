@@ -420,5 +420,7 @@
   "concept:variables:name": "Változók",
   "concept:variables:blurb": "Ismerd meg, hogyan működnek a Tcl változói típus nélküli kötésként, mikor adj át értéket és mikor változónevet, és hogyan használhatod a set, append és unset parancsot, valamint a Tcl 9-ben bevezetett const parancsot.",
   "doc:history:title": "A Tcl története és az »Everything Is a String« elv",
-  "doc:history:blurb": "Ismerd meg, hogyan jött létre a Tcl beágyazható parancsnyelvként, és hogy miért határozza meg az »Everything Is a String« elv az adatmodelljét."
+  "doc:history:blurb": "Ismerd meg, hogyan jött létre a Tcl beágyazható parancsnyelvként, és hogy miért határozza meg az »Everything Is a String« elv az adatmodelljét.",
+  "concept:numbers:name": "Számok",
+  "concept:numbers:blurb": "Tanuld meg, hogyan kezeli a Tcl a tetszőleges pontosságú egész számokat és a lebegőpontos számokat kapcsos zárójelbe tett expr kifejezésekkel, az incr-rel és a tcl::mathfunc segítségével."
 }

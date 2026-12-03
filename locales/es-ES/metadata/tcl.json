@@ -420,5 +420,7 @@
   "concept:variables:name": "Variables",
   "concept:variables:blurb": "Aprende cómo funcionan las variables de Tcl como enlaces sin tipo, cuándo pasar un valor y cuándo un nombre de variable, y cómo usar set, append, unset y const de Tcl 9.",
   "doc:history:title": "Historia de Tcl y «Todo es una cadena»",
-  "doc:history:blurb": "Descubre cómo nació Tcl como lenguaje de comandos incrustable y por qué «Todo es una cadena» da forma a su modelo de datos."
+  "doc:history:blurb": "Descubre cómo nació Tcl como lenguaje de comandos incrustable y por qué «Todo es una cadena» da forma a su modelo de datos.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Aprende cómo Tcl maneja los enteros de precisión arbitraria y los números de coma flotante mediante expresiones expr entre llaves, incr y tcl::mathfunc."
 }

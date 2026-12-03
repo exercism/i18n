@@ -420,5 +420,7 @@
   "concept:variables:name": "Variabili",
   "concept:variables:blurb": "Scopri come funzionano le variabili di Tcl come binding non tipizzati, quando passare un valore invece di un nome di variabile e come usare set, append, unset e const di Tcl 9.",
   "doc:history:title": "Storia di Tcl e «Everything Is a String»",
-  "doc:history:blurb": "Scopri come Tcl è nato come linguaggio di comandi incorporabile e perché «Everything Is a String» dà forma al suo modello dei dati."
+  "doc:history:blurb": "Scopri come Tcl è nato come linguaggio di comandi incorporabile e perché «Everything Is a String» dà forma al suo modello dei dati.",
+  "concept:numbers:name": "Numeri",
+  "concept:numbers:blurb": "Scopri come Tcl gestisce gli interi a precisione arbitraria e i numeri in virgola mobile usando espressioni expr tra parentesi graffe, incr e tcl::mathfunc."
 }
