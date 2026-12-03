@@ -426,5 +426,7 @@
   "concept:booleans:name": "Булеві значення",
   "concept:booleans:blurb": "Дізнатися, як Tcl представляє та обчислює булеві літерали (англ. Boolean), як у `expr` працюють логічні оператори зі скороченим обчисленням і як виконувати перевірку за допомогою `string is boolean`.",
   "concept:strings:name": "Рядки тексту",
-  "concept:strings:blurb": "Дізнаймося, як Tcl 9 подає кодові точки Unicode і працює з рядками тексту: індексування, зрізи, обрізання, зміна регістру та `string cat`."
+  "concept:strings:blurb": "Дізнаймося, як Tcl 9 подає кодові точки Unicode і працює з рядками тексту: індексування, зрізи, обрізання, зміна регістру та `string cat`.",
+  "concept:lists:name": "Списки",
+  "concept:lists:blurb": "Дізнаймося, як Tcl представляє списки значень і працює з ними за допомогою list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse і lassign."
 }

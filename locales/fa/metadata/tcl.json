@@ -426,5 +426,7 @@
   "concept:booleans:name": "مقدار منطقی",
   "concept:booleans:blurb": "بیاموزید که Tcl چگونه لیترال‌های منطقی را نمایش می‌دهد و ارزیابی می‌کند، چگونه عملگرهای منطقی اتصال کوتاه را در `expr` به کار می‌برد و چگونه با `string is boolean` اعتبارسنجی می‌کند.",
   "concept:strings:name": "رشته",
-  "concept:strings:blurb": "بیاموزید که Tcl 9 چگونه کدپوینت‌های Unicode را نمایش می‌دهد و رشته‌ها را با نمایه‌سازی، برش، حذف نویسه‌های اضافی از دو سر، تبدیل حروف بزرگ و کوچک و `string cat` دستکاری می‌کند."
+  "concept:strings:blurb": "بیاموزید که Tcl 9 چگونه کدپوینت‌های Unicode را نمایش می‌دهد و رشته‌ها را با نمایه‌سازی، برش، حذف نویسه‌های اضافی از دو سر، تبدیل حروف بزرگ و کوچک و `string cat` دستکاری می‌کند.",
+  "concept:lists:name": "فهرست",
+  "concept:lists:blurb": "بیاموزید که Tcl چگونه لیست‌های مبتنی بر مقدار را نمایش می‌دهد و آن‌ها را با list، lindex، lrange، lappend، linsert، lreplace، lset، lsort، lsearch، lreverse و lassign دستکاری می‌کند."
 }

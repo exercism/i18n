@@ -426,5 +426,7 @@
   "concept:booleans:name": "真偽値",
   "concept:booleans:blurb": "Tclで真偽値リテラルがどのように表現され、評価されるのか、`expr`の短絡論理演算子、`string is boolean`を使った検証について学びます。",
   "concept:strings:name": "文字列",
-  "concept:strings:blurb": "Tcl 9でUnicodeコードポイントがどのように表現されるか、またインデックスやスライス、トリミング、大文字小文字の変換、`string cat`を使って文字列を操作する方法を学びます。"
+  "concept:strings:blurb": "Tcl 9でUnicodeコードポイントがどのように表現されるか、またインデックスやスライス、トリミング、大文字小文字の変換、`string cat`を使って文字列を操作する方法を学びます。",
+  "concept:lists:name": "配列",
+  "concept:lists:blurb": "Tclが値ベースのリストをどのように表現し、`list`、`lindex`、`lrange`、`lappend`、`linsert`、`lreplace`、`lset`、`lsort`、`lsearch`、`lreverse`、`lassign`を使ってどのように操作するかを学びます。"
 }

@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","fa":"مبانی"},
     "concepts/booleans": {"en":"Booleans","fa":"مقدار منطقی"},
+    "concepts/lists": {"en":"Lists","fa":"فهرست"},
     "concepts/numbers": {"en":"Numbers","fa":"اعداد"},
     "concepts/quoting-and-substitution": {"en":"Quoting and Substitution","fa":"گیومه‌گذاری و جایگزینی"},
     "concepts/strings": {"en":"Strings","fa":"رشته"},
@@ -159,6 +160,8 @@
     "concepts/basics/introduction.md": ["b59f2d3e0822cd1e0fdf73d64d412db6d50aa9e0"],
     "concepts/booleans/about.md": ["b8671bed26f14efad32bbf629649c46238d9c73e"],
     "concepts/booleans/introduction.md": ["fec6d8c329089e44ab774332c19c297be2cdd8ca"],
+    "concepts/lists/about.md": ["4784f377b6bf129233651ae92e35a2a9724682a4"],
+    "concepts/lists/introduction.md": ["f9f8a63bfcf5e871c30eb5b3e701228678dbc600"],
     "concepts/numbers/about.md": ["931dc2c5e25b27044392cedf29a8892e0a1cabed"],
     "concepts/numbers/introduction.md": ["2e5545474362651ab4a55e6046e66d462c11a3c3"],
     "concepts/quoting-and-substitution/about.md": ["b213e7f9b5b7b9b284f3186d434a8f05b8982358"],

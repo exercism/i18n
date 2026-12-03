@@ -426,5 +426,7 @@
   "concept:booleans:name": "القيم المنطقية",
   "concept:booleans:blurb": "تعرّف على كيفية تمثيل Tcl للقيم المنطقية الحرفية وتقييمها، وعلى العوامل المنطقية ذات الدائرة القصيرة في `expr`، وعلى التحقق باستخدام `string is boolean`.",
   "concept:strings:name": "السلاسل النصية",
-  "concept:strings:blurb": "تعلّم كيف تمثّل Tcl 9 نقاط ترميز يونيكود، وكيف تتعامل مع السلاسل النصية بالفهرسة والتقطيع والتقليم وتحويل حالة الأحرف و`string cat`."
+  "concept:strings:blurb": "تعلّم كيف تمثّل Tcl 9 نقاط ترميز يونيكود، وكيف تتعامل مع السلاسل النصية بالفهرسة والتقطيع والتقليم وتحويل حالة الأحرف و`string cat`.",
+  "concept:lists:name": "القوائم",
+  "concept:lists:blurb": "تعرّف على كيفية تمثيل Tcl للمصفوفات القائمة على القيم، وكيفية التعامل معها باستخدام `list` و`lindex` و`lrange` و`lappend` و`linsert` و`lreplace` و`lset` و`lsort` و`lsearch` و`lreverse` و`lassign`."
 }

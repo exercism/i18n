@@ -426,5 +426,7 @@
   "concept:booleans:name": "Booleani",
   "concept:booleans:blurb": "Scopri come Tcl rappresenta e valuta i valori letterali booleani, gli operatori logici a cortocircuito in expr e la validazione con string is boolean.",
   "concept:strings:name": "Stringhe",
-  "concept:strings:blurb": "Scopri come Tcl 9 rappresenta i punti di codice Unicode e manipola le stringhe con l'indicizzazione, lo slicing, il trimming, la conversione tra maiuscole e minuscole e il comando string cat."
+  "concept:strings:blurb": "Scopri come Tcl 9 rappresenta i punti di codice Unicode e manipola le stringhe con l'indicizzazione, lo slicing, il trimming, la conversione tra maiuscole e minuscole e il comando string cat.",
+  "concept:lists:name": "Array",
+  "concept:lists:blurb": "Scopri come Tcl rappresenta le liste di valori e come le manipola con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse e lassign."
 }

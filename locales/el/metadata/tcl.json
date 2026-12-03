@@ -426,5 +426,7 @@
   "concept:booleans:name": "Booleans",
   "concept:booleans:blurb": "Μάθε πώς η Tcl αναπαριστά και αξιολογεί τα Boolean κυριολεκτικά, τους λογικούς τελεστές με βραχυκύκλωμα στη `expr` και την επικύρωση με `string is boolean`.",
   "concept:strings:name": "Συμβολοσειρές",
-  "concept:strings:blurb": "Μάθε πώς το Tcl 9 αναπαριστά τα κωδικά σημεία Unicode και χειρίζεται συμβολοσειρές με πρόσβαση ανά θέση, αποκοπή τμημάτων, αφαίρεση κενών χαρακτήρων, μετατροπή πεζών και κεφαλαίων και string cat."
+  "concept:strings:blurb": "Μάθε πώς το Tcl 9 αναπαριστά τα κωδικά σημεία Unicode και χειρίζεται συμβολοσειρές με πρόσβαση ανά θέση, αποκοπή τμημάτων, αφαίρεση κενών χαρακτήρων, μετατροπή πεζών και κεφαλαίων και string cat.",
+  "concept:lists:name": "Λίστες",
+  "concept:lists:blurb": "Μάθε πώς η Tcl αναπαριστά λίστες βασισμένες σε τιμές και πώς τις χειρίζεται με τις list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse και lassign."
 }

@@ -426,5 +426,7 @@
   "concept:booleans:name": "Booleanok",
   "concept:booleans:blurb": "Tanuld meg, hogyan ábrázolja és értékeli ki a Tcl a Boolean literálokat, hogyan működnek az expr rövidzár-kiértékelésű logikai operátorai, és hogyan ellenőrizhetsz a string is boolean segítségével.",
   "concept:strings:name": "Stringek",
-  "concept:strings:blurb": "Tanuld meg, hogyan ábrázolja a Tcl 9 az Unicode-kódpontokat, és hogyan kezelheted a stringeket indexeléssel, szeleteléssel, levágással, kis- és nagybetűssé alakítással, valamint a string cat paranccsal."
+  "concept:strings:blurb": "Tanuld meg, hogyan ábrázolja a Tcl 9 az Unicode-kódpontokat, és hogyan kezelheted a stringeket indexeléssel, szeleteléssel, levágással, kis- és nagybetűssé alakítással, valamint a string cat paranccsal.",
+  "concept:lists:name": "Listák",
+  "concept:lists:blurb": "Tanuld meg, hogyan ábrázolja a Tcl az értékalapú listákat, és hogyan kezelheted őket a list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse és lassign parancsokkal."
 }

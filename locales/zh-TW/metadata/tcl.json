@@ -426,5 +426,7 @@
   "concept:booleans:name": "布林值",
   "concept:booleans:blurb": "了解 Tcl 如何表示與求值布林字面值、expr 中的短路邏輯運算子，以及如何用 string is boolean 驗證。",
   "concept:strings:name": "字串",
-  "concept:strings:blurb": "學習 Tcl 9 如何表示 Unicode 碼點，並透過索引、切片、去除前後空白、大小寫轉換與 string cat 來操作字串。"
+  "concept:strings:blurb": "學習 Tcl 9 如何表示 Unicode 碼點，並透過索引、切片、去除前後空白、大小寫轉換與 string cat 來操作字串。",
+  "concept:lists:name": "清單",
+  "concept:lists:blurb": "了解 Tcl 如何以值為基礎表示陣列，並使用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 來操作它們。"
 }

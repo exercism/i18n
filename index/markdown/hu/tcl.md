@@ -777,6 +777,11 @@ This page is generated from [the index](../../json/hu/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hu/content/fe/c6/d8c329089e44ab774332c19c297be2cdd8ca.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/hu/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
+### Lists (Listák)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/hu/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/about.md)): [Latest](../../../locales/hu/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
+
 ### Numbers (Számok)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hu/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)

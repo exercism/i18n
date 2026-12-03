@@ -426,5 +426,7 @@
   "concept:booleans:name": "Boolesche Werte",
   "concept:booleans:blurb": "Lerne, wie Tcl boolesche Literale darstellt und auswertet, logische Operatoren mit Kurzschlussauswertung in expr und die Validierung mit string is boolean.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Lerne, wie Tcl 9 Unicode-Codepoints darstellt und Strings mit Indizierung, Slicing, Trimmen, Umwandlung der Groß-/Kleinschreibung und string cat bearbeitet."
+  "concept:strings:blurb": "Lerne, wie Tcl 9 Unicode-Codepoints darstellt und Strings mit Indizierung, Slicing, Trimmen, Umwandlung der Groß-/Kleinschreibung und string cat bearbeitet.",
+  "concept:lists:name": "Listen",
+  "concept:lists:blurb": "Lerne, wie Tcl wertbasierte Listen darstellt und sie mit list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse und lassign bearbeitet."
 }

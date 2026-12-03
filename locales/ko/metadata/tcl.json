@@ -426,5 +426,7 @@
   "concept:booleans:name": "불리언",
   "concept:booleans:blurb": "Tcl에서 불리언 리터럴을 표현하고 평가하는 방법과 expr의 단락 평가 논리 연산자, string is boolean을 사용한 검증을 배워요.",
   "concept:strings:name": "문자열",
-  "concept:strings:blurb": "Tcl 9에서 유니코드 코드포인트를 표현하고 인덱싱, 슬라이싱, 트리밍, 대소문자 변환, string cat으로 문자열을 조작하는 방법을 배워요."
+  "concept:strings:blurb": "Tcl 9에서 유니코드 코드포인트를 표현하고 인덱싱, 슬라이싱, 트리밍, 대소문자 변환, string cat으로 문자열을 조작하는 방법을 배워요.",
+  "concept:lists:name": "배열",
+  "concept:lists:blurb": "Tcl이 값 기반 배열을 어떻게 표현하는지, 그리고 list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse, lassign으로 어떻게 조작하는지 배워요."
 }

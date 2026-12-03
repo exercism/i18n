@@ -426,5 +426,7 @@
   "concept:booleans:name": "布尔值",
   "concept:booleans:blurb": "了解 Tcl 如何表示和求值布尔字面量、expr 中的短路逻辑运算符，以及如何用 string is boolean 进行验证。",
   "concept:strings:name": "字符串",
-  "concept:strings:blurb": "了解 Tcl 9 如何表示 Unicode 码点，以及如何通过索引、切片、修剪、大小写转换和 string cat 来操作字符串。"
+  "concept:strings:blurb": "了解 Tcl 9 如何表示 Unicode 码点，以及如何通过索引、切片、修剪、大小写转换和 string cat 来操作字符串。",
+  "concept:lists:name": "数组",
+  "concept:lists:blurb": "了解 Tcl 如何表示基于值的数组，以及如何用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 操作它们。"
 }

@@ -426,5 +426,7 @@
   "concept:booleans:name": "Booléens",
   "concept:booleans:blurb": "Apprends comment Tcl représente et évalue les littéraux booléens, les opérateurs logiques à court-circuit dans `expr`, et la validation avec `string is boolean`.",
   "concept:strings:name": "Chaînes de caractères",
-  "concept:strings:blurb": "Découvre comment Tcl 9 représente les points de code Unicode et manipule les _strings_ avec l'indexation, le découpage, le rognage, la conversion de casse et `string cat`."
+  "concept:strings:blurb": "Découvre comment Tcl 9 représente les points de code Unicode et manipule les _strings_ avec l'indexation, le découpage, le rognage, la conversion de casse et `string cat`.",
+  "concept:lists:name": "Listes",
+  "concept:lists:blurb": "Découvre comment Tcl représente les listes en tant que valeurs et les manipule avec list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse et lassign."
 }
