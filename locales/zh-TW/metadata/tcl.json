@@ -428,5 +428,7 @@
   "concept:strings:name": "字串",
   "concept:strings:blurb": "學習 Tcl 9 如何表示 Unicode 碼點，並透過索引、切片、去除前後空白、大小寫轉換與 string cat 來操作字串。",
   "concept:lists:name": "清單",
-  "concept:lists:blurb": "了解 Tcl 如何以值為基礎表示陣列，並使用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 來操作它們。"
+  "concept:lists:blurb": "了解 Tcl 如何以值為基礎表示陣列，並使用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 來操作它們。",
+  "concept:conditionals:name": "條件式",
+  "concept:conditionals:blurb": "學習在 Tcl 中使用 if/elseif/else 進行分支、使用支援 exact、glob 或 regexp 比對的 switch，以及使用 expr 中的 ?: 三元運算子。"
 }

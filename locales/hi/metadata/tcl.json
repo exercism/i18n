@@ -428,5 +428,7 @@
   "concept:strings:name": "स्ट्रिंग",
   "concept:strings:blurb": "जानिए कि Tcl 9 यूनिकोड कोडपॉइंट को कैसे दर्शाता है और इंडेक्सिंग, स्लाइसिंग, ट्रिमिंग, केस बदलने तथा string cat के ज़रिए स्ट्रिंग को कैसे संभालता है।",
   "concept:lists:name": "ऐरे",
-  "concept:lists:blurb": "सीखिए कि Tcl वैल्यू पर आधारित ऐरे को कैसे दर्शाता है और list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse तथा lassign के ज़रिए उन पर कैसे काम करता है।"
+  "concept:lists:blurb": "सीखिए कि Tcl वैल्यू पर आधारित ऐरे को कैसे दर्शाता है और list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse तथा lassign के ज़रिए उन पर कैसे काम करता है।",
+  "concept:conditionals:name": "शर्तें",
+  "concept:conditionals:blurb": "Tcl में if/elseif/else, exact, glob या regexp मिलान वाले switch, और expr में ?: टर्नरी ऑपरेटर से शाखाएँ बनाना सीखिए।"
 }

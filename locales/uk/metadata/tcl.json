@@ -428,5 +428,7 @@
   "concept:strings:name": "Рядки тексту",
   "concept:strings:blurb": "Дізнаймося, як Tcl 9 подає кодові точки Unicode і працює з рядками тексту: індексування, зрізи, обрізання, зміна регістру та `string cat`.",
   "concept:lists:name": "Списки",
-  "concept:lists:blurb": "Дізнаймося, як Tcl представляє списки значень і працює з ними за допомогою list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse і lassign."
+  "concept:lists:blurb": "Дізнаймося, як Tcl представляє списки значень і працює з ними за допомогою list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse і lassign.",
+  "concept:conditionals:name": "Умовні конструкції",
+  "concept:conditionals:blurb": "Дізнаймося, як розгалужувати код у Tcl за допомогою if/elseif/else, switch із точним зіставленням, зіставленням за glob або за регулярним виразом, а також тернарного оператора ?: у expr."
 }

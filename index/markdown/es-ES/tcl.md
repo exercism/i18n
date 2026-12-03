@@ -660,6 +660,11 @@ This page is generated from [the index](../../json/es-ES/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/es-ES/content/fe/c6/d8c329089e44ab774332c19c297be2cdd8ca.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/es-ES/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
+### Conditionals (Condicionales)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-ES/content/46/1f/a6b0a1c0a08c0de33f8a30ec88006255f135.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-ES/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
+
 ### Lists (Listas)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-ES/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)

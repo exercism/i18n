@@ -428,5 +428,7 @@
   "concept:strings:name": "স্ট্রিং",
   "concept:strings:blurb": "Tcl 9 কীভাবে Unicode কোডপয়েন্ট উপস্থাপন করে এবং ইনডেক্সিং, স্লাইসিং, ট্রিমিং, কেস কনভার্সন ও string cat দিয়ে স্ট্রিং নিয়ে কাজ করে, তা শিখুন।",
   "concept:lists:name": "অ্যারে",
-  "concept:lists:blurb": "Tcl কীভাবে মানভিত্তিক অ্যারে উপস্থাপন করে এবং list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse ও lassign দিয়ে সেগুলোকে পরিচালনা করে, তা শিখুন।"
+  "concept:lists:blurb": "Tcl কীভাবে মানভিত্তিক অ্যারে উপস্থাপন করে এবং list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse ও lassign দিয়ে সেগুলোকে পরিচালনা করে, তা শিখুন।",
+  "concept:conditionals:name": "কন্ডিশনাল",
+  "concept:conditionals:blurb": "শিখুন কীভাবে Tcl-এ if/elseif/else দিয়ে ব্রাঞ্চ করা যায়, exact, glob বা regexp ম্যাচিং দিয়ে switch ব্যবহার করা যায় এবং expr-এ ?: টারনারি অপারেটর ব্যবহার করা যায়।"
 }

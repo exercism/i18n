@@ -428,5 +428,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "Aprende cómo Tcl 9 representa puntos de código Unicode y manipula strings con indexación, segmentación, recorte, conversión de mayúsculas y minúsculas y string cat.",
   "concept:lists:name": "Listas",
-  "concept:lists:blurb": "Aprende cómo Tcl representa las listas basadas en valores y cómo las manipula con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse y lassign."
+  "concept:lists:blurb": "Aprende cómo Tcl representa las listas basadas en valores y cómo las manipula con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse y lassign.",
+  "concept:conditionals:name": "Condicionales",
+  "concept:conditionals:blurb": "Aprende a ramificar en Tcl con if/elseif/else, switch con coincidencia exact, glob o regexp, y el operador ternario ?: en expr."
 }

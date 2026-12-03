@@ -428,5 +428,7 @@
   "concept:strings:name": "문자열",
   "concept:strings:blurb": "Tcl 9에서 유니코드 코드포인트를 표현하고 인덱싱, 슬라이싱, 트리밍, 대소문자 변환, string cat으로 문자열을 조작하는 방법을 배워요.",
   "concept:lists:name": "배열",
-  "concept:lists:blurb": "Tcl이 값 기반 배열을 어떻게 표현하는지, 그리고 list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse, lassign으로 어떻게 조작하는지 배워요."
+  "concept:lists:blurb": "Tcl이 값 기반 배열을 어떻게 표현하는지, 그리고 list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse, lassign으로 어떻게 조작하는지 배워요.",
+  "concept:conditionals:name": "조건문",
+  "concept:conditionals:blurb": "Tcl에서 `if`/`elseif`/`else`로 분기하는 방법과 정확 일치, glob, regexp 매칭을 지원하는 `switch`, `expr`의 `?:` 삼항 연산자를 배워요."
 }

@@ -428,5 +428,7 @@
   "concept:strings:name": "السلاسل النصية",
   "concept:strings:blurb": "تعلّم كيف تمثّل Tcl 9 نقاط ترميز يونيكود، وكيف تتعامل مع السلاسل النصية بالفهرسة والتقطيع والتقليم وتحويل حالة الأحرف و`string cat`.",
   "concept:lists:name": "القوائم",
-  "concept:lists:blurb": "تعرّف على كيفية تمثيل Tcl للمصفوفات القائمة على القيم، وكيفية التعامل معها باستخدام `list` و`lindex` و`lrange` و`lappend` و`linsert` و`lreplace` و`lset` و`lsort` و`lsearch` و`lreverse` و`lassign`."
+  "concept:lists:blurb": "تعرّف على كيفية تمثيل Tcl للمصفوفات القائمة على القيم، وكيفية التعامل معها باستخدام `list` و`lindex` و`lrange` و`lappend` و`linsert` و`lreplace` و`lset` و`lsort` و`lsearch` و`lreverse` و`lassign`.",
+  "concept:conditionals:name": "الجمل الشرطية",
+  "concept:conditionals:blurb": "تعلّم كيفية التفرّع في Tcl باستخدام `if`/`elseif`/`else`، و`switch` مع المطابقة التامة، أو مطابقة `glob`، أو مطابقة `regexp`، والعامل الثلاثي `?:` في `expr`."
 }

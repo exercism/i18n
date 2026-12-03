@@ -428,5 +428,7 @@
   "concept:strings:name": "رشته",
   "concept:strings:blurb": "بیاموزید که Tcl 9 چگونه کدپوینت‌های Unicode را نمایش می‌دهد و رشته‌ها را با نمایه‌سازی، برش، حذف نویسه‌های اضافی از دو سر، تبدیل حروف بزرگ و کوچک و `string cat` دستکاری می‌کند.",
   "concept:lists:name": "فهرست",
-  "concept:lists:blurb": "بیاموزید که Tcl چگونه لیست‌های مبتنی بر مقدار را نمایش می‌دهد و آن‌ها را با list، lindex، lrange، lappend، linsert، lreplace، lset، lsort، lsearch، lreverse و lassign دستکاری می‌کند."
+  "concept:lists:blurb": "بیاموزید که Tcl چگونه لیست‌های مبتنی بر مقدار را نمایش می‌دهد و آن‌ها را با list، lindex، lrange، lappend، linsert، lreplace، lset، lsort، lsearch، lreverse و lassign دستکاری می‌کند.",
+  "concept:conditionals:name": "دستورهای شرطی",
+  "concept:conditionals:blurb": "یاد بگیرید چگونه در Tcl با `if/elseif/else`، با `switch` همراه با تطبیق دقیق، `glob` یا `regexp` و عملگر سه‌گانه‌ی `?:` در `expr` شاخه‌بندی کنید."
 }

@@ -428,5 +428,7 @@
   "concept:strings:name": "Stringhe",
   "concept:strings:blurb": "Scopri come Tcl 9 rappresenta i punti di codice Unicode e manipola le stringhe con l'indicizzazione, lo slicing, il trimming, la conversione tra maiuscole e minuscole e il comando string cat.",
   "concept:lists:name": "Array",
-  "concept:lists:blurb": "Scopri come Tcl rappresenta le liste di valori e come le manipola con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse e lassign."
+  "concept:lists:blurb": "Scopri come Tcl rappresenta le liste di valori e come le manipola con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse e lassign.",
+  "concept:conditionals:name": "Condizionali",
+  "concept:conditionals:blurb": "Impara a diramare il flusso in Tcl con if/elseif/else, switch con corrispondenza esatta, glob o regexp, e l'operatore ternario ?: in expr."
 }

@@ -428,5 +428,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "Lerne, wie Tcl 9 Unicode-Codepoints darstellt und Strings mit Indizierung, Slicing, Trimmen, Umwandlung der Groß-/Kleinschreibung und string cat bearbeitet.",
   "concept:lists:name": "Listen",
-  "concept:lists:blurb": "Lerne, wie Tcl wertbasierte Listen darstellt und sie mit list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse und lassign bearbeitet."
+  "concept:lists:blurb": "Lerne, wie Tcl wertbasierte Listen darstellt und sie mit list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse und lassign bearbeitet.",
+  "concept:conditionals:name": "Bedingte Anweisungen",
+  "concept:conditionals:blurb": "Lerne, wie du in Tcl mit if/elseif/else verzweigst, mit switch exakt, per glob oder per regexp abgleichst und den ternären Operator ?: in expr verwendest."
 }

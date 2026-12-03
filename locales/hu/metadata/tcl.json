@@ -428,5 +428,7 @@
   "concept:strings:name": "Stringek",
   "concept:strings:blurb": "Tanuld meg, hogyan ábrázolja a Tcl 9 az Unicode-kódpontokat, és hogyan kezelheted a stringeket indexeléssel, szeleteléssel, levágással, kis- és nagybetűssé alakítással, valamint a string cat paranccsal.",
   "concept:lists:name": "Listák",
-  "concept:lists:blurb": "Tanuld meg, hogyan ábrázolja a Tcl az értékalapú listákat, és hogyan kezelheted őket a list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse és lassign parancsokkal."
+  "concept:lists:blurb": "Tanuld meg, hogyan ábrázolja a Tcl az értékalapú listákat, és hogyan kezelheted őket a list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse és lassign parancsokkal.",
+  "concept:conditionals:name": "Elágazások",
+  "concept:conditionals:blurb": "Tanuld meg, hogyan készíthetsz elágazásokat Tcl-ben az if/elseif/else használatával, a switch utasítással pontos, glob- vagy regexp-alapú illesztéssel, valamint a ?: ternáris operátorral az expr kifejezésben."
 }

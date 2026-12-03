@@ -428,5 +428,7 @@
   "concept:strings:name": "字符串",
   "concept:strings:blurb": "了解 Tcl 9 如何表示 Unicode 码点，以及如何通过索引、切片、修剪、大小写转换和 string cat 来操作字符串。",
   "concept:lists:name": "数组",
-  "concept:lists:blurb": "了解 Tcl 如何表示基于值的数组，以及如何用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 操作它们。"
+  "concept:lists:blurb": "了解 Tcl 如何表示基于值的数组，以及如何用 list、lindex、lrange、lappend、linsert、lreplace、lset、lsort、lsearch、lreverse 和 lassign 操作它们。",
+  "concept:conditionals:name": "分支语句",
+  "concept:conditionals:blurb": "学习如何在 Tcl 中使用 `if`/`elseif`/`else` 进行分支，使用支持精确匹配、glob 匹配和 regexp 匹配的 `switch`，以及在 `expr` 中使用 `?:` 三元运算符。"
 }

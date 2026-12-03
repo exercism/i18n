@@ -428,5 +428,7 @@
   "concept:strings:name": "Συμβολοσειρές",
   "concept:strings:blurb": "Μάθε πώς το Tcl 9 αναπαριστά τα κωδικά σημεία Unicode και χειρίζεται συμβολοσειρές με πρόσβαση ανά θέση, αποκοπή τμημάτων, αφαίρεση κενών χαρακτήρων, μετατροπή πεζών και κεφαλαίων και string cat.",
   "concept:lists:name": "Λίστες",
-  "concept:lists:blurb": "Μάθε πώς η Tcl αναπαριστά λίστες βασισμένες σε τιμές και πώς τις χειρίζεται με τις list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse και lassign."
+  "concept:lists:blurb": "Μάθε πώς η Tcl αναπαριστά λίστες βασισμένες σε τιμές και πώς τις χειρίζεται με τις list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse και lassign.",
+  "concept:conditionals:name": "Συνθήκες",
+  "concept:conditionals:blurb": "Μάθε πώς να κάνεις διακλαδώσεις στην Tcl χρησιμοποιώντας if/elseif/else, switch με ακριβή αντιστοίχιση, αντιστοίχιση glob ή regexp, και τον τριαδικό τελεστή ?: στην expr."
 }
