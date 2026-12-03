@@ -562,7 +562,8 @@ This page is generated from [the index](../../json/pt-PT/bash.json) by `scripts/
 
 ### Bash concept documents (Documentos de conceitos de Bash)
 
-- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/pt-PT/content/34/74/ec1c1314b49fda6edbdf58bfba1275768bdf.md)
+- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/pt-PT/content/81/fe/10d94d8d093b5530f3f5b15d0053cce518f3.md)
+  - [`3474ec1c13`](../../../locales/pt-PT/content/34/74/ec1c1314b49fda6edbdf58bfba1275768bdf.md)
 
 ### Debugging with \`bats\` (Depurar com \`bats\`)
 

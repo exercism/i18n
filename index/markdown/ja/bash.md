@@ -562,7 +562,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Bash concept documents (Bashの概念ドキュメント)
 
-- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/ja/content/34/74/ec1c1314b49fda6edbdf58bfba1275768bdf.md)
+- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/ja/content/81/fe/10d94d8d093b5530f3f5b15d0053cce518f3.md)
+  - [`3474ec1c13`](../../../locales/ja/content/34/74/ec1c1314b49fda6edbdf58bfba1275768bdf.md)
 
 ### Debugging with \`bats\` (\`bats\`を使ったデバッグ)
 
