@@ -422,5 +422,7 @@
   "doc:history:title": "A Tcl története és az »Everything Is a String« elv",
   "doc:history:blurb": "Ismerd meg, hogyan jött létre a Tcl beágyazható parancsnyelvként, és hogy miért határozza meg az »Everything Is a String« elv az adatmodelljét.",
   "concept:numbers:name": "Számok",
-  "concept:numbers:blurb": "Tanuld meg, hogyan kezeli a Tcl a tetszőleges pontosságú egész számokat és a lebegőpontos számokat kapcsos zárójelbe tett expr kifejezésekkel, az incr-rel és a tcl::mathfunc segítségével."
+  "concept:numbers:blurb": "Tanuld meg, hogyan kezeli a Tcl a tetszőleges pontosságú egész számokat és a lebegőpontos számokat kapcsos zárójelbe tett expr kifejezésekkel, az incr-rel és a tcl::mathfunc segítségével.",
+  "concept:booleans:name": "Booleanok",
+  "concept:booleans:blurb": "Tanuld meg, hogyan ábrázolja és értékeli ki a Tcl a Boolean literálokat, hogyan működnek az expr rövidzár-kiértékelésű logikai operátorai, és hogyan ellenőrizhetsz a string is boolean segítségével."
 }

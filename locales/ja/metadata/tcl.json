@@ -422,5 +422,7 @@
   "doc:history:title": "Tclの歴史と『Everything Is a String』",
   "doc:history:blurb": "Tclが埋め込み可能なコマンド言語としてどのように生まれたのか、そして『Everything Is a String』がなぜそのデータモデルを形作っているのかを学びましょう。",
   "concept:numbers:name": "数値",
-  "concept:numbers:blurb": "波括弧で囲んだ`expr`式や`incr`、`tcl::mathfunc`を使って、Tclが任意精度の整数や浮動小数点数をどのように扱うかを学びます。"
+  "concept:numbers:blurb": "波括弧で囲んだ`expr`式や`incr`、`tcl::mathfunc`を使って、Tclが任意精度の整数や浮動小数点数をどのように扱うかを学びます。",
+  "concept:booleans:name": "真偽値",
+  "concept:booleans:blurb": "Tclで真偽値リテラルがどのように表現され、評価されるのか、`expr`の短絡論理演算子、`string is boolean`を使った検証について学びます。"
 }

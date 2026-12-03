@@ -422,5 +422,7 @@
   "doc:history:title": "Historia de Tcl y «todo es un string»",
   "doc:history:blurb": "Aprende cómo Tcl nació como un lenguaje de comandos embebible y por qué «todo es un string» da forma a su modelo de datos.",
   "concept:numbers:name": "Números",
-  "concept:numbers:blurb": "Aprende cómo Tcl maneja los enteros de precisión arbitraria y los números de punto flotante con expresiones expr entre llaves, incr y tcl::mathfunc."
+  "concept:numbers:blurb": "Aprende cómo Tcl maneja los enteros de precisión arbitraria y los números de punto flotante con expresiones expr entre llaves, incr y tcl::mathfunc.",
+  "concept:booleans:name": "Booleanos",
+  "concept:booleans:blurb": "Aprende cómo Tcl representa y evalúa los literales Boolean, los operadores lógicos de cortocircuito en expr y la validación con string is boolean."
 }

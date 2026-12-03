@@ -422,5 +422,7 @@
   "doc:history:title": "História do Tcl e 'Tudo é uma string'",
   "doc:history:blurb": "Aprenda como o Tcl surgiu como uma linguagem de comandos incorporável e por que 'Tudo é uma string' molda seu modelo de dados.",
   "concept:numbers:name": "Números",
-  "concept:numbers:blurb": "Aprenda como o Tcl lida com inteiros de precisão arbitrária e números de ponto flutuante usando expressões `expr` entre chaves, `incr` e `tcl::mathfunc`."
+  "concept:numbers:blurb": "Aprenda como o Tcl lida com inteiros de precisão arbitrária e números de ponto flutuante usando expressões `expr` entre chaves, `incr` e `tcl::mathfunc`.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "Aprenda como o Tcl representa e avalia literais boolean, os operadores lógicos de curto-circuito em expr e a validação com string is boolean."
 }

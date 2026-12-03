@@ -655,6 +655,11 @@ This page is generated from [the index](../../json/es-ES/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/es-ES/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/es-ES/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
+### Booleans
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/es-ES/content/fe/c6/d8c329089e44ab774332c19c297be2cdd8ca.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/es-ES/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
+
 ### Numbers (Números)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-ES/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)

@@ -422,5 +422,7 @@
   "doc:history:title": "Tcl 的历史与“Everything Is a String”",
   "doc:history:blurb": "了解 Tcl 最初如何作为一种可嵌入的命令语言出现，以及“Everything Is a String”为何塑造了它的数据模型。",
   "concept:numbers:name": "数字",
-  "concept:numbers:blurb": "了解 Tcl 如何借助花括号包裹的 expr 表达式、incr 和 tcl::mathfunc 来处理任意精度的整数和浮点数。"
+  "concept:numbers:blurb": "了解 Tcl 如何借助花括号包裹的 expr 表达式、incr 和 tcl::mathfunc 来处理任意精度的整数和浮点数。",
+  "concept:booleans:name": "布尔值",
+  "concept:booleans:blurb": "了解 Tcl 如何表示和求值布尔字面量、expr 中的短路逻辑运算符，以及如何用 string is boolean 进行验证。"
 }

@@ -422,5 +422,7 @@
   "doc:history:title": "Histoire de Tcl et de « Everything Is a String »",
   "doc:history:blurb": "Découvre comment Tcl est né comme langage de commandes embarquable et pourquoi « Everything Is a String » façonne son modèle de données.",
   "concept:numbers:name": "Les nombres",
-  "concept:numbers:blurb": "Apprends comment Tcl gère les entiers à précision arbitraire et les nombres à virgule flottante grâce aux expressions expr entre accolades, à la commande incr et à tcl::mathfunc."
+  "concept:numbers:blurb": "Apprends comment Tcl gère les entiers à précision arbitraire et les nombres à virgule flottante grâce aux expressions expr entre accolades, à la commande incr et à tcl::mathfunc.",
+  "concept:booleans:name": "Booléens",
+  "concept:booleans:blurb": "Apprends comment Tcl représente et évalue les littéraux booléens, les opérateurs logiques à court-circuit dans `expr`, et la validation avec `string is boolean`."
 }

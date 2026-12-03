@@ -422,5 +422,7 @@
   "doc:history:title": "Die Geschichte von Tcl und „Everything Is a String“",
   "doc:history:blurb": "Lerne, wie Tcl als einbettbare Befehlssprache entstand und warum „Everything Is a String“ sein Datenmodell prägt.",
   "concept:numbers:name": "Zahlen",
-  "concept:numbers:blurb": "Lerne, wie Tcl Ganzzahlen mit beliebiger Genauigkeit und Gleitkommazahlen mithilfe von expr-Ausdrücken in geschweiften Klammern, incr und tcl::mathfunc verarbeitet."
+  "concept:numbers:blurb": "Lerne, wie Tcl Ganzzahlen mit beliebiger Genauigkeit und Gleitkommazahlen mithilfe von expr-Ausdrücken in geschweiften Klammern, incr und tcl::mathfunc verarbeitet.",
+  "concept:booleans:name": "Boolesche Werte",
+  "concept:booleans:blurb": "Lerne, wie Tcl boolesche Literale darstellt und auswertet, logische Operatoren mit Kurzschlussauswertung in expr und die Validierung mit string is boolean."
 }
