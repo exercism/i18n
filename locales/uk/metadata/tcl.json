@@ -412,5 +412,7 @@
   "doc:tests:title": "Тестування на треку Tcl",
   "doc:tests:blurb": "Дізнаймося, як тестувати власні вправи з Tcl на Exercism",
   "doc:resources:title": "Корисні ресурси для Tcl",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Tcl"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Tcl",
+  "concept:basics:name": "Основи",
+  "concept:basics:blurb": "Вивчіть синтаксис Tcl на основі команд, змінні з `set`, виведення з `puts`, процедури з `proc` і `return`, а також коментарі."
 }

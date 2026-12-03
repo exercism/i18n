@@ -412,5 +412,7 @@
   "doc:tests:title": "Testes na trilha de Tcl",
   "doc:tests:blurb": "Aprenda a testar seus exercícios de Tcl no Exercism",
   "doc:resources:title": "Recursos úteis de Tcl",
-  "doc:resources:blurb": "Uma coleção de recursos úteis para ajudar você a dominar Tcl"
+  "doc:resources:blurb": "Uma coleção de recursos úteis para ajudar você a dominar Tcl",
+  "concept:basics:name": "Noções básicas",
+  "concept:basics:blurb": "Aprenda a sintaxe baseada em comandos do Tcl, variáveis com set, saída com puts, procedimentos com proc e return, e comentários."
 }

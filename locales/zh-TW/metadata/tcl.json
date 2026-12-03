@@ -412,5 +412,7 @@
   "doc:tests:title": "在 Tcl 課程中測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 Tcl 練習",
   "doc:resources:title": "實用的 Tcl 資源",
-  "doc:resources:blurb": "精選實用資源，幫助你精通 Tcl"
+  "doc:resources:blurb": "精選實用資源，幫助你精通 Tcl",
+  "concept:basics:name": "基礎",
+  "concept:basics:blurb": "學習 Tcl 以指令為基礎的語法、用 set 宣告變數、用 puts 輸出、用 proc 和 return 撰寫程序，以及註解。"
 }

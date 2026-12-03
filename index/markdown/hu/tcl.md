@@ -765,6 +765,13 @@ This page is generated from [the index](../../json/hu/tcl.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zipper/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/45/db0035780cdedeb3348d1441df7c4158586b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zipper/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/a1/e6/c4bdde1e6889469d3b16b8915a40f2834f5a.md)
 
+## Concepts
+
+### Basics (Alapok)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
+
 ## Track docs
 
 ### ABOUT.md

@@ -412,5 +412,7 @@
   "doc:tests:title": "تست در مسیر Tcl",
   "doc:tests:blurb": "بیاموزید چگونه تمرین‌های Tcl خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید Tcl",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Tcl"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Tcl",
+  "concept:basics:name": "مبانی",
+  "concept:basics:blurb": "نحوه‌ی نگارش دستور‌محور Tcl، متغیرها با `set`، خروجی با `puts`، رویه‌ها با `proc` و `return` و همچنین توضیحات را یاد بگیرید."
 }

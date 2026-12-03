@@ -412,5 +412,7 @@
   "doc:tests:title": "Tcl 트랙에서의 테스트",
   "doc:tests:blurb": "Exercism에서 Tcl 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 Tcl 자료",
-  "doc:resources:blurb": "Tcl을 완벽히 익히는 데 도움이 되는 유용한 자료 모음"
+  "doc:resources:blurb": "Tcl을 완벽히 익히는 데 도움이 되는 유용한 자료 모음",
+  "concept:basics:name": "기초",
+  "concept:basics:blurb": "Tcl의 명령 기반 문법을 익히고, set으로 변수를 만들고, puts로 출력하고, proc과 return으로 프로시저를 만들며, 주석을 배워요."
 }

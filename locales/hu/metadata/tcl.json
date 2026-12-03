@@ -412,5 +412,7 @@
   "doc:tests:title": "Tesztelés a Tcl-kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Tcl-feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos Tcl-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Tcl-t"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Tcl-t",
+  "concept:basics:name": "Alapok",
+  "concept:basics:blurb": "Ismerd meg a Tcl parancsokra épülő szintaxisát, a változók létrehozását a set paranccsal, a kimenet megjelenítését a puts paranccsal, az eljárások definiálását a proc és a return segítségével, valamint a megjegyzéseket."
 }

@@ -412,5 +412,7 @@
   "doc:tests:title": "Tcl ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Tcl अभ्यासों को टेस्ट करना सीखिए",
   "doc:resources:title": "काम के Tcl संसाधन",
-  "doc:resources:blurb": "Tcl में महारत हासिल करने में मदद करने वाले काम के संसाधनों का संग्रह"
+  "doc:resources:blurb": "Tcl में महारत हासिल करने में मदद करने वाले काम के संसाधनों का संग्रह",
+  "concept:basics:name": "मूल बातें",
+  "concept:basics:blurb": "Tcl का कमांड-आधारित सिंटैक्स, set से वेरिएबल बनाना, puts से आउटपुट देना, proc और return से प्रोसीजर बनाना और कमेंट लिखना सीखिए।"
 }

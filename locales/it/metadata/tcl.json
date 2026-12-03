@@ -412,5 +412,7 @@
   "doc:tests:title": "Testare sulla track Tcl",
   "doc:tests:blurb": "Scopri come testare i tuoi esercizi di Tcl su Exercism",
   "doc:resources:title": "Risorse utili per Tcl",
-  "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare Tcl"
+  "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare Tcl",
+  "concept:basics:name": "Le basi",
+  "concept:basics:blurb": "Impara la sintassi di Tcl basata sui comandi, le variabili con set, l'output con puts, le procedure con proc e return, e i commenti."
 }

@@ -412,5 +412,7 @@
   "doc:tests:title": "Tcl ট্র্যাকের টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Tcl অনুশীলনীগুলো কীভাবে টেস্ট করবেন তা শিখুন।",
   "doc:resources:title": "দরকারি Tcl রিসোর্স",
-  "doc:resources:blurb": "Tcl-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের সংগ্রহ।"
+  "doc:resources:blurb": "Tcl-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের সংগ্রহ।",
+  "concept:basics:name": "মৌলিক বিষয়",
+  "concept:basics:blurb": "Tcl-এর কমান্ড-ভিত্তিক সিনট্যাক্স, set দিয়ে ভ্যারিয়েবল, puts দিয়ে আউটপুট, proc ও return দিয়ে প্রসিডিউর এবং কমেন্ট শিখুন।"
 }

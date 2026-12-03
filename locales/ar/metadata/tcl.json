@@ -412,5 +412,7 @@
   "doc:tests:title": "الاختبار في مسار Tcl",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين Tcl على Exercism",
   "doc:resources:title": "مصادر مفيدة عن Tcl",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان Tcl"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان Tcl",
+  "concept:basics:name": "الأساسيات",
+  "concept:basics:blurb": "تعلّم صيغة Tcl القائمة على الأوامر، والمتغيرات باستخدام `set`، والإخراج باستخدام `puts`، والإجراءات باستخدام `proc` و`return`، والتعليقات."
 }

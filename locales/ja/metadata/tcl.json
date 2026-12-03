@@ -412,5 +412,7 @@
   "doc:tests:title": "Tclトラックでのテスト",
   "doc:tests:blurb": "ExercismでTclの演習をテストする方法を学びましょう",
   "doc:resources:title": "役立つTclのリソース",
-  "doc:resources:blurb": "Tclをマスターするのに役立つリソース集"
+  "doc:resources:blurb": "Tclをマスターするのに役立つリソース集",
+  "concept:basics:name": "基本",
+  "concept:basics:blurb": "Tclのコマンドベースの構文、`set`で変数を扱う方法、`puts`での出力、`proc`と`return`を使ったプロシージャ、コメントについて学びます。"
 }
