@@ -660,11 +660,20 @@ This page is generated from [the index](../../json/hi/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/hi/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/hi/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
+### Variables (वेरिएबल)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hi/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hi/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
+
 ## Track docs
 
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/hi/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
+
+### History of Tcl and 'Everything Is a String' (Tcl का इतिहास और 'हर चीज़ एक स्ट्रिंग है')
+
+- `HISTORY.md` ([English](https://github.com/exercism/tcl/blob/main/docs/HISTORY.md)): [Latest](../../../locales/hi/content/b5/15/2a43c86337ec78c332ad030d2ba6f98f896d.md)
 
 ### How to learn Tcl (Tcl कैसे सीखें)
 

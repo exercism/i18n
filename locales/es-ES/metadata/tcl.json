@@ -416,5 +416,9 @@
   "concept:basics:name": "Fundamentos",
   "concept:basics:blurb": "Aprende la sintaxis basada en comandos de Tcl, las variables con set, la salida con puts, los procedimientos con proc y return, y los comentarios.",
   "concept:quoting-and-substitution:name": "Entrecomillado y sustitución",
-  "concept:quoting-and-substitution:blurb": "Aprende las 12 reglas de sintaxis de Tcl (el Dodekalogue), entre ellas la agrupación de palabras con llaves y comillas dobles, la sustitución de variables y comandos y el escape con barra invertida."
+  "concept:quoting-and-substitution:blurb": "Aprende las 12 reglas de sintaxis de Tcl (el Dodekalogue), entre ellas la agrupación de palabras con llaves y comillas dobles, la sustitución de variables y comandos y el escape con barra invertida.",
+  "concept:variables:name": "Variables",
+  "concept:variables:blurb": "Aprende cómo funcionan las variables de Tcl como enlaces sin tipo, cuándo pasar un valor y cuándo un nombre de variable, y cómo usar set, append, unset y const de Tcl 9.",
+  "doc:history:title": "Historia de Tcl y «Todo es una cadena»",
+  "doc:history:blurb": "Descubre cómo nació Tcl como lenguaje de comandos incrustable y por qué «Todo es una cadena» da forma a su modelo de datos."
 }

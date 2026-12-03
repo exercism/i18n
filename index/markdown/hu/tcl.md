@@ -777,12 +777,21 @@ This page is generated from [the index](../../json/hu/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/hu/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/hu/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
+### Variables (Változók)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hu/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hu/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
+
 ## Track docs
 
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/hu/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
+
+### History of Tcl and 'Everything Is a String' (A Tcl története és az »Everything Is a String« elv)
+
+- `HISTORY.md` ([English](https://github.com/exercism/tcl/blob/main/docs/HISTORY.md)): [Latest](../../../locales/hu/content/b5/15/2a43c86337ec78c332ad030d2ba6f98f896d.md)
 
 ### How to learn Tcl (Hogyan tanulj Tcl-t?)
 

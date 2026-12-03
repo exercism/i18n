@@ -416,5 +416,9 @@
   "concept:basics:name": "基本",
   "concept:basics:blurb": "Tclのコマンドベースの構文、`set`で変数を扱う方法、`puts`での出力、`proc`と`return`を使ったプロシージャ、コメントについて学びます。",
   "concept:quoting-and-substitution:name": "クォートと置換",
-  "concept:quoting-and-substitution:blurb": "波括弧や二重引用符による単語のまとめ方、変数置換とコマンド置換、バックスラッシュによるエスケープなど、Tclの12の構文規則（ドデカローグ）を学びましょう。"
+  "concept:quoting-and-substitution:blurb": "波括弧や二重引用符による単語のまとめ方、変数置換とコマンド置換、バックスラッシュによるエスケープなど、Tclの12の構文規則（ドデカローグ）を学びましょう。",
+  "concept:variables:name": "変数",
+  "concept:variables:blurb": "Tclの変数が型を持たない束縛としてどのように機能するのか、値と変数名のどちらを渡すのか、そして`set`、`append`、`unset`、Tcl 9の`const`をどのように使うのかを学びましょう。",
+  "doc:history:title": "Tclの歴史と『Everything Is a String』",
+  "doc:history:blurb": "Tclが埋め込み可能なコマンド言語としてどのように生まれたのか、そして『Everything Is a String』がなぜそのデータモデルを形作っているのかを学びましょう。"
 }

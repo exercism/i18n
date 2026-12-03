@@ -416,5 +416,9 @@
   "concept:basics:name": "Les bases",
   "concept:basics:blurb": "Découvre la syntaxe de Tcl, fondée sur des commandes, les variables avec set, l'affichage avec puts, les procédures avec proc et return, ainsi que les commentaires.",
   "concept:quoting-and-substitution:name": "Groupement et substitution",
-  "concept:quoting-and-substitution:blurb": "Apprends les 12 règles de syntaxe de Tcl (le Dodécalogue), dont le groupement de mots avec accolades et guillemets, la substitution des variables et des commandes, et l'échappement par barre oblique inverse."
+  "concept:quoting-and-substitution:blurb": "Apprends les 12 règles de syntaxe de Tcl (le Dodécalogue), dont le groupement de mots avec accolades et guillemets, la substitution des variables et des commandes, et l'échappement par barre oblique inverse.",
+  "concept:variables:name": "Variables",
+  "concept:variables:blurb": "Découvre comment les variables Tcl fonctionnent comme des liaisons non typées, quand passer une valeur plutôt qu'un nom de variable, et comment utiliser `set`, `append`, `unset` et `const` de Tcl 9.",
+  "doc:history:title": "Histoire de Tcl et de « Everything Is a String »",
+  "doc:history:blurb": "Découvre comment Tcl est né comme langage de commandes embarquable et pourquoi « Everything Is a String » façonne son modèle de données."
 }

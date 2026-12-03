@@ -416,5 +416,9 @@
   "concept:basics:name": "Alapok",
   "concept:basics:blurb": "Ismerd meg a Tcl parancsokra épülő szintaxisát, a változók létrehozását a set paranccsal, a kimenet megjelenítését a puts paranccsal, az eljárások definiálását a proc és a return segítségével, valamint a megjegyzéseket.",
   "concept:quoting-and-substitution:name": "Idézőjelek és behelyettesítés",
-  "concept:quoting-and-substitution:blurb": "Ismerd meg a Tcl 12 szintaktikai szabályát (a Dodekalogue-ot), köztük a szavak kapcsos zárójelekkel és kettős idézőjelekkel való csoportosítását, a változó- és parancsbehelyettesítést, valamint a backslash karakterrel való escape-elést."
+  "concept:quoting-and-substitution:blurb": "Ismerd meg a Tcl 12 szintaktikai szabályát (a Dodekalogue-ot), köztük a szavak kapcsos zárójelekkel és kettős idézőjelekkel való csoportosítását, a változó- és parancsbehelyettesítést, valamint a backslash karakterrel való escape-elést.",
+  "concept:variables:name": "Változók",
+  "concept:variables:blurb": "Ismerd meg, hogyan működnek a Tcl változói típus nélküli kötésként, mikor adj át értéket és mikor változónevet, és hogyan használhatod a set, append és unset parancsot, valamint a Tcl 9-ben bevezetett const parancsot.",
+  "doc:history:title": "A Tcl története és az »Everything Is a String« elv",
+  "doc:history:blurb": "Ismerd meg, hogyan jött létre a Tcl beágyazható parancsnyelvként, és hogy miért határozza meg az »Everything Is a String« elv az adatmodelljét."
 }

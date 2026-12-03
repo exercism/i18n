@@ -416,5 +416,9 @@
   "concept:basics:name": "Noções Básicas",
   "concept:basics:blurb": "Aprende a sintaxe do Tcl baseada em comandos, as variáveis com set, a saída com puts, os procedimentos com proc e return, e os comentários.",
   "concept:quoting-and-substitution:name": "Aspas e substituição",
-  "concept:quoting-and-substitution:blurb": "Aprende as 12 regras de sintaxe do Tcl (o Dodekalogue), incluindo o agrupamento de palavras com chavetas e aspas, a substituição de variáveis e de comandos, e o escape com barra invertida."
+  "concept:quoting-and-substitution:blurb": "Aprende as 12 regras de sintaxe do Tcl (o Dodekalogue), incluindo o agrupamento de palavras com chavetas e aspas, a substituição de variáveis e de comandos, e o escape com barra invertida.",
+  "concept:variables:name": "Variáveis",
+  "concept:variables:blurb": "Aprende como as variáveis de Tcl funcionam como ligações sem tipo, quando deves passar um valor em vez do nome de uma variável e como usar set, append, unset e const do Tcl 9.",
+  "doc:history:title": "História do Tcl e «Tudo é uma string»",
+  "doc:history:blurb": "Aprende como o Tcl nasceu como uma linguagem de comandos incorporável e porque é que «Tudo é uma string» molda o seu modelo de dados."
 }

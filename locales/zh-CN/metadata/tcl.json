@@ -416,5 +416,9 @@
   "concept:basics:name": "基础",
   "concept:basics:blurb": "学习 Tcl 基于命令的语法，用 set 定义变量，用 puts 输出，用 proc 和 return 编写过程，以及注释。",
   "concept:quoting-and-substitution:name": "引用与替换",
-  "concept:quoting-and-substitution:blurb": "了解 Tcl 的 12 条语法规则（即 Dodekalogue），包括用大括号和双引号进行词语分组、变量替换与命令替换，以及反斜杠转义。"
+  "concept:quoting-and-substitution:blurb": "了解 Tcl 的 12 条语法规则（即 Dodekalogue），包括用大括号和双引号进行词语分组、变量替换与命令替换，以及反斜杠转义。",
+  "concept:variables:name": "变量",
+  "concept:variables:blurb": "了解 Tcl 变量如何作为无类型绑定工作，何时传递值而不是变量名，以及如何使用 set、append、unset 和 Tcl 9 const。",
+  "doc:history:title": "Tcl 的历史与“Everything Is a String”",
+  "doc:history:blurb": "了解 Tcl 最初如何作为一种可嵌入的命令语言出现，以及“Everything Is a String”为何塑造了它的数据模型。"
 }

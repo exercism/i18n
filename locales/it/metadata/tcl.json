@@ -416,5 +416,9 @@
   "concept:basics:name": "Le basi",
   "concept:basics:blurb": "Impara la sintassi di Tcl basata sui comandi, le variabili con set, l'output con puts, le procedure con proc e return, e i commenti.",
   "concept:quoting-and-substitution:name": "Virgolette e sostituzione",
-  "concept:quoting-and-substitution:blurb": "Impara le 12 regole di sintassi di Tcl (il Dodekalogue), tra cui il raggruppamento delle parole con parentesi graffe e virgolette doppie, la sostituzione di variabili e comandi e l'escape con la barra rovesciata."
+  "concept:quoting-and-substitution:blurb": "Impara le 12 regole di sintassi di Tcl (il Dodekalogue), tra cui il raggruppamento delle parole con parentesi graffe e virgolette doppie, la sostituzione di variabili e comandi e l'escape con la barra rovesciata.",
+  "concept:variables:name": "Variabili",
+  "concept:variables:blurb": "Scopri come funzionano le variabili di Tcl come binding non tipizzati, quando passare un valore invece di un nome di variabile e come usare set, append, unset e const di Tcl 9.",
+  "doc:history:title": "Storia di Tcl e «Everything Is a String»",
+  "doc:history:blurb": "Scopri come Tcl è nato come linguaggio di comandi incorporabile e perché «Everything Is a String» dà forma al suo modello dei dati."
 }

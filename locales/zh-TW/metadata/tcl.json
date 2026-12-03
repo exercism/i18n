@@ -416,5 +416,9 @@
   "concept:basics:name": "基礎",
   "concept:basics:blurb": "學習 Tcl 以指令為基礎的語法、用 set 宣告變數、用 puts 輸出、用 proc 和 return 撰寫程序，以及註解。",
   "concept:quoting-and-substitution:name": "引號與替換",
-  "concept:quoting-and-substitution:blurb": "學習 Tcl 的 12 條語法規則（Dodekalogue），包含用大括號和雙引號做單字分組、變數替換與指令替換，以及反斜線跳脫。"
+  "concept:quoting-and-substitution:blurb": "學習 Tcl 的 12 條語法規則（Dodekalogue），包含用大括號和雙引號做單字分組、變數替換與指令替換，以及反斜線跳脫。",
+  "concept:variables:name": "變數",
+  "concept:variables:blurb": "了解 Tcl 變數如何以無型別綁定運作、何時該傳入值而非變數名稱，以及如何使用 set、append、unset 和 Tcl 9 的 const。",
+  "doc:history:title": "Tcl 的歷史與「一切都是字串」",
+  "doc:history:blurb": "了解 Tcl 最初是如何作為可嵌入的指令語言誕生，以及「一切都是字串」為何形塑了它的資料模型。"
 }

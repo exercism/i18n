@@ -416,5 +416,9 @@
   "concept:basics:name": "Grundlagen",
   "concept:basics:blurb": "Lerne die befehlsbasierte Syntax von Tcl kennen, dazu Variablen mit set, Ausgaben mit puts, Prozeduren mit proc und return sowie Kommentare.",
   "concept:quoting-and-substitution:name": "Quoting und Substitution",
-  "concept:quoting-and-substitution:blurb": "Lerne die 12 Syntaxregeln von Tcl kennen (das Dodekalogue), darunter die Wortgruppierung mit geschweiften Klammern und doppelten Anführungszeichen, die Variablen- und Befehlssubstitution und das Escaping mit dem Backslash."
+  "concept:quoting-and-substitution:blurb": "Lerne die 12 Syntaxregeln von Tcl kennen (das Dodekalogue), darunter die Wortgruppierung mit geschweiften Klammern und doppelten Anführungszeichen, die Variablen- und Befehlssubstitution und das Escaping mit dem Backslash.",
+  "concept:variables:name": "Variablen",
+  "concept:variables:blurb": "Lerne, wie Tcl-Variablen als untypisierte Bindungen funktionieren, wann du einen Wert statt eines Variablennamens übergibst und wie du set, append, unset und const aus Tcl 9 verwendest.",
+  "doc:history:title": "Die Geschichte von Tcl und „Everything Is a String“",
+  "doc:history:blurb": "Lerne, wie Tcl als einbettbare Befehlssprache entstand und warum „Everything Is a String“ sein Datenmodell prägt."
 }
