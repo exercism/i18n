@@ -670,6 +670,11 @@ This page is generated from [the index](../../json/fr/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/fr/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/fr/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
+### Strings (Chaînes de caractères)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/fr/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/fr/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
+
 ### Variables
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/fr/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)

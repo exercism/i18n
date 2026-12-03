@@ -424,5 +424,7 @@
   "concept:numbers:name": "Numeri",
   "concept:numbers:blurb": "Scopri come Tcl gestisce gli interi a precisione arbitraria e i numeri in virgola mobile usando espressioni expr tra parentesi graffe, incr e tcl::mathfunc.",
   "concept:booleans:name": "Booleani",
-  "concept:booleans:blurb": "Scopri come Tcl rappresenta e valuta i valori letterali booleani, gli operatori logici a cortocircuito in expr e la validazione con string is boolean."
+  "concept:booleans:blurb": "Scopri come Tcl rappresenta e valuta i valori letterali booleani, gli operatori logici a cortocircuito in expr e la validazione con string is boolean.",
+  "concept:strings:name": "Stringhe",
+  "concept:strings:blurb": "Scopri come Tcl 9 rappresenta i punti di codice Unicode e manipola le stringhe con l'indicizzazione, lo slicing, il trimming, la conversione tra maiuscole e minuscole e il comando string cat."
 }

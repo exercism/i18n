@@ -424,5 +424,7 @@
   "concept:numbers:name": "Números",
   "concept:numbers:blurb": "Aprende como o Tcl lida com inteiros de precisão arbitrária e números de vírgula flutuante usando expressões expr entre chavetas, incr e tcl::mathfunc.",
   "concept:booleans:name": "Booleans",
-  "concept:booleans:blurb": "Aprende como o Tcl representa e avalia literais booleanos, operadores lógicos de curto-circuito em expr e validação com string is boolean."
+  "concept:booleans:blurb": "Aprende como o Tcl representa e avalia literais booleanos, operadores lógicos de curto-circuito em expr e validação com string is boolean.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Aprende como o Tcl 9 representa pontos de código Unicode e manipula strings com indexação, fatiamento, remoção de carateres nas extremidades, conversão de maiúsculas e minúsculas e o comando string cat."
 }

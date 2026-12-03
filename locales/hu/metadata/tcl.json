@@ -424,5 +424,7 @@
   "concept:numbers:name": "Számok",
   "concept:numbers:blurb": "Tanuld meg, hogyan kezeli a Tcl a tetszőleges pontosságú egész számokat és a lebegőpontos számokat kapcsos zárójelbe tett expr kifejezésekkel, az incr-rel és a tcl::mathfunc segítségével.",
   "concept:booleans:name": "Booleanok",
-  "concept:booleans:blurb": "Tanuld meg, hogyan ábrázolja és értékeli ki a Tcl a Boolean literálokat, hogyan működnek az expr rövidzár-kiértékelésű logikai operátorai, és hogyan ellenőrizhetsz a string is boolean segítségével."
+  "concept:booleans:blurb": "Tanuld meg, hogyan ábrázolja és értékeli ki a Tcl a Boolean literálokat, hogyan működnek az expr rövidzár-kiértékelésű logikai operátorai, és hogyan ellenőrizhetsz a string is boolean segítségével.",
+  "concept:strings:name": "Stringek",
+  "concept:strings:blurb": "Tanuld meg, hogyan ábrázolja a Tcl 9 az Unicode-kódpontokat, és hogyan kezelheted a stringeket indexeléssel, szeleteléssel, levágással, kis- és nagybetűssé alakítással, valamint a string cat paranccsal."
 }

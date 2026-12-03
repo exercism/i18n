@@ -424,5 +424,7 @@
   "concept:numbers:name": "數字",
   "concept:numbers:blurb": "了解 Tcl 如何透過以大括號包住的 expr 運算式、incr 和 tcl::mathfunc 來處理任意精度整數與浮點數。",
   "concept:booleans:name": "布林值",
-  "concept:booleans:blurb": "了解 Tcl 如何表示與求值布林字面值、expr 中的短路邏輯運算子，以及如何用 string is boolean 驗證。"
+  "concept:booleans:blurb": "了解 Tcl 如何表示與求值布林字面值、expr 中的短路邏輯運算子，以及如何用 string is boolean 驗證。",
+  "concept:strings:name": "字串",
+  "concept:strings:blurb": "學習 Tcl 9 如何表示 Unicode 碼點，並透過索引、切片、去除前後空白、大小寫轉換與 string cat 來操作字串。"
 }
