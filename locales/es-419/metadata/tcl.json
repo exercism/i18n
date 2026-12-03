@@ -414,5 +414,7 @@
   "doc:resources:title": "Recursos útiles de Tcl",
   "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Tcl",
   "concept:basics:name": "Fundamentos",
-  "concept:basics:blurb": "Aprende la sintaxis de Tcl basada en comandos, las variables con set, la salida con puts, los procedimientos con proc y return, y los comentarios."
+  "concept:basics:blurb": "Aprende la sintaxis de Tcl basada en comandos, las variables con set, la salida con puts, los procedimientos con proc y return, y los comentarios.",
+  "concept:quoting-and-substitution:name": "Entrecomillado y sustitución",
+  "concept:quoting-and-substitution:blurb": "Aprende las 12 reglas de sintaxis de Tcl (el Dodekalogue), incluyendo la agrupación de palabras con llaves y comillas dobles, la sustitución de variables y de comandos, y el escape con barra invertida."
 }

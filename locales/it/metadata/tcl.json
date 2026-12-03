@@ -414,5 +414,7 @@
   "doc:resources:title": "Risorse utili per Tcl",
   "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare Tcl",
   "concept:basics:name": "Le basi",
-  "concept:basics:blurb": "Impara la sintassi di Tcl basata sui comandi, le variabili con set, l'output con puts, le procedure con proc e return, e i commenti."
+  "concept:basics:blurb": "Impara la sintassi di Tcl basata sui comandi, le variabili con set, l'output con puts, le procedure con proc e return, e i commenti.",
+  "concept:quoting-and-substitution:name": "Virgolette e sostituzione",
+  "concept:quoting-and-substitution:blurb": "Impara le 12 regole di sintassi di Tcl (il Dodekalogue), tra cui il raggruppamento delle parole con parentesi graffe e virgolette doppie, la sostituzione di variabili e comandi e l'escape con la barra rovesciata."
 }

@@ -414,5 +414,7 @@
   "doc:resources:title": "유용한 Tcl 자료",
   "doc:resources:blurb": "Tcl을 완벽히 익히는 데 도움이 되는 유용한 자료 모음",
   "concept:basics:name": "기초",
-  "concept:basics:blurb": "Tcl의 명령 기반 문법을 익히고, set으로 변수를 만들고, puts로 출력하고, proc과 return으로 프로시저를 만들며, 주석을 배워요."
+  "concept:basics:blurb": "Tcl의 명령 기반 문법을 익히고, set으로 변수를 만들고, puts로 출력하고, proc과 return으로 프로시저를 만들며, 주석을 배워요.",
+  "concept:quoting-and-substitution:name": "인용과 치환",
+  "concept:quoting-and-substitution:blurb": "중괄호와 큰따옴표로 단어를 묶는 방법, 변수 치환과 명령어 치환, 백슬래시 이스케이프 등 Tcl의 12가지 구문 규칙(Dodekalogue)을 배워요."
 }

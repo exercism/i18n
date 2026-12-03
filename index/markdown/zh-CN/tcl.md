@@ -655,6 +655,11 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/zh-CN/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/zh-CN/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
+### Quoting and Substitution (引用与替换)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/zh-CN/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/zh-CN/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
+
 ## Track docs
 
 ### ABOUT.md

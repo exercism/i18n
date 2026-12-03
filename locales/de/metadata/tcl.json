@@ -414,5 +414,7 @@
   "doc:resources:title": "Nützliche Tcl-Ressourcen",
   "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, die dir helfen, Tcl zu meistern",
   "concept:basics:name": "Grundlagen",
-  "concept:basics:blurb": "Lerne die befehlsbasierte Syntax von Tcl kennen, dazu Variablen mit set, Ausgaben mit puts, Prozeduren mit proc und return sowie Kommentare."
+  "concept:basics:blurb": "Lerne die befehlsbasierte Syntax von Tcl kennen, dazu Variablen mit set, Ausgaben mit puts, Prozeduren mit proc und return sowie Kommentare.",
+  "concept:quoting-and-substitution:name": "Quoting und Substitution",
+  "concept:quoting-and-substitution:blurb": "Lerne die 12 Syntaxregeln von Tcl kennen (das Dodekalogue), darunter die Wortgruppierung mit geschweiften Klammern und doppelten Anführungszeichen, die Variablen- und Befehlssubstitution und das Escaping mit dem Backslash."
 }

@@ -414,5 +414,7 @@
   "doc:resources:title": "Корисні ресурси для Tcl",
   "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Tcl",
   "concept:basics:name": "Основи",
-  "concept:basics:blurb": "Вивчіть синтаксис Tcl на основі команд, змінні з `set`, виведення з `puts`, процедури з `proc` і `return`, а також коментарі."
+  "concept:basics:blurb": "Вивчіть синтаксис Tcl на основі команд, змінні з `set`, виведення з `puts`, процедури з `proc` і `return`, а також коментарі.",
+  "concept:quoting-and-substitution:name": "Лапки та підстановка",
+  "concept:quoting-and-substitution:blurb": "Опануймо 12 синтаксичних правил Tcl (Dodekalogue), зокрема групування слів фігурними дужками і подвійними лапками, підстановку змінних і команд та екранування зворотною косою рискою."
 }
