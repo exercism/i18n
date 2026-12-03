@@ -2621,5 +2621,34 @@
     "vimModes.visualLine": "비주얼 라인 모드",
     "vimModes.visualBlock": "비주얼 블록 모드",
     "vimModes.replace": "교체 모드"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "안내, 테스트, 도움말",
+    "editorSheet.showPanels": "패널 보기",
+    "editorSheet.expandPanels": "패널 펼치기",
+    "editorSheet.collapsePanels": "패널 접기"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "아직 테스트를 실행하지 않았어요",
+    "editorSheetStatus.runThemToCheckYourCode": "코드가 제대로 동작하는지 확인해요",
+    "editorSheetStatus.runningTests": "테스트 실행 중…",
+    "editorSheetStatus.thisTakesAFewSeconds": "몇 초 정도 걸려요",
+    "editorSheetStatus.thisTakesAMoment": "잠깐 걸려요",
+    "editorSheetStatus.allTestsPassed": "모든 테스트를 통과했어요",
+    "editorSheetStatus.readyToSubmit": "제출할 준비가 됐어요",
+    "editorSheetStatus.codeChangedSince": "코드가 변경됐어요",
+    "editorSheetStatus.testsFailing_other": "테스트 {{total}}개 중 {{count}}개가 실패했어요",
+    "editorSheetStatus.testsFailed": "일부 테스트가 실패했어요",
+    "editorSheetStatus.tapToSeeWhy": "탭해서 이유를 확인해요",
+    "editorSheetStatus.codeDidNotRun": "코드가 실행되지 않았어요",
+    "editorSheetStatus.tapToSeeTheError": "탭해서 오류를 확인해요",
+    "editorSheetStatus.testsTimedOut": "테스트가 시간 초과됐어요",
+    "editorSheetStatus.tapForDetails": "탭해서 자세히 보기",
+    "editorSheetStatus.testRunCancelled": "테스트 실행이 취소됐어요",
+    "editorSheetStatus.testsCouldNotRun": "테스트를 실행할 수 없었어요",
+    "editorSheetStatus.tryAgain": "다시 시도해 주세요",
+    "editorSheetStatus.somethingWentWrong": "문제가 발생했어요",
+    "editorSheetStatus.revertingFiles": "파일을 되돌리는 중…",
+    "editorSheetStatus.submitting": "제출하는 중…"
   }
 }

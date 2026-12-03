@@ -2759,5 +2759,36 @@
     "vimModes.visualLine": "Modo visual de linha",
     "vimModes.visualBlock": "Modo visual de bloco",
     "vimModes.replace": "Modo de substituição"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Instruções, testes e ajuda",
+    "editorSheet.showPanels": "Mostrar os painéis",
+    "editorSheet.expandPanels": "Expandir os painéis",
+    "editorSheet.collapsePanels": "Recolher os painéis"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Testes ainda não executados",
+    "editorSheetStatus.runThemToCheckYourCode": "Vê se o teu código funciona",
+    "editorSheetStatus.runningTests": "A executar testes…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Demora alguns segundos",
+    "editorSheetStatus.thisTakesAMoment": "Demora um momento",
+    "editorSheetStatus.allTestsPassed": "Todos os testes passaram",
+    "editorSheetStatus.readyToSubmit": "Pronto para submeter",
+    "editorSheetStatus.codeChangedSince": "O teu código foi alterado",
+    "editorSheetStatus.testsFailing_one": "{{count}} de {{total}} testes a falhar",
+    "editorSheetStatus.testsFailing_many": "{{count}} de {{total}} testes a falhar",
+    "editorSheetStatus.testsFailing_other": "{{count}} de {{total}} testes a falhar",
+    "editorSheetStatus.testsFailed": "Alguns testes falharam",
+    "editorSheetStatus.tapToSeeWhy": "Toca para ver porquê",
+    "editorSheetStatus.codeDidNotRun": "O teu código não foi executado",
+    "editorSheetStatus.tapToSeeTheError": "Toca para ver o erro",
+    "editorSheetStatus.testsTimedOut": "Os testes excederam o tempo limite",
+    "editorSheetStatus.tapForDetails": "Toca para ver os detalhes",
+    "editorSheetStatus.testRunCancelled": "Execução dos testes cancelada",
+    "editorSheetStatus.testsCouldNotRun": "Não foi possível executar os testes",
+    "editorSheetStatus.tryAgain": "Tenta novamente",
+    "editorSheetStatus.somethingWentWrong": "Algo correu mal",
+    "editorSheetStatus.revertingFiles": "A reverter ficheiros…",
+    "editorSheetStatus.submitting": "A submeter…"
   }
 }

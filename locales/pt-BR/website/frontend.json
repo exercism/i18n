@@ -2769,5 +2769,36 @@
     "vimModes.visualLine": "Modo visual de linha",
     "vimModes.visualBlock": "Modo visual de bloco",
     "vimModes.replace": "Modo de substituição"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Instruções, testes e ajuda",
+    "editorSheet.showPanels": "Mostrar os painéis",
+    "editorSheet.expandPanels": "Expandir os painéis",
+    "editorSheet.collapsePanels": "Recolher os painéis"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Testes ainda não executados",
+    "editorSheetStatus.runThemToCheckYourCode": "Veja se seu código funciona",
+    "editorSheetStatus.runningTests": "Executando os testes…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Isso leva alguns segundos",
+    "editorSheetStatus.thisTakesAMoment": "Isso leva um instante",
+    "editorSheetStatus.allTestsPassed": "Todos os testes passaram",
+    "editorSheetStatus.readyToSubmit": "Tudo pronto para enviar",
+    "editorSheetStatus.codeChangedSince": "Seu código mudou",
+    "editorSheetStatus.testsFailing_one": "{{count}} de {{total}} testes falhando",
+    "editorSheetStatus.testsFailing_many": "{{count}} de {{total}} testes falhando",
+    "editorSheetStatus.testsFailing_other": "{{count}} de {{total}} testes falhando",
+    "editorSheetStatus.testsFailed": "Alguns testes falharam",
+    "editorSheetStatus.tapToSeeWhy": "Toque para ver o motivo",
+    "editorSheetStatus.codeDidNotRun": "Seu código não rodou",
+    "editorSheetStatus.tapToSeeTheError": "Toque para ver o erro",
+    "editorSheetStatus.testsTimedOut": "Os testes atingiram o tempo limite",
+    "editorSheetStatus.tapForDetails": "Toque para ver os detalhes",
+    "editorSheetStatus.testRunCancelled": "Execução dos testes cancelada",
+    "editorSheetStatus.testsCouldNotRun": "Não foi possível executar os testes",
+    "editorSheetStatus.tryAgain": "Tente novamente",
+    "editorSheetStatus.somethingWentWrong": "Algo deu errado",
+    "editorSheetStatus.revertingFiles": "Revertendo os arquivos…",
+    "editorSheetStatus.submitting": "Enviando…"
   }
 }

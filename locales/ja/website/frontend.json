@@ -2621,5 +2621,34 @@
     "vimModes.visualLine": "ビジュアルラインモード",
     "vimModes.visualBlock": "ビジュアルブロックモード",
     "vimModes.replace": "置換モード"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "説明・テスト・ヘルプ",
+    "editorSheet.showPanels": "パネルを表示",
+    "editorSheet.expandPanels": "パネルを展開",
+    "editorSheet.collapsePanels": "パネルを折りたたむ"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "テストはまだ実行されていません",
+    "editorSheetStatus.runThemToCheckYourCode": "コードが動くか確認してみましょう",
+    "editorSheetStatus.runningTests": "テストを実行中…",
+    "editorSheetStatus.thisTakesAFewSeconds": "数秒で終わります",
+    "editorSheetStatus.thisTakesAMoment": "少し時間がかかります",
+    "editorSheetStatus.allTestsPassed": "すべてのテストに合格しました",
+    "editorSheetStatus.readyToSubmit": "提出できます",
+    "editorSheetStatus.codeChangedSince": "コードが変更されています",
+    "editorSheetStatus.testsFailing_other": "{{total}}件中{{count}}件のテストが失敗しています",
+    "editorSheetStatus.testsFailed": "一部のテストが失敗しました",
+    "editorSheetStatus.tapToSeeWhy": "タップして理由を確認",
+    "editorSheetStatus.codeDidNotRun": "コードが実行されませんでした",
+    "editorSheetStatus.tapToSeeTheError": "タップしてエラーを確認",
+    "editorSheetStatus.testsTimedOut": "テストがタイムアウトしました",
+    "editorSheetStatus.tapForDetails": "タップして詳細を確認",
+    "editorSheetStatus.testRunCancelled": "テストの実行をキャンセルしました",
+    "editorSheetStatus.testsCouldNotRun": "テストを実行できませんでした",
+    "editorSheetStatus.tryAgain": "もう一度お試しください",
+    "editorSheetStatus.somethingWentWrong": "問題が発生しました",
+    "editorSheetStatus.revertingFiles": "ファイルを元に戻しています…",
+    "editorSheetStatus.submitting": "提出中…"
   }
 }

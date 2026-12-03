@@ -2759,5 +2759,36 @@
     "vimModes.visualLine": "Modalità visuale per righe",
     "vimModes.visualBlock": "Modalità visuale a blocchi",
     "vimModes.replace": "Modalità sostituzione"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Istruzioni, test e aiuto",
+    "editorSheet.showPanels": "Mostra i pannelli",
+    "editorSheet.expandPanels": "Espandi i pannelli",
+    "editorSheet.collapsePanels": "Comprimi i pannelli"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Test non ancora eseguiti",
+    "editorSheetStatus.runThemToCheckYourCode": "Scopri se il codice funziona",
+    "editorSheetStatus.runningTests": "Esecuzione dei test…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Ci vogliono pochi secondi",
+    "editorSheetStatus.thisTakesAMoment": "Ci vuole un attimo",
+    "editorSheetStatus.allTestsPassed": "Tutti i test superati",
+    "editorSheetStatus.readyToSubmit": "Puoi procedere con l'invio",
+    "editorSheetStatus.codeChangedSince": "Il codice è cambiato",
+    "editorSheetStatus.testsFailing_one": "{{count}} test su {{total}} non superato",
+    "editorSheetStatus.testsFailing_many": "{{count}} test su {{total}} non superati",
+    "editorSheetStatus.testsFailing_other": "{{count}} test su {{total}} non superati",
+    "editorSheetStatus.testsFailed": "Alcuni test non sono passati",
+    "editorSheetStatus.tapToSeeWhy": "Tocca per scoprire perché",
+    "editorSheetStatus.codeDidNotRun": "Il codice non è stato eseguito",
+    "editorSheetStatus.tapToSeeTheError": "Tocca per vedere l'errore",
+    "editorSheetStatus.testsTimedOut": "I test hanno superato il tempo limite",
+    "editorSheetStatus.tapForDetails": "Tocca per i dettagli",
+    "editorSheetStatus.testRunCancelled": "Esecuzione dei test annullata",
+    "editorSheetStatus.testsCouldNotRun": "Non è stato possibile eseguire i test",
+    "editorSheetStatus.tryAgain": "Riprova",
+    "editorSheetStatus.somethingWentWrong": "Qualcosa è andato storto",
+    "editorSheetStatus.revertingFiles": "Ripristino dei file…",
+    "editorSheetStatus.submitting": "Invio in corso…"
   }
 }

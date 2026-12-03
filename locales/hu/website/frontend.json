@@ -2709,5 +2709,35 @@
     "vimModes.visualLine": "Vizuális sor mód",
     "vimModes.visualBlock": "Vizuális blokk mód",
     "vimModes.replace": "Helyettesítő mód"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Utasítások, tesztek és súgó",
+    "editorSheet.showPanels": "Mutasd meg a paneleket",
+    "editorSheet.expandPanels": "Nyisd ki a paneleket",
+    "editorSheet.collapsePanels": "Csukd be a paneleket"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "A tesztek még nem futottak le",
+    "editorSheetStatus.runThemToCheckYourCode": "Nézd meg, működik-e a kódod",
+    "editorSheetStatus.runningTests": "Tesztek futnak…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Ez pár másodpercig tart",
+    "editorSheetStatus.thisTakesAMoment": "Ez egy pillanatig tart",
+    "editorSheetStatus.allTestsPassed": "Minden teszt sikeres",
+    "editorSheetStatus.readyToSubmit": "Kész a beküldésre",
+    "editorSheetStatus.codeChangedSince": "A kódod megváltozott",
+    "editorSheetStatus.testsFailing_one": "{{total}} tesztből {{count}} sikertelen",
+    "editorSheetStatus.testsFailing_other": "{{total}} tesztből {{count}} sikertelen",
+    "editorSheetStatus.testsFailed": "Néhány teszt sikertelen",
+    "editorSheetStatus.tapToSeeWhy": "Koppints, hogy lásd az okát",
+    "editorSheetStatus.codeDidNotRun": "A kódod nem futott le",
+    "editorSheetStatus.tapToSeeTheError": "Koppints, hogy lásd a hibát",
+    "editorSheetStatus.testsTimedOut": "A tesztek túllépték az időkorlátot",
+    "editorSheetStatus.tapForDetails": "Koppints a részletekért",
+    "editorSheetStatus.testRunCancelled": "Tesztfuttatás megszakítva",
+    "editorSheetStatus.testsCouldNotRun": "A teszteket nem sikerült lefuttatni",
+    "editorSheetStatus.tryAgain": "Próbáld újra",
+    "editorSheetStatus.somethingWentWrong": "Valami hiba történt",
+    "editorSheetStatus.revertingFiles": "Fájlok visszaállítása…",
+    "editorSheetStatus.submitting": "Beküldés…"
   }
 }

@@ -2696,5 +2696,35 @@
     "vimModes.visualLine": "Λειτουργία Visual line",
     "vimModes.visualBlock": "Λειτουργία Visual block",
     "vimModes.replace": "Λειτουργία Replace"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Οδηγίες, τεστ και βοήθεια",
+    "editorSheet.showPanels": "Εμφάνισε τα πάνελ",
+    "editorSheet.expandPanels": "Επέκτεινε τα πάνελ",
+    "editorSheet.collapsePanels": "Σύμπτυξε τα πάνελ"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Τα τεστ δεν έχουν τρέξει ακόμα",
+    "editorSheetStatus.runThemToCheckYourCode": "Δες αν δουλεύει ο κώδικάς σου",
+    "editorSheetStatus.runningTests": "Τα τεστ τρέχουν…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Θα πάρει λίγα δευτερόλεπτα",
+    "editorSheetStatus.thisTakesAMoment": "Θα πάρει λίγο χρόνο",
+    "editorSheetStatus.allTestsPassed": "Όλα τα τεστ πέρασαν",
+    "editorSheetStatus.readyToSubmit": "Έτοιμη για υποβολή",
+    "editorSheetStatus.codeChangedSince": "Ο κώδικάς σου άλλαξε",
+    "editorSheetStatus.testsFailing_one": "{{count}} από {{total}} τεστ αποτυγχάνει",
+    "editorSheetStatus.testsFailing_other": "{{count}} από {{total}} τεστ αποτυγχάνουν",
+    "editorSheetStatus.testsFailed": "Κάποια τεστ κόπηκαν",
+    "editorSheetStatus.tapToSeeWhy": "Πάτησε για να δεις γιατί",
+    "editorSheetStatus.codeDidNotRun": "Ο κώδικάς σου δεν έτρεξε",
+    "editorSheetStatus.tapToSeeTheError": "Πάτησε για να δεις το σφάλμα",
+    "editorSheetStatus.testsTimedOut": "Τα τεστ ξεπέρασαν το χρονικό όριο",
+    "editorSheetStatus.tapForDetails": "Πάτησε για λεπτομέρειες",
+    "editorSheetStatus.testRunCancelled": "Η εκτέλεση των τεστ ακυρώθηκε",
+    "editorSheetStatus.testsCouldNotRun": "Τα τεστ δεν μπόρεσαν να τρέξουν",
+    "editorSheetStatus.tryAgain": "Δοκίμασε ξανά",
+    "editorSheetStatus.somethingWentWrong": "Κάτι πήγε στραβά",
+    "editorSheetStatus.revertingFiles": "Επαναφορά αρχείων…",
+    "editorSheetStatus.submitting": "Υποβολή…"
   }
 }

@@ -2767,5 +2767,36 @@
     "vimModes.visualLine": "Mode visuel par ligne",
     "vimModes.visualBlock": "Mode visuel par bloc",
     "vimModes.replace": "Mode remplacement"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Instructions, tests et aide",
+    "editorSheet.showPanels": "Afficher les panneaux",
+    "editorSheet.expandPanels": "Développer les panneaux",
+    "editorSheet.collapsePanels": "Réduire les panneaux"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Les tests n'ont pas encore été lancés",
+    "editorSheetStatus.runThemToCheckYourCode": "Vérifie que ton code fonctionne",
+    "editorSheetStatus.runningTests": "Exécution des tests…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Ça prend quelques secondes",
+    "editorSheetStatus.thisTakesAMoment": "Ça prend un instant",
+    "editorSheetStatus.allTestsPassed": "Tous les tests sont réussis",
+    "editorSheetStatus.readyToSubmit": "Prêt à soumettre",
+    "editorSheetStatus.codeChangedSince": "Ton code a changé",
+    "editorSheetStatus.testsFailing_one": "{{count}} test sur {{total}} échoue",
+    "editorSheetStatus.testsFailing_many": "{{count}} tests sur {{total}} échouent",
+    "editorSheetStatus.testsFailing_other": "{{count}} tests sur {{total}} échouent",
+    "editorSheetStatus.testsFailed": "Certains tests ont échoué",
+    "editorSheetStatus.tapToSeeWhy": "Touche pour voir pourquoi",
+    "editorSheetStatus.codeDidNotRun": "Ton code ne s'est pas exécuté",
+    "editorSheetStatus.tapToSeeTheError": "Touche pour voir l'erreur",
+    "editorSheetStatus.testsTimedOut": "Les tests ont expiré",
+    "editorSheetStatus.tapForDetails": "Touche pour plus de détails",
+    "editorSheetStatus.testRunCancelled": "Exécution des tests annulée",
+    "editorSheetStatus.testsCouldNotRun": "Les tests n'ont pas pu s'exécuter",
+    "editorSheetStatus.tryAgain": "Réessaie",
+    "editorSheetStatus.somethingWentWrong": "Une erreur est survenue",
+    "editorSheetStatus.revertingFiles": "Restauration des fichiers…",
+    "editorSheetStatus.submitting": "Soumission…"
   }
 }

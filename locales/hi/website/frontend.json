@@ -2690,5 +2690,35 @@
     "vimModes.visualLine": "विज़ुअल लाइन मोड",
     "vimModes.visualBlock": "विज़ुअल ब्लॉक मोड",
     "vimModes.replace": "रिप्लेस मोड"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "निर्देश, टेस्ट और मदद",
+    "editorSheet.showPanels": "पैनल दिखाएँ",
+    "editorSheet.expandPanels": "पैनल बड़ा करें",
+    "editorSheet.collapsePanels": "पैनल छोटा करें"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "टेस्ट अभी नहीं चले",
+    "editorSheetStatus.runThemToCheckYourCode": "देखें कि आपका कोड काम करता है या नहीं",
+    "editorSheetStatus.runningTests": "टेस्ट चल रहे हैं…",
+    "editorSheetStatus.thisTakesAFewSeconds": "इसमें कुछ सेकंड लगेंगे",
+    "editorSheetStatus.thisTakesAMoment": "इसमें थोड़ा समय लगेगा",
+    "editorSheetStatus.allTestsPassed": "सभी टेस्ट पास हुए",
+    "editorSheetStatus.readyToSubmit": "सबमिट के लिए तैयार",
+    "editorSheetStatus.codeChangedSince": "आपका कोड बदल गया है",
+    "editorSheetStatus.testsFailing_one": "{{total}} में से {{count}} टेस्ट फेल हो रहा है",
+    "editorSheetStatus.testsFailing_other": "{{total}} में से {{count}} टेस्ट फेल हो रहे हैं",
+    "editorSheetStatus.testsFailed": "कुछ टेस्ट फेल हुए",
+    "editorSheetStatus.tapToSeeWhy": "कारण देखने के लिए टैप करें",
+    "editorSheetStatus.codeDidNotRun": "आपका कोड नहीं चला",
+    "editorSheetStatus.tapToSeeTheError": "एरर देखने के लिए टैप करें",
+    "editorSheetStatus.testsTimedOut": "टेस्ट टाइम आउट हो गए",
+    "editorSheetStatus.tapForDetails": "विवरण के लिए टैप करें",
+    "editorSheetStatus.testRunCancelled": "टेस्ट रन रद्द हुआ",
+    "editorSheetStatus.testsCouldNotRun": "टेस्ट नहीं चल सके",
+    "editorSheetStatus.tryAgain": "कृपया फिर से कोशिश करें",
+    "editorSheetStatus.somethingWentWrong": "कुछ गड़बड़ हो गई",
+    "editorSheetStatus.revertingFiles": "फाइलें वापस लाई जा रही हैं…",
+    "editorSheetStatus.submitting": "सबमिट किया जा रहा है…"
   }
 }

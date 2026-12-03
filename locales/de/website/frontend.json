@@ -2690,5 +2690,35 @@
     "vimModes.visualLine": "Visueller Zeilenmodus",
     "vimModes.visualBlock": "Visueller Blockmodus",
     "vimModes.replace": "Ersetzungsmodus"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Anleitung, Tests und Hilfe",
+    "editorSheet.showPanels": "Panels anzeigen",
+    "editorSheet.expandPanels": "Panels ausklappen",
+    "editorSheet.collapsePanels": "Panels einklappen"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Tests noch nicht ausgeführt",
+    "editorSheetStatus.runThemToCheckYourCode": "Finde heraus, ob dein Code funktioniert",
+    "editorSheetStatus.runningTests": "Tests laufen…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Das dauert ein paar Sekunden",
+    "editorSheetStatus.thisTakesAMoment": "Das dauert einen Moment",
+    "editorSheetStatus.allTestsPassed": "Alle Tests bestanden",
+    "editorSheetStatus.readyToSubmit": "Bereit zum Einreichen",
+    "editorSheetStatus.codeChangedSince": "Dein Code hat sich geändert",
+    "editorSheetStatus.testsFailing_one": "{{count}} von {{total}} Tests schlägt fehl",
+    "editorSheetStatus.testsFailing_other": "{{count}} von {{total}} Tests schlagen fehl",
+    "editorSheetStatus.testsFailed": "Einige Tests sind fehlgeschlagen",
+    "editorSheetStatus.tapToSeeWhy": "Tippe, um zu sehen, warum",
+    "editorSheetStatus.codeDidNotRun": "Dein Code wurde nicht ausgeführt",
+    "editorSheetStatus.tapToSeeTheError": "Tippe, um den Fehler zu sehen",
+    "editorSheetStatus.testsTimedOut": "Die Tests haben das Zeitlimit überschritten",
+    "editorSheetStatus.tapForDetails": "Tippe für Details",
+    "editorSheetStatus.testRunCancelled": "Testlauf abgebrochen",
+    "editorSheetStatus.testsCouldNotRun": "Die Tests konnten nicht ausgeführt werden",
+    "editorSheetStatus.tryAgain": "Bitte versuche es noch einmal",
+    "editorSheetStatus.somethingWentWrong": "Etwas ist schiefgelaufen",
+    "editorSheetStatus.revertingFiles": "Dateien werden zurückgesetzt…",
+    "editorSheetStatus.submitting": "Wird eingereicht…"
   }
 }

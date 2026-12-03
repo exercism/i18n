@@ -2759,5 +2759,36 @@
     "vimModes.visualLine": "Modo visual por líneas",
     "vimModes.visualBlock": "Modo visual por bloques",
     "vimModes.replace": "Modo reemplazo"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Instrucciones, tests y ayuda",
+    "editorSheet.showPanels": "Mostrar los paneles",
+    "editorSheet.expandPanels": "Expandir los paneles",
+    "editorSheet.collapsePanels": "Contraer los paneles"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Los tests aún no se han ejecutado",
+    "editorSheetStatus.runThemToCheckYourCode": "Comprueba si tu código funciona",
+    "editorSheetStatus.runningTests": "Ejecutando los tests…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Esto tarda unos segundos",
+    "editorSheetStatus.thisTakesAMoment": "Esto tarda un momento",
+    "editorSheetStatus.allTestsPassed": "Todos los tests han pasado",
+    "editorSheetStatus.readyToSubmit": "Listo para enviar",
+    "editorSheetStatus.codeChangedSince": "Tu código ha cambiado",
+    "editorSheetStatus.testsFailing_one": "{{count}} de {{total}} tests fallando",
+    "editorSheetStatus.testsFailing_many": "{{count}} de {{total}} tests fallando",
+    "editorSheetStatus.testsFailing_other": "{{count}} de {{total}} tests fallando",
+    "editorSheetStatus.testsFailed": "Algunos tests han fallado",
+    "editorSheetStatus.tapToSeeWhy": "Pulsa para ver por qué",
+    "editorSheetStatus.codeDidNotRun": "Tu código no se ha ejecutado",
+    "editorSheetStatus.tapToSeeTheError": "Pulsa para ver el error",
+    "editorSheetStatus.testsTimedOut": "Se ha agotado el tiempo de los tests",
+    "editorSheetStatus.tapForDetails": "Pulsa para ver los detalles",
+    "editorSheetStatus.testRunCancelled": "Ejecución de los tests cancelada",
+    "editorSheetStatus.testsCouldNotRun": "No se han podido ejecutar los tests",
+    "editorSheetStatus.tryAgain": "Inténtalo de nuevo",
+    "editorSheetStatus.somethingWentWrong": "Algo ha salido mal",
+    "editorSheetStatus.revertingFiles": "Revirtiendo los archivos…",
+    "editorSheetStatus.submitting": "Enviando…"
   }
 }

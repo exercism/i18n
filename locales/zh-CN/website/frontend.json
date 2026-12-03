@@ -2621,5 +2621,34 @@
     "vimModes.visualLine": "可视行模式",
     "vimModes.visualBlock": "可视块模式",
     "vimModes.replace": "替换模式"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "说明、测试和帮助",
+    "editorSheet.showPanels": "显示面板",
+    "editorSheet.expandPanels": "展开面板",
+    "editorSheet.collapsePanels": "收起面板"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "尚未运行测试",
+    "editorSheetStatus.runThemToCheckYourCode": "看看你的代码能否正常运行",
+    "editorSheetStatus.runningTests": "正在运行测试…",
+    "editorSheetStatus.thisTakesAFewSeconds": "需要几秒钟",
+    "editorSheetStatus.thisTakesAMoment": "稍等片刻",
+    "editorSheetStatus.allTestsPassed": "全部测试通过",
+    "editorSheetStatus.readyToSubmit": "可以提交了",
+    "editorSheetStatus.codeChangedSince": "你的代码有改动",
+    "editorSheetStatus.testsFailing_other": "{{total}} 个测试中有 {{count}} 个未通过",
+    "editorSheetStatus.testsFailed": "有些测试未通过",
+    "editorSheetStatus.tapToSeeWhy": "点按查看原因",
+    "editorSheetStatus.codeDidNotRun": "你的代码没有运行",
+    "editorSheetStatus.tapToSeeTheError": "点按查看错误",
+    "editorSheetStatus.testsTimedOut": "测试超时了",
+    "editorSheetStatus.tapForDetails": "点按查看详情",
+    "editorSheetStatus.testRunCancelled": "测试运行已取消",
+    "editorSheetStatus.testsCouldNotRun": "测试无法运行",
+    "editorSheetStatus.tryAgain": "请重试",
+    "editorSheetStatus.somethingWentWrong": "出错了",
+    "editorSheetStatus.revertingFiles": "正在还原文件…",
+    "editorSheetStatus.submitting": "正在提交…"
   }
 }

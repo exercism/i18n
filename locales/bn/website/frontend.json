@@ -2690,5 +2690,35 @@
     "vimModes.visualLine": "ভিজুয়াল লাইন মোড",
     "vimModes.visualBlock": "ভিজুয়াল ব্লক মোড",
     "vimModes.replace": "রিপ্লেস মোড"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "নির্দেশনা, টেস্ট ও সাহায্য",
+    "editorSheet.showPanels": "প্যানেলগুলো দেখান",
+    "editorSheet.expandPanels": "প্যানেলগুলো প্রসারিত করুন",
+    "editorSheet.collapsePanels": "প্যানেলগুলো সংকুচিত করুন"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "টেস্ট এখনও রান করা হয়নি",
+    "editorSheetStatus.runThemToCheckYourCode": "আপনার কোড কাজ করে কিনা দেখুন",
+    "editorSheetStatus.runningTests": "টেস্ট চলছে…",
+    "editorSheetStatus.thisTakesAFewSeconds": "এতে কয়েক সেকেন্ড সময় লাগে",
+    "editorSheetStatus.thisTakesAMoment": "এতে একটু সময় লাগে",
+    "editorSheetStatus.allTestsPassed": "সব টেস্ট পাস হয়েছে",
+    "editorSheetStatus.readyToSubmit": "সাবমিট করতে প্রস্তুত",
+    "editorSheetStatus.codeChangedSince": "আপনার কোড বদলে গেছে",
+    "editorSheetStatus.testsFailing_one": "{{total}}টি টেস্টের মধ্যে {{count}}টি টেস্ট ফেল করছে",
+    "editorSheetStatus.testsFailing_other": "{{total}}টি টেস্টের মধ্যে {{count}}টি টেস্ট ফেল করছে",
+    "editorSheetStatus.testsFailed": "কিছু টেস্ট ফেল করেছে",
+    "editorSheetStatus.tapToSeeWhy": "কেন তা দেখতে ট্যাপ করুন",
+    "editorSheetStatus.codeDidNotRun": "আপনার কোড রান হয়নি",
+    "editorSheetStatus.tapToSeeTheError": "এররটি দেখতে ট্যাপ করুন",
+    "editorSheetStatus.testsTimedOut": "টেস্ট টাইম আউট হয়েছে",
+    "editorSheetStatus.tapForDetails": "বিস্তারিত দেখতে ট্যাপ করুন",
+    "editorSheetStatus.testRunCancelled": "টেস্ট রান বাতিল হয়েছে",
+    "editorSheetStatus.testsCouldNotRun": "টেস্ট রান করা যায়নি",
+    "editorSheetStatus.tryAgain": "অনুগ্রহ করে আবার চেষ্টা করুন",
+    "editorSheetStatus.somethingWentWrong": "কিছু একটা সমস্যা হয়েছে",
+    "editorSheetStatus.revertingFiles": "ফাইল ফিরিয়ে আনা হচ্ছে…",
+    "editorSheetStatus.submitting": "সাবমিট করা হচ্ছে…"
   }
 }

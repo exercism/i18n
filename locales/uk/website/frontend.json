@@ -2838,5 +2838,37 @@
     "vimModes.visualLine": "Візуальний режим рядків",
     "vimModes.visualBlock": "Візуальний блоковий режим",
     "vimModes.replace": "Режим заміни"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "Інструкції, тести і довідка",
+    "editorSheet.showPanels": "Показати панелі",
+    "editorSheet.expandPanels": "Розгорнути панелі",
+    "editorSheet.collapsePanels": "Згорнути панелі"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "Тести ще не запущено",
+    "editorSheetStatus.runThemToCheckYourCode": "Перевірмо, чи працює код",
+    "editorSheetStatus.runningTests": "Запускаємо тести…",
+    "editorSheetStatus.thisTakesAFewSeconds": "Це триває кілька секунд",
+    "editorSheetStatus.thisTakesAMoment": "Це триває мить",
+    "editorSheetStatus.allTestsPassed": "Усі тести пройдено",
+    "editorSheetStatus.readyToSubmit": "Готово до надсилання",
+    "editorSheetStatus.codeChangedSince": "Код змінено",
+    "editorSheetStatus.testsFailing_one": "{{count}} з {{total}} тестів не проходить",
+    "editorSheetStatus.testsFailing_few": "{{count}} з {{total}} тестів не проходять",
+    "editorSheetStatus.testsFailing_many": "{{count}} з {{total}} тестів не проходить",
+    "editorSheetStatus.testsFailing_other": "{{count}} з {{total}} тестів не проходить",
+    "editorSheetStatus.testsFailed": "Деякі тести не пройшли",
+    "editorSheetStatus.tapToSeeWhy": "Торкніться, щоб дізнатися чому",
+    "editorSheetStatus.codeDidNotRun": "Код не запустився",
+    "editorSheetStatus.tapToSeeTheError": "Торкніться, щоб побачити помилку",
+    "editorSheetStatus.testsTimedOut": "Час виконання тестів вичерпано",
+    "editorSheetStatus.tapForDetails": "Торкніться, щоб дізнатися більше",
+    "editorSheetStatus.testRunCancelled": "Запуск тестів скасовано",
+    "editorSheetStatus.testsCouldNotRun": "Тести не вдалося запустити",
+    "editorSheetStatus.tryAgain": "Спробуйте ще раз",
+    "editorSheetStatus.somethingWentWrong": "Щось пішло не так",
+    "editorSheetStatus.revertingFiles": "Повертаємо файли…",
+    "editorSheetStatus.submitting": "Надсилаємо…"
   }
 }

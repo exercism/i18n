@@ -2966,5 +2966,39 @@
     "vimModes.visualLine": "وضع السطر المرئي",
     "vimModes.visualBlock": "وضع الكتلة المرئية",
     "vimModes.replace": "وضع الاستبدال"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "التعليمات والاختبارات والمساعدة",
+    "editorSheet.showPanels": "إظهار اللوحات",
+    "editorSheet.expandPanels": "توسيع اللوحات",
+    "editorSheet.collapsePanels": "طي اللوحات"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "لم يتم تشغيل الاختبارات بعد",
+    "editorSheetStatus.runThemToCheckYourCode": "تحقق مما إذا كان الكود يعمل",
+    "editorSheetStatus.runningTests": "جارٍ تشغيل الاختبارات…",
+    "editorSheetStatus.thisTakesAFewSeconds": "سيستغرق هذا بضع ثوانٍ",
+    "editorSheetStatus.thisTakesAMoment": "سيستغرق هذا لحظة",
+    "editorSheetStatus.allTestsPassed": "نجحت جميع الاختبارات",
+    "editorSheetStatus.readyToSubmit": "جاهز للإرسال",
+    "editorSheetStatus.codeChangedSince": "تغيّر الكود الخاص بك",
+    "editorSheetStatus.testsFailing_zero": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailing_one": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailing_two": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailing_few": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailing_many": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailing_other": "الاختبارات الفاشلة: {{count}} من {{total}}",
+    "editorSheetStatus.testsFailed": "فشلت بعض الاختبارات",
+    "editorSheetStatus.tapToSeeWhy": "اضغط لمعرفة السبب",
+    "editorSheetStatus.codeDidNotRun": "لم يعمل الكود الخاص بك",
+    "editorSheetStatus.tapToSeeTheError": "اضغط لرؤية الخطأ",
+    "editorSheetStatus.testsTimedOut": "انتهت مهلة الاختبارات",
+    "editorSheetStatus.tapForDetails": "اضغط للتفاصيل",
+    "editorSheetStatus.testRunCancelled": "أُلغي تشغيل الاختبارات",
+    "editorSheetStatus.testsCouldNotRun": "تعذّر تشغيل الاختبارات",
+    "editorSheetStatus.tryAgain": "يرجى المحاولة مرة أخرى",
+    "editorSheetStatus.somethingWentWrong": "حدث خطأ ما",
+    "editorSheetStatus.revertingFiles": "جارٍ استعادة الملفات…",
+    "editorSheetStatus.submitting": "جارٍ الإرسال…"
   }
 }

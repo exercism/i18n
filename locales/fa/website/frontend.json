@@ -2690,5 +2690,35 @@
     "vimModes.visualLine": "حالت خط بصری",
     "vimModes.visualBlock": "حالت بلوک بصری",
     "vimModes.replace": "حالت جایگزینی"
+  },
+  "components/editor/EditorSheet.tsx": {
+    "editorSheet.panels": "دستورالعمل‌ها، تست‌ها و راهنما",
+    "editorSheet.showPanels": "نمایش پنل‌ها",
+    "editorSheet.expandPanels": "باز کردن پنل‌ها",
+    "editorSheet.collapsePanels": "جمع کردن پنل‌ها"
+  },
+  "components/editor/EditorSheetStatus.tsx": {
+    "editorSheetStatus.testsNotRunYet": "تست‌ها هنوز اجرا نشده‌اند",
+    "editorSheetStatus.runThemToCheckYourCode": "ببینید کدتان کار می‌کند یا نه",
+    "editorSheetStatus.runningTests": "در حال اجرای تست‌ها…",
+    "editorSheetStatus.thisTakesAFewSeconds": "چند ثانیه طول می‌کشد",
+    "editorSheetStatus.thisTakesAMoment": "یک لحظه طول می‌کشد",
+    "editorSheetStatus.allTestsPassed": "همه‌ی تست‌ها پاس شدند",
+    "editorSheetStatus.readyToSubmit": "آماده‌ی ارسال",
+    "editorSheetStatus.codeChangedSince": "کدتان تغییر کرده است",
+    "editorSheetStatus.testsFailing_one": "{{count}} از {{total}} تست ناموفق است",
+    "editorSheetStatus.testsFailing_other": "{{count}} از {{total}} تست ناموفق است",
+    "editorSheetStatus.testsFailed": "برخی از تست‌ها ناموفق بودند",
+    "editorSheetStatus.tapToSeeWhy": "برای دیدن دلیل ضربه بزنید",
+    "editorSheetStatus.codeDidNotRun": "کدتان اجرا نشد",
+    "editorSheetStatus.tapToSeeTheError": "برای دیدن خطا ضربه بزنید",
+    "editorSheetStatus.testsTimedOut": "مهلت اجرای تست‌ها به پایان رسید",
+    "editorSheetStatus.tapForDetails": "برای جزئیات ضربه بزنید",
+    "editorSheetStatus.testRunCancelled": "اجرای تست لغو شد",
+    "editorSheetStatus.testsCouldNotRun": "تست‌ها اجرا نشدند",
+    "editorSheetStatus.tryAgain": "لطفاً دوباره تلاش کنید",
+    "editorSheetStatus.somethingWentWrong": "مشکلی پیش آمد",
+    "editorSheetStatus.revertingFiles": "در حال بازگرداندن فایل‌ها…",
+    "editorSheetStatus.submitting": "در حال ارسال…"
   }
 }
