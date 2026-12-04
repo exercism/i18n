@@ -434,5 +434,7 @@
   "concept:loops:name": "Cicli",
   "concept:loops:blurb": "Impara a ripetere il codice in Tcl con i cicli while, for e foreach e a controllare il flusso di iterazione con break e continue.",
   "concept:string-comparison:name": "Confronto di stringhe",
-  "concept:string-comparison:blurb": "Confronta le stringhe con gli operatori di expr e con string equal/compare, e convalida le classi di caratteri con string is."
+  "concept:string-comparison:blurb": "Confronta le stringhe con gli operatori di expr e con string equal/compare, e convalida le classi di caratteri con string is.",
+  "concept:procedures:name": "Procedure",
+  "concept:procedures:blurb": "Impara a definire procedure Tcl flessibili con valori predefiniti dei parametri, argomenti variadici, return anticipato e ispezione a runtime tramite info args e info default."
 }

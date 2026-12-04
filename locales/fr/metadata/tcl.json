@@ -434,5 +434,7 @@
   "concept:loops:name": "Boucles",
   "concept:loops:blurb": "Apprends à répéter du code en Tcl avec les boucles while, for et foreach, et à contrôler le déroulement de l'itération avec break et continue.",
   "concept:string-comparison:name": "Comparaison de chaînes de caractères",
-  "concept:string-comparison:blurb": "Compare des chaînes de caractères à l'aide des opérateurs expr et des commandes string equal et string compare, et valide les classes de caractères avec string is."
+  "concept:string-comparison:blurb": "Compare des chaînes de caractères à l'aide des opérateurs expr et des commandes string equal et string compare, et valide les classes de caractères avec string is.",
+  "concept:procedures:name": "Procédures",
+  "concept:procedures:blurb": "Apprends à définir des procédures Tcl flexibles, avec des valeurs par défaut pour les paramètres, des arguments variadiques, un retour anticipé et une inspection à l'exécution grâce à `info args` et `info default`."
 }

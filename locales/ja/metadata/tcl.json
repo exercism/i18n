@@ -434,5 +434,7 @@
   "concept:loops:name": "ループ",
   "concept:loops:blurb": "Tclで`while`ループ、`for`ループ、`foreach`ループを使ってコードを繰り返す方法と、`break`と`continue`で繰り返しの流れを制御する方法を学びます。",
   "concept:string-comparison:name": "文字列の比較",
-  "concept:string-comparison:blurb": "`expr`演算子と`string equal`/`string compare`で文字列を比較し、`string is`で文字クラスを検証します。"
+  "concept:string-comparison:blurb": "`expr`演算子と`string equal`/`string compare`で文字列を比較し、`string is`で文字クラスを検証します。",
+  "concept:procedures:name": "プロシージャ",
+  "concept:procedures:blurb": "仮引数のデフォルト値、可変長引数、早期リターン、そして`info args`と`info default`による実行時の情報取得を備えた、柔軟なTclプロシージャの定義方法を学びます。"
 }

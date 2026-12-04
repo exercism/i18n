@@ -680,6 +680,11 @@ This page is generated from [the index](../../json/pt-PT/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/pt-PT/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/pt-PT/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
 
+### Procedures (Procedimentos)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/pt-PT/content/18/d5/750e0aa689e528331eeb831b549383259dd8.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/about.md)): [Latest](../../../locales/pt-PT/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
+
 ### Quoting and Substitution (Aspas e substituição)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/pt-PT/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)

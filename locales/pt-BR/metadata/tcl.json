@@ -434,5 +434,7 @@
   "concept:loops:name": "Laços",
   "concept:loops:blurb": "Aprenda a repetir código em Tcl usando laços while, for e foreach e a controlar o fluxo da iteração com break e continue.",
   "concept:string-comparison:name": "Comparação de strings",
-  "concept:string-comparison:blurb": "Compare strings com os operadores do expr e com string equal/compare, e valide classes de caracteres com string is."
+  "concept:string-comparison:blurb": "Compare strings com os operadores do expr e com string equal/compare, e valide classes de caracteres com string is.",
+  "concept:procedures:name": "Procedimentos",
+  "concept:procedures:blurb": "Aprenda a definir procedimentos Tcl flexíveis, com valores padrão nos parâmetros, número variável de argumentos, retorno antecipado e inspeção em tempo de execução com info args e info default."
 }

@@ -434,5 +434,7 @@
   "concept:loops:name": "迴圈",
   "concept:loops:blurb": "學習如何在 Tcl 中使用 while、for 和 foreach 迴圈重複執行程式碼，並用 break 和 continue 控制疊代流程。",
   "concept:string-comparison:name": "字串比較",
-  "concept:string-comparison:blurb": "使用 expr 運算子與 string equal/compare 比較字串，並用 string is 驗證字元類別。"
+  "concept:string-comparison:blurb": "使用 expr 運算子與 string equal/compare 比較字串，並用 string is 驗證字元類別。",
+  "concept:procedures:name": "程序",
+  "concept:procedures:blurb": "學習如何定義靈活的 Tcl 程序：使用預設參數值、可變長度引數、提早回傳，並透過 info args 和 info default 在執行期檢查。"
 }

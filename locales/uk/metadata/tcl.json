@@ -434,5 +434,7 @@
   "concept:loops:name": "Цикли",
   "concept:loops:blurb": "Дізнаймося, як повторювати код у Tcl за допомогою циклів while, for і foreach, а також керувати перебігом ітерації за допомогою break і continue.",
   "concept:string-comparison:name": "Порівняння рядків тексту",
-  "concept:string-comparison:blurb": "Порівнюємо рядки тексту за допомогою операторів expr і команд string equal/string compare та перевіряємо класи символів за допомогою string is."
+  "concept:string-comparison:blurb": "Порівнюємо рядки тексту за допомогою операторів expr і команд string equal/string compare та перевіряємо класи символів за допомогою string is.",
+  "concept:procedures:name": "Процедури",
+  "concept:procedures:blurb": "Навчіться визначати гнучкі процедури Tcl з типовими значеннями параметрів, варіативними аргументами, достроковим поверненням і перевіркою під час виконання через `info args` та `info default`."
 }

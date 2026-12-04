@@ -434,5 +434,7 @@
   "concept:loops:name": "Ciklusok",
   "concept:loops:blurb": "Tanuld meg, hogyan ismételhetsz kódot Tcl-ben while, for és foreach ciklusokkal, és hogyan szabályozhatod az iteráció menetét a break és continue utasításokkal.",
   "concept:string-comparison:name": "Stringek összehasonlítása",
-  "concept:string-comparison:blurb": "Hasonlítsd össze a stringeket az expr operátoraival, valamint a string equal és string compare parancsokkal, és ellenőrizd a karakterosztályokat a string is paranccsal."
+  "concept:string-comparison:blurb": "Hasonlítsd össze a stringeket az expr operátoraival, valamint a string equal és string compare parancsokkal, és ellenőrizd a karakterosztályokat a string is paranccsal.",
+  "concept:procedures:name": "Eljárások",
+  "concept:procedures:blurb": "Tanuld meg, hogyan definiálhatsz rugalmas Tcl-eljárásokat alapértelmezett paraméterértékekkel, változó számú argumentummal, korai visszatéréssel, valamint futásidejű vizsgálattal az info args és az info default segítségével."
 }

@@ -434,5 +434,7 @@
   "concept:loops:name": "Schleifen",
   "concept:loops:blurb": "Lerne, wie du in Tcl Code mit while-, for- und foreach-Schleifen wiederholst und den Ablauf einer Iteration mit break und continue steuerst.",
   "concept:string-comparison:name": "String-Vergleich",
-  "concept:string-comparison:blurb": "Vergleiche Strings mit den Operatoren von expr sowie mit string equal/compare und prüfe Zeichenklassen mit string is."
+  "concept:string-comparison:blurb": "Vergleiche Strings mit den Operatoren von expr sowie mit string equal/compare und prüfe Zeichenklassen mit string is.",
+  "concept:procedures:name": "Prozeduren",
+  "concept:procedures:blurb": "Lerne, wie du flexible Tcl-Prozeduren mit Standardwerten für Parameter, variadischen Argumenten, frühzeitiger Rückkehr aus der Prozedur und Laufzeitprüfung über info args und info default definierst."
 }

@@ -434,5 +434,7 @@
   "concept:loops:name": "Βρόχοι",
   "concept:loops:blurb": "Μάθε πώς να επαναλαμβάνεις κώδικα στην Tcl χρησιμοποιώντας βρόχους while, for και foreach, και να ελέγχεις τη ροή της επανάληψης με break και continue.",
   "concept:string-comparison:name": "Σύγκριση συμβολοσειρών",
-  "concept:string-comparison:blurb": "Σύγκρινε συμβολοσειρές με τους τελεστές του expr και με τα string equal/compare, και επικύρωσε κλάσεις χαρακτήρων με το string is."
+  "concept:string-comparison:blurb": "Σύγκρινε συμβολοσειρές με τους τελεστές του expr και με τα string equal/compare, και επικύρωσε κλάσεις χαρακτήρων με το string is.",
+  "concept:procedures:name": "Διαδικασίες",
+  "concept:procedures:blurb": "Μάθε να ορίζεις ευέλικτες διαδικασίες Tcl με προεπιλεγμένες τιμές παραμέτρων, μεταβλητό αριθμό ορισμάτων, πρόωρη επιστροφή και επιθεώρηση κατά την εκτέλεση μέσω των info args και info default."
 }

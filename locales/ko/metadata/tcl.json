@@ -434,5 +434,7 @@
   "concept:loops:name": "루프",
   "concept:loops:blurb": "Tcl에서 while, for, foreach 루프로 코드를 반복하는 방법을 배우고, break와 continue로 반복 흐름을 제어해 봐요.",
   "concept:string-comparison:name": "문자열 비교",
-  "concept:string-comparison:blurb": "expr 연산자와 string equal/compare로 문자열을 비교하고, string is로 문자 클래스를 검증해요."
+  "concept:string-comparison:blurb": "expr 연산자와 string equal/compare로 문자열을 비교하고, string is로 문자 클래스를 검증해요.",
+  "concept:procedures:name": "프로시저",
+  "concept:procedures:blurb": "기본 매개변수 값, 가변 인자, 조기 반환, 그리고 info args와 info default를 통한 런타임 검사를 활용해 유연한 Tcl 프로시저를 정의하는 방법을 배워요."
 }

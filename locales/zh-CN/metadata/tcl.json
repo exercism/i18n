@@ -434,5 +434,7 @@
   "concept:loops:name": "循环",
   "concept:loops:blurb": "学习如何在 Tcl 中用 while、for 和 foreach 循环重复代码，并用 break 和 continue 控制迭代流程。",
   "concept:string-comparison:name": "字符串比较",
-  "concept:string-comparison:blurb": "使用 expr 运算符和 string equal/compare 来比较字符串，并用 string is 验证字符类别。"
+  "concept:string-comparison:blurb": "使用 expr 运算符和 string equal/compare 来比较字符串，并用 string is 验证字符类别。",
+  "concept:procedures:name": "过程",
+  "concept:procedures:blurb": "学习如何定义灵活的 Tcl 过程：带默认值的形参、可变数量的实参、提前返回，以及通过 info args 和 info default 在运行时进行检查。"
 }

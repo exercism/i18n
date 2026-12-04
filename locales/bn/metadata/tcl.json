@@ -434,5 +434,7 @@
   "concept:loops:name": "লুপ",
   "concept:loops:blurb": "Tcl-এ while, for আর foreach লুপ ব্যবহার করে কীভাবে কোড পুনরাবৃত্তি করতে হয় তা শিখুন, এবং break ও continue দিয়ে ইটারেশনের প্রবাহ নিয়ন্ত্রণ করুন।",
   "concept:string-comparison:name": "স্ট্রিং তুলনা",
-  "concept:string-comparison:blurb": "expr অপারেটর আর string equal/compare দিয়ে স্ট্রিং তুলনা করুন এবং string is দিয়ে ক্যারেক্টার ক্লাস যাচাই করুন।"
+  "concept:string-comparison:blurb": "expr অপারেটর আর string equal/compare দিয়ে স্ট্রিং তুলনা করুন এবং string is দিয়ে ক্যারেক্টার ক্লাস যাচাই করুন।",
+  "concept:procedures:name": "প্রোসিডিউর",
+  "concept:procedures:blurb": "ডিফল্ট প্যারামিটার মান, ভ্যারিয়েবল সংখ্যক আর্গুমেন্ট, আগেভাগে রিটার্ন এবং info args ও info default দিয়ে রানটাইম পরিদর্শনসহ নমনীয় Tcl প্রোসিডিউর ডিফাইন করা শিখুন।"
 }
