@@ -438,5 +438,7 @@
   "concept:procedures:name": "Prozeduren",
   "concept:procedures:blurb": "Lerne, wie du flexible Tcl-Prozeduren mit Standardwerten für Parameter, variadischen Argumenten, frühzeitiger Rückkehr aus der Prozedur und Laufzeitprüfung über info args und info default definierst.",
   "concept:list-iteration:name": "Listeniteration",
-  "concept:list-iteration:blurb": "Lerne, Listen mit foreach, lmap, lfilter und lseq zu iterieren, zu transformieren, zu filtern und zu erzeugen, auch über mehrere Variablen und mehrere Listen hinweg."
+  "concept:list-iteration:blurb": "Lerne, Listen mit foreach, lmap, lfilter und lseq zu iterieren, zu transformieren, zu filtern und zu erzeugen, auch über mehrere Variablen und mehrere Listen hinweg.",
+  "concept:dictionaries:name": "Wörterbücher",
+  "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst, durchläufst, transformierst und verschachtelst."
 }

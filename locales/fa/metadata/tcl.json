@@ -438,5 +438,7 @@
   "concept:procedures:name": "رویه",
   "concept:procedures:blurb": "بیاموزید چگونه رویه‌های منعطف Tcl را با مقادیر پیش‌فرض پارامترها، آرگومان‌های با تعداد متغیر، بازگشت زودهنگام و بررسی در زمان اجرا به کمک `info args` و `info default` تعریف کنید.",
   "concept:list-iteration:name": "پیمایش لیست",
-  "concept:list-iteration:blurb": "یاد بگیرید چگونه با foreach چندمتغیره و چندلیستی و همچنین lmap، lfilter و lseq لیست‌ها را پیمایش، تبدیل، فیلتر و تولید کنید."
+  "concept:list-iteration:blurb": "یاد بگیرید چگونه با foreach چندمتغیره و چندلیستی و همچنین lmap، lfilter و lseq لیست‌ها را پیمایش، تبدیل، فیلتر و تولید کنید.",
+  "concept:dictionaries:name": "دیکشنری",
+  "concept:dictionaries:blurb": "نحوه‌ی ساخت، پرس‌وجو، به‌روزرسانی، پیمایش، تبدیل و تودرتو کردن نگاشت‌های کلید-مقدار را با دیکشنری‌های Tcl یاد بگیرید."
 }

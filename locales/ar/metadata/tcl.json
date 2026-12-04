@@ -438,5 +438,7 @@
   "concept:procedures:name": "الإجراءات",
   "concept:procedures:blurb": "تعلّم كيف تُعرّف إجراءات Tcl مرنة بقيم افتراضية للمعاملات، ووسائط متغيرة العدد، وإرجاع مبكر، وفحص في وقت التشغيل عبر `info args` و`info default`.",
   "concept:list-iteration:name": "تكرار المصفوفات",
-  "concept:list-iteration:blurb": "تعلّم كيفية التكرار عبر المصفوفات وتحويلها وترشيحها وإنشائها باستخدام `foreach` متعدد المتغيرات والمصفوفات، و`lmap`، و`lfilter`، و`lseq`."
+  "concept:list-iteration:blurb": "تعلّم كيفية التكرار عبر المصفوفات وتحويلها وترشيحها وإنشائها باستخدام `foreach` متعدد المتغيرات والمصفوفات، و`lmap`، و`lfilter`، و`lseq`.",
+  "concept:dictionaries:name": "القواميس",
+  "concept:dictionaries:blurb": "تعلّم كيفية إنشاء تعيينات المفتاح والقيمة واستعلامها وتحديثها والتكرار عليها وتحويلها وتداخلها باستخدام قواميس Tcl."
 }

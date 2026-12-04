@@ -438,5 +438,7 @@
   "concept:procedures:name": "프로시저",
   "concept:procedures:blurb": "기본 매개변수 값, 가변 인자, 조기 반환, 그리고 info args와 info default를 통한 런타임 검사를 활용해 유연한 Tcl 프로시저를 정의하는 방법을 배워요.",
   "concept:list-iteration:name": "배열 순회",
-  "concept:list-iteration:blurb": "여러 변수와 여러 배열을 다루는 foreach, lmap, lfilter, lseq를 사용해 배열을 순회하고 변환하고 필터링하고 생성하는 방법을 배워요."
+  "concept:list-iteration:blurb": "여러 변수와 여러 배열을 다루는 foreach, lmap, lfilter, lseq를 사용해 배열을 순회하고 변환하고 필터링하고 생성하는 방법을 배워요.",
+  "concept:dictionaries:name": "딕셔너리",
+  "concept:dictionaries:blurb": "Tcl 딕셔너리로 키-값 매핑을 만들고 조회하고 갱신하고 반복하고 변환하고 중첩하는 방법을 배워요."
 }

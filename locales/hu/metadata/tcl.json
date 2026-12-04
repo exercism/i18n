@@ -438,5 +438,7 @@
   "concept:procedures:name": "Eljárások",
   "concept:procedures:blurb": "Tanuld meg, hogyan definiálhatsz rugalmas Tcl-eljárásokat alapértelmezett paraméterértékekkel, változó számú argumentummal, korai visszatéréssel, valamint futásidejű vizsgálattal az info args és az info default segítségével.",
   "concept:list-iteration:name": "Listaiteráció",
-  "concept:list-iteration:blurb": "Tanuld meg, hogyan lehet listákat iterálni, átalakítani, szűrni és létrehozni többváltozós és többlistás foreach, lmap, lfilter és lseq használatával."
+  "concept:list-iteration:blurb": "Tanuld meg, hogyan lehet listákat iterálni, átalakítani, szűrni és létrehozni többváltozós és többlistás foreach, lmap, lfilter és lseq használatával.",
+  "concept:dictionaries:name": "Szótárak",
+  "concept:dictionaries:blurb": "Tanuld meg, hogyan hozhatsz létre, kérdezhetsz le, frissíthetsz, iterálhatsz, alakíthatsz át és ágyazhatsz egymásba kulcs-érték leképezéseket a Tcl szótáraival."
 }

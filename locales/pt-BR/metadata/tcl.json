@@ -438,5 +438,7 @@
   "concept:procedures:name": "Procedimentos",
   "concept:procedures:blurb": "Aprenda a definir procedimentos Tcl flexíveis, com valores padrão nos parâmetros, número variável de argumentos, retorno antecipado e inspeção em tempo de execução com info args e info default.",
   "concept:list-iteration:name": "Iteração de listas",
-  "concept:list-iteration:blurb": "Aprenda a iterar, transformar, filtrar e gerar listas usando foreach com múltiplas variáveis e múltiplas listas, lmap, lfilter e lseq."
+  "concept:list-iteration:blurb": "Aprenda a iterar, transformar, filtrar e gerar listas usando foreach com múltiplas variáveis e múltiplas listas, lmap, lfilter e lseq.",
+  "concept:dictionaries:name": "Dicionários",
+  "concept:dictionaries:blurb": "Aprenda a criar, consultar, atualizar e transformar mapeamentos de chave-valor com dicionários do Tcl, além de iterar sobre eles e aninhá-los."
 }

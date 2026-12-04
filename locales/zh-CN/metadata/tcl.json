@@ -438,5 +438,7 @@
   "concept:procedures:name": "过程",
   "concept:procedures:blurb": "学习如何定义灵活的 Tcl 过程：带默认值的形参、可变数量的实参、提前返回，以及通过 info args 和 info default 在运行时进行检查。",
   "concept:list-iteration:name": "数组迭代",
-  "concept:list-iteration:blurb": "学习如何使用支持多个变量和多个数组的 foreach、lmap、lfilter 和 lseq 来迭代、转换、过滤和生成数组。"
+  "concept:list-iteration:blurb": "学习如何使用支持多个变量和多个数组的 foreach、lmap、lfilter 和 lseq 来迭代、转换、过滤和生成数组。",
+  "concept:dictionaries:name": "字典",
+  "concept:dictionaries:blurb": "学习如何使用 Tcl 字典创建、查询、更新、迭代、转换和嵌套键值映射。"
 }

@@ -438,5 +438,7 @@
   "concept:procedures:name": "प्रोसीजर",
   "concept:procedures:blurb": "लचीले Tcl प्रोसीजर बनाना सीखिए, जिनमें डिफाल्ट पैरामीटर वैल्यू, वेरिएडिक आर्गुमेंट, समय से पहले लौटना और info args तथा info default की मदद से रनटाइम पर जाँच शामिल है।",
   "concept:list-iteration:name": "ऐरे इटरेशन",
-  "concept:list-iteration:blurb": "बहु-वेरिएबल और बहु-ऐरे वाले foreach, lmap, lfilter और lseq की मदद से ऐरे पर इटरेशन करना, उन्हें बदलना, फिल्टर करना और नए ऐरे बनाना सीखिए।"
+  "concept:list-iteration:blurb": "बहु-वेरिएबल और बहु-ऐरे वाले foreach, lmap, lfilter और lseq की मदद से ऐरे पर इटरेशन करना, उन्हें बदलना, फिल्टर करना और नए ऐरे बनाना सीखिए।",
+  "concept:dictionaries:name": "डिक्शनरी",
+  "concept:dictionaries:blurb": "Tcl डिक्शनरी का उपयोग करके की-वैल्यू मैपिंग बनाना, क्वेरी करना, अपडेट करना, इटरेशन करना, ट्रांसफॉर्म करना और नेस्ट करना सीखिए।"
 }

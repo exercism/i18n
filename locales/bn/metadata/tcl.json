@@ -438,5 +438,7 @@
   "concept:procedures:name": "প্রোসিডিউর",
   "concept:procedures:blurb": "ডিফল্ট প্যারামিটার মান, ভ্যারিয়েবল সংখ্যক আর্গুমেন্ট, আগেভাগে রিটার্ন এবং info args ও info default দিয়ে রানটাইম পরিদর্শনসহ নমনীয় Tcl প্রোসিডিউর ডিফাইন করা শিখুন।",
   "concept:list-iteration:name": "অ্যারে ইটারেশন",
-  "concept:list-iteration:blurb": "মাল্টি-ভ্যারিয়েবল ও মাল্টি-লিস্ট foreach, lmap, lfilter এবং lseq ব্যবহার করে অ্যারে ইটারেট, ট্রান্সফর্ম, ফিল্টার ও জেনারেট করা শিখুন।"
+  "concept:list-iteration:blurb": "মাল্টি-ভ্যারিয়েবল ও মাল্টি-লিস্ট foreach, lmap, lfilter এবং lseq ব্যবহার করে অ্যারে ইটারেট, ট্রান্সফর্ম, ফিল্টার ও জেনারেট করা শিখুন।",
+  "concept:dictionaries:name": "ডিকশনারি",
+  "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট, ইটারেশন, রূপান্তর ও নেস্ট করা শিখুন।"
 }

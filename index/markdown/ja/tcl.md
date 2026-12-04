@@ -671,6 +671,11 @@ This page is generated from [the index](../../json/ja/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ja/content/c8/2d/44a244fb23bf200ec119e4a55cf08c532865.md)
   - [`b95432cfa3`](../../../locales/ja/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
+### Dictionaries (辞書)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/ja/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/ja/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
+
 ### List Iteration (配列の繰り返し)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/ja/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
