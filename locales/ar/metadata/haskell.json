@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "نفّذ ترميز الكمية متغيرة الطول وفك ترميزها.",
   "exercise:variable-length-quantity:source": "مطوّر مسكين في Splice اضطر إلى تنفيذ ترميز MIDI وفك ترميزه.",
   "exercise:tree-building:name": "بناء الشجرة",
-  "exercise:tree-building:blurb": "أعد هيكلة خوارزمية بناء شجرة."
+  "exercise:tree-building:blurb": "أعد هيكلة خوارزمية بناء شجرة.",
+  "exercise:eliuds-eggs:name": "بيض Eliud",
+  "exercise:eliuds-eggs:blurb": "ساعد Eliud في إحصاء البيض في قنّ دجاجها عبر عدّ البتات ذات القيمة 1 في التمثيل الثنائي.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

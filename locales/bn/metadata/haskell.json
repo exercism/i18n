@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "ভ্যারিয়েবল লেংথ কোয়ান্টিটি এনকোডিং ও ডিকোডিং বাস্তবায়ন করুন।",
   "exercise:variable-length-quantity:source": "একজন বেচারা Splice ডেভেলপার, যাকে MIDI এনকোডিং/ডিকোডিং বাস্তবায়ন করতে হয়েছিল।",
   "exercise:tree-building:name": "ট্রি বিল্ডিং",
-  "exercise:tree-building:blurb": "একটি ট্রি বিল্ডিং অ্যালগরিদম রিফ্যাক্টর করুন।"
+  "exercise:tree-building:blurb": "একটি ট্রি বিল্ডিং অ্যালগরিদম রিফ্যাক্টর করুন।",
+  "exercise:eliuds-eggs:name": "এলিউদের ডিম",
+  "exercise:eliuds-eggs:blurb": "বাইনারি রূপে 1 বিটের সংখ্যা গুনে এলিউদকে তার মুরগির খাঁচার ডিমের সংখ্যা গণনা করতে সাহায্য করুন।",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

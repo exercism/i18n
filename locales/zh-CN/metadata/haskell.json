@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "实现可变长度数量的编码和解码。",
   "exercise:variable-length-quantity:source": "出自一位可怜的 Splice 开发者，他不得不实现 MIDI 的编码和解码。",
   "exercise:tree-building:name": "构建树",
-  "exercise:tree-building:blurb": "重构一个构建树的算法。"
+  "exercise:tree-building:blurb": "重构一个构建树的算法。",
+  "exercise:eliuds-eggs:name": "Eliud 的蛋",
+  "exercise:eliuds-eggs:blurb": "帮助 Eliud 统计二进制表示中 1 的个数，数出她鸡舍里有多少个鸡蛋。",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

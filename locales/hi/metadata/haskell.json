@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "वेरिएबल लंबाई की मात्रा की एन्कोडिंग और डिकोडिंग लागू कीजिए।",
   "exercise:variable-length-quantity:source": "एक बेचारा Splice डेवलपर, जिसे MIDI की एन्कोडिंग/डिकोडिंग लागू करनी पड़ी।",
   "exercise:tree-building:name": "ट्री निर्माण",
-  "exercise:tree-building:blurb": "ट्री बनाने वाले एल्गोरिदम को रीफैक्टर कीजिए।"
+  "exercise:tree-building:blurb": "ट्री बनाने वाले एल्गोरिदम को रीफैक्टर कीजिए।",
+  "exercise:eliuds-eggs:name": "Eliud के अंडे",
+  "exercise:eliuds-eggs:blurb": "बाइनरी रूप में 1 बिट की संख्या गिनकर Eliud को उसके मुर्गीघर के अंडे गिनने में मदद कीजिए।",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

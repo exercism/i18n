@@ -391,5 +391,8 @@
   "exercise:variable-length-quantity:blurb": "Implémente l'encodage et le décodage de quantités de longueur variable.",
   "exercise:variable-length-quantity:source": "Un pauvre développeur de Splice obligé d'implémenter l'encodage et le décodage MIDI.",
   "exercise:tree-building:name": "Construction d'un arbre",
-  "exercise:tree-building:blurb": "Réécris un algorithme de construction d'arbre."
+  "exercise:tree-building:blurb": "Réécris un algorithme de construction d'arbre.",
+  "exercise:eliuds-eggs:name": "Les œufs d'Eliud",
+  "exercise:eliuds-eggs:blurb": "Aide Eliud à compter le nombre d'œufs dans son poulailler en comptant le nombre de bits à 1 dans une représentation binaire.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

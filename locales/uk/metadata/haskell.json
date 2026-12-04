@@ -391,5 +391,8 @@
   "exercise:variable-length-quantity:blurb": "Реалізуйте кодування та декодування величин змінної довжини.",
   "exercise:variable-length-quantity:source": "Бідолашний розробник зі Splice, якому довелося реалізувати кодування й декодування MIDI.",
   "exercise:tree-building:name": "Побудова дерева",
-  "exercise:tree-building:blurb": "Зробіть рефакторинг алгоритму побудови дерева."
+  "exercise:tree-building:blurb": "Зробіть рефакторинг алгоритму побудови дерева.",
+  "exercise:eliuds-eggs:name": "Яйця Еліуда",
+  "exercise:eliuds-eggs:blurb": "Допоможіть Еліуд порахувати кількість яєць у її курнику, порахувавши кількість одиничних бітів у двійковому поданні.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

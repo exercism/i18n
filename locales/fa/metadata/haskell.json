@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "رمزگذاری و رمزگشایی کمیت با طول متغیر را پیاده‌سازی کنید.",
   "exercise:variable-length-quantity:source": "یک توسعه‌دهنده‌ی بیچاره در Splice که مجبور شده رمزگذاری و رمزگشایی MIDI را پیاده‌سازی کند.",
   "exercise:tree-building:name": "ساخت درخت",
-  "exercise:tree-building:blurb": "یک الگوریتم ساخت درخت را بازآرایی کنید."
+  "exercise:tree-building:blurb": "یک الگوریتم ساخت درخت را بازآرایی کنید.",
+  "exercise:eliuds-eggs:name": "تخم‌های الیود",
+  "exercise:eliuds-eggs:blurb": "به الیود کمک کنید تا با شمردن تعداد بیت‌های ۱ در نمایش دودویی، تعداد تخم‌مرغ‌های مرغدانی‌اش را بشمارد.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

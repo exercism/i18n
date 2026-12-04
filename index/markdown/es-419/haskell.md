@@ -167,6 +167,11 @@ This page is generated from [the index](../../json/es-419/haskell.json) by `scri
   - [`1ced9f6448`](../../../locales/es-419/content/1c/ed/9f6448fe01d161c198f319d659406de08d2c.md)
 - `introduction.md` ([English](https://github.com/exercism/haskell/blob/main/exercises/practice/dominoes/.docs/introduction.md)): [Latest](../../../locales/es-419/content/df/24/8c2116efac6352f52bd2a18b665ceba16433.md)
 
+### Eliud's Eggs (Los huevos de Eliud)
+
+- `instructions.md` ([English](https://github.com/exercism/haskell/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/es-419/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
+- `introduction.md` ([English](https://github.com/exercism/haskell/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/es-419/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
+
 ### ETL
 
 - `instructions.md` ([English](https://github.com/exercism/haskell/blob/main/exercises/practice/etl/.docs/instructions.md)): [Latest](../../../locales/es-419/content/80/28/63b5405bcf80186009792ed7c54ccb8d797e.md)

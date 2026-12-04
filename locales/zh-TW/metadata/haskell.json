@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "實作可變長度數量的編碼與解碼。",
   "exercise:variable-length-quantity:source": "一位可憐的 Splice 開發者不得不實作 MIDI 編碼／解碼。",
   "exercise:tree-building:name": "建立樹狀結構",
-  "exercise:tree-building:blurb": "重構一個建立樹狀結構的演算法。"
+  "exercise:tree-building:blurb": "重構一個建立樹狀結構的演算法。",
+  "exercise:eliuds-eggs:name": "艾利烏的蛋",
+  "exercise:eliuds-eggs:blurb": "透過計算二進位表示中 1 的個數，幫艾利烏數出她的雞舍裡有幾顆蛋。",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

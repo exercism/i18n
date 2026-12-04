@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "가변 길이 수량 인코딩과 디코딩을 구현해요.",
   "exercise:variable-length-quantity:source": "MIDI 인코딩/디코딩을 구현해야 했던 Splice의 가여운 개발자.",
   "exercise:tree-building:name": "트리 구성",
-  "exercise:tree-building:blurb": "트리 구성 알고리즘을 리팩터링해요."
+  "exercise:tree-building:blurb": "트리 구성 알고리즘을 리팩터링해요.",
+  "exercise:eliuds-eggs:name": "Eliud의 달걀",
+  "exercise:eliuds-eggs:blurb": "이진수 표현에서 1인 비트의 개수를 세어, Eliud가 닭장에 있는 달걀의 개수를 셀 수 있도록 도와줘요.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

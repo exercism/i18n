@@ -389,5 +389,8 @@
   "exercise:variable-length-quantity:blurb": "Implementa a codificação e a descodificação de quantidades de comprimento variável.",
   "exercise:variable-length-quantity:source": "Um pobre programador da Splice que teve de implementar a codificação e a descodificação MIDI.",
   "exercise:tree-building:name": "Construção de Árvores",
-  "exercise:tree-building:blurb": "Refatora um algoritmo de construção de árvores."
+  "exercise:tree-building:blurb": "Refatora um algoritmo de construção de árvores.",
+  "exercise:eliuds-eggs:name": "Os Ovos de Eliud",
+  "exercise:eliuds-eggs:blurb": "Ajuda a Eliud a contar o número de ovos do seu galinheiro, contando os bits com valor 1 numa representação binária.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }

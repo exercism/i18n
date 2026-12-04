@@ -391,5 +391,8 @@
   "exercise:variable-length-quantity:blurb": "Υλοποίησε κωδικοποίηση και αποκωδικοποίηση ποσότητας μεταβλητού μήκους.",
   "exercise:variable-length-quantity:source": "Ένας καημένος προγραμματιστής της Splice που έπρεπε να υλοποιήσει κωδικοποίηση/αποκωδικοποίηση MIDI.",
   "exercise:tree-building:name": "Κατασκευή δέντρου",
-  "exercise:tree-building:blurb": "Αναδιαμόρφωσε έναν αλγόριθμο κατασκευής δέντρου."
+  "exercise:tree-building:blurb": "Αναδιαμόρφωσε έναν αλγόριθμο κατασκευής δέντρου.",
+  "exercise:eliuds-eggs:name": "Τα Αυγά του Eliud",
+  "exercise:eliuds-eggs:blurb": "Βοήθησε την Eliud να μετρήσει τον αριθμό των αυγών στο κοτέτσι της μετρώντας πόσα bit είναι 1 σε μια δυαδική αναπαράσταση.",
+  "exercise:eliuds-eggs:source": "Christian Willner, Eric Willigers"
 }
