@@ -334,5 +334,7 @@
   "doc:syllabus:title": "Bash-fogalmak dokumentumai",
   "doc:syllabus:blurb": "A Bash-programozás fogalmai, amelyek a tanulási útvonalon megjelennek",
   "exercise:save-the-cow:name": "Mentsd meg a tehenet",
-  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot."
+  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot.",
+  "concept:associative-arrays:name": "Asszociatív tömbök",
+  "concept:associative-arrays:blurb": "Az asszociatív tömbök string kulcsokat rendelnek értékekhez a bash programokban."
 }

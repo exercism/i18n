@@ -331,5 +331,7 @@
   "doc:resources:title": "موارد مفيدة عن Bash",
   "doc:resources:blurb": "مجموعة من الموارد المفيدة التي تساعدك على إتقان Bash",
   "doc:syllabus:title": "مستندات مفاهيم Bash",
-  "doc:syllabus:blurb": "مفاهيم البرمجة بلغة Bash التي ستظهر في مسار التعلّم"
+  "doc:syllabus:blurb": "مفاهيم البرمجة بلغة Bash التي ستظهر في مسار التعلّم",
+  "concept:associative-arrays:name": "المصفوفات الترابطية",
+  "concept:associative-arrays:blurb": "تربط المصفوفات الترابطية مفاتيح من السلاسل النصية بقيم في برامج bash."
 }

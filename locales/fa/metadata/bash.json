@@ -331,5 +331,7 @@
   "doc:resources:title": "منابع مفید Bash",
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Bash",
   "doc:syllabus:title": "مستندات مفاهیم Bash",
-  "doc:syllabus:blurb": "مفاهیم برنامه‌نویسی Bash که در مسیر یادگیری ارائه می‌شوند"
+  "doc:syllabus:blurb": "مفاهیم برنامه‌نویسی Bash که در مسیر یادگیری ارائه می‌شوند",
+  "concept:associative-arrays:name": "آرایه‌ی انجمنی",
+  "concept:associative-arrays:blurb": "آرایه‌های انجمنی در برنامه‌های bash کلیدهای رشته‌ای را به مقدارها نگاشت می‌کنند."
 }

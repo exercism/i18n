@@ -331,5 +331,7 @@
   "doc:resources:title": "Recursos útiles de Bash",
   "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Bash",
   "doc:syllabus:title": "Documentos de conceptos de Bash",
-  "doc:syllabus:blurb": "Conceptos de programación en Bash que aparecerán en el track de aprendizaje"
+  "doc:syllabus:blurb": "Conceptos de programación en Bash que aparecerán en el track de aprendizaje",
+  "concept:associative-arrays:name": "Arrays asociativos",
+  "concept:associative-arrays:blurb": "Los arrays asociativos asocian claves de tipo string a valores en los programas de bash."
 }

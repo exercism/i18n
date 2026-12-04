@@ -493,8 +493,15 @@ This page is generated from [the index](../../json/fr/bash.json) by `scripts/bui
 
 ### Arrays (Tableaux)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/fr/content/3e/a3/0bf7bc6cf32ac74a0bad9722aaf6143db0a6.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/fr/content/5c/a8/7a7cd4424c25fc3e54d1da8a9265fb7113f3.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/fr/content/24/b0/ce8ebdc09ebc0089278a1ccb57b5ac3579ac.md)
+  - [`3ea30bf7bc`](../../../locales/fr/content/3e/a3/0bf7bc6cf32ac74a0bad9722aaf6143db0a6.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/fr/content/e2/69/2f8349a21261a2b31dff94c66a779e79f5ed.md)
+  - [`5ca87a7cd4`](../../../locales/fr/content/5c/a8/7a7cd4424c25fc3e54d1da8a9265fb7113f3.md)
+
+### Associative Arrays (Tableaux associatifs)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/fr/content/8b/1d/dcd0d9918670771059d60c1d2dc4771cbab8.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/fr/content/da/cb/bbccec1269f5b14ab87d2bdef95353a49696.md)
 
 ### Commands and Arguments (Commandes et arguments)
 
@@ -562,7 +569,8 @@ This page is generated from [the index](../../json/fr/bash.json) by `scripts/bui
 
 ### Bash concept documents (Documents de concepts Bash)
 
-- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/fr/content/81/fe/10d94d8d093b5530f3f5b15d0053cce518f3.md)
+- `SYLLABUS.md` ([English](https://github.com/exercism/bash/blob/main/docs/SYLLABUS.md)): [Latest](../../../locales/fr/content/7e/18/ad5fc9a355b90c75a3e299d079564cee6b6c.md)
+  - [`81fe10d94d`](../../../locales/fr/content/81/fe/10d94d8d093b5530f3f5b15d0053cce518f3.md)
   - [`3474ec1c13`](../../../locales/fr/content/34/74/ec1c1314b49fda6edbdf58bfba1275768bdf.md)
 
 ### Debugging with \`bats\` (Débogue avec \`bats\`)

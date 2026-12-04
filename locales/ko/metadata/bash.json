@@ -331,5 +331,7 @@
   "doc:resources:title": "유용한 Bash 자료",
   "doc:resources:blurb": "Bash를 익히는 데 도움이 되는 유용한 자료 모음",
   "doc:syllabus:title": "Bash 개념 문서",
-  "doc:syllabus:blurb": "학습 트랙에서 다룰 Bash 프로그래밍의 개념"
+  "doc:syllabus:blurb": "학습 트랙에서 다룰 Bash 프로그래밍의 개념",
+  "concept:associative-arrays:name": "연관 배열",
+  "concept:associative-arrays:blurb": "연관 배열은 bash 프로그램에서 문자열 키를 값에 연결해요."
 }

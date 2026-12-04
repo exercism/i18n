@@ -331,5 +331,7 @@
   "doc:resources:title": "役に立つBashのリソース",
   "doc:resources:blurb": "Bashをマスターするのに役立つリソース集",
   "doc:syllabus:title": "Bashの概念ドキュメント",
-  "doc:syllabus:blurb": "学習トラックに登場するBashプログラミングの概念"
+  "doc:syllabus:blurb": "学習トラックに登場するBashプログラミングの概念",
+  "concept:associative-arrays:name": "連想配列",
+  "concept:associative-arrays:blurb": "連想配列は、Bashプログラムで文字列のキーを値に対応付けます。"
 }

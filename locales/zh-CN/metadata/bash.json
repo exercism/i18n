@@ -331,5 +331,7 @@
   "doc:resources:title": "实用的 Bash 资源",
   "doc:resources:blurb": "帮助你掌握 Bash 的实用资源合集",
   "doc:syllabus:title": "Bash 概念文档",
-  "doc:syllabus:blurb": "学习路径中会出现的 Bash 编程概念"
+  "doc:syllabus:blurb": "学习路径中会出现的 Bash 编程概念",
+  "concept:associative-arrays:name": "关联数组",
+  "concept:associative-arrays:blurb": "在 bash 程序中，关联数组把字符串键映射到值。"
 }

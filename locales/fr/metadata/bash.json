@@ -334,5 +334,7 @@
   "doc:syllabus:title": "Documents de concepts Bash",
   "doc:syllabus:blurb": "Les concepts de la programmation Bash qui apparaîtront dans le parcours d'apprentissage",
   "exercise:save-the-cow:name": "Sauve la vache",
-  "exercise:save-the-cow:blurb": "Implémenter un jeu de devinettes de mots."
+  "exercise:save-the-cow:blurb": "Implémenter un jeu de devinettes de mots.",
+  "concept:associative-arrays:name": "Tableaux associatifs",
+  "concept:associative-arrays:blurb": "Les tableaux associatifs associent des clés de type _string_ à des valeurs dans les programmes bash."
 }

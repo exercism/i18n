@@ -331,5 +331,7 @@
   "doc:resources:title": "उपयोगी Bash संसाधन",
   "doc:resources:blurb": "Bash सीखने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह",
   "doc:syllabus:title": "Bash कॉन्सेप्ट दस्तावेज़",
-  "doc:syllabus:blurb": "Bash प्रोग्रामिंग के वे कॉन्सेप्ट जो सीखने के ट्रैक में आएँगे"
+  "doc:syllabus:blurb": "Bash प्रोग्रामिंग के वे कॉन्सेप्ट जो सीखने के ट्रैक में आएँगे",
+  "concept:associative-arrays:name": "एसोसिएटिव ऐरे",
+  "concept:associative-arrays:blurb": "bash प्रोग्रामों में एसोसिएटिव ऐरे स्ट्रिंग की को वैल्यू से जोड़ते हैं।"
 }

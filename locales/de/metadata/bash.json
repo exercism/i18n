@@ -331,5 +331,7 @@
   "doc:resources:title": "Nützliche Bash-Ressourcen",
   "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Bash meistern kannst",
   "doc:syllabus:title": "Bash-Konzeptdokumente",
-  "doc:syllabus:blurb": "Konzepte der Bash-Programmierung, die im Lern-Track vorkommen werden"
+  "doc:syllabus:blurb": "Konzepte der Bash-Programmierung, die im Lern-Track vorkommen werden",
+  "concept:associative-arrays:name": "Assoziative Arrays",
+  "concept:associative-arrays:blurb": "In bash-Programmen ordnen assoziative Arrays String-Schlüsseln Werte zu."
 }

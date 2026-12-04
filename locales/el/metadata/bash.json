@@ -334,5 +334,7 @@
   "doc:syllabus:title": "Έγγραφα εννοιών για τη Bash",
   "doc:syllabus:blurb": "Έννοιες του προγραμματισμού σε Bash που θα εμφανιστούν στη μαθησιακή διαδρομή",
   "exercise:save-the-cow:name": "Σώσε την αγελάδα",
-  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων."
+  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων.",
+  "concept:associative-arrays:name": "Συσχετιζόμενοι Πίνακες",
+  "concept:associative-arrays:blurb": "Οι συσχετιζόμενοι πίνακες αντιστοιχίζουν κλειδιά συμβολοσειρών σε τιμές στα προγράμματα bash."
 }

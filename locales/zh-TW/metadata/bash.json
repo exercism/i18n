@@ -331,5 +331,7 @@
   "doc:resources:title": "實用的 Bash 資源",
   "doc:resources:blurb": "幫助你精通 Bash 的實用資源精選",
   "doc:syllabus:title": "Bash 概念文件",
-  "doc:syllabus:blurb": "學習軌道上會出現的 Bash 程式設計概念"
+  "doc:syllabus:blurb": "學習軌道上會出現的 Bash 程式設計概念",
+  "concept:associative-arrays:name": "關聯陣列",
+  "concept:associative-arrays:blurb": "關聯陣列在 bash 程式中把字串鍵對應到值。"
 }

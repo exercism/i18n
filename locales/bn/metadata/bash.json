@@ -331,5 +331,7 @@
   "doc:resources:title": "কাজের Bash রিসোর্স",
   "doc:resources:blurb": "Bash-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ",
   "doc:syllabus:title": "Bash ধারণা ডকুমেন্ট",
-  "doc:syllabus:blurb": "শেখার ট্র্যাকে যেসব Bash প্রোগ্রামিং ধারণা আসবে"
+  "doc:syllabus:blurb": "শেখার ট্র্যাকে যেসব Bash প্রোগ্রামিং ধারণা আসবে",
+  "concept:associative-arrays:name": "অ্যাসোসিয়েটিভ অ্যারে",
+  "concept:associative-arrays:blurb": "অ্যাসোসিয়েটিভ অ্যারে bash প্রোগ্রামে স্ট্রিং কী (key) থেকে মানে ম্যাপ করে।"
 }
