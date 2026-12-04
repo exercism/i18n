@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "پیمایش لیست",
   "concept:list-iteration:blurb": "یاد بگیرید چگونه با foreach چندمتغیره و چندلیستی و همچنین lmap، lfilter و lseq لیست‌ها را پیمایش، تبدیل، فیلتر و تولید کنید.",
   "concept:dictionaries:name": "دیکشنری",
-  "concept:dictionaries:blurb": "نحوه‌ی ساخت، پرس‌وجو، به‌روزرسانی، پیمایش، تبدیل و تودرتو کردن نگاشت‌های کلید-مقدار را با دیکشنری‌های Tcl یاد بگیرید."
+  "concept:dictionaries:blurb": "نحوه‌ی ساخت، پرس‌وجو، به‌روزرسانی، پیمایش، تبدیل و تودرتو کردن نگاشت‌های کلید-مقدار را با دیکشنری‌های Tcl یاد بگیرید.",
+  "concept:error-handling:name": "مدیریت خطا",
+  "concept:error-handling:blurb": "بیاموزید چگونه در Tcl و با استفاده از `error`، `throw`، `return -code error`، `try` و `catch` خطا ایجاد کنید، آن‌ها را بگیرید و پس از آن‌ها پاک‌سازی کنید."
 }

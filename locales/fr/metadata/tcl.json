@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "Itération sur les listes",
   "concept:list-iteration:blurb": "Apprends à itérer, transformer, filtrer et générer des listes grâce à foreach avec plusieurs variables et plusieurs listes, ainsi qu'à lmap, lfilter et lseq.",
   "concept:dictionaries:name": "Dictionnaires",
-  "concept:dictionaries:blurb": "Apprends à créer, interroger, mettre à jour, parcourir, transformer et imbriquer des associations clé-valeur avec les dictionnaires Tcl."
+  "concept:dictionaries:blurb": "Apprends à créer, interroger, mettre à jour, parcourir, transformer et imbriquer des associations clé-valeur avec les dictionnaires Tcl.",
+  "concept:error-handling:name": "Gestion des erreurs",
+  "concept:error-handling:blurb": "Apprends à lever et à intercepter des erreurs en Tcl, et à nettoyer après elles, avec error, throw, return -code error, try et catch."
 }

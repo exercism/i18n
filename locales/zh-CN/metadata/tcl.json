@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "数组迭代",
   "concept:list-iteration:blurb": "学习如何使用支持多个变量和多个数组的 foreach、lmap、lfilter 和 lseq 来迭代、转换、过滤和生成数组。",
   "concept:dictionaries:name": "字典",
-  "concept:dictionaries:blurb": "学习如何使用 Tcl 字典创建、查询、更新、迭代、转换和嵌套键值映射。"
+  "concept:dictionaries:blurb": "学习如何使用 Tcl 字典创建、查询、更新、迭代、转换和嵌套键值映射。",
+  "concept:error-handling:name": "错误处理",
+  "concept:error-handling:blurb": "学习如何在 Tcl 中使用 error、throw、return -code error、try 和 catch 来抛出、捕获错误，并在错误发生后做好清理。"
 }

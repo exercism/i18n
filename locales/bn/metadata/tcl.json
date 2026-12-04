@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "অ্যারে ইটারেশন",
   "concept:list-iteration:blurb": "মাল্টি-ভ্যারিয়েবল ও মাল্টি-লিস্ট foreach, lmap, lfilter এবং lseq ব্যবহার করে অ্যারে ইটারেট, ট্রান্সফর্ম, ফিল্টার ও জেনারেট করা শিখুন।",
   "concept:dictionaries:name": "ডিকশনারি",
-  "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট, ইটারেশন, রূপান্তর ও নেস্ট করা শিখুন।"
+  "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট, ইটারেশন, রূপান্তর ও নেস্ট করা শিখুন।",
+  "concept:error-handling:name": "এরর হ্যান্ডলিং",
+  "concept:error-handling:blurb": "Tcl-এ error, throw, return -code error, try এবং catch ব্যবহার করে কীভাবে এরর তৈরি করবেন, ধরবেন এবং এররের পরে পরিষ্কার করবেন, তা শিখুন।"
 }

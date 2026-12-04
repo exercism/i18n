@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "تكرار المصفوفات",
   "concept:list-iteration:blurb": "تعلّم كيفية التكرار عبر المصفوفات وتحويلها وترشيحها وإنشائها باستخدام `foreach` متعدد المتغيرات والمصفوفات، و`lmap`، و`lfilter`، و`lseq`.",
   "concept:dictionaries:name": "القواميس",
-  "concept:dictionaries:blurb": "تعلّم كيفية إنشاء تعيينات المفتاح والقيمة واستعلامها وتحديثها والتكرار عليها وتحويلها وتداخلها باستخدام قواميس Tcl."
+  "concept:dictionaries:blurb": "تعلّم كيفية إنشاء تعيينات المفتاح والقيمة واستعلامها وتحديثها والتكرار عليها وتحويلها وتداخلها باستخدام قواميس Tcl.",
+  "concept:error-handling:name": "معالجة الأخطاء",
+  "concept:error-handling:blurb": "تعلّم كيفية رفع الأخطاء والتقاطها وتنظيف ما تخلفه في Tcl باستخدام `error` و`throw` و`return -code error` و`try` و`catch`."
 }

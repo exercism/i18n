@@ -676,6 +676,11 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/zh-CN/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/zh-CN/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
 
+### Error Handling (错误处理)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/zh-CN/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/zh-CN/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
+
 ### List Iteration (数组迭代)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/zh-CN/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)

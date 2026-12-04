@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "Listaiteráció",
   "concept:list-iteration:blurb": "Tanuld meg, hogyan lehet listákat iterálni, átalakítani, szűrni és létrehozni többváltozós és többlistás foreach, lmap, lfilter és lseq használatával.",
   "concept:dictionaries:name": "Szótárak",
-  "concept:dictionaries:blurb": "Tanuld meg, hogyan hozhatsz létre, kérdezhetsz le, frissíthetsz, iterálhatsz, alakíthatsz át és ágyazhatsz egymásba kulcs-érték leképezéseket a Tcl szótáraival."
+  "concept:dictionaries:blurb": "Tanuld meg, hogyan hozhatsz létre, kérdezhetsz le, frissíthetsz, iterálhatsz, alakíthatsz át és ágyazhatsz egymásba kulcs-érték leképezéseket a Tcl szótáraival.",
+  "concept:error-handling:name": "Hibakezelés",
+  "concept:error-handling:blurb": "Tanuld meg, hogyan válts ki és kapj el hibákat a Tcl-ben, és hogyan futtass utólagos takarítást az error, throw, return -code error, try és catch segítségével."
 }

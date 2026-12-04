@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "配列の繰り返し",
   "concept:list-iteration:blurb": "複数の変数と複数のリストを扱うforeach、lmap、lfilter、lseqを使って、配列の繰り返し処理・変換・絞り込み・生成の方法を学びます。",
   "concept:dictionaries:name": "辞書",
-  "concept:dictionaries:blurb": "Tclの辞書を使って、キーと値の対応付けを作成したり、問い合わせたり、更新したり、繰り返し処理したり、変換したり、入れ子にしたりする方法を学びます。"
+  "concept:dictionaries:blurb": "Tclの辞書を使って、キーと値の対応付けを作成したり、問い合わせたり、更新したり、繰り返し処理したり、変換したり、入れ子にしたりする方法を学びます。",
+  "concept:error-handling:name": "エラー処理",
+  "concept:error-handling:blurb": "Tclで`error`、`throw`、`return -code error`、`try`、`catch`を使って、エラーを発生させ、捕捉し、後始末する方法を学びます。"
 }

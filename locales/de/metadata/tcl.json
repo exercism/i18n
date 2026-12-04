@@ -440,5 +440,7 @@
   "concept:list-iteration:name": "Listeniteration",
   "concept:list-iteration:blurb": "Lerne, Listen mit foreach, lmap, lfilter und lseq zu iterieren, zu transformieren, zu filtern und zu erzeugen, auch über mehrere Variablen und mehrere Listen hinweg.",
   "concept:dictionaries:name": "Wörterbücher",
-  "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst, durchläufst, transformierst und verschachtelst."
+  "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst, durchläufst, transformierst und verschachtelst.",
+  "concept:error-handling:name": "Fehlerbehandlung",
+  "concept:error-handling:blurb": "Lerne, wie du in Tcl mit error, throw, return -code error, try und catch Fehler auslöst, abfängst und danach aufräumst."
 }
