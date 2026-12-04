@@ -652,63 +652,83 @@ This page is generated from [the index](../../json/es-419/tcl.json) by `scripts/
 
 ### Basics (Fundamentos)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/es-419/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/es-419/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/es-419/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
+  - [`b59f2d3e08`](../../../locales/es-419/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/es-419/content/99/e2/59c90911e6c439aa5b4bc63a2e264ed127bf.md)
+  - [`5b4d1fc345`](../../../locales/es-419/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
 ### Booleans (Booleanos)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/es-419/content/fe/c6/d8c329089e44ab774332c19c297be2cdd8ca.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/es-419/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/es-419/content/60/c1/c064645c8b7e47660da158ad01cc2faf4f8a.md)
+  - [`fec6d8c329`](../../../locales/es-419/content/fe/c6/d8c329089e44ab774332c19c297be2cdd8ca.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/es-419/content/fb/4e/d0ca309a607448bcadd15bef22f787eafafd.md)
+  - [`b8671bed26`](../../../locales/es-419/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
 ### Conditionals (Condicionales)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/46/1f/a6b0a1c0a08c0de33f8a30ec88006255f135.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/01/93/c9caa3b406a99b06712ffe43489a63f386c9.md)
+  - [`461fa6b0a1`](../../../locales/es-419/content/46/1f/a6b0a1c0a08c0de33f8a30ec88006255f135.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/c8/2d/44a244fb23bf200ec119e4a55cf08c532865.md)
+  - [`b95432cfa3`](../../../locales/es-419/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
 ### List Iteration (Iteración de listas)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/es-419/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/es-419/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
+  - [`75a7c8ec61`](../../../locales/es-419/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/about.md)): [Latest](../../../locales/es-419/content/5c/37/cdb81de55eafa5aebf29cbadd3ae1dd4c3ba.md)
 
 ### Lists (Listas)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-419/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-419/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-419/content/97/d8/4f425361bd5ca9db19e17863f5d066cdf476.md)
+  - [`f9f8a63bfc`](../../../locales/es-419/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-419/content/e1/8e/1b206322da6cdacc286e4869158e5d92a96e.md)
+  - [`4784f377b6`](../../../locales/es-419/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
 
 ### Loops (Bucles)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/es-419/content/df/30/14ef8aaf6ab643280e19f81582cf43947dc3.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/es-419/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/es-419/content/5b/94/b72531174fa28b51809422871d2bb0a8f5a9.md)
+  - [`c552c62875`](../../../locales/es-419/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
 
 ### Numbers (Números)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-419/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/es-419/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-419/content/bd/b6/bf73561f5e985d43bc573740ccfd77ae85fd.md)
+  - [`2e55454743`](../../../locales/es-419/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/es-419/content/9e/6f/385e63fbdb9a3f538a9ab42f11163ad5469f.md)
+  - [`931dc2c5e2`](../../../locales/es-419/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
 
 ### Procedures (Procedimientos)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/es-419/content/18/d5/750e0aa689e528331eeb831b549383259dd8.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/about.md)): [Latest](../../../locales/es-419/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/es-419/content/63/19/b46e90c21434552598d3b70745fab9ebc86c.md)
+  - [`18d5750e0a`](../../../locales/es-419/content/18/d5/750e0aa689e528331eeb831b549383259dd8.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/about.md)): [Latest](../../../locales/es-419/content/ff/be/7db41e9217ddb8c85d1bd04cbd5ca9a96d5e.md)
+  - [`19364b22d7`](../../../locales/es-419/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
 
 ### Quoting and Substitution (Entrecomillado y sustitución)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/es-419/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/es-419/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/es-419/content/e9/70/a033f21f88a3a52efbe09a7c2a1e4c50b7e6.md)
+  - [`f357a79fb5`](../../../locales/es-419/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/es-419/content/46/9d/7665a1bcdd8147a43e4aa031fc6f09e3450b.md)
+  - [`b213e7f9b5`](../../../locales/es-419/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
 ### String Comparison (Comparación de string)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/es-419/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/es-419/content/a3/4c/4fe8145515d07fe4e33cee9b4d008cc4d69c.md)
+  - [`dc7194dc53`](../../../locales/es-419/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/about.md)): [Latest](../../../locales/es-419/content/23/2c/3c1e2a6302b07c39c61865dfe4ede7e12d60.md)
 
 ### Strings
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/es-419/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/es-419/content/ee/50/cad8480894663a9bfec8afb3141fcdb9ddd8.md)
+  - [`a682245f44`](../../../locales/es-419/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-419/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
 ### Variables
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/es-419/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/es-419/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/es-419/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)
+  - [`712d9ae01a`](../../../locales/es-419/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/es-419/content/54/11/2a4085aab961db4c224e50ef76fdf2a647ee.md)
+  - [`03da5faf4b`](../../../locales/es-419/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
 
 ## Track docs
 
