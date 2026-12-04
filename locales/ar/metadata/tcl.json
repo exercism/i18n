@@ -430,5 +430,7 @@
   "concept:lists:name": "القوائم",
   "concept:lists:blurb": "تعرّف على كيفية تمثيل Tcl للمصفوفات القائمة على القيم، وكيفية التعامل معها باستخدام `list` و`lindex` و`lrange` و`lappend` و`linsert` و`lreplace` و`lset` و`lsort` و`lsearch` و`lreverse` و`lassign`.",
   "concept:conditionals:name": "الجمل الشرطية",
-  "concept:conditionals:blurb": "تعلّم كيفية التفرّع في Tcl باستخدام `if`/`elseif`/`else`، و`switch` مع المطابقة التامة، أو مطابقة `glob`، أو مطابقة `regexp`، والعامل الثلاثي `?:` في `expr`."
+  "concept:conditionals:blurb": "تعلّم كيفية التفرّع في Tcl باستخدام `if`/`elseif`/`else`، و`switch` مع المطابقة التامة، أو مطابقة `glob`، أو مطابقة `regexp`، والعامل الثلاثي `?:` في `expr`.",
+  "concept:loops:name": "الحلقات",
+  "concept:loops:blurb": "تعلّم كيفية تكرار الكود في Tcl باستخدام حلقات `while` و`for` و`foreach`، والتحكم في مسار التكرار باستخدام `break` و`continue`."
 }

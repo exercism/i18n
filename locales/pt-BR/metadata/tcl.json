@@ -430,5 +430,7 @@
   "concept:lists:name": "Listas",
   "concept:lists:blurb": "Aprenda como o Tcl representa listas baseadas em valores e como as manipula com list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse e lassign.",
   "concept:conditionals:name": "Condicionais",
-  "concept:conditionals:blurb": "Aprenda a criar ramificações em Tcl com if/elseif/else, switch com correspondência exata, glob ou regexp, e o operador ternário ?: em expr."
+  "concept:conditionals:blurb": "Aprenda a criar ramificações em Tcl com if/elseif/else, switch com correspondência exata, glob ou regexp, e o operador ternário ?: em expr.",
+  "concept:loops:name": "Laços",
+  "concept:loops:blurb": "Aprenda a repetir código em Tcl usando laços while, for e foreach e a controlar o fluxo da iteração com break e continue."
 }

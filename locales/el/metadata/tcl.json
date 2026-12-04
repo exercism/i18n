@@ -430,5 +430,7 @@
   "concept:lists:name": "Λίστες",
   "concept:lists:blurb": "Μάθε πώς η Tcl αναπαριστά λίστες βασισμένες σε τιμές και πώς τις χειρίζεται με τις list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse και lassign.",
   "concept:conditionals:name": "Συνθήκες",
-  "concept:conditionals:blurb": "Μάθε πώς να κάνεις διακλαδώσεις στην Tcl χρησιμοποιώντας if/elseif/else, switch με ακριβή αντιστοίχιση, αντιστοίχιση glob ή regexp, και τον τριαδικό τελεστή ?: στην expr."
+  "concept:conditionals:blurb": "Μάθε πώς να κάνεις διακλαδώσεις στην Tcl χρησιμοποιώντας if/elseif/else, switch με ακριβή αντιστοίχιση, αντιστοίχιση glob ή regexp, και τον τριαδικό τελεστή ?: στην expr.",
+  "concept:loops:name": "Βρόχοι",
+  "concept:loops:blurb": "Μάθε πώς να επαναλαμβάνεις κώδικα στην Tcl χρησιμοποιώντας βρόχους while, for και foreach, και να ελέγχεις τη ροή της επανάληψης με break και continue."
 }

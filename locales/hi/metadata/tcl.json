@@ -430,5 +430,7 @@
   "concept:lists:name": "ऐरे",
   "concept:lists:blurb": "सीखिए कि Tcl वैल्यू पर आधारित ऐरे को कैसे दर्शाता है और list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse तथा lassign के ज़रिए उन पर कैसे काम करता है।",
   "concept:conditionals:name": "शर्तें",
-  "concept:conditionals:blurb": "Tcl में if/elseif/else, exact, glob या regexp मिलान वाले switch, और expr में ?: टर्नरी ऑपरेटर से शाखाएँ बनाना सीखिए।"
+  "concept:conditionals:blurb": "Tcl में if/elseif/else, exact, glob या regexp मिलान वाले switch, और expr में ?: टर्नरी ऑपरेटर से शाखाएँ बनाना सीखिए।",
+  "concept:loops:name": "लूप",
+  "concept:loops:blurb": "Tcl में while, for और foreach लूप से कोड दोहराना और break तथा continue से इटरेशन का प्रवाह नियंत्रित करना सीखिए।"
 }

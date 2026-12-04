@@ -430,5 +430,7 @@
   "concept:lists:name": "배열",
   "concept:lists:blurb": "Tcl이 값 기반 배열을 어떻게 표현하는지, 그리고 list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse, lassign으로 어떻게 조작하는지 배워요.",
   "concept:conditionals:name": "조건문",
-  "concept:conditionals:blurb": "Tcl에서 `if`/`elseif`/`else`로 분기하는 방법과 정확 일치, glob, regexp 매칭을 지원하는 `switch`, `expr`의 `?:` 삼항 연산자를 배워요."
+  "concept:conditionals:blurb": "Tcl에서 `if`/`elseif`/`else`로 분기하는 방법과 정확 일치, glob, regexp 매칭을 지원하는 `switch`, `expr`의 `?:` 삼항 연산자를 배워요.",
+  "concept:loops:name": "루프",
+  "concept:loops:blurb": "Tcl에서 while, for, foreach 루프로 코드를 반복하는 방법을 배우고, break와 continue로 반복 흐름을 제어해 봐요."
 }

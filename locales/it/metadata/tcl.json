@@ -430,5 +430,7 @@
   "concept:lists:name": "Array",
   "concept:lists:blurb": "Scopri come Tcl rappresenta le liste di valori e come le manipola con list, lindex, lrange, lappend, linsert, lreplace, lset, lsort, lsearch, lreverse e lassign.",
   "concept:conditionals:name": "Condizionali",
-  "concept:conditionals:blurb": "Impara a diramare il flusso in Tcl con if/elseif/else, switch con corrispondenza esatta, glob o regexp, e l'operatore ternario ?: in expr."
+  "concept:conditionals:blurb": "Impara a diramare il flusso in Tcl con if/elseif/else, switch con corrispondenza esatta, glob o regexp, e l'operatore ternario ?: in expr.",
+  "concept:loops:name": "Cicli",
+  "concept:loops:blurb": "Impara a ripetere il codice in Tcl con i cicli while, for e foreach e a controllare il flusso di iterazione con break e continue."
 }

@@ -430,5 +430,7 @@
   "concept:lists:name": "فهرست",
   "concept:lists:blurb": "بیاموزید که Tcl چگونه لیست‌های مبتنی بر مقدار را نمایش می‌دهد و آن‌ها را با list، lindex، lrange، lappend، linsert، lreplace، lset، lsort، lsearch، lreverse و lassign دستکاری می‌کند.",
   "concept:conditionals:name": "دستورهای شرطی",
-  "concept:conditionals:blurb": "یاد بگیرید چگونه در Tcl با `if/elseif/else`، با `switch` همراه با تطبیق دقیق، `glob` یا `regexp` و عملگر سه‌گانه‌ی `?:` در `expr` شاخه‌بندی کنید."
+  "concept:conditionals:blurb": "یاد بگیرید چگونه در Tcl با `if/elseif/else`، با `switch` همراه با تطبیق دقیق، `glob` یا `regexp` و عملگر سه‌گانه‌ی `?:` در `expr` شاخه‌بندی کنید.",
+  "concept:loops:name": "حلقه",
+  "concept:loops:blurb": "یاد بگیرید چگونه در Tcl کد را با حلقه‌های while، for و foreach تکرار کنید و جریان تکرار را با break و continue کنترل کنید."
 }

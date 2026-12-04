@@ -670,6 +670,11 @@ This page is generated from [the index](../../json/ar/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/ar/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/about.md)): [Latest](../../../locales/ar/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
 
+### Loops (الحلقات)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/ar/content/df/30/14ef8aaf6ab643280e19f81582cf43947dc3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/ar/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
+
 ### Numbers (الأعداد)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ar/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)

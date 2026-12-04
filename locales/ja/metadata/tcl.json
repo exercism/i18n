@@ -430,5 +430,7 @@
   "concept:lists:name": "配列",
   "concept:lists:blurb": "Tclが値ベースのリストをどのように表現し、`list`、`lindex`、`lrange`、`lappend`、`linsert`、`lreplace`、`lset`、`lsort`、`lsearch`、`lreverse`、`lassign`を使ってどのように操作するかを学びます。",
   "concept:conditionals:name": "条件分岐",
-  "concept:conditionals:blurb": "Tclで、`if`/`elseif`/`else`、完全一致・`glob`・`regexp`のマッチングができる`switch`、`expr`内の`?:`三項演算子を使った条件分岐の方法を学びましょう。"
+  "concept:conditionals:blurb": "Tclで、`if`/`elseif`/`else`、完全一致・`glob`・`regexp`のマッチングができる`switch`、`expr`内の`?:`三項演算子を使った条件分岐の方法を学びましょう。",
+  "concept:loops:name": "ループ",
+  "concept:loops:blurb": "Tclで`while`ループ、`for`ループ、`foreach`ループを使ってコードを繰り返す方法と、`break`と`continue`で繰り返しの流れを制御する方法を学びます。"
 }
