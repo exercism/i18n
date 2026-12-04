@@ -259,7 +259,7 @@
   "exercise:binary-search:source": "Wikipedia",
   "exercise:binary-search-tree:blurb": "二分木に数値を挿入し、探索してください。",
   "exercise:binary-search-tree:source": "Josh Cheek",
-  "exercise:book-store:blurb": "人気の5冊シリーズの本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
+  "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:house:blurb": "童謡『This is the House that Jack Built』を出力します。",
   "exercise:house:source": "イギリスの童謡",
