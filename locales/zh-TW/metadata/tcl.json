@@ -432,5 +432,7 @@
   "concept:conditionals:name": "條件式",
   "concept:conditionals:blurb": "學習在 Tcl 中使用 if/elseif/else 進行分支、使用支援 exact、glob 或 regexp 比對的 switch，以及使用 expr 中的 ?: 三元運算子。",
   "concept:loops:name": "迴圈",
-  "concept:loops:blurb": "學習如何在 Tcl 中使用 while、for 和 foreach 迴圈重複執行程式碼，並用 break 和 continue 控制疊代流程。"
+  "concept:loops:blurb": "學習如何在 Tcl 中使用 while、for 和 foreach 迴圈重複執行程式碼，並用 break 和 continue 控制疊代流程。",
+  "concept:string-comparison:name": "字串比較",
+  "concept:string-comparison:blurb": "使用 expr 運算子與 string equal/compare 比較字串，並用 string is 驗證字元類別。"
 }

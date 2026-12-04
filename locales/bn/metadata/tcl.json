@@ -432,5 +432,7 @@
   "concept:conditionals:name": "কন্ডিশনাল",
   "concept:conditionals:blurb": "শিখুন কীভাবে Tcl-এ if/elseif/else দিয়ে ব্রাঞ্চ করা যায়, exact, glob বা regexp ম্যাচিং দিয়ে switch ব্যবহার করা যায় এবং expr-এ ?: টারনারি অপারেটর ব্যবহার করা যায়।",
   "concept:loops:name": "লুপ",
-  "concept:loops:blurb": "Tcl-এ while, for আর foreach লুপ ব্যবহার করে কীভাবে কোড পুনরাবৃত্তি করতে হয় তা শিখুন, এবং break ও continue দিয়ে ইটারেশনের প্রবাহ নিয়ন্ত্রণ করুন।"
+  "concept:loops:blurb": "Tcl-এ while, for আর foreach লুপ ব্যবহার করে কীভাবে কোড পুনরাবৃত্তি করতে হয় তা শিখুন, এবং break ও continue দিয়ে ইটারেশনের প্রবাহ নিয়ন্ত্রণ করুন।",
+  "concept:string-comparison:name": "স্ট্রিং তুলনা",
+  "concept:string-comparison:blurb": "expr অপারেটর আর string equal/compare দিয়ে স্ট্রিং তুলনা করুন এবং string is দিয়ে ক্যারেক্টার ক্লাস যাচাই করুন।"
 }

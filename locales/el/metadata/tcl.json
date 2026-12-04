@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Συνθήκες",
   "concept:conditionals:blurb": "Μάθε πώς να κάνεις διακλαδώσεις στην Tcl χρησιμοποιώντας if/elseif/else, switch με ακριβή αντιστοίχιση, αντιστοίχιση glob ή regexp, και τον τριαδικό τελεστή ?: στην expr.",
   "concept:loops:name": "Βρόχοι",
-  "concept:loops:blurb": "Μάθε πώς να επαναλαμβάνεις κώδικα στην Tcl χρησιμοποιώντας βρόχους while, for και foreach, και να ελέγχεις τη ροή της επανάληψης με break και continue."
+  "concept:loops:blurb": "Μάθε πώς να επαναλαμβάνεις κώδικα στην Tcl χρησιμοποιώντας βρόχους while, for και foreach, και να ελέγχεις τη ροή της επανάληψης με break και continue.",
+  "concept:string-comparison:name": "Σύγκριση συμβολοσειρών",
+  "concept:string-comparison:blurb": "Σύγκρινε συμβολοσειρές με τους τελεστές του expr και με τα string equal/compare, και επικύρωσε κλάσεις χαρακτήρων με το string is."
 }

@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Умовні конструкції",
   "concept:conditionals:blurb": "Дізнаймося, як розгалужувати код у Tcl за допомогою if/elseif/else, switch із точним зіставленням, зіставленням за glob або за регулярним виразом, а також тернарного оператора ?: у expr.",
   "concept:loops:name": "Цикли",
-  "concept:loops:blurb": "Дізнаймося, як повторювати код у Tcl за допомогою циклів while, for і foreach, а також керувати перебігом ітерації за допомогою break і continue."
+  "concept:loops:blurb": "Дізнаймося, як повторювати код у Tcl за допомогою циклів while, for і foreach, а також керувати перебігом ітерації за допомогою break і continue.",
+  "concept:string-comparison:name": "Порівняння рядків тексту",
+  "concept:string-comparison:blurb": "Порівнюємо рядки тексту за допомогою операторів expr і команд string equal/string compare та перевіряємо класи символів за допомогою string is."
 }

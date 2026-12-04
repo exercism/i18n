@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Condizionali",
   "concept:conditionals:blurb": "Impara a diramare il flusso in Tcl con if/elseif/else, switch con corrispondenza esatta, glob o regexp, e l'operatore ternario ?: in expr.",
   "concept:loops:name": "Cicli",
-  "concept:loops:blurb": "Impara a ripetere il codice in Tcl con i cicli while, for e foreach e a controllare il flusso di iterazione con break e continue."
+  "concept:loops:blurb": "Impara a ripetere il codice in Tcl con i cicli while, for e foreach e a controllare il flusso di iterazione con break e continue.",
+  "concept:string-comparison:name": "Confronto di stringhe",
+  "concept:string-comparison:blurb": "Confronta le stringhe con gli operatori di expr e con string equal/compare, e convalida le classi di caratteri con string is."
 }

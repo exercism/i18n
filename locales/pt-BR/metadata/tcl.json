@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Condicionais",
   "concept:conditionals:blurb": "Aprenda a criar ramificações em Tcl com if/elseif/else, switch com correspondência exata, glob ou regexp, e o operador ternário ?: em expr.",
   "concept:loops:name": "Laços",
-  "concept:loops:blurb": "Aprenda a repetir código em Tcl usando laços while, for e foreach e a controlar o fluxo da iteração com break e continue."
+  "concept:loops:blurb": "Aprenda a repetir código em Tcl usando laços while, for e foreach e a controlar o fluxo da iteração com break e continue.",
+  "concept:string-comparison:name": "Comparação de strings",
+  "concept:string-comparison:blurb": "Compare strings com os operadores do expr e com string equal/compare, e valide classes de caracteres com string is."
 }

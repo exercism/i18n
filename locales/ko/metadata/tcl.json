@@ -432,5 +432,7 @@
   "concept:conditionals:name": "조건문",
   "concept:conditionals:blurb": "Tcl에서 `if`/`elseif`/`else`로 분기하는 방법과 정확 일치, glob, regexp 매칭을 지원하는 `switch`, `expr`의 `?:` 삼항 연산자를 배워요.",
   "concept:loops:name": "루프",
-  "concept:loops:blurb": "Tcl에서 while, for, foreach 루프로 코드를 반복하는 방법을 배우고, break와 continue로 반복 흐름을 제어해 봐요."
+  "concept:loops:blurb": "Tcl에서 while, for, foreach 루프로 코드를 반복하는 방법을 배우고, break와 continue로 반복 흐름을 제어해 봐요.",
+  "concept:string-comparison:name": "문자열 비교",
+  "concept:string-comparison:blurb": "expr 연산자와 string equal/compare로 문자열을 비교하고, string is로 문자 클래스를 검증해요."
 }

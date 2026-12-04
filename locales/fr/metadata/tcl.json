@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Conditionnelles",
   "concept:conditionals:blurb": "Apprends à créer des branchements en Tcl avec `if`/`elseif`/`else`, `switch` avec correspondance exacte, glob ou regexp, et l'opérateur ternaire `?:` dans `expr`.",
   "concept:loops:name": "Boucles",
-  "concept:loops:blurb": "Apprends à répéter du code en Tcl avec les boucles while, for et foreach, et à contrôler le déroulement de l'itération avec break et continue."
+  "concept:loops:blurb": "Apprends à répéter du code en Tcl avec les boucles while, for et foreach, et à contrôler le déroulement de l'itération avec break et continue.",
+  "concept:string-comparison:name": "Comparaison de chaînes de caractères",
+  "concept:string-comparison:blurb": "Compare des chaînes de caractères à l'aide des opérateurs expr et des commandes string equal et string compare, et valide les classes de caractères avec string is."
 }

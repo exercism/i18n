@@ -432,5 +432,7 @@
   "concept:conditionals:name": "条件分岐",
   "concept:conditionals:blurb": "Tclで、`if`/`elseif`/`else`、完全一致・`glob`・`regexp`のマッチングができる`switch`、`expr`内の`?:`三項演算子を使った条件分岐の方法を学びましょう。",
   "concept:loops:name": "ループ",
-  "concept:loops:blurb": "Tclで`while`ループ、`for`ループ、`foreach`ループを使ってコードを繰り返す方法と、`break`と`continue`で繰り返しの流れを制御する方法を学びます。"
+  "concept:loops:blurb": "Tclで`while`ループ、`for`ループ、`foreach`ループを使ってコードを繰り返す方法と、`break`と`continue`で繰り返しの流れを制御する方法を学びます。",
+  "concept:string-comparison:name": "文字列の比較",
+  "concept:string-comparison:blurb": "`expr`演算子と`string equal`/`string compare`で文字列を比較し、`string is`で文字クラスを検証します。"
 }

@@ -432,5 +432,7 @@
   "concept:conditionals:name": "الجمل الشرطية",
   "concept:conditionals:blurb": "تعلّم كيفية التفرّع في Tcl باستخدام `if`/`elseif`/`else`، و`switch` مع المطابقة التامة، أو مطابقة `glob`، أو مطابقة `regexp`، والعامل الثلاثي `?:` في `expr`.",
   "concept:loops:name": "الحلقات",
-  "concept:loops:blurb": "تعلّم كيفية تكرار الكود في Tcl باستخدام حلقات `while` و`for` و`foreach`، والتحكم في مسار التكرار باستخدام `break` و`continue`."
+  "concept:loops:blurb": "تعلّم كيفية تكرار الكود في Tcl باستخدام حلقات `while` و`for` و`foreach`، والتحكم في مسار التكرار باستخدام `break` و`continue`.",
+  "concept:string-comparison:name": "مقارنة السلاسل النصية",
+  "concept:string-comparison:blurb": "قارن السلاسل النصية باستخدام عوامل `expr` والأمرين `string equal` و`string compare`، وتحقق من فئات المحارف باستخدام `string is`."
 }

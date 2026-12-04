@@ -685,6 +685,11 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/el/content/f3/57/a79fb563a6246d278e448e9fd63950db3e76.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/el/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
+### String Comparison (Σύγκριση συμβολοσειρών)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/el/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/about.md)): [Latest](../../../locales/el/content/23/2c/3c1e2a6302b07c39c61865dfe4ede7e12d60.md)
+
 ### Strings (Συμβολοσειρές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/el/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)

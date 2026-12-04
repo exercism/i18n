@@ -432,5 +432,7 @@
   "concept:conditionals:name": "دستورهای شرطی",
   "concept:conditionals:blurb": "یاد بگیرید چگونه در Tcl با `if/elseif/else`، با `switch` همراه با تطبیق دقیق، `glob` یا `regexp` و عملگر سه‌گانه‌ی `?:` در `expr` شاخه‌بندی کنید.",
   "concept:loops:name": "حلقه",
-  "concept:loops:blurb": "یاد بگیرید چگونه در Tcl کد را با حلقه‌های while، for و foreach تکرار کنید و جریان تکرار را با break و continue کنترل کنید."
+  "concept:loops:blurb": "یاد بگیرید چگونه در Tcl کد را با حلقه‌های while، for و foreach تکرار کنید و جریان تکرار را با break و continue کنترل کنید.",
+  "concept:string-comparison:name": "مقایسه‌ی رشته‌ها",
+  "concept:string-comparison:blurb": "رشته‌ها را با عملگرهای `expr` و دستورهای `string equal` و `string compare` مقایسه کنید و کلاس‌های نویسه را با `string is` اعتبارسنجی کنید."
 }

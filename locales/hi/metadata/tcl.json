@@ -432,5 +432,7 @@
   "concept:conditionals:name": "शर्तें",
   "concept:conditionals:blurb": "Tcl में if/elseif/else, exact, glob या regexp मिलान वाले switch, और expr में ?: टर्नरी ऑपरेटर से शाखाएँ बनाना सीखिए।",
   "concept:loops:name": "लूप",
-  "concept:loops:blurb": "Tcl में while, for और foreach लूप से कोड दोहराना और break तथा continue से इटरेशन का प्रवाह नियंत्रित करना सीखिए।"
+  "concept:loops:blurb": "Tcl में while, for और foreach लूप से कोड दोहराना और break तथा continue से इटरेशन का प्रवाह नियंत्रित करना सीखिए।",
+  "concept:string-comparison:name": "स्ट्रिंग तुलना",
+  "concept:string-comparison:blurb": "expr ऑपरेटरों और string equal/compare से स्ट्रिंग की तुलना कीजिए, और string is से अक्षर क्लासों की जाँच कीजिए।"
 }

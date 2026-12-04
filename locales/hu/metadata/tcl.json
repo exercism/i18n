@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Elágazások",
   "concept:conditionals:blurb": "Tanuld meg, hogyan készíthetsz elágazásokat Tcl-ben az if/elseif/else használatával, a switch utasítással pontos, glob- vagy regexp-alapú illesztéssel, valamint a ?: ternáris operátorral az expr kifejezésben.",
   "concept:loops:name": "Ciklusok",
-  "concept:loops:blurb": "Tanuld meg, hogyan ismételhetsz kódot Tcl-ben while, for és foreach ciklusokkal, és hogyan szabályozhatod az iteráció menetét a break és continue utasításokkal."
+  "concept:loops:blurb": "Tanuld meg, hogyan ismételhetsz kódot Tcl-ben while, for és foreach ciklusokkal, és hogyan szabályozhatod az iteráció menetét a break és continue utasításokkal.",
+  "concept:string-comparison:name": "Stringek összehasonlítása",
+  "concept:string-comparison:blurb": "Hasonlítsd össze a stringeket az expr operátoraival, valamint a string equal és string compare parancsokkal, és ellenőrizd a karakterosztályokat a string is paranccsal."
 }

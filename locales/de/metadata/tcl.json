@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Bedingte Anweisungen",
   "concept:conditionals:blurb": "Lerne, wie du in Tcl mit if/elseif/else verzweigst, mit switch exakt, per glob oder per regexp abgleichst und den ternären Operator ?: in expr verwendest.",
   "concept:loops:name": "Schleifen",
-  "concept:loops:blurb": "Lerne, wie du in Tcl Code mit while-, for- und foreach-Schleifen wiederholst und den Ablauf einer Iteration mit break und continue steuerst."
+  "concept:loops:blurb": "Lerne, wie du in Tcl Code mit while-, for- und foreach-Schleifen wiederholst und den Ablauf einer Iteration mit break und continue steuerst.",
+  "concept:string-comparison:name": "String-Vergleich",
+  "concept:string-comparison:blurb": "Vergleiche Strings mit den Operatoren von expr sowie mit string equal/compare und prüfe Zeichenklassen mit string is."
 }

@@ -432,5 +432,7 @@
   "concept:conditionals:name": "Condicionales",
   "concept:conditionals:blurb": "Aprende a bifurcar en Tcl con if/elseif/else, switch con coincidencia exacta, glob o regexp, y el operador ternario ?: en expr.",
   "concept:loops:name": "Bucles",
-  "concept:loops:blurb": "Aprende a repetir código en Tcl con los bucles while, for y foreach, y a controlar el flujo de la iteración con break y continue."
+  "concept:loops:blurb": "Aprende a repetir código en Tcl con los bucles while, for y foreach, y a controlar el flujo de la iteración con break y continue.",
+  "concept:string-comparison:name": "Comparación de strings",
+  "concept:string-comparison:blurb": "Compara strings con los operadores de expr y con string equal y string compare, y valida las clases de caracteres con string is."
 }
