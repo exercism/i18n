@@ -436,5 +436,7 @@
   "concept:string-comparison:name": "字串比較",
   "concept:string-comparison:blurb": "使用 expr 運算子與 string equal/compare 比較字串，並用 string is 驗證字元類別。",
   "concept:procedures:name": "程序",
-  "concept:procedures:blurb": "學習如何定義靈活的 Tcl 程序：使用預設參數值、可變長度引數、提早回傳，並透過 info args 和 info default 在執行期檢查。"
+  "concept:procedures:blurb": "學習如何定義靈活的 Tcl 程序：使用預設參數值、可變長度引數、提早回傳，並透過 info args 和 info default 在執行期檢查。",
+  "concept:list-iteration:name": "陣列疊代",
+  "concept:list-iteration:blurb": "學習如何使用多變數和多串列的 foreach、lmap、lfilter 與 lseq 來疊代、轉換、篩選和產生陣列。"
 }

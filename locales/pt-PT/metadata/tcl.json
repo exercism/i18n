@@ -436,5 +436,7 @@
   "concept:string-comparison:name": "Comparação de strings",
   "concept:string-comparison:blurb": "Compara strings com os operadores de expr e com os comandos string equal e string compare, e valida classes de carateres com string is.",
   "concept:procedures:name": "Procedimentos",
-  "concept:procedures:blurb": "Aprende a definir procedimentos Tcl flexíveis, com valores predefinidos nos parâmetros, argumentos variádicos, devolução antecipada e inspeção em tempo de execução através de info args e info default."
+  "concept:procedures:blurb": "Aprende a definir procedimentos Tcl flexíveis, com valores predefinidos nos parâmetros, argumentos variádicos, devolução antecipada e inspeção em tempo de execução através de info args e info default.",
+  "concept:list-iteration:name": "Iteração de listas",
+  "concept:list-iteration:blurb": "Aprende a iterar, transformar, filtrar e gerar listas com foreach, lmap, lfilter e lseq, incluindo o foreach com várias variáveis e várias listas."
 }

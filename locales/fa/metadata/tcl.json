@@ -436,5 +436,7 @@
   "concept:string-comparison:name": "مقایسه‌ی رشته‌ها",
   "concept:string-comparison:blurb": "رشته‌ها را با عملگرهای `expr` و دستورهای `string equal` و `string compare` مقایسه کنید و کلاس‌های نویسه را با `string is` اعتبارسنجی کنید.",
   "concept:procedures:name": "رویه",
-  "concept:procedures:blurb": "بیاموزید چگونه رویه‌های منعطف Tcl را با مقادیر پیش‌فرض پارامترها، آرگومان‌های با تعداد متغیر، بازگشت زودهنگام و بررسی در زمان اجرا به کمک `info args` و `info default` تعریف کنید."
+  "concept:procedures:blurb": "بیاموزید چگونه رویه‌های منعطف Tcl را با مقادیر پیش‌فرض پارامترها، آرگومان‌های با تعداد متغیر، بازگشت زودهنگام و بررسی در زمان اجرا به کمک `info args` و `info default` تعریف کنید.",
+  "concept:list-iteration:name": "پیمایش لیست",
+  "concept:list-iteration:blurb": "یاد بگیرید چگونه با foreach چندمتغیره و چندلیستی و همچنین lmap، lfilter و lseq لیست‌ها را پیمایش، تبدیل، فیلتر و تولید کنید."
 }

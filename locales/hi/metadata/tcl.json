@@ -436,5 +436,7 @@
   "concept:string-comparison:name": "स्ट्रिंग तुलना",
   "concept:string-comparison:blurb": "expr ऑपरेटरों और string equal/compare से स्ट्रिंग की तुलना कीजिए, और string is से अक्षर क्लासों की जाँच कीजिए।",
   "concept:procedures:name": "प्रोसीजर",
-  "concept:procedures:blurb": "लचीले Tcl प्रोसीजर बनाना सीखिए, जिनमें डिफाल्ट पैरामीटर वैल्यू, वेरिएडिक आर्गुमेंट, समय से पहले लौटना और info args तथा info default की मदद से रनटाइम पर जाँच शामिल है।"
+  "concept:procedures:blurb": "लचीले Tcl प्रोसीजर बनाना सीखिए, जिनमें डिफाल्ट पैरामीटर वैल्यू, वेरिएडिक आर्गुमेंट, समय से पहले लौटना और info args तथा info default की मदद से रनटाइम पर जाँच शामिल है।",
+  "concept:list-iteration:name": "ऐरे इटरेशन",
+  "concept:list-iteration:blurb": "बहु-वेरिएबल और बहु-ऐरे वाले foreach, lmap, lfilter और lseq की मदद से ऐरे पर इटरेशन करना, उन्हें बदलना, फिल्टर करना और नए ऐरे बनाना सीखिए।"
 }

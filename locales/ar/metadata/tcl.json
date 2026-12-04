@@ -436,5 +436,7 @@
   "concept:string-comparison:name": "مقارنة السلاسل النصية",
   "concept:string-comparison:blurb": "قارن السلاسل النصية باستخدام عوامل `expr` والأمرين `string equal` و`string compare`، وتحقق من فئات المحارف باستخدام `string is`.",
   "concept:procedures:name": "الإجراءات",
-  "concept:procedures:blurb": "تعلّم كيف تُعرّف إجراءات Tcl مرنة بقيم افتراضية للمعاملات، ووسائط متغيرة العدد، وإرجاع مبكر، وفحص في وقت التشغيل عبر `info args` و`info default`."
+  "concept:procedures:blurb": "تعلّم كيف تُعرّف إجراءات Tcl مرنة بقيم افتراضية للمعاملات، ووسائط متغيرة العدد، وإرجاع مبكر، وفحص في وقت التشغيل عبر `info args` و`info default`.",
+  "concept:list-iteration:name": "تكرار المصفوفات",
+  "concept:list-iteration:blurb": "تعلّم كيفية التكرار عبر المصفوفات وتحويلها وترشيحها وإنشائها باستخدام `foreach` متعدد المتغيرات والمصفوفات، و`lmap`، و`lfilter`، و`lseq`."
 }

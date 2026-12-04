@@ -665,6 +665,11 @@ This page is generated from [the index](../../json/it/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/it/content/46/1f/a6b0a1c0a08c0de33f8a30ec88006255f135.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/it/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
+### List Iteration (Iterazione sulle liste)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/it/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/about.md)): [Latest](../../../locales/it/content/5c/37/cdb81de55eafa5aebf29cbadd3ae1dd4c3ba.md)
+
 ### Lists (Array)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/it/content/f9/f8/a63bfcf5e871c30eb5b3e701228678dbc600.md)
