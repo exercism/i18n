@@ -51,7 +51,10 @@
     "exerciseTypeTag.tutorialExercise": "教學練習",
     "mentoringStatus.requested": "已請求引導",
     "mentoringStatus.inProgress": "引導進行中",
-    "mentoringStatus.finished": "引導已完成"
+    "mentoringStatus.finished": "引導已完成",
+    "difficulty.practiceEasy": "練習：簡單",
+    "difficulty.practiceMedium": "練習：中等",
+    "difficulty.practiceHard": "練習：困難"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>，接著是<1></1>、<2></2>和<3></3>。",

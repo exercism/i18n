@@ -1653,6 +1653,10 @@
         "easy": "সহজ",
         "medium": "মধ্যম",
         "hard": "কঠিন"
+      },
+      "iterations": {
+        "one": "ইটারেশন",
+        "other": "ইটারেশন"
       }
     },
     "header": {
@@ -1667,6 +1671,14 @@
       "mentors": {
         "one": "%{count} জন মেন্টর",
         "other": "%{count} জন মেন্টর"
+      },
+      "contributors_label": {
+        "one": "কন্ট্রিবিউটর",
+        "other": "কন্ট্রিবিউটর"
+      },
+      "mentors_label": {
+        "one": "মেন্টর",
+        "other": "মেন্টর"
       }
     }
   },

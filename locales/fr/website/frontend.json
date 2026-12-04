@@ -104,7 +104,10 @@
     "difficulty.hard": "Difficile",
     "exerciseTypeTag.learningExercise": "Exercice d'apprentissage",
     "exerciseTypeTag.tutorialExercise": "Exercice tutoriel",
-    "mentoringStatus.requested": "Mentorat demandé"
+    "mentoringStatus.requested": "Mentorat demandé",
+    "difficulty.practiceEasy": "Entraînement : facile",
+    "difficulty.practiceMedium": "Entraînement : moyen",
+    "difficulty.practiceHard": "Entraînement : difficile"
   },
   "components/common/Introducer.tsx": {
     "introducer.unableToHide": "Impossible de masquer la présentation",

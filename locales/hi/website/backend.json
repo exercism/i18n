@@ -1187,6 +1187,10 @@
         "easy": "आसान",
         "medium": "मध्यम",
         "hard": "कठिन"
+      },
+      "iterations": {
+        "one": "इटरेशन",
+        "other": "इटरेशन"
       }
     },
     "header": {
@@ -1201,6 +1205,14 @@
       "mentors": {
         "one": "%{count} मेंटर",
         "other": "%{count} मेंटर"
+      },
+      "contributors_label": {
+        "one": "कंट्रीब्यूटर",
+        "other": "कंट्रीब्यूटर"
+      },
+      "mentors_label": {
+        "one": "मेंटर",
+        "other": "मेंटर"
       }
     },
     "about": {

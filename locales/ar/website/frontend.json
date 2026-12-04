@@ -56,7 +56,10 @@
     "exerciseTypeTag.tutorialExercise": "تمرين إرشادي",
     "mentoringStatus.requested": "طُلب الإرشاد",
     "mentoringStatus.inProgress": "الإرشاد قيد التقدم",
-    "mentoringStatus.finished": "انتهى الإرشاد"
+    "mentoringStatus.finished": "انتهى الإرشاد",
+    "difficulty.practiceEasy": "تدريب: سهل",
+    "difficulty.practiceMedium": "تدريب: متوسط",
+    "difficulty.practiceHard": "تدريب: صعب"
   },
   "components/contributing": {
     "tasksList.typeSwitcher.dockerDescription": "ساعد في تحسين ملفات Dockerfiles لدينا",

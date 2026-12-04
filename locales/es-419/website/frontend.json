@@ -53,7 +53,10 @@
     "exerciseTypeTag.tutorialExercise": "Ejercicio tutorial",
     "mentoringStatus.requested": "Mentoría solicitada",
     "mentoringStatus.inProgress": "Mentoría en curso",
-    "mentoringStatus.finished": "Mentoría finalizada"
+    "mentoringStatus.finished": "Mentoría finalizada",
+    "difficulty.practiceEasy": "Práctica: Fácil",
+    "difficulty.practiceMedium": "Práctica: Media",
+    "difficulty.practiceHard": "Práctica: Difícil"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>, seguido de <1></1>, <2></2> y <3></3>.",

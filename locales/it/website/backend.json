@@ -935,6 +935,11 @@
         "easy": "Facile",
         "medium": "Medio",
         "hard": "Difficile"
+      },
+      "iterations": {
+        "one": "iterazione",
+        "many": "iterazioni",
+        "other": "iterazioni"
       }
     },
     "header": {
@@ -952,6 +957,16 @@
         "one": "%{count} mentore",
         "many": "%{count} mentori",
         "other": "%{count} mentori"
+      },
+      "contributors_label": {
+        "one": "collaboratore",
+        "many": "collaboratori",
+        "other": "collaboratori"
+      },
+      "mentors_label": {
+        "one": "mentore",
+        "many": "mentori",
+        "other": "mentori"
       }
     },
     "dig_deeper": {

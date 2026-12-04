@@ -52,7 +52,10 @@
     "exerciseTypeTag.tutorialExercise": "تمرین آموزشی",
     "mentoringStatus.requested": "منتورینگ درخواست شده",
     "mentoringStatus.inProgress": "منتورینگ در جریان",
-    "mentoringStatus.finished": "منتورینگ به پایان رسید"
+    "mentoringStatus.finished": "منتورینگ به پایان رسید",
+    "difficulty.practiceEasy": "تمرین: آسان",
+    "difficulty.practiceMedium": "تمرین: متوسط",
+    "difficulty.practiceHard": "تمرین: سخت"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>، سپس <1></1>، <2></2> و <3></3>.",

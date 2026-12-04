@@ -1134,6 +1134,9 @@
         "easy": "簡單",
         "medium": "中等",
         "hard": "困難"
+      },
+      "iterations": {
+        "other": "疊代"
       }
     },
     "header": {
@@ -1145,6 +1148,12 @@
       },
       "mentors": {
         "other": "%{count} 位導師"
+      },
+      "contributors_label": {
+        "other": "貢獻者"
+      },
+      "mentors_label": {
+        "other": "導師"
       }
     }
   },

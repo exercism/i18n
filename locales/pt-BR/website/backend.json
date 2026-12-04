@@ -2023,6 +2023,11 @@
         "easy": "Fácil",
         "medium": "Médio",
         "hard": "Difícil"
+      },
+      "iterations": {
+        "one": "iteração",
+        "many": "iterações",
+        "other": "iterações"
       }
     },
     "header": {
@@ -2040,6 +2045,16 @@
         "one": "%{count} mentor",
         "many": "%{count} mentores",
         "other": "%{count} mentores"
+      },
+      "contributors_label": {
+        "one": "contribuidor",
+        "many": "contribuidores",
+        "other": "contribuidores"
+      },
+      "mentors_label": {
+        "one": "mentor",
+        "many": "mentores",
+        "other": "mentores"
       }
     }
   },

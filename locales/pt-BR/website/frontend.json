@@ -53,7 +53,10 @@
     "mentoringStatus.finished": "Mentoria concluída",
     "info.iterationsCount_one": "{{count}} iteração",
     "info.iterationsCount_many": "{{count}} iterações",
-    "info.iterationsCount_other": "{{count}} iterações"
+    "info.iterationsCount_other": "{{count}} iterações",
+    "difficulty.practiceEasy": "Prática: Fácil",
+    "difficulty.practiceMedium": "Prática: Média",
+    "difficulty.practiceHard": "Prática: Difícil"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>, seguido de <1></1>, <2></2> e <3></3>.",

@@ -387,7 +387,10 @@
     "difficulty.hard": "Schwer",
     "exerciseTypeTag.learningExercise": "Lernübung",
     "exerciseTypeTag.tutorialExercise": "Tutorial-Übung",
-    "mentoringStatus.requested": "Mentoring angefragt"
+    "mentoringStatus.requested": "Mentoring angefragt",
+    "difficulty.practiceEasy": "Übung: Einfach",
+    "difficulty.practiceMedium": "Übung: Mittel",
+    "difficulty.practiceHard": "Übung: Schwer"
   },
   "components/common/Introducer.tsx": {
     "introducer.unableToHide": "Einführung kann nicht ausgeblendet werden",

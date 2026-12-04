@@ -23,7 +23,10 @@
     "exerciseTypeTag.tutorialExercise": "Bemutatófeladat",
     "mentoringStatus.requested": "Mentorálás kérve",
     "mentoringStatus.inProgress": "Mentorálás folyamatban",
-    "mentoringStatus.finished": "Mentorálás befejezve"
+    "mentoringStatus.finished": "Mentorálás befejezve",
+    "difficulty.practiceEasy": "Gyakorlás: könnyű",
+    "difficulty.practiceMedium": "Gyakorlás: közepes",
+    "difficulty.practiceHard": "Gyakorlás: nehéz"
   },
   "components/common/HandleWithFlair.tsx": {
     "flair.insider": "Egy Insiders-tag",

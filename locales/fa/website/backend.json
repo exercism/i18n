@@ -2770,6 +2770,10 @@
         "easy": "آسان",
         "medium": "متوسط",
         "hard": "دشوار"
+      },
+      "iterations": {
+        "one": "تکرار",
+        "other": "تکرارها"
       }
     },
     "header": {
@@ -2784,6 +2788,14 @@
       "mentors": {
         "one": "%{count} مربی",
         "other": "%{count} مربی"
+      },
+      "contributors_label": {
+        "one": "مشارکت‌کننده",
+        "other": "مشارکت‌کنندگان"
+      },
+      "mentors_label": {
+        "one": "مربی",
+        "other": "مربیان"
       }
     },
     "mentor_requests": {

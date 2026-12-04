@@ -54,7 +54,10 @@
     "exerciseTypeTag.tutorialExercise": "Вправа-туторіал",
     "mentoringStatus.requested": "Запит на наставництво",
     "mentoringStatus.inProgress": "Наставництво триває",
-    "mentoringStatus.finished": "Наставництво завершено"
+    "mentoringStatus.finished": "Наставництво завершено",
+    "difficulty.practiceEasy": "Практика: легко",
+    "difficulty.practiceMedium": "Практика: середньо",
+    "difficulty.practiceHard": "Практика: складно"
   },
   "components/contributing": {
     "tasksList.typeSwitcher.contentDescription": "Розробка вправ і концепцій",

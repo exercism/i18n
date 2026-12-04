@@ -51,7 +51,10 @@
     "exerciseTypeTag.tutorialExercise": "튜토리얼 연습 문제",
     "mentoringStatus.requested": "멘토링 요청됨",
     "mentoringStatus.inProgress": "멘토링 진행 중",
-    "mentoringStatus.finished": "멘토링 완료"
+    "mentoringStatus.finished": "멘토링 완료",
+    "difficulty.practiceEasy": "연습: 쉬움",
+    "difficulty.practiceMedium": "연습: 보통",
+    "difficulty.practiceHard": "연습: 어려움"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>, 이어서 <1></1>, <2></2>, <3></3>.",

@@ -1324,6 +1324,9 @@
         "easy": "쉬움",
         "medium": "보통",
         "hard": "어려움"
+      },
+      "iterations": {
+        "other": "이터레이션"
       }
     },
     "header": {
@@ -1335,6 +1338,12 @@
       },
       "mentors": {
         "other": "멘토 %{count}명"
+      },
+      "contributors_label": {
+        "other": "기여자"
+      },
+      "mentors_label": {
+        "other": "멘토"
       }
     },
     "iterations": {

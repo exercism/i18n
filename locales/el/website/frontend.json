@@ -52,7 +52,10 @@
     "exerciseTypeTag.tutorialExercise": "Άσκηση Οδηγός",
     "mentoringStatus.requested": "Ζητήθηκε καθοδήγηση",
     "mentoringStatus.inProgress": "Καθοδήγηση σε εξέλιξη",
-    "mentoringStatus.finished": "Καθοδήγηση ολοκληρωμένη"
+    "mentoringStatus.finished": "Καθοδήγηση ολοκληρωμένη",
+    "difficulty.practiceEasy": "Εξάσκηση: Εύκολη",
+    "difficulty.practiceMedium": "Εξάσκηση: Μέση",
+    "difficulty.practiceHard": "Εξάσκηση: Δύσκολη"
   },
   "components/ResultsZone.tsx": {
     "resultsZone.loadingData": "Φόρτωση δεδομένων"

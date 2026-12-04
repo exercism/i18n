@@ -1623,6 +1623,9 @@
         "easy": "简单",
         "medium": "中等",
         "hard": "困难"
+      },
+      "iterations": {
+        "other": "迭代"
       }
     },
     "header": {
@@ -1634,6 +1637,12 @@
       },
       "mentors": {
         "other": "%{count} 位导师"
+      },
+      "contributors_label": {
+        "other": "贡献者"
+      },
+      "mentors_label": {
+        "other": "导师"
       }
     },
     "about": {

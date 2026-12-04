@@ -2289,6 +2289,9 @@
         "easy": "初級",
         "medium": "中級",
         "hard": "上級"
+      },
+      "iterations": {
+        "other": "イテレーション"
       }
     },
     "header": {
@@ -2300,6 +2303,12 @@
       },
       "mentors": {
         "other": "%{count}人のメンター"
+      },
+      "contributors_label": {
+        "other": "コントリビューター"
+      },
+      "mentors_label": {
+        "other": "メンター"
       }
     }
   },

@@ -1908,6 +1908,10 @@
         "easy": "Εύκολο",
         "medium": "Μέτριο",
         "hard": "Δύσκολο"
+      },
+      "iterations": {
+        "one": "επανάληψη",
+        "other": "επαναλήψεις"
       }
     },
     "header": {
@@ -1922,6 +1926,14 @@
       "mentors": {
         "one": "%{count} μέντορας",
         "other": "%{count} μέντορες"
+      },
+      "contributors_label": {
+        "one": "συνεισφέρων",
+        "other": "συνεισφέροντες"
+      },
+      "mentors_label": {
+        "one": "μέντορας",
+        "other": "μέντορες"
       }
     },
     "community_solutions": {

@@ -52,7 +52,10 @@
     "exerciseTypeTag.tutorialExercise": "ट्यूटोरियल अभ्यास",
     "mentoringStatus.requested": "मेंटरशिप का अनुरोध",
     "mentoringStatus.inProgress": "मेंटरिंग जारी है",
-    "mentoringStatus.finished": "मेंटरिंग पूरी हो गई"
+    "mentoringStatus.finished": "मेंटरिंग पूरी हो गई",
+    "difficulty.practiceEasy": "अभ्यास: आसान",
+    "difficulty.practiceMedium": "अभ्यास: मध्यम",
+    "difficulty.practiceHard": "अभ्यास: कठिन"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>, फिर <1></1>, <2></2> और <3></3>।",

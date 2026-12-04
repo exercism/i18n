@@ -51,7 +51,10 @@
     "exerciseTypeTag.tutorialExercise": "チュートリアル演習",
     "mentoringStatus.requested": "メンタリングを依頼済み",
     "mentoringStatus.inProgress": "メンタリング進行中",
-    "mentoringStatus.finished": "メンタリング完了"
+    "mentoringStatus.finished": "メンタリング完了",
+    "difficulty.practiceEasy": "練習問題：やさしい",
+    "difficulty.practiceMedium": "練習問題：ふつう",
+    "difficulty.practiceHard": "練習問題：むずかしい"
   },
   "components/journey/overview/TrackHeaderSummaryText.tsx": {
     "trackList.4": "<0></0>、続いて<1></1>、<2></2>、<3></3>。",

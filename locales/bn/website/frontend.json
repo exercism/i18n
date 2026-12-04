@@ -1650,7 +1650,10 @@
     "difficulty.hard": "কঠিন",
     "exerciseTypeTag.learningExercise": "শেখার অনুশীলনী",
     "exerciseTypeTag.tutorialExercise": "টিউটোরিয়াল অনুশীলনী",
-    "mentoringStatus.requested": "মেন্টরিংয়ের অনুরোধ করা হয়েছে"
+    "mentoringStatus.requested": "মেন্টরিংয়ের অনুরোধ করা হয়েছে",
+    "difficulty.practiceEasy": "অনুশীলন: সহজ",
+    "difficulty.practiceMedium": "অনুশীলন: মাঝারি",
+    "difficulty.practiceHard": "অনুশীলন: কঠিন"
   },
   "components/common/Introducer.tsx": {
     "introducer.unableToHide": "ইন্ট্রোডিউসার লুকানো যাচ্ছে না",

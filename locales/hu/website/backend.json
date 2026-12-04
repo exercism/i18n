@@ -1632,6 +1632,10 @@
         "easy": "Könnyű",
         "medium": "Közepes",
         "hard": "Nehéz"
+      },
+      "iterations": {
+        "one": "iteráció",
+        "other": "iterációk"
       }
     },
     "header": {
@@ -1646,6 +1650,14 @@
       "mentors": {
         "one": "%{count} mentor",
         "other": "%{count} mentor"
+      },
+      "contributors_label": {
+        "one": "közreműködő",
+        "other": "közreműködők"
+      },
+      "mentors_label": {
+        "one": "mentor",
+        "other": "mentorok"
       }
     },
     "shared": {

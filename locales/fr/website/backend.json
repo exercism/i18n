@@ -1997,6 +1997,11 @@
         "easy": "Facile",
         "medium": "Moyen",
         "hard": "Difficile"
+      },
+      "iterations": {
+        "one": "itération",
+        "many": "itérations",
+        "other": "itérations"
       }
     },
     "header": {
@@ -2014,6 +2019,16 @@
         "one": "%{count} mentor",
         "many": "%{count} mentors",
         "other": "%{count} mentors"
+      },
+      "contributors_label": {
+        "one": "contributeur",
+        "many": "contributeurs",
+        "other": "contributeurs"
+      },
+      "mentors_label": {
+        "one": "mentor",
+        "many": "mentors",
+        "other": "mentors"
       }
     },
     "exercises": {

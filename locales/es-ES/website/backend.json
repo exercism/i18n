@@ -2384,6 +2384,11 @@
         "easy": "Fácil",
         "medium": "Media",
         "hard": "Difícil"
+      },
+      "iterations": {
+        "one": "iteración",
+        "many": "iteraciones",
+        "other": "iteraciones"
       }
     },
     "header": {
@@ -2401,6 +2406,16 @@
         "one": "%{count} mentor",
         "many": "%{count} mentores",
         "other": "%{count} mentores"
+      },
+      "contributors_label": {
+        "one": "colaborador",
+        "many": "colaboradores",
+        "other": "colaboradores"
+      },
+      "mentors_label": {
+        "one": "mentor",
+        "many": "mentores",
+        "other": "mentores"
       }
     },
     "iterations": {
