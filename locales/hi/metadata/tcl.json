@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "डिक्शनरी",
   "concept:dictionaries:blurb": "Tcl डिक्शनरी का उपयोग करके की-वैल्यू मैपिंग बनाना, क्वेरी करना, अपडेट करना, इटरेशन करना, ट्रांसफॉर्म करना और नेस्ट करना सीखिए।",
   "concept:error-handling:name": "एरर हैंडलिंग",
-  "concept:error-handling:blurb": "Tcl में error, throw, return -code error, try और catch की मदद से एरर उत्पन्न करना, एरर पकड़ना और एरर के बाद सफाई करना सीखिए।"
+  "concept:error-handling:blurb": "Tcl में error, throw, return -code error, try और catch की मदद से एरर उत्पन्न करना, एरर पकड़ना और एरर के बाद सफाई करना सीखिए।",
+  "concept:substrings:name": "सबस्ट्रिंग",
+  "concept:substrings:blurb": "string first/last से सबस्ट्रिंग ढूँढिए, string replace से रेंज बदलिए और string insert से टेक्स्ट डालिए।"
 }

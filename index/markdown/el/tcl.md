@@ -733,6 +733,11 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`a682245f44`](../../../locales/el/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/el/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
+### Substrings (Υποσυμβολοσειρές)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/el/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/el/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
+
 ### Variables (Μεταβλητές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/el/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)

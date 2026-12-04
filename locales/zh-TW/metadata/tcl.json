@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "字典",
   "concept:dictionaries:blurb": "學習如何使用 Tcl 字典建立、查詢、更新、疊代與轉換鍵值對應，並將這些對應巢狀組合起來。",
   "concept:error-handling:name": "錯誤處理",
-  "concept:error-handling:blurb": "學習在 Tcl 中如何使用 error、throw、return -code error、try 和 catch 來引發、捕捉錯誤，並在錯誤發生後進行清理。"
+  "concept:error-handling:blurb": "學習在 Tcl 中如何使用 error、throw、return -code error、try 和 catch 來引發、捕捉錯誤，並在錯誤發生後進行清理。",
+  "concept:substrings:name": "子字串",
+  "concept:substrings:blurb": "使用 string first 與 string last 找出子字串，用 string replace 取代指定的範圍，並用 string insert 插入文字。"
 }

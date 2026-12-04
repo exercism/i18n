@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Словники",
   "concept:dictionaries:blurb": "Навчіться створювати, запитувати, оновлювати, перебирати, перетворювати та вкладати пари ключ-значення за допомогою словників Tcl.",
   "concept:error-handling:name": "Обробка помилок",
-  "concept:error-handling:blurb": "Дізнайтеся, як породжувати помилки, перехоплювати їх та виконувати очищення після них у Tcl за допомогою error, throw, return -code error, try і catch."
+  "concept:error-handling:blurb": "Дізнайтеся, як породжувати помилки, перехоплювати їх та виконувати очищення після них у Tcl за допомогою error, throw, return -code error, try і catch.",
+  "concept:substrings:name": "Підрядки",
+  "concept:substrings:blurb": "Шукаймо підрядки командами string first і string last, замінюймо діапазони командою string replace і вставляймо текст командою string insert."
 }

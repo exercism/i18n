@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Diccionarios",
   "concept:dictionaries:blurb": "Aprende a crear, consultar, actualizar, iterar, transformar y anidar asignaciones clave-valor usando diccionarios de Tcl.",
   "concept:error-handling:name": "Manejo de errores",
-  "concept:error-handling:blurb": "Aprende a generar y atrapar errores en Tcl, y a hacer limpieza después de ellos, usando error, throw, return -code error, try y catch."
+  "concept:error-handling:blurb": "Aprende a generar y atrapar errores en Tcl, y a hacer limpieza después de ellos, usando error, throw, return -code error, try y catch.",
+  "concept:substrings:name": "Subcadenas",
+  "concept:substrings:blurb": "Localiza subcadenas con string first/last, reemplaza rangos con string replace e inserta texto con string insert."
 }

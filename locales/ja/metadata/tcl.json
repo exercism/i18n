@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "辞書",
   "concept:dictionaries:blurb": "Tclの辞書を使って、キーと値の対応付けを作成したり、問い合わせたり、更新したり、繰り返し処理したり、変換したり、入れ子にしたりする方法を学びます。",
   "concept:error-handling:name": "エラー処理",
-  "concept:error-handling:blurb": "Tclで`error`、`throw`、`return -code error`、`try`、`catch`を使って、エラーを発生させ、捕捉し、後始末する方法を学びます。"
+  "concept:error-handling:blurb": "Tclで`error`、`throw`、`return -code error`、`try`、`catch`を使って、エラーを発生させ、捕捉し、後始末する方法を学びます。",
+  "concept:substrings:name": "部分文字列",
+  "concept:substrings:blurb": "`string first`や`string last`で部分文字列を探し、`string replace`で範囲を置き換え、`string insert`でテキストを挿入します。"
 }

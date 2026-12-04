@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Λεξικά",
   "concept:dictionaries:blurb": "Μάθε πώς να δημιουργείς, να αναζητάς, να ενημερώνεις, να διατρέχεις, να μετασχηματίζεις και να εμφωλεύεις αντιστοιχίσεις κλειδιού-τιμής χρησιμοποιώντας τα λεξικά της Tcl.",
   "concept:error-handling:name": "Διαχείριση Σφαλμάτων",
-  "concept:error-handling:blurb": "Μάθε πώς να πετάς σφάλματα, να τα παγιδεύεις και να καθαρίζεις ό,τι αφήνουν πίσω τους στην Tcl, χρησιμοποιώντας τα error, throw, return -code error, try και catch."
+  "concept:error-handling:blurb": "Μάθε πώς να πετάς σφάλματα, να τα παγιδεύεις και να καθαρίζεις ό,τι αφήνουν πίσω τους στην Tcl, χρησιμοποιώντας τα error, throw, return -code error, try και catch.",
+  "concept:substrings:name": "Υποσυμβολοσειρές",
+  "concept:substrings:blurb": "Εντόπισε υποσυμβολοσειρές με τις εντολές string first/string last, αντικατέστησε εύρη με την string replace και εισήγαγε κείμενο με την string insert."
 }

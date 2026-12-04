@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Dizionari",
   "concept:dictionaries:blurb": "Impara a creare, interrogare, aggiornare, iterare, trasformare e annidare mappature chiave-valore usando i dizionari di Tcl.",
   "concept:error-handling:name": "Gestione degli errori",
-  "concept:error-handling:blurb": "Impara a sollevare, intercettare e ripulire dopo gli errori in Tcl usando error, throw, return -code error, try e catch."
+  "concept:error-handling:blurb": "Impara a sollevare, intercettare e ripulire dopo gli errori in Tcl usando error, throw, return -code error, try e catch.",
+  "concept:substrings:name": "Sottostringhe",
+  "concept:substrings:blurb": "Individua le sottostringhe con string first/last, sostituisci intervalli con string replace e inserisci testo con string insert."
 }

@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Wörterbücher",
   "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst, durchläufst, transformierst und verschachtelst.",
   "concept:error-handling:name": "Fehlerbehandlung",
-  "concept:error-handling:blurb": "Lerne, wie du in Tcl mit error, throw, return -code error, try und catch Fehler auslöst, abfängst und danach aufräumst."
+  "concept:error-handling:blurb": "Lerne, wie du in Tcl mit error, throw, return -code error, try und catch Fehler auslöst, abfängst und danach aufräumst.",
+  "concept:substrings:name": "Substrings",
+  "concept:substrings:blurb": "Finde Substrings mit string first/last, ersetze Bereiche mit string replace und füge Text mit string insert ein."
 }

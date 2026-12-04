@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "딕셔너리",
   "concept:dictionaries:blurb": "Tcl 딕셔너리로 키-값 매핑을 만들고 조회하고 갱신하고 반복하고 변환하고 중첩하는 방법을 배워요.",
   "concept:error-handling:name": "오류 처리",
-  "concept:error-handling:blurb": "error, throw, return -code error, try, catch를 활용해 Tcl에서 오류를 발생시키고, 잡아내고, 수습하는 방법을 배워요."
+  "concept:error-handling:blurb": "error, throw, return -code error, try, catch를 활용해 Tcl에서 오류를 발생시키고, 잡아내고, 수습하는 방법을 배워요.",
+  "concept:substrings:name": "부분 문자열",
+  "concept:substrings:blurb": "string first와 string last로 부분 문자열의 위치를 찾고, string replace로 범위를 교체하며, string insert로 텍스트를 삽입해요."
 }

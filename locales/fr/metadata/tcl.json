@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "Dictionnaires",
   "concept:dictionaries:blurb": "Apprends à créer, interroger, mettre à jour, parcourir, transformer et imbriquer des associations clé-valeur avec les dictionnaires Tcl.",
   "concept:error-handling:name": "Gestion des erreurs",
-  "concept:error-handling:blurb": "Apprends à lever et à intercepter des erreurs en Tcl, et à nettoyer après elles, avec error, throw, return -code error, try et catch."
+  "concept:error-handling:blurb": "Apprends à lever et à intercepter des erreurs en Tcl, et à nettoyer après elles, avec error, throw, return -code error, try et catch.",
+  "concept:substrings:name": "Sous-chaînes",
+  "concept:substrings:blurb": "Localise des sous-chaînes avec string first/last, remplace des plages avec string replace et insère du texte avec string insert."
 }

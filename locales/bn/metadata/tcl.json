@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "ডিকশনারি",
   "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট, ইটারেশন, রূপান্তর ও নেস্ট করা শিখুন।",
   "concept:error-handling:name": "এরর হ্যান্ডলিং",
-  "concept:error-handling:blurb": "Tcl-এ error, throw, return -code error, try এবং catch ব্যবহার করে কীভাবে এরর তৈরি করবেন, ধরবেন এবং এররের পরে পরিষ্কার করবেন, তা শিখুন।"
+  "concept:error-handling:blurb": "Tcl-এ error, throw, return -code error, try এবং catch ব্যবহার করে কীভাবে এরর তৈরি করবেন, ধরবেন এবং এররের পরে পরিষ্কার করবেন, তা শিখুন।",
+  "concept:substrings:name": "সাবস্ট্রিং",
+  "concept:substrings:blurb": "string first/last দিয়ে সাবস্ট্রিং খুঁজে বের করুন, string replace দিয়ে রেঞ্জ প্রতিস্থাপন করুন এবং string insert দিয়ে টেক্সট ঢোকান।"
 }

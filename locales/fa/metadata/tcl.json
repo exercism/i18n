@@ -442,5 +442,7 @@
   "concept:dictionaries:name": "دیکشنری",
   "concept:dictionaries:blurb": "نحوه‌ی ساخت، پرس‌وجو، به‌روزرسانی، پیمایش، تبدیل و تودرتو کردن نگاشت‌های کلید-مقدار را با دیکشنری‌های Tcl یاد بگیرید.",
   "concept:error-handling:name": "مدیریت خطا",
-  "concept:error-handling:blurb": "بیاموزید چگونه در Tcl و با استفاده از `error`، `throw`، `return -code error`، `try` و `catch` خطا ایجاد کنید، آن‌ها را بگیرید و پس از آن‌ها پاک‌سازی کنید."
+  "concept:error-handling:blurb": "بیاموزید چگونه در Tcl و با استفاده از `error`، `throw`، `return -code error`، `try` و `catch` خطا ایجاد کنید، آن‌ها را بگیرید و پس از آن‌ها پاک‌سازی کنید.",
+  "concept:substrings:name": "زیررشته",
+  "concept:substrings:blurb": "زیررشته‌ها را با `string first` و `string last` پیدا کنید، بازه‌ها را با `string replace` جایگزین کنید و متن را با `string insert` درج کنید."
 }
