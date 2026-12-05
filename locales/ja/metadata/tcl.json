@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "TclOOの状態とカプセル化",
   "concept:tcloo-state-and-encapsulation:blurb": "TclOOで、クラスレベルの変数宣言や`export`/`unexport`、`oo::define`、`oo::objdefine`、`unknown`メソッドのディスパッチを使って、状態をカプセル化する方法を学びましょう。",
   "concept:argument-expansion:name": "引数の展開",
-  "concept:argument-expansion:blurb": "Tclの`{*}`演算子を使って、リストを個々のコマンド引数に安全に展開する方法を学びましょう。"
+  "concept:argument-expansion:blurb": "Tclの`{*}`演算子を使って、リストを個々のコマンド引数に安全に展開する方法を学びましょう。",
+  "concept:arrays:name": "配列",
+  "concept:arrays:blurb": "Tclの連想配列を、`array set`、`array get`、`array names`、`array exists`、`parray`、グローバルな`env`配列で扱う方法を学びます。"
 }

@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "وضعیت و کپسوله‌سازی در TclOO",
   "concept:tcloo-state-and-encapsulation:blurb": "بیاموزید چگونه وضعیت را در TclOO با اعلان متغیرهای سطح کلاس، `export/unexport»، `oo::define`، `oo::objdefine` و ارسال متد ناشناخته کپسوله کنید.",
   "concept:argument-expansion:name": "بسط آرگومان",
-  "concept:argument-expansion:blurb": "یاد بگیرید چگونه فهرست‌ها را با عملگر `{*}` در Tcl به‌طور ایمن به آرگومان‌های جداگانه‌ی دستور بسط دهید."
+  "concept:argument-expansion:blurb": "یاد بگیرید چگونه فهرست‌ها را با عملگر `{*}` در Tcl به‌طور ایمن به آرگومان‌های جداگانه‌ی دستور بسط دهید.",
+  "concept:arrays:name": "آرایه",
+  "concept:arrays:blurb": "بیاموزید چگونه از آرایه‌های انجمنی Tcl با `array set`، `array get`، `array names`، `array exists`، `parray` و آرایه‌ی سراسری `env` استفاده کنید."
 }

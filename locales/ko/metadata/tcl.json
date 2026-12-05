@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "TclOO 상태와 캡슐화",
   "concept:tcloo-state-and-encapsulation:blurb": "클래스 수준 변수 선언, export/unexport, oo::define, oo::objdefine, unknown 메서드 디스패치를 활용해 TclOO에서 상태를 캡슐화하는 방법을 배워요.",
   "concept:argument-expansion:name": "인자 확장",
-  "concept:argument-expansion:blurb": "Tcl의 {*} 연산자를 사용해 리스트를 개별 명령 인자로 안전하게 확장하는 방법을 배워요."
+  "concept:argument-expansion:blurb": "Tcl의 {*} 연산자를 사용해 리스트를 개별 명령 인자로 안전하게 확장하는 방법을 배워요.",
+  "concept:arrays:name": "배열",
+  "concept:arrays:blurb": "array set, array get, array names, array exists, parray, 전역 env 배열과 함께 Tcl의 연관 배열을 사용하는 방법을 배워요."
 }

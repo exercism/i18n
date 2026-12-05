@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "Стан та інкапсуляція в TclOO",
   "concept:tcloo-state-and-encapsulation:blurb": "Дізнайтеся, як інкапсулювати стан у TclOO за допомогою оголошення змінних на рівні класу, export/unexport, oo::define, oo::objdefine та диспетчеризації невідомих методів.",
   "concept:argument-expansion:name": "Розгортання аргументів",
-  "concept:argument-expansion:blurb": "Дізнайтеся, як безпечно розгортати списки в окремі аргументи команди за допомогою оператора {*} у Tcl."
+  "concept:argument-expansion:blurb": "Дізнайтеся, як безпечно розгортати списки в окремі аргументи команди за допомогою оператора {*} у Tcl.",
+  "concept:arrays:name": "Масиви",
+  "concept:arrays:blurb": "Дізнаймося, як використовувати асоціативні масиви Tcl разом з array set, array get, array names, array exists, parray та глобальним масивом env."
 }

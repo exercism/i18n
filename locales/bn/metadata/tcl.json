@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "TclOO স্টেট ও এনক্যাপসুলেশন",
   "concept:tcloo-state-and-encapsulation:blurb": "ক্লাস-লেভেল ভ্যারিয়েবল ডিক্লারেশন, export/unexport, oo::define, oo::objdefine ও unknown মেথড ডিসপ্যাচের মাধ্যমে TclOO-তে স্টেট কীভাবে এনক্যাপসুলেট করবেন, তা শিখুন।",
   "concept:argument-expansion:name": "আর্গুমেন্ট এক্সপ্যানশন",
-  "concept:argument-expansion:blurb": "Tcl-এর {*} অপারেটর ব্যবহার করে কীভাবে নিরাপদে অ্যারেকে আলাদা আলাদা কমান্ড আর্গুমেন্টে এক্সপ্যান্ড করতে হয়, তা শিখুন।"
+  "concept:argument-expansion:blurb": "Tcl-এর {*} অপারেটর ব্যবহার করে কীভাবে নিরাপদে অ্যারেকে আলাদা আলাদা কমান্ড আর্গুমেন্টে এক্সপ্যান্ড করতে হয়, তা শিখুন।",
+  "concept:arrays:name": "অ্যারে",
+  "concept:arrays:blurb": "array set, array get, array names, array exists, parray এবং গ্লোবাল env অ্যারে দিয়ে Tcl-এর অ্যাসোসিয়েটিভ অ্যারে কীভাবে ব্যবহার করবেন, তা শিখুন।"
 }

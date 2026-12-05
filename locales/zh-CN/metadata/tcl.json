@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "TclOO 状态与封装",
   "concept:tcloo-state-and-encapsulation:blurb": "学习如何在 TclOO 中封装状态，包括类级变量声明、export/unexport、oo::define、oo::objdefine 以及未知方法的分派。",
   "concept:argument-expansion:name": "实参展开",
-  "concept:argument-expansion:blurb": "学习如何使用 Tcl 的 {*} 运算符，安全地把数组展开成一个个命令实参。"
+  "concept:argument-expansion:blurb": "学习如何使用 Tcl 的 {*} 运算符，安全地把数组展开成一个个命令实参。",
+  "concept:arrays:name": "数组",
+  "concept:arrays:blurb": "学习如何使用 Tcl 的关联数组，以及 array set、array get、array names、array exists、parray 和全局 env 数组。"
 }

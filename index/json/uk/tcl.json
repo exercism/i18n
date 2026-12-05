@@ -3,6 +3,7 @@
   "locale": "uk",
   "names": {
     "concepts/argument-expansion": {"en":"Argument Expansion","uk":"Розгортання аргументів"},
+    "concepts/arrays": {"en":"Arrays","uk":"Масиви"},
     "concepts/basics": {"en":"Basics","uk":"Основи"},
     "concepts/booleans": {"en":"Booleans","uk":"Булеві значення"},
     "concepts/conditionals": {"en":"Conditionals","uk":"Умовні конструкції"},
@@ -177,6 +178,8 @@
   "paths": {
     "concepts/argument-expansion/about.md": ["9808599db066e140477b42829a48e1a56f1a662c"],
     "concepts/argument-expansion/introduction.md": ["9e2e2f51faed95b015262a2d30f61ba8a18764c2"],
+    "concepts/arrays/about.md": ["4044eaa73cb53b3ba82df3eb5ccf3e0fd11ce89e"],
+    "concepts/arrays/introduction.md": ["aaf7e472d68d398527490adfb4205ebdf51a7433"],
     "concepts/basics/about.md": ["99e259c90911e6c439aa5b4bc63a2e264ed127bf","5b4d1fc345e4d1b590f365f96d9e516fdee402b0"],
     "concepts/basics/introduction.md": ["2844ca81c8a0decc295f8ccf32843e1e40aeb3f9","b59f2d3e0822cd1e0fdf73d64d412db6d50aa9e0"],
     "concepts/booleans/about.md": ["fb4ed0ca309a607448bcadd15bef22f787eafafd","b8671bed26f14efad32bbf629649c46238d9c73e"],

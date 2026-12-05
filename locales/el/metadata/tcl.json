@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "Κατάσταση και ενθυλάκωση στο TclOO",
   "concept:tcloo-state-and-encapsulation:blurb": "Μάθε πώς να ενθυλακώνεις κατάσταση στο TclOO με δηλώσεις μεταβλητών σε επίπεδο κλάσης, export/unexport, oo::define, oo::objdefine και αποστολή άγνωστων μεθόδων.",
   "concept:argument-expansion:name": "Επέκταση ορισμάτων",
-  "concept:argument-expansion:blurb": "Μάθε πώς να επεκτείνεις λίστες σε μεμονωμένα ορίσματα εντολών με ασφάλεια, χρησιμοποιώντας τον τελεστή {*} της Tcl."
+  "concept:argument-expansion:blurb": "Μάθε πώς να επεκτείνεις λίστες σε μεμονωμένα ορίσματα εντολών με ασφάλεια, χρησιμοποιώντας τον τελεστή {*} της Tcl.",
+  "concept:arrays:name": "Πίνακες",
+  "concept:arrays:blurb": "Μάθε πώς να χρησιμοποιείς τους συσχετιστικούς πίνακες της Tcl με τα array set, array get, array names, array exists, parray και τον καθολικό πίνακα env."
 }

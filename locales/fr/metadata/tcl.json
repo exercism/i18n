@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "État et encapsulation en TclOO",
   "concept:tcloo-state-and-encapsulation:blurb": "Apprends à encapsuler l'état en TclOO avec les déclarations de variables au niveau de la classe, l'export et le retrait d'export, oo::define, oo::objdefine et la répartition des méthodes inconnues.",
   "concept:argument-expansion:name": "Expansion des arguments",
-  "concept:argument-expansion:blurb": "Découvre comment développer des listes en arguments de commande individuels en toute sécurité grâce à l'opérateur {*} de Tcl."
+  "concept:argument-expansion:blurb": "Découvre comment développer des listes en arguments de commande individuels en toute sécurité grâce à l'opérateur {*} de Tcl.",
+  "concept:arrays:name": "Tableaux",
+  "concept:arrays:blurb": "Apprends à utiliser les tableaux associatifs de Tcl avec array set, array get, array names, array exists, parray et le tableau global env."
 }

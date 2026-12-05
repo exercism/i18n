@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "الحالة والتغليف في TclOO",
   "concept:tcloo-state-and-encapsulation:blurb": "تعلّم كيف تُغلّف الحالة في TclOO باستخدام إعلانات المتغيرات على مستوى الصنف، و`export`/`unexport`، و`oo::define`، و`oo::objdefine`، و`unknown` لتوجيه استدعاءات الطرق غير المعروفة.",
   "concept:argument-expansion:name": "توسيع الوسائط",
-  "concept:argument-expansion:blurb": "تعلّم كيفية توسيع المصفوفات إلى وسائط الأوامر الفردية بأمان باستخدام عامل `{*}` في Tcl."
+  "concept:argument-expansion:blurb": "تعلّم كيفية توسيع المصفوفات إلى وسائط الأوامر الفردية بأمان باستخدام عامل `{*}` في Tcl.",
+  "concept:arrays:name": "المصفوفات",
+  "concept:arrays:blurb": "تعلّم كيفية استخدام المصفوفات الترابطية في Tcl مع `array set` و`array get` و`array names` و`array exists` و`parray` والمصفوفة العامة `env`."
 }

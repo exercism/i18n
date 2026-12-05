@@ -466,5 +466,7 @@
   "concept:tcloo-state-and-encapsulation:name": "TclOO में स्थिति और एनकैप्सुलेशन",
   "concept:tcloo-state-and-encapsulation:blurb": "TclOO में क्लास-स्तर की वेरिएबल घोषणाओं, export/unexport, oo::define, oo::objdefine और unknown मेथड डिस्पैच के ज़रिए स्थिति को एनकैप्सुलेट करना सीखिए।",
   "concept:argument-expansion:name": "आर्गुमेंट एक्सपैंशन",
-  "concept:argument-expansion:blurb": "Tcl के {*} ऑपरेटर से ऐरे को अलग-अलग कमांड आर्गुमेंट में सुरक्षित रूप से फैलाना सीखिए।"
+  "concept:argument-expansion:blurb": "Tcl के {*} ऑपरेटर से ऐरे को अलग-अलग कमांड आर्गुमेंट में सुरक्षित रूप से फैलाना सीखिए।",
+  "concept:arrays:name": "ऐरे",
+  "concept:arrays:blurb": "सीखिए कि Tcl के असोसिएटिव ऐरे को array set, array get, array names, array exists, parray और ग्लोबल env ऐरे के साथ कैसे उपयोग करना है।"
 }

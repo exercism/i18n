@@ -655,6 +655,11 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/introduction.md)): [Latest](../../../locales/el/content/9e/2e/2f51faed95b015262a2d30f61ba8a18764c2.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/about.md)): [Latest](../../../locales/el/content/98/08/599db066e140477b42829a48e1a56f1a662c.md)
 
+### Arrays (Πίνακες)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/el/content/aa/f7/e472d68d398527490adfb4205ebdf51a7433.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/el/content/40/44/eaa73cb53b3ba82df3eb5ccf3e0fd11ce89e.md)
+
 ### Basics (Τα βασικά)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/el/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
