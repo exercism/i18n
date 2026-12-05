@@ -529,8 +529,10 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 ### Looping (लूपिंग)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hi/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hi/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hi/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)
+  - [`aec6a4e554`](../../../locales/hi/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hi/content/e9/ba/48fa60fb28069ee3f2b57af0ce4a3f597671.md)
+  - [`d1080931e9`](../../../locales/hi/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
 
 ### More about Arrays (ऐरे के बारे में और जानकारी)
 
