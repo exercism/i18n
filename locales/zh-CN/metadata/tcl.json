@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "字符串格式化",
   "concept:string-formatting:blurb": "学习如何使用 format 和 scan 格式化并解析文本，以及如何使用 binary format 和 binary scan 打包或解包原始字节。",
   "concept:time-and-dates:name": "时间和日期",
-  "concept:time-and-dates:blurb": "学习如何读取系统时间、解析并格式化时间戳、进行日历运算，以及用 Tcl 的 clock 命令处理时区。"
+  "concept:time-and-dates:blurb": "学习如何读取系统时间、解析并格式化时间戳、进行日历运算，以及用 Tcl 的 clock 命令处理时区。",
+  "concept:variable-scope:name": "变量作用域",
+  "concept:variable-scope:blurb": "了解 Tcl 如何通过 global、variable 和 upvar 在栈帧之间确定变量的作用域，以及如何用 info 查看运行时状态。"
 }

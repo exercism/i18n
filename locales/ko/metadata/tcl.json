@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "문자열 서식 지정",
   "concept:string-formatting:blurb": "format과 scan으로 텍스트에 서식을 적용하고 파싱하는 방법, binary format과 binary scan으로 원시 바이트를 패킹하거나 언패킹하는 방법을 배워요.",
   "concept:time-and-dates:name": "시간과 날짜",
-  "concept:time-and-dates:blurb": "시스템 시간을 읽고, 타임스탬프를 파싱하고 서식을 지정하며, 달력 연산을 수행하고, Tcl의 clock 명령으로 시간대를 다루는 방법을 배워요."
+  "concept:time-and-dates:blurb": "시스템 시간을 읽고, 타임스탬프를 파싱하고 서식을 지정하며, 달력 연산을 수행하고, Tcl의 clock 명령으로 시간대를 다루는 방법을 배워요.",
+  "concept:variable-scope:name": "변수 스코프",
+  "concept:variable-scope:blurb": "global, variable, upvar를 사용해 Tcl이 스택 프레임을 넘나들며 변수의 스코프를 어떻게 정하는지, 그리고 info로 런타임 상태를 어떻게 살펴보는지 배워요."
 }

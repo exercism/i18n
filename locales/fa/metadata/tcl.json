@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "قالب‌بندی رشته",
   "concept:string-formatting:blurb": "نحوه‌ی قالب‌بندی و تجزیه‌ی متن با `format` و `scan` و بسته‌بندی یا باز کردن بایت‌های خام با `binary format` و `binary scan` را یاد بگیرید.",
   "concept:time-and-dates:name": "زمان و تاریخ",
-  "concept:time-and-dates:blurb": "یاد بگیرید چگونه زمان سیستم را بخوانید، برچسب‌های زمانی را تجزیه و قالب‌بندی کنید، محاسبات تقویمی انجام دهید و مناطق زمانی را با دستور `clock` در Tcl مدیریت کنید."
+  "concept:time-and-dates:blurb": "یاد بگیرید چگونه زمان سیستم را بخوانید، برچسب‌های زمانی را تجزیه و قالب‌بندی کنید، محاسبات تقویمی انجام دهید و مناطق زمانی را با دستور `clock` در Tcl مدیریت کنید.",
+  "concept:variable-scope:name": "دامنه‌ی متغیر",
+  "concept:variable-scope:blurb": "بیاموزید که Tcl چگونه دامنه‌ی متغیرها را در فریم‌های پشته با استفاده از `global`، `variable` و `upvar` تعیین می‌کند و اینکه چگونه وضعیت زمان اجرا را با `info` بررسی کنید."
 }

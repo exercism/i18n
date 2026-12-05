@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "تنسيق السلاسل النصية",
   "concept:string-formatting:blurb": "تعلّم كيفية تنسيق النص وتحليله باستخدام `format` و`scan`، وحزم البايتات الخام أو فك حزمها باستخدام `binary format` و`binary scan`.",
   "concept:time-and-dates:name": "الوقت والتواريخ",
-  "concept:time-and-dates:blurb": "تعلّم كيفية قراءة وقت النظام، وتحليل الطوابع الزمنية وتنسيقها، وإجراء الحسابات التقويمية، والتعامل مع المناطق الزمنية باستخدام أمر `clock` في Tcl."
+  "concept:time-and-dates:blurb": "تعلّم كيفية قراءة وقت النظام، وتحليل الطوابع الزمنية وتنسيقها، وإجراء الحسابات التقويمية، والتعامل مع المناطق الزمنية باستخدام أمر `clock` في Tcl.",
+  "concept:variable-scope:name": "نطاق المتغيرات",
+  "concept:variable-scope:blurb": "تعلّم كيف يضبط Tcl نطاق المتغيرات عبر إطارات المكدس باستخدام `global` و`variable` و`upvar`، وكيف تفحص حالة وقت التشغيل باستخدام `info`."
 }

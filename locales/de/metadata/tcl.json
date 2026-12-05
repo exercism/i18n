@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "String-Formatierung",
   "concept:string-formatting:blurb": "Lerne, Text mit format und scan zu formatieren und einzulesen sowie Rohbytes mit binary format und binary scan zu packen und zu entpacken.",
   "concept:time-and-dates:name": "Zeit und Datum",
-  "concept:time-and-dates:blurb": "Lerne, wie du die Systemzeit liest, Zeitstempel parst und formatierst, Kalenderarithmetik durchführst und Zeitzonen mit dem clock-Befehl von Tcl handhabst."
+  "concept:time-and-dates:blurb": "Lerne, wie du die Systemzeit liest, Zeitstempel parst und formatierst, Kalenderarithmetik durchführst und Zeitzonen mit dem clock-Befehl von Tcl handhabst.",
+  "concept:variable-scope:name": "Variablen-Gültigkeitsbereich",
+  "concept:variable-scope:blurb": "Lerne, wie Tcl Variablen über Stack-Frames hinweg mit global, variable und upvar in den Gültigkeitsbereich einbindet und wie du mit info den Laufzeitstatus untersuchst."
 }

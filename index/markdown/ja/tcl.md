@@ -944,6 +944,11 @@ This page is generated from [the index](../../json/ja/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/ja/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/about.md)): [Latest](../../../locales/ja/content/43/41/5e4fc8760d327b98aa972287bde8b77386e6.md)
 
+### Variable Scope (変数のスコープ)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/ja/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/ja/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
+
 ### Variables (変数)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/ja/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)

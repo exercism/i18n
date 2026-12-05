@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "Formattazione di stringhe",
   "concept:string-formatting:blurb": "Impara a formattare e analizzare il testo con format e scan, e a impacchettare o spacchettare byte grezzi con binary format e binary scan.",
   "concept:time-and-dates:name": "Tempo e date",
-  "concept:time-and-dates:blurb": "Impara a leggere l'ora di sistema, ad analizzare e formattare i timestamp, a eseguire calcoli sul calendario e a gestire i fusi orari con il comando `clock` di Tcl."
+  "concept:time-and-dates:blurb": "Impara a leggere l'ora di sistema, ad analizzare e formattare i timestamp, a eseguire calcoli sul calendario e a gestire i fusi orari con il comando `clock` di Tcl.",
+  "concept:variable-scope:name": "Scope delle variabili",
+  "concept:variable-scope:blurb": "Scopri come Tcl gestisce lo scope delle variabili tra i frame dello stack usando global, variable e upvar, e come ispezionare lo stato a runtime con info."
 }

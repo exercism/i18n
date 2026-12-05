@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "Formato de strings",
   "concept:string-formatting:blurb": "Aprende a formatear y analizar texto con format y scan, y a empaquetar o desempaquetar bytes sin procesar con binary format y binary scan.",
   "concept:time-and-dates:name": "Tiempo y fechas",
-  "concept:time-and-dates:blurb": "Aprende a leer la hora del sistema, interpretar y dar formato a las marcas de tiempo, hacer operaciones de calendario y manejar zonas horarias con el comando clock de Tcl."
+  "concept:time-and-dates:blurb": "Aprende a leer la hora del sistema, interpretar y dar formato a las marcas de tiempo, hacer operaciones de calendario y manejar zonas horarias con el comando clock de Tcl.",
+  "concept:variable-scope:name": "Ámbito de variables",
+  "concept:variable-scope:blurb": "Aprende cómo Tcl define el ámbito de las variables entre marcos de pila usando global, variable y upvar, y cómo inspeccionar el estado en tiempo de ejecución con info."
 }

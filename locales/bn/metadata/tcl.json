@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "স্ট্রিং ফরম্যাটিং",
   "concept:string-formatting:blurb": "format ও scan দিয়ে টেক্সট কীভাবে ফরম্যাট ও পার্স করতে হয়, আর binary format ও binary scan দিয়ে কাঁচা বাইট কীভাবে প্যাক বা আনপ্যাক করতে হয়, তা শিখুন।",
   "concept:time-and-dates:name": "সময় ও তারিখ",
-  "concept:time-and-dates:blurb": "সিস্টেমের সময় পড়তে, টাইমস্ট্যাম্প পার্স ও ফরম্যাট করতে, ক্যালেন্ডারের হিসাব করতে এবং Tcl-এর clock কমান্ড দিয়ে টাইমজোন সামলাতে শিখুন।"
+  "concept:time-and-dates:blurb": "সিস্টেমের সময় পড়তে, টাইমস্ট্যাম্প পার্স ও ফরম্যাট করতে, ক্যালেন্ডারের হিসাব করতে এবং Tcl-এর clock কমান্ড দিয়ে টাইমজোন সামলাতে শিখুন।",
+  "concept:variable-scope:name": "ভ্যারিয়েবলের স্কোপ",
+  "concept:variable-scope:blurb": "global, variable আর upvar ব্যবহার করে Tcl কীভাবে স্ট্যাক ফ্রেম জুড়ে ভ্যারিয়েবলের স্কোপ নির্ধারণ করে, আর info দিয়ে রানটাইম অবস্থা কীভাবে পরীক্ষা করা যায়, তা শিখুন।"
 }

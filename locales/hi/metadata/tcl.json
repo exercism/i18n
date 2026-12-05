@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "स्ट्रिंग फॉर्मेटिंग",
   "concept:string-formatting:blurb": "format और scan की मदद से टेक्स्ट को फॉर्मेट करना और पार्स करना, और binary format तथा binary scan से कच्चे बाइट को पैक करना या अनपैक करना सीखिए।",
   "concept:time-and-dates:name": "समय और तारीखें",
-  "concept:time-and-dates:blurb": "Tcl के clock कमांड से सिस्टम समय पढ़ना, टाइमस्टैम्प पार्स करना और फॉर्मेट करना, कैलेंडर से जुड़ी गणनाएँ करना और टाइमज़ोन संभालना सीखिए।"
+  "concept:time-and-dates:blurb": "Tcl के clock कमांड से सिस्टम समय पढ़ना, टाइमस्टैम्प पार्स करना और फॉर्मेट करना, कैलेंडर से जुड़ी गणनाएँ करना और टाइमज़ोन संभालना सीखिए।",
+  "concept:variable-scope:name": "वेरिएबल स्कोप",
+  "concept:variable-scope:blurb": "जानिए कि Tcl, global, variable और upvar का उपयोग करके स्टैक फ्रेम में वेरिएबलो का स्कोप कैसे तय करता है और info से रनटाइम स्थिति की जाँच कैसे करें।"
 }

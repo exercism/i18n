@@ -450,5 +450,7 @@
   "concept:string-formatting:name": "Stringformázás",
   "concept:string-formatting:blurb": "Sajátítsd el, hogyan formázhatsz és értelmezhetsz szöveget a format és a scan, illetve hogyan csomagolhatsz vagy bonthatsz ki nyers bájtokat a binary format és a binary scan segítségével.",
   "concept:time-and-dates:name": "Idő és dátumok",
-  "concept:time-and-dates:blurb": "Tanuld meg, hogyan olvasd le a rendszeridőt, hogyan dolgozd fel és formázd az időbélyegeket, hogyan végezz naptári számításokat, és hogyan kezeld az időzónákat a Tcl clock parancsával."
+  "concept:time-and-dates:blurb": "Tanuld meg, hogyan olvasd le a rendszeridőt, hogyan dolgozd fel és formázd az időbélyegeket, hogyan végezz naptári számításokat, és hogyan kezeld az időzónákat a Tcl clock parancsával.",
+  "concept:variable-scope:name": "Változó scope",
+  "concept:variable-scope:blurb": "Tanuld meg, hogyan kezeli a Tcl a változók scope-ját a veremkeretek között a global, variable és upvar parancsokkal, és hogyan vizsgálhatod meg a futásidejű állapotot az info paranccsal."
 }
