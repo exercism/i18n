@@ -470,5 +470,7 @@
   "concept:arrays:name": "Tableaux",
   "concept:arrays:blurb": "Apprends à utiliser les tableaux associatifs de Tcl avec array set, array get, array names, array exists, parray et le tableau global env.",
   "concept:lambdas-and-apply:name": "Lambdas et apply",
-  "concept:lambdas-and-apply:blurb": "Apprends à écrire et à invoquer des fonctions anonymes avec apply, à passer des fonctions lambda à lmap, lfilter et lsort -command, et à reconnaître des préfixes avec tcl::prefix."
+  "concept:lambdas-and-apply:blurb": "Apprends à écrire et à invoquer des fonctions anonymes avec apply, à passer des fonctions lambda à lmap, lfilter et lsort -command, et à reconnaître des préfixes avec tcl::prefix.",
+  "concept:dynamic-evaluation:name": "Évaluation dynamique",
+  "concept:dynamic-evaluation:blurb": "Apprends à évaluer des gabarits et des commandes dynamiques en toute sécurité avec `subst`, `eval` et `list`, tout en évitant les vulnérabilités liées à la double substitution."
 }

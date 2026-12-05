@@ -470,5 +470,7 @@
   "concept:arrays:name": "آرایه",
   "concept:arrays:blurb": "بیاموزید چگونه از آرایه‌های انجمنی Tcl با `array set`، `array get`، `array names`، `array exists`، `parray` و آرایه‌ی سراسری `env` استفاده کنید.",
   "concept:lambdas-and-apply:name": "لامبدا و `apply`",
-  "concept:lambdas-and-apply:blurb": "بیاموزید چگونه توابع بی‌نام را با `apply` بنویسید و فراخوانی کنید، لامبداها را به `lmap`، `lfilter` و `lsort -command` بفرستید، و پیشوندها را با `tcl::prefix` تطبیق دهید."
+  "concept:lambdas-and-apply:blurb": "بیاموزید چگونه توابع بی‌نام را با `apply` بنویسید و فراخوانی کنید، لامبداها را به `lmap`، `lfilter` و `lsort -command` بفرستید، و پیشوندها را با `tcl::prefix` تطبیق دهید.",
+  "concept:dynamic-evaluation:name": "ارزیابی پویا",
+  "concept:dynamic-evaluation:blurb": "بیاموزید که چگونه قالب‌ها و دستورهای پویا را با `subst`، `eval` و `list` به‌شکل ایمن ارزیابی کنید و در همین حال از آسیب‌پذیری‌های جانشینی دوگانه جلوگیری کنید."
 }

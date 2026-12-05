@@ -470,5 +470,7 @@
   "concept:arrays:name": "配列",
   "concept:arrays:blurb": "Tclの連想配列を、`array set`、`array get`、`array names`、`array exists`、`parray`、グローバルな`env`配列で扱う方法を学びます。",
   "concept:lambdas-and-apply:name": "ラムダと`apply`",
-  "concept:lambdas-and-apply:blurb": "`apply`で無名関数を書いて呼び出す方法、`lmap`・`lfilter`・`lsort -command`にラムダを渡す方法、`tcl::prefix`で前方一致を調べる方法を学びます。"
+  "concept:lambdas-and-apply:blurb": "`apply`で無名関数を書いて呼び出す方法、`lmap`・`lfilter`・`lsort -command`にラムダを渡す方法、`tcl::prefix`で前方一致を調べる方法を学びます。",
+  "concept:dynamic-evaluation:name": "動的評価",
+  "concept:dynamic-evaluation:blurb": "`subst`、`eval`、`list`を使ってテンプレートや動的コマンドを安全に評価する方法と、二重置換の脆弱性を防ぐ方法を学びます。"
 }

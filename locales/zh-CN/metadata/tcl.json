@@ -470,5 +470,7 @@
   "concept:arrays:name": "数组",
   "concept:arrays:blurb": "学习如何使用 Tcl 的关联数组，以及 array set、array get、array names、array exists、parray 和全局 env 数组。",
   "concept:lambdas-and-apply:name": "Lambda 与 apply",
-  "concept:lambdas-and-apply:blurb": "学习如何用 apply 编写和调用匿名函数，把 lambda 传给 lmap、lfilter 和 lsort -command，并用 tcl::prefix 匹配前缀。"
+  "concept:lambdas-and-apply:blurb": "学习如何用 apply 编写和调用匿名函数，把 lambda 传给 lmap、lfilter 和 lsort -command，并用 tcl::prefix 匹配前缀。",
+  "concept:dynamic-evaluation:name": "动态求值",
+  "concept:dynamic-evaluation:blurb": "学习如何使用 subst、eval 和 list 安全地求值模板和动态命令，同时防止双重替换漏洞。"
 }

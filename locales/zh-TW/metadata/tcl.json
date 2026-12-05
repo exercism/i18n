@@ -470,5 +470,7 @@
   "concept:arrays:name": "陣列",
   "concept:arrays:blurb": "學習如何使用 Tcl 的關聯式陣列，包括 array set、array get、array names、array exists、parray，以及全域的 env 陣列。",
   "concept:lambdas-and-apply:name": "Lambda 與 apply",
-  "concept:lambdas-and-apply:blurb": "學習如何使用 apply 撰寫並呼叫匿名函式、將 lambda 傳給 lmap、lfilter 和 lsort -command，以及使用 tcl::prefix 比對前綴。"
+  "concept:lambdas-and-apply:blurb": "學習如何使用 apply 撰寫並呼叫匿名函式、將 lambda 傳給 lmap、lfilter 和 lsort -command，以及使用 tcl::prefix 比對前綴。",
+  "concept:dynamic-evaluation:name": "動態求值",
+  "concept:dynamic-evaluation:blurb": "學習如何用 subst、eval 和 list 安全地求值模板與動態命令，同時避免發生雙重替換的漏洞。"
 }

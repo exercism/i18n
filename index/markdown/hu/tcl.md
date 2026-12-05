@@ -803,6 +803,11 @@ This page is generated from [the index](../../json/hu/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/hu/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/hu/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
 
+### Dynamic Evaluation (Dinamikus kiértékelés)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/introduction.md)): [Latest](../../../locales/hu/content/f7/36/bd97b2497c1e6b391eacaf225663d915a53f.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/about.md)): [Latest](../../../locales/hu/content/9e/65/863c41f5882aed0b8a118165b2ba2098b793.md)
+
 ### Error Handling (Hibakezelés)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/hu/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)

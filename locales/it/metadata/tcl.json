@@ -470,5 +470,7 @@
   "concept:arrays:name": "Array",
   "concept:arrays:blurb": "Impara a usare gli array associativi di Tcl con array set, array get, array names, array exists, parray e l'array globale env.",
   "concept:lambdas-and-apply:name": "Lambda e apply",
-  "concept:lambdas-and-apply:blurb": "Impara a scrivere e a chiamare funzioni anonime con apply, a passare le lambda a lmap, lfilter e lsort -command e a far corrispondere i prefissi con tcl::prefix."
+  "concept:lambdas-and-apply:blurb": "Impara a scrivere e a chiamare funzioni anonime con apply, a passare le lambda a lmap, lfilter e lsort -command e a far corrispondere i prefissi con tcl::prefix.",
+  "concept:dynamic-evaluation:name": "Valutazione dinamica",
+  "concept:dynamic-evaluation:blurb": "Impara a valutare template e comandi dinamici in modo sicuro con subst, eval e list, prevenendo le vulnerabilità da doppia sostituzione."
 }

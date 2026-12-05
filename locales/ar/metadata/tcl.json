@@ -470,5 +470,7 @@
   "concept:arrays:name": "المصفوفات",
   "concept:arrays:blurb": "تعلّم كيفية استخدام المصفوفات الترابطية في Tcl مع `array set` و`array get` و`array names` و`array exists` و`parray` والمصفوفة العامة `env`.",
   "concept:lambdas-and-apply:name": "دوال لامدا و`apply`",
-  "concept:lambdas-and-apply:blurb": "تعلّم كيف تكتب دوال مجهولة وتستدعيها باستخدام `apply`، وتمرّر دوال لامدا إلى `lmap` و`lfilter` و`lsort -command`، وتطابق البادئات باستخدام `tcl::prefix`."
+  "concept:lambdas-and-apply:blurb": "تعلّم كيف تكتب دوال مجهولة وتستدعيها باستخدام `apply`، وتمرّر دوال لامدا إلى `lmap` و`lfilter` و`lsort -command`، وتطابق البادئات باستخدام `tcl::prefix`.",
+  "concept:dynamic-evaluation:name": "التقييم الديناميكي",
+  "concept:dynamic-evaluation:blurb": "تعلّم كيفية تقييم القوالب والأوامر الديناميكية بأمان باستخدام `subst` و`eval` و`list` مع منع ثغرات الاستبدال المزدوج."
 }
