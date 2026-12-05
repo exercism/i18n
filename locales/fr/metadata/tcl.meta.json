@@ -16,6 +16,8 @@
     "concept:dynamic-evaluation:name": "73c9af5fdfe69a37555828b1b65c3b0a4c2880c5",
     "concept:error-handling:blurb": "4f1d2f7bed38ff6764961b8e75525c43f79add2e",
     "concept:error-handling:name": "0668eca8f260da3cad27aed59e49e1b81fdebc9d",
+    "concept:files-and-paths:blurb": "bd6d4f5cb876ee6f0ff8fe27a9dd18622958b143",
+    "concept:files-and-paths:name": "08276d3a585c74a26129ab9b1becf6cf934908c8",
     "concept:glob-matching:blurb": "45506f10d2fd27f2b81e472d31d58c8121a97a1d",
     "concept:glob-matching:name": "ab9bd463a5721f460523432cbfc1abaedf1a50f7",
     "concept:lambdas-and-apply:blurb": "4c85423b020706d04006de4a892bc2fc3a79daba",

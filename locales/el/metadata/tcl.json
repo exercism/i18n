@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "Λάμδα και apply",
   "concept:lambdas-and-apply:blurb": "Μάθε πώς να γράφεις και να καλείς ανώνυμες συναρτήσεις με το apply, να περνάς λάμδα στα lmap, lfilter και lsort -command, και να αντιστοιχίζεις προθέματα με το tcl::prefix.",
   "concept:dynamic-evaluation:name": "Δυναμική Αξιολόγηση",
-  "concept:dynamic-evaluation:blurb": "Μάθε πώς να αξιολογείς με ασφάλεια πρότυπα και δυναμικές εντολές χρησιμοποιώντας τα subst, eval και list, αποτρέποντας παράλληλα ευπάθειες διπλής αντικατάστασης."
+  "concept:dynamic-evaluation:blurb": "Μάθε πώς να αξιολογείς με ασφάλεια πρότυπα και δυναμικές εντολές χρησιμοποιώντας τα subst, eval και list, αποτρέποντας παράλληλα ευπάθειες διπλής αντικατάστασης.",
+  "concept:files-and-paths:name": "Αρχεία και Διαδρομές",
+  "concept:files-and-paths:blurb": "Χειρίσου διαδρομές αρχείων ανεξαρτήτως πλατφόρμας, εξέτασε και διαχειρίσου καταλόγους και αντιστοίχισε αρχεία στον δίσκο με τα file και glob."
 }

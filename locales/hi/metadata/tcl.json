@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "लैम्ब्डा और apply",
   "concept:lambdas-and-apply:blurb": "सीखिए कि apply से अनाम फंक्शन कैसे लिखे और कॉल किए जाते हैं, lmap, lfilter और lsort -command को लैम्ब्डा कैसे पास करें, और tcl::prefix से प्रीफिक्स का मिलान कैसे करें।",
   "concept:dynamic-evaluation:name": "डायनेमिक मूल्यांकन",
-  "concept:dynamic-evaluation:blurb": "subst, eval और list की मदद से टेम्पलेट और डायनेमिक कमांड का सुरक्षित मूल्यांकन करना सीखिए, साथ ही डबल-सबस्टिट्यूशन से जुड़ी कमज़ोरियों को रोकना भी सीखिए।"
+  "concept:dynamic-evaluation:blurb": "subst, eval और list की मदद से टेम्पलेट और डायनेमिक कमांड का सुरक्षित मूल्यांकन करना सीखिए, साथ ही डबल-सबस्टिट्यूशन से जुड़ी कमज़ोरियों को रोकना भी सीखिए।",
+  "concept:files-and-paths:name": "फाइलें और पाथ",
+  "concept:files-and-paths:blurb": "क्रॉस-प्लेटफॉर्म फाइल पाथ को संभालिए, डायरेक्टरी की जाँच कीजिए और उनका प्रबंधन कीजिए, और डिस्क पर मौजूद फाइलों को file और glob से मिलाइए।"
 }

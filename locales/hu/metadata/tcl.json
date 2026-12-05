@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "Lambda-függvények és az apply",
   "concept:lambdas-and-apply:blurb": "Tanuld meg, hogyan írhatsz és hívhatsz meg névtelen függvényeket az apply segítségével, hogyan adhatsz át lambdákat a lmap, lfilter és lsort -command parancsnak, és hogyan egyeztetheted az előtagokat a tcl::prefix segítségével.",
   "concept:dynamic-evaluation:name": "Dinamikus kiértékelés",
-  "concept:dynamic-evaluation:blurb": "Tanuld meg, hogyan értékelhetsz ki biztonságosan sablonokat és dinamikus parancsokat a subst, az eval és a list segítségével, és hogyan előzheted meg a kettős helyettesítésből adódó sebezhetőségeket."
+  "concept:dynamic-evaluation:blurb": "Tanuld meg, hogyan értékelhetsz ki biztonságosan sablonokat és dinamikus parancsokat a subst, az eval és a list segítségével, és hogyan előzheted meg a kettős helyettesítésből adódó sebezhetőségeket.",
+  "concept:files-and-paths:name": "Fájlok és útvonalak",
+  "concept:files-and-paths:blurb": "Platformfüggetlen fájlútvonalakkal való munka, könyvtárak vizsgálata és kezelése, valamint a lemezen lévő fájlok megtalálása a file és glob segítségével."
 }

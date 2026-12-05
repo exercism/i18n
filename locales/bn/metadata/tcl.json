@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "ল্যাম্বডা ও apply",
   "concept:lambdas-and-apply:blurb": "apply দিয়ে অ্যানোনিমাস ফাংশন লিখতে ও কল করতে শিখুন, lmap, lfilter ও lsort -command-এ ল্যাম্বডা পাস করুন, আর tcl::prefix দিয়ে প্রিফিক্স মিলিয়ে দেখুন।",
   "concept:dynamic-evaluation:name": "ডাইনামিক ইভ্যালুয়েশন",
-  "concept:dynamic-evaluation:blurb": "subst, eval ও list দিয়ে টেমপ্লেট ও ডাইনামিক কমান্ড কীভাবে নিরাপদে ইভ্যালুয়েট করবেন এবং ডাবল-সাবস্টিটিউশন দুর্বলতা কীভাবে প্রতিরোধ করবেন, তা শিখুন।"
+  "concept:dynamic-evaluation:blurb": "subst, eval ও list দিয়ে টেমপ্লেট ও ডাইনামিক কমান্ড কীভাবে নিরাপদে ইভ্যালুয়েট করবেন এবং ডাবল-সাবস্টিটিউশন দুর্বলতা কীভাবে প্রতিরোধ করবেন, তা শিখুন।",
+  "concept:files-and-paths:name": "ফাইল ও পাথ",
+  "concept:files-and-paths:blurb": "ক্রস-প্ল্যাটফর্ম ফাইল পাথ নিয়ে কাজ করুন, ডিরেক্টরি দেখুন ও পরিচালনা করুন, এবং ডিস্কে থাকা ফাইলগুলো file ও glob দিয়ে মিলিয়ে দেখুন।"
 }

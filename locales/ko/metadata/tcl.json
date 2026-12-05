@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "람다와 apply",
   "concept:lambdas-and-apply:blurb": "apply로 익명 함수를 작성하고 호출하는 방법을 배우고, lmap, lfilter, lsort -command에 람다를 전달하는 방법과 tcl::prefix로 접두사를 맞추는 방법도 알아봐요.",
   "concept:dynamic-evaluation:name": "동적 평가",
-  "concept:dynamic-evaluation:blurb": "subst, eval, list를 사용해 템플릿과 동적 명령을 안전하게 평가하고 이중 치환 취약점을 막는 방법을 배워요."
+  "concept:dynamic-evaluation:blurb": "subst, eval, list를 사용해 템플릿과 동적 명령을 안전하게 평가하고 이중 치환 취약점을 막는 방법을 배워요.",
+  "concept:files-and-paths:name": "파일과 경로",
+  "concept:files-and-paths:blurb": "크로스 플랫폼 파일 경로를 다루고, 디렉터리를 살펴보고 관리하며, file과 glob으로 디스크의 파일을 찾는 방법을 배워요."
 }

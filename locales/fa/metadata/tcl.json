@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "لامبدا و `apply`",
   "concept:lambdas-and-apply:blurb": "بیاموزید چگونه توابع بی‌نام را با `apply` بنویسید و فراخوانی کنید، لامبداها را به `lmap`، `lfilter` و `lsort -command` بفرستید، و پیشوندها را با `tcl::prefix` تطبیق دهید.",
   "concept:dynamic-evaluation:name": "ارزیابی پویا",
-  "concept:dynamic-evaluation:blurb": "بیاموزید که چگونه قالب‌ها و دستورهای پویا را با `subst`، `eval` و `list` به‌شکل ایمن ارزیابی کنید و در همین حال از آسیب‌پذیری‌های جانشینی دوگانه جلوگیری کنید."
+  "concept:dynamic-evaluation:blurb": "بیاموزید که چگونه قالب‌ها و دستورهای پویا را با `subst`، `eval` و `list` به‌شکل ایمن ارزیابی کنید و در همین حال از آسیب‌پذیری‌های جانشینی دوگانه جلوگیری کنید.",
+  "concept:files-and-paths:name": "فایل و مسیر",
+  "concept:files-and-paths:blurb": "مسیرهای فایل چندسکویی را دستکاری کنید، پوشه‌ها را بررسی و مدیریت کنید و فایل‌های روی دیسک را با `file` و `glob` تطبیق دهید."
 }

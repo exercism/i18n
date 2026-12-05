@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "دوال لامدا و`apply`",
   "concept:lambdas-and-apply:blurb": "تعلّم كيف تكتب دوال مجهولة وتستدعيها باستخدام `apply`، وتمرّر دوال لامدا إلى `lmap` و`lfilter` و`lsort -command`، وتطابق البادئات باستخدام `tcl::prefix`.",
   "concept:dynamic-evaluation:name": "التقييم الديناميكي",
-  "concept:dynamic-evaluation:blurb": "تعلّم كيفية تقييم القوالب والأوامر الديناميكية بأمان باستخدام `subst` و`eval` و`list` مع منع ثغرات الاستبدال المزدوج."
+  "concept:dynamic-evaluation:blurb": "تعلّم كيفية تقييم القوالب والأوامر الديناميكية بأمان باستخدام `subst` و`eval` و`list` مع منع ثغرات الاستبدال المزدوج.",
+  "concept:files-and-paths:name": "الملفات والمسارات",
+  "concept:files-and-paths:blurb": "تعامل مع مسارات الملفات العابرة للأنظمة، وافحص المجلدات وأدرها، وطابِق الملفات الموجودة على القرص باستخدام `file` و`glob`."
 }

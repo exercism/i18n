@@ -888,6 +888,11 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/uk/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/uk/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### Files and Paths (Файли та шляхи)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/uk/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/about.md)): [Latest](../../../locales/uk/content/ed/64/a18ed645dae8158a20a9e363492d78677592.md)
+
 ### Glob Matching (Зіставлення за шаблонами glob)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/uk/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)

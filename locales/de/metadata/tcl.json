@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "Lambdas und apply",
   "concept:lambdas-and-apply:blurb": "Lerne, anonyme Funktionen mit apply zu schreiben und aufzurufen, Lambdas an lmap, lfilter und lsort -command zu übergeben und Präfixe mit tcl::prefix abzugleichen.",
   "concept:dynamic-evaluation:name": "Dynamische Auswertung",
-  "concept:dynamic-evaluation:blurb": "Lerne, wie du Templates und dynamische Befehle mit subst, eval und list sicher auswertest und dabei Schwachstellen durch doppelte Substitution verhinderst."
+  "concept:dynamic-evaluation:blurb": "Lerne, wie du Templates und dynamische Befehle mit subst, eval und list sicher auswertest und dabei Schwachstellen durch doppelte Substitution verhinderst.",
+  "concept:files-and-paths:name": "Dateien und Pfade",
+  "concept:files-and-paths:blurb": "Arbeite mit plattformübergreifenden Dateipfaden, untersuche und verwalte Verzeichnisse und finde Dateien auf der Festplatte mit file und glob."
 }

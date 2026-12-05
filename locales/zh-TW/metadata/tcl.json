@@ -472,5 +472,7 @@
   "concept:lambdas-and-apply:name": "Lambda 與 apply",
   "concept:lambdas-and-apply:blurb": "學習如何使用 apply 撰寫並呼叫匿名函式、將 lambda 傳給 lmap、lfilter 和 lsort -command，以及使用 tcl::prefix 比對前綴。",
   "concept:dynamic-evaluation:name": "動態求值",
-  "concept:dynamic-evaluation:blurb": "學習如何用 subst、eval 和 list 安全地求值模板與動態命令，同時避免發生雙重替換的漏洞。"
+  "concept:dynamic-evaluation:blurb": "學習如何用 subst、eval 和 list 安全地求值模板與動態命令，同時避免發生雙重替換的漏洞。",
+  "concept:files-and-paths:name": "檔案與路徑",
+  "concept:files-and-paths:blurb": "操作跨平台的檔案路徑，檢查並管理目錄，並用 file 和 glob 比對磁碟上的檔案。"
 }
