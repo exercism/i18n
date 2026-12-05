@@ -351,7 +351,10 @@
         "donation_ask": "Exercism을 즐기고 있나요? 계속 운영하려면 여러분의 도움이 필요해요…",
         "donation_ask_link_text": "가능하다면 기부해 주세요!",
         "jiki": "코딩을 배우고 있나요? 초보자를 위한 새로운 전용 플랫폼을 만나 보세요 -",
-        "jiki_link_text": "Jiki!"
+        "jiki_link_text": "Jiki!",
+        "maintenance": {
+          "other": "Exercism이 곧 정기 점검으로 약 %{count}분 동안 오프라인이 될 예정이에요."
+        }
       },
       "nav": {
         "learn": "배우기",

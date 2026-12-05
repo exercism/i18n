@@ -419,7 +419,10 @@
         "donation_ask": "Exercismを楽しんでいますか？　存続のために、助けが必要です…",
         "donation_ask_link_text": "よろしければ、寄付をお願いします！",
         "jiki": "プログラミングを学びたい方へ。初心者向けの新しい専用プラットフォームがあります -",
-        "jiki_link_text": "Jiki！"
+        "jiki_link_text": "Jiki！",
+        "maintenance": {
+          "other": "Exercismはまもなく、定期メンテナンスのため約%{count}分間オフラインになります。"
+        }
       },
       "nav": {
         "learn": "学ぶ",

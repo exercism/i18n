@@ -2871,7 +2871,11 @@
         "donation_ask": "Tetszik az Exercism? Szükségünk van a segítségedre, hogy talpon maradjunk…",
         "donation_ask_link_text": "Kérünk, adományozz, ha teheted!",
         "jiki": "Programozni tanulsz? Nézd meg új, kifejezetten kezdőknek szánt platformunkat -",
-        "jiki_link_text": "Jiki!"
+        "jiki_link_text": "Jiki!",
+        "maintenance": {
+          "one": "Az Exercism hamarosan ütemezett karbantartás miatt ~%{count} percre elérhetetlen lesz.",
+          "other": "Az Exercism hamarosan ütemezett karbantartás miatt ~%{count} percre elérhetetlen lesz."
+        }
       },
       "nav": {
         "learn": "Tanulás",

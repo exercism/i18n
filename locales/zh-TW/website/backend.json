@@ -1673,7 +1673,10 @@
         "donation_ask": "喜歡 Exercism 嗎？我們需要你的幫助才能生存下去……",
         "donation_ask_link_text": "如果可以，請捐款支持我們！",
         "jiki": "正在學程式設計嗎？來看看我們全新的初學者專屬平台 -",
-        "jiki_link_text": "Jiki！"
+        "jiki_link_text": "Jiki！",
+        "maintenance": {
+          "other": "Exercism 即將進行排定的維護，屆時會離線約 %{count} 分鐘。"
+        }
       },
       "nav": {
         "learn": "學習",

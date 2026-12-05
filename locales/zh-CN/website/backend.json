@@ -2018,7 +2018,10 @@
         "donation_ask": "喜欢 Exercism 吗？我们需要你的帮助才能继续运营……",
         "donation_ask_link_text": "如果可以，请捐赠！",
         "jiki": "正在学编程？来看看我们全新打造的初学者专属平台：",
-        "jiki_link_text": "Jiki！"
+        "jiki_link_text": "Jiki！",
+        "maintenance": {
+          "other": "Exercism 即将下线进行计划维护，大约需要 %{count} 分钟。"
+        }
       },
       "nav": {
         "learn": "学习",

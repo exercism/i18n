@@ -703,6 +703,7 @@
     "components.site_header.announcement_bar.downtime_link_text": "b80f33a793532b4259b6a66676d583b18ad3019a",
     "components.site_header.announcement_bar.jiki": "a3402bd13d0177c740406484539de88031f8316b",
     "components.site_header.announcement_bar.jiki_link_text": "f5971abea81c42638d6deb6c112a1fe914ecc3d7",
+    "components.site_header.announcement_bar.maintenance.*": "53dc03c3f7dd303ff6f5bb151c0dbecf1d0aa16d",
     "components.site_header.auth_buttons.log_in": "01287341534348c3db855476011d793611076a77",
     "components.site_header.auth_buttons.sign_up": "2c15171dee508e0ef44307e4e2db13c1b56849ca",
     "components.site_header.docs_search.placeholder": "f0c01a5768fcd99d013f4de190c3f1f51725b053",

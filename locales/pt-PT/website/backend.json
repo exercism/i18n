@@ -262,7 +262,12 @@
         "donation_ask": "Estás a gostar do Exercism? Precisamos da tua ajuda para sobreviver…",
         "donation_ask_link_text": "Faz um donativo se puderes!",
         "jiki": "Estás a aprender a programar? Espreita a nossa nova plataforma dedicada a principiantes -",
-        "jiki_link_text": "Jiki!"
+        "jiki_link_text": "Jiki!",
+        "maintenance": {
+          "one": "O Exercism vai ficar indisponível em breve para manutenção programada durante ~%{count} minuto.",
+          "many": "O Exercism vai ficar indisponível em breve para manutenção programada durante ~%{count} minutos.",
+          "other": "O Exercism vai ficar indisponível em breve para manutenção programada durante ~%{count} minutos."
+        }
       },
       "nav": {
         "learn": "Aprender",

@@ -799,7 +799,11 @@
         "donation_ask": "Gefällt dir Exercism? Wir brauchen deine Hilfe, um zu überleben…",
         "donation_ask_link_text": "Bitte spende, wenn du kannst!",
         "jiki": "Du willst programmieren lernen? Schau dir unsere neue Plattform speziell für Einsteiger an -",
-        "jiki_link_text": "Jiki!"
+        "jiki_link_text": "Jiki!",
+        "maintenance": {
+          "one": "Exercism wird in Kürze für ~%{count} Minute wegen planmäßiger Wartung offline sein.",
+          "other": "Exercism wird in Kürze für ~%{count} Minuten wegen planmäßiger Wartung offline sein."
+        }
       },
       "nav": {
         "learn": "Lernen",
