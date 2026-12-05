@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "Argumentumkiterjesztés",
   "concept:argument-expansion:blurb": "Tanuld meg biztonságosan különálló parancsargumentumokká kiterjeszteni a listákat a Tcl {*} operátorával.",
   "concept:arrays:name": "Tömbök",
-  "concept:arrays:blurb": "Ismerd meg, hogyan használhatod a Tcl asszociatív tömbjeit az array set, array get, array names, array exists, parray és a globális env tömb segítségével."
+  "concept:arrays:blurb": "Ismerd meg, hogyan használhatod a Tcl asszociatív tömbjeit az array set, array get, array names, array exists, parray és a globális env tömb segítségével.",
+  "concept:lambdas-and-apply:name": "Lambda-függvények és az apply",
+  "concept:lambdas-and-apply:blurb": "Tanuld meg, hogyan írhatsz és hívhatsz meg névtelen függvényeket az apply segítségével, hogyan adhatsz át lambdákat a lmap, lfilter és lsort -command parancsnak, és hogyan egyeztetheted az előtagokat a tcl::prefix segítségével."
 }

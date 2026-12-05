@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "توسيع الوسائط",
   "concept:argument-expansion:blurb": "تعلّم كيفية توسيع المصفوفات إلى وسائط الأوامر الفردية بأمان باستخدام عامل `{*}` في Tcl.",
   "concept:arrays:name": "المصفوفات",
-  "concept:arrays:blurb": "تعلّم كيفية استخدام المصفوفات الترابطية في Tcl مع `array set` و`array get` و`array names` و`array exists` و`parray` والمصفوفة العامة `env`."
+  "concept:arrays:blurb": "تعلّم كيفية استخدام المصفوفات الترابطية في Tcl مع `array set` و`array get` و`array names` و`array exists` و`parray` والمصفوفة العامة `env`.",
+  "concept:lambdas-and-apply:name": "دوال لامدا و`apply`",
+  "concept:lambdas-and-apply:blurb": "تعلّم كيف تكتب دوال مجهولة وتستدعيها باستخدام `apply`، وتمرّر دوال لامدا إلى `lmap` و`lfilter` و`lsort -command`، وتطابق البادئات باستخدام `tcl::prefix`."
 }

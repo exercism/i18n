@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "আর্গুমেন্ট এক্সপ্যানশন",
   "concept:argument-expansion:blurb": "Tcl-এর {*} অপারেটর ব্যবহার করে কীভাবে নিরাপদে অ্যারেকে আলাদা আলাদা কমান্ড আর্গুমেন্টে এক্সপ্যান্ড করতে হয়, তা শিখুন।",
   "concept:arrays:name": "অ্যারে",
-  "concept:arrays:blurb": "array set, array get, array names, array exists, parray এবং গ্লোবাল env অ্যারে দিয়ে Tcl-এর অ্যাসোসিয়েটিভ অ্যারে কীভাবে ব্যবহার করবেন, তা শিখুন।"
+  "concept:arrays:blurb": "array set, array get, array names, array exists, parray এবং গ্লোবাল env অ্যারে দিয়ে Tcl-এর অ্যাসোসিয়েটিভ অ্যারে কীভাবে ব্যবহার করবেন, তা শিখুন।",
+  "concept:lambdas-and-apply:name": "ল্যাম্বডা ও apply",
+  "concept:lambdas-and-apply:blurb": "apply দিয়ে অ্যানোনিমাস ফাংশন লিখতে ও কল করতে শিখুন, lmap, lfilter ও lsort -command-এ ল্যাম্বডা পাস করুন, আর tcl::prefix দিয়ে প্রিফিক্স মিলিয়ে দেখুন।"
 }

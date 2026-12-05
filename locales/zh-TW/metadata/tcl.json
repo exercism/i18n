@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "引數展開",
   "concept:argument-expansion:blurb": "學會如何使用 Tcl 的`{*}`運算子，安全地把陣列展開成一個個指令引數。",
   "concept:arrays:name": "陣列",
-  "concept:arrays:blurb": "學習如何使用 Tcl 的關聯式陣列，包括 array set、array get、array names、array exists、parray，以及全域的 env 陣列。"
+  "concept:arrays:blurb": "學習如何使用 Tcl 的關聯式陣列，包括 array set、array get、array names、array exists、parray，以及全域的 env 陣列。",
+  "concept:lambdas-and-apply:name": "Lambda 與 apply",
+  "concept:lambdas-and-apply:blurb": "學習如何使用 apply 撰寫並呼叫匿名函式、將 lambda 傳給 lmap、lfilter 和 lsort -command，以及使用 tcl::prefix 比對前綴。"
 }

@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "بسط آرگومان",
   "concept:argument-expansion:blurb": "یاد بگیرید چگونه فهرست‌ها را با عملگر `{*}` در Tcl به‌طور ایمن به آرگومان‌های جداگانه‌ی دستور بسط دهید.",
   "concept:arrays:name": "آرایه",
-  "concept:arrays:blurb": "بیاموزید چگونه از آرایه‌های انجمنی Tcl با `array set`، `array get`، `array names`، `array exists`، `parray` و آرایه‌ی سراسری `env` استفاده کنید."
+  "concept:arrays:blurb": "بیاموزید چگونه از آرایه‌های انجمنی Tcl با `array set`، `array get`، `array names`، `array exists`، `parray` و آرایه‌ی سراسری `env` استفاده کنید.",
+  "concept:lambdas-and-apply:name": "لامبدا و `apply`",
+  "concept:lambdas-and-apply:blurb": "بیاموزید چگونه توابع بی‌نام را با `apply` بنویسید و فراخوانی کنید، لامبداها را به `lmap`، `lfilter` و `lsort -command` بفرستید، و پیشوندها را با `tcl::prefix` تطبیق دهید."
 }

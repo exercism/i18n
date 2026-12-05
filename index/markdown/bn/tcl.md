@@ -887,6 +887,11 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/bn/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/bn/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
 
+### Lambdas and Apply (ল্যাম্বডা ও apply)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/introduction.md)): [Latest](../../../locales/bn/content/56/e6/c6286fbac83997ed1c969b250f7e8abbac1a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/about.md)): [Latest](../../../locales/bn/content/88/84/b43088f67135d1575a407d7f1b55013f5455.md)
+
 ### List Iteration (অ্যারে ইটারেশন)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/bn/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)

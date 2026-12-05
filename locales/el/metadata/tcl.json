@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "Επέκταση ορισμάτων",
   "concept:argument-expansion:blurb": "Μάθε πώς να επεκτείνεις λίστες σε μεμονωμένα ορίσματα εντολών με ασφάλεια, χρησιμοποιώντας τον τελεστή {*} της Tcl.",
   "concept:arrays:name": "Πίνακες",
-  "concept:arrays:blurb": "Μάθε πώς να χρησιμοποιείς τους συσχετιστικούς πίνακες της Tcl με τα array set, array get, array names, array exists, parray και τον καθολικό πίνακα env."
+  "concept:arrays:blurb": "Μάθε πώς να χρησιμοποιείς τους συσχετιστικούς πίνακες της Tcl με τα array set, array get, array names, array exists, parray και τον καθολικό πίνακα env.",
+  "concept:lambdas-and-apply:name": "Λάμδα και apply",
+  "concept:lambdas-and-apply:blurb": "Μάθε πώς να γράφεις και να καλείς ανώνυμες συναρτήσεις με το apply, να περνάς λάμδα στα lmap, lfilter και lsort -command, και να αντιστοιχίζεις προθέματα με το tcl::prefix."
 }

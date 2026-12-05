@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "인자 확장",
   "concept:argument-expansion:blurb": "Tcl의 {*} 연산자를 사용해 리스트를 개별 명령 인자로 안전하게 확장하는 방법을 배워요.",
   "concept:arrays:name": "배열",
-  "concept:arrays:blurb": "array set, array get, array names, array exists, parray, 전역 env 배열과 함께 Tcl의 연관 배열을 사용하는 방법을 배워요."
+  "concept:arrays:blurb": "array set, array get, array names, array exists, parray, 전역 env 배열과 함께 Tcl의 연관 배열을 사용하는 방법을 배워요.",
+  "concept:lambdas-and-apply:name": "람다와 apply",
+  "concept:lambdas-and-apply:blurb": "apply로 익명 함수를 작성하고 호출하는 방법을 배우고, lmap, lfilter, lsort -command에 람다를 전달하는 방법과 tcl::prefix로 접두사를 맞추는 방법도 알아봐요."
 }

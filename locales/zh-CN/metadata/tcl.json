@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "实参展开",
   "concept:argument-expansion:blurb": "学习如何使用 Tcl 的 {*} 运算符，安全地把数组展开成一个个命令实参。",
   "concept:arrays:name": "数组",
-  "concept:arrays:blurb": "学习如何使用 Tcl 的关联数组，以及 array set、array get、array names、array exists、parray 和全局 env 数组。"
+  "concept:arrays:blurb": "学习如何使用 Tcl 的关联数组，以及 array set、array get、array names、array exists、parray 和全局 env 数组。",
+  "concept:lambdas-and-apply:name": "Lambda 与 apply",
+  "concept:lambdas-and-apply:blurb": "学习如何用 apply 编写和调用匿名函数，把 lambda 传给 lmap、lfilter 和 lsort -command，并用 tcl::prefix 匹配前缀。"
 }

@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "Розгортання аргументів",
   "concept:argument-expansion:blurb": "Дізнайтеся, як безпечно розгортати списки в окремі аргументи команди за допомогою оператора {*} у Tcl.",
   "concept:arrays:name": "Масиви",
-  "concept:arrays:blurb": "Дізнаймося, як використовувати асоціативні масиви Tcl разом з array set, array get, array names, array exists, parray та глобальним масивом env."
+  "concept:arrays:blurb": "Дізнаймося, як використовувати асоціативні масиви Tcl разом з array set, array get, array names, array exists, parray та глобальним масивом env.",
+  "concept:lambdas-and-apply:name": "Лямбди та apply",
+  "concept:lambdas-and-apply:blurb": "Навчіться писати та викликати анонімні функції з apply, передавати лямбди до lmap, lfilter і lsort -command та зіставляти префікси за допомогою tcl::prefix."
 }

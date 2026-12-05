@@ -468,5 +468,7 @@
   "concept:argument-expansion:name": "Espansione degli argomenti",
   "concept:argument-expansion:blurb": "Impara a espandere le liste in singoli argomenti di comando in modo sicuro usando l'operatore {*} di Tcl.",
   "concept:arrays:name": "Array",
-  "concept:arrays:blurb": "Impara a usare gli array associativi di Tcl con array set, array get, array names, array exists, parray e l'array globale env."
+  "concept:arrays:blurb": "Impara a usare gli array associativi di Tcl con array set, array get, array names, array exists, parray e l'array globale env.",
+  "concept:lambdas-and-apply:name": "Lambda e apply",
+  "concept:lambdas-and-apply:blurb": "Impara a scrivere e a chiamare funzioni anonime con apply, a passare le lambda a lmap, lfilter e lsort -command e a far corrispondere i prefissi con tcl::prefix."
 }
