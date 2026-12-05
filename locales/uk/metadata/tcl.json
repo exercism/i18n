@@ -462,5 +462,7 @@
   "concept:namespaces:name": "Простори імен",
   "concept:namespaces:blurb": "Навчімося впорядковувати команди та стан за допомогою namespace eval, variable, namespace export/import, namespace path і namespace ensemble.",
   "concept:tcloo-basics:name": "Основи TclOO",
-  "concept:tcloo-basics:blurb": "Ознайоммося з обʼєктно-орієнтованим програмуванням у Tcl за допомогою oo::class create, constructor, destructor, method, my, self, new і create."
+  "concept:tcloo-basics:blurb": "Ознайоммося з обʼєктно-орієнтованим програмуванням у Tcl за допомогою oo::class create, constructor, destructor, method, my, self, new і create.",
+  "concept:tcloo-state-and-encapsulation:name": "Стан та інкапсуляція в TclOO",
+  "concept:tcloo-state-and-encapsulation:blurb": "Дізнайтеся, як інкапсулювати стан у TclOO за допомогою оголошення змінних на рівні класу, export/unexport, oo::define, oo::objdefine та диспетчеризації невідомих методів."
 }

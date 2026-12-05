@@ -462,5 +462,7 @@
   "concept:namespaces:name": "नेमस्पेस",
   "concept:namespaces:blurb": "यह सीखिए कि namespace eval, variable, namespace export/import, namespace path और namespace ensemble के ज़रिए कमांड और स्थिति को कैसे व्यवस्थित किया जाता है।",
   "concept:tcloo-basics:name": "TclOO की मूल बातें",
-  "concept:tcloo-basics:blurb": "Tcl में oo::class create, constructor, destructor, method, my, self, new और create के साथ ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग सीखिए।"
+  "concept:tcloo-basics:blurb": "Tcl में oo::class create, constructor, destructor, method, my, self, new और create के साथ ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग सीखिए।",
+  "concept:tcloo-state-and-encapsulation:name": "TclOO में स्थिति और एनकैप्सुलेशन",
+  "concept:tcloo-state-and-encapsulation:blurb": "TclOO में क्लास-स्तर की वेरिएबल घोषणाओं, export/unexport, oo::define, oo::objdefine और unknown मेथड डिस्पैच के ज़रिए स्थिति को एनकैप्सुलेट करना सीखिए।"
 }

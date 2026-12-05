@@ -462,5 +462,7 @@
   "concept:namespaces:name": "Namespaces",
   "concept:namespaces:blurb": "Lerne, wie du Befehle und Zustand mit namespace eval, variable, namespace export/import, namespace path und namespace ensemble organisierst.",
   "concept:tcloo-basics:name": "TclOO-Grundlagen",
-  "concept:tcloo-basics:blurb": "Lerne objektorientierte Programmierung in Tcl mit oo::class create, constructor, destructor, method, my, self, new und create."
+  "concept:tcloo-basics:blurb": "Lerne objektorientierte Programmierung in Tcl mit oo::class create, constructor, destructor, method, my, self, new und create.",
+  "concept:tcloo-state-and-encapsulation:name": "Zustand und Kapselung in TclOO",
+  "concept:tcloo-state-and-encapsulation:blurb": "Lerne, wie du in TclOO Zustand mit Variablendeklarationen auf Klassenebene, export/unexport, oo::define, oo::objdefine und der Weiterleitung unbekannter Methoden kapselst."
 }

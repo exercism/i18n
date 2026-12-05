@@ -462,5 +462,7 @@
   "concept:namespaces:name": "命名空间",
   "concept:namespaces:blurb": "学习如何使用 namespace eval、variable、namespace export/import、namespace path 和 namespace ensemble 来组织命令和状态。",
   "concept:tcloo-basics:name": "TclOO 基础",
-  "concept:tcloo-basics:blurb": "学习 Tcl 中的面向对象编程，掌握`oo::class create`、`constructor`、`destructor`、`method`、`my`、`self`、`new`和`create`。"
+  "concept:tcloo-basics:blurb": "学习 Tcl 中的面向对象编程，掌握`oo::class create`、`constructor`、`destructor`、`method`、`my`、`self`、`new`和`create`。",
+  "concept:tcloo-state-and-encapsulation:name": "TclOO 状态与封装",
+  "concept:tcloo-state-and-encapsulation:blurb": "学习如何在 TclOO 中封装状态，包括类级变量声明、export/unexport、oo::define、oo::objdefine 以及未知方法的分派。"
 }

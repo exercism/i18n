@@ -462,5 +462,7 @@
   "concept:namespaces:name": "فضاءات الأسماء",
   "concept:namespaces:blurb": "تعلّم كيفية تنظيم الأوامر والحالة باستخدام `namespace eval` و`variable` و`namespace export/import` و`namespace path` و`namespace ensemble`.",
   "concept:tcloo-basics:name": "أساسيات TclOO",
-  "concept:tcloo-basics:blurb": "تعلّم البرمجة كائنية التوجه في Tcl باستخدام `oo::class create` و`constructor` و`destructor` و`method` و`my` و`self` و`new` و`create`."
+  "concept:tcloo-basics:blurb": "تعلّم البرمجة كائنية التوجه في Tcl باستخدام `oo::class create` و`constructor` و`destructor` و`method` و`my` و`self` و`new` و`create`.",
+  "concept:tcloo-state-and-encapsulation:name": "الحالة والتغليف في TclOO",
+  "concept:tcloo-state-and-encapsulation:blurb": "تعلّم كيف تُغلّف الحالة في TclOO باستخدام إعلانات المتغيرات على مستوى الصنف، و`export`/`unexport`، و`oo::define`، و`oo::objdefine`، و`unknown` لتوجيه استدعاءات الطرق غير المعروفة."
 }

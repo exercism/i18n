@@ -462,5 +462,7 @@
   "concept:namespaces:name": "Névterek",
   "concept:namespaces:blurb": "Tanuld meg, hogyan szervezd a parancsokat és az állapotot a namespace eval, variable, namespace export/import, namespace path és namespace ensemble segítségével.",
   "concept:tcloo-basics:name": "TclOO alapjai",
-  "concept:tcloo-basics:blurb": "Tanuld meg a Tcl objektumorientált programozását az oo::class create, constructor, destructor, method, my, self, new és create segítségével."
+  "concept:tcloo-basics:blurb": "Tanuld meg a Tcl objektumorientált programozását az oo::class create, constructor, destructor, method, my, self, new és create segítségével.",
+  "concept:tcloo-state-and-encapsulation:name": "TclOO állapot és egységbefoglalás",
+  "concept:tcloo-state-and-encapsulation:blurb": "Tanuld meg, hogyan foglalhatod egységbe az állapotot a TclOO-ban osztályszintű változódeklarációkkal, az export és az unexport használatával, az oo::define és az oo::objdefine segítségével, valamint az ismeretlen metódusok továbbításával."
 }

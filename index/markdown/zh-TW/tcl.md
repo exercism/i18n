@@ -959,6 +959,11 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/zh-TW/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/zh-TW/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
+### TclOO State and Encapsulation (TclOO 的狀態與封裝)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/zh-TW/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/zh-TW/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
+
 ### Time and Dates (時間與日期)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/zh-TW/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
