@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "الوراثة وأنماط المزج في TclOO",
   "concept:tcloo-inheritance-and-mixins:blurb": "ركّب أصناف TclOO باستخدام الوراثة من الصنف الأعلى، والتفويض عبر `next`، وأنماط المزج، والمرشحات، و`oo::abstract` و`oo::singleton` في Tcl 9.",
   "concept:network-io:name": "الإدخال والإخراج عبر الشبكة",
-  "concept:network-io:blurb": "ابنِ عملاء وخوادم TCP مدفوعة بالأحداث باستخدام `socket` و`chan configure` و`chan pending` و`chan copy` و`chan event`."
+  "concept:network-io:blurb": "ابنِ عملاء وخوادم TCP مدفوعة بالأحداث باستخدام `socket` و`chan configure` و`chan pending` و`chan copy` و`chan event`.",
+  "concept:external-processes:name": "العمليات الخارجية",
+  "concept:external-processes:blurb": "شغّل الأوامر الخارجية باستخدام `exec`، وبثّ خطوط أنابيب الأوامر باستخدام `open`، وتفحّص وسائط واجهة سطر الأوامر، وأدِر معرّفات العمليات الفرعية باستخدام `tcl::process`."
 }

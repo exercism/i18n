@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "Κληρονομικότητα και mixins στο TclOO",
   "concept:tcloo-inheritance-and-mixins:blurb": "Σύνθεσε κλάσεις TclOO χρησιμοποιώντας κληρονομικότητα από υπερκλάσεις, ανάθεση με next, mixins, φίλτρα και τα oo::abstract και oo::singleton της Tcl 9.",
   "concept:network-io:name": "Δικτυακή Είσοδος/Έξοδος",
-  "concept:network-io:blurb": "Κατασκεύασε TCP πελάτες και διακομιστές που καθοδηγούνται από γεγονότα, χρησιμοποιώντας τα socket, chan configure, chan pending, chan copy και chan event."
+  "concept:network-io:blurb": "Κατασκεύασε TCP πελάτες και διακομιστές που καθοδηγούνται από γεγονότα, χρησιμοποιώντας τα socket, chan configure, chan pending, chan copy και chan event.",
+  "concept:external-processes:name": "Εξωτερικές Διεργασίες",
+  "concept:external-processes:blurb": "Εκτέλεσε εξωτερικές εντολές με το exec, μετέφερε ροές από αλυσίδες εντολών με το open, εξέτασε ορίσματα CLI και διαχειρίσου θυγατρικά PIDs με το tcl::process."
 }

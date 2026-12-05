@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "TclOOの継承とミックスイン",
   "concept:tcloo-inheritance-and-mixins:blurb": "スーパークラスの継承、`next`による委譲、ミックスイン、フィルター、Tcl 9の`oo::abstract`と`oo::singleton`を使ってTclOOクラスを構成します。",
   "concept:network-io:name": "ネットワーク入出力",
-  "concept:network-io:blurb": "`socket`、`chan configure`、`chan pending`、`chan copy`、`chan event`を使って、イベント駆動型のTCPクライアントとサーバーを構築します。"
+  "concept:network-io:blurb": "`socket`、`chan configure`、`chan pending`、`chan copy`、`chan event`を使って、イベント駆動型のTCPクライアントとサーバーを構築します。",
+  "concept:external-processes:name": "外部プロセス",
+  "concept:external-processes:blurb": "`exec`で外部コマンドを実行し、`open`でコマンドパイプラインをストリーム処理し、コマンドライン引数を確認し、`tcl::process`で子プロセスのPIDを管理します。"
 }

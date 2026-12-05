@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "Héritage et mixins en TclOO",
   "concept:tcloo-inheritance-and-mixins:blurb": "Compose des classes TclOO en combinant l'héritage par superclasse, la délégation next, les _mixins_, les filtres, ainsi que oo::abstract et oo::singleton de Tcl 9.",
   "concept:network-io:name": "Entrées/sorties réseau",
-  "concept:network-io:blurb": "Crée des clients et des serveurs TCP pilotés par les événements à l'aide de socket, chan configure, chan pending, chan copy et chan event."
+  "concept:network-io:blurb": "Crée des clients et des serveurs TCP pilotés par les événements à l'aide de socket, chan configure, chan pending, chan copy et chan event.",
+  "concept:external-processes:name": "Processus externes",
+  "concept:external-processes:blurb": "Exécute des commandes externes avec exec, diffuse en flux des pipelines de commandes avec open, inspecte les arguments de la CLI et gère les PID des processus enfants avec tcl::process."
 }

@@ -898,6 +898,11 @@ This page is generated from [the index](../../json/pt-PT/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/pt-PT/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/about.md)): [Latest](../../../locales/pt-PT/content/5e/37/e764cf0d56deb4223c1901db0c47ac9a22e7.md)
 
+### External Processes (Processos externos)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/pt-PT/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/pt-PT/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
+
 ### File I/O (Entrada e saída de ficheiros)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/pt-PT/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)

@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "Успадкування та міксини TclOO",
   "concept:tcloo-inheritance-and-mixins:blurb": "Компонуйте класи TclOO за допомогою успадкування від суперкласу, делегування `next`, міксинів і фільтрів, а також `oo::abstract` та `oo::singleton` у Tcl 9.",
   "concept:network-io:name": "Мережевий ввід-вивід",
-  "concept:network-io:blurb": "Створюйте керовані подіями TCP-клієнти й сервери за допомогою socket, chan configure, chan pending, chan copy і chan event."
+  "concept:network-io:blurb": "Створюйте керовані подіями TCP-клієнти й сервери за допомогою socket, chan configure, chan pending, chan copy і chan event.",
+  "concept:external-processes:name": "Зовнішні процеси",
+  "concept:external-processes:blurb": "Запускайте зовнішні команди через exec, працюйте з конвеєрами команд у потоковому режимі через open, переглядайте аргументи CLI та керуйте PID дочірніх процесів за допомогою tcl::process."
 }

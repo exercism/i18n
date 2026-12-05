@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "وراثت و میکسین در TclOO",
   "concept:tcloo-inheritance-and-mixins:blurb": "کلاس‌های TclOO را با وراثت از ابرکلاس، واگذاری `next`، میکسین‌ها، فیلترها و `oo::abstract` و `oo::singleton` در Tcl 9 ترکیب کنید.",
   "concept:network-io:name": "ورودی/خروجی شبکه",
-  "concept:network-io:blurb": "کلاینت‌ها و سرورهای TCP رویدادمحور را با استفاده از `socket`، `chan configure`، `chan pending`، `chan copy` و `chan event` بسازید."
+  "concept:network-io:blurb": "کلاینت‌ها و سرورهای TCP رویدادمحور را با استفاده از `socket`، `chan configure`، `chan pending`، `chan copy` و `chan event` بسازید.",
+  "concept:external-processes:name": "فرایند بیرونی",
+  "concept:external-processes:blurb": "دستورهای بیرونی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، آرگومان‌های CLI را بررسی کنید و PIDهای فرزند را با `tcl::process` مدیریت کنید."
 }

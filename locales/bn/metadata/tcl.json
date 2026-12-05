@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "TclOO ইনহেরিটেন্স ও মিক্সিন",
   "concept:tcloo-inheritance-and-mixins:blurb": "সুপারক্লাস ইনহেরিটেন্স, next ডেলিগেশন, মিক্সিন, ফিল্টার এবং Tcl 9-এর oo::abstract ও oo::singleton ব্যবহার করে TclOO ক্লাস গঠন করুন।",
   "concept:network-io:name": "নেটওয়ার্ক I/O",
-  "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy এবং chan event ব্যবহার করে ইভেন্ট-চালিত TCP ক্লায়েন্ট ও সার্ভার তৈরি করুন।"
+  "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy এবং chan event ব্যবহার করে ইভেন্ট-চালিত TCP ক্লায়েন্ট ও সার্ভার তৈরি করুন।",
+  "concept:external-processes:name": "এক্সটার্নাল প্রসেস",
+  "concept:external-processes:blurb": "exec দিয়ে এক্সটার্নাল কমান্ড রান করুন, open দিয়ে কমান্ড পাইপলাইন স্ট্রিম করুন, CLI আর্গুমেন্ট পরীক্ষা করুন এবং tcl::process দিয়ে চাইল্ড PID ম্যানেজ করুন।"
 }

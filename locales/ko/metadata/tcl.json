@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "TclOO 상속과 믹스인",
   "concept:tcloo-inheritance-and-mixins:blurb": "TclOO 클래스를 구성할 때는 슈퍼클래스 상속, next 위임, 믹스인, 필터, Tcl 9의 oo::abstract와 oo::singleton을 활용해요.",
   "concept:network-io:name": "네트워크 I/O",
-  "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy, chan event를 사용해 이벤트 기반 TCP 클라이언트와 서버를 만들어요."
+  "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy, chan event를 사용해 이벤트 기반 TCP 클라이언트와 서버를 만들어요.",
+  "concept:external-processes:name": "외부 프로세스",
+  "concept:external-processes:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 인자를 살펴보고, tcl::process로 자식 PID를 관리해요."
 }

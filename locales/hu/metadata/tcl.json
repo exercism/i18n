@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "TclOO öröklődés és mixinek",
   "concept:tcloo-inheritance-and-mixins:blurb": "TclOO-osztályokat építs össze ősosztálytól való öröklődéssel, next-delegálással, mixinekkel, szűrőkkel, valamint a Tcl 9 oo::abstract és oo::singleton lehetőségével.",
   "concept:network-io:name": "Hálózati I/O",
-  "concept:network-io:blurb": "Építs eseményvezérelt TCP-klienseket és -szervereket a socket, chan configure, chan pending, chan copy és chan event parancsokkal."
+  "concept:network-io:blurb": "Építs eseményvezérelt TCP-klienseket és -szervereket a socket, chan configure, chan pending, chan copy és chan event parancsokkal.",
+  "concept:external-processes:name": "Külső folyamatok",
+  "concept:external-processes:blurb": "Futtass külső parancsokat exec-kel, streameld a parancscsővezetékeket open-nel, vizsgáld meg a parancssori argumentumokat, és kezeld a gyermekfolyamatok PID-jeit a tcl::process-szel."
 }

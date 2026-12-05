@@ -484,5 +484,7 @@
   "concept:tcloo-inheritance-and-mixins:name": "TclOO 继承与混入",
   "concept:tcloo-inheritance-and-mixins:blurb": "使用父类继承、next 委托、混入、过滤器，以及 Tcl 9 的 oo::abstract 和 oo::singleton 来组合 TclOO 类。",
   "concept:network-io:name": "网络 I/O",
-  "concept:network-io:blurb": "使用 socket、chan configure、chan pending、chan copy 和 chan event 构建事件驱动的 TCP 客户端和服务器。"
+  "concept:network-io:blurb": "使用 socket、chan configure、chan pending、chan copy 和 chan event 构建事件驱动的 TCP 客户端和服务器。",
+  "concept:external-processes:name": "外部进程",
+  "concept:external-processes:blurb": "用 exec 运行外部命令，用 open 以流的方式处理命令管道，查看 CLI 参数，并用 tcl::process 管理子进程 PID。"
 }
