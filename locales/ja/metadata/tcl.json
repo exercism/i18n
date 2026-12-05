@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "ファイルとパス",
   "concept:files-and-paths:blurb": "クロスプラットフォームのファイルパスを操作し、ディレクトリを調べて管理し、`file`と`glob`を使ってディスク上のファイルを照合します。",
   "concept:file-io:name": "ファイル入出力",
-  "concept:file-io:blurb": "`open`、`close`、`gets`、`read`、`puts`、`chan`を使って、ファイルチャネルを開き、設定し、読み書きし、安全に閉じます。"
+  "concept:file-io:blurb": "`open`、`close`、`gets`、`read`、`puts`、`chan`を使って、ファイルチャネルを開き、設定し、読み書きし、安全に閉じます。",
+  "concept:event-loop:name": "イベントループ",
+  "concept:event-loop:blurb": "`after`でタイマーのスケジュールとキャンセルを行い、`vwait`でイベントを調整し、`chan event`で非ブロッキングチャネルを扱います。"
 }

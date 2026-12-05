@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "Dateien und Pfade",
   "concept:files-and-paths:blurb": "Arbeite mit plattformübergreifenden Dateipfaden, untersuche und verwalte Verzeichnisse und finde Dateien auf der Festplatte mit file und glob.",
   "concept:file-io:name": "Datei-Ein-/Ausgabe",
-  "concept:file-io:blurb": "Öffne, konfiguriere, lies und schreibe Dateikanäle und schließe sie sicher, mit open, close, gets, read, puts und chan."
+  "concept:file-io:blurb": "Öffne, konfiguriere, lies und schreibe Dateikanäle und schließe sie sicher, mit open, close, gets, read, puts und chan.",
+  "concept:event-loop:name": "Ereignisschleife",
+  "concept:event-loop:blurb": "Plane und brich Timer mit after ab, koordiniere Ereignisse mit vwait und behandle nicht blockierende Kanäle mit chan event."
 }

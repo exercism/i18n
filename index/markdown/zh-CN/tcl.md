@@ -697,6 +697,11 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/zh-CN/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/zh-CN/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### Event Loop (事件循环)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/zh-CN/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/about.md)): [Latest](../../../locales/zh-CN/content/5e/37/e764cf0d56deb4223c1901db0c47ac9a22e7.md)
+
 ### File I/O (文件 I/O)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/zh-CN/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)

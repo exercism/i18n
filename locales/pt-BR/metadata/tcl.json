@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "Arquivos e caminhos",
   "concept:files-and-paths:blurb": "Manipule caminhos de arquivo multiplataforma, inspecione e gerencie diretórios e encontre arquivos no disco com file e glob.",
   "concept:file-io:name": "E/S de arquivos",
-  "concept:file-io:blurb": "Abra, configure, leia, escreva e feche canais de arquivo com segurança usando open, close, gets, read, puts e chan."
+  "concept:file-io:blurb": "Abra, configure, leia, escreva e feche canais de arquivo com segurança usando open, close, gets, read, puts e chan.",
+  "concept:event-loop:name": "Loop de eventos",
+  "concept:event-loop:blurb": "Agende e cancele temporizadores com after, coordene eventos com vwait e trate canais não bloqueantes com chan event."
 }

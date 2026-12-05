@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "파일과 경로",
   "concept:files-and-paths:blurb": "크로스 플랫폼 파일 경로를 다루고, 디렉터리를 살펴보고 관리하며, file과 glob으로 디스크의 파일을 찾는 방법을 배워요.",
   "concept:file-io:name": "파일 입출력",
-  "concept:file-io:blurb": "open, close, gets, read, puts, chan을 사용해 파일 채널을 열고, 설정하고, 읽고, 쓰고, 안전하게 닫아요."
+  "concept:file-io:blurb": "open, close, gets, read, puts, chan을 사용해 파일 채널을 열고, 설정하고, 읽고, 쓰고, 안전하게 닫아요.",
+  "concept:event-loop:name": "이벤트 루프",
+  "concept:event-loop:blurb": "after로 타이머를 예약하고 취소하고, vwait으로 이벤트를 조정하며, chan event으로 논블로킹 채널을 처리해요."
 }

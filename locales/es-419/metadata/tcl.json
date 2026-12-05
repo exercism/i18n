@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "Archivos y rutas",
   "concept:files-and-paths:blurb": "Manipula rutas de archivo multiplataforma, inspecciona y administra directorios, y busca archivos en el disco con file y glob.",
   "concept:file-io:name": "Entrada y salida de archivos",
-  "concept:file-io:blurb": "Abre, configura, lee, escribe y cierra de forma segura los canales de archivos usando open, close, gets, read, puts y chan."
+  "concept:file-io:blurb": "Abre, configura, lee, escribe y cierra de forma segura los canales de archivos usando open, close, gets, read, puts y chan.",
+  "concept:event-loop:name": "Bucle de eventos",
+  "concept:event-loop:blurb": "Programa y cancela temporizadores con after, coordina eventos con vwait y maneja canales no bloqueantes con chan event."
 }

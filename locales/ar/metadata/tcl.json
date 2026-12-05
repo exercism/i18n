@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "الملفات والمسارات",
   "concept:files-and-paths:blurb": "تعامل مع مسارات الملفات العابرة للأنظمة، وافحص المجلدات وأدرها، وطابِق الملفات الموجودة على القرص باستخدام `file` و`glob`.",
   "concept:file-io:name": "إدخال وإخراج الملفات",
-  "concept:file-io:blurb": "افتح قنوات الملفات واضبط إعداداتها واقرأ منها واكتب إليها ثم أغلقها بأمان باستخدام `open` و`close` و`gets` و`read` و`puts` و`chan`."
+  "concept:file-io:blurb": "افتح قنوات الملفات واضبط إعداداتها واقرأ منها واكتب إليها ثم أغلقها بأمان باستخدام `open` و`close` و`gets` و`read` و`puts` و`chan`.",
+  "concept:event-loop:name": "حلقة الأحداث",
+  "concept:event-loop:blurb": "جدولة المؤقتات وإلغاؤها باستخدام `after`، وتنسيق الأحداث باستخدام `vwait`، ومعالجة القنوات غير الحاجزة باستخدام `chan event`."
 }

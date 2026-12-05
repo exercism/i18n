@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "फाइलें और पाथ",
   "concept:files-and-paths:blurb": "क्रॉस-प्लेटफॉर्म फाइल पाथ को संभालिए, डायरेक्टरी की जाँच कीजिए और उनका प्रबंधन कीजिए, और डिस्क पर मौजूद फाइलों को file और glob से मिलाइए।",
   "concept:file-io:name": "फाइल I/O",
-  "concept:file-io:blurb": "फाइल चैनल खोलने, कॉन्फ़िगर करने, पढ़ने, लिखने और सुरक्षित रूप से बंद करने के लिए open, close, gets, read, puts और chan का इस्तेमाल कीजिए।"
+  "concept:file-io:blurb": "फाइल चैनल खोलने, कॉन्फ़िगर करने, पढ़ने, लिखने और सुरक्षित रूप से बंद करने के लिए open, close, gets, read, puts और chan का इस्तेमाल कीजिए।",
+  "concept:event-loop:name": "इवेंट लूप",
+  "concept:event-loop:blurb": "after की मदद से टाइमर शेड्यूल कीजिए और उन्हें रोकिए, vwait से इवेंट्स को आपस में जोड़िए, और chan event से नॉन-ब्लॉकिंग चैनल संभालिए।"
 }

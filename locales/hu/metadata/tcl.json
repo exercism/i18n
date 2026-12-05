@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "Fájlok és útvonalak",
   "concept:files-and-paths:blurb": "Platformfüggetlen fájlútvonalakkal való munka, könyvtárak vizsgálata és kezelése, valamint a lemezen lévő fájlok megtalálása a file és glob segítségével.",
   "concept:file-io:name": "Fájl I/O",
-  "concept:file-io:blurb": "Nyiss meg, konfigurálj, olvass, írj és zárj be biztonságosan fájlcsatornákat az open, close, gets, read, puts és chan segítségével."
+  "concept:file-io:blurb": "Nyiss meg, konfigurálj, olvass, írj és zárj be biztonságosan fájlcsatornákat az open, close, gets, read, puts és chan segítségével.",
+  "concept:event-loop:name": "Eseményciklus",
+  "concept:event-loop:blurb": "Ütemezz és törölj időzítőket az after segítségével, hangold össze az eseményeket a vwait paranccsal, a nem blokkoló csatornákat pedig kezeld a chan event használatával."
 }

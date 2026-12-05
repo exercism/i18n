@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "檔案與路徑",
   "concept:files-and-paths:blurb": "操作跨平台的檔案路徑，檢查並管理目錄，並用 file 和 glob 比對磁碟上的檔案。",
   "concept:file-io:name": "檔案 I/O",
-  "concept:file-io:blurb": "使用 open、close、gets、read、puts 和 chan 來開啟、設定、讀取與寫入檔案通道，並安全地關閉。"
+  "concept:file-io:blurb": "使用 open、close、gets、read、puts 和 chan 來開啟、設定、讀取與寫入檔案通道，並安全地關閉。",
+  "concept:event-loop:name": "事件迴圈",
+  "concept:event-loop:blurb": "使用 after 排定及取消計時器，用 vwait 協調事件，並用 chan event 處理非阻塞通道。"
 }

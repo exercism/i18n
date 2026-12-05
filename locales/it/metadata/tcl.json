@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "File e percorsi",
   "concept:files-and-paths:blurb": "Manipola percorsi di file multipiattaforma, ispeziona e gestisci le directory e trova i file sul disco con file e glob.",
   "concept:file-io:name": "I/O su file",
-  "concept:file-io:blurb": "Apri, configura, leggi, scrivi e chiudi in sicurezza i canali dei file usando open, close, gets, read, puts e chan."
+  "concept:file-io:blurb": "Apri, configura, leggi, scrivi e chiudi in sicurezza i canali dei file usando open, close, gets, read, puts e chan.",
+  "concept:event-loop:name": "Event Loop",
+  "concept:event-loop:blurb": "Programma e annulla i timer con after, coordina gli eventi con vwait e gestisci i canali non bloccanti con chan event."
 }

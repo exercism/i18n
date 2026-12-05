@@ -476,5 +476,7 @@
   "concept:files-and-paths:name": "Fichiers et chemins",
   "concept:files-and-paths:blurb": "Manipule des chemins de fichiers multiplateformes, inspecte et gère des répertoires, et fais correspondre des fichiers sur le disque avec file et glob.",
   "concept:file-io:name": "Entrées/sorties de fichiers",
-  "concept:file-io:blurb": "Ouvrir, configurer, lire, écrire et fermer proprement des canaux de fichier avec open, close, gets, read, puts et chan."
+  "concept:file-io:blurb": "Ouvrir, configurer, lire, écrire et fermer proprement des canaux de fichier avec open, close, gets, read, puts et chan.",
+  "concept:event-loop:name": "Boucle d'événements",
+  "concept:event-loop:blurb": "Programme et annule des minuteries avec after, coordonne les événements avec vwait et gère des canaux non bloquants avec chan event."
 }
