@@ -600,9 +600,11 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Conditionals (Elágazások)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
+  - [`4e415de5c2`](../../../locales/hu/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
   - [`d9ee6549b6`](../../../locales/hu/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hu/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hu/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
+  - [`98b1bdce35`](../../../locales/hu/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
   - [`24ba758e67`](../../../locales/hu/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
 
 ### Functions (Függvények)
@@ -617,10 +619,10 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Looping (Ciklusok)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hu/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)
-  - [`aec6a4e554`](../../../locales/hu/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hu/content/e9/ba/48fa60fb28069ee3f2b57af0ce4a3f597671.md)
-  - [`d1080931e9`](../../../locales/hu/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hu/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
+  - [`b3af2eac2d`](../../../locales/hu/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hu/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
+  - [`e9ba48fa60`](../../../locales/hu/content/e9/ba/48fa60fb28069ee3f2b57af0ce4a3f597671.md)
 
 ### More about Arrays (Többet a tömbökről)
 
