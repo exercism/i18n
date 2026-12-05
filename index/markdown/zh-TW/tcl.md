@@ -943,6 +943,11 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/introduction.md)): [Latest](../../../locales/zh-TW/content/11/e1/cfb77aabe5801ceaa965bd493e6928b14e1d.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/about.md)): [Latest](../../../locales/zh-TW/content/e3/52/b4609da70f1b6f605dffa8ec05c5b79be9e3.md)
 
+### Network I/O (網路 I/O)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/introduction.md)): [Latest](../../../locales/zh-TW/content/62/f6/da4fe5fb2b709e45ffc1c84721995cbc959c.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/about.md)): [Latest](../../../locales/zh-TW/content/d6/6e/0847be61439523a696b806f21a660356223d.md)
+
 ### Numbers (數字)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-TW/content/bd/b6/bf73561f5e985d43bc573740ccfd77ae85fd.md)

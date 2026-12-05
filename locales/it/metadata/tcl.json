@@ -482,5 +482,7 @@
   "concept:coroutines:name": "Coroutine",
   "concept:coroutines:blurb": "Crea generatori leggeri e macchine a stati cooperative usando coroutine, yield, yieldto e info coroutine.",
   "concept:tcloo-inheritance-and-mixins:name": "Ereditarietà e mixin in TclOO",
-  "concept:tcloo-inheritance-and-mixins:blurb": "Componi classi TclOO usando l'ereditarietà dalle superclassi, la delegazione con next, i mixin, i filtri e oo::abstract e oo::singleton di Tcl 9."
+  "concept:tcloo-inheritance-and-mixins:blurb": "Componi classi TclOO usando l'ereditarietà dalle superclassi, la delegazione con next, i mixin, i filtri e oo::abstract e oo::singleton di Tcl 9.",
+  "concept:network-io:name": "I/O di rete",
+  "concept:network-io:blurb": "Costruisci client e server TCP basati su eventi usando socket, chan configure, chan pending, chan copy e chan event."
 }

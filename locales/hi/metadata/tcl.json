@@ -482,5 +482,7 @@
   "concept:coroutines:name": "कोरूटीन",
   "concept:coroutines:blurb": "coroutine, yield, yieldto और info coroutine का उपयोग करके हल्के जनरेटर और सहकारी स्टेट मशीन बनाइए।",
   "concept:tcloo-inheritance-and-mixins:name": "TclOO इनहेरिटेंस और मिक्सिन",
-  "concept:tcloo-inheritance-and-mixins:blurb": "सुपरक्लास इनहेरिटेंस, next डेलिगेशन, मिक्सिन, फिल्टर और Tcl 9 के oo::abstract तथा oo::singleton का उपयोग करके TclOO क्लास बनाइए।"
+  "concept:tcloo-inheritance-and-mixins:blurb": "सुपरक्लास इनहेरिटेंस, next डेलिगेशन, मिक्सिन, फिल्टर और Tcl 9 के oo::abstract तथा oo::singleton का उपयोग करके TclOO क्लास बनाइए।",
+  "concept:network-io:name": "नेटवर्क I/O",
+  "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy और chan event की मदद से इवेंट-ड्रिवेन TCP क्लाइंट और सर्वर बनाइए।"
 }

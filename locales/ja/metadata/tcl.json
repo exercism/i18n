@@ -482,5 +482,7 @@
   "concept:coroutines:name": "コルーチン",
   "concept:coroutines:blurb": "`coroutine`、`yield`、`yieldto`、`info coroutine`を使って、軽量なジェネレーターと協調的なステートマシンを作ります。",
   "concept:tcloo-inheritance-and-mixins:name": "TclOOの継承とミックスイン",
-  "concept:tcloo-inheritance-and-mixins:blurb": "スーパークラスの継承、`next`による委譲、ミックスイン、フィルター、Tcl 9の`oo::abstract`と`oo::singleton`を使ってTclOOクラスを構成します。"
+  "concept:tcloo-inheritance-and-mixins:blurb": "スーパークラスの継承、`next`による委譲、ミックスイン、フィルター、Tcl 9の`oo::abstract`と`oo::singleton`を使ってTclOOクラスを構成します。",
+  "concept:network-io:name": "ネットワーク入出力",
+  "concept:network-io:blurb": "`socket`、`chan configure`、`chan pending`、`chan copy`、`chan event`を使って、イベント駆動型のTCPクライアントとサーバーを構築します。"
 }

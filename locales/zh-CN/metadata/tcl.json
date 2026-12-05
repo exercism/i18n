@@ -482,5 +482,7 @@
   "concept:coroutines:name": "协程",
   "concept:coroutines:blurb": "使用 coroutine、yield、yieldto 和 info coroutine 创建轻量级生成器和协作式状态机。",
   "concept:tcloo-inheritance-and-mixins:name": "TclOO 继承与混入",
-  "concept:tcloo-inheritance-and-mixins:blurb": "使用父类继承、next 委托、混入、过滤器，以及 Tcl 9 的 oo::abstract 和 oo::singleton 来组合 TclOO 类。"
+  "concept:tcloo-inheritance-and-mixins:blurb": "使用父类继承、next 委托、混入、过滤器，以及 Tcl 9 的 oo::abstract 和 oo::singleton 来组合 TclOO 类。",
+  "concept:network-io:name": "网络 I/O",
+  "concept:network-io:blurb": "使用 socket、chan configure、chan pending、chan copy 和 chan event 构建事件驱动的 TCP 客户端和服务器。"
 }

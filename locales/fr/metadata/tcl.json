@@ -482,5 +482,7 @@
   "concept:coroutines:name": "Coroutines",
   "concept:coroutines:blurb": "Crée des générateurs légers et des machines à états coopératives grâce à coroutine, yield, yieldto et info coroutine.",
   "concept:tcloo-inheritance-and-mixins:name": "Héritage et mixins en TclOO",
-  "concept:tcloo-inheritance-and-mixins:blurb": "Compose des classes TclOO en combinant l'héritage par superclasse, la délégation next, les _mixins_, les filtres, ainsi que oo::abstract et oo::singleton de Tcl 9."
+  "concept:tcloo-inheritance-and-mixins:blurb": "Compose des classes TclOO en combinant l'héritage par superclasse, la délégation next, les _mixins_, les filtres, ainsi que oo::abstract et oo::singleton de Tcl 9.",
+  "concept:network-io:name": "Entrées/sorties réseau",
+  "concept:network-io:blurb": "Crée des clients et des serveurs TCP pilotés par les événements à l'aide de socket, chan configure, chan pending, chan copy et chan event."
 }

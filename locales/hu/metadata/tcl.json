@@ -482,5 +482,7 @@
   "concept:coroutines:name": "Korutinok",
   "concept:coroutines:blurb": "Hozz létre könnyűsúlyú generátorokat és kooperatív állapotgépeket a coroutine, yield, yieldto és info coroutine használatával.",
   "concept:tcloo-inheritance-and-mixins:name": "TclOO öröklődés és mixinek",
-  "concept:tcloo-inheritance-and-mixins:blurb": "TclOO-osztályokat építs össze ősosztálytól való öröklődéssel, next-delegálással, mixinekkel, szűrőkkel, valamint a Tcl 9 oo::abstract és oo::singleton lehetőségével."
+  "concept:tcloo-inheritance-and-mixins:blurb": "TclOO-osztályokat építs össze ősosztálytól való öröklődéssel, next-delegálással, mixinekkel, szűrőkkel, valamint a Tcl 9 oo::abstract és oo::singleton lehetőségével.",
+  "concept:network-io:name": "Hálózati I/O",
+  "concept:network-io:blurb": "Építs eseményvezérelt TCP-klienseket és -szervereket a socket, chan configure, chan pending, chan copy és chan event parancsokkal."
 }
