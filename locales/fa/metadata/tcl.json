@@ -486,5 +486,7 @@
   "concept:network-io:name": "ورودی/خروجی شبکه",
   "concept:network-io:blurb": "کلاینت‌ها و سرورهای TCP رویدادمحور را با استفاده از `socket`، `chan configure`، `chan pending`، `chan copy` و `chan event` بسازید.",
   "concept:external-processes:name": "فرایند بیرونی",
-  "concept:external-processes:blurb": "دستورهای بیرونی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، آرگومان‌های CLI را بررسی کنید و PIDهای فرزند را با `tcl::process` مدیریت کنید."
+  "concept:external-processes:blurb": "دستورهای بیرونی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، آرگومان‌های CLI را بررسی کنید و PIDهای فرزند را با `tcl::process` مدیریت کنید.",
+  "concept:virtual-channels:name": "کانال مجازی",
+  "concept:virtual-channels:blurb": "با `chan create` کانال‌های سفارشی درون‌حافظه‌ای پیاده‌سازی کنید و با `chan push` و `chan pop` تبدیل‌های کانال را روی هم بچینید."
 }

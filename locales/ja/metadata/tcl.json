@@ -486,5 +486,7 @@
   "concept:network-io:name": "ネットワーク入出力",
   "concept:network-io:blurb": "`socket`、`chan configure`、`chan pending`、`chan copy`、`chan event`を使って、イベント駆動型のTCPクライアントとサーバーを構築します。",
   "concept:external-processes:name": "外部プロセス",
-  "concept:external-processes:blurb": "`exec`で外部コマンドを実行し、`open`でコマンドパイプラインをストリーム処理し、コマンドライン引数を確認し、`tcl::process`で子プロセスのPIDを管理します。"
+  "concept:external-processes:blurb": "`exec`で外部コマンドを実行し、`open`でコマンドパイプラインをストリーム処理し、コマンドライン引数を確認し、`tcl::process`で子プロセスのPIDを管理します。",
+  "concept:virtual-channels:name": "仮想チャネル",
+  "concept:virtual-channels:blurb": "`chan create`で独自のインメモリチャネルを実装し、`chan push`と`chan pop`でチャネル変換を積み重ねます。"
 }

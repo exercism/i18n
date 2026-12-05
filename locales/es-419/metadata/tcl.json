@@ -486,5 +486,7 @@
   "concept:network-io:name": "E/S de red",
   "concept:network-io:blurb": "Crea clientes y servidores TCP orientados a eventos usando socket, chan configure, chan pending, chan copy y chan event.",
   "concept:external-processes:name": "Procesos externos",
-  "concept:external-processes:blurb": "Ejecuta comandos externos con `exec`, transmite tuberías de comandos con `open`, inspecciona los argumentos de la CLI y administra los PID de los procesos hijos con `tcl::process`."
+  "concept:external-processes:blurb": "Ejecuta comandos externos con `exec`, transmite tuberías de comandos con `open`, inspecciona los argumentos de la CLI y administra los PID de los procesos hijos con `tcl::process`.",
+  "concept:virtual-channels:name": "Canales virtuales",
+  "concept:virtual-channels:blurb": "Implementa canales personalizados en memoria con chan create y transformaciones de canales apiladas con chan push y chan pop."
 }

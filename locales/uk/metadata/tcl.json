@@ -486,5 +486,7 @@
   "concept:network-io:name": "Мережевий ввід-вивід",
   "concept:network-io:blurb": "Створюйте керовані подіями TCP-клієнти й сервери за допомогою socket, chan configure, chan pending, chan copy і chan event.",
   "concept:external-processes:name": "Зовнішні процеси",
-  "concept:external-processes:blurb": "Запускайте зовнішні команди через exec, працюйте з конвеєрами команд у потоковому режимі через open, переглядайте аргументи CLI та керуйте PID дочірніх процесів за допомогою tcl::process."
+  "concept:external-processes:blurb": "Запускайте зовнішні команди через exec, працюйте з конвеєрами команд у потоковому режимі через open, переглядайте аргументи CLI та керуйте PID дочірніх процесів за допомогою tcl::process.",
+  "concept:virtual-channels:name": "Віртуальні канали",
+  "concept:virtual-channels:blurb": "Реалізуйте власні канали в памʼяті за допомогою chan create, а також накладені перетворення каналів за допомогою chan push і chan pop."
 }

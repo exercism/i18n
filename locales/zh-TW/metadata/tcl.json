@@ -486,5 +486,7 @@
   "concept:network-io:name": "網路 I/O",
   "concept:network-io:blurb": "使用 socket、chan configure、chan pending、chan copy 和 chan event 來建構事件驅動的 TCP 用戶端與伺服器。",
   "concept:external-processes:name": "外部行程",
-  "concept:external-processes:blurb": "使用 exec 執行外部指令，用 open 串流指令管線，檢視 CLI 引數，並用 tcl::process 管理子行程的 PID。"
+  "concept:external-processes:blurb": "使用 exec 執行外部指令，用 open 串流指令管線，檢視 CLI 引數，並用 tcl::process 管理子行程的 PID。",
+  "concept:virtual-channels:name": "虛擬通道",
+  "concept:virtual-channels:blurb": "使用 chan create 實作自訂的記憶體內通道，並以 chan push 和 chan pop 堆疊通道轉換。"
 }

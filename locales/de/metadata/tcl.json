@@ -486,5 +486,7 @@
   "concept:network-io:name": "Netzwerk-I/O",
   "concept:network-io:blurb": "Baue ereignisgesteuerte TCP-Clients und -Server mit socket, chan configure, chan pending, chan copy und chan event.",
   "concept:external-processes:name": "Externe Prozesse",
-  "concept:external-processes:blurb": "Führe externe Befehle mit exec aus, streame Befehlspipelines mit open, lies Kommandozeilenargumente aus und verwalte die PIDs untergeordneter Prozesse mit tcl::process."
+  "concept:external-processes:blurb": "Führe externe Befehle mit exec aus, streame Befehlspipelines mit open, lies Kommandozeilenargumente aus und verwalte die PIDs untergeordneter Prozesse mit tcl::process.",
+  "concept:virtual-channels:name": "Virtuelle Kanäle",
+  "concept:virtual-channels:blurb": "Implementiere eigene Kanäle im Arbeitsspeicher mit `chan create` und gestapelte Kanaltransformationen mit `chan push` und `chan pop`."
 }

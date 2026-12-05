@@ -486,5 +486,7 @@
   "concept:network-io:name": "Hálózati I/O",
   "concept:network-io:blurb": "Építs eseményvezérelt TCP-klienseket és -szervereket a socket, chan configure, chan pending, chan copy és chan event parancsokkal.",
   "concept:external-processes:name": "Külső folyamatok",
-  "concept:external-processes:blurb": "Futtass külső parancsokat exec-kel, streameld a parancscsővezetékeket open-nel, vizsgáld meg a parancssori argumentumokat, és kezeld a gyermekfolyamatok PID-jeit a tcl::process-szel."
+  "concept:external-processes:blurb": "Futtass külső parancsokat exec-kel, streameld a parancscsővezetékeket open-nel, vizsgáld meg a parancssori argumentumokat, és kezeld a gyermekfolyamatok PID-jeit a tcl::process-szel.",
+  "concept:virtual-channels:name": "Virtuális csatornák",
+  "concept:virtual-channels:blurb": "Valósíts meg saját, memóriabeli csatornákat a chan create segítségével, és egymásra épülő csatornaátalakításokat a chan push és a chan pop használatával."
 }

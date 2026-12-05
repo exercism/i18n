@@ -855,6 +855,11 @@ This page is generated from [the index](../../json/ar/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/ar/content/54/11/2a4085aab961db4c224e50ef76fdf2a647ee.md)
   - [`03da5faf4b`](../../../locales/ar/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
 
+### Virtual Channels (القنوات الافتراضية)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/introduction.md)): [Latest](../../../locales/ar/content/f9/ea/043593b1bb44ef893ee0f38ef1f5dc772193.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/about.md)): [Latest](../../../locales/ar/content/3a/2c/8b0654df1616b9cb0483390f839dfd0b31fb.md)
+
 ## Track docs
 
 ### ABOUT.md

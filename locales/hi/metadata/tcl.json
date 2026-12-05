@@ -486,5 +486,7 @@
   "concept:network-io:name": "नेटवर्क I/O",
   "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy और chan event की मदद से इवेंट-ड्रिवेन TCP क्लाइंट और सर्वर बनाइए।",
   "concept:external-processes:name": "बाहरी प्रोसेस",
-  "concept:external-processes:blurb": "exec से बाहरी कमांड चलाइए, open से कमांड पाइपलाइन स्ट्रीम कीजिए, CLI आर्गुमेंट देखिए, और tcl::process से चाइल्ड PID संभालिए।"
+  "concept:external-processes:blurb": "exec से बाहरी कमांड चलाइए, open से कमांड पाइपलाइन स्ट्रीम कीजिए, CLI आर्गुमेंट देखिए, और tcl::process से चाइल्ड PID संभालिए।",
+  "concept:virtual-channels:name": "वर्चुअल चैनल",
+  "concept:virtual-channels:blurb": "chan create से अपने खुद के इन-मेमोरी चैनल बनाइए, और chan push व chan pop से चैनल ट्रांसफॉर्म एक के ऊपर एक जोड़िए।"
 }

@@ -486,5 +486,7 @@
   "concept:network-io:name": "네트워크 I/O",
   "concept:network-io:blurb": "socket, chan configure, chan pending, chan copy, chan event를 사용해 이벤트 기반 TCP 클라이언트와 서버를 만들어요.",
   "concept:external-processes:name": "외부 프로세스",
-  "concept:external-processes:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 인자를 살펴보고, tcl::process로 자식 PID를 관리해요."
+  "concept:external-processes:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 인자를 살펴보고, tcl::process로 자식 PID를 관리해요.",
+  "concept:virtual-channels:name": "가상 채널",
+  "concept:virtual-channels:blurb": "chan create로 사용자 정의 메모리 내 채널을 구현하고, chan push와 chan pop으로 채널 변환을 쌓아 올려요."
 }

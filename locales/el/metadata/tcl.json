@@ -486,5 +486,7 @@
   "concept:network-io:name": "Δικτυακή Είσοδος/Έξοδος",
   "concept:network-io:blurb": "Κατασκεύασε TCP πελάτες και διακομιστές που καθοδηγούνται από γεγονότα, χρησιμοποιώντας τα socket, chan configure, chan pending, chan copy και chan event.",
   "concept:external-processes:name": "Εξωτερικές Διεργασίες",
-  "concept:external-processes:blurb": "Εκτέλεσε εξωτερικές εντολές με το exec, μετέφερε ροές από αλυσίδες εντολών με το open, εξέτασε ορίσματα CLI και διαχειρίσου θυγατρικά PIDs με το tcl::process."
+  "concept:external-processes:blurb": "Εκτέλεσε εξωτερικές εντολές με το exec, μετέφερε ροές από αλυσίδες εντολών με το open, εξέτασε ορίσματα CLI και διαχειρίσου θυγατρικά PIDs με το tcl::process.",
+  "concept:virtual-channels:name": "Εικονικά Κανάλια",
+  "concept:virtual-channels:blurb": "Υλοποίησε προσαρμοσμένα κανάλια εντός μνήμης με το chan create και στοιβαγμένους μετασχηματισμούς καναλιών με το chan push και το chan pop."
 }
