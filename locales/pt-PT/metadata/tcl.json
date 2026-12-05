@@ -478,5 +478,7 @@
   "concept:file-io:name": "Entrada e saída de ficheiros",
   "concept:file-io:blurb": "Abre, configura, lê, escreve e fecha canais de ficheiro em segurança, usando open, close, gets, read, puts e chan.",
   "concept:event-loop:name": "Ciclo de eventos",
-  "concept:event-loop:blurb": "Agenda e cancela temporizadores com after, coordena eventos com vwait e trata canais não bloqueantes com chan event."
+  "concept:event-loop:blurb": "Agenda e cancela temporizadores com after, coordena eventos com vwait e trata canais não bloqueantes com chan event.",
+  "concept:coroutines:name": "Corrotinas",
+  "concept:coroutines:blurb": "Cria geradores leves e máquinas de estados cooperativas com coroutine, yield, yieldto e info coroutine."
 }

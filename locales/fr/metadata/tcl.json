@@ -478,5 +478,7 @@
   "concept:file-io:name": "Entrées/sorties de fichiers",
   "concept:file-io:blurb": "Ouvrir, configurer, lire, écrire et fermer proprement des canaux de fichier avec open, close, gets, read, puts et chan.",
   "concept:event-loop:name": "Boucle d'événements",
-  "concept:event-loop:blurb": "Programme et annule des minuteries avec after, coordonne les événements avec vwait et gère des canaux non bloquants avec chan event."
+  "concept:event-loop:blurb": "Programme et annule des minuteries avec after, coordonne les événements avec vwait et gère des canaux non bloquants avec chan event.",
+  "concept:coroutines:name": "Coroutines",
+  "concept:coroutines:blurb": "Crée des générateurs légers et des machines à états coopératives grâce à coroutine, yield, yieldto et info coroutine."
 }

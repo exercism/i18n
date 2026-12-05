@@ -478,5 +478,7 @@
   "concept:file-io:name": "I/O su file",
   "concept:file-io:blurb": "Apri, configura, leggi, scrivi e chiudi in sicurezza i canali dei file usando open, close, gets, read, puts e chan.",
   "concept:event-loop:name": "Event Loop",
-  "concept:event-loop:blurb": "Programma e annulla i timer con after, coordina gli eventi con vwait e gestisci i canali non bloccanti con chan event."
+  "concept:event-loop:blurb": "Programma e annulla i timer con after, coordina gli eventi con vwait e gestisci i canali non bloccanti con chan event.",
+  "concept:coroutines:name": "Coroutine",
+  "concept:coroutines:blurb": "Crea generatori leggeri e macchine a stati cooperative usando coroutine, yield, yieldto e info coroutine."
 }

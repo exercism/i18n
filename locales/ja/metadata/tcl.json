@@ -478,5 +478,7 @@
   "concept:file-io:name": "ファイル入出力",
   "concept:file-io:blurb": "`open`、`close`、`gets`、`read`、`puts`、`chan`を使って、ファイルチャネルを開き、設定し、読み書きし、安全に閉じます。",
   "concept:event-loop:name": "イベントループ",
-  "concept:event-loop:blurb": "`after`でタイマーのスケジュールとキャンセルを行い、`vwait`でイベントを調整し、`chan event`で非ブロッキングチャネルを扱います。"
+  "concept:event-loop:blurb": "`after`でタイマーのスケジュールとキャンセルを行い、`vwait`でイベントを調整し、`chan event`で非ブロッキングチャネルを扱います。",
+  "concept:coroutines:name": "コルーチン",
+  "concept:coroutines:blurb": "`coroutine`、`yield`、`yieldto`、`info coroutine`を使って、軽量なジェネレーターと協調的なステートマシンを作ります。"
 }

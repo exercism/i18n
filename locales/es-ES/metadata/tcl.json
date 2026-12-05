@@ -478,5 +478,7 @@
   "concept:file-io:name": "E/S de ficheros",
   "concept:file-io:blurb": "Abre, configura, lee, escribe y cierra de forma segura los canales de fichero con open, close, gets, read, puts y chan.",
   "concept:event-loop:name": "Bucle de eventos",
-  "concept:event-loop:blurb": "Programa y cancela temporizadores con after, coordina eventos con vwait y gestiona canales no bloqueantes con chan event."
+  "concept:event-loop:blurb": "Programa y cancela temporizadores con after, coordina eventos con vwait y gestiona canales no bloqueantes con chan event.",
+  "concept:coroutines:name": "Corrutinas",
+  "concept:coroutines:blurb": "Crea generadores ligeros y máquinas de estados cooperativas usando coroutine, yield, yieldto e info coroutine."
 }

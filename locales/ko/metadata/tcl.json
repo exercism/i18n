@@ -478,5 +478,7 @@
   "concept:file-io:name": "파일 입출력",
   "concept:file-io:blurb": "open, close, gets, read, puts, chan을 사용해 파일 채널을 열고, 설정하고, 읽고, 쓰고, 안전하게 닫아요.",
   "concept:event-loop:name": "이벤트 루프",
-  "concept:event-loop:blurb": "after로 타이머를 예약하고 취소하고, vwait으로 이벤트를 조정하며, chan event으로 논블로킹 채널을 처리해요."
+  "concept:event-loop:blurb": "after로 타이머를 예약하고 취소하고, vwait으로 이벤트를 조정하며, chan event으로 논블로킹 채널을 처리해요.",
+  "concept:coroutines:name": "코루틴",
+  "concept:coroutines:blurb": "coroutine, yield, yieldto, info coroutine을 사용해 가벼운 제너레이터와 협력적 상태 머신을 만들어요."
 }

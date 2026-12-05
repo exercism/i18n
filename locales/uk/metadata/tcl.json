@@ -478,5 +478,7 @@
   "concept:file-io:name": "Файловий ввід і вивід",
   "concept:file-io:blurb": "Відкривати, налаштовувати, читати, записувати та безпечно закривати файлові канали за допомогою open, close, gets, read, puts і chan.",
   "concept:event-loop:name": "Цикл подій",
-  "concept:event-loop:blurb": "Плануйте та скасовуйте таймери за допомогою `after`, координуйте події за допомогою `vwait` і працюйте з неблокуючими каналами за допомогою `chan event`."
+  "concept:event-loop:blurb": "Плануйте та скасовуйте таймери за допомогою `after`, координуйте події за допомогою `vwait` і працюйте з неблокуючими каналами за допомогою `chan event`.",
+  "concept:coroutines:name": "Корутини",
+  "concept:coroutines:blurb": "Створіть легковагові генератори та кооперативні скінченні автомати за допомогою coroutine, yield, yieldto та info coroutine."
 }

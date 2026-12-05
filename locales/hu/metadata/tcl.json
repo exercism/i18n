@@ -478,5 +478,7 @@
   "concept:file-io:name": "Fájl I/O",
   "concept:file-io:blurb": "Nyiss meg, konfigurálj, olvass, írj és zárj be biztonságosan fájlcsatornákat az open, close, gets, read, puts és chan segítségével.",
   "concept:event-loop:name": "Eseményciklus",
-  "concept:event-loop:blurb": "Ütemezz és törölj időzítőket az after segítségével, hangold össze az eseményeket a vwait paranccsal, a nem blokkoló csatornákat pedig kezeld a chan event használatával."
+  "concept:event-loop:blurb": "Ütemezz és törölj időzítőket az after segítségével, hangold össze az eseményeket a vwait paranccsal, a nem blokkoló csatornákat pedig kezeld a chan event használatával.",
+  "concept:coroutines:name": "Korutinok",
+  "concept:coroutines:blurb": "Hozz létre könnyűsúlyú generátorokat és kooperatív állapotgépeket a coroutine, yield, yieldto és info coroutine használatával."
 }

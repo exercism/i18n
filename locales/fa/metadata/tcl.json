@@ -478,5 +478,7 @@
   "concept:file-io:name": "ورودی/خروجی فایل",
   "concept:file-io:blurb": "کانال‌های فایل را با `open`، `close`، `gets`، `read`، `puts` و `chan` باز کنید، پیکربندی کنید، بخوانید، بنویسید و به‌صورت ایمن ببندید.",
   "concept:event-loop:name": "حلقه‌ی رویداد",
-  "concept:event-loop:blurb": "زمان‌سنج‌ها را با `after` زمان‌بندی و لغو کنید، رویدادها را با `vwait` هماهنگ کنید و کانال‌های غیرمسدودکننده را با `chan event` مدیریت کنید."
+  "concept:event-loop:blurb": "زمان‌سنج‌ها را با `after` زمان‌بندی و لغو کنید، رویدادها را با `vwait` هماهنگ کنید و کانال‌های غیرمسدودکننده را با `chan event` مدیریت کنید.",
+  "concept:coroutines:name": "کوروتین",
+  "concept:coroutines:blurb": "مولدهای سبک‌وزن و ماشین‌های حالت مشارکتی را با `coroutine`، `yield`، `yieldto` و `info coroutine` بسازید."
 }

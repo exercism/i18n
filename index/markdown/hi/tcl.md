@@ -681,6 +681,11 @@ This page is generated from [the index](../../json/hi/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hi/content/c8/2d/44a244fb23bf200ec119e4a55cf08c532865.md)
   - [`b95432cfa3`](../../../locales/hi/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
+### Coroutines (कोरूटीन)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/hi/content/c4/de/976a9c8b5f218b45b0469e8b20b0324209d9.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/hi/content/7a/11/656020843ae42be9eaa0ae45aadb31806dc4.md)
+
 ### Dictionaries (डिक्शनरी)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/hi/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)

@@ -478,5 +478,7 @@
   "concept:file-io:name": "ফাইল I/O",
   "concept:file-io:blurb": "open, close, gets, read, puts এবং chan ব্যবহার করে ফাইল চ্যানেল খুলুন, কনফিগার করুন, পড়ুন, লিখুন এবং নিরাপদে বন্ধ করুন।",
   "concept:event-loop:name": "ইভেন্ট লুপ",
-  "concept:event-loop:blurb": "after দিয়ে টাইমার শিডিউল ও বাতিল করুন, vwait দিয়ে ইভেন্টগুলো সমন্বয় করুন, আর chan event দিয়ে নন-ব্লকিং চ্যানেল পরিচালনা করুন।"
+  "concept:event-loop:blurb": "after দিয়ে টাইমার শিডিউল ও বাতিল করুন, vwait দিয়ে ইভেন্টগুলো সমন্বয় করুন, আর chan event দিয়ে নন-ব্লকিং চ্যানেল পরিচালনা করুন।",
+  "concept:coroutines:name": "কোরুটিন",
+  "concept:coroutines:blurb": "coroutine, yield, yieldto এবং info coroutine ব্যবহার করে হালকা ওজনের জেনারেটর ও সহযোগিতামূলক স্টেট মেশিন তৈরি করুন।"
 }

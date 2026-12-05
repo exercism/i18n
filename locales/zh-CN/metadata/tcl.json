@@ -478,5 +478,7 @@
   "concept:file-io:name": "文件 I/O",
   "concept:file-io:blurb": "使用 open、close、gets、read、puts 和 chan 打开、配置、读取、写入文件通道，并安全地关闭它们。",
   "concept:event-loop:name": "事件循环",
-  "concept:event-loop:blurb": "用 after 安排和取消定时器，用 vwait 协调事件，并用 chan event 处理非阻塞通道。"
+  "concept:event-loop:blurb": "用 after 安排和取消定时器，用 vwait 协调事件，并用 chan event 处理非阻塞通道。",
+  "concept:coroutines:name": "协程",
+  "concept:coroutines:blurb": "使用 coroutine、yield、yieldto 和 info coroutine 创建轻量级生成器和协作式状态机。"
 }
