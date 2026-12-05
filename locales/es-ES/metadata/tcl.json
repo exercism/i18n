@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Coincidencia de patrones glob",
   "concept:glob-matching:blurb": "Haz coincidir strings, elementos de arrays, ramas de switch y rutas de ficheros usando patrones glob de Tcl.",
   "concept:regular-expressions:name": "Expresiones regulares",
-  "concept:regular-expressions:blurb": "Busca coincidencias, extrae y transforma texto en Tcl con regexp, regsub y las Advanced Regular Expressions."
+  "concept:regular-expressions:blurb": "Busca coincidencias, extrae y transforma texto en Tcl con regexp, regsub y las Advanced Regular Expressions.",
+  "concept:namespaces:name": "Espacios de nombres",
+  "concept:namespaces:blurb": "Aprende a organizar comandos y estado con namespace eval, variable, namespace export/import, namespace path y namespace ensemble."
 }

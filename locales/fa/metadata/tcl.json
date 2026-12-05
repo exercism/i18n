@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "تطبیق Glob",
   "concept:glob-matching:blurb": "رشته‌ها، عناصر فهرست، شاخه‌های `switch` و مسیرهای فایل را با الگوهای Glob در Tcl تطبیق دهید.",
   "concept:regular-expressions:name": "عبارات باقاعده",
-  "concept:regular-expressions:blurb": "متن را در Tcl با استفاده از `regexp`، `regsub` و عبارات باقاعده‌ی پیشرفته تطبیق دهید، استخراج کنید و تغییر دهید."
+  "concept:regular-expressions:blurb": "متن را در Tcl با استفاده از `regexp`، `regsub` و عبارات باقاعده‌ی پیشرفته تطبیق دهید، استخراج کنید و تغییر دهید.",
+  "concept:namespaces:name": "فضای نام",
+  "concept:namespaces:blurb": "بیاموزید چگونه دستورها و وضعیت را با `namespace eval`، `variable`، `namespace export/import`، `namespace path` و `namespace ensemble` سازمان‌دهی کنید."
 }

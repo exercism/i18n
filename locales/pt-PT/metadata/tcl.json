@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Correspondência de padrões glob",
   "concept:glob-matching:blurb": "Usa padrões glob do Tcl para fazer corresponder strings, elementos de listas, ramos de switch e caminhos de ficheiros.",
   "concept:regular-expressions:name": "Expressões regulares",
-  "concept:regular-expressions:blurb": "Faz correspondências, extrai e transforma texto em Tcl com regexp, regsub e Advanced Regular Expressions."
+  "concept:regular-expressions:blurb": "Faz correspondências, extrai e transforma texto em Tcl com regexp, regsub e Advanced Regular Expressions.",
+  "concept:namespaces:name": "Namespaces",
+  "concept:namespaces:blurb": "Aprende a organizar comandos e estado com namespace eval, variable, namespace export/import, namespace path e namespace ensemble."
 }

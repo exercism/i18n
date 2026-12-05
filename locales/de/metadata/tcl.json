@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Glob-Matching",
   "concept:glob-matching:blurb": "Gleiche Strings, Listenelemente, switch-Zweige und Dateipfade mit Tcl-Glob-Mustern ab.",
   "concept:regular-expressions:name": "Reguläre Ausdrücke",
-  "concept:regular-expressions:blurb": "Mit regexp, regsub und Advanced Regular Expressions Text in Tcl abgleichen, extrahieren und umwandeln."
+  "concept:regular-expressions:blurb": "Mit regexp, regsub und Advanced Regular Expressions Text in Tcl abgleichen, extrahieren und umwandeln.",
+  "concept:namespaces:name": "Namespaces",
+  "concept:namespaces:blurb": "Lerne, wie du Befehle und Zustand mit namespace eval, variable, namespace export/import, namespace path und namespace ensemble organisierst."
 }

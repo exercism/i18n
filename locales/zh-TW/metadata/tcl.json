@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Glob 比對",
   "concept:glob-matching:blurb": "使用 Tcl glob 樣式來比對字串、陣列元素、switch 分支和檔案路徑。",
   "concept:regular-expressions:name": "正規表示式",
-  "concept:regular-expressions:blurb": "使用 regexp、regsub 與 Advanced Regular Expressions 在 Tcl 中比對、擷取並轉換文字。"
+  "concept:regular-expressions:blurb": "使用 regexp、regsub 與 Advanced Regular Expressions 在 Tcl 中比對、擷取並轉換文字。",
+  "concept:namespaces:name": "命名空間",
+  "concept:namespaces:blurb": "了解如何使用 namespace eval、variable、namespace export/import、namespace path 和 namespace ensemble 組織指令與狀態。"
 }

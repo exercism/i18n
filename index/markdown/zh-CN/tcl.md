@@ -705,6 +705,11 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/zh-CN/content/5b/94/b72531174fa28b51809422871d2bb0a8f5a9.md)
   - [`c552c62875`](../../../locales/zh-CN/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
 
+### Namespaces (命名空间)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/introduction.md)): [Latest](../../../locales/zh-CN/content/11/e1/cfb77aabe5801ceaa965bd493e6928b14e1d.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/about.md)): [Latest](../../../locales/zh-CN/content/e3/52/b4609da70f1b6f605dffa8ec05c5b79be9e3.md)
+
 ### Numbers (数字)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-CN/content/bd/b6/bf73561f5e985d43bc573740ccfd77ae85fd.md)

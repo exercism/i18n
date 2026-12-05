@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Glob-mintaillesztés",
   "concept:glob-matching:blurb": "Stringeket, listaelemeket, switch-ágakat és fájlútvonalakat illeszthetsz Tcl glob minták segítségével.",
   "concept:regular-expressions:name": "Reguláris kifejezések",
-  "concept:regular-expressions:blurb": "Szöveg egyeztetése, kinyerése és átalakítása Tcl-ben a regexp, a regsub és az Advanced Regular Expressions segítségével."
+  "concept:regular-expressions:blurb": "Szöveg egyeztetése, kinyerése és átalakítása Tcl-ben a regexp, a regsub és az Advanced Regular Expressions segítségével.",
+  "concept:namespaces:name": "Névterek",
+  "concept:namespaces:blurb": "Tanuld meg, hogyan szervezd a parancsokat és az állapotot a namespace eval, variable, namespace export/import, namespace path és namespace ensemble segítségével."
 }

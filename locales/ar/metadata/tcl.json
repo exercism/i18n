@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "مطابقة Glob",
   "concept:glob-matching:blurb": "طابِق السلاسل النصية وعناصر المصفوفة وفروع `switch` ومسارات الملفات باستخدام أنماط Glob في Tcl.",
   "concept:regular-expressions:name": "التعبيرات النمطية",
-  "concept:regular-expressions:blurb": "طابِق النص واستخرجه وحوّله في Tcl باستخدام `regexp` و`regsub` والتعبيرات النمطية المتقدمة."
+  "concept:regular-expressions:blurb": "طابِق النص واستخرجه وحوّله في Tcl باستخدام `regexp` و`regsub` والتعبيرات النمطية المتقدمة.",
+  "concept:namespaces:name": "فضاءات الأسماء",
+  "concept:namespaces:blurb": "تعلّم كيفية تنظيم الأوامر والحالة باستخدام `namespace eval` و`variable` و`namespace export/import` و`namespace path` و`namespace ensemble`."
 }

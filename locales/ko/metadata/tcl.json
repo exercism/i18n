@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Glob 매칭",
   "concept:glob-matching:blurb": "Tcl glob 패턴으로 문자열, 배열 원소, switch 분기, 파일 경로를 일치시켜요.",
   "concept:regular-expressions:name": "정규 표현식",
-  "concept:regular-expressions:blurb": "`regexp`, `regsub`, Advanced Regular Expressions을 사용해 Tcl에서 텍스트를 찾아내고 추출하고 변환해요."
+  "concept:regular-expressions:blurb": "`regexp`, `regsub`, Advanced Regular Expressions을 사용해 Tcl에서 텍스트를 찾아내고 추출하고 변환해요.",
+  "concept:namespaces:name": "네임스페이스",
+  "concept:namespaces:blurb": "namespace eval, variable, namespace export/import, namespace path, namespace ensemble으로 명령과 상태를 구성하는 방법을 배워요."
 }

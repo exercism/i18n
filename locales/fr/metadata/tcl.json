@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Correspondance de motifs glob",
   "concept:glob-matching:blurb": "Fais correspondre des _strings_, des éléments de liste, des branches de `switch` et des chemins de fichiers grâce aux motifs glob de Tcl.",
   "concept:regular-expressions:name": "Expressions régulières",
-  "concept:regular-expressions:blurb": "Fais correspondre, extrais et transforme du texte en Tcl avec regexp, regsub et les Advanced Regular Expressions."
+  "concept:regular-expressions:blurb": "Fais correspondre, extrais et transforme du texte en Tcl avec regexp, regsub et les Advanced Regular Expressions.",
+  "concept:namespaces:name": "Espaces de noms",
+  "concept:namespaces:blurb": "Apprends à organiser les commandes et l'état avec namespace eval, variable, namespace export/import, namespace path et namespace ensemble."
 }

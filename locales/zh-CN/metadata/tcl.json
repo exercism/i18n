@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Glob 匹配",
   "concept:glob-matching:blurb": "使用 Tcl 通配符模式匹配字符串、数组元素、switch 分支和文件路径。",
   "concept:regular-expressions:name": "正则表达式",
-  "concept:regular-expressions:blurb": "在 Tcl 中使用 regexp、regsub 和 Advanced Regular Expressions 来匹配、提取和转换文本。"
+  "concept:regular-expressions:blurb": "在 Tcl 中使用 regexp、regsub 和 Advanced Regular Expressions 来匹配、提取和转换文本。",
+  "concept:namespaces:name": "命名空间",
+  "concept:namespaces:blurb": "学习如何使用 namespace eval、variable、namespace export/import、namespace path 和 namespace ensemble 来组织命令和状态。"
 }

@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "Αντιστοίχιση Glob",
   "concept:glob-matching:blurb": "Αντιστοίχισε συμβολοσειρές, στοιχεία λίστας, κλάδους switch και διαδρομές αρχείων χρησιμοποιώντας μοτίβα glob της Tcl.",
   "concept:regular-expressions:name": "Κανονικές εκφράσεις",
-  "concept:regular-expressions:blurb": "Αντιστοίχισε, εξήγαγε και μετέτρεψε κείμενο στην Tcl χρησιμοποιώντας τις εντολές regexp και regsub, καθώς και τις Advanced Regular Expressions."
+  "concept:regular-expressions:blurb": "Αντιστοίχισε, εξήγαγε και μετέτρεψε κείμενο στην Tcl χρησιμοποιώντας τις εντολές regexp και regsub, καθώς και τις Advanced Regular Expressions.",
+  "concept:namespaces:name": "Χώροι ονομάτων",
+  "concept:namespaces:blurb": "Μάθε πώς να οργανώνεις εντολές και κατάσταση με namespace eval, variable, namespace export/import, namespace path και namespace ensemble."
 }

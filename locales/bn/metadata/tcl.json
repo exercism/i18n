@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "গ্লোব ম্যাচিং",
   "concept:glob-matching:blurb": "Tcl glob প্যাটার্ন ব্যবহার করে স্ট্রিং, অ্যারের এলিমেন্ট, সুইচ ব্রাঞ্চ ও ফাইল পাথ ম্যাচ করুন।",
   "concept:regular-expressions:name": "রেগুলার এক্সপ্রেশন",
-  "concept:regular-expressions:blurb": "Tcl-এ regexp, regsub আর Advanced Regular Expressions ব্যবহার করে টেক্সট ম্যাচ করা, এক্সট্র্যাক্ট করা আর রূপান্তর করা।"
+  "concept:regular-expressions:blurb": "Tcl-এ regexp, regsub আর Advanced Regular Expressions ব্যবহার করে টেক্সট ম্যাচ করা, এক্সট্র্যাক্ট করা আর রূপান্তর করা।",
+  "concept:namespaces:name": "নেমস্পেস",
+  "concept:namespaces:blurb": "namespace eval, variable, namespace export/import, namespace path এবং namespace ensemble ব্যবহার করে কমান্ড ও স্টেট কীভাবে সংগঠিত করতে হয়, তা শিখুন।"
 }

@@ -458,5 +458,7 @@
   "concept:glob-matching:name": "グロブマッチング",
   "concept:glob-matching:blurb": "Tclのglobパターンを使って、文字列やリストの要素、switchの分岐、ファイルパスをマッチさせます。",
   "concept:regular-expressions:name": "正規表現",
-  "concept:regular-expressions:blurb": "Tclで`regexp`、`regsub`、Advanced Regular Expressionsを使って、テキストの照合・抽出・変換を行います。"
+  "concept:regular-expressions:blurb": "Tclで`regexp`、`regsub`、Advanced Regular Expressionsを使って、テキストの照合・抽出・変換を行います。",
+  "concept:namespaces:name": "名前空間",
+  "concept:namespaces:blurb": "`namespace eval`、`variable`、`namespace export/import`、`namespace path`、`namespace ensemble`を使って、コマンドと状態を整理する方法を学びます。"
 }
