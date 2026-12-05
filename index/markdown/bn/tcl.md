@@ -954,6 +954,11 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/bn/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/bn/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
+### TclOO Basics (TclOO বেসিকস)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/bn/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/bn/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
+
 ### Time and Dates (সময় ও তারিখ)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/bn/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)

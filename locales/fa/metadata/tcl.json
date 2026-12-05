@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "عبارات باقاعده",
   "concept:regular-expressions:blurb": "متن را در Tcl با استفاده از `regexp`، `regsub` و عبارات باقاعده‌ی پیشرفته تطبیق دهید، استخراج کنید و تغییر دهید.",
   "concept:namespaces:name": "فضای نام",
-  "concept:namespaces:blurb": "بیاموزید چگونه دستورها و وضعیت را با `namespace eval`، `variable`، `namespace export/import`، `namespace path` و `namespace ensemble` سازمان‌دهی کنید."
+  "concept:namespaces:blurb": "بیاموزید چگونه دستورها و وضعیت را با `namespace eval`، `variable`، `namespace export/import`، `namespace path` و `namespace ensemble` سازمان‌دهی کنید.",
+  "concept:tcloo-basics:name": "مبانی TclOO",
+  "concept:tcloo-basics:blurb": "برنامه‌نویسی شیءگرا را در Tcl با `oo::class create`، `constructor`، `destructor`، `method`، `my`، `self`، `new` و `create` یاد بگیرید."
 }

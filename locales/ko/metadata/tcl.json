@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "정규 표현식",
   "concept:regular-expressions:blurb": "`regexp`, `regsub`, Advanced Regular Expressions을 사용해 Tcl에서 텍스트를 찾아내고 추출하고 변환해요.",
   "concept:namespaces:name": "네임스페이스",
-  "concept:namespaces:blurb": "namespace eval, variable, namespace export/import, namespace path, namespace ensemble으로 명령과 상태를 구성하는 방법을 배워요."
+  "concept:namespaces:blurb": "namespace eval, variable, namespace export/import, namespace path, namespace ensemble으로 명령과 상태를 구성하는 방법을 배워요.",
+  "concept:tcloo-basics:name": "TclOO 기초",
+  "concept:tcloo-basics:blurb": "Tcl에서 oo::class create, constructor, destructor, method, my, self, new, create를 활용해 객체 지향 프로그래밍을 배워요."
 }

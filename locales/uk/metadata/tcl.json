@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "Регулярні вирази",
   "concept:regular-expressions:blurb": "Знаходьте збіги, витягуйте та перетворюйте текст у Tcl за допомогою regexp, regsub та Advanced Regular Expressions.",
   "concept:namespaces:name": "Простори імен",
-  "concept:namespaces:blurb": "Навчімося впорядковувати команди та стан за допомогою namespace eval, variable, namespace export/import, namespace path і namespace ensemble."
+  "concept:namespaces:blurb": "Навчімося впорядковувати команди та стан за допомогою namespace eval, variable, namespace export/import, namespace path і namespace ensemble.",
+  "concept:tcloo-basics:name": "Основи TclOO",
+  "concept:tcloo-basics:blurb": "Ознайоммося з обʼєктно-орієнтованим програмуванням у Tcl за допомогою oo::class create, constructor, destructor, method, my, self, new і create."
 }

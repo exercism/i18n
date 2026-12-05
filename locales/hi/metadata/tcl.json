@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "रेगुलर एक्सप्रेशन",
   "concept:regular-expressions:blurb": "Tcl में regexp, regsub और Advanced Regular Expressions की मदद से टेक्स्ट का मिलान कीजिए, उसमें से हिस्से निकालिए और उसे बदलिए।",
   "concept:namespaces:name": "नेमस्पेस",
-  "concept:namespaces:blurb": "यह सीखिए कि namespace eval, variable, namespace export/import, namespace path और namespace ensemble के ज़रिए कमांड और स्थिति को कैसे व्यवस्थित किया जाता है।"
+  "concept:namespaces:blurb": "यह सीखिए कि namespace eval, variable, namespace export/import, namespace path और namespace ensemble के ज़रिए कमांड और स्थिति को कैसे व्यवस्थित किया जाता है।",
+  "concept:tcloo-basics:name": "TclOO की मूल बातें",
+  "concept:tcloo-basics:blurb": "Tcl में oo::class create, constructor, destructor, method, my, self, new और create के साथ ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग सीखिए।"
 }

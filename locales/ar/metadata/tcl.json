@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "التعبيرات النمطية",
   "concept:regular-expressions:blurb": "طابِق النص واستخرجه وحوّله في Tcl باستخدام `regexp` و`regsub` والتعبيرات النمطية المتقدمة.",
   "concept:namespaces:name": "فضاءات الأسماء",
-  "concept:namespaces:blurb": "تعلّم كيفية تنظيم الأوامر والحالة باستخدام `namespace eval` و`variable` و`namespace export/import` و`namespace path` و`namespace ensemble`."
+  "concept:namespaces:blurb": "تعلّم كيفية تنظيم الأوامر والحالة باستخدام `namespace eval` و`variable` و`namespace export/import` و`namespace path` و`namespace ensemble`.",
+  "concept:tcloo-basics:name": "أساسيات TclOO",
+  "concept:tcloo-basics:blurb": "تعلّم البرمجة كائنية التوجه في Tcl باستخدام `oo::class create` و`constructor` و`destructor` و`method` و`my` و`self` و`new` و`create`."
 }

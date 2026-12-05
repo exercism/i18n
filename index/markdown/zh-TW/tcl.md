@@ -954,9 +954,9 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/zh-TW/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/zh-TW/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
-### TclOO Basics
+### TclOO Basics (TclOO 基礎)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): missing
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/zh-TW/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/zh-TW/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
 ### Time and Dates (時間與日期)

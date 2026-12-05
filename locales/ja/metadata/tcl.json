@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "正規表現",
   "concept:regular-expressions:blurb": "Tclで`regexp`、`regsub`、Advanced Regular Expressionsを使って、テキストの照合・抽出・変換を行います。",
   "concept:namespaces:name": "名前空間",
-  "concept:namespaces:blurb": "`namespace eval`、`variable`、`namespace export/import`、`namespace path`、`namespace ensemble`を使って、コマンドと状態を整理する方法を学びます。"
+  "concept:namespaces:blurb": "`namespace eval`、`variable`、`namespace export/import`、`namespace path`、`namespace ensemble`を使って、コマンドと状態を整理する方法を学びます。",
+  "concept:tcloo-basics:name": "TclOOの基礎",
+  "concept:tcloo-basics:blurb": "`oo::class create`、`constructor`、`destructor`、`method`、`my`、`self`、`new`、`create`を使って、Tclでオブジェクト指向プログラミングを学びます。"
 }

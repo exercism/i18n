@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "正規表示式",
   "concept:regular-expressions:blurb": "使用 regexp、regsub 與 Advanced Regular Expressions 在 Tcl 中比對、擷取並轉換文字。",
   "concept:namespaces:name": "命名空間",
-  "concept:namespaces:blurb": "了解如何使用 namespace eval、variable、namespace export/import、namespace path 和 namespace ensemble 組織指令與狀態。"
+  "concept:namespaces:blurb": "了解如何使用 namespace eval、variable、namespace export/import、namespace path 和 namespace ensemble 組織指令與狀態。",
+  "concept:tcloo-basics:name": "TclOO 基礎",
+  "concept:tcloo-basics:blurb": "用 oo::class create、constructor、destructor、method、my、self、new 和 create 來學習 Tcl 的物件導向程式設計。"
 }

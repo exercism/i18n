@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "Expressões regulares",
   "concept:regular-expressions:blurb": "Faz correspondências, extrai e transforma texto em Tcl com regexp, regsub e Advanced Regular Expressions.",
   "concept:namespaces:name": "Namespaces",
-  "concept:namespaces:blurb": "Aprende a organizar comandos e estado com namespace eval, variable, namespace export/import, namespace path e namespace ensemble."
+  "concept:namespaces:blurb": "Aprende a organizar comandos e estado com namespace eval, variable, namespace export/import, namespace path e namespace ensemble.",
+  "concept:tcloo-basics:name": "Noções básicas de TclOO",
+  "concept:tcloo-basics:blurb": "Aprende programação orientada a objetos em Tcl com oo::class create, constructor, destructor, method, my, self, new e create."
 }

@@ -460,5 +460,7 @@
   "concept:regular-expressions:name": "Κανονικές εκφράσεις",
   "concept:regular-expressions:blurb": "Αντιστοίχισε, εξήγαγε και μετέτρεψε κείμενο στην Tcl χρησιμοποιώντας τις εντολές regexp και regsub, καθώς και τις Advanced Regular Expressions.",
   "concept:namespaces:name": "Χώροι ονομάτων",
-  "concept:namespaces:blurb": "Μάθε πώς να οργανώνεις εντολές και κατάσταση με namespace eval, variable, namespace export/import, namespace path και namespace ensemble."
+  "concept:namespaces:blurb": "Μάθε πώς να οργανώνεις εντολές και κατάσταση με namespace eval, variable, namespace export/import, namespace path και namespace ensemble.",
+  "concept:tcloo-basics:name": "Τα βασικά του TclOO",
+  "concept:tcloo-basics:blurb": "Μάθε αντικειμενοστρεφή προγραμματισμό στην Tcl με τα oo::class create, constructor, destructor, method, my, self, new και create."
 }
