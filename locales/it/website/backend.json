@@ -1697,7 +1697,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Aggiornamenti del server: faremo interventi all'infrastruttura nelle prossime 24 ore.",
+        "downtime": "Exercism andrà offline a breve per una manutenzione programmata di circa 5 minuti.",
         "downtime_link_text": "Leggi di più...",
         "coding_fundamentals": "Vuoi imparare a programmare? Dai un'occhiata alla nostra nuova piattaforma dedicata ai principianti:",
         "coding_fundamentals_link_text": "Jiki!",

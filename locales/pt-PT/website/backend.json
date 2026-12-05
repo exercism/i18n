@@ -255,7 +255,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Atualizações do servidor: vamos fazer atualizações de infraestrutura durante as próximas 24 horas.",
+        "downtime": "O Exercism vai ficar offline dentro de momentos para manutenção programada, durante cerca de 5 minutos.",
         "downtime_link_text": "Saber mais...",
         "coding_fundamentals": "Estás a aprender a programar? Espreita a nossa nova plataforma dedicada a principiantes -",
         "coding_fundamentals_link_text": "Jiki!",

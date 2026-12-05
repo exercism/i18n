@@ -792,7 +792,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Server-Upgrades: Wir führen in den nächsten 24 Stunden Infrastruktur-Updates durch.",
+        "downtime": "Exercism ist in Kürze für etwa 5 Minuten wegen geplanter Wartungsarbeiten nicht erreichbar.",
         "downtime_link_text": "Weiterlesen...",
         "coding_fundamentals": "Du willst Programmieren lernen? Dann schau dir unsere neue Plattform speziell für Anfänger an -",
         "coding_fundamentals_link_text": "Jiki!",

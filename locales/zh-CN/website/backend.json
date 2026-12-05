@@ -2011,7 +2011,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "服务器升级：未来 24 小时内我们将进行基础设施更新。",
+        "downtime": "Exercism 即将因计划内维护短暂离线，大约 5 分钟。",
         "downtime_link_text": "了解更多……",
         "coding_fundamentals": "想学编程？看看我们全新的初学者专属平台：",
         "coding_fundamentals_link_text": "Jiki！",

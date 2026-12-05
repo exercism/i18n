@@ -412,7 +412,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "サーバーアップグレード：今後24時間、インフラの更新作業を行います。",
+        "downtime": "Exercismはまもなく、定期メンテナンスのため約5分間オフラインになります。",
         "downtime_link_text": "続きを読む...",
         "coding_fundamentals": "プログラミングを学びたいですか？　初心者向けの新しい専用プラットフォームはこちら",
         "coding_fundamentals_link_text": "Jiki!",

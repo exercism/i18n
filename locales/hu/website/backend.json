@@ -2864,7 +2864,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Szerverfrissítések: A következő 24 órában infrastruktúra-frissítéseket végzünk.",
+        "downtime": "Az Exercism hamarosan körülbelül 5 percre leáll a tervezett karbantartás miatt.",
         "downtime_link_text": "Tudj meg többet...",
         "coding_fundamentals": "Most tanulsz programozni? Nézd meg az új, kifejezetten kezdőknek szánt platformunkat -",
         "coding_fundamentals_link_text": "Jiki!",

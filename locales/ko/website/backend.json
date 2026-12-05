@@ -344,7 +344,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "서버 업그레이드: 앞으로 24시간 동안 인프라 업데이트를 진행할 예정이에요.",
+        "downtime": "Exercism이 곧 예정된 점검을 위해 약 5분 동안 오프라인이 될 예정이에요.",
         "downtime_link_text": "더 보기...",
         "coding_fundamentals": "코딩을 배우고 있나요? 초보자를 위한 새로운 전용 플랫폼을 확인해 보세요 -",
         "coding_fundamentals_link_text": "Jiki!",

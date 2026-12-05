@@ -495,7 +495,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Mejoras en el servidor: vamos a realizar actualizaciones de infraestructura durante las próximas 24 horas.",
+        "downtime": "Exercism estará fuera de servicio en breve durante unos 5 minutos por un mantenimiento programado.",
         "downtime_link_text": "Leer más...",
         "coding_fundamentals": "¿Estás aprendiendo a programar? Echa un vistazo a nuestra nueva plataforma dedicada a principiantes -",
         "coding_fundamentals_link_text": "¡Jiki!",

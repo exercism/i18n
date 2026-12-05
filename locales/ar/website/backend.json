@@ -508,7 +508,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "ترقيات الخادم: سنجري تحديثات على البنية التحتية خلال 24 ساعة القادمة.",
+        "downtime": "سيتوقف Exercism عن العمل قريبًا بسبب صيانة مجدولة تستغرق نحو 5 دقائق.",
         "downtime_link_text": "اقرأ المزيد...",
         "coding_fundamentals": "هل تتعلم البرمجة؟ تعرّف على منصتنا الجديدة المخصصة للمبتدئين -",
         "coding_fundamentals_link_text": "Jiki!",

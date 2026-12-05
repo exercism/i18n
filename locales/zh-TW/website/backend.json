@@ -1666,7 +1666,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "伺服器升級：我們會在接下來 24 小時內進行基礎架構更新。",
+        "downtime": "Exercism 即將進行排程維護，預計離線約 5 分鐘。",
         "downtime_link_text": "閱讀更多……",
         "coding_fundamentals": "想學寫程式嗎？來看看我們全新的初學者專屬平台 -",
         "coding_fundamentals_link_text": "Jiki！",

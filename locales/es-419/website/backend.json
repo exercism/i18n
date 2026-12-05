@@ -267,7 +267,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "Actualizaciones del servidor: haremos actualizaciones de infraestructura durante las próximas 24 horas.",
+        "downtime": "En breve, Exercism quedará fuera de línea por mantenimiento programado durante ~5 minutos.",
         "downtime_link_text": "Lee más...",
         "coding_fundamentals": "¿Estás aprendiendo a programar? Conoce nuestra nueva plataforma dedicada a principiantes -",
         "coding_fundamentals_link_text": "Jiki!",

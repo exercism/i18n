@@ -1958,7 +1958,7 @@
     },
     "site_header": {
       "announcement_bar": {
-        "downtime": "সার্ভার আপগ্রেড: আগামী ২৪ ঘণ্টা আমরা ইনফ্রাস্ট্রাকচার আপডেট করব।",
+        "downtime": "নির্ধারিত রক্ষণাবেক্ষণের জন্য Exercism শীঘ্রই প্রায় ৫ মিনিট অফলাইনে থাকবে।",
         "downtime_link_text": "আরও পড়ুন...",
         "coding_fundamentals": "কোড শিখতে চান? আমাদের শিক্ষানবিশদের জন্য নতুন বিশেষ প্ল্যাটফর্মটি দেখুন -",
         "coding_fundamentals_link_text": "Jiki!",
