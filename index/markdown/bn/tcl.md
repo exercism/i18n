@@ -888,6 +888,11 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/bn/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/bn/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### File I/O
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): missing
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/bn/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
+
 ### Files and Paths (ফাইল ও পাথ)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/bn/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
