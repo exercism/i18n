@@ -446,5 +446,7 @@
   "concept:substrings:name": "সাবস্ট্রিং",
   "concept:substrings:blurb": "string first/last দিয়ে সাবস্ট্রিং খুঁজে বের করুন, string replace দিয়ে রেঞ্জ প্রতিস্থাপন করুন এবং string insert দিয়ে টেক্সট ঢোকান।",
   "concept:strings-and-lists:name": "স্ট্রিং ও অ্যারে",
-  "concept:strings-and-lists:blurb": "split আর join দিয়ে স্ট্রিং ও অ্যারের মধ্যে রূপান্তর করুন, এবং string map দিয়ে এক পাসে প্রতিস্থাপন করুন।"
+  "concept:strings-and-lists:blurb": "split আর join দিয়ে স্ট্রিং ও অ্যারের মধ্যে রূপান্তর করুন, এবং string map দিয়ে এক পাসে প্রতিস্থাপন করুন।",
+  "concept:string-formatting:name": "স্ট্রিং ফরম্যাটিং",
+  "concept:string-formatting:blurb": "format ও scan দিয়ে টেক্সট কীভাবে ফরম্যাট ও পার্স করতে হয়, আর binary format ও binary scan দিয়ে কাঁচা বাইট কীভাবে প্যাক বা আনপ্যাক করতে হয়, তা শিখুন।"
 }

@@ -446,5 +446,7 @@
   "concept:substrings:name": "Підрядки",
   "concept:substrings:blurb": "Шукаймо підрядки командами string first і string last, замінюймо діапазони командою string replace і вставляймо текст командою string insert.",
   "concept:strings-and-lists:name": "Рядки тексту та масиви",
-  "concept:strings-and-lists:blurb": "Перетворюйте рядки тексту на масиви й навпаки за допомогою split та join, а також виконуйте заміни за один прохід за допомогою string map."
+  "concept:strings-and-lists:blurb": "Перетворюйте рядки тексту на масиви й навпаки за допомогою split та join, а також виконуйте заміни за один прохід за допомогою string map.",
+  "concept:string-formatting:name": "Форматування рядків тексту",
+  "concept:string-formatting:blurb": "Навчімося форматувати текст і розбирати його за допомогою format і scan, а також пакувати необроблені байти або розпаковувати їх за допомогою binary format і binary scan."
 }

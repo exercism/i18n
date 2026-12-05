@@ -446,5 +446,7 @@
   "concept:substrings:name": "子字串",
   "concept:substrings:blurb": "使用 string first 與 string last 找出子字串，用 string replace 取代指定的範圍，並用 string insert 插入文字。",
   "concept:strings-and-lists:name": "字串與陣列",
-  "concept:strings-and-lists:blurb": "使用 split 和 join 在字串與陣列之間互相轉換，並用 string map 一次完成多項取代。"
+  "concept:strings-and-lists:blurb": "使用 split 和 join 在字串與陣列之間互相轉換，並用 string map 一次完成多項取代。",
+  "concept:string-formatting:name": "字串格式化",
+  "concept:string-formatting:blurb": "學習如何使用 format 和 scan 格式化與解析文字，並用 binary format 和 binary scan 打包或解包原始位元組。"
 }

@@ -446,5 +446,7 @@
   "concept:substrings:name": "السلاسل النصية الفرعية",
   "concept:substrings:blurb": "حدّد السلاسل النصية الفرعية باستخدام الأمرين string first وstring last، واستبدل المقاطع المحددة باستخدام string replace، وأدرج نصًا باستخدام string insert.",
   "concept:strings-and-lists:name": "السلاسل النصية والقوائم",
-  "concept:strings-and-lists:blurb": "حوّل بين السلاسل النصية والقوائم باستخدام `split` و`join`، ونفّذ استبدالات في تمريرة واحدة باستخدام `string map`."
+  "concept:strings-and-lists:blurb": "حوّل بين السلاسل النصية والقوائم باستخدام `split` و`join`، ونفّذ استبدالات في تمريرة واحدة باستخدام `string map`.",
+  "concept:string-formatting:name": "تنسيق السلاسل النصية",
+  "concept:string-formatting:blurb": "تعلّم كيفية تنسيق النص وتحليله باستخدام `format` و`scan`، وحزم البايتات الخام أو فك حزمها باستخدام `binary format` و`binary scan`."
 }

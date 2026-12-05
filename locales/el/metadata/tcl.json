@@ -446,5 +446,7 @@
   "concept:substrings:name": "Υποσυμβολοσειρές",
   "concept:substrings:blurb": "Εντόπισε υποσυμβολοσειρές με τις εντολές string first/string last, αντικατέστησε εύρη με την string replace και εισήγαγε κείμενο με την string insert.",
   "concept:strings-and-lists:name": "Συμβολοσειρές και λίστες",
-  "concept:strings-and-lists:blurb": "Μετέτρεψε μεταξύ συμβολοσειρών και λιστών με τις εντολές split και join, και κάνε αντικαταστάσεις σε ένα πέρασμα με την εντολή string map."
+  "concept:strings-and-lists:blurb": "Μετέτρεψε μεταξύ συμβολοσειρών και λιστών με τις εντολές split και join, και κάνε αντικαταστάσεις σε ένα πέρασμα με την εντολή string map.",
+  "concept:string-formatting:name": "Μορφοποίηση συμβολοσειρών",
+  "concept:string-formatting:blurb": "Μάθε πώς να μορφοποιείς και να αναλύεις κείμενο χρησιμοποιώντας format και scan, και να συσκευάζεις ή να αποσυσκευάζεις ακατέργαστα bytes χρησιμοποιώντας binary format και binary scan."
 }

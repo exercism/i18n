@@ -446,5 +446,7 @@
   "concept:substrings:name": "子字符串",
   "concept:substrings:blurb": "用 string first 和 string last 定位子字符串，用 string replace 替换区间，用 string insert 插入文本。",
   "concept:strings-and-lists:name": "字符串与数组",
-  "concept:strings-and-lists:blurb": "用 split 和 join 在字符串与数组之间相互转换，再用 string map 一次性完成替换。"
+  "concept:strings-and-lists:blurb": "用 split 和 join 在字符串与数组之间相互转换，再用 string map 一次性完成替换。",
+  "concept:string-formatting:name": "字符串格式化",
+  "concept:string-formatting:blurb": "学习如何使用 format 和 scan 格式化并解析文本，以及如何使用 binary format 和 binary scan 打包或解包原始字节。"
 }

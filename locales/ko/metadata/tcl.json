@@ -446,5 +446,7 @@
   "concept:substrings:name": "부분 문자열",
   "concept:substrings:blurb": "string first와 string last로 부분 문자열의 위치를 찾고, string replace로 범위를 교체하며, string insert로 텍스트를 삽입해요.",
   "concept:strings-and-lists:name": "문자열과 배열",
-  "concept:strings-and-lists:blurb": "split과 join으로 문자열과 배열을 서로 변환하고, string map으로 한 번에 여러 치환을 수행해요."
+  "concept:strings-and-lists:blurb": "split과 join으로 문자열과 배열을 서로 변환하고, string map으로 한 번에 여러 치환을 수행해요.",
+  "concept:string-formatting:name": "문자열 서식 지정",
+  "concept:string-formatting:blurb": "format과 scan으로 텍스트에 서식을 적용하고 파싱하는 방법, binary format과 binary scan으로 원시 바이트를 패킹하거나 언패킹하는 방법을 배워요."
 }

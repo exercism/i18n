@@ -446,5 +446,7 @@
   "concept:substrings:name": "Substrings",
   "concept:substrings:blurb": "Localiza substrings com string first/last, substitui intervalos com string replace e insere texto com string insert.",
   "concept:strings-and-lists:name": "Strings e listas",
-  "concept:strings-and-lists:blurb": "Converte entre strings e listas com split e join, e faz substituições numa única passagem com string map."
+  "concept:strings-and-lists:blurb": "Converte entre strings e listas com split e join, e faz substituições numa única passagem com string map.",
+  "concept:string-formatting:name": "Formatação de strings",
+  "concept:string-formatting:blurb": "Aprende a formatar e a analisar texto com format e scan, e a empacotar ou desempacotar bytes em bruto com binary format e binary scan."
 }

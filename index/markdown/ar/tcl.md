@@ -727,6 +727,11 @@ This page is generated from [the index](../../json/ar/tcl.json) by `scripts/buil
   - [`dc7194dc53`](../../../locales/ar/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/about.md)): [Latest](../../../locales/ar/content/23/2c/3c1e2a6302b07c39c61865dfe4ede7e12d60.md)
 
+### String Formatting (تنسيق السلاسل النصية)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/ar/content/1c/aa/7872d95691ccd68e97ab33fcc89b7f80037e.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/ar/content/86/9c/c51248b17596632f481940ca334ca7b5c996.md)
+
 ### Strings (السلاسل النصية)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/ar/content/ee/50/cad8480894663a9bfec8afb3141fcdb9ddd8.md)

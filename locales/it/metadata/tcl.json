@@ -446,5 +446,7 @@
   "concept:substrings:name": "Sottostringhe",
   "concept:substrings:blurb": "Individua le sottostringhe con string first/last, sostituisci intervalli con string replace e inserisci testo con string insert.",
   "concept:strings-and-lists:name": "Stringhe e array",
-  "concept:strings-and-lists:blurb": "Converti tra stringhe e array con split e join ed esegui sostituzioni in una sola passata con string map."
+  "concept:strings-and-lists:blurb": "Converti tra stringhe e array con split e join ed esegui sostituzioni in una sola passata con string map.",
+  "concept:string-formatting:name": "Formattazione di stringhe",
+  "concept:string-formatting:blurb": "Impara a formattare e analizzare il testo con format e scan, e a impacchettare o spacchettare byte grezzi con binary format e binary scan."
 }

@@ -446,5 +446,7 @@
   "concept:substrings:name": "सबस्ट्रिंग",
   "concept:substrings:blurb": "string first/last से सबस्ट्रिंग ढूँढिए, string replace से रेंज बदलिए और string insert से टेक्स्ट डालिए।",
   "concept:strings-and-lists:name": "स्ट्रिंग और ऐरे",
-  "concept:strings-and-lists:blurb": "split और join से स्ट्रिंग और ऐरे के बीच बदलाव कीजिए, और string map से एक ही बार में प्रतिस्थापन कीजिए।"
+  "concept:strings-and-lists:blurb": "split और join से स्ट्रिंग और ऐरे के बीच बदलाव कीजिए, और string map से एक ही बार में प्रतिस्थापन कीजिए।",
+  "concept:string-formatting:name": "स्ट्रिंग फॉर्मेटिंग",
+  "concept:string-formatting:blurb": "format और scan की मदद से टेक्स्ट को फॉर्मेट करना और पार्स करना, और binary format तथा binary scan से कच्चे बाइट को पैक करना या अनपैक करना सीखिए।"
 }

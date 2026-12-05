@@ -446,5 +446,7 @@
   "concept:substrings:name": "Részstringek",
   "concept:substrings:blurb": "Részstringek megkeresése a string first és string last paranccsal, tartományok cseréje a string replace paranccsal, szöveg beszúrása pedig a string insert paranccsal.",
   "concept:strings-and-lists:name": "Stringek és listák",
-  "concept:strings-and-lists:blurb": "Alakítsd át a stringeket listákká és vissza a split és join parancsokkal, és végezz egymenetes helyettesítéseket a string map paranccsal."
+  "concept:strings-and-lists:blurb": "Alakítsd át a stringeket listákká és vissza a split és join parancsokkal, és végezz egymenetes helyettesítéseket a string map paranccsal.",
+  "concept:string-formatting:name": "Stringformázás",
+  "concept:string-formatting:blurb": "Sajátítsd el, hogyan formázhatsz és értelmezhetsz szöveget a format és a scan, illetve hogyan csomagolhatsz vagy bonthatsz ki nyers bájtokat a binary format és a binary scan segítségével."
 }

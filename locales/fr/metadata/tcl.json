@@ -446,5 +446,7 @@
   "concept:substrings:name": "Sous-chaînes",
   "concept:substrings:blurb": "Localise des sous-chaînes avec string first/last, remplace des plages avec string replace et insère du texte avec string insert.",
   "concept:strings-and-lists:name": "_Strings_ et listes",
-  "concept:strings-and-lists:blurb": "Passer des _strings_ aux listes et inversement avec split et join, et effectuer des substitutions en une seule passe avec string map."
+  "concept:strings-and-lists:blurb": "Passer des _strings_ aux listes et inversement avec split et join, et effectuer des substitutions en une seule passe avec string map.",
+  "concept:string-formatting:name": "Formatage de chaînes",
+  "concept:string-formatting:blurb": "Apprends à formater et à analyser du texte avec format et scan, et à empaqueter ou dépaqueter des octets bruts avec binary format et binary scan."
 }

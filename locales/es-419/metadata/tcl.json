@@ -446,5 +446,7 @@
   "concept:substrings:name": "Subcadenas",
   "concept:substrings:blurb": "Localiza subcadenas con string first/last, reemplaza rangos con string replace e inserta texto con string insert.",
   "concept:strings-and-lists:name": "Strings y listas",
-  "concept:strings-and-lists:blurb": "Convierte entre strings y listas con split y join, y haz sustituciones en una sola pasada con string map."
+  "concept:strings-and-lists:blurb": "Convierte entre strings y listas con split y join, y haz sustituciones en una sola pasada con string map.",
+  "concept:string-formatting:name": "Formato de strings",
+  "concept:string-formatting:blurb": "Aprende a formatear y analizar texto con format y scan, y a empaquetar o desempaquetar bytes sin procesar con binary format y binary scan."
 }
