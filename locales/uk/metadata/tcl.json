@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "Рядки тексту та масиви",
   "concept:strings-and-lists:blurb": "Перетворюйте рядки тексту на масиви й навпаки за допомогою split та join, а також виконуйте заміни за один прохід за допомогою string map.",
   "concept:string-formatting:name": "Форматування рядків тексту",
-  "concept:string-formatting:blurb": "Навчімося форматувати текст і розбирати його за допомогою format і scan, а також пакувати необроблені байти або розпаковувати їх за допомогою binary format і binary scan."
+  "concept:string-formatting:blurb": "Навчімося форматувати текст і розбирати його за допомогою format і scan, а також пакувати необроблені байти або розпаковувати їх за допомогою binary format і binary scan.",
+  "concept:time-and-dates:name": "Час і дати",
+  "concept:time-and-dates:blurb": "Дізнаймося, як зчитувати системний час, розбирати й форматувати позначки часу, виконувати календарні обчислення та працювати з часовими поясами за допомогою команди clock у Tcl."
 }

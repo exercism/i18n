@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "رشته و فهرست",
   "concept:strings-and-lists:blurb": "با `split` و `join` میان رشته و فهرست تبدیل کنید و با `string map` جای‌گذاری‌های تک‌گذری را انجام دهید.",
   "concept:string-formatting:name": "قالب‌بندی رشته",
-  "concept:string-formatting:blurb": "نحوه‌ی قالب‌بندی و تجزیه‌ی متن با `format` و `scan` و بسته‌بندی یا باز کردن بایت‌های خام با `binary format` و `binary scan` را یاد بگیرید."
+  "concept:string-formatting:blurb": "نحوه‌ی قالب‌بندی و تجزیه‌ی متن با `format` و `scan` و بسته‌بندی یا باز کردن بایت‌های خام با `binary format` و `binary scan` را یاد بگیرید.",
+  "concept:time-and-dates:name": "زمان و تاریخ",
+  "concept:time-and-dates:blurb": "یاد بگیرید چگونه زمان سیستم را بخوانید، برچسب‌های زمانی را تجزیه و قالب‌بندی کنید، محاسبات تقویمی انجام دهید و مناطق زمانی را با دستور `clock` در Tcl مدیریت کنید."
 }

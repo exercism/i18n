@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "Stringhe e array",
   "concept:strings-and-lists:blurb": "Converti tra stringhe e array con split e join ed esegui sostituzioni in una sola passata con string map.",
   "concept:string-formatting:name": "Formattazione di stringhe",
-  "concept:string-formatting:blurb": "Impara a formattare e analizzare il testo con format e scan, e a impacchettare o spacchettare byte grezzi con binary format e binary scan."
+  "concept:string-formatting:blurb": "Impara a formattare e analizzare il testo con format e scan, e a impacchettare o spacchettare byte grezzi con binary format e binary scan.",
+  "concept:time-and-dates:name": "Tempo e date",
+  "concept:time-and-dates:blurb": "Impara a leggere l'ora di sistema, ad analizzare e formattare i timestamp, a eseguire calcoli sul calendario e a gestire i fusi orari con il comando `clock` di Tcl."
 }

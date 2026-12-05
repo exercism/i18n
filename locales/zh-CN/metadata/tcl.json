@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "字符串与数组",
   "concept:strings-and-lists:blurb": "用 split 和 join 在字符串与数组之间相互转换，再用 string map 一次性完成替换。",
   "concept:string-formatting:name": "字符串格式化",
-  "concept:string-formatting:blurb": "学习如何使用 format 和 scan 格式化并解析文本，以及如何使用 binary format 和 binary scan 打包或解包原始字节。"
+  "concept:string-formatting:blurb": "学习如何使用 format 和 scan 格式化并解析文本，以及如何使用 binary format 和 binary scan 打包或解包原始字节。",
+  "concept:time-and-dates:name": "时间和日期",
+  "concept:time-and-dates:blurb": "学习如何读取系统时间、解析并格式化时间戳、进行日历运算，以及用 Tcl 的 clock 命令处理时区。"
 }

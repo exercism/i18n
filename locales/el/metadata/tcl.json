@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "Συμβολοσειρές και λίστες",
   "concept:strings-and-lists:blurb": "Μετέτρεψε μεταξύ συμβολοσειρών και λιστών με τις εντολές split και join, και κάνε αντικαταστάσεις σε ένα πέρασμα με την εντολή string map.",
   "concept:string-formatting:name": "Μορφοποίηση συμβολοσειρών",
-  "concept:string-formatting:blurb": "Μάθε πώς να μορφοποιείς και να αναλύεις κείμενο χρησιμοποιώντας format και scan, και να συσκευάζεις ή να αποσυσκευάζεις ακατέργαστα bytes χρησιμοποιώντας binary format και binary scan."
+  "concept:string-formatting:blurb": "Μάθε πώς να μορφοποιείς και να αναλύεις κείμενο χρησιμοποιώντας format και scan, και να συσκευάζεις ή να αποσυσκευάζεις ακατέργαστα bytes χρησιμοποιώντας binary format και binary scan.",
+  "concept:time-and-dates:name": "Χρόνος και Ημερομηνίες",
+  "concept:time-and-dates:blurb": "Μάθε να διαβάζεις την ώρα του συστήματος, να αναλύεις και να μορφοποιείς χρονοσημάνσεις, να κάνεις πράξεις ημερολογίου και να χειρίζεσαι ζώνες ώρας με την εντολή `clock` της Tcl."
 }

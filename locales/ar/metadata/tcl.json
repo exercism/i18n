@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "السلاسل النصية والقوائم",
   "concept:strings-and-lists:blurb": "حوّل بين السلاسل النصية والقوائم باستخدام `split` و`join`، ونفّذ استبدالات في تمريرة واحدة باستخدام `string map`.",
   "concept:string-formatting:name": "تنسيق السلاسل النصية",
-  "concept:string-formatting:blurb": "تعلّم كيفية تنسيق النص وتحليله باستخدام `format` و`scan`، وحزم البايتات الخام أو فك حزمها باستخدام `binary format` و`binary scan`."
+  "concept:string-formatting:blurb": "تعلّم كيفية تنسيق النص وتحليله باستخدام `format` و`scan`، وحزم البايتات الخام أو فك حزمها باستخدام `binary format` و`binary scan`.",
+  "concept:time-and-dates:name": "الوقت والتواريخ",
+  "concept:time-and-dates:blurb": "تعلّم كيفية قراءة وقت النظام، وتحليل الطوابع الزمنية وتنسيقها، وإجراء الحسابات التقويمية، والتعامل مع المناطق الزمنية باستخدام أمر `clock` في Tcl."
 }

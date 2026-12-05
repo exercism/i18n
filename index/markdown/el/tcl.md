@@ -748,6 +748,11 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/el/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/el/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
+### Time and Dates (Χρόνος και Ημερομηνίες)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/el/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/about.md)): [Latest](../../../locales/el/content/43/41/5e4fc8760d327b98aa972287bde8b77386e6.md)
+
 ### Variables (Μεταβλητές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/el/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)

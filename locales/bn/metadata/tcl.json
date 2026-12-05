@@ -448,5 +448,7 @@
   "concept:strings-and-lists:name": "স্ট্রিং ও অ্যারে",
   "concept:strings-and-lists:blurb": "split আর join দিয়ে স্ট্রিং ও অ্যারের মধ্যে রূপান্তর করুন, এবং string map দিয়ে এক পাসে প্রতিস্থাপন করুন।",
   "concept:string-formatting:name": "স্ট্রিং ফরম্যাটিং",
-  "concept:string-formatting:blurb": "format ও scan দিয়ে টেক্সট কীভাবে ফরম্যাট ও পার্স করতে হয়, আর binary format ও binary scan দিয়ে কাঁচা বাইট কীভাবে প্যাক বা আনপ্যাক করতে হয়, তা শিখুন।"
+  "concept:string-formatting:blurb": "format ও scan দিয়ে টেক্সট কীভাবে ফরম্যাট ও পার্স করতে হয়, আর binary format ও binary scan দিয়ে কাঁচা বাইট কীভাবে প্যাক বা আনপ্যাক করতে হয়, তা শিখুন।",
+  "concept:time-and-dates:name": "সময় ও তারিখ",
+  "concept:time-and-dates:blurb": "সিস্টেমের সময় পড়তে, টাইমস্ট্যাম্প পার্স ও ফরম্যাট করতে, ক্যালেন্ডারের হিসাব করতে এবং Tcl-এর clock কমান্ড দিয়ে টাইমজোন সামলাতে শিখুন।"
 }
