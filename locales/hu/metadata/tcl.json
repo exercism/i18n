@@ -480,5 +480,7 @@
   "concept:event-loop:name": "Eseményciklus",
   "concept:event-loop:blurb": "Ütemezz és törölj időzítőket az after segítségével, hangold össze az eseményeket a vwait paranccsal, a nem blokkoló csatornákat pedig kezeld a chan event használatával.",
   "concept:coroutines:name": "Korutinok",
-  "concept:coroutines:blurb": "Hozz létre könnyűsúlyú generátorokat és kooperatív állapotgépeket a coroutine, yield, yieldto és info coroutine használatával."
+  "concept:coroutines:blurb": "Hozz létre könnyűsúlyú generátorokat és kooperatív állapotgépeket a coroutine, yield, yieldto és info coroutine használatával.",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO öröklődés és mixinek",
+  "concept:tcloo-inheritance-and-mixins:blurb": "TclOO-osztályokat építs össze ősosztálytól való öröklődéssel, next-delegálással, mixinekkel, szűrőkkel, valamint a Tcl 9 oo::abstract és oo::singleton lehetőségével."
 }

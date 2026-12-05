@@ -480,5 +480,7 @@
   "concept:event-loop:name": "حلقه‌ی رویداد",
   "concept:event-loop:blurb": "زمان‌سنج‌ها را با `after` زمان‌بندی و لغو کنید، رویدادها را با `vwait` هماهنگ کنید و کانال‌های غیرمسدودکننده را با `chan event` مدیریت کنید.",
   "concept:coroutines:name": "کوروتین",
-  "concept:coroutines:blurb": "مولدهای سبک‌وزن و ماشین‌های حالت مشارکتی را با `coroutine`، `yield`، `yieldto` و `info coroutine` بسازید."
+  "concept:coroutines:blurb": "مولدهای سبک‌وزن و ماشین‌های حالت مشارکتی را با `coroutine`، `yield`، `yieldto` و `info coroutine` بسازید.",
+  "concept:tcloo-inheritance-and-mixins:name": "وراثت و میکسین در TclOO",
+  "concept:tcloo-inheritance-and-mixins:blurb": "کلاس‌های TclOO را با وراثت از ابرکلاس، واگذاری `next`، میکسین‌ها، فیلترها و `oo::abstract` و `oo::singleton` در Tcl 9 ترکیب کنید."
 }

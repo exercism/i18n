@@ -480,5 +480,7 @@
   "concept:event-loop:name": "이벤트 루프",
   "concept:event-loop:blurb": "after로 타이머를 예약하고 취소하고, vwait으로 이벤트를 조정하며, chan event으로 논블로킹 채널을 처리해요.",
   "concept:coroutines:name": "코루틴",
-  "concept:coroutines:blurb": "coroutine, yield, yieldto, info coroutine을 사용해 가벼운 제너레이터와 협력적 상태 머신을 만들어요."
+  "concept:coroutines:blurb": "coroutine, yield, yieldto, info coroutine을 사용해 가벼운 제너레이터와 협력적 상태 머신을 만들어요.",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO 상속과 믹스인",
+  "concept:tcloo-inheritance-and-mixins:blurb": "TclOO 클래스를 구성할 때는 슈퍼클래스 상속, next 위임, 믹스인, 필터, Tcl 9의 oo::abstract와 oo::singleton을 활용해요."
 }

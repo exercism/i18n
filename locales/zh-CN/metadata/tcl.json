@@ -480,5 +480,7 @@
   "concept:event-loop:name": "事件循环",
   "concept:event-loop:blurb": "用 after 安排和取消定时器，用 vwait 协调事件，并用 chan event 处理非阻塞通道。",
   "concept:coroutines:name": "协程",
-  "concept:coroutines:blurb": "使用 coroutine、yield、yieldto 和 info coroutine 创建轻量级生成器和协作式状态机。"
+  "concept:coroutines:blurb": "使用 coroutine、yield、yieldto 和 info coroutine 创建轻量级生成器和协作式状态机。",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO 继承与混入",
+  "concept:tcloo-inheritance-and-mixins:blurb": "使用父类继承、next 委托、混入、过滤器，以及 Tcl 9 的 oo::abstract 和 oo::singleton 来组合 TclOO 类。"
 }

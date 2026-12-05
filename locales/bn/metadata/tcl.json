@@ -480,5 +480,7 @@
   "concept:event-loop:name": "ইভেন্ট লুপ",
   "concept:event-loop:blurb": "after দিয়ে টাইমার শিডিউল ও বাতিল করুন, vwait দিয়ে ইভেন্টগুলো সমন্বয় করুন, আর chan event দিয়ে নন-ব্লকিং চ্যানেল পরিচালনা করুন।",
   "concept:coroutines:name": "কোরুটিন",
-  "concept:coroutines:blurb": "coroutine, yield, yieldto এবং info coroutine ব্যবহার করে হালকা ওজনের জেনারেটর ও সহযোগিতামূলক স্টেট মেশিন তৈরি করুন।"
+  "concept:coroutines:blurb": "coroutine, yield, yieldto এবং info coroutine ব্যবহার করে হালকা ওজনের জেনারেটর ও সহযোগিতামূলক স্টেট মেশিন তৈরি করুন।",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO ইনহেরিটেন্স ও মিক্সিন",
+  "concept:tcloo-inheritance-and-mixins:blurb": "সুপারক্লাস ইনহেরিটেন্স, next ডেলিগেশন, মিক্সিন, ফিল্টার এবং Tcl 9-এর oo::abstract ও oo::singleton ব্যবহার করে TclOO ক্লাস গঠন করুন।"
 }

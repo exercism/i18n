@@ -480,5 +480,7 @@
   "concept:event-loop:name": "Boucle d'événements",
   "concept:event-loop:blurb": "Programme et annule des minuteries avec after, coordonne les événements avec vwait et gère des canaux non bloquants avec chan event.",
   "concept:coroutines:name": "Coroutines",
-  "concept:coroutines:blurb": "Crée des générateurs légers et des machines à états coopératives grâce à coroutine, yield, yieldto et info coroutine."
+  "concept:coroutines:blurb": "Crée des générateurs légers et des machines à états coopératives grâce à coroutine, yield, yieldto et info coroutine.",
+  "concept:tcloo-inheritance-and-mixins:name": "Héritage et mixins en TclOO",
+  "concept:tcloo-inheritance-and-mixins:blurb": "Compose des classes TclOO en combinant l'héritage par superclasse, la délégation next, les _mixins_, les filtres, ainsi que oo::abstract et oo::singleton de Tcl 9."
 }

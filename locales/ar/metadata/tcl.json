@@ -480,5 +480,7 @@
   "concept:event-loop:name": "حلقة الأحداث",
   "concept:event-loop:blurb": "جدولة المؤقتات وإلغاؤها باستخدام `after`، وتنسيق الأحداث باستخدام `vwait`، ومعالجة القنوات غير الحاجزة باستخدام `chan event`.",
   "concept:coroutines:name": "الروتينات",
-  "concept:coroutines:blurb": "أنشئ مولدات خفيفة وآلات حالة تعاونية باستخدام `coroutine` و`yield` و`yieldto` و`info coroutine`."
+  "concept:coroutines:blurb": "أنشئ مولدات خفيفة وآلات حالة تعاونية باستخدام `coroutine` و`yield` و`yieldto` و`info coroutine`.",
+  "concept:tcloo-inheritance-and-mixins:name": "الوراثة وأنماط المزج في TclOO",
+  "concept:tcloo-inheritance-and-mixins:blurb": "ركّب أصناف TclOO باستخدام الوراثة من الصنف الأعلى، والتفويض عبر `next`، وأنماط المزج، والمرشحات، و`oo::abstract` و`oo::singleton` في Tcl 9."
 }

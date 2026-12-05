@@ -480,5 +480,7 @@
   "concept:event-loop:name": "Ereignisschleife",
   "concept:event-loop:blurb": "Plane und brich Timer mit after ab, koordiniere Ereignisse mit vwait und behandle nicht blockierende Kanäle mit chan event.",
   "concept:coroutines:name": "Koroutinen",
-  "concept:coroutines:blurb": "Erzeuge leichtgewichtige Generatoren und kooperative Zustandsmaschinen mit coroutine, yield, yieldto und info coroutine."
+  "concept:coroutines:blurb": "Erzeuge leichtgewichtige Generatoren und kooperative Zustandsmaschinen mit coroutine, yield, yieldto und info coroutine.",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO-Vererbung und Mixins",
+  "concept:tcloo-inheritance-and-mixins:blurb": "Setze TclOO-Klassen aus Vererbung von Oberklassen, next-Delegation, Mixins, Filtern sowie oo::abstract und oo::singleton aus Tcl 9 zusammen."
 }

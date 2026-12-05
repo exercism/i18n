@@ -812,6 +812,11 @@ This page is generated from [the index](../../json/it/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/it/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/it/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
+### TclOO Inheritance and Mixins (Ereditarietà e mixin in TclOO)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/it/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/it/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
+
 ### TclOO State and Encapsulation (Stato e incapsulamento in TclOO)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/it/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)

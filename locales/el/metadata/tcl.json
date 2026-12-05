@@ -480,5 +480,7 @@
   "concept:event-loop:name": "Βρόχος συμβάντων",
   "concept:event-loop:blurb": "Προγραμμάτισε και ακύρωσε χρονοδιακόπτες με το after, συντόνισε συμβάντα με το vwait και διαχειρίσου κανάλια χωρίς αποκλεισμό με το chan event.",
   "concept:coroutines:name": "Συνρουτίνες",
-  "concept:coroutines:blurb": "Δημιούργησε ελαφριές γεννήτριες και συνεργατικές μηχανές καταστάσεων χρησιμοποιώντας coroutine, yield, yieldto και info coroutine."
+  "concept:coroutines:blurb": "Δημιούργησε ελαφριές γεννήτριες και συνεργατικές μηχανές καταστάσεων χρησιμοποιώντας coroutine, yield, yieldto και info coroutine.",
+  "concept:tcloo-inheritance-and-mixins:name": "Κληρονομικότητα και mixins στο TclOO",
+  "concept:tcloo-inheritance-and-mixins:blurb": "Σύνθεσε κλάσεις TclOO χρησιμοποιώντας κληρονομικότητα από υπερκλάσεις, ανάθεση με next, mixins, φίλτρα και τα oo::abstract και oo::singleton της Tcl 9."
 }

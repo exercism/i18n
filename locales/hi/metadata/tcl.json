@@ -480,5 +480,7 @@
   "concept:event-loop:name": "इवेंट लूप",
   "concept:event-loop:blurb": "after की मदद से टाइमर शेड्यूल कीजिए और उन्हें रोकिए, vwait से इवेंट्स को आपस में जोड़िए, और chan event से नॉन-ब्लॉकिंग चैनल संभालिए।",
   "concept:coroutines:name": "कोरूटीन",
-  "concept:coroutines:blurb": "coroutine, yield, yieldto और info coroutine का उपयोग करके हल्के जनरेटर और सहकारी स्टेट मशीन बनाइए।"
+  "concept:coroutines:blurb": "coroutine, yield, yieldto और info coroutine का उपयोग करके हल्के जनरेटर और सहकारी स्टेट मशीन बनाइए।",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOO इनहेरिटेंस और मिक्सिन",
+  "concept:tcloo-inheritance-and-mixins:blurb": "सुपरक्लास इनहेरिटेंस, next डेलिगेशन, मिक्सिन, फिल्टर और Tcl 9 के oo::abstract तथा oo::singleton का उपयोग करके TclOO क्लास बनाइए।"
 }

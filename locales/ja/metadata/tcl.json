@@ -480,5 +480,7 @@
   "concept:event-loop:name": "イベントループ",
   "concept:event-loop:blurb": "`after`でタイマーのスケジュールとキャンセルを行い、`vwait`でイベントを調整し、`chan event`で非ブロッキングチャネルを扱います。",
   "concept:coroutines:name": "コルーチン",
-  "concept:coroutines:blurb": "`coroutine`、`yield`、`yieldto`、`info coroutine`を使って、軽量なジェネレーターと協調的なステートマシンを作ります。"
+  "concept:coroutines:blurb": "`coroutine`、`yield`、`yieldto`、`info coroutine`を使って、軽量なジェネレーターと協調的なステートマシンを作ります。",
+  "concept:tcloo-inheritance-and-mixins:name": "TclOOの継承とミックスイン",
+  "concept:tcloo-inheritance-and-mixins:blurb": "スーパークラスの継承、`next`による委譲、ミックスイン、フィルター、Tcl 9の`oo::abstract`と`oo::singleton`を使ってTclOOクラスを構成します。"
 }
