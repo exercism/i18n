@@ -336,7 +336,7 @@
   "exercise:book-store:source": "Cyber-Dojo의 harry potter kata에서 영감을 받았어요.",
   "exercise:custom-set:blurb": "사용자 정의 집합 타입을 만들어요.",
   "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:nth-prime:blurb": "숫자 n이 주어졌을 때, n번째 소수가 무엇인지 알아내요.",
   "exercise:nth-prime:source": "Project Euler의 Problem 7을 변형한 문제",
