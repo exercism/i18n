@@ -321,5 +321,8 @@
   "doc:tests:title": "Тестування в треку Zig",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з Zig на Exercism",
   "doc:resources:title": "Корисні ресурси з Zig",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Zig"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Zig",
+  "exercise:game-of-life:name": "Гра життя Конвея",
+  "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

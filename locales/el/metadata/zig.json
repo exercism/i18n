@@ -321,5 +321,8 @@
   "doc:tests:title": "Δοκιμές στη διαδρομή Zig",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε Zig στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη Zig",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη Zig"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη Zig",
+  "exercise:game-of-life:name": "Το Παιχνίδι της Ζωής του Conway",
+  "exercise:game-of-life:blurb": "Υλοποίησε το Παιχνίδι της Ζωής του Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

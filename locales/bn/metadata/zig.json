@@ -321,5 +321,8 @@
   "doc:tests:title": "Zig ট্র্যাকে টেস্ট করা",
   "doc:tests:blurb": "Exercism-এ আপনার Zig অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা শিখুন",
   "doc:resources:title": "দরকারি Zig রিসোর্স",
-  "doc:resources:blurb": "Zig-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "Zig-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ",
+  "exercise:game-of-life:name": "কনওয়ের গেম অফ লাইফ",
+  "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
+  "exercise:game-of-life:source": "Wikipedia"
 }

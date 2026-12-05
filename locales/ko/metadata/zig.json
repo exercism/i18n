@@ -321,5 +321,8 @@
   "doc:tests:title": "Zig 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Zig 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 Zig 자료",
-  "doc:resources:blurb": "Zig를 마스터하는 데 도움이 되는 유용한 자료 모음"
+  "doc:resources:blurb": "Zig를 마스터하는 데 도움이 되는 유용한 자료 모음",
+  "exercise:game-of-life:name": "콘웨이의 생명 게임",
+  "exercise:game-of-life:blurb": "콘웨이의 생명 게임을 구현해요.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

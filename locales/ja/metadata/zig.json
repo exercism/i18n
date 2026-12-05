@@ -321,5 +321,8 @@
   "doc:tests:title": "Zigトラックでのテスト",
   "doc:tests:blurb": "ExercismでZigの演習をテストする方法を学びます。",
   "doc:resources:title": "役立つZigのリソース",
-  "doc:resources:blurb": "Zigをマスターするのに役立つリソースを集めました。"
+  "doc:resources:blurb": "Zigをマスターするのに役立つリソースを集めました。",
+  "exercise:game-of-life:name": "コンウェイのライフゲーム",
+  "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

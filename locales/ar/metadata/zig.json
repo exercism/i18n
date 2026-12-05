@@ -321,5 +321,8 @@
   "doc:tests:title": "الاختبار في مسار Zig",
   "doc:tests:blurb": "تعلّم كيفية اختبار تمارين Zig على Exercism",
   "doc:resources:title": "مصادر مفيدة عن Zig",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Zig"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Zig",
+  "exercise:game-of-life:name": "لعبة الحياة لـ Conway",
+  "exercise:game-of-life:blurb": "نفّذ لعبة الحياة لـ Conway.",
+  "exercise:game-of-life:source": "ويكيبيديا"
 }

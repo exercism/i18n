@@ -321,5 +321,8 @@
   "doc:tests:title": "Zig 赛道上的测试",
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Zig 练习",
   "doc:resources:title": "实用的 Zig 资源",
-  "doc:resources:blurb": "帮助你精通 Zig 的实用资源合集"
+  "doc:resources:blurb": "帮助你精通 Zig 的实用资源合集",
+  "exercise:game-of-life:name": "康威生命游戏",
+  "exercise:game-of-life:blurb": "实现康威生命游戏。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

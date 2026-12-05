@@ -321,5 +321,8 @@
   "doc:tests:title": "Zig ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Zig अभ्यासों को टेस्ट करना सीखिए",
   "doc:resources:title": "उपयोगी Zig संसाधन",
-  "doc:resources:blurb": "Zig में महारत हासिल करने में मदद करने वाले उपयोगी संसाधनों का संग्रह"
+  "doc:resources:blurb": "Zig में महारत हासिल करने में मदद करने वाले उपयोगी संसाधनों का संग्रह",
+  "exercise:game-of-life:name": "Conway's Game of Life",
+  "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
+  "exercise:game-of-life:source": "Wikipedia"
 }

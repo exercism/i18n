@@ -321,5 +321,8 @@
   "doc:tests:title": "Testar no percurso de Zig",
   "doc:tests:blurb": "Aprende a testar os teus exercícios de Zig no Exercism",
   "doc:resources:title": "Recursos úteis sobre Zig",
-  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudar a dominar o Zig"
+  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudar a dominar o Zig",
+  "exercise:game-of-life:name": "O Jogo da Vida de Conway",
+  "exercise:game-of-life:blurb": "Implementa o Jogo da Vida de Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

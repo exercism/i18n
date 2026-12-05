@@ -321,5 +321,8 @@
   "doc:tests:title": "نحوه‌ی test در مسیر Zig",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های Zig خود را در Exercism test کنید.",
   "doc:resources:title": "منابع مفید Zig",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Zig"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Zig",
+  "exercise:game-of-life:name": "بازی زندگی کانوی",
+  "exercise:game-of-life:blurb": "بازی زندگی کانوی را پیاده‌سازی کنید.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

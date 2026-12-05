@@ -321,5 +321,8 @@
   "doc:tests:title": "Tesztelés a Zig kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Zig-feladataidat az Exercism-ön.",
   "doc:resources:title": "Hasznos Zig-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Ziget."
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Ziget.",
+  "exercise:game-of-life:name": "Conway életjátéka",
+  "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
+  "exercise:game-of-life:source": "Wikipedia"
 }
