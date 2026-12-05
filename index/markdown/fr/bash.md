@@ -555,15 +555,17 @@ This page is generated from [the index](../../json/fr/bash.json) by `scripts/bui
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/fr/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)
   - [`25c3b599a3`](../../../locales/fr/content/25/c3/b599a3473e2d346485e5c01b8958777709fe.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/fr/content/0e/09/ca9245ebca42cc7710700867390673fb17fd.md)
-  - [`3828cc652f`](../../../locales/fr/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/fr/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
+  - [`0e09ca9245`](../../../locales/fr/content/0e/09/ca9245ebca42cc7710700867390673fb17fd.md)
   - [`28875ee6a8`](../../../locales/fr/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
 
 ### Variables
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/fr/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/fr/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
+  - [`cbee49f8fc`](../../../locales/fr/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
   - [`13534020cf`](../../../locales/fr/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/fr/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/fr/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
+  - [`7979678489`](../../../locales/fr/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
   - [`ed1d8962d5`](../../../locales/fr/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
 
 ## Track docs
