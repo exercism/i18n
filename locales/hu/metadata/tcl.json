@@ -464,5 +464,7 @@
   "concept:tcloo-basics:name": "TclOO alapjai",
   "concept:tcloo-basics:blurb": "Tanuld meg a Tcl objektumorientált programozását az oo::class create, constructor, destructor, method, my, self, new és create segítségével.",
   "concept:tcloo-state-and-encapsulation:name": "TclOO állapot és egységbefoglalás",
-  "concept:tcloo-state-and-encapsulation:blurb": "Tanuld meg, hogyan foglalhatod egységbe az állapotot a TclOO-ban osztályszintű változódeklarációkkal, az export és az unexport használatával, az oo::define és az oo::objdefine segítségével, valamint az ismeretlen metódusok továbbításával."
+  "concept:tcloo-state-and-encapsulation:blurb": "Tanuld meg, hogyan foglalhatod egységbe az állapotot a TclOO-ban osztályszintű változódeklarációkkal, az export és az unexport használatával, az oo::define és az oo::objdefine segítségével, valamint az ismeretlen metódusok továbbításával.",
+  "concept:argument-expansion:name": "Argumentumkiterjesztés",
+  "concept:argument-expansion:blurb": "Tanuld meg biztonságosan különálló parancsargumentumokká kiterjeszteni a listákat a Tcl {*} operátorával."
 }

@@ -464,5 +464,7 @@
   "concept:tcloo-basics:name": "Основи TclOO",
   "concept:tcloo-basics:blurb": "Ознайоммося з обʼєктно-орієнтованим програмуванням у Tcl за допомогою oo::class create, constructor, destructor, method, my, self, new і create.",
   "concept:tcloo-state-and-encapsulation:name": "Стан та інкапсуляція в TclOO",
-  "concept:tcloo-state-and-encapsulation:blurb": "Дізнайтеся, як інкапсулювати стан у TclOO за допомогою оголошення змінних на рівні класу, export/unexport, oo::define, oo::objdefine та диспетчеризації невідомих методів."
+  "concept:tcloo-state-and-encapsulation:blurb": "Дізнайтеся, як інкапсулювати стан у TclOO за допомогою оголошення змінних на рівні класу, export/unexport, oo::define, oo::objdefine та диспетчеризації невідомих методів.",
+  "concept:argument-expansion:name": "Розгортання аргументів",
+  "concept:argument-expansion:blurb": "Дізнайтеся, як безпечно розгортати списки в окремі аргументи команди за допомогою оператора {*} у Tcl."
 }

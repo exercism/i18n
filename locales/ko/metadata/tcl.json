@@ -464,5 +464,7 @@
   "concept:tcloo-basics:name": "TclOO 기초",
   "concept:tcloo-basics:blurb": "Tcl에서 oo::class create, constructor, destructor, method, my, self, new, create를 활용해 객체 지향 프로그래밍을 배워요.",
   "concept:tcloo-state-and-encapsulation:name": "TclOO 상태와 캡슐화",
-  "concept:tcloo-state-and-encapsulation:blurb": "클래스 수준 변수 선언, export/unexport, oo::define, oo::objdefine, unknown 메서드 디스패치를 활용해 TclOO에서 상태를 캡슐화하는 방법을 배워요."
+  "concept:tcloo-state-and-encapsulation:blurb": "클래스 수준 변수 선언, export/unexport, oo::define, oo::objdefine, unknown 메서드 디스패치를 활용해 TclOO에서 상태를 캡슐화하는 방법을 배워요.",
+  "concept:argument-expansion:name": "인자 확장",
+  "concept:argument-expansion:blurb": "Tcl의 {*} 연산자를 사용해 리스트를 개별 명령 인자로 안전하게 확장하는 방법을 배워요."
 }

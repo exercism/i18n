@@ -464,5 +464,7 @@
   "concept:tcloo-basics:name": "Fundamentos do TclOO",
   "concept:tcloo-basics:blurb": "Aprenda programação orientada a objetos em Tcl com oo::class create, constructor, destructor, method, my, self, new e create.",
   "concept:tcloo-state-and-encapsulation:name": "Estado e encapsulamento no TclOO",
-  "concept:tcloo-state-and-encapsulation:blurb": "Aprenda a encapsular estado no TclOO com declarações de variáveis no nível da classe, export/unexport, oo::define, oo::objdefine e o despacho do método unknown."
+  "concept:tcloo-state-and-encapsulation:blurb": "Aprenda a encapsular estado no TclOO com declarações de variáveis no nível da classe, export/unexport, oo::define, oo::objdefine e o despacho do método unknown.",
+  "concept:argument-expansion:name": "Expansão de argumentos",
+  "concept:argument-expansion:blurb": "Aprenda a expandir listas em argumentos de comando individuais de forma segura usando o operador {*} do Tcl."
 }

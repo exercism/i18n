@@ -464,5 +464,7 @@
   "concept:tcloo-basics:name": "TclOOの基礎",
   "concept:tcloo-basics:blurb": "`oo::class create`、`constructor`、`destructor`、`method`、`my`、`self`、`new`、`create`を使って、Tclでオブジェクト指向プログラミングを学びます。",
   "concept:tcloo-state-and-encapsulation:name": "TclOOの状態とカプセル化",
-  "concept:tcloo-state-and-encapsulation:blurb": "TclOOで、クラスレベルの変数宣言や`export`/`unexport`、`oo::define`、`oo::objdefine`、`unknown`メソッドのディスパッチを使って、状態をカプセル化する方法を学びましょう。"
+  "concept:tcloo-state-and-encapsulation:blurb": "TclOOで、クラスレベルの変数宣言や`export`/`unexport`、`oo::define`、`oo::objdefine`、`unknown`メソッドのディスパッチを使って、状態をカプセル化する方法を学びましょう。",
+  "concept:argument-expansion:name": "引数の展開",
+  "concept:argument-expansion:blurb": "Tclの`{*}`演算子を使って、リストを個々のコマンド引数に安全に展開する方法を学びましょう。"
 }

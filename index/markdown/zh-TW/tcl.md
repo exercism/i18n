@@ -841,6 +841,11 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 
 ## Concepts
 
+### Argument Expansion (引數展開)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/introduction.md)): [Latest](../../../locales/zh-TW/content/9e/2e/2f51faed95b015262a2d30f61ba8a18764c2.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/about.md)): [Latest](../../../locales/zh-TW/content/98/08/599db066e140477b42829a48e1a56f1a662c.md)
+
 ### Basics (基礎)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/zh-TW/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)

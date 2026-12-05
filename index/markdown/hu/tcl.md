@@ -767,6 +767,11 @@ This page is generated from [the index](../../json/hu/tcl.json) by `scripts/buil
 
 ## Concepts
 
+### Argument Expansion (Argumentumkiterjesztés)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/introduction.md)): [Latest](../../../locales/hu/content/9e/2e/2f51faed95b015262a2d30f61ba8a18764c2.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/about.md)): [Latest](../../../locales/hu/content/98/08/599db066e140477b42829a48e1a56f1a662c.md)
+
 ### Basics (Alapok)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
