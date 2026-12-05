@@ -474,5 +474,7 @@
   "concept:dynamic-evaluation:name": "Avaliação dinâmica",
   "concept:dynamic-evaluation:blurb": "Aprende a avaliar modelos e comandos dinâmicos de forma segura com subst, eval e list, evitando vulnerabilidades de substituição dupla.",
   "concept:files-and-paths:name": "Ficheiros e caminhos",
-  "concept:files-and-paths:blurb": "Manipula caminhos de ficheiros multiplataforma, inspeciona e gere diretórios e faz corresponder ficheiros no disco com file e glob."
+  "concept:files-and-paths:blurb": "Manipula caminhos de ficheiros multiplataforma, inspeciona e gere diretórios e faz corresponder ficheiros no disco com file e glob.",
+  "concept:file-io:name": "Entrada e saída de ficheiros",
+  "concept:file-io:blurb": "Abre, configura, lê, escreve e fecha canais de ficheiro em segurança, usando open, close, gets, read, puts e chan."
 }

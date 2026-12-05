@@ -474,5 +474,7 @@
   "concept:dynamic-evaluation:name": "Valutazione dinamica",
   "concept:dynamic-evaluation:blurb": "Impara a valutare template e comandi dinamici in modo sicuro con subst, eval e list, prevenendo le vulnerabilità da doppia sostituzione.",
   "concept:files-and-paths:name": "File e percorsi",
-  "concept:files-and-paths:blurb": "Manipola percorsi di file multipiattaforma, ispeziona e gestisci le directory e trova i file sul disco con file e glob."
+  "concept:files-and-paths:blurb": "Manipola percorsi di file multipiattaforma, ispeziona e gestisci le directory e trova i file sul disco con file e glob.",
+  "concept:file-io:name": "I/O su file",
+  "concept:file-io:blurb": "Apri, configura, leggi, scrivi e chiudi in sicurezza i canali dei file usando open, close, gets, read, puts e chan."
 }

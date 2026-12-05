@@ -474,5 +474,7 @@
   "concept:dynamic-evaluation:name": "Évaluation dynamique",
   "concept:dynamic-evaluation:blurb": "Apprends à évaluer des gabarits et des commandes dynamiques en toute sécurité avec `subst`, `eval` et `list`, tout en évitant les vulnérabilités liées à la double substitution.",
   "concept:files-and-paths:name": "Fichiers et chemins",
-  "concept:files-and-paths:blurb": "Manipule des chemins de fichiers multiplateformes, inspecte et gère des répertoires, et fais correspondre des fichiers sur le disque avec file et glob."
+  "concept:files-and-paths:blurb": "Manipule des chemins de fichiers multiplateformes, inspecte et gère des répertoires, et fais correspondre des fichiers sur le disque avec file et glob.",
+  "concept:file-io:name": "Entrées/sorties de fichiers",
+  "concept:file-io:blurb": "Ouvrir, configurer, lire, écrire et fermer proprement des canaux de fichier avec open, close, gets, read, puts et chan."
 }

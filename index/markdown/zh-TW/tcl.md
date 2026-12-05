@@ -888,6 +888,11 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/zh-TW/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/zh-TW/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### File I/O (檔案 I/O)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/zh-TW/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/zh-TW/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
+
 ### Files and Paths (檔案與路徑)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/zh-TW/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)

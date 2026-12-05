@@ -474,5 +474,7 @@
   "concept:dynamic-evaluation:name": "Avaliação Dinâmica",
   "concept:dynamic-evaluation:blurb": "Aprenda a avaliar templates e comandos dinâmicos com segurança usando subst, eval e list, evitando vulnerabilidades de substituição dupla.",
   "concept:files-and-paths:name": "Arquivos e caminhos",
-  "concept:files-and-paths:blurb": "Manipule caminhos de arquivo multiplataforma, inspecione e gerencie diretórios e encontre arquivos no disco com file e glob."
+  "concept:files-and-paths:blurb": "Manipule caminhos de arquivo multiplataforma, inspecione e gerencie diretórios e encontre arquivos no disco com file e glob.",
+  "concept:file-io:name": "E/S de arquivos",
+  "concept:file-io:blurb": "Abra, configure, leia, escreva e feche canais de arquivo com segurança usando open, close, gets, read, puts e chan."
 }

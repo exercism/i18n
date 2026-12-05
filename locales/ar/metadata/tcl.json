@@ -474,5 +474,7 @@
   "concept:dynamic-evaluation:name": "التقييم الديناميكي",
   "concept:dynamic-evaluation:blurb": "تعلّم كيفية تقييم القوالب والأوامر الديناميكية بأمان باستخدام `subst` و`eval` و`list` مع منع ثغرات الاستبدال المزدوج.",
   "concept:files-and-paths:name": "الملفات والمسارات",
-  "concept:files-and-paths:blurb": "تعامل مع مسارات الملفات العابرة للأنظمة، وافحص المجلدات وأدرها، وطابِق الملفات الموجودة على القرص باستخدام `file` و`glob`."
+  "concept:files-and-paths:blurb": "تعامل مع مسارات الملفات العابرة للأنظمة، وافحص المجلدات وأدرها، وطابِق الملفات الموجودة على القرص باستخدام `file` و`glob`.",
+  "concept:file-io:name": "إدخال وإخراج الملفات",
+  "concept:file-io:blurb": "افتح قنوات الملفات واضبط إعداداتها واقرأ منها واكتب إليها ثم أغلقها بأمان باستخدام `open` و`close` و`gets` و`read` و`puts` و`chan`."
 }
