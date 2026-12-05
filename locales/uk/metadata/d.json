@@ -246,7 +246,7 @@
   "exercise:flower-field:blurb": "Позначте всі квіти в саду.",
   "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
   "exercise:game-of-life:source": "Wikipedia",
-  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі",
+  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі.",
   "exercise:intergalactic-transmission:source": "Ка Го",
   "exercise:killer-sudoku-helper:blurb": "Напишіть інструмент, який полегшує розвʼязування головоломок Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Створено Сашею Манном, Джеремі Вокером і BethanyG для треку Julia на Exercism.",
