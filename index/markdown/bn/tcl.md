@@ -885,7 +885,8 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 ### Error Handling (এরর হ্যান্ডলিং)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/bn/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/bn/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/bn/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
+  - [`a823910840`](../../../locales/bn/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
 ### Glob Matching (গ্লোব ম্যাচিং)
 
@@ -899,7 +900,8 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 
 ### List Iteration (অ্যারে ইটারেশন)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/bn/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/bn/content/2b/a5/8049ae36a59bf4512fc71adf7af2bd1d0728.md)
+  - [`501bea0974`](../../../locales/bn/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
   - [`75a7c8ec61`](../../../locales/bn/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/about.md)): [Latest](../../../locales/bn/content/5c/37/cdb81de55eafa5aebf29cbadd3ae1dd4c3ba.md)
 
@@ -932,7 +934,8 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/bn/content/63/19/b46e90c21434552598d3b70745fab9ebc86c.md)
   - [`18d5750e0a`](../../../locales/bn/content/18/d5/750e0aa689e528331eeb831b549383259dd8.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/about.md)): [Latest](../../../locales/bn/content/ff/be/7db41e9217ddb8c85d1bd04cbd5ca9a96d5e.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/about.md)): [Latest](../../../locales/bn/content/77/b0/ae306088782ceefcfa2cdc85561fa2e82320.md)
+  - [`ffbe7db41e`](../../../locales/bn/content/ff/be/7db41e9217ddb8c85d1bd04cbd5ca9a96d5e.md)
   - [`19364b22d7`](../../../locales/bn/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
 
 ### Quoting and Substitution (কোটিং ও সাবস্টিটিউশন)
@@ -972,7 +975,8 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 ### Substrings (সাবস্ট্রিং)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/bn/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/bn/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/bn/content/2a/59/9119dd4b27a727d7f21a49179b42f347b2f4.md)
+  - [`3719525aea`](../../../locales/bn/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
 ### TclOO Basics (TclOO বেসিকস)
 
@@ -981,7 +985,8 @@ This page is generated from [the index](../../json/bn/tcl.json) by `scripts/buil
 
 ### TclOO State and Encapsulation (TclOO স্টেট ও এনক্যাপসুলেশন)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/bn/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/bn/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)
+  - [`dfa8599eb5`](../../../locales/bn/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/bn/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
 
 ### Time and Dates (সময় ও তারিখ)
