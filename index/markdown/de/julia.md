@@ -1221,7 +1221,8 @@ This page is generated from [the index](../../json/de/julia.json) by `scripts/bu
 
 ### Testing on the Julia track (Testen im Julia-Track)
 
-- `TESTS.md` ([English](https://github.com/exercism/julia/blob/main/docs/TESTS.md)): [Latest](../../../locales/de/content/e0/87/1039daa5f935e6800e51bcdf99dba000d942.md)
+- `TESTS.md` ([English](https://github.com/exercism/julia/blob/main/docs/TESTS.md)): [Latest](../../../locales/de/content/f1/ec/ea9345ea07da0852d400726b1aae728e5da6.md)
+  - [`e0871039da`](../../../locales/de/content/e0/87/1039daa5f935e6800e51bcdf99dba000d942.md)
 
 ### Useful Julia resources (Nützliche Julia-Ressourcen)
 
@@ -1239,4 +1240,5 @@ This page is generated from [the index](../../json/de/julia.json) by `scripts/bu
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/julia/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/de/content/92/9a/803e17d59aa026d48a6400e8bbf7ec43950b.md)
+- `tests.md` ([English](https://github.com/exercism/julia/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/de/content/16/c5/fce8ce5f0cea919bfdaa17ac4546cb05723e.md)
+  - [`929a803e17`](../../../locales/de/content/92/9a/803e17d59aa026d48a6400e8bbf7ec43950b.md)
