@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "সময় ও তারিখ",
   "concept:time-and-dates:blurb": "সিস্টেমের সময় পড়তে, টাইমস্ট্যাম্প পার্স ও ফরম্যাট করতে, ক্যালেন্ডারের হিসাব করতে এবং Tcl-এর clock কমান্ড দিয়ে টাইমজোন সামলাতে শিখুন।",
   "concept:variable-scope:name": "ভ্যারিয়েবলের স্কোপ",
-  "concept:variable-scope:blurb": "global, variable আর upvar ব্যবহার করে Tcl কীভাবে স্ট্যাক ফ্রেম জুড়ে ভ্যারিয়েবলের স্কোপ নির্ধারণ করে, আর info দিয়ে রানটাইম অবস্থা কীভাবে পরীক্ষা করা যায়, তা শিখুন।"
+  "concept:variable-scope:blurb": "global, variable আর upvar ব্যবহার করে Tcl কীভাবে স্ট্যাক ফ্রেম জুড়ে ভ্যারিয়েবলের স্কোপ নির্ধারণ করে, আর info দিয়ে রানটাইম অবস্থা কীভাবে পরীক্ষা করা যায়, তা শিখুন।",
+  "concept:uplevel-and-control-structures:name": "uplevel ও কন্ট্রোল স্ট্রাকচার",
+  "concept:uplevel-and-control-structures:blurb": "uplevel দিয়ে আশপাশের স্ট্যাক ফ্রেমে স্ক্রিপ্ট ইভ্যালুয়েট করা, return -options দিয়ে কাস্টম কন্ট্রোল স্ট্রাকচার তৈরি করা এবং tailcall দিয়ে টেইল কল অপ্টিমাইজ করা শিখুন।"
 }

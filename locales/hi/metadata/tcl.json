@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "समय और तारीखें",
   "concept:time-and-dates:blurb": "Tcl के clock कमांड से सिस्टम समय पढ़ना, टाइमस्टैम्प पार्स करना और फॉर्मेट करना, कैलेंडर से जुड़ी गणनाएँ करना और टाइमज़ोन संभालना सीखिए।",
   "concept:variable-scope:name": "वेरिएबल स्कोप",
-  "concept:variable-scope:blurb": "जानिए कि Tcl, global, variable और upvar का उपयोग करके स्टैक फ्रेम में वेरिएबलो का स्कोप कैसे तय करता है और info से रनटाइम स्थिति की जाँच कैसे करें।"
+  "concept:variable-scope:blurb": "जानिए कि Tcl, global, variable और upvar का उपयोग करके स्टैक फ्रेम में वेरिएबलो का स्कोप कैसे तय करता है और info से रनटाइम स्थिति की जाँच कैसे करें।",
+  "concept:uplevel-and-control-structures:name": "uplevel और कंट्रोल स्ट्रक्चर",
+  "concept:uplevel-and-control-structures:blurb": "सीखिए कि uplevel की मदद से बाहरी स्टैक फ्रेम में स्क्रिप्ट का मूल्यांकन कैसे करें, return -options से अपने कस्टम कंट्रोल स्ट्रक्चर कैसे बनाएँ और tailcall से टेल कॉल को कैसे ऑप्टिमाइज़ करें।"
 }

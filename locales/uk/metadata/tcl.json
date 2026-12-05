@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Час і дати",
   "concept:time-and-dates:blurb": "Дізнаймося, як зчитувати системний час, розбирати й форматувати позначки часу, виконувати календарні обчислення та працювати з часовими поясами за допомогою команди clock у Tcl.",
   "concept:variable-scope:name": "Область видимості змінної",
-  "concept:variable-scope:blurb": "Дізнаймося, як Tcl визначає область видимості змінних у кадрах стеку за допомогою global, variable та upvar, а також як переглядати стан під час виконання за допомогою info."
+  "concept:variable-scope:blurb": "Дізнаймося, як Tcl визначає область видимості змінних у кадрах стеку за допомогою global, variable та upvar, а також як переглядати стан під час виконання за допомогою info.",
+  "concept:uplevel-and-control-structures:name": "Uplevel і керуючі конструкції",
+  "concept:uplevel-and-control-structures:blurb": "Як виконувати скрипти в зовнішніх кадрах стека за допомогою uplevel, створювати власні керуючі конструкції за допомогою return -options і оптимізувати хвостові виклики за допомогою tailcall."
 }

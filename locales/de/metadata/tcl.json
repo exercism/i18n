@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Zeit und Datum",
   "concept:time-and-dates:blurb": "Lerne, wie du die Systemzeit liest, Zeitstempel parst und formatierst, Kalenderarithmetik durchführst und Zeitzonen mit dem clock-Befehl von Tcl handhabst.",
   "concept:variable-scope:name": "Variablen-Gültigkeitsbereich",
-  "concept:variable-scope:blurb": "Lerne, wie Tcl Variablen über Stack-Frames hinweg mit global, variable und upvar in den Gültigkeitsbereich einbindet und wie du mit info den Laufzeitstatus untersuchst."
+  "concept:variable-scope:blurb": "Lerne, wie Tcl Variablen über Stack-Frames hinweg mit global, variable und upvar in den Gültigkeitsbereich einbindet und wie du mit info den Laufzeitstatus untersuchst.",
+  "concept:uplevel-and-control-structures:name": "Uplevel und Kontrollstrukturen",
+  "concept:uplevel-and-control-structures:blurb": "Lerne, wie du Skripte mit uplevel in umschließenden Stack-Frames auswertest, mit return -options eigene Kontrollstrukturen baust und mit tailcall Tail Calls optimierst."
 }

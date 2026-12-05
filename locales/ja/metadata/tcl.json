@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "時間と日付",
   "concept:time-and-dates:blurb": "システム時刻の読み取り、タイムスタンプの解析と整形、日付の計算、Tclの`clock`コマンドを使ったタイムゾーンの扱い方を学びましょう。",
   "concept:variable-scope:name": "変数のスコープ",
-  "concept:variable-scope:blurb": "Tclで`global`、`variable`、`upvar`を使ってスタックフレームをまたいで変数がどのようにスコープされるかを学び、`info`で実行時の状態を調べる方法も学びます。"
+  "concept:variable-scope:blurb": "Tclで`global`、`variable`、`upvar`を使ってスタックフレームをまたいで変数がどのようにスコープされるかを学び、`info`で実行時の状態を調べる方法も学びます。",
+  "concept:uplevel-and-control-structures:name": "`uplevel`と制御構造",
+  "concept:uplevel-and-control-structures:blurb": "`uplevel`で外側のスタックフレームにあるスクリプトを評価する方法、`return -options`で独自の制御構造を作る方法、`tailcall`で末尾呼び出しを最適化する方法を学びます。"
 }

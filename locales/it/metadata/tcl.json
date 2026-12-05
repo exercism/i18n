@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Tempo e date",
   "concept:time-and-dates:blurb": "Impara a leggere l'ora di sistema, ad analizzare e formattare i timestamp, a eseguire calcoli sul calendario e a gestire i fusi orari con il comando `clock` di Tcl.",
   "concept:variable-scope:name": "Scope delle variabili",
-  "concept:variable-scope:blurb": "Scopri come Tcl gestisce lo scope delle variabili tra i frame dello stack usando global, variable e upvar, e come ispezionare lo stato a runtime con info."
+  "concept:variable-scope:blurb": "Scopri come Tcl gestisce lo scope delle variabili tra i frame dello stack usando global, variable e upvar, e come ispezionare lo stato a runtime con info.",
+  "concept:uplevel-and-control-structures:name": "Uplevel e le strutture di controllo",
+  "concept:uplevel-and-control-structures:blurb": "Impara a valutare gli script nei frame dello stack circostanti con uplevel, a costruire strutture di controllo personalizzate con return -options e a ottimizzare le chiamate in coda con tailcall."
 }

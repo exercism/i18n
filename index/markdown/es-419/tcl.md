@@ -753,6 +753,11 @@ This page is generated from [the index](../../json/es-419/tcl.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/es-419/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/about.md)): [Latest](../../../locales/es-419/content/43/41/5e4fc8760d327b98aa972287bde8b77386e6.md)
 
+### Uplevel and Control Structures (Uplevel y las estructuras de control)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/introduction.md)): [Latest](../../../locales/es-419/content/8b/75/575959a9f58289d6571c97639e7949087271.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/about.md)): [Latest](../../../locales/es-419/content/fc/79/db81fc5641f8677edcf1d66f78fa74a1c375.md)
+
 ### Variable Scope (Ámbito de variables)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/es-419/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)

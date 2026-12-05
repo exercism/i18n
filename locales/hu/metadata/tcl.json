@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Idő és dátumok",
   "concept:time-and-dates:blurb": "Tanuld meg, hogyan olvasd le a rendszeridőt, hogyan dolgozd fel és formázd az időbélyegeket, hogyan végezz naptári számításokat, és hogyan kezeld az időzónákat a Tcl clock parancsával.",
   "concept:variable-scope:name": "Változó scope",
-  "concept:variable-scope:blurb": "Tanuld meg, hogyan kezeli a Tcl a változók scope-ját a veremkeretek között a global, variable és upvar parancsokkal, és hogyan vizsgálhatod meg a futásidejű állapotot az info paranccsal."
+  "concept:variable-scope:blurb": "Tanuld meg, hogyan kezeli a Tcl a változók scope-ját a veremkeretek között a global, variable és upvar parancsokkal, és hogyan vizsgálhatod meg a futásidejű állapotot az info paranccsal.",
+  "concept:uplevel-and-control-structures:name": "Uplevel és vezérlési szerkezetek",
+  "concept:uplevel-and-control-structures:blurb": "Tanuld meg, hogyan értékeld ki a szkripteket a környező veremkeretekben az uplevel segítségével, hogyan építs saját vezérlési szerkezeteket a return -options lehetőséggel, és hogyan optimalizáld a farokhívásokat a tailcall segítségével."
 }

@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Tempo e Datas",
   "concept:time-and-dates:blurb": "Aprende a ler a hora do sistema, a analisar e formatar registos de data e hora, a fazer cálculos de calendário e a lidar com fusos horários com o comando clock do Tcl.",
   "concept:variable-scope:name": "Âmbito de variáveis",
-  "concept:variable-scope:blurb": "Aprende como o Tcl define o âmbito das variáveis entre frames da pilha através de global, variable e upvar, e como inspecionar o estado em tempo de execução com info."
+  "concept:variable-scope:blurb": "Aprende como o Tcl define o âmbito das variáveis entre frames da pilha através de global, variable e upvar, e como inspecionar o estado em tempo de execução com info.",
+  "concept:uplevel-and-control-structures:name": "Uplevel e estruturas de controlo",
+  "concept:uplevel-and-control-structures:blurb": "Aprende a avaliar scripts em frames de pilha envolventes com uplevel, a criar estruturas de controlo personalizadas com return -options e a otimizar chamadas de cauda com tailcall."
 }

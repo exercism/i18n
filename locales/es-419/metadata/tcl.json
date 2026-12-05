@@ -452,5 +452,7 @@
   "concept:time-and-dates:name": "Tiempo y fechas",
   "concept:time-and-dates:blurb": "Aprende a leer la hora del sistema, interpretar y dar formato a las marcas de tiempo, hacer operaciones de calendario y manejar zonas horarias con el comando clock de Tcl.",
   "concept:variable-scope:name": "Ámbito de variables",
-  "concept:variable-scope:blurb": "Aprende cómo Tcl define el ámbito de las variables entre marcos de pila usando global, variable y upvar, y cómo inspeccionar el estado en tiempo de ejecución con info."
+  "concept:variable-scope:blurb": "Aprende cómo Tcl define el ámbito de las variables entre marcos de pila usando global, variable y upvar, y cómo inspeccionar el estado en tiempo de ejecución con info.",
+  "concept:uplevel-and-control-structures:name": "Uplevel y las estructuras de control",
+  "concept:uplevel-and-control-structures:blurb": "Aprende a evaluar scripts en marcos de pila contenedores con uplevel, a crear estructuras de control personalizadas con return -options y a optimizar las llamadas de cola con tailcall."
 }
