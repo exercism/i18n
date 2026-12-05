@@ -444,5 +444,7 @@
   "concept:error-handling:name": "एरर हैंडलिंग",
   "concept:error-handling:blurb": "Tcl में error, throw, return -code error, try और catch की मदद से एरर उत्पन्न करना, एरर पकड़ना और एरर के बाद सफाई करना सीखिए।",
   "concept:substrings:name": "सबस्ट्रिंग",
-  "concept:substrings:blurb": "string first/last से सबस्ट्रिंग ढूँढिए, string replace से रेंज बदलिए और string insert से टेक्स्ट डालिए।"
+  "concept:substrings:blurb": "string first/last से सबस्ट्रिंग ढूँढिए, string replace से रेंज बदलिए और string insert से टेक्स्ट डालिए।",
+  "concept:strings-and-lists:name": "स्ट्रिंग और ऐरे",
+  "concept:strings-and-lists:blurb": "split और join से स्ट्रिंग और ऐरे के बीच बदलाव कीजिए, और string map से एक ही बार में प्रतिस्थापन कीजिए।"
 }

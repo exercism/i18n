@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Gestion des erreurs",
   "concept:error-handling:blurb": "Apprends à lever et à intercepter des erreurs en Tcl, et à nettoyer après elles, avec error, throw, return -code error, try et catch.",
   "concept:substrings:name": "Sous-chaînes",
-  "concept:substrings:blurb": "Localise des sous-chaînes avec string first/last, remplace des plages avec string replace et insère du texte avec string insert."
+  "concept:substrings:blurb": "Localise des sous-chaînes avec string first/last, remplace des plages avec string replace et insère du texte avec string insert.",
+  "concept:strings-and-lists:name": "_Strings_ et listes",
+  "concept:strings-and-lists:blurb": "Passer des _strings_ aux listes et inversement avec split et join, et effectuer des substitutions en une seule passe avec string map."
 }

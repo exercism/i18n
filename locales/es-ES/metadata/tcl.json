@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Gestión de errores",
   "concept:error-handling:blurb": "Aprende a lanzar, capturar y limpiar errores en Tcl usando error, throw, return -code error, try y catch.",
   "concept:substrings:name": "Subcadenas",
-  "concept:substrings:blurb": "Localiza subcadenas con string first/last, reemplaza rangos con string replace e inserta texto con string insert."
+  "concept:substrings:blurb": "Localiza subcadenas con string first/last, reemplaza rangos con string replace e inserta texto con string insert.",
+  "concept:strings-and-lists:name": "Strings y arrays",
+  "concept:strings-and-lists:blurb": "Convierte entre strings y arrays con split y join, y realiza sustituciones en una sola pasada con string map."
 }

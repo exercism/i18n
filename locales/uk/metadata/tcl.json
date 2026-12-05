@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Обробка помилок",
   "concept:error-handling:blurb": "Дізнайтеся, як породжувати помилки, перехоплювати їх та виконувати очищення після них у Tcl за допомогою error, throw, return -code error, try і catch.",
   "concept:substrings:name": "Підрядки",
-  "concept:substrings:blurb": "Шукаймо підрядки командами string first і string last, замінюймо діапазони командою string replace і вставляймо текст командою string insert."
+  "concept:substrings:blurb": "Шукаймо підрядки командами string first і string last, замінюймо діапазони командою string replace і вставляймо текст командою string insert.",
+  "concept:strings-and-lists:name": "Рядки тексту та масиви",
+  "concept:strings-and-lists:blurb": "Перетворюйте рядки тексту на масиви й навпаки за допомогою split та join, а також виконуйте заміни за один прохід за допомогою string map."
 }

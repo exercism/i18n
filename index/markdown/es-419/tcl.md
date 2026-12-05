@@ -733,6 +733,11 @@ This page is generated from [the index](../../json/es-419/tcl.json) by `scripts/
   - [`a682245f44`](../../../locales/es-419/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-419/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
+### Strings and Lists (Strings y listas)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/introduction.md)): [Latest](../../../locales/es-419/content/bc/58/c6499ffb7bd407d5f806371ed3899d463db3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/about.md)): [Latest](../../../locales/es-419/content/69/1a/0b0bb81100d6271cf7638912a0c95ad3bea7.md)
+
 ### Substrings (Subcadenas)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/es-419/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)

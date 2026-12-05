@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Hibakezelés",
   "concept:error-handling:blurb": "Tanuld meg, hogyan válts ki és kapj el hibákat a Tcl-ben, és hogyan futtass utólagos takarítást az error, throw, return -code error, try és catch segítségével.",
   "concept:substrings:name": "Részstringek",
-  "concept:substrings:blurb": "Részstringek megkeresése a string first és string last paranccsal, tartományok cseréje a string replace paranccsal, szöveg beszúrása pedig a string insert paranccsal."
+  "concept:substrings:blurb": "Részstringek megkeresése a string first és string last paranccsal, tartományok cseréje a string replace paranccsal, szöveg beszúrása pedig a string insert paranccsal.",
+  "concept:strings-and-lists:name": "Stringek és listák",
+  "concept:strings-and-lists:blurb": "Alakítsd át a stringeket listákká és vissza a split és join parancsokkal, és végezz egymenetes helyettesítéseket a string map paranccsal."
 }

@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Διαχείριση Σφαλμάτων",
   "concept:error-handling:blurb": "Μάθε πώς να πετάς σφάλματα, να τα παγιδεύεις και να καθαρίζεις ό,τι αφήνουν πίσω τους στην Tcl, χρησιμοποιώντας τα error, throw, return -code error, try και catch.",
   "concept:substrings:name": "Υποσυμβολοσειρές",
-  "concept:substrings:blurb": "Εντόπισε υποσυμβολοσειρές με τις εντολές string first/string last, αντικατέστησε εύρη με την string replace και εισήγαγε κείμενο με την string insert."
+  "concept:substrings:blurb": "Εντόπισε υποσυμβολοσειρές με τις εντολές string first/string last, αντικατέστησε εύρη με την string replace και εισήγαγε κείμενο με την string insert.",
+  "concept:strings-and-lists:name": "Συμβολοσειρές και λίστες",
+  "concept:strings-and-lists:blurb": "Μετέτρεψε μεταξύ συμβολοσειρών και λιστών με τις εντολές split και join, και κάνε αντικαταστάσεις σε ένα πέρασμα με την εντολή string map."
 }

@@ -444,5 +444,7 @@
   "concept:error-handling:name": "エラー処理",
   "concept:error-handling:blurb": "Tclで`error`、`throw`、`return -code error`、`try`、`catch`を使って、エラーを発生させ、捕捉し、後始末する方法を学びます。",
   "concept:substrings:name": "部分文字列",
-  "concept:substrings:blurb": "`string first`や`string last`で部分文字列を探し、`string replace`で範囲を置き換え、`string insert`でテキストを挿入します。"
+  "concept:substrings:blurb": "`string first`や`string last`で部分文字列を探し、`string replace`で範囲を置き換え、`string insert`でテキストを挿入します。",
+  "concept:strings-and-lists:name": "文字列と配列",
+  "concept:strings-and-lists:blurb": "`split`と`join`を使って文字列と配列を相互に変換し、`string map`で1回の走査によるまとめた置換を行います。"
 }

@@ -444,5 +444,7 @@
   "concept:error-handling:name": "Gestione degli errori",
   "concept:error-handling:blurb": "Impara a sollevare, intercettare e ripulire dopo gli errori in Tcl usando error, throw, return -code error, try e catch.",
   "concept:substrings:name": "Sottostringhe",
-  "concept:substrings:blurb": "Individua le sottostringhe con string first/last, sostituisci intervalli con string replace e inserisci testo con string insert."
+  "concept:substrings:blurb": "Individua le sottostringhe con string first/last, sostituisci intervalli con string replace e inserisci testo con string insert.",
+  "concept:strings-and-lists:name": "Stringhe e array",
+  "concept:strings-and-lists:blurb": "Converti tra stringhe e array con split e join ed esegui sostituzioni in una sola passata con string map."
 }

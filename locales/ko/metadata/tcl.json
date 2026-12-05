@@ -444,5 +444,7 @@
   "concept:error-handling:name": "오류 처리",
   "concept:error-handling:blurb": "error, throw, return -code error, try, catch를 활용해 Tcl에서 오류를 발생시키고, 잡아내고, 수습하는 방법을 배워요.",
   "concept:substrings:name": "부분 문자열",
-  "concept:substrings:blurb": "string first와 string last로 부분 문자열의 위치를 찾고, string replace로 범위를 교체하며, string insert로 텍스트를 삽입해요."
+  "concept:substrings:blurb": "string first와 string last로 부분 문자열의 위치를 찾고, string replace로 범위를 교체하며, string insert로 텍스트를 삽입해요.",
+  "concept:strings-and-lists:name": "문자열과 배열",
+  "concept:strings-and-lists:blurb": "split과 join으로 문자열과 배열을 서로 변환하고, string map으로 한 번에 여러 치환을 수행해요."
 }

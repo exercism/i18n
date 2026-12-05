@@ -924,10 +924,10 @@ This page is generated from [the index](../../json/fa/tcl.json) by `scripts/buil
   - [`a682245f44`](../../../locales/fa/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/fa/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
-### Strings and Lists
+### Strings and Lists (رشته و فهرست)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/introduction.md)): [Latest](../../../locales/fa/content/bc/58/c6499ffb7bd407d5f806371ed3899d463db3.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/about.md)): missing
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/about.md)): [Latest](../../../locales/fa/content/69/1a/0b0bb81100d6271cf7638912a0c95ad3bea7.md)
 
 ### Substrings (زیررشته)
 

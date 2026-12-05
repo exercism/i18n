@@ -444,5 +444,7 @@
   "concept:error-handling:name": "错误处理",
   "concept:error-handling:blurb": "学习如何在 Tcl 中使用 error、throw、return -code error、try 和 catch 来抛出、捕获错误，并在错误发生后做好清理。",
   "concept:substrings:name": "子字符串",
-  "concept:substrings:blurb": "用 string first 和 string last 定位子字符串，用 string replace 替换区间，用 string insert 插入文本。"
+  "concept:substrings:blurb": "用 string first 和 string last 定位子字符串，用 string replace 替换区间，用 string insert 插入文本。",
+  "concept:strings-and-lists:name": "字符串与数组",
+  "concept:strings-and-lists:blurb": "用 split 和 join 在字符串与数组之间相互转换，再用 string map 一次性完成替换。"
 }
