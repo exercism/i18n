@@ -493,9 +493,11 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### Arrays
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/es-ES/content/24/b0/ce8ebdc09ebc0089278a1ccb57b5ac3579ac.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/es-ES/content/47/dd/aaff4845e0f4b8c1449381b6b4dc2ebfa7b5.md)
+  - [`24b0ce8ebd`](../../../locales/es-ES/content/24/b0/ce8ebdc09ebc0089278a1ccb57b5ac3579ac.md)
   - [`3ea30bf7bc`](../../../locales/es-ES/content/3e/a3/0bf7bc6cf32ac74a0bad9722aaf6143db0a6.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/es-ES/content/e2/69/2f8349a21261a2b31dff94c66a779e79f5ed.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/es-ES/content/a1/61/2645e1e2293dc31383c62d69c6209aaf4dc3.md)
+  - [`e2692f8349`](../../../locales/es-ES/content/e2/69/2f8349a21261a2b31dff94c66a779e79f5ed.md)
   - [`5ca87a7cd4`](../../../locales/es-ES/content/5c/a8/7a7cd4424c25fc3e54d1da8a9265fb7113f3.md)
 
 ### Associative Arrays (Arrays asociativos)
@@ -561,11 +563,11 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### Variables
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/es-ES/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
-  - [`cbee49f8fc`](../../../locales/es-ES/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/es-ES/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
+  - [`1b6df8bb36`](../../../locales/es-ES/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
   - [`13534020cf`](../../../locales/es-ES/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/es-ES/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
-  - [`7979678489`](../../../locales/es-ES/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/es-ES/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
+  - [`d8adc90868`](../../../locales/es-ES/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
   - [`ed1d8962d5`](../../../locales/es-ES/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
 
 ## Track docs
