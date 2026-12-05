@@ -512,11 +512,11 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Conditionals (条件分岐)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ja/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
-  - [`4e415de5c2`](../../../locales/ja/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ja/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
+  - [`77bd1898fb`](../../../locales/ja/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
   - [`d9ee6549b6`](../../../locales/ja/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ja/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
-  - [`98b1bdce35`](../../../locales/ja/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ja/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
+  - [`3f3d64ab05`](../../../locales/ja/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
   - [`24ba758e67`](../../../locales/ja/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
 
 ### Functions (関数)
@@ -555,7 +555,8 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/ja/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)
   - [`25c3b599a3`](../../../locales/ja/content/25/c3/b599a3473e2d346485e5c01b8958777709fe.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/ja/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/ja/content/0e/09/ca9245ebca42cc7710700867390673fb17fd.md)
+  - [`3828cc652f`](../../../locales/ja/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
   - [`28875ee6a8`](../../../locales/ja/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
 
 ### Variables (変数)
