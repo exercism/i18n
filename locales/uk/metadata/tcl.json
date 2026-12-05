@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "Uplevel і керуючі конструкції",
   "concept:uplevel-and-control-structures:blurb": "Як виконувати скрипти в зовнішніх кадрах стека за допомогою uplevel, створювати власні керуючі конструкції за допомогою return -options і оптимізувати хвостові виклики за допомогою tailcall.",
   "concept:glob-matching:name": "Зіставлення за шаблонами glob",
-  "concept:glob-matching:blurb": "Зіставляйте рядки тексту (англ. string), елементи масивів, гілки switch і шляхи до файлів за допомогою шаблонів glob у Tcl."
+  "concept:glob-matching:blurb": "Зіставляйте рядки тексту (англ. string), елементи масивів, гілки switch і шляхи до файлів за допомогою шаблонів glob у Tcl.",
+  "concept:regular-expressions:name": "Регулярні вирази",
+  "concept:regular-expressions:blurb": "Знаходьте збіги, витягуйте та перетворюйте текст у Tcl за допомогою regexp, regsub та Advanced Regular Expressions."
 }

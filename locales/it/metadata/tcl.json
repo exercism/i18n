@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "Uplevel e le strutture di controllo",
   "concept:uplevel-and-control-structures:blurb": "Impara a valutare gli script nei frame dello stack circostanti con uplevel, a costruire strutture di controllo personalizzate con return -options e a ottimizzare le chiamate in coda con tailcall.",
   "concept:glob-matching:name": "Corrispondenza glob",
-  "concept:glob-matching:blurb": "Abbina stringhe, elementi di una lista, rami di uno switch e percorsi di file usando i pattern glob di Tcl."
+  "concept:glob-matching:blurb": "Abbina stringhe, elementi di una lista, rami di uno switch e percorsi di file usando i pattern glob di Tcl.",
+  "concept:regular-expressions:name": "Espressioni regolari",
+  "concept:regular-expressions:blurb": "Trova corrispondenze, estrai e trasforma il testo in Tcl usando regexp, regsub e le Advanced Regular Expressions."
 }

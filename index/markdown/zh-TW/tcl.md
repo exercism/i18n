@@ -726,6 +726,11 @@ This page is generated from [the index](../../json/zh-TW/tcl.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/about.md)): [Latest](../../../locales/zh-TW/content/46/9d/7665a1bcdd8147a43e4aa031fc6f09e3450b.md)
   - [`b213e7f9b5`](../../../locales/zh-TW/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
+### Regular Expressions (正規表示式)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/introduction.md)): [Latest](../../../locales/zh-TW/content/f4/16/4f7eaefc247a611c4723f258e4a0407d94f0.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/about.md)): [Latest](../../../locales/zh-TW/content/8d/d1/fdc026cc355780f2a0ff809751dacec81c03.md)
+
 ### String Comparison (字串比較)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/zh-TW/content/a3/4c/4fe8145515d07fe4e33cee9b4d008cc4d69c.md)

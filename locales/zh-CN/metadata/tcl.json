@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "uplevel 与控制结构",
   "concept:uplevel-and-control-structures:blurb": "学习如何用 uplevel 在外层栈帧中对脚本求值，用 return -options 构建自定义控制结构，并用 tailcall 优化尾调用。",
   "concept:glob-matching:name": "Glob 匹配",
-  "concept:glob-matching:blurb": "使用 Tcl 通配符模式匹配字符串、数组元素、switch 分支和文件路径。"
+  "concept:glob-matching:blurb": "使用 Tcl 通配符模式匹配字符串、数组元素、switch 分支和文件路径。",
+  "concept:regular-expressions:name": "正则表达式",
+  "concept:regular-expressions:blurb": "在 Tcl 中使用 regexp、regsub 和 Advanced Regular Expressions 来匹配、提取和转换文本。"
 }

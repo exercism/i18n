@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "Uplevel és vezérlési szerkezetek",
   "concept:uplevel-and-control-structures:blurb": "Tanuld meg, hogyan értékeld ki a szkripteket a környező veremkeretekben az uplevel segítségével, hogyan építs saját vezérlési szerkezeteket a return -options lehetőséggel, és hogyan optimalizáld a farokhívásokat a tailcall segítségével.",
   "concept:glob-matching:name": "Glob-mintaillesztés",
-  "concept:glob-matching:blurb": "Stringeket, listaelemeket, switch-ágakat és fájlútvonalakat illeszthetsz Tcl glob minták segítségével."
+  "concept:glob-matching:blurb": "Stringeket, listaelemeket, switch-ágakat és fájlútvonalakat illeszthetsz Tcl glob minták segítségével.",
+  "concept:regular-expressions:name": "Reguláris kifejezések",
+  "concept:regular-expressions:blurb": "Szöveg egyeztetése, kinyerése és átalakítása Tcl-ben a regexp, a regsub és az Advanced Regular Expressions segítségével."
 }

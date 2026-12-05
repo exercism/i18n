@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "uplevel 與控制結構",
   "concept:uplevel-and-control-structures:blurb": "學習如何使用 uplevel 在外層堆疊框架中求值指令碼，使用 return -options 建構自訂控制結構，並使用 tailcall 最佳化尾呼叫。",
   "concept:glob-matching:name": "Glob 比對",
-  "concept:glob-matching:blurb": "使用 Tcl glob 樣式來比對字串、陣列元素、switch 分支和檔案路徑。"
+  "concept:glob-matching:blurb": "使用 Tcl glob 樣式來比對字串、陣列元素、switch 分支和檔案路徑。",
+  "concept:regular-expressions:name": "正規表示式",
+  "concept:regular-expressions:blurb": "使用 regexp、regsub 與 Advanced Regular Expressions 在 Tcl 中比對、擷取並轉換文字。"
 }

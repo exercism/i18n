@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "uplevel और कंट्रोल स्ट्रक्चर",
   "concept:uplevel-and-control-structures:blurb": "सीखिए कि uplevel की मदद से बाहरी स्टैक फ्रेम में स्क्रिप्ट का मूल्यांकन कैसे करें, return -options से अपने कस्टम कंट्रोल स्ट्रक्चर कैसे बनाएँ और tailcall से टेल कॉल को कैसे ऑप्टिमाइज़ करें।",
   "concept:glob-matching:name": "ग्लोब मैचिंग",
-  "concept:glob-matching:blurb": "Tcl ग्लोब पैटर्न की मदद से स्ट्रिंग, ऐरे के एलिमेंट, स्विच की ब्रांच और फाइल पाथ मिलाइए।"
+  "concept:glob-matching:blurb": "Tcl ग्लोब पैटर्न की मदद से स्ट्रिंग, ऐरे के एलिमेंट, स्विच की ब्रांच और फाइल पाथ मिलाइए।",
+  "concept:regular-expressions:name": "रेगुलर एक्सप्रेशन",
+  "concept:regular-expressions:blurb": "Tcl में regexp, regsub और Advanced Regular Expressions की मदद से टेक्स्ट का मिलान कीजिए, उसमें से हिस्से निकालिए और उसे बदलिए।"
 }

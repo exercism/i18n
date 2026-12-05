@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "`uplevel` وتراكيب التحكم",
   "concept:uplevel-and-control-structures:blurb": "تعلّم كيف تُقيّم النصوص البرمجية في إطارات المكدس المحيطة باستخدام `uplevel`، وكيف تبني تراكيب تحكم مخصصة باستخدام `return -options`، وكيف تحسّن الاستدعاءات الذيلية باستخدام `tailcall`.",
   "concept:glob-matching:name": "مطابقة Glob",
-  "concept:glob-matching:blurb": "طابِق السلاسل النصية وعناصر المصفوفة وفروع `switch` ومسارات الملفات باستخدام أنماط Glob في Tcl."
+  "concept:glob-matching:blurb": "طابِق السلاسل النصية وعناصر المصفوفة وفروع `switch` ومسارات الملفات باستخدام أنماط Glob في Tcl.",
+  "concept:regular-expressions:name": "التعبيرات النمطية",
+  "concept:regular-expressions:blurb": "طابِق النص واستخرجه وحوّله في Tcl باستخدام `regexp` و`regsub` والتعبيرات النمطية المتقدمة."
 }

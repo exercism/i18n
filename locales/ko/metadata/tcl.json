@@ -456,5 +456,7 @@
   "concept:uplevel-and-control-structures:name": "Uplevel과 제어 구조",
   "concept:uplevel-and-control-structures:blurb": "`uplevel`로 둘러싼 스택 프레임에서 스크립트를 평가하는 방법을 배우고, `return -options`로 직접 제어 구조를 만들고, `tailcall`로 꼬리 호출을 최적화해요.",
   "concept:glob-matching:name": "Glob 매칭",
-  "concept:glob-matching:blurb": "Tcl glob 패턴으로 문자열, 배열 원소, switch 분기, 파일 경로를 일치시켜요."
+  "concept:glob-matching:blurb": "Tcl glob 패턴으로 문자열, 배열 원소, switch 분기, 파일 경로를 일치시켜요.",
+  "concept:regular-expressions:name": "정규 표현식",
+  "concept:regular-expressions:blurb": "`regexp`, `regsub`, Advanced Regular Expressions을 사용해 Tcl에서 텍스트를 찾아내고 추출하고 변환해요."
 }
