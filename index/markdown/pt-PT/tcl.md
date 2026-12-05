@@ -872,6 +872,11 @@ This page is generated from [the index](../../json/pt-PT/tcl.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/pt-PT/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/pt-PT/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### Glob Matching (Correspondência de padrões glob)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/pt-PT/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/pt-PT/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
+
 ### List Iteration (Iteração de listas)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/pt-PT/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)

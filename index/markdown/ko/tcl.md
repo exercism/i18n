@@ -872,9 +872,9 @@ This page is generated from [the index](../../json/ko/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/ko/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/ko/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
-### Glob Matching
+### Glob Matching (Glob 매칭)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): missing
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/ko/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/ko/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
 
 ### List Iteration (배열 순회)

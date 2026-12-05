@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Εμβέλεια μεταβλητής",
   "concept:variable-scope:blurb": "Μάθε πώς το Tcl καθορίζει την εμβέλεια των μεταβλητών μέσα στα πλαίσια της στοίβας με τις εντολές global, variable και upvar, και πώς να επιθεωρείς την κατάσταση κατά την εκτέλεση με την εντολή info.",
   "concept:uplevel-and-control-structures:name": "`uplevel` και δομές ελέγχου",
-  "concept:uplevel-and-control-structures:blurb": "Μάθε πώς να αξιολογείς σενάρια σε πλαίσια στοίβας που περικλείουν με το `uplevel`, να φτιάχνεις προσαρμοσμένες δομές ελέγχου με το `return -options` και να βελτιστοποιείς τις ουραίες κλήσεις με το `tailcall`."
+  "concept:uplevel-and-control-structures:blurb": "Μάθε πώς να αξιολογείς σενάρια σε πλαίσια στοίβας που περικλείουν με το `uplevel`, να φτιάχνεις προσαρμοσμένες δομές ελέγχου με το `return -options` και να βελτιστοποιείς τις ουραίες κλήσεις με το `tailcall`.",
+  "concept:glob-matching:name": "Αντιστοίχιση Glob",
+  "concept:glob-matching:blurb": "Αντιστοίχισε συμβολοσειρές, στοιχεία λίστας, κλάδους switch και διαδρομές αρχείων χρησιμοποιώντας μοτίβα glob της Tcl."
 }

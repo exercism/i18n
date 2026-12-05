@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "دامنه‌ی متغیر",
   "concept:variable-scope:blurb": "بیاموزید که Tcl چگونه دامنه‌ی متغیرها را در فریم‌های پشته با استفاده از `global`، `variable` و `upvar` تعیین می‌کند و اینکه چگونه وضعیت زمان اجرا را با `info` بررسی کنید.",
   "concept:uplevel-and-control-structures:name": "Uplevel و ساختارهای کنترلی",
-  "concept:uplevel-and-control-structures:blurb": "یاد بگیرید چگونه با `uplevel` اسکریپت‌ها را در قاب‌های پشته‌ی دربرگیرنده ارزیابی کنید، با `return -options` ساختارهای کنترلی سفارشی بسازید و فراخوانی‌های دنباله را با `tailcall` بهینه کنید."
+  "concept:uplevel-and-control-structures:blurb": "یاد بگیرید چگونه با `uplevel` اسکریپت‌ها را در قاب‌های پشته‌ی دربرگیرنده ارزیابی کنید، با `return -options` ساختارهای کنترلی سفارشی بسازید و فراخوانی‌های دنباله را با `tailcall` بهینه کنید.",
+  "concept:glob-matching:name": "تطبیق Glob",
+  "concept:glob-matching:blurb": "رشته‌ها، عناصر فهرست، شاخه‌های `switch` و مسیرهای فایل را با الگوهای Glob در Tcl تطبیق دهید."
 }

@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Variablen-Gültigkeitsbereich",
   "concept:variable-scope:blurb": "Lerne, wie Tcl Variablen über Stack-Frames hinweg mit global, variable und upvar in den Gültigkeitsbereich einbindet und wie du mit info den Laufzeitstatus untersuchst.",
   "concept:uplevel-and-control-structures:name": "Uplevel und Kontrollstrukturen",
-  "concept:uplevel-and-control-structures:blurb": "Lerne, wie du Skripte mit uplevel in umschließenden Stack-Frames auswertest, mit return -options eigene Kontrollstrukturen baust und mit tailcall Tail Calls optimierst."
+  "concept:uplevel-and-control-structures:blurb": "Lerne, wie du Skripte mit uplevel in umschließenden Stack-Frames auswertest, mit return -options eigene Kontrollstrukturen baust und mit tailcall Tail Calls optimierst.",
+  "concept:glob-matching:name": "Glob-Matching",
+  "concept:glob-matching:blurb": "Gleiche Strings, Listenelemente, switch-Zweige und Dateipfade mit Tcl-Glob-Mustern ab."
 }

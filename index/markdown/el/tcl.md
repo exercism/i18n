@@ -681,6 +681,11 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/el/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/el/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
+### Glob Matching (Αντιστοίχιση Glob)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/el/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/el/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
+
 ### List Iteration (Επανάληψη λιστών)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/el/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)

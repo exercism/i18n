@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Portée des variables",
   "concept:variable-scope:blurb": "Découvre comment Tcl gère la portée des variables d'une frame de pile à l'autre avec global, variable et upvar, et comment inspecter l'état à l'exécution avec info.",
   "concept:uplevel-and-control-structures:name": "Uplevel et les structures de contrôle",
-  "concept:uplevel-and-control-structures:blurb": "Apprends à évaluer des scripts dans les cadres de pile englobants avec uplevel, à créer des structures de contrôle personnalisées avec return -options, et à optimiser les appels terminaux grâce à tailcall."
+  "concept:uplevel-and-control-structures:blurb": "Apprends à évaluer des scripts dans les cadres de pile englobants avec uplevel, à créer des structures de contrôle personnalisées avec return -options, et à optimiser les appels terminaux grâce à tailcall.",
+  "concept:glob-matching:name": "Correspondance de motifs glob",
+  "concept:glob-matching:blurb": "Fais correspondre des _strings_, des éléments de liste, des branches de `switch` et des chemins de fichiers grâce aux motifs glob de Tcl."
 }

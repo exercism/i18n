@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Ámbito de variables",
   "concept:variable-scope:blurb": "Aprende cómo Tcl define el ámbito de las variables entre marcos de pila usando global, variable y upvar, y cómo inspeccionar el estado en tiempo de ejecución con info.",
   "concept:uplevel-and-control-structures:name": "Uplevel y las estructuras de control",
-  "concept:uplevel-and-control-structures:blurb": "Aprende a evaluar scripts en marcos de pila contenedores con uplevel, a crear estructuras de control personalizadas con return -options y a optimizar las llamadas de cola con tailcall."
+  "concept:uplevel-and-control-structures:blurb": "Aprende a evaluar scripts en marcos de pila contenedores con uplevel, a crear estructuras de control personalizadas con return -options y a optimizar las llamadas de cola con tailcall.",
+  "concept:glob-matching:name": "Coincidencia de patrones glob",
+  "concept:glob-matching:blurb": "Usa patrones glob de Tcl para hacer coincidir strings, elementos de array, ramas de switch y rutas de archivos."
 }

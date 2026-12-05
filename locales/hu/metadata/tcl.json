@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Változó scope",
   "concept:variable-scope:blurb": "Tanuld meg, hogyan kezeli a Tcl a változók scope-ját a veremkeretek között a global, variable és upvar parancsokkal, és hogyan vizsgálhatod meg a futásidejű állapotot az info paranccsal.",
   "concept:uplevel-and-control-structures:name": "Uplevel és vezérlési szerkezetek",
-  "concept:uplevel-and-control-structures:blurb": "Tanuld meg, hogyan értékeld ki a szkripteket a környező veremkeretekben az uplevel segítségével, hogyan építs saját vezérlési szerkezeteket a return -options lehetőséggel, és hogyan optimalizáld a farokhívásokat a tailcall segítségével."
+  "concept:uplevel-and-control-structures:blurb": "Tanuld meg, hogyan értékeld ki a szkripteket a környező veremkeretekben az uplevel segítségével, hogyan építs saját vezérlési szerkezeteket a return -options lehetőséggel, és hogyan optimalizáld a farokhívásokat a tailcall segítségével.",
+  "concept:glob-matching:name": "Glob-mintaillesztés",
+  "concept:glob-matching:blurb": "Stringeket, listaelemeket, switch-ágakat és fájlútvonalakat illeszthetsz Tcl glob minták segítségével."
 }

@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "變數作用域",
   "concept:variable-scope:blurb": "了解 Tcl 如何使用 global、variable 和 upvar 跨越堆疊框架設定變數作用域，以及如何使用 info 檢視執行時狀態。",
   "concept:uplevel-and-control-structures:name": "uplevel 與控制結構",
-  "concept:uplevel-and-control-structures:blurb": "學習如何使用 uplevel 在外層堆疊框架中求值指令碼，使用 return -options 建構自訂控制結構，並使用 tailcall 最佳化尾呼叫。"
+  "concept:uplevel-and-control-structures:blurb": "學習如何使用 uplevel 在外層堆疊框架中求值指令碼，使用 return -options 建構自訂控制結構，並使用 tailcall 最佳化尾呼叫。",
+  "concept:glob-matching:name": "Glob 比對",
+  "concept:glob-matching:blurb": "使用 Tcl glob 樣式來比對字串、陣列元素、switch 分支和檔案路徑。"
 }

@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "变量作用域",
   "concept:variable-scope:blurb": "了解 Tcl 如何通过 global、variable 和 upvar 在栈帧之间确定变量的作用域，以及如何用 info 查看运行时状态。",
   "concept:uplevel-and-control-structures:name": "uplevel 与控制结构",
-  "concept:uplevel-and-control-structures:blurb": "学习如何用 uplevel 在外层栈帧中对脚本求值，用 return -options 构建自定义控制结构，并用 tailcall 优化尾调用。"
+  "concept:uplevel-and-control-structures:blurb": "学习如何用 uplevel 在外层栈帧中对脚本求值，用 return -options 构建自定义控制结构，并用 tailcall 优化尾调用。",
+  "concept:glob-matching:name": "Glob 匹配",
+  "concept:glob-matching:blurb": "使用 Tcl 通配符模式匹配字符串、数组元素、switch 分支和文件路径。"
 }

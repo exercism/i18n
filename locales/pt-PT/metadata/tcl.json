@@ -454,5 +454,7 @@
   "concept:variable-scope:name": "Âmbito de variáveis",
   "concept:variable-scope:blurb": "Aprende como o Tcl define o âmbito das variáveis entre frames da pilha através de global, variable e upvar, e como inspecionar o estado em tempo de execução com info.",
   "concept:uplevel-and-control-structures:name": "Uplevel e estruturas de controlo",
-  "concept:uplevel-and-control-structures:blurb": "Aprende a avaliar scripts em frames de pilha envolventes com uplevel, a criar estruturas de controlo personalizadas com return -options e a otimizar chamadas de cauda com tailcall."
+  "concept:uplevel-and-control-structures:blurb": "Aprende a avaliar scripts em frames de pilha envolventes com uplevel, a criar estruturas de controlo personalizadas com return -options e a otimizar chamadas de cauda com tailcall.",
+  "concept:glob-matching:name": "Correspondência de padrões glob",
+  "concept:glob-matching:blurb": "Usa padrões glob do Tcl para fazer corresponder strings, elementos de listas, ramos de switch e caminhos de ficheiros."
 }
