@@ -351,7 +351,7 @@
   "exercise:zipper:blurb": "为二叉树创建一个 Zipper。",
   "exercise:alphametics:blurb": "给定一道字母算术谜题，找出正确的答案。",
   "exercise:dominoes:blurb": "用多米诺骨牌摆出一条链。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:pov:blurb": "在选定的节点上重设图的父节点。",
   "exercise:pov:source": "改编自 4clojure 的练习",

@@ -351,7 +351,7 @@
   "exercise:zipper:blurb": "बाइनरी ट्री के लिए ज़िपर बनाना।",
   "exercise:alphametics:blurb": "दी गई अल्फामेटिक्स पहेली का सही हल निकालिए।",
   "exercise:dominoes:blurb": "डोमिनो की एक श्रृंखला बनाइए।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:pov:blurb": "चुने हुए नोड को ग्राफ का नया पैरेंट बनाइए।",
   "exercise:pov:source": "4clojure के अभ्यास का रूपांतरण",

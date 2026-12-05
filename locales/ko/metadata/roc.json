@@ -351,7 +351,7 @@
   "exercise:zipper:blurb": "이진 트리를 위한 지퍼를 만들어요.",
   "exercise:alphametics:blurb": "알파메틱스 퍼즐이 주어지면 올바른 해답을 찾아요.",
   "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:pov:blurb": "선택한 노드를 기준으로 그래프의 부모 관계를 다시 설정해요.",
   "exercise:pov:source": "4clojure의 연습 문제를 각색한 것이에요.",

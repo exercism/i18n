@@ -18,7 +18,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Affine Cipher (アフィン暗号)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/ja/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base
 
@@ -89,7 +90,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Book Store (書店)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/ja/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/ja/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/ja/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/book-store/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/59/35/bc09cf7383620db2b53e1a9f81f820a55043.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/book-store/.docs/hints.md)): [Latest](../../../locales/ja/content/66/8c/84594a6f2b209d51cc846bc5778bfaf401b9.md)
 
@@ -129,7 +131,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 ### Collatz Conjecture (コラッツ予想)
 
 - `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (複素数)
 
@@ -147,7 +150,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Crypto Square (スクエア暗号)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/ja/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/ja/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/ja/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (カスタムセット)
 
@@ -155,7 +159,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### D&D Character (D&Dのキャラクター)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/ja/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dnd-character/.docs/hints.md)): [Latest](../../../locales/ja/content/06/b7/2f92742e46c2571f211bb6b6292186132a27.md)
 
@@ -178,7 +183,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/ja/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/ja/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/ja/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/bd/50/5db3af23c37900fa90c6a47fb4e9044a3361.md)
   - [`c8e3115a94`](../../../locales/ja/content/c8/e3/115a948e9ff70660d04ad8d36300a48b181f.md)
   - [`6d3ab4642d`](../../../locales/ja/content/6d/3a/b4642d7601e242e2679520804e069b757338.md)
@@ -270,7 +276,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Intergalactic Transmission (銀河間通信)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/ja/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/ja/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/ja/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/ja/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/intergalactic-transmission/.docs/hints.md)): [Latest](../../../locales/ja/content/34/63/a6ee8bd998e6b0743a75e80cac8053511cd7.md)
 
@@ -284,7 +291,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Killer Sudoku Helper (キラー数独ヘルパー)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/ja/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/ja/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/ja/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (幼稚園の庭)
 
@@ -333,7 +341,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### List Ops (配列操作)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ja/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ja/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/ja/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/24/b0/5d83d828fe293365f12eb2313bdf7f0c1a3a.md)
   - [`1cabfb382a`](../../../locales/ja/content/1c/ab/fb382a0d43ce235e065ef567386c4738defc.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/list-ops/.docs/hints.md)): [Latest](../../../locales/ja/content/4b/2f/9db856f093fe4af71cd0c3f99a805172a600.md)
@@ -386,7 +395,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### OCR Numbers (OCR数字)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/ja/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/ja/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Octal (8進数)
@@ -421,8 +431,10 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Pascal's Triangle (パスカルの三角形)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ja/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/ja/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ja/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/ja/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (完全数)
 
@@ -440,7 +452,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Pig Latin (ピッグ・ラテン)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ja/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ja/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/ja/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/ja/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker (ポーカー)
@@ -449,7 +462,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### POV (視点)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/ja/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/ja/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/ja/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pov/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/7b/9f/c24953dccc6ac51975202060cb29dee519f1.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/pov/.docs/hints.md)): [Latest](../../../locales/ja/content/87/a7/d99c031d565e5f7148a39a4d1f37e981b638.md)
 
@@ -492,7 +506,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Rational Numbers (有理数)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/ja/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rational-numbers/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/e6/ed/7ee419200b5cdefbb62e570265eb3f7080b7.md)
 
 ### React
@@ -524,15 +539,18 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Resistor Color Tolerance (抵抗器のカラーコードの許容差)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/ja/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/ja/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+  - [`f47950f014`](../../../locales/ja/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
 
 ### Resistor Color Trio (抵抗器カラートリオ)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### REST API
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/ja/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/ja/content/6c/c5/c91ee67091420872d1c3cd4137337f8e5679.md)
+  - [`e889b1bf20`](../../../locales/ja/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/rest-api/.docs/hints.md)): [Latest](../../../locales/ja/content/71/76/120efb6c6ce920c604efaf4b26a3fea1aa9b.md)
 
 ### Reverse String (文字列の反転)
@@ -558,8 +576,10 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Roman Numerals (ローマ数字)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (回転暗号)
 
@@ -576,7 +596,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Satellite (人工衛星)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/ja/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/ja/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/ja/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/satellite/.docs/hints.md)): [Latest](../../../locales/ja/content/26/ec/fea0ff42fe301feec7ab73b9daa471dbd815.md)
 
 ### Save the Cow (牛を救え)
@@ -596,7 +617,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Secret Handshake (秘密の握手)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ja/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ja/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/ja/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/ja/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/secret-handshake/.docs/hints.md)): [Latest](../../../locales/ja/content/14/f9/208ed18b8f895e4d5967b26be017a3d7b73b.md)
 
@@ -606,19 +628,22 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### SGF Parsing (SGF解析)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ja/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ja/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/ja/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/91/cb/b74fe7fc7564818914b76a6cdb981c2bf641.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sgf-parsing/.docs/hints.md)): [Latest](../../../locales/ja/content/5f/b4/5335e086019411f364468dd4c2653375d256.md)
   - [`afc5026d19`](../../../locales/ja/content/af/c5/026d19cb5ad2956a6f2040c351a2bd5bc61e.md)
 
 ### Sieve (ふるい)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ja/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ja/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/ja/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/ja/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (単純な暗号)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/ja/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 - `hints.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/simple-cipher/.docs/hints.md)): [Latest](../../../locales/ja/content/cc/a5/a088931010996aeb6560fe583900e8f14bc9.md)
 
 ### Simple Linked List (単純な連結リスト)
@@ -656,7 +681,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### State of Tic-Tac-Toe (三目並べの状態)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/ja/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/ja/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/ja/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
 ### Strain (選別)
 
@@ -690,7 +716,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Tree Building (木の構築)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/ja/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/tree-building/.docs/instructions.md)): [Latest](../../../locales/ja/content/05/55/d955292a0ed4cc11562cebe4de413f608e0b.md)
+  - [`0148e8a010`](../../../locales/ja/content/01/48/e8a010e1e0b4dd42d17963abb313398e1873.md)
 - `instructions.append.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/tree-building/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/c7/b8/d1953b6db74b44a5b425ad8708d8a747810b.md)
 
 ### Triangle (三角形)
@@ -721,7 +748,8 @@ This page is generated from [the index](../../json/ja/roc.json) by `scripts/buil
 
 ### Word Search (ワードサーチ)
 
-- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/ja/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/roc/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/ja/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/ja/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy
 
