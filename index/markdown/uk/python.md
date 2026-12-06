@@ -1209,7 +1209,8 @@ This page is generated from [the index](../../json/uk/python.json) by `scripts/b
 
 ### Installing Python locally (Встановлення Python локально)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/d7/26/cfa8d450b946a4a3c77d7ad9b3df74890b20.md)
+  - [`d70d15153f`](../../../locales/uk/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
 
 ### Problem Solving Resources (Ресурси для розвʼязування задач)
 

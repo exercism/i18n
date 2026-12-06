@@ -1209,7 +1209,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### Installing Python locally (在本機安裝 Python)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-TW/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-TW/content/d7/26/cfa8d450b946a4a3c77d7ad9b3df74890b20.md)
+  - [`d70d15153f`](../../../locales/zh-TW/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
 
 ### Problem Solving Resources (問題解決資源)
 
