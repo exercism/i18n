@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "वर्चुअल चैनल",
   "concept:virtual-channels:blurb": "chan create से अपने खुद के इन-मेमोरी चैनल बनाइए, और chan push व chan pop से चैनल ट्रांसफॉर्म एक के ऊपर एक जोड़िए।",
   "concept:child-interpreters:name": "चाइल्ड इंटरप्रेटर",
-  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias और interp share/transfer की मदद से अविश्वसनीय Tcl कोड को अलग-थलग कीजिए और सैंडबॉक्स में सीमित कीजिए।"
+  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias और interp share/transfer की मदद से अविश्वसनीय Tcl कोड को अलग-थलग कीजिए और सैंडबॉक्स में सीमित कीजिए।",
+  "concept:async-coroutines:name": "एसिंक कोरूटीन",
+  "concept:async-coroutines:blurb": "कोरूटीन को after टाइमर और chan इवेंट हैंडलर के साथ जोड़कर ऐसा एसिंक कोड लिखिए जो क्रम से चलता हुआ लगे।"
 }

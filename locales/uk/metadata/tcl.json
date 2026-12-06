@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "Віртуальні канали",
   "concept:virtual-channels:blurb": "Реалізуйте власні канали в памʼяті за допомогою chan create, а також накладені перетворення каналів за допомогою chan push і chan pop.",
   "concept:child-interpreters:name": "Дочірні інтерпретатори",
-  "concept:child-interpreters:blurb": "Ізолюймо ненадійний код Tcl і виконуймо його в пісочниці за допомогою interp create -safe, interp eval, interp alias та interp share/transfer."
+  "concept:child-interpreters:blurb": "Ізолюймо ненадійний код Tcl і виконуймо його в пісочниці за допомогою interp create -safe, interp eval, interp alias та interp share/transfer.",
+  "concept:async-coroutines:name": "Асинхронні корутини",
+  "concept:async-coroutines:blurb": "Пишімо асинхронний код, що має вигляд послідовного, поєднуючи корутини з таймерами after та обробниками подій chan."
 }

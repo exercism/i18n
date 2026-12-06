@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "가상 채널",
   "concept:virtual-channels:blurb": "chan create로 사용자 정의 메모리 내 채널을 구현하고, chan push와 chan pop으로 채널 변환을 쌓아 올려요.",
   "concept:child-interpreters:name": "자식 인터프리터",
-  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias, interp share/transfer를 사용해 신뢰할 수 없는 Tcl 코드를 격리하고 샌드박스 환경에서 실행해요."
+  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias, interp share/transfer를 사용해 신뢰할 수 없는 Tcl 코드를 격리하고 샌드박스 환경에서 실행해요.",
+  "concept:async-coroutines:name": "비동기 코루틴",
+  "concept:async-coroutines:blurb": "코루틴을 after 타이머, chan 이벤트 핸들러와 조합해서 순차적으로 보이는 비동기 코드를 작성해요."
 }

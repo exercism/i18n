@@ -660,6 +660,11 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/de/content/aa/f7/e472d68d398527490adfb4205ebdf51a7433.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/de/content/40/44/eaa73cb53b3ba82df3eb5ccf3e0fd11ce89e.md)
 
+### Async Coroutines (Asynchrone Coroutinen)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/introduction.md)): [Latest](../../../locales/de/content/de/2a/27d6dd43a295eadc552852943bfffe37433b.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/about.md)): [Latest](../../../locales/de/content/f5/f7/4a090d31bd614e8fdb59cc580a46465a072d.md)
+
 ### Basics (Grundlagen)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/de/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)

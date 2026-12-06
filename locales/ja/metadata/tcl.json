@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "仮想チャネル",
   "concept:virtual-channels:blurb": "`chan create`で独自のインメモリチャネルを実装し、`chan push`と`chan pop`でチャネル変換を積み重ねます。",
   "concept:child-interpreters:name": "子インタプリター",
-  "concept:child-interpreters:blurb": "`interp create -safe`、`interp eval`、`interp alias`、`interp share/transfer`を使って、信頼できないTclコードを分離し、サンドボックス化します。"
+  "concept:child-interpreters:blurb": "`interp create -safe`、`interp eval`、`interp alias`、`interp share/transfer`を使って、信頼できないTclコードを分離し、サンドボックス化します。",
+  "concept:async-coroutines:name": "非同期コルーチン",
+  "concept:async-coroutines:blurb": "コルーチンと`after`タイマー、`chan`イベントハンドラーを組み合わせて、逐次的に見える非同期コードを書いてみましょう。"
 }

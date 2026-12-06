@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "Canais virtuais",
   "concept:virtual-channels:blurb": "Implementa canais personalizados em memória com chan create e transformações de canais empilhadas com chan push e chan pop.",
   "concept:child-interpreters:name": "Intérpretes filhos",
-  "concept:child-interpreters:blurb": "Isola e restringe código Tcl não fidedigno com interp create -safe, interp eval, interp alias e interp share/transfer."
+  "concept:child-interpreters:blurb": "Isola e restringe código Tcl não fidedigno com interp create -safe, interp eval, interp alias e interp share/transfer.",
+  "concept:async-coroutines:name": "Corrotinas assíncronas",
+  "concept:async-coroutines:blurb": "Escreve código assíncrono com aspeto sequencial, combinando corrotinas com temporizadores after e manipuladores de eventos chan."
 }

@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "Canali virtuali",
   "concept:virtual-channels:blurb": "Implementa canali personalizzati in memoria con chan create e trasformazioni dei canali impilate con chan push e chan pop.",
   "concept:child-interpreters:name": "Interpreti figli",
-  "concept:child-interpreters:blurb": "Isola e metti in sandbox il codice Tcl non attendibile usando interp create -safe, interp eval, interp alias e interp share/transfer."
+  "concept:child-interpreters:blurb": "Isola e metti in sandbox il codice Tcl non attendibile usando interp create -safe, interp eval, interp alias e interp share/transfer.",
+  "concept:async-coroutines:name": "Coroutine asincrone",
+  "concept:async-coroutines:blurb": "Scrivi codice asincrono che sembra sequenziale combinando le coroutine con i timer di after e i gestori di eventi di chan."
 }

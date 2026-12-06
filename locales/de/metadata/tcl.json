@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "Virtuelle Kanäle",
   "concept:virtual-channels:blurb": "Implementiere eigene Kanäle im Arbeitsspeicher mit `chan create` und gestapelte Kanaltransformationen mit `chan push` und `chan pop`.",
   "concept:child-interpreters:name": "Untergeordnete Interpreter",
-  "concept:child-interpreters:blurb": "Isoliere nicht vertrauenswürdigen Tcl-Code und schirme ihn mit interp create -safe, interp eval, interp alias und interp share/transfer ab."
+  "concept:child-interpreters:blurb": "Isoliere nicht vertrauenswürdigen Tcl-Code und schirme ihn mit interp create -safe, interp eval, interp alias und interp share/transfer ab.",
+  "concept:async-coroutines:name": "Asynchrone Coroutinen",
+  "concept:async-coroutines:blurb": "Schreib asynchronen Code, der wie sequenziell aussieht, indem du Coroutinen mit after-Timern und chan-Event-Handlern kombinierst."
 }

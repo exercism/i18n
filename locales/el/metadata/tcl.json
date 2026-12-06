@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "Εικονικά Κανάλια",
   "concept:virtual-channels:blurb": "Υλοποίησε προσαρμοσμένα κανάλια εντός μνήμης με το chan create και στοιβαγμένους μετασχηματισμούς καναλιών με το chan push και το chan pop.",
   "concept:child-interpreters:name": "Θυγατρικοί Διερμηνευτές",
-  "concept:child-interpreters:blurb": "Απομόνωσε και περιόρισε σε ασφαλές περιβάλλον μη αξιόπιστο κώδικα Tcl, χρησιμοποιώντας interp create -safe, interp eval, interp alias και interp share/transfer."
+  "concept:child-interpreters:blurb": "Απομόνωσε και περιόρισε σε ασφαλές περιβάλλον μη αξιόπιστο κώδικα Tcl, χρησιμοποιώντας interp create -safe, interp eval, interp alias και interp share/transfer.",
+  "concept:async-coroutines:name": "Ασύγχρονες Συνρουτίνες",
+  "concept:async-coroutines:blurb": "Γράψε ασύγχρονο κώδικα που μοιάζει διαδοχικός, συνδυάζοντας συνρουτίνες με χρονόμετρα του after και χειριστές συμβάντων του chan."
 }

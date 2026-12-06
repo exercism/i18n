@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "虛擬通道",
   "concept:virtual-channels:blurb": "使用 chan create 實作自訂的記憶體內通道，並以 chan push 和 chan pop 堆疊通道轉換。",
   "concept:child-interpreters:name": "子翻譯員",
-  "concept:child-interpreters:blurb": "使用 interp create -safe、interp eval、interp alias 與 interp share/transfer 隔離不受信任的 Tcl 程式碼，並將它限制在沙箱中執行。"
+  "concept:child-interpreters:blurb": "使用 interp create -safe、interp eval、interp alias 與 interp share/transfer 隔離不受信任的 Tcl 程式碼，並將它限制在沙箱中執行。",
+  "concept:async-coroutines:name": "非同步協程",
+  "concept:async-coroutines:blurb": "結合協程、`after`計時器與`chan`事件處理器，寫出看起來循序執行的非同步程式碼。"
 }

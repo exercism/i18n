@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "ভার্চুয়াল চ্যানেল",
   "concept:virtual-channels:blurb": "chan create দিয়ে কাস্টম ইন-মেমরি চ্যানেল তৈরি করুন এবং chan push ও chan pop দিয়ে স্ট্যাকড চ্যানেল ট্রান্সফর্ম বাস্তবায়ন করুন।",
   "concept:child-interpreters:name": "চাইল্ড ইন্টারপ্রেটার",
-  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias এবং interp share/transfer ব্যবহার করে অবিশ্বস্ত Tcl কোড আলাদা করুন এবং স্যান্ডবক্সে রাখুন।"
+  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias এবং interp share/transfer ব্যবহার করে অবিশ্বস্ত Tcl কোড আলাদা করুন এবং স্যান্ডবক্সে রাখুন।",
+  "concept:async-coroutines:name": "অ্যাসিংক করুটিন",
+  "concept:async-coroutines:blurb": "after টাইমার আর chan ইভেন্ট হ্যান্ডলারের সাথে করুটিন মিলিয়ে ধারাবাহিক দেখতে অ্যাসিনক্রোনাস কোড লিখুন।"
 }

@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "القنوات الافتراضية",
   "concept:virtual-channels:blurb": "نفّذ قنوات مخصّصة في الذاكرة باستخدام `chan create`، وتحويلات قنوات متراكمة باستخدام `chan push` و`chan pop`.",
   "concept:child-interpreters:name": "المفسّرات الفرعية",
-  "concept:child-interpreters:blurb": "اعزل كود Tcl غير الموثوق به واحصره في بيئة معزولة باستخدام `interp create -safe` و`interp eval` و`interp alias` و`interp share/transfer`."
+  "concept:child-interpreters:blurb": "اعزل كود Tcl غير الموثوق به واحصره في بيئة معزولة باستخدام `interp create -safe` و`interp eval` و`interp alias` و`interp share/transfer`.",
+  "concept:async-coroutines:name": "الروتينات غير المتزامنة",
+  "concept:async-coroutines:blurb": "اكتب كودًا غير متزامن يبدو متسلسلًا من خلال الجمع بين الروتينات ومؤقتات `after` ومعالجات أحداث `chan`."
 }

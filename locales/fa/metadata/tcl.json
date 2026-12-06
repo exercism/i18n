@@ -490,5 +490,7 @@
   "concept:virtual-channels:name": "کانال مجازی",
   "concept:virtual-channels:blurb": "با `chan create` کانال‌های سفارشی درون‌حافظه‌ای پیاده‌سازی کنید و با `chan push` و `chan pop` تبدیل‌های کانال را روی هم بچینید.",
   "concept:child-interpreters:name": "مفسر فرزند",
-  "concept:child-interpreters:blurb": "کد Tcl غیرقابل‌اعتماد را با استفاده از `interp create -safe`، `interp eval`، `interp alias` و `interp share/transfer` ایزوله کنید و در محیط محدود اجرا کنید."
+  "concept:child-interpreters:blurb": "کد Tcl غیرقابل‌اعتماد را با استفاده از `interp create -safe`، `interp eval`، `interp alias` و `interp share/transfer` ایزوله کنید و در محیط محدود اجرا کنید.",
+  "concept:async-coroutines:name": "همروال ناهمگام",
+  "concept:async-coroutines:blurb": "با ترکیب همروال‌ها با تایمرهای after و گرداننده‌های رویداد chan، کدی ناهمگام بنویسید که ظاهری ترتیبی دارد."
 }
