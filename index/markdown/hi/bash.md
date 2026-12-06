@@ -507,18 +507,20 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 ### Commands and Arguments (कमांड और आर्गुमेंट)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/commands-and-arguments/introduction.md)): [Latest](../../../locales/hi/content/8c/11/0b825df0d2bdde17f2a393a7cc8c6438e004.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/commands-and-arguments/introduction.md)): [Latest](../../../locales/hi/content/3a/0d/082e49f4b2ff18e64ff6882e5492cc397bef.md)
+  - [`8c110b825d`](../../../locales/hi/content/8c/11/0b825df0d2bdde17f2a393a7cc8c6438e004.md)
   - [`7fa642b6d9`](../../../locales/hi/content/7f/a6/42b6d90b755b5daf483893d502e0f54949d7.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/commands-and-arguments/about.md)): [Latest](../../../locales/hi/content/a8/05/1cedc95e428b1be9cb10c8e28bdaf93e3fa5.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/commands-and-arguments/about.md)): [Latest](../../../locales/hi/content/bb/ed/68b728aabab8503cedeae1778bde9738a281.md)
+  - [`a8051cedc9`](../../../locales/hi/content/a8/05/1cedc95e428b1be9cb10c8e28bdaf93e3fa5.md)
   - [`ecac6bfa63`](../../../locales/hi/content/ec/ac/6bfa633774e26e59d2ab8e3204a731bc28b1.md)
 
 ### Conditionals (शर्तें)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hi/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
-  - [`77bd1898fb`](../../../locales/hi/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hi/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
+  - [`4e415de5c2`](../../../locales/hi/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
   - [`d9ee6549b6`](../../../locales/hi/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hi/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
-  - [`3f3d64ab05`](../../../locales/hi/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hi/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
+  - [`98b1bdce35`](../../../locales/hi/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
   - [`24ba758e67`](../../../locales/hi/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
 
 ### Functions (फंक्शन)
@@ -533,10 +535,10 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 ### Looping (लूपिंग)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hi/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
-  - [`b3af2eac2d`](../../../locales/hi/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hi/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
-  - [`e9ba48fa60`](../../../locales/hi/content/e9/ba/48fa60fb28069ee3f2b57af0ce4a3f597671.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/hi/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)
+  - [`aec6a4e554`](../../../locales/hi/content/ae/c6/a4e554cb812e3992344d34110a66105d5b8f.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/about.md)): [Latest](../../../locales/hi/content/e9/ba/48fa60fb28069ee3f2b57af0ce4a3f597671.md)
+  - [`d1080931e9`](../../../locales/hi/content/d1/08/0931e9c3358e58def0d7a7291943484b8142.md)
 
 ### More about Arrays (ऐरे के बारे में और जानकारी)
 
@@ -557,17 +559,17 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/hi/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)
   - [`25c3b599a3`](../../../locales/hi/content/25/c3/b599a3473e2d346485e5c01b8958777709fe.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/hi/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
-  - [`0e09ca9245`](../../../locales/hi/content/0e/09/ca9245ebca42cc7710700867390673fb17fd.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/about.md)): [Latest](../../../locales/hi/content/0e/09/ca9245ebca42cc7710700867390673fb17fd.md)
+  - [`3828cc652f`](../../../locales/hi/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
   - [`28875ee6a8`](../../../locales/hi/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
 
 ### Variables (वेरिएबल)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hi/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
-  - [`1b6df8bb36`](../../../locales/hi/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hi/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
+  - [`cbee49f8fc`](../../../locales/hi/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
   - [`13534020cf`](../../../locales/hi/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hi/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
-  - [`d8adc90868`](../../../locales/hi/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hi/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
+  - [`7979678489`](../../../locales/hi/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
   - [`ed1d8962d5`](../../../locales/hi/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
 
 ## Track docs
