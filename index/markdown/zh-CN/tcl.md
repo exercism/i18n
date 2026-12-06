@@ -173,7 +173,8 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Error Handling (错误处理)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/error-handling/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/25/dd/4d2928fe41cfa50ac620eba863c6f82344c2.md)
-- `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/error-handling/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/dc/e2/a4f653fd7fb4238277499cc3b8c32ee34763.md)
+- `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/error-handling/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/7d/e2/8ec8004e68ac316c37813c8ce127e2028caf.md)
+  - [`dce2a4f653`](../../../locales/zh-CN/content/dc/e2/a4f653fd7fb4238277499cc3b8c32ee34763.md)
   - [`e2dba02695`](../../../locales/zh-CN/content/e2/db/a026952468ff8afe0664a1c460006184970f.md)
 
 ### ETL
@@ -867,7 +868,8 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 
 ### Virtual Channels (虚拟通道)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/introduction.md)): [Latest](../../../locales/zh-CN/content/f9/ea/043593b1bb44ef893ee0f38ef1f5dc772193.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/introduction.md)): [Latest](../../../locales/zh-CN/content/e3/9f/a2f5cac98187ca261aa4fe319d33a861b975.md)
+  - [`f9ea043593`](../../../locales/zh-CN/content/f9/ea/043593b1bb44ef893ee0f38ef1f5dc772193.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/about.md)): [Latest](../../../locales/zh-CN/content/3a/2c/8b0654df1616b9cb0483390f839dfd0b31fb.md)
 
 ## Track docs
