@@ -192,7 +192,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "অন্যরা কীভাবে এই অনুশীলনীটি সমাধান করেছে তা দেখুন",
-    "exerciseCommunitySolutions.searchPlaceholder": "কোড দিয়ে খুঁজুন (কমপক্ষে ৩টি অক্ষর)"
+    "exerciseCommunitySolutions.searchPlaceholder": "ইউজারনেম দিয়ে খুঁজুন (কমপক্ষে ৩টি অক্ষর)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "CLI-এর মাধ্যমে জমা দেওয়া হয়েছে",

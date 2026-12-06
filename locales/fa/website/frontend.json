@@ -2401,7 +2401,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "کاوش کنید که دیگران این تمرین را چگونه حل کرده‌اند",
-    "exerciseCommunitySolutions.searchPlaceholder": "جستجو بر اساس کد (حداقل ۳ کاراکتر)"
+    "exerciseCommunitySolutions.searchPlaceholder": "جستجو بر اساس اسم کاربر (حداقل ۳ کاراکتر)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "ارسال‌شده از طریق CLI",

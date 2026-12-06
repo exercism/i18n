@@ -1048,7 +1048,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "استكشف كيف حلّ الآخرون هذا التمرين",
-    "exerciseCommunitySolutions.searchPlaceholder": "ابحث بالكود (3 أحرف على الأقل)"
+    "exerciseCommunitySolutions.searchPlaceholder": "ابحث باسم المستخدم (3 أحرف على الأقل)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "أُرسل عبر واجهة سطر الأوامر",

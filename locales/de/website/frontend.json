@@ -2583,7 +2583,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Entdecke, wie andere diese Übung gelöst haben",
-    "exerciseCommunitySolutions.searchPlaceholder": "Nach Code suchen (mind. 3 Zeichen)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Nach Benutzername suchen (mind. 3 Zeichen)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Über die Kommandozeile eingereicht",

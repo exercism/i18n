@@ -2368,7 +2368,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Découvre comment les autres ont résolu cet exercice",
-    "exerciseCommunitySolutions.searchPlaceholder": "Rechercher par code (3 caractères min)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Rechercher par nom d'utilisateur (3 caractères min)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Soumise via la CLI",
