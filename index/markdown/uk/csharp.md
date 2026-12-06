@@ -746,7 +746,8 @@ This page is generated from [the index](../../json/uk/csharp.json) by `scripts/b
 ### Face ID 2.0
 
 - `instructions.md` ([English](https://github.com/exercism/csharp/blob/main/exercises/concept/faceid-2/.docs/instructions.md)): [Latest](../../../locales/uk/content/8d/72/82f4cbc3bd51cdfc2b2e19c4bb9ca7c25202.md)
-- `introduction.md` ([English](https://github.com/exercism/csharp/blob/main/exercises/concept/faceid-2/.docs/introduction.md)): [Latest](../../../locales/uk/content/4a/d2/b28eca4170ac18124654bd37ba3b055e957d.md)
+- `introduction.md` ([English](https://github.com/exercism/csharp/blob/main/exercises/concept/faceid-2/.docs/introduction.md)): [Latest](../../../locales/uk/content/95/a8/c03cea3d9acab59ed2ac1267d74155d11584.md)
+  - [`4ad2b28eca`](../../../locales/uk/content/4a/d2/b28eca4170ac18124654bd37ba3b055e957d.md)
 - `hints.md` ([English](https://github.com/exercism/csharp/blob/main/exercises/concept/faceid-2/.docs/hints.md)): [Latest](../../../locales/uk/content/d0/5d/13853d6ff11d1a5e813e98a1516f317ae48a.md)
 
 ### Football Match Reports (Звіти про футбольні матчі)
@@ -1039,8 +1040,10 @@ This page is generated from [the index](../../json/uk/csharp.json) by `scripts/b
 
 ### Equality (Рівність)
 
-- `introduction.md` ([English](https://github.com/exercism/csharp/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/uk/content/0f/e4/2cae53248a8f6bf4ca8e8c39affa3c3cf440.md)
-- `about.md` ([English](https://github.com/exercism/csharp/blob/main/concepts/equality/about.md)): [Latest](../../../locales/uk/content/2c/29/32576a0cfc2ddd8f79ddc424aab16d91b0d5.md)
+- `introduction.md` ([English](https://github.com/exercism/csharp/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/uk/content/ab/2c/37a4d1edfcf9f6a7d828e2fd070aa99eb6b8.md)
+  - [`0fe42cae53`](../../../locales/uk/content/0f/e4/2cae53248a8f6bf4ca8e8c39affa3c3cf440.md)
+- `about.md` ([English](https://github.com/exercism/csharp/blob/main/concepts/equality/about.md)): [Latest](../../../locales/uk/content/76/34/15a6e8705a7d2b2c68b43abda650f3a64652.md)
+  - [`2c2932576a`](../../../locales/uk/content/2c/29/32576a0cfc2ddd8f79ddc424aab16d91b0d5.md)
 
 ### Exception Filtering (Фільтрування винятків)
 
