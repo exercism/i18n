@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "このトレーニングデータのコードタグサンプルは、他の人によってロックされています。",
       "could_not_generate_coupon_code": "クーポンコードを生成できませんでした",
       "invalid_filename": "送信したファイル名の1つ以上が無効です",
-      "invalid_avatar_format": "プロフィール画像はPNG・JPEG・GIF・WebPのいずれかの形式にしてください"
+      "invalid_avatar_format": "プロフィール画像はPNG・JPEG・GIF・WebPのいずれかの形式にしてください",
+      "mentor_first_post_flagged": "モデレーターの確認が必要です",
+      "moderation_already_handled": "これはすでに対応済みです。",
+      "moderation_item_about_user": "代わりに、ユーザーを承認するか無効にしてください。",
+      "moderation_item_about_post": "代わりに、投稿を承認するか却下してください。",
+      "moderation_user_not_found": "そのハンドルのユーザーが見つかりませんでした。",
+      "moderation_user_cannot_be_restricted": "そのユーザーは制限できません。",
+      "moderation_invalid_domain": "example.comのようなドメインを入力してください。",
+      "moderation_domain_not_blocked": "そのドメインはすでにブロックされていません。"
     }
   },
   "components": {
@@ -4469,6 +4477,13 @@
           "installation_token_missing": "GitHubからリポジトリへのアクセスが許可されませんでした。Setup Backupをクリックして、もう一度お試しください。",
           "different_github_account_without_username": "Exercismに連携しているGitHubアカウントとは別のアカウントに、アプリがインストールされています。連携済みのアカウントにインストールするか、Settings > Integrationsで別のアカウントを連携してください。"
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "自分の投稿は通報できません。",
+        "not_allowed_yet": "まだ投稿を通報できません。",
+        "daily_limit_reached": "本日の通報の上限である%{limit}件に達しました。"
       }
     }
   }

@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "Цей зразок тегів коду для навчальних даних заблокував хтось інший.",
       "could_not_generate_coupon_code": "Не вдалося згенерувати код купона",
       "invalid_filename": "Одне або кілька надісланих імен файлів недійсні",
-      "invalid_avatar_format": "Фото профілю має бути зображенням у форматі PNG, JPEG, GIF або WebP"
+      "invalid_avatar_format": "Фото профілю має бути зображенням у форматі PNG, JPEG, GIF або WebP",
+      "mentor_first_post_flagged": "Це потребує перегляду модератором",
+      "moderation_already_handled": "Хтось уже цим зайнявся.",
+      "moderation_item_about_user": "Натомість схваліть або вимкніть користувача.",
+      "moderation_item_about_post": "Натомість схваліть або відхиліть допис.",
+      "moderation_user_not_found": "Не вдалося знайти користувача з таким іменем.",
+      "moderation_user_cannot_be_restricted": "Цього користувача не можна обмежити.",
+      "moderation_invalid_domain": "Введіть домен, наприклад example.com.",
+      "moderation_domain_not_blocked": "Цей домен більше не заблоковано."
     }
   },
   "tracks": {
@@ -4679,6 +4687,13 @@
           "installation_token_missing": "GitHub не надав нам доступу до репозиторію. Натисніть «Setup Backup» і спробуйте ще раз.",
           "different_github_account_without_username": "Застосунок встановлено на інший обліковий запис GitHub, ніж той, що повʼязаний з Exercism. Встановіть його на повʼязаному обліковому записі або повʼяжіть інший обліковий запис у Налаштування > Інтеграції."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "Не можна скаржитися на власний допис.",
+        "not_allowed_yet": "Поки що не можна скаржитися на дописи.",
+        "daily_limit_reached": "Денний ліміт скарг вичерпано: %{limit}."
       }
     }
   }

@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "यह ट्रेनिंग डेटा कोड टैग सैंपल किसी और द्वारा लॉक किया गया है।",
       "could_not_generate_coupon_code": "कूपन कोड नहीं बनाया जा सका।",
       "invalid_filename": "आपके द्वारा जमा किए गए एक या अधिक फाइलनाम मान्य नहीं हैं",
-      "invalid_avatar_format": "आपकी प्रोफाइल तस्वीर PNG, JPEG, GIF या WebP इमेज होनी चाहिए"
+      "invalid_avatar_format": "आपकी प्रोफाइल तस्वीर PNG, JPEG, GIF या WebP इमेज होनी चाहिए",
+      "mentor_first_post_flagged": "इसके लिए मॉडरेटर की समीक्षा ज़रूरी है",
+      "moderation_already_handled": "किसी और ने पहले ही इसे संभाल लिया है।",
+      "moderation_item_about_user": "इसके बजाय यूज़र को स्वीकृत करें या निष्क्रिय करें।",
+      "moderation_item_about_post": "इसके बजाय पोस्ट को स्वीकृत या अस्वीकार करें।",
+      "moderation_user_not_found": "इस हैंडल का कोई यूज़र नहीं मिला।",
+      "moderation_user_cannot_be_restricted": "उस यूज़र पर प्रतिबंध नहीं लगाया जा सकता।",
+      "moderation_invalid_domain": "example.com जैसा कोई डोमेन डालें।",
+      "moderation_domain_not_blocked": "वह डोमेन अब ब्लॉक नहीं है।"
     }
   },
   "devise": {
@@ -4544,6 +4552,13 @@
           "installation_token_missing": "GitHub ने हमें आपकी रिपॉज़िटरी तक पहुँच नहीं दी। कृपया Setup Backup पर क्लिक कीजिए और फिर से कोशिश कीजिए।",
           "different_github_account_without_username": "आपने ऐप को Exercism से जुड़े GitHub अकाउंट के अलावा किसी दूसरे GitHub अकाउंट पर इंस्टॉल किया है। कृपया इसे अपने जुड़े हुए अकाउंट पर इंस्टॉल कीजिए, या Settings > Integrations में दूसरा अकाउंट जोड़िए।"
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "आप अपनी ही पोस्ट की रिपोर्ट नहीं कर सकते।",
+        "not_allowed_yet": "आप अभी पोस्ट की रिपोर्ट नहीं कर सकते।",
+        "daily_limit_reached": "आप आज की %{limit} रिपोर्ट की सीमा तक पहुँच चुके हैं।"
       }
     }
   }

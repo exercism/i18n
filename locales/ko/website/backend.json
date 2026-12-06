@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "이 훈련 데이터 코드 태그 샘플은 다른 사람이 이미 잠가 두었어요",
       "could_not_generate_coupon_code": "쿠폰 코드를 생성할 수 없어요",
       "invalid_filename": "제출한 파일 이름 중 하나 이상이 유효하지 않아요",
-      "invalid_avatar_format": "프로필 사진은 PNG, JPEG, GIF 또는 WebP 이미지여야 해요"
+      "invalid_avatar_format": "프로필 사진은 PNG, JPEG, GIF 또는 WebP 이미지여야 해요",
+      "mentor_first_post_flagged": "운영자의 검토가 필요해요",
+      "moderation_already_handled": "이미 누군가 이 문제를 처리했어요.",
+      "moderation_item_about_user": "대신 사용자를 승인하거나 비활성화하세요.",
+      "moderation_item_about_post": "대신 게시물을 승인하거나 거부하세요.",
+      "moderation_user_not_found": "해당 핸들을 가진 사용자를 찾을 수 없어요.",
+      "moderation_user_cannot_be_restricted": "해당 사용자는 제한할 수 없어요.",
+      "moderation_invalid_domain": "example.com 같은 도메인을 입력하세요.",
+      "moderation_domain_not_blocked": "해당 도메인은 더 이상 차단되지 않아요."
     }
   },
   "components": {
@@ -4474,6 +4482,13 @@
           "installation_token_missing": "GitHub에서 리포지토리 접근 권한을 받지 못했어요. Setup Backup을 클릭한 뒤 다시 시도해 주세요.",
           "different_github_account_without_username": "Exercism에 연결된 계정과 다른 GitHub 계정에 앱을 설치했어요. 연결된 계정에 설치하거나, Settings > Integrations에서 다른 계정을 연결해 주세요."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "본인의 게시물은 신고할 수 없어요.",
+        "not_allowed_yet": "아직 게시물을 신고할 수 없어요.",
+        "daily_limit_reached": "오늘의 신고 한도인 %{limit}건에 도달했어요."
       }
     }
   }

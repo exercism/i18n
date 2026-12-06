@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "Dieses Beispiel für Trainingsdaten-Code-Tags ist von jemand anderem gesperrt.",
       "could_not_generate_coupon_code": "Gutscheincode konnte nicht generiert werden",
       "invalid_filename": "Mindestens einer der Dateinamen, die du eingereicht hast, ist ungültig",
-      "invalid_avatar_format": "Dein Profilbild muss ein Bild im PNG-, JPEG-, GIF- oder WebP-Format sein"
+      "invalid_avatar_format": "Dein Profilbild muss ein Bild im PNG-, JPEG-, GIF- oder WebP-Format sein",
+      "mentor_first_post_flagged": "Das muss von einem Moderator geprüft werden",
+      "moderation_already_handled": "Das hat bereits jemand bearbeitet.",
+      "moderation_item_about_user": "Bestätige stattdessen den Nutzer oder deaktiviere ihn.",
+      "moderation_item_about_post": "Bestätige stattdessen den Beitrag oder lehne ihn ab.",
+      "moderation_user_not_found": "Es konnte kein Nutzer mit diesem Benutzernamen gefunden werden.",
+      "moderation_user_cannot_be_restricted": "Dieser Nutzer kann nicht eingeschränkt werden.",
+      "moderation_invalid_domain": "Gib eine Domain wie example.com ein.",
+      "moderation_domain_not_blocked": "Diese Domain ist nicht mehr blockiert."
     }
   },
   "devise": {
@@ -4545,6 +4553,13 @@
           "installation_token_missing": "GitHub hat uns keinen Zugriff auf dein Repository gegeben. Bitte klicke auf Setup Backup und versuch es noch einmal.",
           "different_github_account_without_username": "Du hast die App in einem anderen GitHub-Konto installiert als in dem, das mit Exercism verbunden ist. Bitte installiere sie in deinem verbundenen Konto oder verbinde das andere Konto unter Einstellungen > Integrationen."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "Du kannst deinen eigenen Beitrag nicht melden.",
+        "not_allowed_yet": "Du kannst noch keine Beiträge melden.",
+        "daily_limit_reached": "Du hast das heutige Limit von %{limit} Meldungen erreicht."
       }
     }
   }

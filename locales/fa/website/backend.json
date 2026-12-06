@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "این نمونه‌ی برچسب‌های کد داده‌ی آموزشی توسط شخص دیگری قفل شده است.",
       "could_not_generate_coupon_code": "کد تخفیف ساخته نشد",
       "invalid_filename": "یک یا چند مورد از نام فایل‌هایی که ارسال کرده‌اید معتبر نیست",
-      "invalid_avatar_format": "تصویر پروفایل شما باید در قالب PNG، JPEG، GIF یا WebP باشد"
+      "invalid_avatar_format": "تصویر پروفایل شما باید در قالب PNG، JPEG، GIF یا WebP باشد",
+      "mentor_first_post_flagged": "این مورد نیازمند بررسی ناظم است",
+      "moderation_already_handled": "یک نفر قبلاً به این مورد رسیدگی کرده است.",
+      "moderation_item_about_user": "به‌جای آن، کاربر را تأیید یا غیرفعال کنید.",
+      "moderation_item_about_post": "به‌جای آن، پست را تأیید یا رد کنید.",
+      "moderation_user_not_found": "کاربری با آن نام کاربری پیدا نشد.",
+      "moderation_user_cannot_be_restricted": "آن کاربر را نمی‌توان محدود کرد.",
+      "moderation_invalid_domain": "دامنه‌ای مانند example.com وارد کنید.",
+      "moderation_domain_not_blocked": "آن دامنه دیگر مسدود نیست."
     }
   },
   "jiki": {
@@ -4545,6 +4553,13 @@
           "installation_token_missing": "GitHub به ما اجازه‌ی دسترسی به مخزن شما را نداد. لطفاً روی «Setup Backup» کلیک کنید و دوباره امتحان کنید.",
           "different_github_account_without_username": "شما برنامه را روی حساب GitHub دیگری غیر از حسابی نصب کرده‌اید که به Exercism متصل است. لطفاً آن را روی حساب متصل‌شده‌ی خودتان نصب کنید، یا حساب دیگر را در بخش «Settings» > «Integrations» متصل کنید."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "نمی‌توانید پست خودتان را گزارش کنید.",
+        "not_allowed_yet": "هنوز نمی‌توانید پست‌ها را گزارش کنید.",
+        "daily_limit_reached": "به سقف امروز خود یعنی %{limit} گزارش رسیده‌اید."
       }
     }
   }

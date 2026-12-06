@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "Cet échantillon de balises de code pour les données d'entraînement est verrouillé par quelqu'un d'autre.",
       "could_not_generate_coupon_code": "Impossible de générer un code de réduction",
       "invalid_filename": "Un ou plusieurs des noms de fichier que tu as soumis ne sont pas valides",
-      "invalid_avatar_format": "Ta photo de profil doit être au format PNG, JPEG, GIF ou WebP"
+      "invalid_avatar_format": "Ta photo de profil doit être au format PNG, JPEG, GIF ou WebP",
+      "mentor_first_post_flagged": "Un modérateur doit examiner ce contenu",
+      "moderation_already_handled": "Quelqu'un s'est déjà occupé de ce contenu.",
+      "moderation_item_about_user": "Approuve ou désactive plutôt l'utilisateur.",
+      "moderation_item_about_post": "Approuve ou rejette plutôt le message.",
+      "moderation_user_not_found": "Aucun utilisateur ne correspond à ce nom d'utilisateur.",
+      "moderation_user_cannot_be_restricted": "Cet utilisateur ne peut pas être restreint.",
+      "moderation_invalid_domain": "Saisis un domaine tel que example.com.",
+      "moderation_domain_not_blocked": "Ce domaine n'est plus bloqué."
     }
   },
   "components": {
@@ -4615,6 +4623,13 @@
           "installation_token_missing": "GitHub ne nous a pas donné accès à ton dépôt. Clique sur « Setup Backup » et réessaie.",
           "different_github_account_without_username": "Tu as installé l'application sur un compte GitHub différent de celui lié à Exercism. Installe-la sur ton compte lié, ou lie l'autre compte dans Settings > Integrations."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "Tu ne peux pas signaler ton propre message.",
+        "not_allowed_yet": "Tu ne peux pas encore signaler de messages.",
+        "daily_limit_reached": "Tu as atteint la limite de %{limit} signalements pour aujourd'hui."
       }
     }
   }

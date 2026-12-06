@@ -63,7 +63,15 @@
       "could_not_generate_coupon_code": "Nem sikerült kuponkódot létrehozni",
       "invalid_locale": "Ezt a nyelvet nem szolgáljuk ki",
       "invalid_filename": "Egy vagy több beküldött fájlnév érvénytelen",
-      "invalid_avatar_format": "A profilképed csak PNG, JPEG, GIF vagy WebP formátumú kép lehet"
+      "invalid_avatar_format": "A profilképed csak PNG, JPEG, GIF vagy WebP formátumú kép lehet",
+      "mentor_first_post_flagged": "Ezt egy moderátornak át kell néznie.",
+      "moderation_already_handled": "Ezzel már valaki foglalkozott.",
+      "moderation_item_about_user": "Helyette a felhasználót hagyd jóvá vagy tiltsd le.",
+      "moderation_item_about_post": "Helyette a bejegyzést hagyd jóvá vagy utasítsd el.",
+      "moderation_user_not_found": "Nem található felhasználó ezzel a felhasználónévvel.",
+      "moderation_user_cannot_be_restricted": "Ezt a felhasználót nem lehet korlátozni.",
+      "moderation_invalid_domain": "Adj meg egy domaint, például example.com.",
+      "moderation_domain_not_blocked": "Ez a domain már nincs letiltva."
     }
   },
   "about": {
@@ -4544,6 +4552,13 @@
           "installation_token_missing": "A GitHub nem adott hozzáférést a tárolódhoz. Kattints a Setup Backup gombra, és próbáld újra.",
           "different_github_account_without_username": "Az alkalmazást egy másik GitHub-fiókra telepítetted, mint amelyik az Exercism-fiókodhoz kapcsolódik. Telepítsd a kapcsolt fiókodra, vagy kapcsold össze a másik fiókot a Beállítások > Integrációk alatt."
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "A saját bejegyzésedet nem jelentheted.",
+        "not_allowed_yet": "Bejegyzéseket még nem jelenthetsz.",
+        "daily_limit_reached": "Elérted a mai bejelentési limitet: %{limit} bejelentés."
       }
     }
   }

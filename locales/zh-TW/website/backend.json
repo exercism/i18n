@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "這份訓練資料程式碼標籤樣本已被其他人鎖定。",
       "could_not_generate_coupon_code": "無法產生優惠券代碼",
       "invalid_filename": "你提交的檔案名稱中，有一個或多個無效。",
-      "invalid_avatar_format": "你的個人資料照片必須是 PNG、JPEG、GIF 或 WebP 圖片"
+      "invalid_avatar_format": "你的個人資料照片必須是 PNG、JPEG、GIF 或 WebP 圖片",
+      "mentor_first_post_flagged": "這則內容需要管理員審核。",
+      "moderation_already_handled": "已經有人處理過這個了。",
+      "moderation_item_about_user": "請改為核准或停用該使用者。",
+      "moderation_item_about_post": "請改為核准或拒絕該貼文。",
+      "moderation_user_not_found": "找不到使用這個使用者名稱的使用者。",
+      "moderation_user_cannot_be_restricted": "無法限制該使用者。",
+      "moderation_invalid_domain": "請輸入網域，例如 example.com。",
+      "moderation_domain_not_blocked": "該網域已不再被封鎖。"
     }
   },
   "tracks": {
@@ -4470,6 +4478,13 @@
           "installation_token_missing": "GitHub 沒有授予我們存取你的儲存庫的權限。請點選「設定備份」再試一次。",
           "different_github_account_without_username": "你將應用程式安裝在另一個 GitHub 帳號上，與連結到 Exercism 的帳號不同。請將它安裝在你已連結的帳號上，或到「設定 > 整合」連結另一個帳號。"
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "你不能檢舉自己的貼文。",
+        "not_allowed_yet": "你目前還不能檢舉貼文。",
+        "daily_limit_reached": "你已達到今天 %{limit} 則檢舉的上限。"
       }
     }
   }

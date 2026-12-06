@@ -63,7 +63,15 @@
       "training_data_code_tags_sample_locked": "这个训练数据代码标签样本已被他人锁定。",
       "could_not_generate_coupon_code": "无法生成优惠码",
       "invalid_filename": "你提交的一个或多个文件名无效",
-      "invalid_avatar_format": "你的头像必须是 PNG、JPEG、GIF 或 WebP 格式的图片"
+      "invalid_avatar_format": "你的头像必须是 PNG、JPEG、GIF 或 WebP 格式的图片",
+      "mentor_first_post_flagged": "这条内容需要管理员审核。",
+      "moderation_already_handled": "已经有人处理过这条内容了。",
+      "moderation_item_about_user": "请改为批准或禁用该用户。",
+      "moderation_item_about_post": "请改为批准或拒绝该帖子。",
+      "moderation_user_not_found": "找不到使用该用户名的用户。",
+      "moderation_user_cannot_be_restricted": "该用户不能被限制。",
+      "moderation_invalid_domain": "请输入域名，例如 example.com。",
+      "moderation_domain_not_blocked": "该域名已不再被屏蔽。"
     }
   },
   "devise": {
@@ -4469,6 +4477,13 @@
           "installation_token_missing": "GitHub 没有授予我们访问你代码仓库的权限。请点击 Setup Backup 再试一次。",
           "different_github_account_without_username": "你把这个 App 安装在了另一个 GitHub 账号上，它和关联到 Exercism 的账号并不一致。请把它安装到你已关联的账号上，或者在 Settings > Integrations 中关联另一个账号。"
         }
+      }
+    },
+    "moderation_report_content": {
+      "errors": {
+        "own_post": "你不能举报自己的帖子。",
+        "not_allowed_yet": "你还不能举报帖子。",
+        "daily_limit_reached": "你已达到今天 %{limit} 次举报的上限。"
       }
     }
   }
