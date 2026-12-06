@@ -123,8 +123,8 @@
     "exercises/practice/yacht": {"en":"Yacht","it":"Yacht"}
   },
   "paths": {
-    "concepts/arithmetic/about.md": ["a6b9918f69ff2cbd91294837d724110ba905ee26","6872fdcd3d4897773ad2b76ea0fe1208a3e8a289","9aee746bc456fd517582b841260938a7a436cbcc"],
-    "concepts/arithmetic/introduction.md": ["2916190668bba042f61b5a0f5a1cbca63b46f004","58de104a78dff39e50dbd3f37dff61f22f4fd8db","54a63018826c661c7ffb9d65e266f23722046b73"],
+    "concepts/arithmetic/about.md": ["9ab815a1b1c6476c7983f231214c3e70f551ff11","a6b9918f69ff2cbd91294837d724110ba905ee26","6872fdcd3d4897773ad2b76ea0fe1208a3e8a289","9aee746bc456fd517582b841260938a7a436cbcc"],
+    "concepts/arithmetic/introduction.md": ["719519dcb36fa558885408d758fcc44bd08f123b","2916190668bba042f61b5a0f5a1cbca63b46f004","58de104a78dff39e50dbd3f37dff61f22f4fd8db","54a63018826c661c7ffb9d65e266f23722046b73"],
     "concepts/arrays/about.md": ["a1612645e1e2293dc31383c62d69c6209aaf4dc3","e2692f8349a21261a2b31dff94c66a779e79f5ed","5ca87a7cd4424c25fc3e54d1da8a9265fb7113f3"],
     "concepts/arrays/introduction.md": ["47ddaaff4845e0f4b8c1449381b6b4dc2ebfa7b5","24b0ce8ebdc09ebc0089278a1ccb57b5ac3579ac","3ea30bf7bc6cf32ac74a0bad9722aaf6143db0a6"],
     "concepts/associative-arrays/about.md": ["dacbbbccec1269f5b14ab87d2bdef95353a49696"],

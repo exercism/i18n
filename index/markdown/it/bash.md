@@ -484,10 +484,12 @@ This page is generated from [the index](../../json/it/bash.json) by `scripts/bui
 
 ### Arithmetic (Aritmetica)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/it/content/29/16/190668bba042f61b5a0f5a1cbca63b46f004.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/introduction.md)): [Latest](../../../locales/it/content/71/95/19dcb36fa558885408d758fcc44bd08f123b.md)
+  - [`2916190668`](../../../locales/it/content/29/16/190668bba042f61b5a0f5a1cbca63b46f004.md)
   - [`58de104a78`](../../../locales/it/content/58/de/104a78dff39e50dbd3f37dff61f22f4fd8db.md)
   - [`54a6301882`](../../../locales/it/content/54/a6/3018826c661c7ffb9d65e266f23722046b73.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/it/content/a6/b9/918f69ff2cbd91294837d724110ba905ee26.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/arithmetic/about.md)): [Latest](../../../locales/it/content/9a/b8/15a1b1c6476c7983f231214c3e70f551ff11.md)
+  - [`a6b9918f69`](../../../locales/it/content/a6/b9/918f69ff2cbd91294837d724110ba905ee26.md)
   - [`6872fdcd3d`](../../../locales/it/content/68/72/fdcd3d4897773ad2b76ea0fe1208a3e8a289.md)
   - [`9aee746bc4`](../../../locales/it/content/9a/ee/746bc456fd517582b841260938a7a436cbcc.md)
 
