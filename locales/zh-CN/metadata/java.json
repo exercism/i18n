@@ -319,7 +319,7 @@
   "exercise:flatten-array:source": "面试题",
   "exercise:game-of-life:blurb": "实现康威生命游戏。",
   "exercise:game-of-life:source": "Wikipedia",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:knapsack:blurb": "给定一个只能承载一定重量的背包，确定要往背包里放哪些物品，才能使它们的总价值最大。",
   "exercise:knapsack:source": "Wikipedia",

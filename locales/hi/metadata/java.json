@@ -319,7 +319,7 @@
   "exercise:flatten-array:source": "इंटरव्यू प्रश्न",
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
   "exercise:game-of-life:source": "Wikipedia",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:knapsack:blurb": "एक ऐसा नैपसैक दिया गया है जो केवल एक निश्चित वज़न उठा सकता है; तय कीजिए कि नैपसैक में कौन-सी चीज़ें रखी जाएँ ताकि उनका कुल मूल्य अधिकतम हो जाए।",
   "exercise:knapsack:source": "Wikipedia",

@@ -319,7 +319,7 @@
   "exercise:flatten-array:source": "면접 질문",
   "exercise:game-of-life:blurb": "콘웨이의 생명 게임을 구현해요.",
   "exercise:game-of-life:source": "Wikipedia",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:knapsack:blurb": "특정 무게까지만 담을 수 있는 배낭이 주어졌을 때, 담긴 물건들의 가치 합이 최대가 되도록 배낭에 넣을 물건을 정해요.",
   "exercise:knapsack:source": "Wikipedia",
