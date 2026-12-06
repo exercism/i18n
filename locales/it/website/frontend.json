@@ -2511,7 +2511,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Scopri come altri hanno risolto questo esercizio",
-    "exerciseCommunitySolutions.searchPlaceholder": "Cerca per codice (min 3 caratteri)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Cerca per username (min 3 caratteri)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Inviata tramite CLI",

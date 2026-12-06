@@ -2182,7 +2182,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "देखिए कि दूसरों ने इस अभ्यास को कैसे हल किया",
-    "exerciseCommunitySolutions.searchPlaceholder": "कोड से खोजें (कम से कम 3 अक्षर)"
+    "exerciseCommunitySolutions.searchPlaceholder": "यूज़रनेम से खोजें (कम से कम 3 अक्षर)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "CLI से सबमिट किया गया",

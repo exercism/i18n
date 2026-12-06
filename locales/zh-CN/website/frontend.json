@@ -183,7 +183,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "看看别人是怎么解这道练习的",
-    "exerciseCommunitySolutions.searchPlaceholder": "按代码搜索（至少 3 个字符）"
+    "exerciseCommunitySolutions.searchPlaceholder": "按用户名搜索（至少 3 个字符）"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "通过 CLI 提交",

@@ -2105,7 +2105,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Δες πώς έλυσαν οι άλλοι αυτή την άσκηση",
-    "exerciseCommunitySolutions.searchPlaceholder": "Αναζήτηση με κωδικό (τουλάχιστον 3 χαρακτήρες)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Αναζήτηση με όνομα χρήστη (τουλάχιστον 3 χαρακτήρες)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Υποβλήθηκε μέσω γραμμής εντολών",

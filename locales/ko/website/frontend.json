@@ -2448,7 +2448,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "다른 사람들은 이 연습 문제를 어떻게 풀었는지 살펴봐요",
-    "exerciseCommunitySolutions.searchPlaceholder": "코드로 검색 (최소 3자)"
+    "exerciseCommunitySolutions.searchPlaceholder": "사용자 아이디로 검색 (최소 3자)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "CLI로 제출됨",
