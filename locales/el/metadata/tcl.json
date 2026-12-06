@@ -488,5 +488,7 @@
   "concept:external-processes:name": "Εξωτερικές Διεργασίες",
   "concept:external-processes:blurb": "Εκτέλεσε εξωτερικές εντολές με το exec, μετέφερε ροές από αλυσίδες εντολών με το open, εξέτασε ορίσματα CLI και διαχειρίσου θυγατρικά PIDs με το tcl::process.",
   "concept:virtual-channels:name": "Εικονικά Κανάλια",
-  "concept:virtual-channels:blurb": "Υλοποίησε προσαρμοσμένα κανάλια εντός μνήμης με το chan create και στοιβαγμένους μετασχηματισμούς καναλιών με το chan push και το chan pop."
+  "concept:virtual-channels:blurb": "Υλοποίησε προσαρμοσμένα κανάλια εντός μνήμης με το chan create και στοιβαγμένους μετασχηματισμούς καναλιών με το chan push και το chan pop.",
+  "concept:child-interpreters:name": "Θυγατρικοί Διερμηνευτές",
+  "concept:child-interpreters:blurb": "Απομόνωσε και περιόρισε σε ασφαλές περιβάλλον μη αξιόπιστο κώδικα Tcl, χρησιμοποιώντας interp create -safe, interp eval, interp alias και interp share/transfer."
 }

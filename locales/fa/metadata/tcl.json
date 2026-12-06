@@ -488,5 +488,7 @@
   "concept:external-processes:name": "فرایند بیرونی",
   "concept:external-processes:blurb": "دستورهای بیرونی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، آرگومان‌های CLI را بررسی کنید و PIDهای فرزند را با `tcl::process` مدیریت کنید.",
   "concept:virtual-channels:name": "کانال مجازی",
-  "concept:virtual-channels:blurb": "با `chan create` کانال‌های سفارشی درون‌حافظه‌ای پیاده‌سازی کنید و با `chan push` و `chan pop` تبدیل‌های کانال را روی هم بچینید."
+  "concept:virtual-channels:blurb": "با `chan create` کانال‌های سفارشی درون‌حافظه‌ای پیاده‌سازی کنید و با `chan push` و `chan pop` تبدیل‌های کانال را روی هم بچینید.",
+  "concept:child-interpreters:name": "مفسر فرزند",
+  "concept:child-interpreters:blurb": "کد Tcl غیرقابل‌اعتماد را با استفاده از `interp create -safe`، `interp eval`، `interp alias` و `interp share/transfer` ایزوله کنید و در محیط محدود اجرا کنید."
 }

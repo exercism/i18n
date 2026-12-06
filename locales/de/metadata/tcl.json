@@ -488,5 +488,7 @@
   "concept:external-processes:name": "Externe Prozesse",
   "concept:external-processes:blurb": "Führe externe Befehle mit exec aus, streame Befehlspipelines mit open, lies Kommandozeilenargumente aus und verwalte die PIDs untergeordneter Prozesse mit tcl::process.",
   "concept:virtual-channels:name": "Virtuelle Kanäle",
-  "concept:virtual-channels:blurb": "Implementiere eigene Kanäle im Arbeitsspeicher mit `chan create` und gestapelte Kanaltransformationen mit `chan push` und `chan pop`."
+  "concept:virtual-channels:blurb": "Implementiere eigene Kanäle im Arbeitsspeicher mit `chan create` und gestapelte Kanaltransformationen mit `chan push` und `chan pop`.",
+  "concept:child-interpreters:name": "Untergeordnete Interpreter",
+  "concept:child-interpreters:blurb": "Isoliere nicht vertrauenswürdigen Tcl-Code und schirme ihn mit interp create -safe, interp eval, interp alias und interp share/transfer ab."
 }

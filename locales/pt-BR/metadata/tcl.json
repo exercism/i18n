@@ -488,5 +488,7 @@
   "concept:external-processes:name": "Processos externos",
   "concept:external-processes:blurb": "Execute comandos externos com exec, transmita pipelines de comandos em fluxo com open, inspecione os argumentos de CLI e gerencie os PIDs dos processos filhos com tcl::process.",
   "concept:virtual-channels:name": "Canais Virtuais",
-  "concept:virtual-channels:blurb": "Implemente canais personalizados em memória com chan create e transformações de canais empilhadas com chan push e chan pop."
+  "concept:virtual-channels:blurb": "Implemente canais personalizados em memória com chan create e transformações de canais empilhadas com chan push e chan pop.",
+  "concept:child-interpreters:name": "Intérpretes filhos",
+  "concept:child-interpreters:blurb": "Isole código Tcl não confiável em um sandbox usando interp create -safe, interp eval, interp alias e interp share/transfer."
 }

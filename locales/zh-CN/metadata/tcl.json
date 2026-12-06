@@ -488,5 +488,7 @@
   "concept:external-processes:name": "外部进程",
   "concept:external-processes:blurb": "用 exec 运行外部命令，用 open 以流的方式处理命令管道，查看 CLI 参数，并用 tcl::process 管理子进程 PID。",
   "concept:virtual-channels:name": "虚拟通道",
-  "concept:virtual-channels:blurb": "使用 chan create 实现自定义的内存通道，并用 chan push 和 chan pop 实现堆叠的通道变换。"
+  "concept:virtual-channels:blurb": "使用 chan create 实现自定义的内存通道，并用 chan push 和 chan pop 实现堆叠的通道变换。",
+  "concept:child-interpreters:name": "子解释器",
+  "concept:child-interpreters:blurb": "使用 interp create -safe、interp eval、interp alias 和 interp share/transfer 隔离不受信任的 Tcl 代码，并将其限制在沙箱中。"
 }

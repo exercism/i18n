@@ -488,5 +488,7 @@
   "concept:external-processes:name": "외부 프로세스",
   "concept:external-processes:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 인자를 살펴보고, tcl::process로 자식 PID를 관리해요.",
   "concept:virtual-channels:name": "가상 채널",
-  "concept:virtual-channels:blurb": "chan create로 사용자 정의 메모리 내 채널을 구현하고, chan push와 chan pop으로 채널 변환을 쌓아 올려요."
+  "concept:virtual-channels:blurb": "chan create로 사용자 정의 메모리 내 채널을 구현하고, chan push와 chan pop으로 채널 변환을 쌓아 올려요.",
+  "concept:child-interpreters:name": "자식 인터프리터",
+  "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias, interp share/transfer를 사용해 신뢰할 수 없는 Tcl 코드를 격리하고 샌드박스 환경에서 실행해요."
 }

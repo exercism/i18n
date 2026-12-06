@@ -674,6 +674,11 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/de/content/fb/4e/d0ca309a607448bcadd15bef22f787eafafd.md)
   - [`b8671bed26`](../../../locales/de/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
+### Child Interpreters (Untergeordnete Interpreter)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/introduction.md)): [Latest](../../../locales/de/content/4c/6b/a4a1d48477de71f8eaa74ada3ad683bd7b4a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/about.md)): [Latest](../../../locales/de/content/98/d3/b7166b9067b3fc655df471a255a968ef336d.md)
+
 ### Conditionals (Bedingte Anweisungen)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/de/content/01/93/c9caa3b406a99b06712ffe43489a63f386c9.md)

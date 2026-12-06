@@ -488,5 +488,7 @@
   "concept:external-processes:name": "Külső folyamatok",
   "concept:external-processes:blurb": "Futtass külső parancsokat exec-kel, streameld a parancscsővezetékeket open-nel, vizsgáld meg a parancssori argumentumokat, és kezeld a gyermekfolyamatok PID-jeit a tcl::process-szel.",
   "concept:virtual-channels:name": "Virtuális csatornák",
-  "concept:virtual-channels:blurb": "Valósíts meg saját, memóriabeli csatornákat a chan create segítségével, és egymásra épülő csatornaátalakításokat a chan push és a chan pop használatával."
+  "concept:virtual-channels:blurb": "Valósíts meg saját, memóriabeli csatornákat a chan create segítségével, és egymásra épülő csatornaátalakításokat a chan push és a chan pop használatával.",
+  "concept:child-interpreters:name": "Gyermekértelmezők",
+  "concept:child-interpreters:blurb": "Különítsd el és homokozóban futtasd a nem megbízható Tcl-kódot az interp create -safe, interp eval, interp alias és interp share/transfer segítségével."
 }

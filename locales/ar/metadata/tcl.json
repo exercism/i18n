@@ -488,5 +488,7 @@
   "concept:external-processes:name": "العمليات الخارجية",
   "concept:external-processes:blurb": "شغّل الأوامر الخارجية باستخدام `exec`، وبثّ خطوط أنابيب الأوامر باستخدام `open`، وتفحّص وسائط واجهة سطر الأوامر، وأدِر معرّفات العمليات الفرعية باستخدام `tcl::process`.",
   "concept:virtual-channels:name": "القنوات الافتراضية",
-  "concept:virtual-channels:blurb": "نفّذ قنوات مخصّصة في الذاكرة باستخدام `chan create`، وتحويلات قنوات متراكمة باستخدام `chan push` و`chan pop`."
+  "concept:virtual-channels:blurb": "نفّذ قنوات مخصّصة في الذاكرة باستخدام `chan create`، وتحويلات قنوات متراكمة باستخدام `chan push` و`chan pop`.",
+  "concept:child-interpreters:name": "المفسّرات الفرعية",
+  "concept:child-interpreters:blurb": "اعزل كود Tcl غير الموثوق به واحصره في بيئة معزولة باستخدام `interp create -safe` و`interp eval` و`interp alias` و`interp share/transfer`."
 }
