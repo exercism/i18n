@@ -1739,7 +1739,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "他の人がこの演習をどう解いたか見てみましょう",
-    "exerciseCommunitySolutions.searchPlaceholder": "ユーザー名で検索（3文字以上）"
+    "exerciseCommunitySolutions.searchPlaceholder": "コードで検索（3文字以上）"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "CLIで提出",

@@ -2317,7 +2317,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Fedezd fel, hogyan oldották meg mások ezt a feladatot",
-    "exerciseCommunitySolutions.searchPlaceholder": "Keresés felhasználónév alapján (min. 3 karakter)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Keresés kód alapján (min. 3 karakter)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Beküldve parancssori felületen keresztül",

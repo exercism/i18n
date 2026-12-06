@@ -2330,7 +2330,7 @@
   },
   "components/track/ExerciseCommunitySolutionsList.tsx": {
     "exerciseCommunitySolutions.exploreSolutions": "Дізнайтеся, як інші розвʼязали цю вправу",
-    "exerciseCommunitySolutions.searchPlaceholder": "Пошук за іменем користувача (щонайменше 3 символи)"
+    "exerciseCommunitySolutions.searchPlaceholder": "Пошук за кодом (щонайменше 3 символи)"
   },
   "components/track/iteration-summary": {
     "submissionMethodIcon.submittedViaCLI": "Надіслано через CLI",
