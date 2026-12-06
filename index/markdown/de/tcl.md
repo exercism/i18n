@@ -876,7 +876,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/de/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
+- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/de/content/3f/8e/84a3aa8811f2bca2b8c911b31c0cb4ebbeeb.md)
+  - [`6baa819b0d`](../../../locales/de/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
 
 ### History of Tcl and 'Everything Is a String' (Die Geschichte von Tcl und „Everything Is a String“)
 
@@ -884,7 +885,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### How to learn Tcl (Wie du Tcl lernst)
 
-- `LEARNING.md` ([English](https://github.com/exercism/tcl/blob/main/docs/LEARNING.md)): [Latest](../../../locales/de/content/78/23/f78775cfd323faf174e4192e63c8cd1bf676.md)
+- `LEARNING.md` ([English](https://github.com/exercism/tcl/blob/main/docs/LEARNING.md)): [Latest](../../../locales/de/content/68/a9/dfa5cc5b24a509f2a2add4eaa8977d107bdc.md)
+  - [`7823f78775`](../../../locales/de/content/78/23/f78775cfd323faf174e4192e63c8cd1bf676.md)
   - [`5dc998be9e`](../../../locales/de/content/5d/c9/98be9ede0eff5f3f63da530d5d6f9e9cca0a.md)
 
 ### Installing Tcl locally (Tcl lokal installieren)
