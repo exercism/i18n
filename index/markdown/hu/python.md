@@ -1445,7 +1445,8 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### How to learn Python (Hogyan tanulj meg Pythont)
 
-- `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
+- `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/dd/24/af8377e23557ffcf265838fd03169b64a696.md)
+  - [`4a85339a93`](../../../locales/hu/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
 
 ### How to read tracebacks (Hogyan olvasd a tracebackeket)
 

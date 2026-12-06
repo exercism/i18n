@@ -1201,7 +1201,8 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 ### How to learn Python (Python 배우는 방법)
 
-- `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ko/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
+- `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ko/content/dd/24/af8377e23557ffcf265838fd03169b64a696.md)
+  - [`4a85339a93`](../../../locales/ko/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
 
 ### How to read tracebacks (트레이스백 읽는 방법)
 
