@@ -1175,7 +1175,7 @@
       "your_data": {
         "heading": "Deine Daten",
         "bootcamp_heading": "Bootcamp-Daten",
-        "bootcamp_description": "Lade den Code herunter, den du für jede Bootcamp-Übung eingereicht hast.",
+        "bootcamp_description": "Lade den Code herunter, den du für jede Bootcamp-Übung eingereicht hast, sowie deine eigenen Funktionen.",
         "download_bootcamp_data": "Bootcamp-Daten herunterladen"
       }
     }

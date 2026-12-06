@@ -4141,7 +4141,7 @@
       "your_data": {
         "heading": "Az adataid",
         "bootcamp_heading": "Bootcamp-adatok",
-        "bootcamp_description": "Töltsd le a kódot, amit az egyes Bootcamp-feladatokhoz beküldtél.",
+        "bootcamp_description": "Töltsd le a kódot, amit az egyes Bootcamp-feladatokhoz beküldtél, és az egyéni függvényeidet.",
         "download_bootcamp_data": "Bootcamp-adatok letöltése"
       }
     }

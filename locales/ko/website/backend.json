@@ -2267,7 +2267,7 @@
       "your_data": {
         "heading": "내 데이터",
         "bootcamp_heading": "부트캠프 데이터",
-        "bootcamp_description": "각 부트캠프 연습 문제에 제출한 코드를 다운로드할 수 있어요.",
+        "bootcamp_description": "각 부트캠프 연습 문제에 제출한 코드와 직접 만든 함수를 다운로드할 수 있어요.",
         "download_bootcamp_data": "부트캠프 데이터 다운로드"
       }
     }

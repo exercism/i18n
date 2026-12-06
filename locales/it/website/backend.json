@@ -2421,7 +2421,7 @@
       "your_data": {
         "heading": "I tuoi dati",
         "bootcamp_heading": "Dati del Bootcamp",
-        "bootcamp_description": "Scarica il codice che hai inviato per ogni esercizio del bootcamp.",
+        "bootcamp_description": "Scarica il codice che hai inviato per ogni esercizio del bootcamp, insieme alle tue funzioni personalizzate.",
         "download_bootcamp_data": "Scarica i dati del Bootcamp"
       }
     }

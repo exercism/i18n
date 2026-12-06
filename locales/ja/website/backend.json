@@ -938,7 +938,7 @@
       "your_data": {
         "heading": "自分のデータ",
         "bootcamp_heading": "Bootcampのデータ",
-        "bootcamp_description": "Bootcampの各演習で提出したコードをダウンロードできます。",
+        "bootcamp_description": "Bootcampの各演習で提出したコードと、カスタム関数をダウンロードできます。",
         "download_bootcamp_data": "Bootcampのデータをダウンロード"
       }
     }

@@ -2712,7 +2712,7 @@
       "your_data": {
         "heading": "你的資料",
         "bootcamp_heading": "Bootcamp 資料",
-        "bootcamp_description": "下載你為每個 Bootcamp 練習提交的程式碼。",
+        "bootcamp_description": "下載你為每個 Bootcamp 練習提交的程式碼，以及你的自訂函式。",
         "download_bootcamp_data": "下載 Bootcamp 資料"
       }
     }

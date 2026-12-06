@@ -3264,7 +3264,7 @@
       "your_data": {
         "heading": "Tes données",
         "bootcamp_heading": "Données Bootcamp",
-        "bootcamp_description": "Télécharge le code que tu as soumis pour chaque exercice du Bootcamp.",
+        "bootcamp_description": "Télécharge le code que tu as soumis pour chaque exercice du Bootcamp, ainsi que tes fonctions personnalisées.",
         "download_bootcamp_data": "Télécharge les données Bootcamp"
       }
     }

@@ -4110,7 +4110,7 @@
       "your_data": {
         "heading": "Os teus dados",
         "bootcamp_heading": "Dados do Bootcamp",
-        "bootcamp_description": "Descarrega o código que submeteste para cada exercício do Bootcamp.",
+        "bootcamp_description": "Descarrega o código que submeteste para cada exercício do Bootcamp, bem como as tuas funções personalizadas.",
         "download_bootcamp_data": "Descarregar dados do Bootcamp"
       }
     }

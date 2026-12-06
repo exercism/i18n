@@ -3346,7 +3346,7 @@
       "your_data": {
         "heading": "Ваші дані",
         "bootcamp_heading": "Дані Bootcamp",
-        "bootcamp_description": "Завантажте код, який ви надіслали для кожної вправи Bootcamp.",
+        "bootcamp_description": "Завантажте код, який ви надіслали для кожної вправи Bootcamp, і власні функції.",
         "download_bootcamp_data": "Завантажити дані Bootcamp"
       }
     }

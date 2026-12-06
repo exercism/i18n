@@ -2703,7 +2703,7 @@
       "your_data": {
         "heading": "你的数据",
         "bootcamp_heading": "Bootcamp 数据",
-        "bootcamp_description": "下载你为每个 Bootcamp 练习提交的代码。",
+        "bootcamp_description": "下载你为每个 Bootcamp 练习提交的代码，以及你的自定义函数。",
         "download_bootcamp_data": "下载 Bootcamp 数据"
       }
     }
