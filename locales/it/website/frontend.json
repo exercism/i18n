@@ -1023,7 +1023,7 @@
     "openEditor.downloadPrompt": "Preferisci usare gli strumenti che già conosci invece del nostro editor online? Nessun problema!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Puoi scaricare questo esercizio e lavorarci in locale, per poi inviarlo quando sei soddisfatto.",
     "openEditor.exerciseNotAvailable": "Questo esercizio non è disponibile con l'editor online.",
-    "openEditor.firstTimeUsingSetup": "È la prima volta che usi la nostra configurazione locale? Leggi la <link>guida per risolvere gli esercizi in locale</link> per capire come funziona e installare Exercism in locale. Poi torna qui e usa il comando qui sopra per iniziare l'esercizio.",
+    "openEditor.firstTimeUsingSetup": "È la prima volta che usi la nostra configurazione locale? Leggi la <docsLink>guida per risolvere gli esercizi in locale</docsLink> per capire come funziona e installare Exercism in locale. Poi torna qui e usa il comando qui sopra per iniziare l'esercizio.",
     "openEditor.onlineEditorNotAvailable": "L'editor online non è disponibile per questo esercizio. Risolvi questo esercizio in locale e invialo tramite la CLI.",
     "openEditor.clickArrowForMoreInfo": "Fai clic sulla freccia a destra per maggiori informazioni.",
     "openEditor.exerciseCurrentlyLocked": "Questo esercizio è attualmente bloccato"
@@ -1545,7 +1545,7 @@
     "testimonialsList.unableToLoadTestimonials": "Impossibile caricare le testimonianze",
     "testimonialsSummary.testimonials": "Testimonianze",
     "testimonialsSummary.mentoredBy": "Mentoring di",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> in <track>{{track}}</track>"
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> in <trackName>{{track}}</trackName>"
   },
   "components/mentoring/session/iteration-view": {
     "iterationHeader.downloadButton.downloadSolution": "Scarica la soluzione",
@@ -1954,7 +1954,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Un mentore ti fornirà (si spera) un feedback al più presto. Quando succederà, riceverai una notifica e un'email.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Visualizza la richiesta",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Caricamento…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Questa è la tua sessione di revisione del codice più recente per questo esercizio. Per continuare la discussione, passa alla <link>modalità mentoring</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Questa è la tua sessione di revisione del codice più recente per questo esercizio. Per continuare la discussione, passa alla <mentoringLink>modalità mentoring</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Feedback automatico"
   },
   "components/mentoring/request/locked-solution-mentoring-note": {
@@ -2462,7 +2462,7 @@
     "insiderBenefits.changePreferences": "Cambia le preferenze",
     "insiderBenefits.preferencesUpdated": "Le tue preferenze sono state aggiornate",
     "insiderBenefits.thanksForBeingInsider": "Grazie per essere un Insider di Exercism! Ecco alcune impostazioni extra in esclusiva per te.",
-    "insiderBenefits.eligibleToJoin": "Puoi iscriverti a Insiders. <link>Inizia da qui.</link>",
+    "insiderBenefits.eligibleToJoin": "Puoi iscriverti a Insiders. <insidersLink>Inizia da qui.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Queste sono opzioni esclusive per gli Insider di Exercism.",
     "insiderBenefits.donateToExercism": "<0>Fai una donazione a Exercism</0>  per diventare un Insider e accedere a vantaggi come la modalità scura, Exercism AI, un'esperienza senza pubblicità e altro ancora.",
     "insiderBenefits.successAlt": "Operazione riuscita"

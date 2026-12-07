@@ -120,7 +120,7 @@
     "insiderBenefits.changePreferences": "পছন্দ পরিবর্তন করুন",
     "insiderBenefits.preferencesUpdated": "আপনার পছন্দ আপডেট করা হয়েছে",
     "insiderBenefits.thanksForBeingInsider": "Exercism ইনসাইডার হওয়ার জন্য ধন্যবাদ! এখানে শুধু আপনার জন্যই কিছু বাড়তি সেটিংস আছে।",
-    "insiderBenefits.eligibleToJoin": "আপনি ইনসাইডারে যোগ দেওয়ার যোগ্য। <link>এখান থেকেই শুরু করুন।</link>",
+    "insiderBenefits.eligibleToJoin": "আপনি ইনসাইডারে যোগ দেওয়ার যোগ্য। <insidersLink>এখান থেকেই শুরু করুন।</insidersLink>",
     "insiderBenefits.exclusiveOptions": "এগুলো Exercism ইনসাইডারদের জন্য একান্তই কিছু অপশন।",
     "insiderBenefits.donateToExercism": "<0>Exercism-এ ডোনেট করুন</0>  ইনসাইডার হয়ে ডার্ক মোড, Exercism AI, বিজ্ঞাপনমুক্ত অভিজ্ঞতা এবং আরও অনেক সুবিধা পেয়ে নিন।",
     "insiderBenefits.successAlt": "সফল হয়েছে"
@@ -652,7 +652,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "একজন মেন্টর আশা করি শীঘ্রই আপনাকে ফিডব্যাক দেবেন। তখন আপনি একটি নোটিফিকেশন ও ইমেইল পাবেন।",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "আপনার অনুরোধ দেখুন",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "লোড হচ্ছে…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "এই অনুশীলনীর জন্য এটি আপনার সর্বশেষ কোড রিভিউ সেশন। আলোচনা চালিয়ে যেতে <link>মেন্টরিং মোডে</link> সুইচ করুন।",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "এই অনুশীলনীর জন্য এটি আপনার সর্বশেষ কোড রিভিউ সেশন। আলোচনা চালিয়ে যেতে <mentoringLink>মেন্টরিং মোডে</mentoringLink> সুইচ করুন।",
     "feedbackDetail.automatedFeedback": "অটোমেটেড ফিডব্যাক"
   },
   "components/concept-map": {
@@ -858,7 +858,7 @@
     "testimonialsList.unableToLoadTestimonials": "প্রশংসাপত্র লোড করা যায়নি",
     "testimonialsSummary.testimonials": "প্রশংসাপত্র",
     "testimonialsSummary.mentoredBy": "মেন্টর ছিলেন",
-    "testimonialsSummary.exerciseInTrack": "<track>{{track}}</track> ট্র্যাকে <exercise>{{exercise}}</exercise>",
+    "testimonialsSummary.exerciseInTrack": "<trackName>{{track}}</trackName> ট্র্যাকে <exercise>{{exercise}}</exercise>",
     "contributionsSummary.contributions": "অবদান",
     "contributionsSummary.seeYourContributions": "আপনার অবদান দেখুন",
     "contributionsSummary.seeHandleContributions": "{{handle}} ব্যবহারকারীর অবদান দেখুন",
@@ -1021,7 +1021,7 @@
     "openEditor.downloadPrompt": "আমাদের অনলাইন এডিটরের বদলে আপনার চেনা টুলগুলোই ব্যবহার করতে পছন্দ করেন? কোনো সমস্যা নেই!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} আপনি এই অনুশীলনীটি ডাউনলোড করে লোকালি কাজ করতে পারেন, তারপর সন্তুষ্ট হলে জমা দিতে পারেন।",
     "openEditor.exerciseNotAvailable": "অনলাইন এডিটর ব্যবহার করে এই অনুশীলনীটি পাওয়া যায় না।",
-    "openEditor.firstTimeUsingSetup": "প্রথমবার আমাদের লোকাল সেটআপ ব্যবহার করছেন? পুরো প্রক্রিয়াটি বুঝতে এবং Exercism লোকালি ইনস্টল করতে পড়ুন আমাদের <link>লোকালি অনুশীলনী সমাধানের গাইড</link>। তারপর এখানে ফিরে এসে উপরের কম্যান্ডটি ব্যবহার করে অনুশীলনীটি শুরু করুন।",
+    "openEditor.firstTimeUsingSetup": "প্রথমবার আমাদের লোকাল সেটআপ ব্যবহার করছেন? পুরো প্রক্রিয়াটি বুঝতে এবং Exercism লোকালি ইনস্টল করতে পড়ুন আমাদের <docsLink>লোকালি অনুশীলনী সমাধানের গাইড</docsLink>। তারপর এখানে ফিরে এসে উপরের কম্যান্ডটি ব্যবহার করে অনুশীলনীটি শুরু করুন।",
     "openEditor.onlineEditorNotAvailable": "এই অনুশীলনীর জন্য অনলাইন এডিটর নেই। অনুশীলনীটি লোকালি সমাধান করুন এবং CLI দিয়ে জমা দিন।",
     "openEditor.clickArrowForMoreInfo": "আরও তথ্যের জন্য ডান দিকের তীরটিতে ক্লিক করুন।",
     "openEditor.exerciseCurrentlyLocked": "এই অনুশীলনীটি এই মুহূর্তে লক করা আছে"

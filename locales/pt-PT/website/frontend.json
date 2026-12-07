@@ -386,7 +386,7 @@
     "testimonialsList.unableToLoadTestimonials": "Não foi possível carregar os testemunhos",
     "testimonialsSummary.testimonials": "Testemunhos",
     "testimonialsSummary.mentoredBy": "Com mentoria de",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> em <track>{{track}}</track>",
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> em <trackName>{{track}}</trackName>",
     "contributionsSummary.contributions": "Contribuições",
     "contributionsSummary.seeYourContributions": "Vê as tuas contribuições",
     "contributionsSummary.seeHandleContributions": "Vê as contribuições de {{handle}}",
@@ -1025,7 +1025,7 @@
     "openEditor.downloadPrompt": "Preferes usar as ferramentas com que já estás à vontade, em vez do nosso editor online? Não há problema!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Podes descarregar este exercício e trabalhá-lo localmente, e depois submetê-lo quando estiveres satisfeito.",
     "openEditor.exerciseNotAvailable": "Este exercício não está disponível no editor online.",
-    "openEditor.firstTimeUsingSetup": "É a primeira vez que usas a nossa configuração local? Lê o nosso <link>guia para resolver exercícios localmente</link> para perceberes o fluxo e instalares o Exercism localmente. Depois volta aqui e usa o comando acima para começar o exercício.",
+    "openEditor.firstTimeUsingSetup": "É a primeira vez que usas a nossa configuração local? Lê o nosso <docsLink>guia para resolver exercícios localmente</docsLink> para perceberes o fluxo e instalares o Exercism localmente. Depois volta aqui e usa o comando acima para começar o exercício.",
     "openEditor.onlineEditorNotAvailable": "O editor online não está disponível para este exercício. Resolve este exercício localmente e submete-o através da CLI.",
     "openEditor.clickArrowForMoreInfo": "Clica na seta à direita para mais informações.",
     "openEditor.exerciseCurrentlyLocked": "Este exercício está atualmente bloqueado"
@@ -1259,7 +1259,7 @@
     "insiderBenefits.changePreferences": "Alterar preferências",
     "insiderBenefits.preferencesUpdated": "As tuas preferências foram atualizadas",
     "insiderBenefits.thanksForBeingInsider": "Obrigado por seres um Insider do Exercism! Aqui tens algumas definições extra exclusivas para ti.",
-    "insiderBenefits.eligibleToJoin": "Tens direito a aderir aos Insiders. <link>Começa aqui.</link>",
+    "insiderBenefits.eligibleToJoin": "Tens direito a aderir aos Insiders. <insidersLink>Começa aqui.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Estas são opções exclusivas para Insiders do Exercism.",
     "insiderBenefits.donateToExercism": "<0>Doa ao Exercism</0>  para te tornares Insider e acederes a benefícios como o Modo Escuro, o Exercism AI, uma experiência sem anúncios e muito mais.",
     "insiderBenefits.successAlt": "Sucesso"
@@ -1478,7 +1478,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Um mentor vai (esperemos) dar-te feedback em breve. Vais receber uma notificação e um email quando isso acontecer.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Vê o teu pedido",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "A carregar…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta é a tua sessão de revisão de código mais recente para este exercício. Para continuares a discussão, muda para o <link>modo de mentoria</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta é a tua sessão de revisão de código mais recente para este exercício. Para continuares a discussão, muda para o <mentoringLink>modo de mentoria</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Feedback automático"
   },
   "components/modals/welcome-modal": {

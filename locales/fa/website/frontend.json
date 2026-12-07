@@ -304,7 +304,7 @@
     "testimonialsList.unableToLoadTestimonials": "بارگذاری توصیه‌نامه‌ها ممکن نشد",
     "testimonialsSummary.testimonials": "توصیه‌نامه‌ها",
     "testimonialsSummary.mentoredBy": "منتور شده توسط",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> در <track>{{track}}</track>",
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> در <trackName>{{track}}</trackName>",
     "contributionsSummary.contributions": "مشارکت‌ها",
     "contributionsSummary.seeYourContributions": "مشارکت‌های خود را ببینید",
     "contributionsSummary.seeHandleContributions": "مشارکت‌های {{handle}} را ببینید",
@@ -364,7 +364,7 @@
     "insiderBenefits.changePreferences": "تغییر ترجیحات",
     "insiderBenefits.preferencesUpdated": "ترجیحات شما به‌روزرسانی شد",
     "insiderBenefits.thanksForBeingInsider": "ممنون که یکی از Insidersهای Exercism هستید! اینجا چند تنظیمات اضافی مخصوص شماست.",
-    "insiderBenefits.eligibleToJoin": "شما واجد شرایط پیوستن به Insiders هستید. <link>از اینجا شروع کنید.</link>",
+    "insiderBenefits.eligibleToJoin": "شما واجد شرایط پیوستن به Insiders هستید. <insidersLink>از اینجا شروع کنید.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "این‌ها گزینه‌های اختصاصی برای Insidersهای Exercism هستند.",
     "insiderBenefits.donateToExercism": "<0>به Exercism کمک مالی کنید</0>  تا Insider شوید و به مزایایی مثل حالت تاریک، Exercism AI، تجربه‌ای بدون تبلیغ و موارد بیشتر دسترسی پیدا کنید.",
     "insiderBenefits.successAlt": "موفقیت"
@@ -613,7 +613,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "امیدواریم یک منتور به‌زودی بازخوردی به شما بدهد. وقتی این اتفاق بیفتد، یک اعلان و ایمیل دریافت می‌کنید.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "درخواست خود را ببینید",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "در حال بارگذاری…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "این، آخرین جلسه‌ی بازبینی کد شما برای این تمرین است. برای ادامه‌ی بحث، به <link>حالت منتورینگ</link> بروید.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "این، آخرین جلسه‌ی بازبینی کد شما برای این تمرین است. برای ادامه‌ی بحث، به <mentoringLink>حالت منتورینگ</mentoringLink> بروید.",
     "feedbackDetail.automatedFeedback": "بازخورد خودکار"
   },
   "components/common/Reputation.tsx": {
@@ -1926,7 +1926,7 @@
     "openEditor.downloadPrompt": "ترجیح می‌دهید به‌جای ویرایشگر آنلاین ما از ابزارهایی استفاده کنید که با آن‌ها آشنا هستید؟ مشکلی نیست!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} می‌توانید این تمرین را دانلود کنید و به‌صورت محلی روی آن کار کنید، سپس وقتی راضی بودید آن را ارسال کنید.",
     "openEditor.exerciseNotAvailable": "این تمرین با ویرایشگر آنلاین در دسترس نیست.",
-    "openEditor.firstTimeUsingSetup": "اولین بار است که از تنظیمات محلی ما استفاده می‌کنید؟ <link>راهنمای حل تمرین‌ها به‌صورت محلی</link> ما را بخوانید تا روند کار را بفهمید و Exercism را به‌صورت محلی نصب کنید. سپس به اینجا برگردید و با دستور بالا تمرین را شروع کنید.",
+    "openEditor.firstTimeUsingSetup": "اولین بار است که از تنظیمات محلی ما استفاده می‌کنید؟ <docsLink>راهنمای حل تمرین‌ها به‌صورت محلی</docsLink> ما را بخوانید تا روند کار را بفهمید و Exercism را به‌صورت محلی نصب کنید. سپس به اینجا برگردید و با دستور بالا تمرین را شروع کنید.",
     "openEditor.onlineEditorNotAvailable": "ویرایشگر آنلاین برای این تمرین در دسترس نیست. این تمرین را به‌صورت محلی حل کنید و آن را از طریق CLI ارسال کنید.",
     "openEditor.clickArrowForMoreInfo": "برای اطلاعات بیشتر روی فلش سمت راست کلیک کنید.",
     "openEditor.exerciseCurrentlyLocked": "این تمرین در حال حاضر قفل است"

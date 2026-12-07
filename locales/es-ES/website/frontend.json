@@ -219,7 +219,7 @@
     "testimonialsList.unableToLoadTestimonials": "No se pudieron cargar los testimonios",
     "testimonialsSummary.testimonials": "Testimonios",
     "testimonialsSummary.mentoredBy": "Mentorizado por",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> en <track>{{track}}</track>"
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> en <trackName>{{track}}</trackName>"
   },
   "components/student/iterations-list": {
     "deleteIterationModal.unableToDeleteIteration": "No se puede eliminar la iteración",
@@ -814,7 +814,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Con suerte, un mentor te dará comentarios pronto. Recibirás una notificación y un correo electrónico cuando eso ocurra.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Ver tu solicitud",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Cargando…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta es tu sesión de revisión de código más reciente para este ejercicio. Para continuar la conversación, cambia al <link>modo mentoría</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta es tu sesión de revisión de código más reciente para este ejercicio. Para continuar la conversación, cambia al <mentoringLink>modo mentoría</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Comentarios automáticos",
     "feedbackPanelRequestMentoring.takeSolutionToNextLevel": "Lleva tu solución al siguiente nivel",
     "feedbackPanelRequestMentoring.getFeedbackOnSolution": "Recibe comentarios sobre tu solución a {{exerciseTitle}} de un mentor de {{trackTitle}} y descubre nuevas formas de abordar el problema, además de ampliar y profundizar tus conocimientos de {{trackTitle}}.",
@@ -1792,7 +1792,7 @@
     "openEditor.downloadPrompt": "¿Prefieres usar las herramientas que ya conoces antes que nuestro editor online? ¡No hay problema!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Puedes descargar este ejercicio y trabajar en él en local, y enviarlo después cuando estés satisfecho.",
     "openEditor.exerciseNotAvailable": "Este ejercicio no está disponible con el editor online.",
-    "openEditor.firstTimeUsingSetup": "¿Es la primera vez que usas nuestro entorno local? Lee nuestra <link>guía para resolver ejercicios en local</link> para entender el flujo e instalar Exercism en local. Después, vuelve aquí y usa el comando de arriba para empezar el ejercicio.",
+    "openEditor.firstTimeUsingSetup": "¿Es la primera vez que usas nuestro entorno local? Lee nuestra <docsLink>guía para resolver ejercicios en local</docsLink> para entender el flujo e instalar Exercism en local. Después, vuelve aquí y usa el comando de arriba para empezar el ejercicio.",
     "openEditor.onlineEditorNotAvailable": "El editor online no está disponible para este ejercicio. Resuelve este ejercicio en local y envíalo a través de la CLI.",
     "openEditor.clickArrowForMoreInfo": "Haz clic en la flecha de la derecha para obtener más información.",
     "openEditor.exerciseCurrentlyLocked": "Este ejercicio está bloqueado actualmente"
@@ -2629,7 +2629,7 @@
     "insiderBenefits.changePreferences": "Cambiar preferencias",
     "insiderBenefits.preferencesUpdated": "Se han actualizado tus preferencias",
     "insiderBenefits.thanksForBeingInsider": "¡Gracias por ser Insider de Exercism! Aquí tienes algunos ajustes adicionales exclusivos para ti.",
-    "insiderBenefits.eligibleToJoin": "Cumples los requisitos para unirte a Insiders. <link>Empieza aquí.</link>",
+    "insiderBenefits.eligibleToJoin": "Cumples los requisitos para unirte a Insiders. <insidersLink>Empieza aquí.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Estas son opciones exclusivas para los Insiders de Exercism.",
     "insiderBenefits.donateToExercism": "<0>Dona a Exercism</0>  para hacerte Insider y acceder a ventajas como el modo oscuro, Exercism AI, una experiencia sin anuncios y mucho más.",
     "insiderBenefits.successAlt": "Correcto"

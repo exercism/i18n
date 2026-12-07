@@ -438,7 +438,7 @@
     "insiderBenefits.changePreferences": "تغيير التفضيلات",
     "insiderBenefits.preferencesUpdated": "تم تحديث تفضيلاتك",
     "insiderBenefits.thanksForBeingInsider": "شكرًا لأنك من Insiders في Exercism! إليك بعض الإعدادات الإضافية المخصّصة لك وحدك.",
-    "insiderBenefits.eligibleToJoin": "أنت مؤهّل للانضمام إلى Insiders. <link>ابدأ من هنا.</link>",
+    "insiderBenefits.eligibleToJoin": "أنت مؤهّل للانضمام إلى Insiders. <insidersLink>ابدأ من هنا.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "هذه خيارات حصرية لأعضاء Insiders في Exercism.",
     "insiderBenefits.donateToExercism": "<0>تبرّع لـ Exercism</0>  لتصبح من Insiders وتحصل على مزايا مثل الوضع الداكن، وExercism AI، وتجربة بلا إعلانات، والمزيد.",
     "insiderBenefits.successAlt": "تمّ بنجاح"
@@ -660,7 +660,7 @@
     "testimonialsList.unableToLoadTestimonials": "تعذّر تحميل التوصيات",
     "testimonialsSummary.testimonials": "التوصيات",
     "testimonialsSummary.mentoredBy": "بإرشاد",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> في <track>{{track}}</track>",
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> في <trackName>{{track}}</trackName>",
     "contributionsSummary.contributions": "المساهمات",
     "contributionsSummary.seeYourContributions": "اطّلع على مساهماتك",
     "contributionsSummary.seeHandleContributions": "اطّلع على مساهمات {{handle}}",
@@ -1151,7 +1151,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "سيقدّم لك أحد الموجّهين ملاحظاته قريبًا، كما نأمل. وستصلك إشعارات ورسالة بريد إلكتروني عندما يحدث ذلك.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "اعرض طلبك",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "جارٍ التحميل…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "هذه أحدث جلسة مراجعة كود لهذا التمرين. لمتابعة النقاش، بدّل إلى <link>وضع التوجيه</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "هذه أحدث جلسة مراجعة كود لهذا التمرين. لمتابعة النقاش، بدّل إلى <mentoringLink>وضع التوجيه</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "الملاحظات الآلية"
   },
   "components/editor/AssistantChat": {
@@ -2477,7 +2477,7 @@
     "openEditor.downloadPrompt": "هل تفضّل استخدام الأدوات التي اعتدت عليها بدلًا من محررنا على الإنترنت؟ لا مشكلة!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} يمكنك تنزيل هذا التمرين والعمل عليه محليًا، ثم إرساله عندما تكون راضيًا عنه.",
     "openEditor.exerciseNotAvailable": "هذا التمرين غير متاح باستخدام المحرر على الإنترنت.",
-    "openEditor.firstTimeUsingSetup": "هل تستخدم إعدادنا المحلي للمرة الأولى؟ اقرأ <link>دليل حل التمارين محليًا</link> لتفهم سير العمل وتثبّت Exercism محليًا. ثم عُد إلى هنا واستخدم الأمر أعلاه لبدء التمرين.",
+    "openEditor.firstTimeUsingSetup": "هل تستخدم إعدادنا المحلي للمرة الأولى؟ اقرأ <docsLink>دليل حل التمارين محليًا</docsLink> لتفهم سير العمل وتثبّت Exercism محليًا. ثم عُد إلى هنا واستخدم الأمر أعلاه لبدء التمرين.",
     "openEditor.onlineEditorNotAvailable": "المحرر على الإنترنت غير متاح لهذا التمرين. حل هذا التمرين محليًا وأرسله عبر واجهة سطر الأوامر.",
     "openEditor.clickArrowForMoreInfo": "انقر السهم إلى اليمين لمزيد من المعلومات.",
     "openEditor.exerciseCurrentlyLocked": "هذا التمرين مقفل حاليًا"

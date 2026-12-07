@@ -255,7 +255,7 @@
     "openEditor.downloadPrompt": "Du arbeitest lieber mit den Tools, die du kennst, als mit unserem Online-Editor? Kein Problem!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Du kannst diese Übung herunterladen und lokal bearbeiten und sie dann einreichen, wenn du zufrieden bist.",
     "openEditor.exerciseNotAvailable": "Diese Übung ist im Online-Editor nicht verfügbar.",
-    "openEditor.firstTimeUsingSetup": "Zum ersten Mal mit unserem lokalen Setup unterwegs? Lies unseren <link>Leitfaden zum lokalen Lösen von Übungen</link>, um den Ablauf zu verstehen und Exercism lokal zu installieren. Komm dann hierher zurück und starte die Übung mit dem obigen Befehl.",
+    "openEditor.firstTimeUsingSetup": "Zum ersten Mal mit unserem lokalen Setup unterwegs? Lies unseren <docsLink>Leitfaden zum lokalen Lösen von Übungen</docsLink>, um den Ablauf zu verstehen und Exercism lokal zu installieren. Komm dann hierher zurück und starte die Übung mit dem obigen Befehl.",
     "openEditor.onlineEditorNotAvailable": "Der Online-Editor ist für diese Übung nicht verfügbar. Löse diese Übung lokal und reiche sie über die Kommandozeile ein.",
     "openEditor.clickArrowForMoreInfo": "Klick auf den Pfeil rechts für weitere Informationen.",
     "openEditor.exerciseCurrentlyLocked": "Diese Übung ist derzeit gesperrt"
@@ -558,7 +558,7 @@
     "testimonialsList.unableToLoadTestimonials": "Empfehlungen konnten nicht geladen werden",
     "testimonialsSummary.testimonials": "Empfehlungen",
     "testimonialsSummary.mentoredBy": "Betreut von",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> in <track>{{track}}</track>"
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> in <trackName>{{track}}</trackName>"
   },
   "components/dropdowns/track-menu": {
     "leaveTrackModal.leaveResetTrackForm.cancel": "Abbrechen",
@@ -635,7 +635,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Ein Mentor wird dir hoffentlich bald Feedback geben. Sobald das passiert, bekommst du eine Benachrichtigung und eine E-Mail.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Deine Anfrage ansehen",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Lädt…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Das ist deine neueste Code-Review-Sitzung für diese Übung. Um die Diskussion fortzusetzen, wechsle in den <link>Mentoring-Modus</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Das ist deine neueste Code-Review-Sitzung für diese Übung. Um die Diskussion fortzusetzen, wechsle in den <mentoringLink>Mentoring-Modus</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Automatisiertes Feedback"
   },
   "components/profile/avatar-selector": {
@@ -2226,7 +2226,7 @@
     "insiderBenefits.changePreferences": "Einstellungen ändern",
     "insiderBenefits.preferencesUpdated": "Deine Einstellungen wurden aktualisiert",
     "insiderBenefits.thanksForBeingInsider": "Danke, dass du ein Exercism Insider bist! Hier sind einige zusätzliche Einstellungen nur für dich.",
-    "insiderBenefits.eligibleToJoin": "Du kannst Insiders beitreten. <link>Leg hier los.</link>",
+    "insiderBenefits.eligibleToJoin": "Du kannst Insiders beitreten. <insidersLink>Leg hier los.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Das sind exklusive Optionen für Exercism Insiders.",
     "insiderBenefits.donateToExercism": "<0>Spende an Exercism</0>  und werde ein Insider, um Vorteile wie Dark Mode, Exercism AI, ein werbefreies Erlebnis und mehr zu erhalten.",
     "insiderBenefits.successAlt": "Erfolg"

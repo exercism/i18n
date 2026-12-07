@@ -489,7 +489,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Egy mentor (remélhetőleg) hamarosan visszajelzést ad neked. Amikor ez megtörténik, értesítést és e-mailt kapsz.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Kérésed megtekintése",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Betöltés…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Ez a legutóbbi kódáttekintési beszélgetésed ehhez a feladathoz. A beszélgetés folytatásához válts <link>mentorálási módra</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Ez a legutóbbi kódáttekintési beszélgetésed ehhez a feladathoz. A beszélgetés folytatásához válts <mentoringLink>mentorálási módra</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Automatikus visszajelzés"
   },
   "components/editor/GetHelp": {
@@ -1414,7 +1414,7 @@
     "insiderBenefits.changePreferences": "Beállítások módosítása",
     "insiderBenefits.preferencesUpdated": "A beállításaid frissültek",
     "insiderBenefits.thanksForBeingInsider": "Köszönjük, hogy Exercism Insider vagy! Íme néhány extra beállítás, kizárólag neked.",
-    "insiderBenefits.eligibleToJoin": "Jogosult vagy csatlakozni az Insidershez. <link>Kezdj hozzá itt.</link>",
+    "insiderBenefits.eligibleToJoin": "Jogosult vagy csatlakozni az Insidershez. <insidersLink>Kezdj hozzá itt.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Ezek kizárólagos lehetőségek az Exercism Insiderek számára.",
     "insiderBenefits.donateToExercism": "<0>Adományozz az Exercism-nek</0>  hogy Insider legyél, és hozzáférj olyan előnyökhöz, mint a sötét mód, az Exercism AI, a reklámmentes élmény és még sok más.",
     "insiderBenefits.successAlt": "Siker"
@@ -1658,7 +1658,7 @@
     "openEditor.downloadPrompt": "Inkább a megszokott eszközeidet használnád az online szerkesztőnk helyett? Semmi baj!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Ezt a feladatot letöltheted, és helyben dolgozhatsz rajta, majd beküldheted, amikor elégedett vagy.",
     "openEditor.exerciseNotAvailable": "Ez a feladat nem érhető el az online szerkesztővel.",
-    "openEditor.firstTimeUsingSetup": "Most használod először a helyi beállításunkat? Olvasd el a <link>helyi feladatmegoldás útmutatóját</link>, hogy megértsd a folyamatot, és telepítsd helyben az Exercism-öt. Aztán gyere vissza, és a fenti paranccsal indítsd el a feladatot.",
+    "openEditor.firstTimeUsingSetup": "Most használod először a helyi beállításunkat? Olvasd el a <docsLink>helyi feladatmegoldás útmutatóját</docsLink>, hogy megértsd a folyamatot, és telepítsd helyben az Exercism-öt. Aztán gyere vissza, és a fenti paranccsal indítsd el a feladatot.",
     "openEditor.onlineEditorNotAvailable": "Az online szerkesztő nem érhető el ehhez a feladathoz. Oldd meg a feladatot helyben, és küldd be a CLI-n keresztül.",
     "openEditor.clickArrowForMoreInfo": "További információért kattints a jobbra mutató nyílra.",
     "openEditor.exerciseCurrentlyLocked": "Ez a feladat jelenleg zárolva van"
@@ -2392,7 +2392,7 @@
     "testimonialsList.unableToLoadTestimonials": "Nem sikerült betölteni az ajánlásokat",
     "testimonialsSummary.testimonials": "Ajánlások",
     "testimonialsSummary.mentoredBy": "Mentorálta",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> a <track>{{track}}</track> kurzusban"
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> a <trackName>{{track}}</trackName> kurzusban"
   },
   "components/profile/avatar-selector": {
     "photo.yourProfilePicture": "A profilképed",

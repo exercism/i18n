@@ -824,7 +824,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Un mentor te fera (on l'espère) un retour bientôt. Tu recevras une notification et un e-mail dès que cela se produira.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Voir ta demande",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Chargement…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Voici ta dernière session de revue de code pour cet exercice. Pour poursuivre la discussion, passe en <link>mode mentorat</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Voici ta dernière session de revue de code pour cet exercice. Pour poursuivre la discussion, passe en <mentoringLink>mode mentorat</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Retour automatisé"
   },
   "components/profile": {
@@ -845,7 +845,7 @@
     "testimonialsList.unableToLoadTestimonials": "Impossible de charger les témoignages",
     "testimonialsSummary.testimonials": "Témoignages",
     "testimonialsSummary.mentoredBy": "Mentoré par",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> dans le parcours <track>{{track}}</track>",
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> dans le parcours <trackName>{{track}}</trackName>",
     "contributionsSummary.contributions": "Contributions",
     "contributionsSummary.seeYourContributions": "Voir tes contributions",
     "contributionsSummary.seeHandleContributions": "Voir les contributions de {{handle}}",
@@ -1786,7 +1786,7 @@
     "openEditor.downloadPrompt": "Tu préfères utiliser les outils que tu connais plutôt que notre éditeur en ligne ? Pas de problème !",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Tu peux télécharger cet exercice et le faire en local, puis le soumettre quand tu es satisfait.",
     "openEditor.exerciseNotAvailable": "Cet exercice n'est pas disponible avec l'éditeur en ligne.",
-    "openEditor.firstTimeUsingSetup": "C'est la première fois que tu utilises notre installation locale ? Lis notre <link>guide pour résoudre les exercices en local</link> pour comprendre le déroulement et installer Exercism en local. Reviens ensuite ici et utilise la commande ci-dessus pour commencer l'exercice.",
+    "openEditor.firstTimeUsingSetup": "C'est la première fois que tu utilises notre installation locale ? Lis notre <docsLink>guide pour résoudre les exercices en local</docsLink> pour comprendre le déroulement et installer Exercism en local. Reviens ensuite ici et utilise la commande ci-dessus pour commencer l'exercice.",
     "openEditor.onlineEditorNotAvailable": "L'éditeur en ligne n'est pas disponible pour cet exercice. Résous cet exercice en local et soumets-le via la CLI.",
     "openEditor.clickArrowForMoreInfo": "Clique sur la flèche à droite pour plus d'informations.",
     "openEditor.exerciseCurrentlyLocked": "Cet exercice est actuellement verrouillé"
@@ -2168,7 +2168,7 @@
     "insiderBenefits.changePreferences": "Modifier les préférences",
     "insiderBenefits.preferencesUpdated": "Tes préférences ont été mises à jour",
     "insiderBenefits.thanksForBeingInsider": "Merci de faire partie des Insiders d'Exercism ! Voici quelques réglages supplémentaires rien que pour toi.",
-    "insiderBenefits.eligibleToJoin": "Tu peux rejoindre les Insiders. <link>Commence ici.</link>",
+    "insiderBenefits.eligibleToJoin": "Tu peux rejoindre les Insiders. <insidersLink>Commence ici.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Ces options sont réservées aux Insiders d'Exercism.",
     "insiderBenefits.donateToExercism": "<0>Fais un don à Exercism</0>  pour devenir Insider et accéder à des avantages tels que le mode sombre, Exercism AI, une expérience sans publicité, et bien plus encore.",
     "insiderBenefits.successAlt": "Succès"

@@ -517,7 +517,7 @@
     "testimonialsList.unableToLoadTestimonials": "無法載入推薦語",
     "testimonialsSummary.testimonials": "推薦語",
     "testimonialsSummary.mentoredBy": "引導者",
-    "testimonialsSummary.exerciseInTrack": "在 <track>{{track}}</track> 中的 <exercise>{{exercise}}</exercise>"
+    "testimonialsSummary.exerciseInTrack": "在 <trackName>{{track}}</trackName> 中的 <exercise>{{exercise}}</exercise>"
   },
   "components/settings/CommunicationPreferencesForm.tsx": {
     "successMessage.updatedPreferences": "你的偏好設定已更新",
@@ -981,7 +981,7 @@
     "insiderBenefits.changePreferences": "變更偏好設定",
     "insiderBenefits.preferencesUpdated": "你的偏好設定已更新",
     "insiderBenefits.thanksForBeingInsider": "感謝你成為 Exercism Insider！這裡有一些專屬於你的額外設定。",
-    "insiderBenefits.eligibleToJoin": "你符合加入 Insiders 的資格。<link>從這裡開始。</link>",
+    "insiderBenefits.eligibleToJoin": "你符合加入 Insiders 的資格。<insidersLink>從這裡開始。</insidersLink>",
     "insiderBenefits.exclusiveOptions": "這些是 Exercism Insiders 的專屬選項。",
     "insiderBenefits.donateToExercism": "<0>捐款給 Exercism</0>  就能成為 Insider，享有深色模式、Exercism AI、無廣告體驗等福利。",
     "insiderBenefits.successAlt": "成功"
@@ -1039,7 +1039,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "導師（希望）很快就會給你回饋。屆時你會收到通知和電子郵件。",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "查看你的申請",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "載入中…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "這是你在這個練習中最新的程式碼審查討論。若要繼續討論，請切換到<link>引導模式</link>。",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "這是你在這個練習中最新的程式碼審查討論。若要繼續討論，請切換到<mentoringLink>引導模式</mentoringLink>。",
     "feedbackDetail.automatedFeedback": "自動化回饋",
     "feedbackPanelRequestMentoring.takeSolutionToNextLevel": "讓你的解答更上一層樓",
     "feedbackPanelRequestMentoring.getFeedbackOnSolution": "讓 {{trackTitle}} 的導師針對你對 {{exerciseTitle}} 的解答給予回饋，發掘解決問題的新方法，並拓展與深化你的 {{trackTitle}} 知識。",
@@ -2191,7 +2191,7 @@
     "openEditor.downloadPrompt": "比起我們的線上編輯器，你更想用自己熟悉的工具嗎？沒問題！",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} 你可以下載這個練習，在本機完成後，等滿意了再送出。",
     "openEditor.exerciseNotAvailable": "這個練習無法使用線上編輯器。",
-    "openEditor.firstTimeUsingSetup": "第一次使用我們的本機環境嗎？請閱讀<link>在本機解題的指南</link>，瞭解整體流程並在本機安裝 Exercism。然後回到這裡，用上面的指令開始這個練習。",
+    "openEditor.firstTimeUsingSetup": "第一次使用我們的本機環境嗎？請閱讀<docsLink>在本機解題的指南</docsLink>，瞭解整體流程並在本機安裝 Exercism。然後回到這裡，用上面的指令開始這個練習。",
     "openEditor.onlineEditorNotAvailable": "這個練習無法使用線上編輯器。請在本機解這個練習，並透過 CLI 送出。",
     "openEditor.clickArrowForMoreInfo": "點擊右側的箭頭以取得更多資訊。",
     "openEditor.exerciseCurrentlyLocked": "這個練習目前已鎖定"

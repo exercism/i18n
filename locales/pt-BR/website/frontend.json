@@ -975,7 +975,7 @@
     "openEditor.downloadPrompt": "Prefere usar as ferramentas que você já conhece, em vez do nosso editor online? Sem problema!",
     "openEditor.youCanWorkLocally": "{{downloadPrompt}} Você pode baixar este exercício e trabalhar nele localmente, e depois enviá-lo quando estiver contente.",
     "openEditor.exerciseNotAvailable": "Este exercício não está disponível no editor online.",
-    "openEditor.firstTimeUsingSetup": "É a primeira vez que você usa nossa configuração local? Leia nosso <link>guia para resolver exercícios localmente</link> para entender o fluxo e instalar o Exercism localmente. Depois, volte aqui e use o comando acima para começar o exercício.",
+    "openEditor.firstTimeUsingSetup": "É a primeira vez que você usa nossa configuração local? Leia nosso <docsLink>guia para resolver exercícios localmente</docsLink> para entender o fluxo e instalar o Exercism localmente. Depois, volte aqui e use o comando acima para começar o exercício.",
     "openEditor.onlineEditorNotAvailable": "O editor online não está disponível para este exercício. Resolva este exercício localmente e envie-o pela CLI.",
     "openEditor.clickArrowForMoreInfo": "Clique na seta à direita para ver mais informações.",
     "openEditor.exerciseCurrentlyLocked": "Este exercício está bloqueado no momento"
@@ -1212,7 +1212,7 @@
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.mentorWillProvideFeedback": "Um mentor vai (esperamos) dar feedback para você em breve. Você vai receber uma notificação e um email quando isso acontecer.",
     "feedbackPanelMentoringDiscussion.pendingMentoringRequest.viewYourRequest": "Ver sua solicitação",
     "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.loading": "Carregando…",
-    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta é a sua sessão de revisão de código mais recente para este exercício. Para continuar a discussão, mude para o <link>modo de mentoria</link>.",
+    "feedbackPanelMentoringDiscussion.feedbackPanelMentoringDiscussion.latestCodeReviewSessionDescription": "Esta é a sua sessão de revisão de código mais recente para este exercício. Para continuar a discussão, mude para o <mentoringLink>modo de mentoria</mentoringLink>.",
     "feedbackDetail.automatedFeedback": "Feedback automático"
   },
   "components/settings/InsiderBenefitsForm.tsx": {
@@ -1221,7 +1221,7 @@
     "insiderBenefits.changePreferences": "Alterar preferências",
     "insiderBenefits.preferencesUpdated": "Suas preferências foram atualizadas",
     "insiderBenefits.thanksForBeingInsider": "Que bom ter você como Insider do Exercism! Aqui estão algumas configurações extras exclusivas para você.",
-    "insiderBenefits.eligibleToJoin": "Você pode entrar para os Insiders. <link>Comece por aqui.</link>",
+    "insiderBenefits.eligibleToJoin": "Você pode entrar para os Insiders. <insidersLink>Comece por aqui.</insidersLink>",
     "insiderBenefits.exclusiveOptions": "Estas são opções exclusivas para os Insiders do Exercism.",
     "insiderBenefits.donateToExercism": "<0>Faça uma doação ao Exercism</0>  para se tornar um Insider e ter acesso a benefícios como Modo Escuro, Exercism AI, uma experiência sem anúncios e muito mais.",
     "insiderBenefits.successAlt": "Sucesso"
@@ -1972,7 +1972,7 @@
     "testimonialsList.unableToLoadTestimonials": "Não foi possível carregar os depoimentos",
     "testimonialsSummary.testimonials": "Depoimentos",
     "testimonialsSummary.mentoredBy": "Mentoria de",
-    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> na trilha <track>{{track}}</track>",
+    "testimonialsSummary.exerciseInTrack": "<exercise>{{exercise}}</exercise> na trilha <trackName>{{track}}</trackName>",
     "contributionsSummary.contributions": "Contribuições",
     "contributionsSummary.seeYourContributions": "Veja suas contribuições",
     "contributionsSummary.seeHandleContributions": "Veja as contribuições de {{handle}}",
