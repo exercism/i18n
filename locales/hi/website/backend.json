@@ -4560,6 +4560,13 @@
         "not_allowed_yet": "आप अभी पोस्ट की रिपोर्ट नहीं कर सकते।",
         "daily_limit_reached": "आप आज की %{limit} रिपोर्ट की सीमा तक पहुँच चुके हैं।"
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "टेस्ट चलाने पर कुछ चेतावनियाँ मिलीं:",
+      "more_warnings": {
+        "one": "…और %{count} अतिरिक्त चेतावनी।",
+        "other": "…और %{count} अतिरिक्त चेतावनियाँ।"
+      }
     }
   }
 }

@@ -4485,6 +4485,12 @@
         "not_allowed_yet": "まだ投稿を通報できません。",
         "daily_limit_reached": "本日の通報の上限である%{limit}件に達しました。"
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "テストを実行すると、いくつかの警告が出力されました：",
+      "more_warnings": {
+        "other": "…ほかに%{count}件の警告があります。"
+      }
     }
   }
 }

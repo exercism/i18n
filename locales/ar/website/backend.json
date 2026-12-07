@@ -4835,6 +4835,17 @@
         "not_allowed_yet": "لا يمكنك الإبلاغ عن المنشورات بعد.",
         "daily_limit_reached": "لقد بلغت حد اليوم وهو %{limit} بلاغات."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "أسفر تشغيل الاختبارات عن بعض التحذيرات:",
+      "more_warnings": {
+        "zero": "…و%{count} تحذير آخر.",
+        "one": "…و%{count} تحذير آخر.",
+        "two": "…و%{count} تحذيرين آخرين.",
+        "few": "…و%{count} تحذيرات أخرى.",
+        "many": "…و%{count} تحذيرًا آخر.",
+        "other": "…و%{count} تحذير آخر."
+      }
     }
   }
 }

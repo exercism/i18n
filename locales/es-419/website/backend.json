@@ -4631,6 +4631,14 @@
         "not_allowed_yet": "Todavía no puedes reportar publicaciones.",
         "daily_limit_reached": "Has alcanzado el límite de %{limit} reportes de hoy."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "Al ejecutar las pruebas, se produjeron algunas advertencias:",
+      "more_warnings": {
+        "one": "…y %{count} advertencia más.",
+        "many": "…y %{count} advertencias más.",
+        "other": "…y %{count} advertencias más."
+      }
     }
   }
 }

@@ -4485,6 +4485,12 @@
         "not_allowed_yet": "你还不能举报帖子。",
         "daily_limit_reached": "你已达到今天 %{limit} 次举报的上限。"
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "运行测试时产生了一些警告：",
+      "more_warnings": {
+        "other": "……以及另外 %{count} 条警告。"
+      }
     }
   }
 }

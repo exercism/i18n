@@ -4561,6 +4561,13 @@
         "not_allowed_yet": "هنوز نمی‌توانید پست‌ها را گزارش کنید.",
         "daily_limit_reached": "به سقف امروز خود یعنی %{limit} گزارش رسیده‌اید."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "اجرای تست‌ها چند هشدار تولید کرد:",
+      "more_warnings": {
+        "one": "…و %{count} هشدار دیگر.",
+        "other": "…و %{count} هشدار دیگر."
+      }
     }
   }
 }

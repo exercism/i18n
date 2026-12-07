@@ -390,6 +390,8 @@
     "commands.moderation_report_content.errors.daily_limit_reached": "053a20f3d03a718feec4547570cc134b689db2f2",
     "commands.moderation_report_content.errors.not_allowed_yet": "64b3f7faa0cd510090ca750a5288f38dbe04f938",
     "commands.moderation_report_content.errors.own_post": "6c8b7fd89115b973ea2ef713a7ba0ce6115250b0",
+    "commands.submission_test_run_generate_warnings_comment.intro": "04e3051b4be0d780d87a25734900ad6fed6672ea",
+    "commands.submission_test_run_generate_warnings_comment.more_warnings.*": "2b141b18e1140fe2c66e5bcbda6d124cd37bf102",
     "commands.user_github_solution_syncer.create.errors.api_error": "9712c5c8f819d85f756f9b127e77de826fbb0344",
     "commands.user_github_solution_syncer.create.errors.authorization_failed": "2b244187eac46174eb2cc6b250cf142a3db19062",
     "commands.user_github_solution_syncer.create.errors.different_github_account": "39063a53c31496c01ae0a328971b06394d22f1ad",

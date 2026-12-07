@@ -4486,6 +4486,12 @@
         "not_allowed_yet": "你目前還不能檢舉貼文。",
         "daily_limit_reached": "你已達到今天 %{limit} 則檢舉的上限。"
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "執行測試時產生了一些警告：",
+      "more_warnings": {
+        "other": "……還有 %{count} 個警告。"
+      }
     }
   }
 }

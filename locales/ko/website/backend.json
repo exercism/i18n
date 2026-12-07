@@ -4490,6 +4490,12 @@
         "not_allowed_yet": "아직 게시물을 신고할 수 없어요.",
         "daily_limit_reached": "오늘의 신고 한도인 %{limit}건에 도달했어요."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "테스트를 실행했더니 경고가 발생했어요:",
+      "more_warnings": {
+        "other": "…그 외에 경고가 %{count}개 더 있어요."
+      }
     }
   }
 }

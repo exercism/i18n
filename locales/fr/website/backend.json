@@ -4631,6 +4631,14 @@
         "not_allowed_yet": "Tu ne peux pas encore signaler de messages.",
         "daily_limit_reached": "Tu as atteint la limite de %{limit} signalements pour aujourd'hui."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "L'exécution des tests a produit des avertissements :",
+      "more_warnings": {
+        "one": "…et %{count} autre avertissement.",
+        "many": "…et %{count} autres avertissements.",
+        "other": "…et %{count} autres avertissements."
+      }
     }
   }
 }

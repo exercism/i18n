@@ -4561,6 +4561,13 @@
         "not_allowed_yet": "Du kannst noch keine Beiträge melden.",
         "daily_limit_reached": "Du hast das heutige Limit von %{limit} Meldungen erreicht."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "Beim Ausführen der Tests sind einige Warnungen aufgetreten:",
+      "more_warnings": {
+        "one": "…und %{count} weitere Warnung.",
+        "other": "…und %{count} weitere Warnungen."
+      }
     }
   }
 }

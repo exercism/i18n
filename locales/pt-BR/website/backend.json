@@ -4631,6 +4631,14 @@
         "not_allowed_yet": "Você ainda não pode denunciar posts.",
         "daily_limit_reached": "Você atingiu o limite de %{limit} denúncias hoje."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "A execução dos testes gerou alguns avisos:",
+      "more_warnings": {
+        "one": "…e mais %{count} aviso.",
+        "many": "…e mais %{count} avisos.",
+        "other": "…e mais %{count} avisos."
+      }
     }
   }
 }

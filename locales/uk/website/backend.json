@@ -4695,6 +4695,15 @@
         "not_allowed_yet": "Поки що не можна скаржитися на дописи.",
         "daily_limit_reached": "Денний ліміт скарг вичерпано: %{limit}."
       }
+    },
+    "submission_test_run_generate_warnings_comment": {
+      "intro": "Запуск тестів видав кілька попереджень:",
+      "more_warnings": {
+        "one": "…і ще %{count} попередження.",
+        "few": "…і ще %{count} попередження.",
+        "many": "…і ще %{count} попереджень.",
+        "other": "…і ще %{count} попередження."
+      }
     }
   }
 }
