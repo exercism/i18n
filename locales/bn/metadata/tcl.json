@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "অ্যারে ইটারেশন",
   "concept:list-iteration:blurb": "মাল্টি-ভ্যারিয়েবল ও মাল্টি-লিস্ট foreach, lmap, lfilter এবং lseq ব্যবহার করে অ্যারে ইটারেট, ট্রান্সফর্ম, ফিল্টার ও জেনারেট করা শিখুন।",
   "concept:dictionaries:name": "ডিকশনারি",
-  "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট, ইটারেশন, রূপান্তর ও নেস্ট করা শিখুন।",
+  "concept:dictionaries:blurb": "Tcl ডিকশনারি দিয়ে কী (key)-ভ্যালু ম্যাপিং তৈরি, কোয়েরি, আপডেট ও নেস্ট করা শিখুন।",
   "concept:error-handling:name": "এরর হ্যান্ডলিং",
   "concept:error-handling:blurb": "Tcl-এ error, throw, return -code error, try এবং catch ব্যবহার করে কীভাবে এরর তৈরি করবেন, ধরবেন এবং এররের পরে পরিষ্কার করবেন, তা শিখুন।",
   "concept:substrings:name": "সাবস্ট্রিং",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "চাইল্ড ইন্টারপ্রেটার",
   "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias এবং interp share/transfer ব্যবহার করে অবিশ্বস্ত Tcl কোড আলাদা করুন এবং স্যান্ডবক্সে রাখুন।",
   "concept:async-coroutines:name": "অ্যাসিংক করুটিন",
-  "concept:async-coroutines:blurb": "after টাইমার আর chan ইভেন্ট হ্যান্ডলারের সাথে করুটিন মিলিয়ে ধারাবাহিক দেখতে অ্যাসিনক্রোনাস কোড লিখুন।"
+  "concept:async-coroutines:blurb": "after টাইমার আর chan ইভেন্ট হ্যান্ডলারের সাথে করুটিন মিলিয়ে ধারাবাহিক দেখতে অ্যাসিনক্রোনাস কোড লিখুন।",
+  "concept:dictionary-iteration:name": "ডিকশনারি ইটারেশন",
+  "concept:dictionary-iteration:blurb": "dict for, dict map ও dict filter ব্যবহার করে কী (key)-ভ্যালু জোড়ার ওপর ইটারেশন করা এবং ডিকশনারি রূপান্তর করা শিখুন।"
 }

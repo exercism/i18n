@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "Ітерація масиву",
   "concept:list-iteration:blurb": "Навчаємося перебирати, перетворювати, фільтрувати й генерувати масиви за допомогою foreach, lmap, lfilter і lseq з кількома змінними та кількома масивами.",
   "concept:dictionaries:name": "Словники",
-  "concept:dictionaries:blurb": "Навчіться створювати, запитувати, оновлювати, перебирати, перетворювати та вкладати пари ключ-значення за допомогою словників Tcl.",
+  "concept:dictionaries:blurb": "Навчіться створювати, запитувати, оновлювати та вкладати пари ключ-значення за допомогою словників Tcl.",
   "concept:error-handling:name": "Обробка помилок",
   "concept:error-handling:blurb": "Дізнайтеся, як породжувати помилки, перехоплювати їх та виконувати очищення після них у Tcl за допомогою error, throw, return -code error, try і catch.",
   "concept:substrings:name": "Підрядки",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "Дочірні інтерпретатори",
   "concept:child-interpreters:blurb": "Ізолюймо ненадійний код Tcl і виконуймо його в пісочниці за допомогою interp create -safe, interp eval, interp alias та interp share/transfer.",
   "concept:async-coroutines:name": "Асинхронні корутини",
-  "concept:async-coroutines:blurb": "Пишімо асинхронний код, що має вигляд послідовного, поєднуючи корутини з таймерами after та обробниками подій chan."
+  "concept:async-coroutines:blurb": "Пишімо асинхронний код, що має вигляд послідовного, поєднуючи корутини з таймерами after та обробниками подій chan.",
+  "concept:dictionary-iteration:name": "Ітерація словників",
+  "concept:dictionary-iteration:blurb": "Навчіться перебирати пари ключ-значення та перетворювати словники за допомогою dict for, dict map і dict filter."
 }

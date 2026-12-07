@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "Επανάληψη λιστών",
   "concept:list-iteration:blurb": "Μάθε να διατρέχεις, να μετασχηματίζεις, να φιλτράρεις και να δημιουργείς λίστες με πολλαπλές μεταβλητές και πολλαπλές λίστες, χρησιμοποιώντας foreach, lmap, lfilter και lseq.",
   "concept:dictionaries:name": "Λεξικά",
-  "concept:dictionaries:blurb": "Μάθε πώς να δημιουργείς, να αναζητάς, να ενημερώνεις, να διατρέχεις, να μετασχηματίζεις και να εμφωλεύεις αντιστοιχίσεις κλειδιού-τιμής χρησιμοποιώντας τα λεξικά της Tcl.",
+  "concept:dictionaries:blurb": "Μάθε πώς να δημιουργείς, να αναζητάς, να ενημερώνεις και να εμφωλεύεις αντιστοιχίσεις κλειδιού-τιμής χρησιμοποιώντας τα λεξικά της Tcl.",
   "concept:error-handling:name": "Διαχείριση Σφαλμάτων",
   "concept:error-handling:blurb": "Μάθε πώς να πετάς σφάλματα, να τα παγιδεύεις και να καθαρίζεις ό,τι αφήνουν πίσω τους στην Tcl, χρησιμοποιώντας τα error, throw, return -code error, try και catch.",
   "concept:substrings:name": "Υποσυμβολοσειρές",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "Θυγατρικοί Διερμηνευτές",
   "concept:child-interpreters:blurb": "Απομόνωσε και περιόρισε σε ασφαλές περιβάλλον μη αξιόπιστο κώδικα Tcl, χρησιμοποιώντας interp create -safe, interp eval, interp alias και interp share/transfer.",
   "concept:async-coroutines:name": "Ασύγχρονες Συνρουτίνες",
-  "concept:async-coroutines:blurb": "Γράψε ασύγχρονο κώδικα που μοιάζει διαδοχικός, συνδυάζοντας συνρουτίνες με χρονόμετρα του after και χειριστές συμβάντων του chan."
+  "concept:async-coroutines:blurb": "Γράψε ασύγχρονο κώδικα που μοιάζει διαδοχικός, συνδυάζοντας συνρουτίνες με χρονόμετρα του after και χειριστές συμβάντων του chan.",
+  "concept:dictionary-iteration:name": "Επανάληψη Λεξικού",
+  "concept:dictionary-iteration:blurb": "Μάθε πώς να διατρέχεις ζεύγη κλειδιού-τιμής και να μετασχηματίζεις λεξικά χρησιμοποιώντας τα dict for, dict map και dict filter."
 }

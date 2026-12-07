@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "Itération sur les listes",
   "concept:list-iteration:blurb": "Apprends à itérer, transformer, filtrer et générer des listes grâce à foreach avec plusieurs variables et plusieurs listes, ainsi qu'à lmap, lfilter et lseq.",
   "concept:dictionaries:name": "Dictionnaires",
-  "concept:dictionaries:blurb": "Apprends à créer, interroger, mettre à jour, parcourir, transformer et imbriquer des associations clé-valeur avec les dictionnaires Tcl.",
+  "concept:dictionaries:blurb": "Apprends à créer, interroger, mettre à jour et imbriquer des associations clé-valeur avec les dictionnaires Tcl.",
   "concept:error-handling:name": "Gestion des erreurs",
   "concept:error-handling:blurb": "Apprends à lever et à intercepter des erreurs en Tcl, et à nettoyer après elles, avec error, throw, return -code error, try et catch.",
   "concept:substrings:name": "Sous-chaînes",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "Interprètes enfants",
   "concept:child-interpreters:blurb": "Isole et confine dans un bac à sable du code Tcl non fiable à l'aide de `interp create -safe`, `interp eval`, `interp alias` et `interp share/transfer`.",
   "concept:async-coroutines:name": "Coroutines asynchrones",
-  "concept:async-coroutines:blurb": "Écris du code asynchrone d'apparence séquentielle en combinant les coroutines avec les minuteries after et les gestionnaires d'événements chan."
+  "concept:async-coroutines:blurb": "Écris du code asynchrone d'apparence séquentielle en combinant les coroutines avec les minuteries after et les gestionnaires d'événements chan.",
+  "concept:dictionary-iteration:name": "Itération sur les dictionnaires",
+  "concept:dictionary-iteration:blurb": "Apprends à parcourir des paires clé-valeur et à transformer des dictionnaires avec dict for, dict map et dict filter."
 }

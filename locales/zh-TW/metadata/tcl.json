@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "陣列疊代",
   "concept:list-iteration:blurb": "學習如何使用多變數和多串列的 foreach、lmap、lfilter 與 lseq 來疊代、轉換、篩選和產生陣列。",
   "concept:dictionaries:name": "字典",
-  "concept:dictionaries:blurb": "學習如何使用 Tcl 字典建立、查詢、更新、疊代與轉換鍵值對應，並將這些對應巢狀組合起來。",
+  "concept:dictionaries:blurb": "學習如何使用 Tcl 字典建立、查詢、更新鍵值對應，並將這些對應巢狀組合起來。",
   "concept:error-handling:name": "錯誤處理",
   "concept:error-handling:blurb": "學習在 Tcl 中如何使用 error、throw、return -code error、try 和 catch 來引發、捕捉錯誤，並在錯誤發生後進行清理。",
   "concept:substrings:name": "子字串",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "子翻譯員",
   "concept:child-interpreters:blurb": "使用 interp create -safe、interp eval、interp alias 與 interp share/transfer 隔離不受信任的 Tcl 程式碼，並將它限制在沙箱中執行。",
   "concept:async-coroutines:name": "非同步協程",
-  "concept:async-coroutines:blurb": "結合協程、`after`計時器與`chan`事件處理器，寫出看起來循序執行的非同步程式碼。"
+  "concept:async-coroutines:blurb": "結合協程、`after`計時器與`chan`事件處理器，寫出看起來循序執行的非同步程式碼。",
+  "concept:dictionary-iteration:name": "字典疊代",
+  "concept:dictionary-iteration:blurb": "學習如何疊代鍵值對，並使用`dict for`、`dict map`和`dict filter`轉換字典。"
 }

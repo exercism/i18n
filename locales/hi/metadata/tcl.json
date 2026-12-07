@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "ऐरे इटरेशन",
   "concept:list-iteration:blurb": "बहु-वेरिएबल और बहु-ऐरे वाले foreach, lmap, lfilter और lseq की मदद से ऐरे पर इटरेशन करना, उन्हें बदलना, फिल्टर करना और नए ऐरे बनाना सीखिए।",
   "concept:dictionaries:name": "डिक्शनरी",
-  "concept:dictionaries:blurb": "Tcl डिक्शनरी का उपयोग करके की-वैल्यू मैपिंग बनाना, क्वेरी करना, अपडेट करना, इटरेशन करना, ट्रांसफॉर्म करना और नेस्ट करना सीखिए।",
+  "concept:dictionaries:blurb": "Tcl डिक्शनरी का उपयोग करके की-वैल्यू मैपिंग बनाना, क्वेरी करना, अपडेट करना और नेस्ट करना सीखिए।",
   "concept:error-handling:name": "एरर हैंडलिंग",
   "concept:error-handling:blurb": "Tcl में error, throw, return -code error, try और catch की मदद से एरर उत्पन्न करना, एरर पकड़ना और एरर के बाद सफाई करना सीखिए।",
   "concept:substrings:name": "सबस्ट्रिंग",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "चाइल्ड इंटरप्रेटर",
   "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias और interp share/transfer की मदद से अविश्वसनीय Tcl कोड को अलग-थलग कीजिए और सैंडबॉक्स में सीमित कीजिए।",
   "concept:async-coroutines:name": "एसिंक कोरूटीन",
-  "concept:async-coroutines:blurb": "कोरूटीन को after टाइमर और chan इवेंट हैंडलर के साथ जोड़कर ऐसा एसिंक कोड लिखिए जो क्रम से चलता हुआ लगे।"
+  "concept:async-coroutines:blurb": "कोरूटीन को after टाइमर और chan इवेंट हैंडलर के साथ जोड़कर ऐसा एसिंक कोड लिखिए जो क्रम से चलता हुआ लगे।",
+  "concept:dictionary-iteration:name": "डिक्शनरी इटरेशन",
+  "concept:dictionary-iteration:blurb": "dict for, dict map और dict filter का उपयोग करके की-वैल्यू जोड़ों पर इटरेशन करना और डिक्शनरी को ट्रांसफॉर्म करना सीखिए।"
 }

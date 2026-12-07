@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "تكرار المصفوفات",
   "concept:list-iteration:blurb": "تعلّم كيفية التكرار عبر المصفوفات وتحويلها وترشيحها وإنشائها باستخدام `foreach` متعدد المتغيرات والمصفوفات، و`lmap`، و`lfilter`، و`lseq`.",
   "concept:dictionaries:name": "القواميس",
-  "concept:dictionaries:blurb": "تعلّم كيفية إنشاء تعيينات المفتاح والقيمة واستعلامها وتحديثها والتكرار عليها وتحويلها وتداخلها باستخدام قواميس Tcl.",
+  "concept:dictionaries:blurb": "تعلّم كيفية إنشاء تعيينات المفتاح والقيمة واستعلامها وتحديثها وتداخلها باستخدام قواميس Tcl.",
   "concept:error-handling:name": "معالجة الأخطاء",
   "concept:error-handling:blurb": "تعلّم كيفية رفع الأخطاء والتقاطها وتنظيف ما تخلفه في Tcl باستخدام `error` و`throw` و`return -code error` و`try` و`catch`.",
   "concept:substrings:name": "السلاسل النصية الفرعية",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "المفسّرات الفرعية",
   "concept:child-interpreters:blurb": "اعزل كود Tcl غير الموثوق به واحصره في بيئة معزولة باستخدام `interp create -safe` و`interp eval` و`interp alias` و`interp share/transfer`.",
   "concept:async-coroutines:name": "الروتينات غير المتزامنة",
-  "concept:async-coroutines:blurb": "اكتب كودًا غير متزامن يبدو متسلسلًا من خلال الجمع بين الروتينات ومؤقتات `after` ومعالجات أحداث `chan`."
+  "concept:async-coroutines:blurb": "اكتب كودًا غير متزامن يبدو متسلسلًا من خلال الجمع بين الروتينات ومؤقتات `after` ومعالجات أحداث `chan`.",
+  "concept:dictionary-iteration:name": "التكرار على القواميس",
+  "concept:dictionary-iteration:blurb": "تعلّم كيفية التكرار على أزواج المفتاح والقيمة وتحويل القواميس باستخدام `dict for` و`dict map` و`dict filter`."
 }

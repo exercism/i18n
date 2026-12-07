@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "Iteración de listas",
   "concept:list-iteration:blurb": "Aprende a iterar, transformar, filtrar y generar listas con foreach, lmap, lfilter y lseq, incluido el uso con varias variables y varias listas.",
   "concept:dictionaries:name": "Diccionarios",
-  "concept:dictionaries:blurb": "Aprende a crear, consultar, actualizar, recorrer, transformar y anidar asignaciones clave-valor con los diccionarios de Tcl.",
+  "concept:dictionaries:blurb": "Aprende a crear, consultar, actualizar y anidar asignaciones clave-valor con los diccionarios de Tcl.",
   "concept:error-handling:name": "Gestión de errores",
   "concept:error-handling:blurb": "Aprende a lanzar, capturar y limpiar errores en Tcl usando error, throw, return -code error, try y catch.",
   "concept:substrings:name": "Subcadenas",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "Intérpretes hijos",
   "concept:child-interpreters:blurb": "Aísla y confina en un entorno seguro el código Tcl que no es de confianza usando interp create -safe, interp eval, interp alias e interp share/transfer.",
   "concept:async-coroutines:name": "Corrutinas asíncronas",
-  "concept:async-coroutines:blurb": "Escribe código asíncrono que parezca secuencial combinando corrutinas con temporizadores after y manejadores de eventos chan."
+  "concept:async-coroutines:blurb": "Escribe código asíncrono que parezca secuencial combinando corrutinas con temporizadores after y manejadores de eventos chan.",
+  "concept:dictionary-iteration:name": "Iteración de diccionarios",
+  "concept:dictionary-iteration:blurb": "Aprende a iterar sobre pares clave-valor y a transformar diccionarios con dict for, dict map y dict filter."
 }

@@ -699,8 +699,15 @@ This page is generated from [the index](../../json/ar/tcl.json) by `scripts/buil
 
 ### Dictionaries (القواميس)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/ar/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/ar/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/ar/content/ba/f5/6de97919057f0c7e50505d2524d8d831de2a.md)
+  - [`4da85db3a2`](../../../locales/ar/content/4d/a8/5db3a22ae06b7a452557f0ca774f37239637.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/ar/content/63/dc/901e21c5ea22093398f06c67aee230493174.md)
+  - [`35799bc440`](../../../locales/ar/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
+
+### Dictionary Iteration (التكرار على القواميس)
+
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/introduction.md)): [Latest](../../../locales/ar/content/73/17/54b15271eae8e7c5aae36faff4871d7cb85a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/about.md)): [Latest](../../../locales/ar/content/25/37/1aefc3f7d168b826424105f71f6c6ffcd98b.md)
 
 ### Dynamic Evaluation (التقييم الديناميكي)
 

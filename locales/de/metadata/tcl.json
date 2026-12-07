@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "Listeniteration",
   "concept:list-iteration:blurb": "Lerne, Listen mit foreach, lmap, lfilter und lseq zu iterieren, zu transformieren, zu filtern und zu erzeugen, auch über mehrere Variablen und mehrere Listen hinweg.",
   "concept:dictionaries:name": "Wörterbücher",
-  "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst, durchläufst, transformierst und verschachtelst.",
+  "concept:dictionaries:blurb": "Lerne, wie du mit Tcl-Wörterbüchern Schlüssel-Wert-Zuordnungen erstellst, abfragst, aktualisierst und verschachtelst.",
   "concept:error-handling:name": "Fehlerbehandlung",
   "concept:error-handling:blurb": "Lerne, wie du in Tcl mit error, throw, return -code error, try und catch Fehler auslöst, abfängst und danach aufräumst.",
   "concept:substrings:name": "Substrings",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "Untergeordnete Interpreter",
   "concept:child-interpreters:blurb": "Isoliere nicht vertrauenswürdigen Tcl-Code und schirme ihn mit interp create -safe, interp eval, interp alias und interp share/transfer ab.",
   "concept:async-coroutines:name": "Asynchrone Coroutinen",
-  "concept:async-coroutines:blurb": "Schreib asynchronen Code, der wie sequenziell aussieht, indem du Coroutinen mit after-Timern und chan-Event-Handlern kombinierst."
+  "concept:async-coroutines:blurb": "Schreib asynchronen Code, der wie sequenziell aussieht, indem du Coroutinen mit after-Timern und chan-Event-Handlern kombinierst.",
+  "concept:dictionary-iteration:name": "Wörterbuchiteration",
+  "concept:dictionary-iteration:blurb": "Lerne, wie du über Schlüssel-Wert-Paare iterierst und Wörterbücher mit dict for, dict map und dict filter transformierst."
 }

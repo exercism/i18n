@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "数组迭代",
   "concept:list-iteration:blurb": "学习如何使用支持多个变量和多个数组的 foreach、lmap、lfilter 和 lseq 来迭代、转换、过滤和生成数组。",
   "concept:dictionaries:name": "字典",
-  "concept:dictionaries:blurb": "学习如何使用 Tcl 字典创建、查询、更新、迭代、转换和嵌套键值映射。",
+  "concept:dictionaries:blurb": "学习如何使用 Tcl 字典创建、查询、更新和嵌套键值映射。",
   "concept:error-handling:name": "错误处理",
   "concept:error-handling:blurb": "学习如何在 Tcl 中使用 error、throw、return -code error、try 和 catch 来抛出、捕获错误，并在错误发生后做好清理。",
   "concept:substrings:name": "子字符串",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "子解释器",
   "concept:child-interpreters:blurb": "使用 interp create -safe、interp eval、interp alias 和 interp share/transfer 隔离不受信任的 Tcl 代码，并将其限制在沙箱中。",
   "concept:async-coroutines:name": "异步协程",
-  "concept:async-coroutines:blurb": "将协程与 after 定时器和 chan 事件处理器结合起来，编写看起来像顺序执行的异步代码。"
+  "concept:async-coroutines:blurb": "将协程与 after 定时器和 chan 事件处理器结合起来，编写看起来像顺序执行的异步代码。",
+  "concept:dictionary-iteration:name": "字典迭代",
+  "concept:dictionary-iteration:blurb": "学习如何使用 dict for、dict map 和 dict filter 迭代键值对并转换字典。"
 }

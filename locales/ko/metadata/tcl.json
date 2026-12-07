@@ -440,7 +440,7 @@
   "concept:list-iteration:name": "배열 순회",
   "concept:list-iteration:blurb": "여러 변수와 여러 배열을 다루는 foreach, lmap, lfilter, lseq를 사용해 배열을 순회하고 변환하고 필터링하고 생성하는 방법을 배워요.",
   "concept:dictionaries:name": "딕셔너리",
-  "concept:dictionaries:blurb": "Tcl 딕셔너리로 키-값 매핑을 만들고 조회하고 갱신하고 반복하고 변환하고 중첩하는 방법을 배워요.",
+  "concept:dictionaries:blurb": "Tcl 딕셔너리로 키-값 매핑을 만들고 조회하고 갱신하고 중첩하는 방법을 배워요.",
   "concept:error-handling:name": "오류 처리",
   "concept:error-handling:blurb": "error, throw, return -code error, try, catch를 활용해 Tcl에서 오류를 발생시키고, 잡아내고, 수습하는 방법을 배워요.",
   "concept:substrings:name": "부분 문자열",
@@ -492,5 +492,7 @@
   "concept:child-interpreters:name": "자식 인터프리터",
   "concept:child-interpreters:blurb": "interp create -safe, interp eval, interp alias, interp share/transfer를 사용해 신뢰할 수 없는 Tcl 코드를 격리하고 샌드박스 환경에서 실행해요.",
   "concept:async-coroutines:name": "비동기 코루틴",
-  "concept:async-coroutines:blurb": "코루틴을 after 타이머, chan 이벤트 핸들러와 조합해서 순차적으로 보이는 비동기 코드를 작성해요."
+  "concept:async-coroutines:blurb": "코루틴을 after 타이머, chan 이벤트 핸들러와 조합해서 순차적으로 보이는 비동기 코드를 작성해요.",
+  "concept:dictionary-iteration:name": "딕셔너리 순회",
+  "concept:dictionary-iteration:blurb": "dict for, dict map, dict filter를 사용해 키-값 쌍을 순회하고 딕셔너리를 변환하는 방법을 배워요."
 }
