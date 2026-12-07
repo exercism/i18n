@@ -549,8 +549,10 @@ This page is generated from [the index](../../json/ja/bash.json) by `scripts/bui
 
 ### Pipelines and Command Lists (パイプラインとコマンドリスト)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/introduction.md)): [Latest](../../../locales/ja/content/0f/09/bfed494c6b725b060b6f5780a6beba7bff66.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/about.md)): [Latest](../../../locales/ja/content/0b/11/77c27e20cd524e02da3a851bf66ad24b6f29.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/introduction.md)): [Latest](../../../locales/ja/content/b9/d1/c9402863b5e7739a37ec960493108fb61cd9.md)
+  - [`0f09bfed49`](../../../locales/ja/content/0f/09/bfed494c6b725b060b6f5780a6beba7bff66.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/about.md)): [Latest](../../../locales/ja/content/e5/2e/9834916b87403f0e22da959ec2f619783b85.md)
+  - [`0b1177c27e`](../../../locales/ja/content/0b/11/77c27e20cd524e02da3a851bf66ad24b6f29.md)
 
 ### Redirection (リダイレクト)
 
