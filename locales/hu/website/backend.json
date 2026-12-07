@@ -71,7 +71,10 @@
       "moderation_user_not_found": "Nem található felhasználó ezzel a felhasználónévvel.",
       "moderation_user_cannot_be_restricted": "Ezt a felhasználót nem lehet korlátozni.",
       "moderation_invalid_domain": "Adj meg egy domaint, például example.com.",
-      "moderation_domain_not_blocked": "Ez a domain már nincs letiltva."
+      "moderation_domain_not_blocked": "Ez a domain már nincs letiltva.",
+      "mentor_request_lock_limit_reached": "Már elérted a zárolt mentorálási kérések maximális számát. Fejezz be vagy oldj fel egyet, mielőtt újba kezdenél.",
+      "mentor_request_comment_blank": "Kérjük, írd meg a mentorodnak, miben szeretnél segítséget.",
+      "password_not_set": "A fiókodhoz még nincs jelszó. Beállításához jelentkezz ki, és a bejelentkező oldalon használd az „Elfelejtetted a jelszavad?” lehetőséget."
     }
   },
   "about": {

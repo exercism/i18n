@@ -71,7 +71,10 @@
       "moderation_user_not_found": "Aucun utilisateur ne correspond à ce nom d'utilisateur.",
       "moderation_user_cannot_be_restricted": "Cet utilisateur ne peut pas être restreint.",
       "moderation_invalid_domain": "Saisis un domaine tel que example.com.",
-      "moderation_domain_not_blocked": "Ce domaine n'est plus bloqué."
+      "moderation_domain_not_blocked": "Ce domaine n'est plus bloqué.",
+      "mentor_request_lock_limit_reached": "Tu as déjà atteint le nombre maximal de demandes de mentorat verrouillées. Termine ou libère-en une avant d'en commencer une autre.",
+      "mentor_request_comment_blank": "Dis à ton mentor sur quoi tu aimerais être aidé.",
+      "password_not_set": "Ton compte n'a pas encore de mot de passe. Pour en définir un, déconnecte-toi et utilise « Mot de passe oublié ? » sur la page de connexion."
     }
   },
   "components": {

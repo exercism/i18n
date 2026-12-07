@@ -71,7 +71,10 @@
       "moderation_user_not_found": "Es konnte kein Nutzer mit diesem Benutzernamen gefunden werden.",
       "moderation_user_cannot_be_restricted": "Dieser Nutzer kann nicht eingeschränkt werden.",
       "moderation_invalid_domain": "Gib eine Domain wie example.com ein.",
-      "moderation_domain_not_blocked": "Diese Domain ist nicht mehr blockiert."
+      "moderation_domain_not_blocked": "Diese Domain ist nicht mehr blockiert.",
+      "mentor_request_lock_limit_reached": "Du hast bereits die maximale Anzahl an Mentor-Anfragen gesperrt. Schließe eine ab oder gib eine frei, bevor du eine neue startest.",
+      "mentor_request_comment_blank": "Bitte sag deinem Mentor, womit du Hilfe brauchst.",
+      "password_not_set": "Dein Konto hat noch kein Passwort. Um eines festzulegen, melde dich ab und nutze „Passwort vergessen?“ auf der Anmeldeseite."
     }
   },
   "devise": {

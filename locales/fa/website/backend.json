@@ -71,7 +71,10 @@
       "moderation_user_not_found": "کاربری با آن نام کاربری پیدا نشد.",
       "moderation_user_cannot_be_restricted": "آن کاربر را نمی‌توان محدود کرد.",
       "moderation_invalid_domain": "دامنه‌ای مانند example.com وارد کنید.",
-      "moderation_domain_not_blocked": "آن دامنه دیگر مسدود نیست."
+      "moderation_domain_not_blocked": "آن دامنه دیگر مسدود نیست.",
+      "mentor_request_lock_limit_reached": "شما از قبل به حداکثر تعداد درخواست‌های منتور قفل‌شده رسیده‌اید. پیش از شروع یکی دیگر، یکی را تمام کنید یا آزادش کنید.",
+      "mentor_request_comment_blank": "لطفاً به منتور خود بگویید در چه زمینه‌ای می‌خواهید کمک بگیرید.",
+      "password_not_set": "حساب شما هنوز رمز عبور ندارد. برای تعیین رمز عبور، از حساب خود خارج شوید و در صفحه‌ی ورود از گزینه‌ی «رمز عبور خود را فراموش کرده‌اید؟» استفاده کنید."
     }
   },
   "jiki": {

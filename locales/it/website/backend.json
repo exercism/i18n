@@ -71,7 +71,10 @@
       "moderation_user_not_found": "Impossibile trovare un utente con quel handle.",
       "moderation_user_cannot_be_restricted": "Quell'utente non può essere limitato.",
       "moderation_invalid_domain": "Inserisci un dominio come example.com.",
-      "moderation_domain_not_blocked": "Quel dominio non è più bloccato."
+      "moderation_domain_not_blocked": "Quel dominio non è più bloccato.",
+      "mentor_request_lock_limit_reached": "Hai già il numero massimo di richieste di mentoring bloccate. Concludine o liberane una prima di iniziarne un'altra.",
+      "mentor_request_comment_blank": "Spiega al tuo mentore in cosa vorresti essere aiutato.",
+      "password_not_set": "Il tuo account non ha ancora una password. Per impostarne una, esci e usa \"Password dimenticata?\" nella pagina di accesso."
     }
   },
   "tracks": {

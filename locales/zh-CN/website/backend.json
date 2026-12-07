@@ -71,7 +71,10 @@
       "moderation_user_not_found": "找不到使用该用户名的用户。",
       "moderation_user_cannot_be_restricted": "该用户不能被限制。",
       "moderation_invalid_domain": "请输入域名，例如 example.com。",
-      "moderation_domain_not_blocked": "该域名已不再被屏蔽。"
+      "moderation_domain_not_blocked": "该域名已不再被屏蔽。",
+      "mentor_request_lock_limit_reached": "你锁定的导师请求数量已达上限。请先完成或释放其中一个，再发起新的请求。",
+      "mentor_request_comment_blank": "请告诉导师你希望获得哪些方面的帮助。",
+      "password_not_set": "你的账户还没有设置密码。要设置密码，请退出登录，然后在登录页面使用“忘记密码？”。"
     }
   },
   "devise": {

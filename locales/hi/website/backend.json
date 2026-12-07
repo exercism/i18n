@@ -71,7 +71,10 @@
       "moderation_user_not_found": "इस हैंडल का कोई यूज़र नहीं मिला।",
       "moderation_user_cannot_be_restricted": "उस यूज़र पर प्रतिबंध नहीं लगाया जा सकता।",
       "moderation_invalid_domain": "example.com जैसा कोई डोमेन डालें।",
-      "moderation_domain_not_blocked": "वह डोमेन अब ब्लॉक नहीं है।"
+      "moderation_domain_not_blocked": "वह डोमेन अब ब्लॉक नहीं है।",
+      "mentor_request_lock_limit_reached": "आपके पास पहले से अधिकतम संख्या में मेंटर अनुरोध लॉक हैं। नया अनुरोध शुरू करने से पहले उनमें से एक पूरा कीजिए या छोड़ दीजिए।",
+      "mentor_request_comment_blank": "कृपया अपने मेंटर को बताइए कि आपको किस चीज़ में मदद चाहिए।",
+      "password_not_set": "आपके खाते में अभी कोई पासवर्ड नहीं है। पासवर्ड सेट करने के लिए साइन आउट कीजिए और साइन-इन पेज पर \"पासवर्ड भूल गए?\" का इस्तेमाल कीजिए।"
     }
   },
   "devise": {

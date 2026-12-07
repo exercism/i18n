@@ -71,7 +71,10 @@
       "moderation_user_not_found": "Não foi possível encontrar um utilizador com esse nome de utilizador.",
       "moderation_user_cannot_be_restricted": "Esse utilizador não pode ser restringido.",
       "moderation_invalid_domain": "Introduz um domínio como example.com.",
-      "moderation_domain_not_blocked": "Esse domínio já não está bloqueado."
+      "moderation_domain_not_blocked": "Esse domínio já não está bloqueado.",
+      "mentor_request_lock_limit_reached": "Já tens o número máximo de pedidos de mentoria bloqueados. Termina ou liberta um antes de começares outro.",
+      "mentor_request_comment_blank": "Diz ao teu mentor em que gostarias de receber ajuda.",
+      "password_not_set": "A tua conta ainda não tem palavra-passe. Para definires uma, termina sessão e usa «Esqueceste-te da palavra-passe?» na página de início de sessão."
     }
   },
   "components": {

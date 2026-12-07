@@ -71,7 +71,10 @@
       "moderation_user_not_found": "تعذّر العثور على مستخدم بهذا المعرّف.",
       "moderation_user_cannot_be_restricted": "لا يمكن تقييد هذا المستخدم.",
       "moderation_invalid_domain": "أدخل نطاقًا مثل example.com.",
-      "moderation_domain_not_blocked": "لم يعد هذا النطاق محظورًا."
+      "moderation_domain_not_blocked": "لم يعد هذا النطاق محظورًا.",
+      "mentor_request_lock_limit_reached": "لقد وصلت بالفعل إلى الحد الأقصى لطلبات الإرشاد المقفلة. أنهِ أحدها أو حرّره قبل بدء طلب آخر.",
+      "mentor_request_comment_blank": "من فضلك أخبر مرشدك بما تريد المساعدة فيه.",
+      "password_not_set": "لا يحتوي حسابك على كلمة مرور بعد. لتعيين واحدة، سجّل الخروج واستخدم \"هل نسيت كلمة المرور؟\" في صفحة تسجيل الدخول."
     }
   },
   "components": {
