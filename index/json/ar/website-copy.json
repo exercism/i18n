@@ -30,6 +30,7 @@
     "analyzer-comments/csharp/general/convert_field_to_const.md": ["656128b1356516d9cf687a1918a10fc1fc821bb9"],
     "analyzer-comments/csharp/general/convert_variable_to_const.md": ["33c60a94480f7f3d62ca231fdfbf30a8f06ddec0"],
     "analyzer-comments/csharp/general/do_not_assign_and_return.md": ["5c4fda43f56755147198966eee5218495c41776d"],
+    "analyzer-comments/csharp/general/do_not_use_linq.md": ["424daf842d5725a34ace59b4c9ad3bad29286589"],
     "analyzer-comments/csharp/general/do_not_use_nested_if_statement.md": ["4c4a426e73b9444929c0566452e1812814c2e368"],
     "analyzer-comments/csharp/general/do_not_write_to_console.md": ["fc8a66f36a4a70af5cc0b84b92c8eb222258c14c"],
     "analyzer-comments/csharp/general/has_compile_errors.md": ["e8a2270057c5926728d34b52290457a9614c1c33"],
