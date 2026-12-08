@@ -908,7 +908,8 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Dictionary Iteration (Ітерація словників)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/introduction.md)): [Latest](../../../locales/uk/content/73/17/54b15271eae8e7c5aae36faff4871d7cb85a.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/introduction.md)): [Latest](../../../locales/uk/content/79/82/6d4511873ff58789d232290dd73c49b79003.md)
+  - [`731754b152`](../../../locales/uk/content/73/17/54b15271eae8e7c5aae36faff4871d7cb85a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/about.md)): [Latest](../../../locales/uk/content/25/37/1aefc3f7d168b826424105f71f6c6ffcd98b.md)
 
 ### Dynamic Evaluation (Динамічне обчислення)
@@ -939,7 +940,8 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Files and Paths (Файли та шляхи)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/uk/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/uk/content/11/25/3a889a3187c446514b8775f75f13d727ce98.md)
+  - [`f43e3621a4`](../../../locales/uk/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/about.md)): [Latest](../../../locales/uk/content/ed/64/a18ed645dae8158a20a9e363492d78677592.md)
 
 ### Glob Matching (Зіставлення за шаблонами glob)
@@ -1013,8 +1015,10 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Regular Expressions (Регулярні вирази)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/introduction.md)): [Latest](../../../locales/uk/content/f4/16/4f7eaefc247a611c4723f258e4a0407d94f0.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/about.md)): [Latest](../../../locales/uk/content/8d/d1/fdc026cc355780f2a0ff809751dacec81c03.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/introduction.md)): [Latest](../../../locales/uk/content/7a/96/4656bff439adc7ccc681d5a307b31a61ff18.md)
+  - [`f4164f7eae`](../../../locales/uk/content/f4/16/4f7eaefc247a611c4723f258e4a0407d94f0.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/about.md)): [Latest](../../../locales/uk/content/00/89/e4fb7d9db440512e649e177777e47784f505.md)
+  - [`8dd1fdc026`](../../../locales/uk/content/8d/d1/fdc026cc355780f2a0ff809751dacec81c03.md)
 
 ### String Comparison (Порівняння рядків тексту)
 
