@@ -1223,8 +1223,8 @@ This page is generated from [the index](../../json/fa/python.json) by `scripts/b
 
 ### Testing on the Python track (آزمون‌نویسی در مسیر Python)
 
-- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
-  - [`8c01c52481`](../../../locales/fa/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
+- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
+  - [`01ab99214d`](../../../locales/fa/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
 
 ### Useful Python resources (منابع مفید Python)
 
@@ -1232,7 +1232,8 @@ This page is generated from [the index](../../json/fa/python.json) by `scripts/b
 
 ### Useful tools for local development (ابزارهای مفید برای توسعه‌ی محلی)
 
-- `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/fa/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
+- `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/fa/content/38/e3/7a0afa8def8b1a61002f2fe51e56dbacc58a.md)
+  - [`11713826c1`](../../../locales/fa/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
 
 ## Shared exercise docs
 

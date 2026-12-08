@@ -1223,8 +1223,8 @@ This page is generated from [the index](../../json/es-ES/python.json) by `script
 
 ### Testing on the Python track (Cómo probar en el track de Python)
 
-- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/es-ES/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
-  - [`8c01c52481`](../../../locales/es-ES/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
+- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/es-ES/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
+  - [`01ab99214d`](../../../locales/es-ES/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
 
 ### Useful Python resources (Recursos útiles sobre Python)
 
@@ -1232,7 +1232,8 @@ This page is generated from [the index](../../json/es-ES/python.json) by `script
 
 ### Useful tools for local development (Herramientas útiles para el desarrollo local)
 
-- `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/es-ES/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
+- `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/es-ES/content/38/e3/7a0afa8def8b1a61002f2fe51e56dbacc58a.md)
+  - [`11713826c1`](../../../locales/es-ES/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
 
 ## Shared exercise docs
 
