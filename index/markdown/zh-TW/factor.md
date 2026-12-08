@@ -615,10 +615,13 @@ This page is generated from [the index](../../json/zh-TW/factor.json) by `script
 
 ### Bering Bearings (白令方位)
 
-- `instructions.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/11/d8/bef22fd74b297c21de0bf86a7fb2799debe6.md)
-- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/57/3d/ae60c95f0845a2cbee9cd41799623229bb6b.md)
+- `instructions.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/15/a6/33901ecb4836ca01678ada93b63edf06cbb5.md)
+  - [`11d8bef22f`](../../../locales/zh-TW/content/11/d8/bef22fd74b297c21de0bf86a7fb2799debe6.md)
+- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/7d/55/db81ff3eee6dc3092697958d7ac7daa8ab41.md)
+  - [`573dae60c9`](../../../locales/zh-TW/content/57/3d/ae60c95f0845a2cbee9cd41799623229bb6b.md)
   - [`81e1883c2a`](../../../locales/zh-TW/content/81/e1/883c2affc9904026bbe3b566b89dd66e7921.md)
-- `hints.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/f1/4d/fd83a08b5d9454f53a7fb2e62cc786056d98.md)
+- `hints.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/bering-bearings/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/b1/70/b560c76a274798e7dfa65fcda974e01519b4.md)
+  - [`f14dfd83a0`](../../../locales/zh-TW/content/f1/4d/fd83a08b5d9454f53a7fb2e62cc786056d98.md)
   - [`b6fc452065`](../../../locales/zh-TW/content/b6/fc/452065d99850e9511b68a0eefbde0dec349f.md)
 
 ### Boardwalk Games (海濱木棧道遊戲)
@@ -683,9 +686,12 @@ This page is generated from [the index](../../json/zh-TW/factor.json) by `script
 
 ### Cricket Oval (板球橢圓球場)
 
-- `instructions.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0a/81/95a293b9976185bd60d3d9f9552aef6d52d8.md)
-- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ad/2e/f3da1db64904877f9e4dae5fc92bcc393617.md)
-- `hints.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/21/60/cfeccaccb3749eb78990637b5ea71490d4d5.md)
+- `instructions.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/51/6a/e68f462698225ca385b2ce7f52678210bf62.md)
+  - [`0a8195a293`](../../../locales/zh-TW/content/0a/81/95a293b9976185bd60d3d9f9552aef6d52d8.md)
+- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/42/7d/eefa1af8db2dd4f7a77377419aec2a13284b.md)
+  - [`ad2ef3da1d`](../../../locales/zh-TW/content/ad/2e/f3da1db64904877f9e4dae5fc92bcc393617.md)
+- `hints.md` ([English](https://github.com/exercism/factor/blob/main/exercises/concept/cricket-oval/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/7a/fd/88f7e63af793cc18868431d531e9100e56ad.md)
+  - [`2160cfecca`](../../../locales/zh-TW/content/21/60/cfeccaccb3749eb78990637b5ea71490d4d5.md)
 
 ### Currency Conversion (貨幣轉換)
 
@@ -1018,8 +1024,10 @@ This page is generated from [the index](../../json/zh-TW/factor.json) by `script
 
 ### Math Functions (數學函式)
 
-- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/concepts/math-functions/introduction.md)): [Latest](../../../locales/zh-TW/content/d9/f7/8ca478f0592a291f699576de00b32b6f3230.md)
-- `about.md` ([English](https://github.com/exercism/factor/blob/main/concepts/math-functions/about.md)): [Latest](../../../locales/zh-TW/content/bb/7b/e4f8e4b844f94f31944929174cb2d454b654.md)
+- `introduction.md` ([English](https://github.com/exercism/factor/blob/main/concepts/math-functions/introduction.md)): [Latest](../../../locales/zh-TW/content/2a/ac/b9e36a9450863ed418bc15a4420c58198baa.md)
+  - [`d9f78ca478`](../../../locales/zh-TW/content/d9/f7/8ca478f0592a291f699576de00b32b6f3230.md)
+- `about.md` ([English](https://github.com/exercism/factor/blob/main/concepts/math-functions/about.md)): [Latest](../../../locales/zh-TW/content/4b/7d/23269e75be8117102cf8d33131b96eb170f0.md)
+  - [`bb7be4f8e4`](../../../locales/zh-TW/content/bb/7b/e4f8e4b844f94f31944929174cb2d454b654.md)
 
 ### Mutation (變異)
 
