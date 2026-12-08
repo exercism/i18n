@@ -1254,8 +1254,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Стати Insider, щоб отримати необмежені розмови на кожній вправі.",
     "insidersUpsellModal.fundedByDonations": "Exercism фінансується завдяки пожертвам. <strong>{{amount}}</strong> на місяць зберігає Exercism безкоштовним для всіх і відкриває AI-асистент, темний режим, роботу без реклами та багато іншого.",
     "insidersUpsellModal.changeOrCancel": "Пожертву можна змінити або скасувати будь-коли в налаштуваннях.",
-    "insidersUpsellModal.becomeAnInsider": "Стати Insider",
-    "insidersUpsellModal.broughtStraightBack": "Після цього ми одразу повернемося до цієї вправи; робота зберігається під час набору.",
     "insidersUpsellModal.youreAnInsider": "Вітаємо серед Insiders! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Дякуємо за підтримку Exercism. AI-асистент відкрито на кожній вправі, разом із темним режимом, роботою без реклами та всім іншим, що відкривають Insiders.",
     "insidersUpsellModal.receiptInYourInbox": "Невдовзі чек надійде на пошту.",

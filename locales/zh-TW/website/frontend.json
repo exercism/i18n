@@ -204,8 +204,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "成為 Insider，在每一道練習上都能無限對話。",
     "insidersUpsellModal.fundedByDonations": "Exercism 的營運資金來自捐款。你每月捐贈的 <strong>{{amount}}</strong>，能讓 Exercism 繼續免費服務所有人，並解鎖 AI 助理、深色模式、無廣告體驗等更多功能。",
     "insidersUpsellModal.changeOrCancel": "你可以隨時在設定中變更或取消你的捐款。",
-    "insidersUpsellModal.becomeAnInsider": "成為 Insider",
-    "insidersUpsellModal.broughtStraightBack": "之後會直接帶你回到這道練習；你輸入的內容會隨時儲存。",
     "insidersUpsellModal.youreAnInsider": "你是 Insider 了！💙",
     "insidersUpsellModal.thankYouForSupporting": "感謝你支持 Exercism。你的 AI 助理已在每道練習中解鎖，還包含深色模式、無廣告體驗，以及 Insiders 解鎖的所有其他功能。",
     "assistantChatPanel.stuckAskYourAiAssistant": "卡住了嗎？問問你的 AI 助理吧",

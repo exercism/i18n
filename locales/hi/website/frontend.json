@@ -1357,8 +1357,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "हर अभ्यास पर असीमित बातचीत के लिए Insider बनिए।",
     "insidersUpsellModal.fundedByDonations": "Exercism चंदे से चलता है। आपका हर महीने का <strong>{{amount}}</strong> Exercism को सबके लिए मुफ्त बनाए रखता है, और AI Assistant, डार्क मोड, विज्ञापन-रहित अनुभव तथा और भी बहुत कुछ अनलॉक करता है।",
     "insidersUpsellModal.changeOrCancel": "आप अपनी सेटिंग्स से कभी भी अपना चंदा बदल या रद्द कर सकते हैं।",
-    "insidersUpsellModal.becomeAnInsider": "Insider बनिए",
-    "insidersUpsellModal.broughtStraightBack": "इसके बाद आप सीधे इसी अभ्यास पर वापस आ जाएँगे। जैसे-जैसे आप टाइप करते हैं, आपका काम सेव होता जाता है।",
     "insidersUpsellModal.youreAnInsider": "आप Insider हैं! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Exercism का साथ देने के लिए धन्यवाद। हर अभ्यास पर आपका AI Assistant अनलॉक हो गया है, साथ ही डार्क मोड, विज्ञापन-रहित अनुभव और Insiders की बाकी हर सुविधा भी।",
     "assistantChatPanel.stuckAskYourAiAssistant": "अटक गए हैं? अपने AI असिस्टेंट से पूछिए",

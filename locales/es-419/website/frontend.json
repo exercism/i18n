@@ -1286,8 +1286,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Hazte Insider para tener conversaciones ilimitadas en cada ejercicio.",
     "insidersUpsellModal.fundedByDonations": "Exercism se financia con donaciones. Tu donación de <strong>{{amount}}</strong> al mes mantiene Exercism gratis para todos y desbloquea el Asistente de IA, el modo oscuro, una experiencia sin anuncios y mucho más.",
     "insidersUpsellModal.changeOrCancel": "Puedes cambiar o cancelar tu donación en cualquier momento desde tu configuración.",
-    "insidersUpsellModal.becomeAnInsider": "Hazte Insider",
-    "insidersUpsellModal.broughtStraightBack": "Te llevaremos de vuelta a este ejercicio enseguida; tu trabajo se guarda mientras escribes.",
     "insidersUpsellModal.youreAnInsider": "¡Eres Insider! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Gracias por apoyar a Exercism. Tu Asistente de IA está desbloqueado en cada ejercicio, junto con el modo oscuro, una experiencia sin anuncios y todo lo demás que desbloquean los Insiders.",
     "insidersUpsellModal.receiptInYourInbox": "Pronto te llegará un recibo a tu bandeja de entrada.",

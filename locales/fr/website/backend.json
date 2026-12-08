@@ -3771,10 +3771,6 @@
       "feature_and_video_info_html": "Ci-dessous, tu trouveras des informations sur les différentes fonctionnalités auxquelles tu as maintenant accès grâce à Insiders, ainsi que des vidéos des coulisses. Si tu as des idées de fonctionnalités supplémentaires ou de contenu supplémentaire en coulisses, poste un message sur notre canal #insiders sur Discord, ou ouvre un fil de discussion sur le forum.\n",
       "latest_video_prompt": "Pourquoi ne pas commencer par la dernière vidéo des coulisses d'Insiders 👉"
     },
-    "join": {
-      "title": "Deviens Insider",
-      "message_html": "Exercism est financé par les dons. Tes <strong>10 $</strong> par mois permettent à Exercism de rester gratuit pour tout le monde, et débloquent l'Assistant IA, le mode sombre, une expérience sans publicité et bien plus encore."
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "En attente de la confirmation de ton prestataire de paiement."

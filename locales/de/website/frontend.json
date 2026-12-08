@@ -1025,8 +1025,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Werde Insider für unbegrenzte Gespräche bei jeder Übung.",
     "insidersUpsellModal.fundedByDonations": "Exercism wird durch Spenden finanziert. Mit <strong>{{amount}}</strong> pro Monat bleibt Exercism für alle kostenlos, und du schaltest den KI-Assistenten, den Dunkelmodus, werbefreie Nutzung und vieles mehr frei.",
     "insidersUpsellModal.changeOrCancel": "Du kannst deine Spende jederzeit in den Einstellungen ändern oder kündigen.",
-    "insidersUpsellModal.becomeAnInsider": "Werde Insider",
-    "insidersUpsellModal.broughtStraightBack": "Danach kommst du direkt zu dieser Übung zurück; deine Arbeit wird beim Tippen gespeichert.",
     "insidersUpsellModal.youreAnInsider": "Du bist Insider! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Danke, dass du Exercism unterstützt. Dein KI-Assistent ist bei jeder Übung freigeschaltet, zusammen mit dem Dunkelmodus, werbefreier Nutzung und allem anderen, was Insiders freischaltet."
   },

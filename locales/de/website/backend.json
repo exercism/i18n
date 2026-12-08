@@ -4038,10 +4038,6 @@
         }
       }
     },
-    "join": {
-      "title": "Werde ein Insider",
-      "message_html": "Exercism wird durch Spenden finanziert. Deine <strong>$10</strong> pro Monat halten Exercism für alle kostenlos und schalten den AI Assistant, den Dark Mode, ein werbefreies Erlebnis und mehr frei."
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "Warten auf die Bestätigung von deinem Zahlungsanbieter."

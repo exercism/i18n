@@ -3959,10 +3959,6 @@
         }
       }
     },
-    "join": {
-      "title": "Insiderになろう",
-      "message_html": "Exercismは寄付によって運営されています。毎月の<strong>10ドル</strong>が、Exercismを誰にとっても無料のままにし、AIアシスタント、ダークモード、広告なしの体験などを解放します。"
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "決済プロバイダーからの確認を待っています。"

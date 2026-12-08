@@ -3771,10 +3771,6 @@
           "description": "最後但同樣重要的是，你幫助了 Exercism 繼續走下去！沒有你的支持，我們就付不出伺服器費用和團隊成員的薪水。謝謝你回饋社群、支持免費教育 💙"
         }
       }
-    },
-    "join": {
-      "title": "成為 Insider",
-      "message_html": "Exercism 的營運資金來自捐款。你每月捐的<strong>$10</strong>，能讓 Exercism 繼續免費開放給所有人，並解鎖 AI 助理、深色模式、無廣告體驗等更多功能。"
     }
   },
   "blog_posts": {

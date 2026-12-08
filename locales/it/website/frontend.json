@@ -186,8 +186,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Diventa un Insider per conversazioni illimitate su ogni esercizio.",
     "insidersUpsellModal.fundedByDonations": "Exercism è finanziato dalle donazioni. Il tuo contributo di <strong>{{amount}}</strong> al mese mantiene Exercism gratuito per tutti e sblocca l'assistente AI, la modalità scura, un'esperienza senza pubblicità e molto altro.",
     "insidersUpsellModal.changeOrCancel": "Puoi modificare o annullare la tua donazione in qualsiasi momento dalle impostazioni.",
-    "insidersUpsellModal.becomeAnInsider": "Diventa un Insider",
-    "insidersUpsellModal.broughtStraightBack": "Al termine tornerai direttamente a questo esercizio; il tuo lavoro viene salvato mentre scrivi.",
     "insidersUpsellModal.youreAnInsider": "Sei un Insider! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Grazie per sostenere Exercism. Il tuo assistente AI è sbloccato su ogni esercizio, insieme alla modalità scura, a un'esperienza senza pubblicità e a tutto il resto che sblocca Insiders.",
     "assistantChatPanel.stuckAskYourAiAssistant": "Bloccato? Chiedi al tuo assistente AI",

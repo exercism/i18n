@@ -737,8 +737,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Insider شوید تا روی هر تمرین مکالمات نامحدود داشته باشید.",
     "insidersUpsellModal.fundedByDonations": "Exercism از طریق کمک‌های مالی تأمین می‌شود. <strong>{{amount}}</strong> در ماه شما Exercism را برای همه رایگان نگه می‌دارد و دستیار AI، حالت تاریک، تجربه‌ی بدون تبلیغات و امکانات بیشتری را باز می‌کند.",
     "insidersUpsellModal.changeOrCancel": "می‌توانید هر زمان از تنظیمات خود، کمک مالی خود را تغییر دهید یا لغو کنید.",
-    "insidersUpsellModal.becomeAnInsider": "Insider شوید",
-    "insidersUpsellModal.broughtStraightBack": "پس از آن مستقیم به همین تمرین برمی‌گردید؛ کارتان همان‌طور که تایپ می‌کنید ذخیره می‌شود.",
     "insidersUpsellModal.youreAnInsider": "شما Insider هستید! 💙",
     "insidersUpsellModal.thankYouForSupporting": "از حمایت شما از Exercism سپاسگزاریم. دستیار AI شما روی هر تمرین باز شده است، همراه با حالت تاریک، تجربه‌ی بدون تبلیغات و هر چیز دیگری که Insiders باز می‌کند.",
     "assistantChatPanel.stuckAskYourAiAssistant": "گیر کرده‌اید؟ از دستیار AI خود بپرسید",

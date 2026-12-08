@@ -4208,10 +4208,6 @@
         }
       }
     },
-    "join": {
-      "title": "Insider बनिए",
-      "message_html": "Exercism का खर्च दान से चलता है। आपका हर महीने दिया <strong>$10</strong> Exercism को सबके लिए मुफ्त बनाए रखता है, और AI Assistant, डार्क मोड, विज्ञापन-रहित अनुभव तथा और भी बहुत कुछ उपलब्ध करा देता है।"
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "आपके भुगतान प्रदाता से पुष्टि का इंतज़ार है।"

@@ -3920,10 +3920,6 @@
         }
       }
     },
-    "join": {
-      "title": "Станьмо Insiders",
-      "message_html": "Exercism фінансується завдяки пожертвам. <strong>$10</strong> на місяць зберігають Exercism безкоштовним для всіх і відкривають доступ до ШІ-асистента, темного режиму, роботи без реклами та багато іншого."
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "Очікуємо підтвердження від платіжної системи."

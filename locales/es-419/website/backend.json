@@ -2128,10 +2128,6 @@
           "description": "Por último, pero no por eso menos importante, ¡tú ayudas a mantener Exercism con vida! Sin tu apoyo, no podemos pagar nuestros servidores ni a nuestro equipo. Gracias por retribuir y apoyar la educación gratuita 💙"
         }
       }
-    },
-    "join": {
-      "title": "Conviértete en Insider",
-      "message_html": "Exercism se financia con donaciones. Tus <strong>$10</strong> al mes mantienen Exercism gratis para todos y desbloquean el asistente de IA, el modo oscuro, una experiencia sin anuncios y mucho más."
     }
   },
   "tracks": {
