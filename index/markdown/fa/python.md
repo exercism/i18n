@@ -1223,7 +1223,8 @@ This page is generated from [the index](../../json/fa/python.json) by `scripts/b
 
 ### Testing on the Python track (آزمون‌نویسی در مسیر Python)
 
-- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
+- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
+  - [`8c01c52481`](../../../locales/fa/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
 
 ### Useful Python resources (منابع مفید Python)
 
