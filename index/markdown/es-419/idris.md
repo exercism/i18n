@@ -41,13 +41,15 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### Book Store (Librería)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/es-419/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/es-419/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/es-419/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Collatz Conjecture (Conjetura de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/es-419/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
 - `instructions.append.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/es-419/content/ea/10/3fc706a8a270b7ceab421ccf5a5eb995e7a5.md)
-- `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-419/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-419/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/es-419/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (El juego de la vida de Conway)
 
@@ -130,7 +132,8 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### List Ops (Operaciones con arrays)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-419/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-419/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/es-419/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -197,7 +200,8 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### Resistor Color Trio (Trío de colores de resistencia)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-419/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-419/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/es-419/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Cadena invertida)
 
@@ -216,8 +220,10 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-419/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-419/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-419/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/es-419/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-419/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/es-419/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifrado rotacional)
 
@@ -229,7 +235,8 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### Satellite (Satélite)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/es-419/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/es-419/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/es-419/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Scrabble Score (Puntaje de Scrabble)
 
@@ -238,12 +245,14 @@ This page is generated from [the index](../../json/es-419/idris.json) by `script
 
 ### Secret Handshake (Apretón de manos secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-419/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-419/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/es-419/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/es-419/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Sieve (Criba)
 
-- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-419/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-419/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/es-419/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/idris/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/es-419/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Space Age (Era espacial)

@@ -161,7 +161,7 @@
   "exercise:knapsack:source": "Wikipedia",
   "exercise:meetup:blurb": "ミートアップの日付を計算します。",
   "exercise:meetup:source": "Jeremy Hinegardnerが、毎月Wednesteenthに開かれるBoulderのミートアップについて言及したのがきっかけです。",
-  "exercise:book-store:blurb": "人気の5冊シリーズの本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
+  "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:dominoes:blurb": "ドミノの連鎖を作ります。",
   "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
