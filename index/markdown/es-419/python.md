@@ -1219,16 +1219,18 @@ This page is generated from [the index](../../json/es-419/python.json) by `scrip
 
 ### Test Driven Development (Desarrollo guiado por pruebas)
 
-- `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/es-419/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
+- `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/es-419/content/72/ba/8f1df4fc6ae7ff121401d44e4e3e53f85911.md)
+  - [`02bb98308c`](../../../locales/es-419/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
 
 ### Testing on the Python track (Cómo hacer pruebas en el track de Python)
 
-- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/es-419/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
-  - [`01ab99214d`](../../../locales/es-419/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
+- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/es-419/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
+  - [`8c01c52481`](../../../locales/es-419/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
 
 ### Useful Python resources (Recursos útiles de Python)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/es-419/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/es-419/content/f8/61/73de9dd4f301c5d5411735f6e46dba2d1f06.md)
+  - [`f04fcf601d`](../../../locales/es-419/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
 
 ### Useful tools for local development (Herramientas útiles para el desarrollo local)
 

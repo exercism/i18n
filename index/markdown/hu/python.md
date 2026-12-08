@@ -1463,16 +1463,18 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Test Driven Development (Tesztvezérelt fejlesztés)
 
-- `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/hu/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
+- `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/hu/content/72/ba/8f1df4fc6ae7ff121401d44e4e3e53f85911.md)
+  - [`02bb98308c`](../../../locales/hu/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
 
 ### Testing on the Python track (Tesztelés a Python-kurzuson)
 
-- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
-  - [`01ab99214d`](../../../locales/hu/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
+- `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
+  - [`8c01c52481`](../../../locales/hu/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
 
 ### Useful Python resources (Hasznos Python-források)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/hu/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/hu/content/f8/61/73de9dd4f301c5d5411735f6e46dba2d1f06.md)
+  - [`f04fcf601d`](../../../locales/hu/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
 
 ### Useful tools for local development (Hasznos eszközök a helyi fejlesztéshez)
 
