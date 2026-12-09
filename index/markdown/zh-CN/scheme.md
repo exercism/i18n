@@ -415,6 +415,11 @@ This page is generated from [the index](../../json/zh-CN/scheme.json) by `script
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/zh-CN/content/b5/ac/a245920deea4a0bda2bd8133a373cd1e542d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/zh-CN/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
 
+### Strings (字符串)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/zh-CN/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/about.md)): [Latest](../../../locales/zh-CN/content/f5/9e/b745a600e8dadda10a90f21221131c21430e.md)
+
 ## Track docs
 
 ### ABOUT.md

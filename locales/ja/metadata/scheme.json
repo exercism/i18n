@@ -254,5 +254,7 @@
   "concept:lists:name": "配列",
   "concept:lists:blurb": "ペアと配列を`cons`・`list`・`quote`で組み立て、`car`と`cdr`で分解する方法、そして標準の配列手続きを扱います。",
   "concept:recursion:name": "再帰",
-  "concept:recursion:blurb": "再帰手続きについて、基底条件や再帰条件、リストを再帰的にたどる方法、戻りながら`cons`で新しいリストを構築する方法を学びます。"
+  "concept:recursion:blurb": "再帰手続きについて、基底条件や再帰条件、リストを再帰的にたどる方法、戻りながら`cons`で新しいリストを構築する方法を学びます。",
+  "concept:strings:name": "文字列",
+  "concept:strings:blurb": "文字列：リテラルとエスケープ、長さと部分文字列、文字列の連結と比較、大文字小文字の変換、数値と文字列の相互変換について扱います。"
 }

@@ -254,5 +254,7 @@
   "concept:lists:name": "数组",
   "concept:lists:blurb": "序对和列表：用 cons、list 和 quote 构建它们，用 car 和 cdr 拆解它们，以及标准的列表过程。",
   "concept:recursion:name": "递归",
-  "concept:recursion:blurb": "递归过程：基本情况、递归情况、对列表进行递归，以及在返回途中用 cons 构建新列表。"
+  "concept:recursion:blurb": "递归过程：基本情况、递归情况、对列表进行递归，以及在返回途中用 cons 构建新列表。",
+  "concept:strings:name": "字符串",
+  "concept:strings:blurb": "字符串：字面量与转义序列、长度与子串、拼接与比较、更改大小写，以及在数字与字符串之间相互转换。"
 }

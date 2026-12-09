@@ -254,5 +254,7 @@
   "concept:lists:name": "Listen",
   "concept:lists:blurb": "Paare und Listen: mit cons, list und quote aufbauen, mit car und cdr zerlegen und die Standardprozeduren für Listen.",
   "concept:recursion:name": "Rekursion",
-  "concept:recursion:blurb": "Rekursive Prozeduren: Basisfälle, rekursive Fälle, die Rekursion über eine Liste und das Aufbauen einer neuen Liste mit cons auf dem Rückweg."
+  "concept:recursion:blurb": "Rekursive Prozeduren: Basisfälle, rekursive Fälle, die Rekursion über eine Liste und das Aufbauen einer neuen Liste mit cons auf dem Rückweg.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Strings: Literale und Escape-Sequenzen, Länge und Teilstrings, Strings zusammenfügen und vergleichen, Groß- und Kleinschreibung ändern und zwischen Zahlen und Strings umwandeln."
 }

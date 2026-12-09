@@ -254,5 +254,7 @@
   "concept:lists:name": "Array",
   "concept:lists:blurb": "Coppie e liste: costruirle con cons, list e quote, scomporle con car e cdr, e le procedure standard per le liste.",
   "concept:recursion:name": "Ricorsione",
-  "concept:recursion:blurb": "Procedure ricorsive: casi base, casi ricorsivi, ricorsione su una lista e costruzione di una nuova lista con cons al ritorno."
+  "concept:recursion:blurb": "Procedure ricorsive: casi base, casi ricorsivi, ricorsione su una lista e costruzione di una nuova lista con cons al ritorno.",
+  "concept:strings:name": "Stringhe",
+  "concept:strings:blurb": "Stringhe: letterali e sequenze di escape, lunghezza e sottostringhe, concatenazione e confronto di stringhe, modifica di maiuscole e minuscole, conversione tra numeri e stringhe."
 }

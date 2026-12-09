@@ -415,6 +415,11 @@ This page is generated from [the index](../../json/fa/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/fa/content/b5/ac/a245920deea4a0bda2bd8133a373cd1e542d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/fa/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
 
+### Strings (رشته)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/fa/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/about.md)): [Latest](../../../locales/fa/content/f5/9e/b745a600e8dadda10a90f21221131c21430e.md)
+
 ## Track docs
 
 ### ABOUT.md

@@ -254,5 +254,7 @@
   "concept:lists:name": "Listas",
   "concept:lists:blurb": "Pares e listas: construí-los com cons, list e quote, desmontá-los com car e cdr, e os procedimentos padrão para listas.",
   "concept:recursion:name": "Recursão",
-  "concept:recursion:blurb": "Procedimentos recursivos: casos base, casos recursivos, recursão sobre uma lista e a construção de uma nova lista com cons durante o retorno."
+  "concept:recursion:blurb": "Procedimentos recursivos: casos base, casos recursivos, recursão sobre uma lista e a construção de uma nova lista com cons durante o retorno.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Strings: literais e sequências de escape, comprimento e substrings, junção e comparação de strings, alteração de maiúsculas e minúsculas e conversão entre números e strings."
 }

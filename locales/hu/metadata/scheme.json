@@ -254,5 +254,7 @@
   "concept:lists:name": "Listák",
   "concept:lists:blurb": "Párok és listák: felépítésük cons, list és quote használatával, szétszedésük car és cdr segítségével, valamint a szabványos listaeljárások.",
   "concept:recursion:name": "Rekurzió",
-  "concept:recursion:blurb": "Rekurzív eljárások: alapesetek, rekurzív esetek, rekurzió egy listán, és új lista építése cons-szal a visszatérés során."
+  "concept:recursion:blurb": "Rekurzív eljárások: alapesetek, rekurzív esetek, rekurzió egy listán, és új lista építése cons-szal a visszatérés során.",
+  "concept:strings:name": "Stringek",
+  "concept:strings:blurb": "Stringek: literálok és escape-szekvenciák, hossz és részstringek, stringek összefűzése és összehasonlítása, kis- és nagybetűváltás, valamint számok és stringek közötti átalakítás."
 }
