@@ -963,7 +963,10 @@
     "flair.lifetime_insider": "Ein lebenslanger Insider",
     "flair.founder": "Gründer",
     "flair.staff": "Mitarbeiter",
-    "flair.alt": "Flair von {{title}}."
+    "flair.alt": "Flair von {{title}}.",
+    "flair.top_oss_contributor": "Top-OSS-Mitwirkender",
+    "flair.moderator": "Moderator",
+    "flair.supermentor": "Supermentor"
   },
   "components/editor/AssistantChat": {
     "assistantChatPanel.stuckAskYourAiAssistant": "Hängst du fest? Frag deinen KI-Assistenten",

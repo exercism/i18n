@@ -1701,7 +1701,10 @@
     "flair.lifetime_insider": "Un Insider à vie",
     "flair.founder": "Fondateur",
     "flair.staff": "Équipe",
-    "flair.alt": "La pastille de {{title}}."
+    "flair.alt": "La pastille de {{title}}.",
+    "flair.top_oss_contributor": "Meilleur contributeur OSS",
+    "flair.moderator": "Modérateur",
+    "flair.supermentor": "Supermentor"
   },
   "components/editor/AssistantChat": {
     "assistantChatPanel.stuckAskYourAiAssistant": "Bloqué ? Demande à ton assistant IA",

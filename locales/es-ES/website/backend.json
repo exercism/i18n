@@ -631,7 +631,10 @@
         "insider": "Un Insider de Exercism",
         "lifetime_insider": "Un Insider de por vida",
         "founder": "Fundador",
-        "staff": "Equipo"
+        "staff": "Equipo",
+        "top_oss_contributor": "Colaborador destacado en OSS",
+        "moderator": "Moderador",
+        "supermentor": "Supermentor"
       }
     },
     "impact": {
@@ -1150,7 +1153,11 @@
         "exercism_founder": "Fundador de Exercism",
         "staff": "Equipo de Exercism",
         "maintainer": "Mantenedor",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Colaborador destacado en OSS",
+        "lifetime_insider": "Insider de por vida",
+        "moderator": "Moderador",
+        "supermentor": "Supermentor"
       },
       "tabs": {
         "summary": "Resumen",

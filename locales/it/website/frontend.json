@@ -929,7 +929,10 @@
     "flair.lifetime_insider": "Un Insider a vita",
     "flair.founder": "Fondatore",
     "flair.staff": "Staff",
-    "flair.alt": "Il distintivo di {{title}}."
+    "flair.alt": "Il distintivo di {{title}}.",
+    "flair.top_oss_contributor": "Collaboratore OSS principale",
+    "flair.moderator": "Moderatore",
+    "flair.supermentor": "Supermentore"
   },
   "components/modals/BegModal.tsx": {
     "begModal.weNeedYourHelp": "Abbiamo bisogno del tuo aiuto!",

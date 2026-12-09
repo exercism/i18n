@@ -612,7 +612,10 @@
         "insider": "Ein Insider bei Exercism",
         "lifetime_insider": "Ein lebenslanger Insider",
         "founder": "Gründer",
-        "staff": "Team"
+        "staff": "Team",
+        "top_oss_contributor": "Top-OSS-Mitwirkender",
+        "moderator": "Moderator",
+        "supermentor": "Supermentor"
       }
     },
     "nav_submenus": {
@@ -2681,7 +2684,11 @@
         "exercism_founder": "Exercism-Gründer",
         "staff": "Exercism-Team",
         "maintainer": "Maintainer",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Top-OSS-Mitwirkender",
+        "lifetime_insider": "Insider auf Lebenszeit",
+        "moderator": "Moderator",
+        "supermentor": "Supermentor"
       },
       "tabs": {
         "summary": "Übersicht",

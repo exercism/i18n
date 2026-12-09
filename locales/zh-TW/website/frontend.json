@@ -2136,7 +2136,10 @@
     "flair.lifetime_insider": "終身 Insider 會員",
     "flair.founder": "創辦人",
     "flair.staff": "官方團隊",
-    "flair.alt": "{{title}} 的標記。"
+    "flair.alt": "{{title}} 的標記。",
+    "flair.top_oss_contributor": "頂尖 OSS 貢獻者",
+    "flair.moderator": "管理員",
+    "flair.supermentor": "超級導師"
   },
   "components/student/mentoring-session/mentoring-request": {
     "mentoringRequestForm.learnMore": "瞭解更多",

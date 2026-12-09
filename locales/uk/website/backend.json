@@ -2223,7 +2223,10 @@
         "insider": "Інсайдер Exercism",
         "lifetime_insider": "Довічний інсайдер",
         "founder": "Засновник",
-        "staff": "Працівник"
+        "staff": "Працівник",
+        "top_oss_contributor": "Провідний контрибʼютор OSS",
+        "moderator": "Модератор",
+        "supermentor": "Супернаставник"
       }
     },
     "impact": {
@@ -3501,7 +3504,11 @@
         "exercism_founder": "Засновник Exercism",
         "staff": "Команда Exercism",
         "maintainer": "Мейнтейнер",
-        "insider": "Інсайдер"
+        "insider": "Інсайдер",
+        "top_oss_contributor": "Провідний контрибʼютор OSS",
+        "lifetime_insider": "Довічний Insider",
+        "moderator": "Модератор",
+        "supermentor": "Супернаставник"
       },
       "tabs": {
         "summary": "Огляд",

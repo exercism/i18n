@@ -627,7 +627,10 @@
     "flair.lifetime_insider": "一位终身 Insider",
     "flair.founder": "创始人",
     "flair.staff": "员工",
-    "flair.alt": "{{title}} 的标记。"
+    "flair.alt": "{{title}} 的标记。",
+    "flair.top_oss_contributor": "顶级开源贡献者",
+    "flair.moderator": "版主",
+    "flair.supermentor": "超级导师"
   },
   "components/editor/AssistantChat": {
     "assistantChatPanel.stuckAskYourAiAssistant": "卡住了？问问你的 AI 助手",

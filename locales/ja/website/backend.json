@@ -332,7 +332,10 @@
         "insider": "ExercismのInsider",
         "lifetime_insider": "生涯Insider",
         "founder": "創設者",
-        "staff": "スタッフ"
+        "staff": "スタッフ",
+        "top_oss_contributor": "OSSトップコントリビューター",
+        "moderator": "モデレーター",
+        "supermentor": "スーパーメンター"
       }
     },
     "about_nav": {
@@ -2771,7 +2774,11 @@
         "exercism_founder": "Exercism創設者",
         "staff": "Exercismスタッフ",
         "maintainer": "メンテナー",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "OSSトップコントリビューター",
+        "lifetime_insider": "ライフタイムインサイダー",
+        "moderator": "モデレーター",
+        "supermentor": "スーパーメンター"
       },
       "tabs": {
         "summary": "概要",

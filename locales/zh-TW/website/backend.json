@@ -1378,7 +1378,10 @@
         "founder": "創辦人",
         "staff": "團隊成員",
         "insider": "Exercism Insider",
-        "lifetime_insider": "終身 Insider"
+        "lifetime_insider": "終身 Insider",
+        "top_oss_contributor": "頂尖 OSS 貢獻者",
+        "moderator": "版主",
+        "supermentor": "超級導師"
       },
       "icon_alt": "%{title} 的個人標記"
     },
@@ -3019,7 +3022,11 @@
         "exercism_founder": "Exercism 創辦人",
         "staff": "Exercism 團隊成員",
         "maintainer": "維護者",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "頂尖 OSS 貢獻者",
+        "lifetime_insider": "終身 Insider",
+        "moderator": "版主",
+        "supermentor": "超級導師"
       },
       "tabs": {
         "summary": "摘要",

@@ -1769,7 +1769,10 @@
         "founder": "প্রতিষ্ঠাতা",
         "staff": "স্টাফ",
         "lifetime_insider": "আজীবন ইনসাইডার",
-        "insider": "একজন Exercism ইনসাইডার"
+        "insider": "একজন Exercism ইনসাইডার",
+        "top_oss_contributor": "শীর্ষ OSS অবদানকারী",
+        "moderator": "মডারেটর",
+        "supermentor": "সুপারমেন্টর"
       },
       "icon_alt": "%{title} নামের ফ্লেয়ার"
     },
@@ -2850,7 +2853,11 @@
         "exercism_founder": "Exercism প্রতিষ্ঠাতা",
         "staff": "Exercism স্টাফ",
         "maintainer": "মেইনটেইনার",
-        "insider": "ইনসাইডার"
+        "insider": "ইনসাইডার",
+        "top_oss_contributor": "শীর্ষ OSS অবদানকারী",
+        "lifetime_insider": "আজীবন ইনসাইডার",
+        "moderator": "মডারেটর",
+        "supermentor": "সুপারমেন্টর"
       },
       "tabs": {
         "summary": "সারসংক্ষেপ",

@@ -2074,7 +2074,10 @@
     "flair.lifetime_insider": "একজন লাইফটাইম Insider",
     "flair.founder": "প্রতিষ্ঠাতা",
     "flair.staff": "স্টাফ",
-    "flair.alt": "{{title}} ফ্লেয়ার।"
+    "flair.alt": "{{title}} ফ্লেয়ার।",
+    "flair.top_oss_contributor": "শীর্ষ OSS কন্ট্রিবিউটর",
+    "flair.moderator": "মডারেটর",
+    "flair.supermentor": "সুপারমেন্টর"
   },
   "components/tooltips/ToolingTooltip.tsx": {
     "toolingTooltip.loadingData": "ডেটা লোড হচ্ছে",

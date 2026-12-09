@@ -794,7 +794,10 @@
     "flair.lifetime_insider": "Un Insider de por vida",
     "flair.founder": "Fundador",
     "flair.staff": "Equipo",
-    "flair.alt": "Distintivo de {{title}}."
+    "flair.alt": "Distintivo de {{title}}.",
+    "flair.top_oss_contributor": "Colaborador destacado de OSS",
+    "flair.moderator": "Moderador",
+    "flair.supermentor": "Supermentor"
   },
   "components/editor/FeedbackPanel": {
     "feedbackPanelRequestMentoring.free": "¡Es 100 % gratis! 😲",

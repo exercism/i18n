@@ -615,7 +615,10 @@
         "founder": "بنیان‌گذار",
         "staff": "کارکنان",
         "insider": "عضو Exercism Insiders",
-        "lifetime_insider": "عضو مادام‌العمر"
+        "lifetime_insider": "عضو مادام‌العمر",
+        "top_oss_contributor": "مشارکت‌کننده برتر متن‌باز",
+        "moderator": "ناظر",
+        "supermentor": "ابرمربی"
       },
       "icon_alt": "نشان ویژه‌ی %{title}"
     },
@@ -3351,7 +3354,11 @@
         "exercism_founder": "بنیان‌گذار Exercism",
         "staff": "کارکنان Exercism",
         "maintainer": "نگه‌دارنده",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "مشارکت‌کننده برتر متن‌باز",
+        "lifetime_insider": "عضو مادام‌العمر Insiders",
+        "moderator": "ناظر",
+        "supermentor": "ابرمربی"
       },
       "tabs": {
         "summary": "خلاصه",

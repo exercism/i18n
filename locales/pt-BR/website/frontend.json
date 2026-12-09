@@ -2041,7 +2041,10 @@
     "flair.lifetime_insider": "Insider vitalício",
     "flair.founder": "Fundador",
     "flair.staff": "Equipe",
-    "flair.alt": "Flair de {{title}}."
+    "flair.alt": "Flair de {{title}}.",
+    "flair.top_oss_contributor": "Principal contribuidor de OSS",
+    "flair.moderator": "Moderador",
+    "flair.supermentor": "Supermentor"
   },
   "components/mentoring/representation/right-pane": {
     "utilityTabs.scratchpad": "Anotações",

@@ -1036,7 +1036,10 @@
     "flair.lifetime_insider": "Insider εφ' όρου ζωής",
     "flair.founder": "Ιδρυτής",
     "flair.staff": "Προσωπικό",
-    "flair.alt": "Το διακριτικό του χρήστη {{title}}."
+    "flair.alt": "Το διακριτικό του χρήστη {{title}}.",
+    "flair.top_oss_contributor": "Κορυφαίος συνεισφέρων ανοιχτού κώδικα",
+    "flair.moderator": "Συντονιστής",
+    "flair.supermentor": "Σούπερ μέντορας"
   },
   "components/training-data/dashboard": {
     "taggableCodeList.oopsSomethingWentWrong": "Ουπς! Κάτι πήγε στραβά!",

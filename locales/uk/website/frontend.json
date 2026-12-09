@@ -2158,7 +2158,10 @@
     "flair.lifetime_insider": "Довічний інсайдер",
     "flair.founder": "Засновник",
     "flair.staff": "Працівник",
-    "flair.alt": "Відзнака: {{title}}."
+    "flair.alt": "Відзнака: {{title}}.",
+    "flair.top_oss_contributor": "Провідний контрибʼютор OSS",
+    "flair.moderator": "Модератор",
+    "flair.supermentor": "Supermentor"
   },
   "components/tooltips/ExerciseTooltip.tsx": {
     "exerciseTooltip.unableToLoadInformation": "Не вдалося завантажити інформацію"

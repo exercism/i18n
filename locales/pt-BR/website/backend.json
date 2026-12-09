@@ -475,7 +475,10 @@
         "founder": "Fundador",
         "staff": "Equipe",
         "insider": "Um Insider do Exercism",
-        "lifetime_insider": "Um Insider vitalício"
+        "lifetime_insider": "Um Insider vitalício",
+        "top_oss_contributor": "Contribuidor de destaque em OSS",
+        "moderator": "Moderador",
+        "supermentor": "Supermentor"
       },
       "icon_alt": "Distintivo de %{title}"
     },
@@ -4125,7 +4128,11 @@
         "exercism_founder": "Fundador do Exercism",
         "staff": "Equipe do Exercism",
         "maintainer": "Mantenedor",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Contribuidor de destaque em OSS",
+        "lifetime_insider": "Insider vitalício",
+        "moderator": "Moderador",
+        "supermentor": "Supermentor"
       },
       "tabs": {
         "summary": "Resumo",

@@ -33,7 +33,10 @@
     "flair.lifetime_insider": "Örökös Insiders-tag",
     "flair.founder": "Alapító",
     "flair.staff": "Munkatárs",
-    "flair.alt": "{{title}} kitűzője."
+    "flair.alt": "{{title}} kitűzője.",
+    "flair.top_oss_contributor": "Legjobb OSS-közreműködő",
+    "flair.moderator": "Moderátor",
+    "flair.supermentor": "Szupermentor"
   },
   "components/common/Loading.tsx": {
     "loading": "Betöltés"

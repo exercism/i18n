@@ -1740,7 +1740,10 @@
     "flair.lifetime_insider": "عضو مدى الحياة في Insiders",
     "flair.founder": "مؤسس",
     "flair.staff": "فريق العمل",
-    "flair.alt": "شارة {{title}}."
+    "flair.alt": "شارة {{title}}.",
+    "flair.top_oss_contributor": "مساهم بارز في البرمجيات مفتوحة المصدر",
+    "flair.moderator": "مشرف",
+    "flair.supermentor": "موجّه متميّز"
   },
   "components/modals/track-welcome-modal/LHS/steps/components": {
     "welcomeToTrack.welcomeTo": "مرحبًا بك في {{trackTitle}}! 🎉"

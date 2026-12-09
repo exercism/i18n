@@ -695,7 +695,10 @@
     "flair.lifetime_insider": "生涯Insider",
     "flair.founder": "創設者",
     "flair.staff": "スタッフ",
-    "flair.alt": "{{title}}のフレア。"
+    "flair.alt": "{{title}}のフレア。",
+    "flair.top_oss_contributor": "トップOSSコントリビューター",
+    "flair.moderator": "モデレーター",
+    "flair.supermentor": "スーパーメンター"
   },
   "components/modals/complete-exercise-modal": {
     "publishSolutionModal.publishKnowledge": "コードを公開して、知識を共有しましょう",

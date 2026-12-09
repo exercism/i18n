@@ -1980,7 +1980,10 @@
         "founder": "Fondatore",
         "staff": "Staff",
         "insider": "Un Insider di Exercism",
-        "lifetime_insider": "Un Insider a vita"
+        "lifetime_insider": "Un Insider a vita",
+        "top_oss_contributor": "Collaboratore OSS di spicco",
+        "moderator": "Moderatore",
+        "supermentor": "Supermentore"
       },
       "icon_alt": "Il flair di %{title}"
     },
@@ -3367,7 +3370,11 @@
         "exercism_founder": "Fondatore di Exercism",
         "staff": "Staff di Exercism",
         "maintainer": "Maintainer",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Collaboratore OSS di spicco",
+        "lifetime_insider": "Insider a vita",
+        "moderator": "Moderatore",
+        "supermentor": "Supermentore"
       },
       "tabs": {
         "summary": "Riepilogo",

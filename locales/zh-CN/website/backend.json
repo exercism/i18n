@@ -1864,7 +1864,10 @@
         "founder": "创始人",
         "staff": "团队成员",
         "insider": "Exercism Insider",
-        "lifetime_insider": "终身 Insider"
+        "lifetime_insider": "终身 Insider",
+        "top_oss_contributor": "顶级 OSS 贡献者",
+        "moderator": "版主",
+        "supermentor": "超级导师"
       },
       "icon_alt": "%{title} 的标识"
     },
@@ -2576,7 +2579,11 @@
         "exercism_founder": "Exercism 创始人",
         "staff": "Exercism 团队成员",
         "maintainer": "维护者",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "顶级 OSS 贡献者",
+        "lifetime_insider": "终身 Insiders 会员",
+        "moderator": "版主",
+        "supermentor": "超级导师"
       },
       "tabs": {
         "summary": "概览",

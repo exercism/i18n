@@ -2827,7 +2827,10 @@
         "insider": "Exercism Insider-tag",
         "lifetime_insider": "Örökös Insider",
         "founder": "Alapító",
-        "staff": "Munkatárs"
+        "staff": "Munkatárs",
+        "top_oss_contributor": "Kiemelkedő OSS-közreműködő",
+        "moderator": "Moderátor",
+        "supermentor": "Szupermentor"
       }
     },
     "impact": {
@@ -3639,7 +3642,11 @@
         "exercism_founder": "Az Exercism alapítója",
         "staff": "Exercism-munkatárs",
         "maintainer": "Karbantartó",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Kiemelkedő OSS-közreműködő",
+        "lifetime_insider": "Örökös Insiders-tag",
+        "moderator": "Moderátor",
+        "supermentor": "Szupermentor"
       },
       "tabs": {
         "summary": "Összegzés",

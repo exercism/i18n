@@ -1735,7 +1735,10 @@
         "insider": "एक Exercism Insider",
         "lifetime_insider": "आजीवन Insider",
         "founder": "संस्थापक",
-        "staff": "स्टाफ"
+        "staff": "स्टाफ",
+        "top_oss_contributor": "शीर्ष OSS योगदानकर्ता",
+        "moderator": "मॉडरेटर",
+        "supermentor": "सुपरमेंटर"
       }
     },
     "about_nav": {
@@ -2579,7 +2582,11 @@
         "exercism_founder": "Exercism के संस्थापक",
         "staff": "Exercism स्टाफ",
         "maintainer": "मेंटेनर",
-        "insider": "इनसाइडर"
+        "insider": "इनसाइडर",
+        "top_oss_contributor": "शीर्ष OSS योगदानकर्ता",
+        "lifetime_insider": "आजीवन Insider",
+        "moderator": "मॉडरेटर",
+        "supermentor": "सुपरमेंटर"
       },
       "tabs": {
         "summary": "सारांश",

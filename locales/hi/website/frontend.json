@@ -2011,7 +2011,10 @@
     "flair.lifetime_insider": "आजीवन Insider",
     "flair.founder": "संस्थापक",
     "flair.staff": "स्टाफ",
-    "flair.alt": "{{title}} का फ्लेयर।"
+    "flair.alt": "{{title}} का फ्लेयर।",
+    "flair.top_oss_contributor": "शीर्ष OSS योगदानकर्ता",
+    "flair.moderator": "मॉडरेटर",
+    "flair.supermentor": "सुपरमेंटर"
   },
   "components/modals/seniority-survey-modal": {
     "bootcampAd.feature.fun": "<strong>मज़ेदार</strong> प्रोजेक्ट",

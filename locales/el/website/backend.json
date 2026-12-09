@@ -750,7 +750,10 @@
         "insider": "Insider του Exercism",
         "lifetime_insider": "Ισόβιος Insider",
         "founder": "Ιδρυτής",
-        "staff": "Προσωπικό"
+        "staff": "Προσωπικό",
+        "top_oss_contributor": "Κορυφαίος συνεισφέρων OSS",
+        "moderator": "Συντονιστής",
+        "supermentor": "Σούπερ μέντορας"
       }
     },
     "user_activities": {
@@ -3417,7 +3420,11 @@
         "exercism_founder": "Ιδρυτής του Exercism",
         "staff": "Προσωπικό του Exercism",
         "maintainer": "Συντηρητής",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Κορυφαίος συνεισφέρων OSS",
+        "lifetime_insider": "Ισόβιο μέλος Insiders",
+        "moderator": "Συντονιστής",
+        "supermentor": "Σούπερ μέντορας"
       },
       "tabs": {
         "summary": "Σύνοψη",

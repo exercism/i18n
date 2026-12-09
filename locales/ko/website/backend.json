@@ -157,7 +157,10 @@
         "insider": "Exercism Insider",
         "lifetime_insider": "평생 Insider",
         "founder": "창립자",
-        "staff": "스태프"
+        "staff": "스태프",
+        "top_oss_contributor": "OSS 최고 기여자",
+        "moderator": "운영자",
+        "supermentor": "Supermentor"
       }
     },
     "track": {
@@ -3924,7 +3927,11 @@
         "exercism_founder": "Exercism 창립자",
         "staff": "Exercism 직원",
         "maintainer": "메인테이너",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "OSS 최고 기여자",
+        "lifetime_insider": "Lifetime Insider",
+        "moderator": "운영자",
+        "supermentor": "Supermentor"
       },
       "tabs": {
         "summary": "요약",

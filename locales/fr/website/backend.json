@@ -547,7 +547,10 @@
         "insider": "Un Insider d'Exercism",
         "lifetime_insider": "Un Insider à vie",
         "founder": "Fondateur",
-        "staff": "Équipe"
+        "staff": "Équipe",
+        "top_oss_contributor": "Meilleur contributeur OSS",
+        "moderator": "Modérateur",
+        "supermentor": "Supermentor"
       }
     },
     "returning_user_modal": {
@@ -3135,7 +3138,11 @@
         "exercism_founder": "Fondateur d'Exercism",
         "staff": "Équipe d'Exercism",
         "maintainer": "Mainteneur",
-        "insider": "Insider"
+        "insider": "Insider",
+        "top_oss_contributor": "Meilleur contributeur OSS",
+        "lifetime_insider": "Insider à vie",
+        "moderator": "Modérateur",
+        "supermentor": "Supermentor"
       },
       "tabs": {
         "summary": "Résumé",

@@ -1814,7 +1814,10 @@
     "flair.lifetime_insider": "Um Insider vitalício",
     "flair.founder": "Fundador",
     "flair.staff": "Equipa",
-    "flair.alt": "Distintivo de {{title}}."
+    "flair.alt": "Distintivo de {{title}}.",
+    "flair.top_oss_contributor": "Principais contribuidores de OSS",
+    "flair.moderator": "Moderador",
+    "flair.supermentor": "Supermentor"
   },
   "components/journey/contributions-list": {
     "categorySelect.contributingToExercises": "Contribuir para exercícios",

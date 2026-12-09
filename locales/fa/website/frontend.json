@@ -2061,7 +2061,10 @@
     "flair.lifetime_insider": "یک Insider مادام‌العمر",
     "flair.founder": "بنیان‌گذار",
     "flair.staff": "کارمند",
-    "flair.alt": "نشان {{title}}."
+    "flair.alt": "نشان {{title}}.",
+    "flair.top_oss_contributor": "برترین مشارکت‌کننده‌ی متن‌باز",
+    "flair.moderator": "ناظر",
+    "flair.supermentor": "منتور ارشد"
   },
   "components/favorites-list": {
     "index.searchPlaceholder": "جست‌وجو بر اساس اسم نویسنده",

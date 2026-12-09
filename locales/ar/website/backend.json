@@ -265,7 +265,10 @@
         "founder": "المؤسس",
         "staff": "فريق العمل",
         "insider": "عضو في Exercism Insiders",
-        "lifetime_insider": "عضو مدى الحياة في Insiders"
+        "lifetime_insider": "عضو مدى الحياة في Insiders",
+        "top_oss_contributor": "أبرز مساهم في البرمجيات مفتوحة المصدر",
+        "moderator": "مشرف",
+        "supermentor": "مرشد متميز"
       },
       "icon_alt": "علامة %{title}"
     },
@@ -4053,7 +4056,11 @@
         "exercism_founder": "مؤسس Exercism",
         "staff": "فريق Exercism",
         "maintainer": "مسؤول الصيانة",
-        "insider": "عضو Insiders"
+        "insider": "عضو Insiders",
+        "top_oss_contributor": "أبرز مساهم في البرمجيات مفتوحة المصدر",
+        "lifetime_insider": "عضو Insiders مدى الحياة",
+        "moderator": "مشرف",
+        "supermentor": "مرشد متميز"
       },
       "tabs": {
         "summary": "الملخص",
