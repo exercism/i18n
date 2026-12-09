@@ -916,8 +916,10 @@ This page is generated from [the index](../../json/ja/tcl.json) by `scripts/buil
 
 ### Dynamic Evaluation (動的評価)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/introduction.md)): [Latest](../../../locales/ja/content/f7/36/bd97b2497c1e6b391eacaf225663d915a53f.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/about.md)): [Latest](../../../locales/ja/content/9e/65/863c41f5882aed0b8a118165b2ba2098b793.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/introduction.md)): [Latest](../../../locales/ja/content/5a/09/e78174ff9d7081a2e7ce0b050c9d1a59dfb5.md)
+  - [`f736bd97b2`](../../../locales/ja/content/f7/36/bd97b2497c1e6b391eacaf225663d915a53f.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/about.md)): [Latest](../../../locales/ja/content/56/b7/5d84d745afa6e316cc261df3a2abc940014b.md)
+  - [`9e65863c41`](../../../locales/ja/content/9e/65/863c41f5882aed0b8a118165b2ba2098b793.md)
 
 ### Error Handling (エラー処理)
 
@@ -929,13 +931,16 @@ This page is generated from [the index](../../json/ja/tcl.json) by `scripts/buil
 
 ### Event Loop (イベントループ)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/ja/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/ja/content/67/38/4c2b014135f8a099f02b6cf1faf6b2c8527f.md)
+  - [`dfbeb19311`](../../../locales/ja/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/about.md)): [Latest](../../../locales/ja/content/5e/37/e764cf0d56deb4223c1901db0c47ac9a22e7.md)
 
 ### External Processes (外部プロセス)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/ja/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/ja/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/ja/content/8d/6b/cb065fceae2e90e83cf65d5a77cfd5320534.md)
+  - [`1466df81ab`](../../../locales/ja/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/ja/content/8f/40/fdeb7079813cf79c9d4d1d9087b378fd49c4.md)
+  - [`3e5cb206fc`](../../../locales/ja/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
 
 ### File I/O (ファイル入出力)
 
@@ -1067,7 +1072,8 @@ This page is generated from [the index](../../json/ja/tcl.json) by `scripts/buil
 
 ### TclOO Inheritance and Mixins (TclOOの継承とミックスイン)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/ja/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/ja/content/ea/70/0c43d64827d1b41a75a1eae9d757e589b113.md)
+  - [`ab4010cd75`](../../../locales/ja/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/ja/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
 
 ### TclOO State and Encapsulation (TclOOの状態とカプセル化)
