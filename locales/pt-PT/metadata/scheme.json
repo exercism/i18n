@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "Dominó",
   "exercise:dominoes:blurb": "Cria uma cadeia de dominós.",
   "concept:basics:name": "Noções Básicas",
-  "concept:basics:blurb": "Uma introdução às expressões, à aritmética e à definição de valores e procedimentos em Scheme."
+  "concept:basics:blurb": "Uma introdução às expressões, à aritmética e à definição de valores e procedimentos em Scheme.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "Os Boolean #t e #f, a combinação destes com not, and e or, e a regra de que só #f conta como falso."
 }

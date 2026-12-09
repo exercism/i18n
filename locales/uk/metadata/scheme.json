@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "Доміно",
   "exercise:dominoes:blurb": "Складіть ланцюжок доміно.",
   "concept:basics:name": "Основи",
-  "concept:basics:blurb": "Вступ до виразів Scheme, арифметики та визначення значень і процедур."
+  "concept:basics:blurb": "Вступ до виразів Scheme, арифметики та визначення значень і процедур.",
+  "concept:booleans:name": "Булеві значення",
+  "concept:booleans:blurb": "Булеві значення (англ. Boolean) #t і #f, поєднання їх за допомогою not, and та or, а також правило, за яким лише #f вважається неправдою."
 }

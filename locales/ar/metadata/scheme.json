@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "الدومينو",
   "exercise:dominoes:blurb": "اصنع صفًّا متصلًا من قطع الدومينو.",
   "concept:basics:name": "الأساسيات",
-  "concept:basics:blurb": "مقدمة إلى تعبيرات Scheme والحساب وتعريف القيم والإجراءات."
+  "concept:basics:blurb": "مقدمة إلى تعبيرات Scheme والحساب وتعريف القيم والإجراءات.",
+  "concept:booleans:name": "القيم المنطقية",
+  "concept:booleans:blurb": "القيم المنطقية `#t` و`#f`، ودمجها مع `not` و`and` و`or`، والقاعدة التي تقول إن `#f` وحدها تُعد خطأ."
 }

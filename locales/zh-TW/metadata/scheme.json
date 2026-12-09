@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "骨牌",
   "exercise:dominoes:blurb": "排出一條骨牌鏈。",
   "concept:basics:name": "基礎",
-  "concept:basics:blurb": "介紹 Scheme 的運算式、算術，以及如何定義值和程序。"
+  "concept:basics:blurb": "介紹 Scheme 的運算式、算術，以及如何定義值和程序。",
+  "concept:booleans:name": "布林值",
+  "concept:booleans:blurb": "布林值`#t`和`#f`、用`not`、`and`和`or`組合它們的方式，以及只有`#f`才算`false`的規則。"
 }

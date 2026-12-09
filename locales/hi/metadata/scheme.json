@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "डोमिनोज़",
   "exercise:dominoes:blurb": "डोमिनो की एक श्रृंखला बनाइए।",
   "concept:basics:name": "मूल बातें",
-  "concept:basics:blurb": "Scheme में एक्सप्रेशन, अंकगणित, और वैल्यू तथा प्रोसीजर परिभाषित करने का परिचय।"
+  "concept:basics:blurb": "Scheme में एक्सप्रेशन, अंकगणित, और वैल्यू तथा प्रोसीजर परिभाषित करने का परिचय।",
+  "concept:booleans:name": "बूलियन",
+  "concept:booleans:blurb": "बूलियन वैल्यू #t और #f, इन्हें not, and तथा or के साथ जोड़ना, और यह नियम कि केवल #f ही गलत मानी जाती है।"
 }

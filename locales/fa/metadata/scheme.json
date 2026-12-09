@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "دومینو",
   "exercise:dominoes:blurb": "زنجیره‌ای از دومینو بسازید.",
   "concept:basics:name": "مبانی",
-  "concept:basics:blurb": "درآمدی بر عبارت‌های Scheme، حساب و تعریف مقدارها و رویه‌ها."
+  "concept:basics:blurb": "درآمدی بر عبارت‌های Scheme، حساب و تعریف مقدارها و رویه‌ها.",
+  "concept:booleans:name": "مقدار منطقی",
+  "concept:booleans:blurb": "مقادیر «منطقی»، یعنی `#t` و `#f`، ترکیب آن‌ها با `not`، `and` و `or` و همچنین این قاعده که فقط `#f` «غلط» به حساب می‌آید."
 }

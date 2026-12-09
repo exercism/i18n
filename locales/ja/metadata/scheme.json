@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "ドミノ",
   "exercise:dominoes:blurb": "ドミノの連鎖を作ります。",
   "concept:basics:name": "基本",
-  "concept:basics:blurb": "Schemeの式や算術、値と手続きの定義を紹介する入門です。"
+  "concept:basics:blurb": "Schemeの式や算術、値と手続きの定義を紹介する入門です。",
+  "concept:booleans:name": "真偽値",
+  "concept:booleans:blurb": "真偽値`#t`と`#f`、それらを`not`・`and`・`or`で組み合わせる方法、そして`#f`だけが偽とみなされるというルールを扱います。"
 }

@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "도미노",
   "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요.",
   "concept:basics:name": "기초",
-  "concept:basics:blurb": "Scheme의 표현식과 산술 연산, 값과 프로시저 정의를 소개해요."
+  "concept:basics:blurb": "Scheme의 표현식과 산술 연산, 값과 프로시저 정의를 소개해요.",
+  "concept:booleans:name": "불리언",
+  "concept:booleans:blurb": "불리언 #t와 #f, not, and, or로 이들을 조합하는 방법, 그리고 #f만 거짓으로 치는 규칙을 알아봐요."
 }

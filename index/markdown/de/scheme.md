@@ -390,6 +390,11 @@ This page is generated from [the index](../../json/de/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/de/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/de/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
 
+### Booleans (Boolesche Werte)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/de/content/63/bb/f12517a5d8f8f57f401276d3eb577461cc67.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/de/content/f8/fb/73214b562e4cbf3f9eea1a680f90702fdf40.md)
+
 ## Track docs
 
 ### ABOUT.md

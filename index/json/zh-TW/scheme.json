@@ -3,6 +3,7 @@
   "locale": "zh-TW",
   "names": {
     "concepts/basics": {"en":"Basics","zh-TW":"基礎"},
+    "concepts/booleans": {"en":"Booleans","zh-TW":"布林值"},
     "docs/INSTALLATION.md": {"en":"Installing Scheme locally","zh-TW":"在本機安裝 Scheme"},
     "docs/LEARNING.md": {"en":"How to learn Scheme","zh-TW":"如何學習 Scheme"},
     "docs/RESOURCES.md": {"en":"Useful Scheme resources","zh-TW":"實用的 Scheme 資源"},
@@ -88,6 +89,8 @@
   "paths": {
     "concepts/basics/about.md": ["94b364cdabc42a4a691fce639f58a8ab3a68ead1"],
     "concepts/basics/introduction.md": ["54c024c7b84271f3756b6fd14e7cbe49b99f9cad"],
+    "concepts/booleans/about.md": ["f8fb73214b562e4cbf3f9eea1a680f90702fdf40"],
+    "concepts/booleans/introduction.md": ["63bbf12517a5d8f8f57f401276d3eb577461cc67"],
     "docs/ABOUT.md": ["d1aa51def39e63dd7f98e42b98342255cb52ac8f"],
     "docs/INSTALLATION.md": ["795bfef932bb939ca816ea351628fcdc48a23516","071042c67819a198e0c2a85aefe2f0cce37076bc"],
     "docs/LEARNING.md": ["f5283a8dcab3b9cf4f038666211058563e281d8e","1c9b5171194b8a212005879b391d23acb9d8b7f8"],

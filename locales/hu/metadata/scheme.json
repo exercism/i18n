@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "Dominók",
   "exercise:dominoes:blurb": "Készíts dominóláncot.",
   "concept:basics:name": "Alapok",
-  "concept:basics:blurb": "Bevezetés a Scheme kifejezéseibe, az aritmetikába, valamint az értékek és eljárások definiálásába."
+  "concept:basics:blurb": "Bevezetés a Scheme kifejezéseibe, az aritmetikába, valamint az értékek és eljárások definiálásába.",
+  "concept:booleans:name": "Booleanok",
+  "concept:booleans:blurb": "A #t és #f Boolean értékek, ezek kombinálása a not, and és or művelettel, valamint az a szabály, hogy csak a #f számít hamisnak."
 }

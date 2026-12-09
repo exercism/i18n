@@ -244,5 +244,7 @@
   "exercise:dominoes:name": "Ντόμινο",
   "exercise:dominoes:blurb": "Φτιάξε μια αλυσίδα από ντόμινο.",
   "concept:basics:name": "Τα βασικά",
-  "concept:basics:blurb": "Μια εισαγωγή στις εκφράσεις της Scheme, στην αριθμητική και στον ορισμό τιμών και διαδικασιών."
+  "concept:basics:blurb": "Μια εισαγωγή στις εκφράσεις της Scheme, στην αριθμητική και στον ορισμό τιμών και διαδικασιών.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "Οι τιμές Boolean #t και #f, ο συνδυασμός τους με τα not, and και or, και ο κανόνας ότι μόνο το #f μετράει ως ψευδές."
 }
