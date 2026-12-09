@@ -2656,5 +2656,15 @@
     "editorSheetStatus.somethingWentWrong": "出错了",
     "editorSheetStatus.revertingFiles": "正在还原文件…",
     "editorSheetStatus.submitting": "正在提交…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Insider 会员",
+    "flair.lifetime_insider": "终身 Insider 会员",
+    "flair.founder": "创始人",
+    "flair.staff": "工作人员",
+    "flair.top_oss_contributor": "顶级开源贡献者",
+    "flair.moderator": "版主",
+    "flair.supermentor": "超级导师",
+    "flair.alt": "{{title}} 的标记。"
   }
 }

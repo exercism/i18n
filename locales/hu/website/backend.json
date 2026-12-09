@@ -3213,8 +3213,8 @@
         "description": "Az Exercism AI segít, ha elakadsz, közvetlenül az online szerkesztőnkben, minden feladatnál korlátlan beszélgetéssel. A megoldás felé vezet, ahelyett hogy odaadná. Írd meg, hogy sikerült!"
       },
       "name_tag_flair_and_badges": {
-        "title": "Névcímke-kitűző és jelvények",
-        "description_html": "Mostantól egy fényes kis %{icon} jelenik meg a neved mellett az oldalon, és egy új címke <a href=\"%{profile_link}\">a nyilvános profilodon</a>. Hamarosan testre szabhatod majd, hogy melyik ikont szeretnéd!",
+        "title": "Avatár-kitűző és jelvények",
+        "description_html": "Mostantól egy fényes kis %{icon} jelenik meg az avatárodon az egész oldalon, és egy új címke <a href=\"%{profile_link}\">a nyilvános profilodon</a>. Hamarosan testre szabhatod majd, hogy melyik ikont szeretnéd!",
         "icon_alt_text": "lila szív ikon, ami az Insiderst jelöli"
       },
       "extra_mentoring_slots": {
@@ -3288,8 +3288,8 @@
           "description": "Ki szeretnéd hagyni a pull request-eket? Módosítanád a commit üzeneteket? Saját fájlútvonalakat állítanál be? Az Insiders speciális testreszabási lehetőségeket kínál a GitHub-szinkronizáláshoz. Alakítsd a saját igényeidhez!"
         },
         "name_tag_flair": {
-          "title": "Névtábla-kitűző",
-          "description": "Mutassd meg Insiders-státuszodat az Insiders-logóval a neved mellett az egész oldalon, a Discordon és a fórumainkon. Tudja meg mindenki, hogy támogatsz minket!"
+          "title": "Insiders-kitűző",
+          "description": "Mutassd meg Insiders-státuszodat az Insiders-logóval az avatárodon az egész oldalon, a Discordon és a fórumainkon pedig a neved mellett. Tudja meg mindenki, hogy támogatsz minket!"
         },
         "behind_the_scenes": {
           "title": "Kulisszák mögötti tartalmak",
@@ -4399,7 +4399,17 @@
     },
     "images": {
       "avatar_alt": "%{handle} feltöltött avatarja",
-      "profile_link_title": "Hivatkozás %{handle} profiljára"
+      "profile_link_title": "Hivatkozás %{handle} profiljára",
+      "flair": {
+        "alt": "%{title} kitűzője",
+        "insider": "Egy Exercism Insiders-tag",
+        "lifetime_insider": "Egy örökös Insiders-tag",
+        "founder": "Alapító",
+        "staff": "Munkatárs",
+        "top_oss_contributor": "Legjobb OSS-közreműködő",
+        "moderator": "Moderátor",
+        "supermentor": "Szupermentor"
+      }
     }
   },
   "serializers": {

@@ -3617,7 +3617,17 @@
     },
     "images": {
       "avatar_alt": "Avatar importé de %{handle}",
-      "profile_link_title": "Lien vers le profil de %{handle}"
+      "profile_link_title": "Lien vers le profil de %{handle}",
+      "flair": {
+        "alt": "Pastille de %{title}",
+        "insider": "Un Insider d'Exercism",
+        "lifetime_insider": "Un Insider à vie",
+        "founder": "Fondateur",
+        "staff": "Équipe",
+        "top_oss_contributor": "Meilleur contributeur OSS",
+        "moderator": "Modérateur",
+        "supermentor": "Supermentor"
+      }
     }
   },
   "images": {
@@ -3699,8 +3709,8 @@
           "description": "Tu veux éviter les pull requests ? Changer les messages de commit ? Configurer tes propres chemins de fichiers ? Insiders débloque des options de personnalisation avancées pour GitHub Sync. Configure-le à ta façon !"
         },
         "name_tag_flair": {
-          "title": "Pastille à côté de ton nom",
-          "description": "Affiche ton statut Insiders avec notre logo Insiders à côté de ton nom sur le site, sur Discord et sur nos forums. Fais savoir à tout le monde que tu nous soutiens !"
+          "title": "Pastille Insiders",
+          "description": "Affiche ton statut Insiders avec notre logo Insiders sur ton avatar partout sur le site, ainsi qu'à côté de ton nom sur Discord et sur nos forums. Fais savoir à tout le monde que tu nous soutiens !"
         },
         "behind_the_scenes": {
           "title": "Contenu des coulisses",
@@ -3756,8 +3766,8 @@
         "description": "Exercism AI t'aide à te débloquer directement dans notre éditeur en ligne, avec des conversations illimitées sur chaque exercice. Il te guide vers la réponse plutôt que de te la donner. Dis-nous comment ça se passe !"
       },
       "name_tag_flair_and_badges": {
-        "title": "Pastille à côté de ton nom et badges",
-        "description_html": "Tu verras désormais une jolie petite %{icon} à côté de ton nom partout sur le site, ainsi qu'une nouvelle étiquette sur <a href=\"%{profile_link}\">ton profil public</a>. Bientôt, on te laissera choisir l'icône que tu préfères !",
+        "title": "Pastille d'avatar et badges",
+        "description_html": "Tu verras désormais une jolie petite %{icon} sur ton avatar partout sur le site, ainsi qu'une nouvelle étiquette sur <a href=\"%{profile_link}\">ton profil public</a>. Bientôt, on te laissera choisir l'icône que tu préfères !",
         "icon_alt_text": "icône de cœur violet indiquant les Insiders"
       },
       "extra_mentoring_slots": {

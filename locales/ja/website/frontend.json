@@ -2656,5 +2656,15 @@
     "editorSheetStatus.somethingWentWrong": "問題が発生しました",
     "editorSheetStatus.revertingFiles": "ファイルを元に戻しています…",
     "editorSheetStatus.submitting": "提出中…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Insider",
+    "flair.lifetime_insider": "ライフタイムInsider",
+    "flair.founder": "創設者",
+    "flair.staff": "スタッフ",
+    "flair.top_oss_contributor": "OSSのトップコントリビューター",
+    "flair.moderator": "モデレーター",
+    "flair.supermentor": "スーパーメンター",
+    "flair.alt": "{{title}}のフレア。"
   }
 }

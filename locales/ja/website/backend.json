@@ -3933,8 +3933,8 @@
           "description": "プルリクエストを省略したい？　コミットメッセージを変えたい？　ファイルパスを自分で設定したい？　InsidersならGitHub同期の高度なカスタマイズオプションが使えます。自分に合った形にしてみましょう！"
         },
         "name_tag_flair": {
-          "title": "ネームタグのフレア",
-          "description": "サイト内やDiscord、フォーラムで名前の横に表示されるInsidersロゴで、Insidersであることをアピールできます。応援してくれていることをみんなに知ってもらいましょう！"
+          "title": "Insidersのフレア",
+          "description": "サイト内のアバターや、Discord、フォーラムで名前の横に表示されるInsidersロゴで、Insidersであることをアピールできます。応援してくれていることをみんなに知ってもらいましょう！"
         },
         "behind_the_scenes": {
           "title": "舞台裏のコンテンツ",
@@ -4008,8 +4008,8 @@
         "description": "Exercism AIを使うと、オンラインエディター上で行き詰まりを解消できます。どの演習でも会話は無制限です。答えを教えるのではなく、答えにたどり着けるように導いてくれます。使ってみた感想をぜひ教えてください！"
       },
       "name_tag_flair_and_badges": {
-        "title": "ネームタグの装飾とバッジ",
-        "description_html": "これで、サイト内の名前の横にキラキラした小さな%{icon}が表示され、<a href=\"%{profile_link}\">公開プロフィール</a>にも新しいタグが付きます。近いうちに、好きなアイコンを選べるようにする予定です！",
+        "title": "アバターの装飾とバッジ",
+        "description_html": "これで、サイト内のアバターにキラキラした小さな%{icon}が表示され、<a href=\"%{profile_link}\">公開プロフィール</a>にも新しいタグが付きます。近いうちに、好きなアイコンを選べるようにする予定です！",
         "icon_alt_text": "Insidersを表す紫色のハートのアイコン"
       },
       "extra_mentoring_slots": {
@@ -4373,7 +4373,17 @@
     },
     "images": {
       "avatar_alt": "%{handle}がアップロードしたアバター",
-      "profile_link_title": "%{handle}のプロフィールへのリンク"
+      "profile_link_title": "%{handle}のプロフィールへのリンク",
+      "flair": {
+        "alt": "%{title}のフレア",
+        "insider": "ExercismのInsider",
+        "lifetime_insider": "生涯Insider",
+        "founder": "創設者",
+        "staff": "スタッフ",
+        "top_oss_contributor": "トップOSSコントリビューター",
+        "moderator": "モデレーター",
+        "supermentor": "スーパーメンター"
+      }
     }
   },
   "premium_mailer": {

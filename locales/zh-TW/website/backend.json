@@ -3663,8 +3663,8 @@
         "description": "Exercism AI 能讓你在我們的線上編輯器中直接突破卡關，每道練習都有無限的對話次數。它會引導你找出答案，而不是直接把答案告訴你。跟我們說說你的使用心得吧！"
       },
       "name_tag_flair_and_badges": {
-        "title": "名稱標籤裝飾與徽章",
-        "description_html": "現在你在網站各處的名字旁邊都會看到一個閃亮的小 %{icon}，而<a href=\"%{profile_link}\">你的公開個人檔案</a>上也會有一個新標籤。不久之後，我們會讓你自訂想要的圖示！",
+        "title": "頭像裝飾與徽章",
+        "description_html": "現在你在網站各處的頭像上都會看到一個閃亮的小 %{icon}，而<a href=\"%{profile_link}\">你的公開個人檔案</a>上也會有一個新標籤。不久之後，我們會讓你自訂想要的圖示！",
         "icon_alt_text": "代表 Insiders 的紫色愛心圖示"
       },
       "extra_mentoring_slots": {
@@ -3746,8 +3746,8 @@
           "description": "想跳過 Pull Request 嗎？想修改 commit 訊息嗎？想自訂檔案路徑嗎？Insiders 會解鎖 GitHub 同步的進階自訂選項，讓它完全符合你的需求！"
         },
         "name_tag_flair": {
-          "title": "名牌裝飾",
-          "description": "在網站各處、Discord 和論壇上，讓 Insiders 標誌出現在你的名字旁邊，大方展示你的 Insiders 身分。讓大家知道你正在支持我們！"
+          "title": "Insiders 裝飾",
+          "description": "讓 Insiders 標誌出現在網站各處的頭像上，以及 Discord 和我們論壇上你的名字旁邊，大方展現你的 Insiders 身分。讓大家知道你正在支持我們！"
         },
         "behind_the_scenes": {
           "title": "幕後內容",
@@ -4379,7 +4379,17 @@
     },
     "images": {
       "avatar_alt": "%{handle} 上傳的大頭貼",
-      "profile_link_title": "連結至 %{handle} 的個人檔案"
+      "profile_link_title": "連結至 %{handle} 的個人檔案",
+      "flair": {
+        "alt": "%{title} 的裝飾",
+        "insider": "Exercism Insider 會員",
+        "lifetime_insider": "終身 Insider 會員",
+        "founder": "創辦人",
+        "staff": "工作人員",
+        "top_oss_contributor": "頂尖 OSS 貢獻者",
+        "moderator": "版主",
+        "supermentor": "超級導師"
+      }
     }
   },
   "views": {

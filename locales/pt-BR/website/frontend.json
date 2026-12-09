@@ -2806,5 +2806,15 @@
     "editorSheetStatus.somethingWentWrong": "Algo deu errado",
     "editorSheetStatus.revertingFiles": "Revertendo os arquivos…",
     "editorSheetStatus.submitting": "Enviando…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Insider",
+    "flair.lifetime_insider": "Insider vitalício",
+    "flair.founder": "Fundador",
+    "flair.staff": "Membro da equipe",
+    "flair.top_oss_contributor": "Colaborador de destaque em código aberto",
+    "flair.moderator": "Moderador",
+    "flair.supermentor": "Supermentor",
+    "flair.alt": "Distintivo de {{title}}."
   }
 }

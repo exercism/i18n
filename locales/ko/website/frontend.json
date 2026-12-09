@@ -2656,5 +2656,15 @@
     "editorSheetStatus.somethingWentWrong": "문제가 발생했어요",
     "editorSheetStatus.revertingFiles": "파일을 되돌리는 중…",
     "editorSheetStatus.submitting": "제출하는 중…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Insider 회원",
+    "flair.lifetime_insider": "평생 Insider 회원",
+    "flair.founder": "창립자",
+    "flair.staff": "스태프",
+    "flair.top_oss_contributor": "최고 OSS 기여자",
+    "flair.moderator": "중재자",
+    "flair.supermentor": "슈퍼멘토",
+    "flair.alt": "{{title}} 표식."
   }
 }

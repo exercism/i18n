@@ -2726,5 +2726,15 @@
     "editorSheetStatus.somethingWentWrong": "कुछ गड़बड़ हो गई",
     "editorSheetStatus.revertingFiles": "फाइलें वापस लाई जा रही हैं…",
     "editorSheetStatus.submitting": "सबमिट किया जा रहा है…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "एक इनसाइडर",
+    "flair.lifetime_insider": "आजीवन इनसाइडर",
+    "flair.founder": "संस्थापक",
+    "flair.staff": "स्टाफ",
+    "flair.top_oss_contributor": "शीर्ष OSS योगदानकर्ता",
+    "flair.moderator": "मॉडरेटर",
+    "flair.supermentor": "सुपरमेंटर",
+    "flair.alt": "{{title}} का फ्लेयर।"
   }
 }

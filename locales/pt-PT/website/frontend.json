@@ -2796,5 +2796,15 @@
     "editorSheetStatus.somethingWentWrong": "Algo correu mal",
     "editorSheetStatus.revertingFiles": "A reverter ficheiros…",
     "editorSheetStatus.submitting": "A submeter…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Um Insider",
+    "flair.lifetime_insider": "Um Insider vitalício",
+    "flair.founder": "Fundador",
+    "flair.staff": "Equipa",
+    "flair.top_oss_contributor": "Colaborador de topo em OSS",
+    "flair.moderator": "Moderador",
+    "flair.supermentor": "Supermentor",
+    "flair.alt": "O flair de {{title}}."
   }
 }

@@ -2726,5 +2726,15 @@
     "editorSheetStatus.somethingWentWrong": "কিছু একটা সমস্যা হয়েছে",
     "editorSheetStatus.revertingFiles": "ফাইল ফিরিয়ে আনা হচ্ছে…",
     "editorSheetStatus.submitting": "সাবমিট করা হচ্ছে…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "একজন ইনসাইডার",
+    "flair.lifetime_insider": "আজীবন ইনসাইডার",
+    "flair.founder": "প্রতিষ্ঠাতা",
+    "flair.staff": "স্টাফ",
+    "flair.top_oss_contributor": "শীর্ষ OSS কন্ট্রিবিউটর",
+    "flair.moderator": "মডারেটর",
+    "flair.supermentor": "সুপারমেন্টর",
+    "flair.alt": "{{title}}-এর ফ্লেয়ার।"
   }
 }

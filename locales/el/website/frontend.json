@@ -2732,5 +2732,15 @@
     "editorSheetStatus.somethingWentWrong": "Κάτι πήγε στραβά",
     "editorSheetStatus.revertingFiles": "Επαναφορά αρχείων…",
     "editorSheetStatus.submitting": "Υποβολή…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Μυημένος",
+    "flair.lifetime_insider": "Μυημένος εφ' όρου ζωής",
+    "flair.founder": "Ιδρυτής",
+    "flair.staff": "Προσωπικό",
+    "flair.top_oss_contributor": "Κορυφαίος συνεισφέρων OSS",
+    "flair.moderator": "Συντονιστής",
+    "flair.supermentor": "Σούπερ μέντορας",
+    "flair.alt": "Εικονίδιο: {{title}}"
   }
 }

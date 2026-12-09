@@ -2726,5 +2726,15 @@
     "editorSheetStatus.somethingWentWrong": "مشکلی پیش آمد",
     "editorSheetStatus.revertingFiles": "در حال بازگرداندن فایل‌ها…",
     "editorSheetStatus.submitting": "در حال ارسال…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "عضو Insiders",
+    "flair.lifetime_insider": "عضو مادام‌العمر Insiders",
+    "flair.founder": "بنیان‌گذار",
+    "flair.staff": "عضو تیم",
+    "flair.top_oss_contributor": "مشارکت‌کننده‌ی برتر متن‌باز",
+    "flair.moderator": "ناظر",
+    "flair.supermentor": "مربی برتر",
+    "flair.alt": "نشان {{title}}."
   }
 }

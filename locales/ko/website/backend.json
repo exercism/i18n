@@ -3575,7 +3575,17 @@
     },
     "images": {
       "avatar_alt": "%{handle}님이 업로드한 아바타",
-      "profile_link_title": "%{handle}님의 프로필 링크"
+      "profile_link_title": "%{handle}님의 프로필 링크",
+      "flair": {
+        "alt": "%{title}님의 이름표 장식",
+        "insider": "Exercism Insiders 회원",
+        "lifetime_insider": "평생 Insiders 회원",
+        "founder": "창립자",
+        "staff": "스태프",
+        "top_oss_contributor": "최고 OSS 기여자",
+        "moderator": "모더레이터",
+        "supermentor": "슈퍼멘토"
+      }
     }
   },
   "images": {

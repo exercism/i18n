@@ -2804,5 +2804,15 @@
     "editorSheetStatus.somethingWentWrong": "Une erreur est survenue",
     "editorSheetStatus.revertingFiles": "Restauration des fichiers…",
     "editorSheetStatus.submitting": "Soumission…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Un Insider",
+    "flair.lifetime_insider": "Un Insider à vie",
+    "flair.founder": "Fondateur",
+    "flair.staff": "Équipe",
+    "flair.top_oss_contributor": "Meilleur contributeur OSS",
+    "flair.moderator": "Modérateur",
+    "flair.supermentor": "Supermentor",
+    "flair.alt": "La pastille de {{title}}."
   }
 }

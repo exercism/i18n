@@ -2726,5 +2726,15 @@
     "editorSheetStatus.somethingWentWrong": "Etwas ist schiefgelaufen",
     "editorSheetStatus.revertingFiles": "Dateien werden zurückgesetzt…",
     "editorSheetStatus.submitting": "Wird eingereicht…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Ein Insider",
+    "flair.lifetime_insider": "Ein lebenslanger Insider",
+    "flair.founder": "Gründer",
+    "flair.staff": "Mitarbeiter",
+    "flair.top_oss_contributor": "Top-OSS-Mitwirkender",
+    "flair.moderator": "Moderator",
+    "flair.supermentor": "Supermentor",
+    "flair.alt": "Flair von {{title}}."
   }
 }

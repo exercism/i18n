@@ -2745,5 +2745,15 @@
     "editorSheetStatus.somethingWentWrong": "Valami hiba történt",
     "editorSheetStatus.revertingFiles": "Fájlok visszaállítása…",
     "editorSheetStatus.submitting": "Beküldés…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Insiders-tag",
+    "flair.lifetime_insider": "Élethosszig tartó Insiders-tag",
+    "flair.founder": "Alapító",
+    "flair.staff": "Munkatárs",
+    "flair.top_oss_contributor": "Legjobb OSS-közreműködő",
+    "flair.moderator": "Moderátor",
+    "flair.supermentor": "Szupermentor",
+    "flair.alt": "{{title}} kitűzője."
   }
 }

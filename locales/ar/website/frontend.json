@@ -3006,5 +3006,15 @@
     "editorSheetStatus.somethingWentWrong": "حدث خطأ ما",
     "editorSheetStatus.revertingFiles": "جارٍ استعادة الملفات…",
     "editorSheetStatus.submitting": "جارٍ الإرسال…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "عضو Insiders",
+    "flair.lifetime_insider": "عضو Insiders مدى الحياة",
+    "flair.founder": "مؤسس",
+    "flair.staff": "موظف",
+    "flair.top_oss_contributor": "مساهم بارز في البرمجيات مفتوحة المصدر",
+    "flair.moderator": "مشرف",
+    "flair.supermentor": "مرشد فائق",
+    "flair.alt": "شارة {{title}}."
   }
 }

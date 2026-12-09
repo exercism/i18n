@@ -2876,5 +2876,15 @@
     "editorSheetStatus.somethingWentWrong": "Щось пішло не так",
     "editorSheetStatus.revertingFiles": "Повертаємо файли…",
     "editorSheetStatus.submitting": "Надсилаємо…"
+  },
+  "components/user-identity/UserAvatar.tsx": {
+    "flair.insider": "Учасник Insiders",
+    "flair.lifetime_insider": "Довічний учасник Insiders",
+    "flair.founder": "Засновник",
+    "flair.staff": "Працівник",
+    "flair.top_oss_contributor": "Провідний контрибʼютор OSS",
+    "flair.moderator": "Модератор",
+    "flair.supermentor": "Супернаставник",
+    "flair.alt": "Відзнака користувача {{title}}."
   }
 }

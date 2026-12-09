@@ -3030,8 +3030,8 @@
         "description": "O Exercism AI ajuda-te a desbloquear diretamente no nosso editor online, com conversas ilimitadas em todos os exercícios. Guia-te em direção à resposta em vez de ta dar. Conta-nos como te estás a dar!"
       },
       "name_tag_flair_and_badges": {
-        "title": "Flair na etiqueta de nome e distintivos",
-        "description_html": "Passas agora a ver um pequeno %{icon} brilhante junto ao teu nome em todo o site e uma nova etiqueta no <a href=\"%{profile_link}\">teu perfil público</a>. Em breve, vamos deixar-te personalizar o ícone que quiseres!",
+        "title": "Flair no avatar e distintivos",
+        "description_html": "Passas agora a ver um pequeno %{icon} brilhante no teu avatar em todo o site e uma nova etiqueta no <a href=\"%{profile_link}\">teu perfil público</a>. Em breve, vamos deixar-te personalizar o ícone que quiseres!",
         "icon_alt_text": "ícone de coração roxo que identifica os Insiders"
       },
       "extra_mentoring_slots": {
@@ -3113,8 +3113,8 @@
           "description": "Queres evitar pull requests? Queres alterar as mensagens de commit? Queres configurar os teus próprios caminhos de ficheiros? Os Insiders desbloqueiam opções avançadas de personalização da sincronização com o GitHub. Configura-a à tua medida!"
         },
         "name_tag_flair": {
-          "title": "Marca no nome",
-          "description": "Mostra o teu estatuto de Insiders com o nosso logótipo Insiders ao lado do teu nome em todo o site, no Discord e nos nossos fóruns. Diz a todos que nos estás a apoiar!"
+          "title": "Flair de Insiders",
+          "description": "Mostra o teu estatuto de Insiders com o nosso logótipo Insiders no teu avatar em todo o site e ao lado do teu nome no Discord e nos nossos fóruns. Diz a todos que nos estás a apoiar!"
         },
         "behind_the_scenes": {
           "title": "Conteúdo dos bastidores",
@@ -3392,7 +3392,17 @@
     },
     "images": {
       "avatar_alt": "Avatar carregado de %{handle}",
-      "profile_link_title": "Ligação ao perfil de %{handle}"
+      "profile_link_title": "Ligação ao perfil de %{handle}",
+      "flair": {
+        "alt": "Flair de %{title}",
+        "insider": "Um Insider do Exercism",
+        "lifetime_insider": "Um Insider vitalício",
+        "founder": "Fundador",
+        "staff": "Equipa",
+        "top_oss_contributor": "Colaborador de topo em OSS",
+        "moderator": "Moderador",
+        "supermentor": "Supermentor"
+      }
     }
   },
   "images": {
