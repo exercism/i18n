@@ -252,5 +252,7 @@
   "concept:numbers:name": "Számok",
   "concept:numbers:blurb": "Pontos és pontatlan számok a Scheme-ben, az átalakítás köztük, a kerekítés, valamint az egész osztás a div és a mod segítségével.",
   "concept:lists:name": "Listák",
-  "concept:lists:blurb": "Párok és listák: felépítésük cons, list és quote használatával, szétszedésük car és cdr segítségével, valamint a szabványos listaeljárások."
+  "concept:lists:blurb": "Párok és listák: felépítésük cons, list és quote használatával, szétszedésük car és cdr segítségével, valamint a szabványos listaeljárások.",
+  "concept:recursion:name": "Rekurzió",
+  "concept:recursion:blurb": "Rekurzív eljárások: alapesetek, rekurzív esetek, rekurzió egy listán, és új lista építése cons-szal a visszatérés során."
 }

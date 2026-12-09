@@ -252,5 +252,7 @@
   "concept:numbers:name": "संख्याएँ",
   "concept:numbers:blurb": "Scheme में सटीक और असटीक संख्याएँ, उनके बीच रूपांतरण, राउंडिंग, और div तथा mod के साथ पूर्णांक विभाजन।",
   "concept:lists:name": "ऐरे",
-  "concept:lists:blurb": "पेयर और ऐरे: उन्हें cons, list और quote से बनाना, car और cdr से उनके हिस्से निकालना, और ऐरे की मानक प्रोसीजर।"
+  "concept:lists:blurb": "पेयर और ऐरे: उन्हें cons, list और quote से बनाना, car और cdr से उनके हिस्से निकालना, और ऐरे की मानक प्रोसीजर।",
+  "concept:recursion:name": "रिकर्शन",
+  "concept:recursion:blurb": "रिकर्सिव प्रोसीजर: बेस केस, रिकर्सिव केस, किसी ऐरे पर रिकर्सन, और वापस लौटते समय cons से नई ऐरे बनाना।"
 }

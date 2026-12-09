@@ -252,5 +252,7 @@
   "concept:numbers:name": "숫자",
   "concept:numbers:blurb": "Scheme의 정확한 수와 부정확한 수, 두 수 사이의 변환, 반올림, div와 mod를 사용한 정수 나눗셈을 다뤄요.",
   "concept:lists:name": "배열",
-  "concept:lists:blurb": "쌍과 배열: cons, list, quote로 만들고 car와 cdr로 분해하며, 표준 배열 프로시저도 다뤄요."
+  "concept:lists:blurb": "쌍과 배열: cons, list, quote로 만들고 car와 cdr로 분해하며, 표준 배열 프로시저도 다뤄요.",
+  "concept:recursion:name": "재귀",
+  "concept:recursion:blurb": "재귀 프로시저: 기저 사례와 재귀 사례, 배열을 재귀적으로 처리하는 방법, 그리고 되돌아오는 길에 cons로 새 배열을 만드는 방법을 살펴봐요."
 }

@@ -252,5 +252,7 @@
   "concept:numbers:name": "数値",
   "concept:numbers:blurb": "Schemeの正確な数値と不正確な数値、それらの相互変換、丸め、`div`と`mod`を使った整数除算を扱います。",
   "concept:lists:name": "配列",
-  "concept:lists:blurb": "ペアと配列を`cons`・`list`・`quote`で組み立て、`car`と`cdr`で分解する方法、そして標準の配列手続きを扱います。"
+  "concept:lists:blurb": "ペアと配列を`cons`・`list`・`quote`で組み立て、`car`と`cdr`で分解する方法、そして標準の配列手続きを扱います。",
+  "concept:recursion:name": "再帰",
+  "concept:recursion:blurb": "再帰手続きについて、基底条件や再帰条件、リストを再帰的にたどる方法、戻りながら`cons`で新しいリストを構築する方法を学びます。"
 }

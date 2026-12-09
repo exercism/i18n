@@ -252,5 +252,7 @@
   "concept:numbers:name": "數字",
   "concept:numbers:blurb": "Scheme 中的精確數與非精確數、兩者之間的轉換、捨入，以及用`div`和`mod`進行的整數除法。",
   "concept:lists:name": "清單",
-  "concept:lists:blurb": "配對與陣列：用 cons、list 和 quote 建立它們，用 car 和 cdr 拆解它們，以及標準的陣列程序。"
+  "concept:lists:blurb": "配對與陣列：用 cons、list 和 quote 建立它們，用 car 和 cdr 拆解它們，以及標準的陣列程序。",
+  "concept:recursion:name": "遞迴",
+  "concept:recursion:blurb": "遞迴程序：基底情況、遞迴情況、對陣列遞迴，以及在回程時用`cons`建立新陣列。"
 }

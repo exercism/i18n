@@ -252,5 +252,7 @@
   "concept:numbers:name": "اعداد",
   "concept:numbers:blurb": "اعداد دقیق و غیردقیق در Scheme، تبدیل آن‌ها به یکدیگر، گرد کردن و تقسیم صحیح با `div` و `mod`.",
   "concept:lists:name": "فهرست",
-  "concept:lists:blurb": "جفت‌ها و لیست‌ها: ساختن آن‌ها با `cons`، `list` و `quote`، تجزیه کردن آن‌ها با `car` و `cdr` و رویه‌های استاندارد لیست."
+  "concept:lists:blurb": "جفت‌ها و لیست‌ها: ساختن آن‌ها با `cons`، `list` و `quote`، تجزیه کردن آن‌ها با `car` و `cdr` و رویه‌های استاندارد لیست.",
+  "concept:recursion:name": "بازگشت",
+  "concept:recursion:blurb": "رویه‌های بازگشتی: حالت‌های پایه، حالت‌های بازگشتی، بازگشت روی یک فهرست و ساختن یک فهرست جدید با `cons` در مسیر بازگشت."
 }

@@ -252,5 +252,7 @@
   "concept:numbers:name": "Les nombres",
   "concept:numbers:blurb": "Les nombres exacts et inexacts en Scheme, la conversion de l'un à l'autre, l'arrondi et la division entière avec div et mod.",
   "concept:lists:name": "Listes",
-  "concept:lists:blurb": "Paires et listes : les construire avec cons, list et quote, les décomposer avec car et cdr, et les procédures standard sur les listes."
+  "concept:lists:blurb": "Paires et listes : les construire avec cons, list et quote, les décomposer avec car et cdr, et les procédures standard sur les listes.",
+  "concept:recursion:name": "Récursivité",
+  "concept:recursion:blurb": "Procédures récursives : cas de base, cas récursifs, parcours récursif d'une liste et construction d'une nouvelle liste avec cons en remontant."
 }

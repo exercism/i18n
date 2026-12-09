@@ -252,5 +252,7 @@
   "concept:numbers:name": "数字",
   "concept:numbers:blurb": "Scheme 中的精确数与不精确数、两者之间的转换、取整，以及用 div 和 mod 进行整数除法。",
   "concept:lists:name": "数组",
-  "concept:lists:blurb": "序对和列表：用 cons、list 和 quote 构建它们，用 car 和 cdr 拆解它们，以及标准的列表过程。"
+  "concept:lists:blurb": "序对和列表：用 cons、list 和 quote 构建它们，用 car 和 cdr 拆解它们，以及标准的列表过程。",
+  "concept:recursion:name": "递归",
+  "concept:recursion:blurb": "递归过程：基本情况、递归情况、对列表进行递归，以及在返回途中用 cons 构建新列表。"
 }

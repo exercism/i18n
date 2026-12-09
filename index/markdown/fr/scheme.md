@@ -410,6 +410,11 @@ This page is generated from [the index](../../json/fr/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fr/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/fr/content/d4/74/105bf826e1ebccc5275be68302228810ee4a.md)
 
+### Recursion (Récursivité)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/fr/content/b5/ac/a245920deea4a0bda2bd8133a373cd1e542d.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/fr/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
+
 ## Track docs
 
 ### ABOUT.md
