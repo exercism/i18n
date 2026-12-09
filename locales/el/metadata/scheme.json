@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Συνθήκες",
   "concept:conditionals:blurb": "Σύγκριση αριθμών και επιλογή του τι θα κάνεις με τα if, cond, when και unless.",
   "concept:numbers:name": "Αριθμοί",
-  "concept:numbers:blurb": "Ακριβείς και μη ακριβείς αριθμοί στη Scheme, μετατροπή μεταξύ τους, στρογγυλοποίηση και ακέραια διαίρεση με div και mod."
+  "concept:numbers:blurb": "Ακριβείς και μη ακριβείς αριθμοί στη Scheme, μετατροπή μεταξύ τους, στρογγυλοποίηση και ακέραια διαίρεση με div και mod.",
+  "concept:lists:name": "Λίστες",
+  "concept:lists:blurb": "Ζεύγη και λίστες: κατασκευή τους με cons, list και quote, αποσυναρμολόγησή τους με car και cdr, και οι τυπικές διαδικασίες για λίστες."
 }

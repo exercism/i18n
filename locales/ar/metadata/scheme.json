@@ -250,5 +250,7 @@
   "concept:conditionals:name": "الجمل الشرطية",
   "concept:conditionals:blurb": "مقارنة الأعداد، واختيار ما نفعله باستخدام `if` و`cond` و`when` و`unless`.",
   "concept:numbers:name": "الأعداد",
-  "concept:numbers:blurb": "الأعداد الدقيقة وغير الدقيقة في Scheme، والتحويل بينها، والتقريب، والقسمة الصحيحة باستخدام `div` و`mod`."
+  "concept:numbers:blurb": "الأعداد الدقيقة وغير الدقيقة في Scheme، والتحويل بينها، والتقريب، والقسمة الصحيحة باستخدام `div` و`mod`.",
+  "concept:lists:name": "القوائم",
+  "concept:lists:blurb": "الأزواج والقوائم: بناؤها باستخدام `cons` و`list` و`quote`، وتفكيكها باستخدام `car` و`cdr`، والإجراءات القياسية للقوائم."
 }

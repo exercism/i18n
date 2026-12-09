@@ -250,5 +250,7 @@
   "concept:conditionals:name": "조건문",
   "concept:conditionals:blurb": "숫자를 비교하고, if, cond, when, unless로 무엇을 할지 정해요.",
   "concept:numbers:name": "숫자",
-  "concept:numbers:blurb": "Scheme의 정확한 수와 부정확한 수, 두 수 사이의 변환, 반올림, div와 mod를 사용한 정수 나눗셈을 다뤄요."
+  "concept:numbers:blurb": "Scheme의 정확한 수와 부정확한 수, 두 수 사이의 변환, 반올림, div와 mod를 사용한 정수 나눗셈을 다뤄요.",
+  "concept:lists:name": "배열",
+  "concept:lists:blurb": "쌍과 배열: cons, list, quote로 만들고 car와 cdr로 분해하며, 표준 배열 프로시저도 다뤄요."
 }

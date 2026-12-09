@@ -250,5 +250,7 @@
   "concept:conditionals:name": "分支语句",
   "concept:conditionals:blurb": "比较数字的大小，并选择用 if、cond、when 和 unless 分别做什么。",
   "concept:numbers:name": "数字",
-  "concept:numbers:blurb": "Scheme 中的精确数与不精确数、两者之间的转换、取整，以及用 div 和 mod 进行整数除法。"
+  "concept:numbers:blurb": "Scheme 中的精确数与不精确数、两者之间的转换、取整，以及用 div 和 mod 进行整数除法。",
+  "concept:lists:name": "数组",
+  "concept:lists:blurb": "序对和列表：用 cons、list 和 quote 构建它们，用 car 和 cdr 拆解它们，以及标准的列表过程。"
 }

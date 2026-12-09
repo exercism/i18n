@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Condizionali",
   "concept:conditionals:blurb": "Confrontare numeri e scegliere cosa fare con if, cond, when e unless.",
   "concept:numbers:name": "Numeri",
-  "concept:numbers:blurb": "Numeri esatti e inesatti in Scheme: come convertirli tra loro, come arrotondare e come fare la divisione intera con div e mod."
+  "concept:numbers:blurb": "Numeri esatti e inesatti in Scheme: come convertirli tra loro, come arrotondare e come fare la divisione intera con div e mod.",
+  "concept:lists:name": "Array",
+  "concept:lists:blurb": "Coppie e liste: costruirle con cons, list e quote, scomporle con car e cdr, e le procedure standard per le liste."
 }

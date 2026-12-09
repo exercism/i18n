@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Bedingte Anweisungen",
   "concept:conditionals:blurb": "Zahlen vergleichen und mit if, cond, when und unless entscheiden, was zu tun ist.",
   "concept:numbers:name": "Zahlen",
-  "concept:numbers:blurb": "Exakte und ungenaue Zahlen in Scheme, die Umwandlung zwischen ihnen, das Runden und die ganzzahlige Division mit div und mod."
+  "concept:numbers:blurb": "Exakte und ungenaue Zahlen in Scheme, die Umwandlung zwischen ihnen, das Runden und die ganzzahlige Division mit div und mod.",
+  "concept:lists:name": "Listen",
+  "concept:lists:blurb": "Paare und Listen: mit cons, list und quote aufbauen, mit car und cdr zerlegen und die Standardprozeduren für Listen."
 }

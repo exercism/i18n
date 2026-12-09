@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Умовні конструкції",
   "concept:conditionals:blurb": "Порівняння чисел і вибір дій за допомогою if, cond, when та unless.",
   "concept:numbers:name": "Числа",
-  "concept:numbers:blurb": "Точні та неточні числа в Scheme, перетворення між ними, округлення та ділення цілих чисел за допомогою div і mod."
+  "concept:numbers:blurb": "Точні та неточні числа в Scheme, перетворення між ними, округлення та ділення цілих чисел за допомогою div і mod.",
+  "concept:lists:name": "Списки",
+  "concept:lists:blurb": "Пари та масиви: як створювати їх за допомогою cons, list і quote, як розбирати на частини за допомогою car і cdr, а також стандартні процедури для роботи з масивами."
 }

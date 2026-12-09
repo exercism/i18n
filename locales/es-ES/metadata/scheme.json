@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Condicionales",
   "concept:conditionals:blurb": "Comparar números y decidir qué hacer con if, cond, when y unless.",
   "concept:numbers:name": "Números",
-  "concept:numbers:blurb": "Números exactos e inexactos en Scheme, cómo convertirlos entre sí, redondeo y división entera con div y mod."
+  "concept:numbers:blurb": "Números exactos e inexactos en Scheme, cómo convertirlos entre sí, redondeo y división entera con div y mod.",
+  "concept:lists:name": "Listas",
+  "concept:lists:blurb": "Pares y listas: construirlos con cons, list y quote, descomponerlos con car y cdr, y los procedimientos estándar de listas."
 }

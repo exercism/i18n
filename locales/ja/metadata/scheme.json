@@ -250,5 +250,7 @@
   "concept:conditionals:name": "条件分岐",
   "concept:conditionals:blurb": "数値を比較して、`if`、`cond`、`when`、`unless`を使って何をするかを選びます。",
   "concept:numbers:name": "数値",
-  "concept:numbers:blurb": "Schemeの正確な数値と不正確な数値、それらの相互変換、丸め、`div`と`mod`を使った整数除算を扱います。"
+  "concept:numbers:blurb": "Schemeの正確な数値と不正確な数値、それらの相互変換、丸め、`div`と`mod`を使った整数除算を扱います。",
+  "concept:lists:name": "配列",
+  "concept:lists:blurb": "ペアと配列を`cons`・`list`・`quote`で組み立て、`car`と`cdr`で分解する方法、そして標準の配列手続きを扱います。"
 }

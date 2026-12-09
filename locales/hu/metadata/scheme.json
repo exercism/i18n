@@ -250,5 +250,7 @@
   "concept:conditionals:name": "Elágazások",
   "concept:conditionals:blurb": "Számok összehasonlítása, és annak eldöntése, hogy mit kezdjünk az if, cond, when és unless kulcsszóval.",
   "concept:numbers:name": "Számok",
-  "concept:numbers:blurb": "Pontos és pontatlan számok a Scheme-ben, az átalakítás köztük, a kerekítés, valamint az egész osztás a div és a mod segítségével."
+  "concept:numbers:blurb": "Pontos és pontatlan számok a Scheme-ben, az átalakítás köztük, a kerekítés, valamint az egész osztás a div és a mod segítségével.",
+  "concept:lists:name": "Listák",
+  "concept:lists:blurb": "Párok és listák: felépítésük cons, list és quote használatával, szétszedésük car és cdr segítségével, valamint a szabványos listaeljárások."
 }

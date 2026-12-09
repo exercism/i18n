@@ -400,6 +400,11 @@ This page is generated from [the index](../../json/fa/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/fa/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/fa/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Lists (فهرست)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/fa/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/fa/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
+
 ### Numbers (اعداد)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fa/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
