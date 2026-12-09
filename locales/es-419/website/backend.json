@@ -2016,8 +2016,8 @@
         "description": "Exercism AI te ayuda a desbloquearte directamente en nuestro editor en línea, con conversaciones ilimitadas en cada ejercicio. Te guía hacia la respuesta en lugar de dártela. ¡Cuéntanos cómo te va!"
       },
       "name_tag_flair_and_badges": {
-        "title": "Distintivo en tu avatar e insignias",
-        "description_html": "Ahora verás un pequeño y brillante %{icon} en tu avatar en todo el sitio y una nueva etiqueta en <a href=\"%{profile_link}\">tu perfil público</a>. ¡Pronto te dejaremos elegir qué icono quieres!",
+        "title": "Distintivo junto a tu nombre e insignias",
+        "description_html": "Ahora verás un pequeño y brillante %{icon} junto a tu nombre en todo el sitio y una nueva etiqueta en <a href=\"%{profile_link}\">tu perfil público</a>. ¡Muy pronto te dejaremos elegir qué icono quieres!",
         "icon_alt_text": "ícono de corazón morado que representa a Insiders"
       },
       "extra_mentoring_slots": {
@@ -2099,8 +2099,8 @@
           "description": "¿Quieres omitir los pull requests? ¿Quieres cambiar los mensajes de commit? ¿Quieres configurar tus propias rutas de archivos? Insiders desbloquea opciones de personalización avanzadas para GitHub Sync. ¡Configúralo a tu medida!"
         },
         "name_tag_flair": {
-          "title": "Distintivo de Insiders",
-          "description": "Presume tu estatus de Insiders con nuestro logo de Insiders en tu avatar en todo el sitio, y junto a tu nombre en Discord y en nuestros foros. ¡Deja que todos sepan que nos apoyas!"
+          "title": "Distintivo junto a tu nombre",
+          "description": "Presume tu estatus de Insiders con nuestro logo de Insiders junto a tu nombre en todo el sitio, en Discord y en nuestros foros. ¡Deja que todos sepan que nos apoyas!"
         },
         "behind_the_scenes": {
           "title": "Contenido detrás de cámaras",

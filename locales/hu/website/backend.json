@@ -3214,7 +3214,7 @@
       },
       "name_tag_flair_and_badges": {
         "title": "Avatár-kitűző és jelvények",
-        "description_html": "Mostantól egy fényes kis %{icon} jelenik meg az avatárodon az egész oldalon, és egy új címke <a href=\"%{profile_link}\">a nyilvános profilodon</a>. Hamarosan testre szabhatod majd, hogy melyik ikont szeretnéd!",
+        "description_html": "Mostantól egy fényes kis %{icon} jelenik meg a neved mellett az egész oldalon, és egy új címke <a href=\"%{profile_link}\">a nyilvános profilodon</a>. Hamarosan testre szabhatod majd, hogy melyik ikont szeretnéd!",
         "icon_alt_text": "lila szív ikon, ami az Insiderst jelöli"
       },
       "extra_mentoring_slots": {
@@ -3289,7 +3289,7 @@
         },
         "name_tag_flair": {
           "title": "Insiders-kitűző",
-          "description": "Mutassd meg Insiders-státuszodat az Insiders-logóval az avatárodon az egész oldalon, a Discordon és a fórumainkon pedig a neved mellett. Tudja meg mindenki, hogy támogatsz minket!"
+          "description": "Mutassd meg Insiders-státuszodat az Insiders-logóval a neved mellett az egész oldalon, a Discordon és a fórumainkon. Tudja meg mindenki, hogy támogatsz minket!"
         },
         "behind_the_scenes": {
           "title": "Kulisszák mögötti tartalmak",

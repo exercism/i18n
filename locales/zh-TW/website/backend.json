@@ -3664,7 +3664,7 @@
       },
       "name_tag_flair_and_badges": {
         "title": "頭像裝飾與徽章",
-        "description_html": "現在你在網站各處的頭像上都會看到一個閃亮的小 %{icon}，而<a href=\"%{profile_link}\">你的公開個人檔案</a>上也會有一個新標籤。不久之後，我們會讓你自訂想要的圖示！",
+        "description_html": "現在網站各處你的名字旁邊都會出現一個閃亮的小 %{icon}，而<a href=\"%{profile_link}\">你的公開個人檔案</a>上也會有一個新標籤。不久之後，我們會讓你自訂想要的圖示！",
         "icon_alt_text": "代表 Insiders 的紫色愛心圖示"
       },
       "extra_mentoring_slots": {
@@ -3747,7 +3747,7 @@
         },
         "name_tag_flair": {
           "title": "Insiders 裝飾",
-          "description": "讓 Insiders 標誌出現在網站各處的頭像上，以及 Discord 和我們論壇上你的名字旁邊，大方展現你的 Insiders 身分。讓大家知道你正在支持我們！"
+          "description": "讓 Insiders 標誌出現在網站各處你的名字旁邊，以及 Discord 和我們論壇上，大方展現你的 Insiders 身分。讓大家知道你正在支持我們！"
         },
         "behind_the_scenes": {
           "title": "幕後內容",

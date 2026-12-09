@@ -3491,8 +3491,8 @@
         "description": "O Exercism AI ajuda você a sair do impasse direto no nosso editor online, com conversas ilimitadas em todos os exercícios. Ele guia você até a resposta em vez de entregá-la. Conta pra gente como está indo!"
       },
       "name_tag_flair_and_badges": {
-        "title": "Flair no avatar e badges",
-        "description_html": "Agora você vai ver um pequeno e brilhante %{icon} no seu avatar pelo site e uma nova tag no <a href=\"%{profile_link}\">seu perfil público</a>. Em breve, vamos deixar você personalizar qual ícone quer usar!",
+        "title": "Flair da tag de nome e badges",
+        "description_html": "Agora você vai ver um pequeno e brilhante %{icon} ao lado do seu nome pelo site e uma nova tag no <a href=\"%{profile_link}\">seu perfil público</a>. Em breve, vamos deixar você personalizar qual ícone quer usar!",
         "icon_alt_text": "ícone de coração roxo que indica Insiders"
       },
       "extra_mentoring_slots": {
@@ -3574,8 +3574,8 @@
           "description": "Quer pular os pull requests? Quer alterar as mensagens de commit? Quer configurar seus próprios caminhos de arquivo? O Insiders libera opções avançadas de personalização para a sincronização com o GitHub. Deixe do seu jeito!"
         },
         "name_tag_flair": {
-          "title": "Flair de Insiders",
-          "description": "Mostre seu status de Insiders com o logo do Insiders no seu avatar pelo site, e ao lado do seu nome no Discord e nos nossos fóruns. Deixe todo mundo saber que você apoia o projeto!"
+          "title": "Flair da tag de nome",
+          "description": "Mostre seu status de Insiders com o logo do Insiders ao lado do seu nome pelo site, no Discord e nos nossos fóruns. Deixe todo mundo saber que você apoia o projeto!"
         },
         "behind_the_scenes": {
           "title": "Conteúdo dos bastidores",
