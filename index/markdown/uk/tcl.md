@@ -919,8 +919,10 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Error Handling (Обробка помилок)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/uk/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/uk/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/uk/content/2e/69/b9fe47af6bb8e36d8da61ca870db2dd67247.md)
+  - [`3125121ec9`](../../../locales/uk/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/uk/content/3a/23/703ff7daacdccbdad700100c03357f7e8905.md)
+  - [`9d3510ccd0`](../../../locales/uk/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/uk/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
 ### Event Loop (Цикл подій)
@@ -936,7 +938,8 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 ### File I/O (Файловий ввід і вивід)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/uk/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/uk/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/uk/content/08/22/4983b09dedfad65ac266d0c0b05073225191.md)
+  - [`a0b1f90a67`](../../../locales/uk/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
 
 ### Files and Paths (Файли та шляхи)
 
@@ -951,8 +954,10 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Lambdas and Apply (Лямбди та apply)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/introduction.md)): [Latest](../../../locales/uk/content/56/e6/c6286fbac83997ed1c969b250f7e8abbac1a.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/about.md)): [Latest](../../../locales/uk/content/88/84/b43088f67135d1575a407d7f1b55013f5455.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/introduction.md)): [Latest](../../../locales/uk/content/c3/6d/c2d8edbd03c46c22cedcbbdea04225b59f88.md)
+  - [`56e6c6286f`](../../../locales/uk/content/56/e6/c6286fbac83997ed1c969b250f7e8abbac1a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/about.md)): [Latest](../../../locales/uk/content/2d/ed/7758cd125b9fbbdccad55acb548ed9e32667.md)
+  - [`8884b43088`](../../../locales/uk/content/88/84/b43088f67135d1575a407d7f1b55013f5455.md)
 
 ### List Iteration (Ітерація масиву)
 
@@ -1076,13 +1081,17 @@ This page is generated from [the index](../../json/uk/tcl.json) by `scripts/buil
 
 ### Uplevel and Control Structures (Uplevel і керуючі конструкції)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/introduction.md)): [Latest](../../../locales/uk/content/8b/75/575959a9f58289d6571c97639e7949087271.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/about.md)): [Latest](../../../locales/uk/content/fc/79/db81fc5641f8677edcf1d66f78fa74a1c375.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/introduction.md)): [Latest](../../../locales/uk/content/16/60/ab636d7463ff11cbd2b6ec261cf7174406c8.md)
+  - [`8b75575959`](../../../locales/uk/content/8b/75/575959a9f58289d6571c97639e7949087271.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/about.md)): [Latest](../../../locales/uk/content/18/7c/305f9d46acaa1a1873f6e5f396eb0aacded4.md)
+  - [`fc79db81fc`](../../../locales/uk/content/fc/79/db81fc5641f8677edcf1d66f78fa74a1c375.md)
 
 ### Variable Scope (Область видимості змінної)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/uk/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/uk/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/uk/content/76/e2/838d054530e8e1c15570507ff4267c77fd08.md)
+  - [`b7aca6ec62`](../../../locales/uk/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/uk/content/e5/6f/024b5ebba301edd48ec643964a872ac0165a.md)
+  - [`88c9f54993`](../../../locales/uk/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
 
 ### Variables (Змінні)
 
