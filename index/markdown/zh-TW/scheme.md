@@ -400,6 +400,11 @@ This page is generated from [the index](../../json/zh-TW/scheme.json) by `script
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/zh-TW/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/zh-TW/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Numbers (數字)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-TW/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/zh-TW/content/d4/74/105bf826e1ebccc5275be68302228810ee4a.md)
+
 ## Track docs
 
 ### ABOUT.md

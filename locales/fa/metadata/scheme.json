@@ -248,5 +248,7 @@
   "concept:booleans:name": "مقدار منطقی",
   "concept:booleans:blurb": "مقادیر «منطقی»، یعنی `#t` و `#f`، ترکیب آن‌ها با `not`، `and` و `or` و همچنین این قاعده که فقط `#f` «غلط» به حساب می‌آید.",
   "concept:conditionals:name": "دستورهای شرطی",
-  "concept:conditionals:blurb": "مقایسه‌ی اعداد و انتخاب این‌که با `if`، `cond`، `when` و `unless` چه کاری انجام شود."
+  "concept:conditionals:blurb": "مقایسه‌ی اعداد و انتخاب این‌که با `if`، `cond`، `when` و `unless` چه کاری انجام شود.",
+  "concept:numbers:name": "اعداد",
+  "concept:numbers:blurb": "اعداد دقیق و غیردقیق در Scheme، تبدیل آن‌ها به یکدیگر، گرد کردن و تقسیم صحیح با `div` و `mod`."
 }

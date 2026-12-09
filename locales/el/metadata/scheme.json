@@ -248,5 +248,7 @@
   "concept:booleans:name": "Booleans",
   "concept:booleans:blurb": "Οι τιμές Boolean #t και #f, ο συνδυασμός τους με τα not, and και or, και ο κανόνας ότι μόνο το #f μετράει ως ψευδές.",
   "concept:conditionals:name": "Συνθήκες",
-  "concept:conditionals:blurb": "Σύγκριση αριθμών και επιλογή του τι θα κάνεις με τα if, cond, when και unless."
+  "concept:conditionals:blurb": "Σύγκριση αριθμών και επιλογή του τι θα κάνεις με τα if, cond, when και unless.",
+  "concept:numbers:name": "Αριθμοί",
+  "concept:numbers:blurb": "Ακριβείς και μη ακριβείς αριθμοί στη Scheme, μετατροπή μεταξύ τους, στρογγυλοποίηση και ακέραια διαίρεση με div και mod."
 }

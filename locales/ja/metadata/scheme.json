@@ -248,5 +248,7 @@
   "concept:booleans:name": "真偽値",
   "concept:booleans:blurb": "真偽値`#t`と`#f`、それらを`not`・`and`・`or`で組み合わせる方法、そして`#f`だけが偽とみなされるというルールを扱います。",
   "concept:conditionals:name": "条件分岐",
-  "concept:conditionals:blurb": "数値を比較して、`if`、`cond`、`when`、`unless`を使って何をするかを選びます。"
+  "concept:conditionals:blurb": "数値を比較して、`if`、`cond`、`when`、`unless`を使って何をするかを選びます。",
+  "concept:numbers:name": "数値",
+  "concept:numbers:blurb": "Schemeの正確な数値と不正確な数値、それらの相互変換、丸め、`div`と`mod`を使った整数除算を扱います。"
 }

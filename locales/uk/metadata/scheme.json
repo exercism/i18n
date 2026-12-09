@@ -248,5 +248,7 @@
   "concept:booleans:name": "Булеві значення",
   "concept:booleans:blurb": "Булеві значення (англ. Boolean) #t і #f, поєднання їх за допомогою not, and та or, а також правило, за яким лише #f вважається неправдою.",
   "concept:conditionals:name": "Умовні конструкції",
-  "concept:conditionals:blurb": "Порівняння чисел і вибір дій за допомогою if, cond, when та unless."
+  "concept:conditionals:blurb": "Порівняння чисел і вибір дій за допомогою if, cond, when та unless.",
+  "concept:numbers:name": "Числа",
+  "concept:numbers:blurb": "Точні та неточні числа в Scheme, перетворення між ними, округлення та ділення цілих чисел за допомогою div і mod."
 }

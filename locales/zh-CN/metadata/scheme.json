@@ -248,5 +248,7 @@
   "concept:booleans:name": "布尔值",
   "concept:booleans:blurb": "布尔值 #t 和 #f、用 not、and 和 or 把它们组合起来，以及只有 #f 才算 false 的规则。",
   "concept:conditionals:name": "分支语句",
-  "concept:conditionals:blurb": "比较数字的大小，并选择用 if、cond、when 和 unless 分别做什么。"
+  "concept:conditionals:blurb": "比较数字的大小，并选择用 if、cond、when 和 unless 分别做什么。",
+  "concept:numbers:name": "数字",
+  "concept:numbers:blurb": "Scheme 中的精确数与不精确数、两者之间的转换、取整，以及用 div 和 mod 进行整数除法。"
 }

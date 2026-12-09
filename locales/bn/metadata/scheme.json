@@ -248,5 +248,7 @@
   "concept:booleans:name": "বুলিয়ান",
   "concept:booleans:blurb": "বুলিয়ান #t ও #f, not, and ও or দিয়ে সেগুলোকে একত্র করা, এবং কেবল #f-কেই ফলস হিসেবে গণ্য করার নিয়ম।",
   "concept:conditionals:name": "কন্ডিশনাল",
-  "concept:conditionals:blurb": "সংখ্যার তুলনা করা, আর if, cond, when ও unless দিয়ে কী করতে হবে তা বেছে নেওয়া।"
+  "concept:conditionals:blurb": "সংখ্যার তুলনা করা, আর if, cond, when ও unless দিয়ে কী করতে হবে তা বেছে নেওয়া।",
+  "concept:numbers:name": "সংখ্যা",
+  "concept:numbers:blurb": "Scheme-এ এক্সাক্ট ও ইনএক্সাক্ট সংখ্যা, সেগুলোর মধ্যে রূপান্তর, রাউন্ডিং এবং div ও mod দিয়ে ইন্টিজার ডিভিশন।"
 }

@@ -248,5 +248,7 @@
   "concept:booleans:name": "Booléens",
   "concept:booleans:blurb": "Les booléens #t et #f, leur combinaison avec not, and et or, et la règle selon laquelle seul #f est considéré comme faux.",
   "concept:conditionals:name": "Conditionnelles",
-  "concept:conditionals:blurb": "Comparer des nombres et choisir ce que l'on fait avec if, cond, when et unless."
+  "concept:conditionals:blurb": "Comparer des nombres et choisir ce que l'on fait avec if, cond, when et unless.",
+  "concept:numbers:name": "Les nombres",
+  "concept:numbers:blurb": "Les nombres exacts et inexacts en Scheme, la conversion de l'un à l'autre, l'arrondi et la division entière avec div et mod."
 }

@@ -248,5 +248,7 @@
   "concept:booleans:name": "Booleans",
   "concept:booleans:blurb": "Los Boolean #t y #f, cómo combinarlos con not, and y or, y la regla de que solo #f cuenta como falso.",
   "concept:conditionals:name": "Condicionales",
-  "concept:conditionals:blurb": "Comparar números y decidir qué hacer con if, cond, when y unless."
+  "concept:conditionals:blurb": "Comparar números y decidir qué hacer con if, cond, when y unless.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Números exactos e inexactos en Scheme, cómo convertirlos entre sí, redondeo y división entera con div y mod."
 }

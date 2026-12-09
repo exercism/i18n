@@ -248,5 +248,7 @@
   "concept:booleans:name": "Booleani",
   "concept:booleans:blurb": "I booleani #t e #f, come combinarli con not, and e or, e la regola per cui solo #f vale come falso.",
   "concept:conditionals:name": "Condizionali",
-  "concept:conditionals:blurb": "Confrontare numeri e scegliere cosa fare con if, cond, when e unless."
+  "concept:conditionals:blurb": "Confrontare numeri e scegliere cosa fare con if, cond, when e unless.",
+  "concept:numbers:name": "Numeri",
+  "concept:numbers:blurb": "Numeri esatti e inesatti in Scheme: come convertirli tra loro, come arrotondare e come fare la divisione intera con div e mod."
 }

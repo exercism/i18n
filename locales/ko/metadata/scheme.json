@@ -248,5 +248,7 @@
   "concept:booleans:name": "불리언",
   "concept:booleans:blurb": "불리언 #t와 #f, not, and, or로 이들을 조합하는 방법, 그리고 #f만 거짓으로 치는 규칙을 알아봐요.",
   "concept:conditionals:name": "조건문",
-  "concept:conditionals:blurb": "숫자를 비교하고, if, cond, when, unless로 무엇을 할지 정해요."
+  "concept:conditionals:blurb": "숫자를 비교하고, if, cond, when, unless로 무엇을 할지 정해요.",
+  "concept:numbers:name": "숫자",
+  "concept:numbers:blurb": "Scheme의 정확한 수와 부정확한 수, 두 수 사이의 변환, 반올림, div와 mod를 사용한 정수 나눗셈을 다뤄요."
 }

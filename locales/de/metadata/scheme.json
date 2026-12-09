@@ -248,5 +248,7 @@
   "concept:booleans:name": "Boolesche Werte",
   "concept:booleans:blurb": "Die booleschen Werte #t und #f, ihre Verknüpfung mit not, and und or und die Regel, dass nur #f als falsch gilt.",
   "concept:conditionals:name": "Bedingte Anweisungen",
-  "concept:conditionals:blurb": "Zahlen vergleichen und mit if, cond, when und unless entscheiden, was zu tun ist."
+  "concept:conditionals:blurb": "Zahlen vergleichen und mit if, cond, when und unless entscheiden, was zu tun ist.",
+  "concept:numbers:name": "Zahlen",
+  "concept:numbers:blurb": "Exakte und ungenaue Zahlen in Scheme, die Umwandlung zwischen ihnen, das Runden und die ganzzahlige Division mit div und mod."
 }
