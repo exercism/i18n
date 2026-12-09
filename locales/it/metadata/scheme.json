@@ -256,5 +256,7 @@
   "concept:recursion:name": "Ricorsione",
   "concept:recursion:blurb": "Procedure ricorsive: casi base, casi ricorsivi, ricorsione su una lista e costruzione di una nuova lista con cons al ritorno.",
   "concept:strings:name": "Stringhe",
-  "concept:strings:blurb": "Stringhe: letterali e sequenze di escape, lunghezza e sottostringhe, concatenazione e confronto di stringhe, modifica di maiuscole e minuscole, conversione tra numeri e stringhe."
+  "concept:strings:blurb": "Stringhe: letterali e sequenze di escape, lunghezza e sottostringhe, concatenazione e confronto di stringhe, modifica di maiuscole e minuscole, conversione tra numeri e stringhe.",
+  "concept:symbols:name": "Simboli",
+  "concept:symbols:blurb": "I simboli sono nomi usati come valori: si quotano con ' e con quote, si confrontano con eq? e si convertono da e verso le stringhe."
 }

@@ -256,5 +256,7 @@
   "concept:recursion:name": "재귀",
   "concept:recursion:blurb": "재귀 프로시저: 기저 사례와 재귀 사례, 배열을 재귀적으로 처리하는 방법, 그리고 되돌아오는 길에 cons로 새 배열을 만드는 방법을 살펴봐요.",
   "concept:strings:name": "문자열",
-  "concept:strings:blurb": "문자열: 리터럴과 이스케이프, 길이와 부분 문자열, 문자열 연결과 비교, 대소문자 변경, 숫자와 문자열 간 변환을 다뤄요."
+  "concept:strings:blurb": "문자열: 리터럴과 이스케이프, 길이와 부분 문자열, 문자열 연결과 비교, 대소문자 변경, 숫자와 문자열 간 변환을 다뤄요.",
+  "concept:symbols:name": "심볼",
+  "concept:symbols:blurb": "심볼은 값으로 쓰이는 이름으로, 작은따옴표 '와 quote로 인용하고, eq?로 심볼을 비교하며, 심볼과 문자열 사이를 변환해요."
 }

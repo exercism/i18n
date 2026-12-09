@@ -420,6 +420,11 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/es-419/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-419/content/f5/9e/b745a600e8dadda10a90f21221131c21430e.md)
 
+### Symbols (Símbolos)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/symbols/introduction.md)): [Latest](../../../locales/es-419/content/1d/52/27131455315262478ae43c2b58e1c62fa9f4.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/symbols/about.md)): [Latest](../../../locales/es-419/content/2f/37/77a51b77057c8b607cd6730aee29e83aad64.md)
+
 ## Track docs
 
 ### ABOUT.md

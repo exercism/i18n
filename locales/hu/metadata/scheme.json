@@ -256,5 +256,7 @@
   "concept:recursion:name": "Rekurzió",
   "concept:recursion:blurb": "Rekurzív eljárások: alapesetek, rekurzív esetek, rekurzió egy listán, és új lista építése cons-szal a visszatérés során.",
   "concept:strings:name": "Stringek",
-  "concept:strings:blurb": "Stringek: literálok és escape-szekvenciák, hossz és részstringek, stringek összefűzése és összehasonlítása, kis- és nagybetűváltás, valamint számok és stringek közötti átalakítás."
+  "concept:strings:blurb": "Stringek: literálok és escape-szekvenciák, hossz és részstringek, stringek összefűzése és összehasonlítása, kis- és nagybetűváltás, valamint számok és stringek közötti átalakítás.",
+  "concept:symbols:name": "Szimbólumok",
+  "concept:symbols:blurb": "A szimbólumok értékként használt nevek: idézheted őket a ' és a quote segítségével, összehasonlíthatod őket az eq? operátorral, és át is alakíthatod őket szimbólumok és stringek között."
 }

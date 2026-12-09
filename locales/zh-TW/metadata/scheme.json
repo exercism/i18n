@@ -256,5 +256,7 @@
   "concept:recursion:name": "遞迴",
   "concept:recursion:blurb": "遞迴程序：基底情況、遞迴情況、對陣列遞迴，以及在回程時用`cons`建立新陣列。",
   "concept:strings:name": "字串",
-  "concept:strings:blurb": "字串：字面值與跳脫字元、長度與子字串、字串的串接與比較、大小寫的改變，以及數字與字串之間的轉換。"
+  "concept:strings:blurb": "字串：字面值與跳脫字元、長度與子字串、字串的串接與比較、大小寫的改變，以及數字與字串之間的轉換。",
+  "concept:symbols:name": "符號",
+  "concept:symbols:blurb": "符號是當成值使用的名稱：用 ' 和 quote 進行引用、用 eq? 比較符號，以及在符號與字串之間互相轉換。"
 }

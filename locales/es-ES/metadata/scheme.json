@@ -256,5 +256,7 @@
   "concept:recursion:name": "Recursión",
   "concept:recursion:blurb": "Procedimientos recursivos: casos base, casos recursivos, la recursión sobre un array y la construcción de un nuevo array con cons al volver.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Strings: literales y secuencias de escape, longitud y subcadenas, unión y comparación de strings, cambio de mayúsculas y minúsculas y conversión entre números y strings."
+  "concept:strings:blurb": "Strings: literales y secuencias de escape, longitud y subcadenas, unión y comparación de strings, cambio de mayúsculas y minúsculas y conversión entre números y strings.",
+  "concept:symbols:name": "Símbolos",
+  "concept:symbols:blurb": "Los símbolos son nombres que se usan como valores: citar con ' y quote, comparar símbolos con eq? y convertir entre símbolos y strings."
 }
