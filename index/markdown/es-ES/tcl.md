@@ -895,8 +895,10 @@ This page is generated from [the index](../../json/es-ES/tcl.json) by `scripts/b
 
 ### Coroutines (Corrutinas)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/es-ES/content/c4/de/976a9c8b5f218b45b0469e8b20b0324209d9.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/es-ES/content/7a/11/656020843ae42be9eaa0ae45aadb31806dc4.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/es-ES/content/94/f6/bcc28750c8722b53c98a543cab4789c4c182.md)
+  - [`c4de976a9c`](../../../locales/es-ES/content/c4/de/976a9c8b5f218b45b0469e8b20b0324209d9.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/es-ES/content/60/72/1d1fc08bf9d133355492f18d9fc8eca61912.md)
+  - [`7a11656020`](../../../locales/es-ES/content/7a/11/656020843ae42be9eaa0ae45aadb31806dc4.md)
 
 ### Dictionaries (Diccionarios)
 
