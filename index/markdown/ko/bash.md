@@ -556,8 +556,10 @@ This page is generated from [the index](../../json/ko/bash.json) by `scripts/bui
 
 ### Redirection (리디렉션)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/introduction.md)): [Latest](../../../locales/ko/content/06/f7/1d085030e78a425f1c6e280028345edd7516.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/about.md)): [Latest](../../../locales/ko/content/b9/fa/5248b6dbe10a040e52e5de0725794ea93a8f.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/introduction.md)): [Latest](../../../locales/ko/content/fd/66/ac6e574af9ef946f5924d3afe56abc12c22e.md)
+  - [`06f71d0850`](../../../locales/ko/content/06/f7/1d085030e78a425f1c6e280028345edd7516.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/about.md)): [Latest](../../../locales/ko/content/ae/34/70367488b0dcaeea1ea304bbdc34a0183cfb.md)
+  - [`b9fa5248b6`](../../../locales/ko/content/b9/fa/5248b6dbe10a040e52e5de0725794ea93a8f.md)
 
 ### The Importance of Quoting (따옴표의 중요성)
 
