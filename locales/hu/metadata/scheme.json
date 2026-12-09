@@ -246,5 +246,7 @@
   "concept:basics:name": "Alapok",
   "concept:basics:blurb": "Bevezetés a Scheme kifejezéseibe, az aritmetikába, valamint az értékek és eljárások definiálásába.",
   "concept:booleans:name": "Booleanok",
-  "concept:booleans:blurb": "A #t és #f Boolean értékek, ezek kombinálása a not, and és or művelettel, valamint az a szabály, hogy csak a #f számít hamisnak."
+  "concept:booleans:blurb": "A #t és #f Boolean értékek, ezek kombinálása a not, and és or művelettel, valamint az a szabály, hogy csak a #f számít hamisnak.",
+  "concept:conditionals:name": "Elágazások",
+  "concept:conditionals:blurb": "Számok összehasonlítása, és annak eldöntése, hogy mit kezdjünk az if, cond, when és unless kulcsszóval."
 }

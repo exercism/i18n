@@ -246,5 +246,7 @@
   "concept:basics:name": "Основи",
   "concept:basics:blurb": "Вступ до виразів Scheme, арифметики та визначення значень і процедур.",
   "concept:booleans:name": "Булеві значення",
-  "concept:booleans:blurb": "Булеві значення (англ. Boolean) #t і #f, поєднання їх за допомогою not, and та or, а також правило, за яким лише #f вважається неправдою."
+  "concept:booleans:blurb": "Булеві значення (англ. Boolean) #t і #f, поєднання їх за допомогою not, and та or, а також правило, за яким лише #f вважається неправдою.",
+  "concept:conditionals:name": "Умовні конструкції",
+  "concept:conditionals:blurb": "Порівняння чисел і вибір дій за допомогою if, cond, when та unless."
 }

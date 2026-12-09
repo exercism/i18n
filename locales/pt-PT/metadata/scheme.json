@@ -246,5 +246,7 @@
   "concept:basics:name": "Noções Básicas",
   "concept:basics:blurb": "Uma introdução às expressões, à aritmética e à definição de valores e procedimentos em Scheme.",
   "concept:booleans:name": "Booleans",
-  "concept:booleans:blurb": "Os Boolean #t e #f, a combinação destes com not, and e or, e a regra de que só #f conta como falso."
+  "concept:booleans:blurb": "Os Boolean #t e #f, a combinação destes com not, and e or, e a regra de que só #f conta como falso.",
+  "concept:conditionals:name": "Condicionais",
+  "concept:conditionals:blurb": "Comparar números e escolher o que fazer com if, cond, when e unless."
 }

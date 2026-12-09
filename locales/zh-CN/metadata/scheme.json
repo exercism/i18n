@@ -246,5 +246,7 @@
   "concept:basics:name": "基础",
   "concept:basics:blurb": "介绍 Scheme 的表达式、算术运算，以及如何定义值和过程。",
   "concept:booleans:name": "布尔值",
-  "concept:booleans:blurb": "布尔值 #t 和 #f、用 not、and 和 or 把它们组合起来，以及只有 #f 才算 false 的规则。"
+  "concept:booleans:blurb": "布尔值 #t 和 #f、用 not、and 和 or 把它们组合起来，以及只有 #f 才算 false 的规则。",
+  "concept:conditionals:name": "分支语句",
+  "concept:conditionals:blurb": "比较数字的大小，并选择用 if、cond、when 和 unless 分别做什么。"
 }

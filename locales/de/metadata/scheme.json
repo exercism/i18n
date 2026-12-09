@@ -246,5 +246,7 @@
   "concept:basics:name": "Grundlagen",
   "concept:basics:blurb": "Eine Einführung in Scheme-Ausdrücke, Arithmetik und das Definieren von Werten und Prozeduren.",
   "concept:booleans:name": "Boolesche Werte",
-  "concept:booleans:blurb": "Die booleschen Werte #t und #f, ihre Verknüpfung mit not, and und or und die Regel, dass nur #f als falsch gilt."
+  "concept:booleans:blurb": "Die booleschen Werte #t und #f, ihre Verknüpfung mit not, and und or und die Regel, dass nur #f als falsch gilt.",
+  "concept:conditionals:name": "Bedingte Anweisungen",
+  "concept:conditionals:blurb": "Zahlen vergleichen und mit if, cond, when und unless entscheiden, was zu tun ist."
 }

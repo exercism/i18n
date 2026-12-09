@@ -246,5 +246,7 @@
   "concept:basics:name": "基本",
   "concept:basics:blurb": "Schemeの式や算術、値と手続きの定義を紹介する入門です。",
   "concept:booleans:name": "真偽値",
-  "concept:booleans:blurb": "真偽値`#t`と`#f`、それらを`not`・`and`・`or`で組み合わせる方法、そして`#f`だけが偽とみなされるというルールを扱います。"
+  "concept:booleans:blurb": "真偽値`#t`と`#f`、それらを`not`・`and`・`or`で組み合わせる方法、そして`#f`だけが偽とみなされるというルールを扱います。",
+  "concept:conditionals:name": "条件分岐",
+  "concept:conditionals:blurb": "数値を比較して、`if`、`cond`、`when`、`unless`を使って何をするかを選びます。"
 }

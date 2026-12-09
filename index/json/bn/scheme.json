@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"bn":"মৌলিক বিষয়","en":"Basics"},
     "concepts/booleans": {"bn":"বুলিয়ান","en":"Booleans"},
+    "concepts/conditionals": {"bn":"কন্ডিশনাল","en":"Conditionals"},
     "docs/INSTALLATION.md": {"bn":"স্থানীয়ভাবে Scheme ইনস্টল করা","en":"Installing Scheme locally"},
     "docs/LEARNING.md": {"bn":"কীভাবে Scheme শিখবেন","en":"How to learn Scheme"},
     "docs/RESOURCES.md": {"bn":"দরকারি Scheme রিসোর্স","en":"Useful Scheme resources"},
@@ -91,6 +92,8 @@
     "concepts/basics/introduction.md": ["54c024c7b84271f3756b6fd14e7cbe49b99f9cad"],
     "concepts/booleans/about.md": ["f8fb73214b562e4cbf3f9eea1a680f90702fdf40"],
     "concepts/booleans/introduction.md": ["63bbf12517a5d8f8f57f401276d3eb577461cc67"],
+    "concepts/conditionals/about.md": ["a61e67c22a452dfc85f7fe238dfeb75112ad9c78"],
+    "concepts/conditionals/introduction.md": ["d856aab14359950132f2580d1e96018844557746"],
     "docs/ABOUT.md": ["d1aa51def39e63dd7f98e42b98342255cb52ac8f"],
     "docs/INSTALLATION.md": ["795bfef932bb939ca816ea351628fcdc48a23516","071042c67819a198e0c2a85aefe2f0cce37076bc"],
     "docs/LEARNING.md": ["f5283a8dcab3b9cf4f038666211058563e281d8e","1c9b5171194b8a212005879b391d23acb9d8b7f8"],

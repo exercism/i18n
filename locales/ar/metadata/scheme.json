@@ -246,5 +246,7 @@
   "concept:basics:name": "الأساسيات",
   "concept:basics:blurb": "مقدمة إلى تعبيرات Scheme والحساب وتعريف القيم والإجراءات.",
   "concept:booleans:name": "القيم المنطقية",
-  "concept:booleans:blurb": "القيم المنطقية `#t` و`#f`، ودمجها مع `not` و`and` و`or`، والقاعدة التي تقول إن `#f` وحدها تُعد خطأ."
+  "concept:booleans:blurb": "القيم المنطقية `#t` و`#f`، ودمجها مع `not` و`and` و`or`، والقاعدة التي تقول إن `#f` وحدها تُعد خطأ.",
+  "concept:conditionals:name": "الجمل الشرطية",
+  "concept:conditionals:blurb": "مقارنة الأعداد، واختيار ما نفعله باستخدام `if` و`cond` و`when` و`unless`."
 }

@@ -395,6 +395,11 @@ This page is generated from [the index](../../json/bn/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/bn/content/63/bb/f12517a5d8f8f57f401276d3eb577461cc67.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/bn/content/f8/fb/73214b562e4cbf3f9eea1a680f90702fdf40.md)
 
+### Conditionals (কন্ডিশনাল)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/bn/content/d8/56/aab14359950132f2580d1e96018844557746.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/bn/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
+
 ## Track docs
 
 ### ABOUT.md

@@ -246,5 +246,7 @@
   "concept:basics:name": "मूल बातें",
   "concept:basics:blurb": "Scheme में एक्सप्रेशन, अंकगणित, और वैल्यू तथा प्रोसीजर परिभाषित करने का परिचय।",
   "concept:booleans:name": "बूलियन",
-  "concept:booleans:blurb": "बूलियन वैल्यू #t और #f, इन्हें not, and तथा or के साथ जोड़ना, और यह नियम कि केवल #f ही गलत मानी जाती है।"
+  "concept:booleans:blurb": "बूलियन वैल्यू #t और #f, इन्हें not, and तथा or के साथ जोड़ना, और यह नियम कि केवल #f ही गलत मानी जाती है।",
+  "concept:conditionals:name": "शर्तें",
+  "concept:conditionals:blurb": "संख्याओं की तुलना करना, और यह तय करना कि if, cond, when और unless के साथ क्या करना है।"
 }
