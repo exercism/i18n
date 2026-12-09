@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "'I Know an Old Lady Who Swallowed a Fly' গানটির লিরিক তৈরি করুন।",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "ডমিনো",
-  "exercise:dominoes:blurb": "ডমিনোর একটি চেইন তৈরি করুন।"
+  "exercise:dominoes:blurb": "ডমিনোর একটি চেইন তৈরি করুন।",
+  "concept:basics:name": "মৌলিক বিষয়",
+  "concept:basics:blurb": "Scheme-এর এক্সপ্রেশন, পাটিগণিত এবং মান ও প্রোসিডিউর ডিফাইন করা নিয়ে একটি ভূমিকা।"
 }

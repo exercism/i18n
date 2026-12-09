@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Genera il testo della canzone «I Know an Old Lady Who Swallowed a Fly».",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Domino",
-  "exercise:dominoes:blurb": "Crea una catena di domino."
+  "exercise:dominoes:blurb": "Crea una catena di domino.",
+  "concept:basics:name": "Le basi",
+  "concept:basics:blurb": "Un'introduzione alle espressioni di Scheme, all'aritmetica e alla definizione di valori e procedure."
 }

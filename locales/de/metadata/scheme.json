@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Erzeuge den Liedtext des Songs „I Know an Old Lady Who Swallowed a Fly“.",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Domino",
-  "exercise:dominoes:blurb": "Bilde eine Kette aus Dominosteinen."
+  "exercise:dominoes:blurb": "Bilde eine Kette aus Dominosteinen.",
+  "concept:basics:name": "Grundlagen",
+  "concept:basics:blurb": "Eine Einführung in Scheme-Ausdrücke, Arithmetik und das Definieren von Werten und Prozeduren."
 }

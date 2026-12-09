@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "'I Know an Old Lady Who Swallowed a Fly'라는 노래의 가사를 만들어요.",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "도미노",
-  "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요."
+  "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요.",
+  "concept:basics:name": "기초",
+  "concept:basics:blurb": "Scheme의 표현식과 산술 연산, 값과 프로시저 정의를 소개해요."
 }

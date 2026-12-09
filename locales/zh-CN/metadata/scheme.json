@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "生成歌曲《I Know an Old Lady Who Swallowed a Fly》的歌词。",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "多米诺骨牌",
-  "exercise:dominoes:blurb": "用多米诺骨牌摆出一条链。"
+  "exercise:dominoes:blurb": "用多米诺骨牌摆出一条链。",
+  "concept:basics:name": "基础",
+  "concept:basics:blurb": "介绍 Scheme 的表达式、算术运算，以及如何定义值和过程。"
 }

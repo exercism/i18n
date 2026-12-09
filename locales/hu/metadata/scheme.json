@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Generáld az „I Know an Old Lady Who Swallowed a Fly” dal szövegét.",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Dominók",
-  "exercise:dominoes:blurb": "Készíts dominóláncot."
+  "exercise:dominoes:blurb": "Készíts dominóláncot.",
+  "concept:basics:name": "Alapok",
+  "concept:basics:blurb": "Bevezetés a Scheme kifejezéseibe, az aritmetikába, valamint az értékek és eljárások definiálásába."
 }

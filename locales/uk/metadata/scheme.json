@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Згенеруйте слова пісні «I Know an Old Lady Who Swallowed a Fly».",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Доміно",
-  "exercise:dominoes:blurb": "Складіть ланцюжок доміно."
+  "exercise:dominoes:blurb": "Складіть ланцюжок доміно.",
+  "concept:basics:name": "Основи",
+  "concept:basics:blurb": "Вступ до виразів Scheme, арифметики та визначення значень і процедур."
 }

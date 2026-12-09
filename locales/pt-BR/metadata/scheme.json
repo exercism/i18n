@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Gere a letra da música 'I Know an Old Lady Who Swallowed a Fly'.",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Dominós",
-  "exercise:dominoes:blurb": "Monte uma cadeia de dominós."
+  "exercise:dominoes:blurb": "Monte uma cadeia de dominós.",
+  "concept:basics:name": "Noções básicas",
+  "concept:basics:blurb": "Uma introdução às expressões, à aritmética e à definição de valores e procedimentos em Scheme."
 }

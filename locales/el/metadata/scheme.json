@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "Δημιούργησε τους στίχους του τραγουδιού \"I Know an Old Lady Who Swallowed a Fly\".",
   "exercise:food-chain:source": "Wikipedia",
   "exercise:dominoes:name": "Ντόμινο",
-  "exercise:dominoes:blurb": "Φτιάξε μια αλυσίδα από ντόμινο."
+  "exercise:dominoes:blurb": "Φτιάξε μια αλυσίδα από ντόμινο.",
+  "concept:basics:name": "Τα βασικά",
+  "concept:basics:blurb": "Μια εισαγωγή στις εκφράσεις της Scheme, στην αριθμητική και στον ορισμό τιμών και διαδικασιών."
 }

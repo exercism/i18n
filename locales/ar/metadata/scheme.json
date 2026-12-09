@@ -242,5 +242,7 @@
   "exercise:food-chain:blurb": "ولّد كلمات أغنية 'I Know an Old Lady Who Swallowed a Fly'.",
   "exercise:food-chain:source": "ويكيبيديا",
   "exercise:dominoes:name": "الدومينو",
-  "exercise:dominoes:blurb": "اصنع صفًّا متصلًا من قطع الدومينو."
+  "exercise:dominoes:blurb": "اصنع صفًّا متصلًا من قطع الدومينو.",
+  "concept:basics:name": "الأساسيات",
+  "concept:basics:blurb": "مقدمة إلى تعبيرات Scheme والحساب وتعريف القيم والإجراءات."
 }

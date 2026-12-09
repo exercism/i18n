@@ -383,6 +383,13 @@ This page is generated from [the index](../../json/el/scheme.json) by `scripts/b
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/yacht/.docs/instructions.append.md)): [Latest](../../../locales/el/content/ad/3d/244ed049b1093a194053adc6007a72695aa1.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/el/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
 
+## Concepts
+
+### Basics (Τα βασικά)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/el/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/el/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
+
 ## Track docs
 
 ### ABOUT.md
