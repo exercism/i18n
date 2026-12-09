@@ -2736,5 +2736,33 @@
     "flair.moderator": "ناظر",
     "flair.supermentor": "مربی برتر",
     "flair.alt": "نشان {{title}}."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "بنیان‌گذار Exercism",
+    "flairs.founder.description": "کاترینا (@kytrinyx) در سال ۲۰۱۳ Exercism را ساخت و جرمی (@iHiD) در سال ۲۰۱۸ مدیریت روزمره را به دست گرفت. آن‌ها تصمیم گرفتند آن را به سازمانی غیرانتفاعی و رایگان تبدیل کنند تا به بیشترین تعداد ممکن از افراد کمک کنند.",
+    "flairs.founder.rarity": "ما فقط دو نفریم!",
+    "flairs.staff.title": "کارکنان Exercism",
+    "flairs.staff.description": "در ۱۳ سال، فقط هشت نفر تمام‌وقت روی Exercism کار کرده‌اند. در حال حاضر فقط سه نفر هستند: جرمی، نیکول و آرون.",
+    "flairs.staff.rarity": "لطفاً با کمک مالی به ما یاری برسانید!",
+    "flairs.top_oss_contributor.title": "مشارکت‌کننده‌ی برتر",
+    "flairs.top_oss_contributor.description": "مشارکت‌کننده‌ای کلیدی در ساخت ابزارها و محتوای آموزشی که Exercism را پیش می‌برد. بدون مشارکت‌کنندگان برتر ما، Exercism فقط یک پوسته‌ی توخالی می‌بود!",
+    "flairs.top_oss_contributor.rarity": "کمتر از ۰٫۰۱٪ کاربران Exercism",
+    "flairs.supermentor.title": "سوپرمنتور",
+    "flairs.supermentor.description": "یکی از منتورهای برتر ما که با بازخوردهای درخشان به صدها دانشجو کمک می‌کند. بعضی سوپرمنتورها سخت‌گیرند، بعضی خوش‌برخورد، اما همه‌شان دانا هستند و سخاوتمندانه وقت می‌گذارند!",
+    "flairs.supermentor.rarity": "کمتر از ۰٫۰۲٪ کاربران Exercism",
+    "flairs.moderator.title": "ناظر",
+    "flairs.moderator.description": "Exercism را دوستانه و امن نگه می‌دارد، ربات‌ها و ترول‌ها را بیرون نگه می‌دارد و آیین‌نامه‌ی رفتاری ما را اجرا می‌کند.",
+    "flairs.moderator.rarity": "مشت کوچکی از نگهبانان",
+    "flairs.lifetime_insider.title": "عضو مادام‌العمر Insiders",
+    "flairs.lifetime_insider.description": "آن‌ها از طریق کارها یا کمک‌های مالی به‌قدری مشارکت کرده‌اند که اکنون عضو مادام‌العمر Insiders هستند. بدون آن‌ها، Exercism به‌سادگی وجود نداشت.",
+    "flairs.lifetime_insider.rarity": "کمتر از ۰٫۰۲٪ کاربران Exercism",
+    "flairs.insider.title": "عضو Insiders",
+    "flairs.insider.description": "حامیان اصلی ما که Exercism را سرپا و پویا نگه می‌دارند. به‌عنوان تشکر، چند ویژگی امتیازی دریافت می‌کنند!",
+    "flairs.insider.rarity": "کمتر از ۰٫۰۵٪ کاربران Exercism"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "اعتبار",
+    "hoverCard.value": "{{value}} اعتبار",
+    "hoverCard.description": "اعتبار وقتی رشد می‌کند که فردی به جامعه کمک کند: با منتورینگ، انتشار راه‌حل‌هایی که دیگران به آن‌ها رأی مثبت می‌دهند و مشارکت در Exercism."
   }
 }

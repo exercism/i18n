@@ -2806,5 +2806,33 @@
     "flair.moderator": "Moderador",
     "flair.supermentor": "Supermentor",
     "flair.alt": "Distintivo de {{title}}."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Fundador de Exercism",
+    "flairs.founder.description": "Katrina (@kytrinyx) creó Exercism en 2013 y Jeremy (@iHiD) asumió el liderazgo del día a día en 2018. Eligieron convertirla en una organización sin fines de lucro y gratuita para ayudar a la mayor cantidad de gente posible.",
+    "flairs.founder.rarity": "¡Solo somos dos!",
+    "flairs.staff.title": "Equipo de Exercism",
+    "flairs.staff.description": "En 13 años, Exercism solo ha tenido a ocho personas trabajando a tiempo completo. Ahora mismo solo hay tres: Jeremy, Nicole y Aron.",
+    "flairs.staff.rarity": "¡Dona para ayudarnos!",
+    "flairs.top_oss_contributor.title": "Colaborador destacado",
+    "flairs.top_oss_contributor.description": "Una pieza clave en las herramientas y el contenido educativo que hacen funcionar a Exercism. Sin nuestros principales colaboradores, ¡Exercism sería solo un caparazón vacío!",
+    "flairs.top_oss_contributor.rarity": "Menos del 0,01% de los usuarios de Exercism",
+    "flairs.supermentor.title": "Supermentor",
+    "flairs.supermentor.description": "Uno de nuestros mejores mentores, que ayuda a cientos de estudiantes con comentarios muy elogiosos. Algunos supermentores son estrictos y otros son relajados, ¡pero todos son sabios y generosos con su tiempo!",
+    "flairs.supermentor.rarity": "Menos del 0,02% de los usuarios de Exercism",
+    "flairs.moderator.title": "Moderador",
+    "flairs.moderator.description": "Mantiene a Exercism amigable y segura: deja fuera a los bots y a los trolls, y hace cumplir nuestro Código de Conducta.",
+    "flairs.moderator.rarity": "Un pequeño puñado de guardianes",
+    "flairs.lifetime_insider.title": "Insider de por vida",
+    "flairs.lifetime_insider.description": "Han contribuido con sus acciones o donaciones hasta tal punto que ahora son Insider de por vida. Sin ellos, Exercism simplemente no existiría.",
+    "flairs.lifetime_insider.rarity": "Menos del 0,02% de los usuarios de Exercism",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "Las personas que más nos apoyan, manteniendo a Exercism vivo y en plena forma. ¡Como agradecimiento, reciben algunas funcionalidades extra!",
+    "flairs.insider.rarity": "Menos del 0,05% de los usuarios de Exercism"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "Reputación",
+    "hoverCard.value": "{{value}} de reputación",
+    "hoverCard.description": "La reputación crece a medida que alguien ayuda a la comunidad: ser mentor, publicar soluciones que otros votan a favor y contribuir a Exercism."
   }
 }

@@ -2742,5 +2742,33 @@
     "flair.moderator": "Συντονιστής",
     "flair.supermentor": "Σούπερ μέντορας",
     "flair.alt": "Εικονίδιο: {{title}}"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Ιδρυτής του Exercism",
+    "flairs.founder.description": "Η Katrina (@kytrinyx) δημιούργησε το Exercism το 2013 και ο Jeremy (@iHiD) ανέλαβε την καθημερινή ηγεσία το 2018. Επέλεξαν να το κάνουν έναν δωρεάν μη κερδοσκοπικό οργανισμό για να βοηθήσουν όσο περισσότερους ανθρώπους γίνεται.",
+    "flairs.founder.rarity": "Είμαστε μόνο δύο!",
+    "flairs.staff.title": "Προσωπικό του Exercism",
+    "flairs.staff.description": "Σε 13 χρόνια, μόνο οκτώ άνθρωποι έχουν δουλέψει με πλήρη απασχόληση στο Exercism. Αυτή τη στιγμή είναι μόνο τρεις: ο Jeremy, η Nicole και ο Aron.",
+    "flairs.staff.rarity": "Κάνε μια δωρεά για να μας βοηθήσεις!",
+    "flairs.top_oss_contributor.title": "Κορυφαίος συνεισφέρων",
+    "flairs.top_oss_contributor.description": "Βασικός συνεισφέρων στα εργαλεία και το εκπαιδευτικό περιεχόμενο που τροφοδοτούν το Exercism. Χωρίς τους κορυφαίους συνεισφέροντές μας, το Exercism θα ήταν ένα γυμνό κέλυφος!",
+    "flairs.top_oss_contributor.rarity": "Κάτω από το 0,01% των χρηστών του Exercism",
+    "flairs.supermentor.title": "Σούπερ μέντορας",
+    "flairs.supermentor.description": "Ένας από τους κορυφαίους μέντορές μας, που βοηθά εκατοντάδες μαθητές προσφέροντας εγκωμιαστική ανατροφοδότηση. Κάποιοι σούπερ μέντορες είναι αυστηροί, κάποιοι χαλαροί, αλλά όλοι είναι σοφοί και γενναιόδωροι με τον χρόνο τους!",
+    "flairs.supermentor.rarity": "Κάτω από το 0,02% των χρηστών του Exercism",
+    "flairs.moderator.title": "Συντονιστής",
+    "flairs.moderator.description": "Κρατά το Exercism φιλικό και ασφαλές, κρατώντας έξω τα bots και τα trolls και εφαρμόζοντας τον Κώδικα Δεοντολογίας μας.",
+    "flairs.moderator.rarity": "Μια μικρή χούφτα φύλακες",
+    "flairs.lifetime_insider.title": "Ισόβιος Insider",
+    "flairs.lifetime_insider.description": "Έχουν συνεισφέρει με πράξεις ή δωρεές σε τέτοιο βαθμό, που είναι πλέον Insider για πάντα. Χωρίς αυτούς, το Exercism απλά δεν θα υπήρχε.",
+    "flairs.lifetime_insider.rarity": "Κάτω από το 0,02% των χρηστών του Exercism",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "Οι βασικοί μας υποστηρικτές, που κρατούν το Exercism ζωντανό. Παίρνουν μερικές πρόσθετες δυνατότητες ως ευχαριστώ!",
+    "flairs.insider.rarity": "Κάτω από το 0,05% των χρηστών του Exercism"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "Φήμη",
+    "hoverCard.value": "{{value}} φήμη",
+    "hoverCard.description": "Η φήμη μεγαλώνει όσο κάποιος βοηθά την κοινότητα: κάνοντας καθοδήγηση, δημοσιεύοντας λύσεις που οι άλλοι ψηφίζουν θετικά και συνεισφέροντας στο Exercism."
   }
 }

@@ -4012,8 +4012,8 @@
           "description": "Du möchtest Pull Requests überspringen? Commit-Nachrichten ändern? Deine eigenen Dateipfade konfigurieren? Insiders schaltet erweiterte Anpassungsoptionen für GitHub Sync frei. Richte alles so ein, wie es für dich passt!"
         },
         "name_tag_flair": {
-          "title": "Namensschild-Flair",
-          "description": "Zeig deinen Insiders-Status mit unserem Insiders-Logo neben deinem Namen auf der ganzen Website sowie auf Discord und in unseren Foren. Lass alle wissen, dass du uns unterstützt!"
+          "title": "Insiders-Flair",
+          "description": "Zeig deinen Insiders-Status mit unserem Insiders-Logo auf deinem Avatar auf der ganzen Website sowie neben deinem Namen auf Discord und in unseren Foren. Lass alle wissen, dass du uns unterstützt!"
         },
         "behind_the_scenes": {
           "title": "Inhalte hinter den Kulissen",
@@ -4087,8 +4087,8 @@
         "description": "Exercism AI hilft dir direkt in unserem Online-Editor, wenn du festhängst, mit unbegrenzten Gesprächen zu jeder Übung. Es führt dich zur Antwort hin, statt sie dir zu verraten. Lass uns wissen, wie du zurechtkommst!"
       },
       "name_tag_flair_and_badges": {
-        "title": "Namensschild-Flair & Abzeichen",
-        "description_html": "Du siehst jetzt überall auf der Seite ein kleines glänzendes %{icon} neben deinem Namen und ein neues Tag auf <a href=\"%{profile_link}\">deinem öffentlichen Profil</a>. Demnächst kannst du auswählen, welches Symbol du haben möchtest!",
+        "title": "Avatar-Flair & Abzeichen",
+        "description_html": "Du siehst jetzt überall auf der Seite ein kleines glänzendes %{icon} auf deinem Avatar und ein neues Tag auf <a href=\"%{profile_link}\">deinem öffentlichen Profil</a>. Demnächst kannst du auswählen, welches Symbol du haben möchtest!",
         "icon_alt_text": "lila Herzsymbol, das Insiders kennzeichnet"
       },
       "extra_mentoring_slots": {

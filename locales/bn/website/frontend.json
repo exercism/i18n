@@ -2736,5 +2736,33 @@
     "flair.moderator": "মডারেটর",
     "flair.supermentor": "সুপারমেন্টর",
     "flair.alt": "{{title}}-এর ফ্লেয়ার।"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercism-এর প্রতিষ্ঠাতা",
+    "flairs.founder.description": "ক্যাট্রিনা (@kytrinyx) ২০১৩ সালে Exercism তৈরি করেন এবং জেরেমি (@iHiD) ২০১৮ সালে দৈনন্দিন নেতৃত্বের দায়িত্ব নেন। যত বেশি সম্ভব মানুষকে সাহায্য করার জন্য তাঁরা এটিকে একটি বিনামূল্যের অলাভজনক প্রতিষ্ঠান হিসেবে গড়ে তোলার সিদ্ধান্ত নেন।",
+    "flairs.founder.rarity": "আমরা মাত্র দুজন!",
+    "flairs.staff.title": "Exercism-এর কর্মীদল",
+    "flairs.staff.description": "১৩ বছরে Exercism-এ পূর্ণকালীন কাজ করেছেন মাত্র আটজন মানুষ। এখন মাত্র তিনজন আছেন: জেরেমি, নিকোল এবং অ্যারন।",
+    "flairs.staff.rarity": "আমাদের সাহায্য করার জন্য অনুগ্রহ করে দান করুন!",
+    "flairs.top_oss_contributor.title": "শীর্ষ কন্ট্রিবিউটর",
+    "flairs.top_oss_contributor.description": "Exercism-কে চালিয়ে নেওয়া টুলিং ও শিক্ষামূলক কনটেন্টে গুরুত্বপূর্ণ অবদান রাখেন এমন একজন কন্ট্রিবিউটর। আমাদের শীর্ষ কন্ট্রিবিউটররা না থাকলে Exercism হতো শুধুই একটি খালি খোলস!",
+    "flairs.top_oss_contributor.rarity": "Exercism ব্যবহারকারীদের ০.০১%-এরও কম",
+    "flairs.supermentor.title": "সুপারমেন্টর",
+    "flairs.supermentor.description": "আমাদের শীর্ষ মেন্টরদের একজন, প্রশংসাপূর্ণ ফিডব্যাক দিয়ে শত শত শিক্ষার্থীকে সাহায্য করেন। কেউ কঠোর, কেউ সহজপ্রবণ, তবে সবাই জ্ঞানী এবং নিজেদের সময় দিতে উদার!",
+    "flairs.supermentor.rarity": "Exercism ব্যবহারকারীদের ০.০২%-এরও কম",
+    "flairs.moderator.title": "মডারেটর",
+    "flairs.moderator.description": "Exercism-কে বন্ধুত্বপূর্ণ ও নিরাপদ রাখেন, বট ও ট্রলদের দূরে রাখেন এবং আমাদের আচরণবিধি কার্যকর করেন।",
+    "flairs.moderator.rarity": "খুব অল্প কয়েকজন অভিভাবক",
+    "flairs.lifetime_insider.title": "আজীবন ইনসাইডার",
+    "flairs.lifetime_insider.description": "তাঁরা কাজ বা দানের মাধ্যমে এতটা অবদান রেখেছেন যে এখন তাঁরা আজীবনের জন্য ইনসাইডার। তাঁরা না থাকলে Exercism-এর অস্তিত্বই থাকত না।",
+    "flairs.lifetime_insider.rarity": "Exercism ব্যবহারকারীদের ০.০২%-এরও কম",
+    "flairs.insider.title": "ইনসাইডার",
+    "flairs.insider.description": "আমাদের গুরুত্বপূর্ণ সমর্থকরা, যাঁরা Exercism-কে জীবন্ত ও সক্রিয় রাখেন। ধন্যবাদস্বরূপ তাঁরা কিছু বোনাস ফিচার পান!",
+    "flairs.insider.rarity": "Exercism ব্যবহারকারীদের ০.০৫%-এরও কম"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "রেপুটেশন",
+    "hoverCard.value": "{{value}} রেপুটেশন",
+    "hoverCard.description": "কেউ কমিউনিটিকে সাহায্য করলে রেপুটেশন বাড়ে: মেন্টরিং করা, অন্যরা আপভোট দেয় এমন সমাধান প্রকাশ করা, এবং Exercism-এ অবদান রাখা।"
   }
 }

@@ -2886,5 +2886,33 @@
     "flair.moderator": "Модератор",
     "flair.supermentor": "Супернаставник",
     "flair.alt": "Відзнака користувача {{title}}."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Засновник Exercism",
+    "flairs.founder.description": "Катріна (@kytrinyx) створила Exercism у 2013 році, а Джеремі (@iHiD) перейняв щоденне керівництво у 2018-му. Вони вирішили зробити його безкоштовною неприбутковою організацією, щоб допомогти якомога більшій кількості людей.",
+    "flairs.founder.rarity": "Нас лише двоє!",
+    "flairs.staff.title": "Команда Exercism",
+    "flairs.staff.description": "За 13 років на Exercism повний робочий день працювало лише восьмеро людей. Зараз нас лише троє: Джеремі, Ніколь і Арон.",
+    "flairs.staff.rarity": "Підтримайте нас донатом!",
+    "flairs.top_oss_contributor.title": "Провідний контрибʼютор",
+    "flairs.top_oss_contributor.description": "Один із ключових контрибʼюторів, завдяки яким працюють інструменти й навчальний контент Exercism. Без наших провідних контрибʼюторів Exercism був би лише порожньою оболонкою!",
+    "flairs.top_oss_contributor.rarity": "Менше ніж 0,01 % користувачів Exercism",
+    "flairs.supermentor.title": "Супернаставник",
+    "flairs.supermentor.description": "Один із наших найкращих наставників, який допомагає сотням учнів і залишає схвальні відгуки. Деякі супернаставники суворі, деякі невимушені, але всі вони мудрі й щедро діляться своїм часом!",
+    "flairs.supermentor.rarity": "Менше ніж 0,02 % користувачів Exercism",
+    "flairs.moderator.title": "Модератор",
+    "flairs.moderator.description": "Стежить, щоб на Exercism було привітно й безпечно, не пропускає ботів і тролів та дбає про дотримання нашого Кодексу поведінки.",
+    "flairs.moderator.rarity": "Крихітна жменька охоронців",
+    "flairs.lifetime_insider.title": "Довічний Insider",
+    "flairs.lifetime_insider.description": "Вони зробили такий внесок справами чи донатами, що тепер довічно є Insider. Без них Exercism просто не існував би.",
+    "flairs.lifetime_insider.rarity": "Менше ніж 0,02 % користувачів Exercism",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "Наші ключові прихильники, завдяки яким Exercism живе й розвивається. На подяку вони отримують додаткові можливості!",
+    "flairs.insider.rarity": "Менше ніж 0,05 % користувачів Exercism"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "Репутація",
+    "hoverCard.value": "Репутація: {{value}}",
+    "hoverCard.description": "Репутація зростає, коли людина допомагає спільноті: наставляє, публікує рішення, які інші підтримують голосами, і робить внесок в Exercism."
   }
 }

@@ -2666,5 +2666,33 @@
     "flair.moderator": "モデレーター",
     "flair.supermentor": "スーパーメンター",
     "flair.alt": "{{title}}のフレア。"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercismの創設者",
+    "flairs.founder.description": "Katrina（@kytrinyx）が2013年にExercismを作り、Jeremy（@iHiD）が2018年に日々の運営を引き継ぎました。できるだけ多くの人を助けるため、無料の非営利団体として運営することを選びました。",
+    "flairs.founder.rarity": "2人だけです！",
+    "flairs.staff.title": "Exercismスタッフ",
+    "flairs.staff.description": "13年間でExercismにフルタイムで携わった人は、これまで8人だけです。現在はJeremy、Nicole、Aronの3人だけです。",
+    "flairs.staff.rarity": "ぜひ寄付で支えてください！",
+    "flairs.top_oss_contributor.title": "トップコントリビューター",
+    "flairs.top_oss_contributor.description": "Exercismを支えるツールや教育コンテンツの主要なコントリビューターです。トップコントリビューターがいなければ、Exercismは中身のない殻になってしまうでしょう！",
+    "flairs.top_oss_contributor.rarity": "Exercismユーザーの0.01%未満",
+    "flairs.supermentor.title": "スーパーメンター",
+    "flairs.supermentor.description": "トップメンターの1人で、数百人の学習者に温かいフィードバックを届けています。厳しめのスーパーメンターもいれば、気さくなスーパーメンターもいますが、どの人も賢明で、時間を惜しみなく使ってくれます！",
+    "flairs.supermentor.rarity": "Exercismユーザーの0.02%未満",
+    "flairs.moderator.title": "モデレーター",
+    "flairs.moderator.description": "Exercismを居心地がよく安全な場所に保ち、ボットや荒らしを追い出し、行動規範の徹底を担っています。",
+    "flairs.moderator.rarity": "ごくわずかな守護者たち",
+    "flairs.lifetime_insider.title": "生涯Insider",
+    "flairs.lifetime_insider.description": "行動や寄付を通じて、生涯Insiderになるほど大きく貢献した人です。この人たちがいなければ、Exercismはそもそも存在していません。",
+    "flairs.lifetime_insider.rarity": "Exercismユーザーの0.02%未満",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "Exercismを元気に存続させてくれる、大切な支援者です。感謝の気持ちとして、いくつかの特典機能を利用できます！",
+    "flairs.insider.rarity": "Exercismユーザーの0.05%未満"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "レピュテーション",
+    "hoverCard.value": "レピュテーション{{value}}",
+    "hoverCard.description": "メンタリング、他の人から高評価される解答の公開、Exercismへの貢献など、コミュニティを助ける活動によってレピュテーションは増えていきます。"
   }
 }

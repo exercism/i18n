@@ -2666,5 +2666,33 @@
     "flair.moderator": "중재자",
     "flair.supermentor": "슈퍼멘토",
     "flair.alt": "{{title}} 표식."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercism 창립자",
+    "flairs.founder.description": "Katrina(@kytrinyx)가 2013년에 Exercism을 만들었고, Jeremy(@iHiD)가 2018년부터 일상적인 운영을 맡았어요. 두 사람은 최대한 많은 사람을 돕기 위해 Exercism을 무료 비영리로 운영하기로 했어요.",
+    "flairs.founder.rarity": "우리는 단 두 명뿐이에요!",
+    "flairs.staff.title": "Exercism 직원",
+    "flairs.staff.description": "13년 동안 Exercism에서 상근으로 일한 사람은 여덟 명뿐이에요. 지금은 Jeremy, Nicole, Aron 세 명뿐이고요.",
+    "flairs.staff.rarity": "후원으로 저희를 도와주세요!",
+    "flairs.top_oss_contributor.title": "최고 기여자",
+    "flairs.top_oss_contributor.description": "Exercism을 움직이는 도구와 교육 콘텐츠에 핵심적으로 기여한 사람이에요. 최고 기여자들이 없었다면 Exercism은 빈 껍데기뿐이었을 거예요!",
+    "flairs.top_oss_contributor.rarity": "Exercism 사용자의 0.01% 미만",
+    "flairs.supermentor.title": "슈퍼멘토",
+    "flairs.supermentor.description": "수백 명의 학생을 도우며 좋은 평가를 받는 최고 멘토 중 한 명이에요. 어떤 슈퍼멘토는 엄격하고 어떤 슈퍼멘토는 편안하지만, 모두 지혜롭고 자신의 시간을 아낌없이 나눠요!",
+    "flairs.supermentor.rarity": "Exercism 사용자의 0.02% 미만",
+    "flairs.moderator.title": "중재자",
+    "flairs.moderator.description": "Exercism을 친근하고 안전한 공간으로 지키며, 봇과 트롤을 막아내고 행동 강령을 집행해요.",
+    "flairs.moderator.rarity": "아주 소수의 수호자",
+    "flairs.lifetime_insider.title": "평생 인사이더",
+    "flairs.lifetime_insider.description": "행동이나 후원으로 꾸준히 기여해 이제 평생 인사이더가 되었어요. 이들이 없었다면 Exercism은 존재하지 않았을 거예요.",
+    "flairs.lifetime_insider.rarity": "Exercism 사용자의 0.02% 미만",
+    "flairs.insider.title": "인사이더",
+    "flairs.insider.description": "Exercism이 계속 활기차게 운영되도록 돕는 핵심 후원자예요. 감사의 뜻으로 몇 가지 보너스 기능도 받아요!",
+    "flairs.insider.rarity": "Exercism 사용자의 0.05% 미만"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "평판",
+    "hoverCard.value": "평판 {{value}}",
+    "hoverCard.description": "누군가 커뮤니티를 도울수록 평판이 쌓여요. 멘토링을 하거나, 다른 사람들이 추천하는 풀이를 공개하거나, Exercism에 기여하는 식으로요."
   }
 }

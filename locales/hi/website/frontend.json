@@ -2736,5 +2736,33 @@
     "flair.moderator": "मॉडरेटर",
     "flair.supermentor": "सुपरमेंटर",
     "flair.alt": "{{title}} का फ्लेयर।"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercism के संस्थापक",
+    "flairs.founder.description": "Katrina (@kytrinyx) ने 2013 में Exercism शुरू किया और 2018 में Jeremy (@iHiD) ने रोज़मर्रा की ज़िम्मेदारी संभाली। उन्होंने इसे मुफ्त गैर-लाभकारी संस्था बनाने का फैसला किया ताकि ज़्यादा से ज़्यादा लोगों की मदद हो सके।",
+    "flairs.founder.rarity": "हम सिर्फ दो लोग हैं!",
+    "flairs.staff.title": "Exercism स्टाफ",
+    "flairs.staff.description": "13 सालों में Exercism पर पूर्णकालिक रूप से सिर्फ आठ लोगों ने काम किया है। अभी सिर्फ तीन हैं: Jeremy, Nicole और Aron।",
+    "flairs.staff.rarity": "मदद के लिए कृपया दान कीजिए!",
+    "flairs.top_oss_contributor.title": "शीर्ष योगदानकर्ता",
+    "flairs.top_oss_contributor.description": "Exercism को संचालित करने वाले टूलिंग और शैक्षिक सामग्री में एक प्रमुख योगदानकर्ता। हमारे शीर्ष योगदानकर्ताओं के बिना Exercism सिर्फ एक खोखला ढाँचा रह जाता!",
+    "flairs.top_oss_contributor.rarity": "Exercism के 0.01% से भी कम उपयोगकर्ता",
+    "flairs.supermentor.title": "सुपरमेंटर",
+    "flairs.supermentor.description": "हमारे शीर्ष मेंटरों में से एक, जो सैकड़ों छात्रों की शानदार फीडबैक के साथ मदद करते हैं। कुछ सुपरमेंटर सख्त हैं, कुछ सहज, लेकिन सभी समझदार हैं और अपना समय उदारता से देते हैं!",
+    "flairs.supermentor.rarity": "Exercism के 0.02% से भी कम उपयोगकर्ता",
+    "flairs.moderator.title": "मॉडरेटर",
+    "flairs.moderator.description": "Exercism को दोस्ताना और सुरक्षित रखते हैं, बॉट और ट्रॉल को बाहर रखते हैं और हमारी आचार संहिता लागू करते हैं।",
+    "flairs.moderator.rarity": "मुट्ठी भर संरक्षक",
+    "flairs.lifetime_insider.title": "आजीवन इनसाइडर",
+    "flairs.lifetime_insider.description": "उन्होंने अपने काम या दान के ज़रिए इतना योगदान दिया है कि अब वे आजीवन इनसाइडर हैं। उनके बिना Exercism का अस्तित्व ही नहीं होता।",
+    "flairs.lifetime_insider.rarity": "Exercism के 0.02% से भी कम उपयोगकर्ता",
+    "flairs.insider.title": "इनसाइडर",
+    "flairs.insider.description": "हमारे प्रमुख समर्थक, जो Exercism को जीवंत बनाए रखते हैं। धन्यवाद के तौर पर उन्हें कुछ बोनस फीचर मिलते हैं!",
+    "flairs.insider.rarity": "Exercism के 0.05% से भी कम उपयोगकर्ता"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "प्रतिष्ठा",
+    "hoverCard.description": "जब कोई समुदाय की मदद करता है तो प्रतिष्ठा बढ़ती है: मेंटरिंग, ऐसे हल प्रकाशित करना जिन्हें दूसरे अपवोट करते हैं, और Exercism में योगदान देना।",
+    "hoverCard.value": "{{value}} प्रतिष्ठा"
   }
 }

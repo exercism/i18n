@@ -3655,8 +3655,8 @@
           "description": "想跳过 pull request？想修改 commit message？想自定义文件路径？Insiders 为 GitHub Sync 解锁高级自定义选项，让它完全符合你的习惯！"
         },
         "name_tag_flair": {
-          "title": "名字标签装饰",
-          "description": "在网站各处、Discord 和论坛上，用我们的 Insiders 标志在你名字旁边展示你的 Insiders 身份。让所有人都知道你正在支持我们！"
+          "title": "Insiders 装饰",
+          "description": "在网站各处的头像上，以及 Discord 和我们的论坛上你的名字旁边，用我们的 Insiders 标志展示你的 Insiders 身份。让所有人都知道你正在支持我们！"
         },
         "behind_the_scenes": {
           "title": "幕后内容",
@@ -3730,8 +3730,8 @@
         "description": "Exercism AI 可以直接在在线编辑器里帮你摆脱卡壳，而且每道练习都能无限次对话。它会引导你自己找到答案，而不是直接给出答案。用得怎么样，欢迎告诉我们！"
       },
       "name_tag_flair_and_badges": {
-        "title": "名字标签装饰与徽章",
-        "description_html": "现在你会看到网站各处你名字旁边有一个闪亮的小 %{icon}，<a href=\"%{profile_link}\">你的公开资料</a>上也会多一个新标签。不久之后，我们还会让你自定义想要的图标！",
+        "title": "头像装饰与徽章",
+        "description_html": "现在你会看到网站各处你的头像上有一个闪亮的小 %{icon}，<a href=\"%{profile_link}\">你的公开资料</a>上也会多一个新标签。不久之后，我们还会让你自定义想要的图标！",
         "icon_alt_text": "表示 Insiders 身份的紫色爱心图标"
       },
       "extra_mentoring_slots": {

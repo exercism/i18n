@@ -2666,5 +2666,33 @@
     "flair.moderator": "版主",
     "flair.supermentor": "超级导师",
     "flair.alt": "{{title}} 的标记。"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercism 创始人",
+    "flairs.founder.description": "Katrina（@kytrinyx）在 2013 年创建了 Exercism，Jeremy（@iHiD）从 2018 年起接手日常管理。他们选择把它做成一个免费的非营利组织，以帮助尽可能多的人。",
+    "flairs.founder.rarity": "只有我们两个人！",
+    "flairs.staff.title": "Exercism 员工",
+    "flairs.staff.description": "13 年来，Exercism 只有过 8 位全职工作人员。目前只有 3 位：Jeremy、Nicole 和 Aron。",
+    "flairs.staff.rarity": "请捐款帮助我们！",
+    "flairs.top_oss_contributor.title": "顶级贡献者",
+    "flairs.top_oss_contributor.description": "为支撑 Exercism 的工具和教学内容做出了关键贡献。没有这些顶级贡献者，Exercism 就只剩一个空壳！",
+    "flairs.top_oss_contributor.rarity": "不到 Exercism 用户的 0.01%",
+    "flairs.supermentor.title": "Supermentor",
+    "flairs.supermentor.description": "我们最顶尖的导师之一，帮助过数百名学生，收获了满满的好评。有的 Supermentor 严厉，有的随和，但都很睿智，也都乐于付出时间！",
+    "flairs.supermentor.rarity": "不到 Exercism 用户的 0.02%",
+    "flairs.moderator.title": "管理员",
+    "flairs.moderator.description": "维护 Exercism 的友好与安全，把机器人和捣乱者挡在门外，并执行我们的行为准则。",
+    "flairs.moderator.rarity": "极少数的守护者",
+    "flairs.lifetime_insider.title": "终身 Insider",
+    "flairs.lifetime_insider.description": "他们通过行动或捐赠做出了巨大贡献，如今已成为终身 Insider。没有他们，Exercism 根本不会存在。",
+    "flairs.lifetime_insider.rarity": "不到 Exercism 用户的 0.02%",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "我们的核心支持者，让 Exercism 始终保持活力。作为感谢，他们会获得一些额外功能！",
+    "flairs.insider.rarity": "不到 Exercism 用户的 0.05%"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "声望",
+    "hoverCard.value": "{{value}} 声望",
+    "hoverCard.description": "当一个人帮助社区时，声望就会增长：指导他人、发布自己的解答并获得其他人的点赞，以及为 Exercism 做贡献。"
   }
 }

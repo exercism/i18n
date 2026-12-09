@@ -2666,5 +2666,33 @@
     "flair.moderator": "版主",
     "flair.supermentor": "超級導師",
     "flair.alt": "{{title}} 的專屬標記。"
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Exercism 創辦人",
+    "flairs.founder.description": "Katrina（@kytrinyx）在 2013 年創立了 Exercism，Jeremy（@iHiD）則在 2018 年接手日常的領導工作。他們選擇把它做成免費的非營利組織，好幫助盡可能多的人。",
+    "flairs.founder.rarity": "只有我們兩個喔！",
+    "flairs.staff.title": "Exercism 員工",
+    "flairs.staff.description": "13 年來，Exercism 只有過 8 位全職投入的人。目前只有 3 位：Jeremy、Nicole 和 Aron。",
+    "flairs.staff.rarity": "請捐款支持我們！",
+    "flairs.top_oss_contributor.title": "頂尖貢獻者",
+    "flairs.top_oss_contributor.description": "他們是打造 Exercism 工具與教學內容的關鍵貢獻者。少了這些頂尖貢獻者，Exercism 就只剩一個空殼！",
+    "flairs.top_oss_contributor.rarity": "不到 Exercism 使用者的 0.01%",
+    "flairs.supermentor.title": "超級導師",
+    "flairs.supermentor.description": "我們最頂尖的導師之一，用滿滿的好評幫助數百位學生。有些超級導師很嚴格，有些很隨和，但每一位都充滿智慧，也慷慨付出自己的時間！",
+    "flairs.supermentor.rarity": "不到 Exercism 使用者的 0.02%",
+    "flairs.moderator.title": "管理員",
+    "flairs.moderator.description": "維持 Exercism 的友善與安全，擋掉機器人和酸民，並執行我們的行為準則。",
+    "flairs.moderator.rarity": "極少數的守護者",
+    "flairs.lifetime_insider.title": "終身 Insider",
+    "flairs.lifetime_insider.description": "他們透過實際行動或捐款做出極大的貢獻，現在已成為終身的 Insider。沒有他們，Exercism 根本不會存在。",
+    "flairs.lifetime_insider.rarity": "不到 Exercism 使用者的 0.02%",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "我們最重要的支持者，讓 Exercism 持續充滿活力。為了感謝他們，我們提供一些額外的功能！",
+    "flairs.insider.rarity": "不到 Exercism 使用者的 0.05%"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "聲譽",
+    "hoverCard.value": "{{value}} 聲譽",
+    "hoverCard.description": "當一個人幫助社群時，聲譽就會成長：引導學生、發表獲得他人贊同的解法，以及為 Exercism 做出貢獻。"
   }
 }

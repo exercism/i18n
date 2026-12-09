@@ -3934,7 +3934,7 @@
         },
         "name_tag_flair": {
           "title": "Insidersのフレア",
-          "description": "サイト内やDiscord、フォーラムで名前の横に表示されるInsidersロゴで、Insidersであることをアピールできます。応援してくれていることをみんなに知ってもらいましょう！"
+          "description": "サイト内のアバターにInsidersのロゴを表示して、Insidersであることをアピールできます。Discordやフォーラムでも、名前の横にロゴが表示されます。応援してくれていることをみんなに知ってもらいましょう！"
         },
         "behind_the_scenes": {
           "title": "舞台裏のコンテンツ",
@@ -4009,7 +4009,7 @@
       },
       "name_tag_flair_and_badges": {
         "title": "アバターの装飾とバッジ",
-        "description_html": "これで、サイト内で名前の横にキラキラした小さな%{icon}が表示され、<a href=\"%{profile_link}\">公開プロフィール</a>にも新しいタグが付きます。近いうちに、好きなアイコンを選べるようにする予定です！",
+        "description_html": "これで、サイト内のアバターにキラキラした小さな%{icon}が表示され、<a href=\"%{profile_link}\">公開プロフィール</a>にも新しいタグが付きます。近いうちに、好きなアイコンを選べるようにする予定です！",
         "icon_alt_text": "Insidersを表す紫色のハートのアイコン"
       },
       "extra_mentoring_slots": {

@@ -3016,5 +3016,33 @@
     "flair.moderator": "مشرف",
     "flair.supermentor": "مرشد فائق",
     "flair.alt": "شارة {{title}}."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "مؤسس Exercism",
+    "flairs.founder.description": "أنشأت Katrina (@kytrinyx) منصة Exercism في عام 2013، وتولّى Jeremy (@iHiD) القيادة اليومية في عام 2018. قرّرا أن يجعلاه منظمة غير ربحية مجانية لمساعدة أكبر عدد ممكن من الناس.",
+    "flairs.founder.rarity": "لسنا سوى اثنين!",
+    "flairs.staff.title": "فريق Exercism",
+    "flairs.staff.description": "خلال 13 عامًا، لم يكن لدى Exercism سوى ثمانية أشخاص يعملون بدوام كامل عليها. والآن لا يوجد سوى ثلاثة: Jeremy وNicole وAron.",
+    "flairs.staff.rarity": "من فضلك تبرّع لمساعدتنا!",
+    "flairs.top_oss_contributor.title": "مساهم بارز",
+    "flairs.top_oss_contributor.description": "مساهم بارز في الأدوات والمحتوى التعليمي الذي يشغّل Exercism. لولا أبرز مساهمينا، لكان Exercism مجرد هيكل فارغ!",
+    "flairs.top_oss_contributor.rarity": "أقل من 0.01% من مستخدمي Exercism",
+    "flairs.supermentor.title": "مرشد خارق",
+    "flairs.supermentor.description": "أحد أبرز مرشدينا، يساعد مئات الطلاب بتقييمات مشجعة. بعض المرشدين الخارقين صارمون، وبعضهم هادئ الطبع، لكن جميعهم حكماء وكرماء بوقتهم!",
+    "flairs.supermentor.rarity": "أقل من 0.02% من مستخدمي Exercism",
+    "flairs.moderator.title": "مشرف",
+    "flairs.moderator.description": "يحافظ على أجواء Exercism ودّية وآمنة، ويمنع دخول البوتات والمشاغبين، ويطبّق مدونة قواعد السلوك الخاصة بنا.",
+    "flairs.moderator.rarity": "حفنة صغيرة من الحرّاس",
+    "flairs.lifetime_insider.title": "عضو Insider مدى الحياة",
+    "flairs.lifetime_insider.description": "ساهموا من خلال أفعالهم أو تبرعاتهم إلى حد أنهم أصبحوا الآن من أعضاء Insider مدى الحياة. لولاهم، لما وُجد Exercism ببساطة.",
+    "flairs.lifetime_insider.rarity": "أقل من 0.02% من مستخدمي Exercism",
+    "flairs.insider.title": "عضو Insider",
+    "flairs.insider.description": "داعمونا الرئيسيون، الذين يبقون Exercism حيّة ونشطة. يحصلون على بعض الميزات الإضافية عربون شكر!",
+    "flairs.insider.rarity": "أقل من 0.05% من مستخدمي Exercism"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "السمعة",
+    "hoverCard.value": "{{value}} سمعة",
+    "hoverCard.description": "تنمو السمعة كلما ساعد المرء المجتمع: من خلال الإرشاد، ونشر حلول يصوّت لها الآخرون، والمساهمة في Exercism."
   }
 }

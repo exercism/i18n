@@ -2755,5 +2755,33 @@
     "flair.moderator": "Moderátor",
     "flair.supermentor": "Szupermentor",
     "flair.alt": "{{title}} kitűzője."
+  },
+  "components/common/FlairChip.tsx": {
+    "flairs.founder.title": "Az Exercism alapítója",
+    "flairs.founder.description": "Katrina (@kytrinyx) 2013-ban hozta létre az Exercism-öt, Jeremy (@iHiD) pedig 2018-ban vette át a mindennapi vezetést. Azért döntöttek úgy, hogy ingyenes nonprofit szervezetként működtetik, hogy minél több embernek segíthessenek.",
+    "flairs.founder.rarity": "Csak ketten vagyunk!",
+    "flairs.staff.title": "Az Exercism csapata",
+    "flairs.staff.description": "Tizenhárom év alatt összesen nyolcan dolgoztak teljes munkaidőben az Exercism-ön. Jelenleg mindössze hárman dolgoznak rajta: Jeremy, Nicole és Aron.",
+    "flairs.staff.rarity": "Kérünk, adományozz, hogy segíts nekünk!",
+    "flairs.top_oss_contributor.title": "Kiemelt közreműködő",
+    "flairs.top_oss_contributor.description": "Kulcsfontosságú közreműködője annak a toolingnak és oktatási tartalomnak, ami az Exercism-öt működteti. Legfőbb közreműködőink nélkül az Exercism csupán üres váz lenne!",
+    "flairs.top_oss_contributor.rarity": "Az Exercism felhasználóinak kevesebb mint 0,01%-a",
+    "flairs.supermentor.title": "Szupermentor",
+    "flairs.supermentor.description": "Legjobb mentoraink egyike, aki ragyogó visszajelzésekkel segít több száz tanulónak. Van, aki szigorú, van, aki laza, de mindegyikük bölcs, és nagylelkűen osztja meg az idejét!",
+    "flairs.supermentor.rarity": "Az Exercism felhasználóinak kevesebb mint 0,02%-a",
+    "flairs.moderator.title": "Moderátor",
+    "flairs.moderator.description": "Barátságossá és biztonságossá teszi az Exercism-öt: távol tartja a botokat és a trollokat, és érvényt szerez a magatartási kódexünknek.",
+    "flairs.moderator.rarity": "Egy maroknyi őrző",
+    "flairs.lifetime_insider.title": "Örökös Insider",
+    "flairs.lifetime_insider.description": "Olyan mértékben járultak hozzá az Exercism-höz tetteikkel vagy adományaikkal, hogy mára életük végéig Insiderek. Nélkülük az Exercism egyszerűen nem létezne.",
+    "flairs.lifetime_insider.rarity": "Az Exercism felhasználóinak kevesebb mint 0,02%-a",
+    "flairs.insider.title": "Insider",
+    "flairs.insider.description": "Legfőbb támogatóink, akik életben tartják az Exercism-öt. Hálánk jeléül néhány bónuszfunkciót is kapnak!",
+    "flairs.insider.rarity": "Az Exercism felhasználóinak kevesebb mint 0,05%-a"
+  },
+  "components/user-identity/UserReputation.tsx": {
+    "hoverCard.title": "Reputáció",
+    "hoverCard.value": "{{value}} reputáció",
+    "hoverCard.description": "A reputáció azzal nő, ahogy valaki segít a közösségnek: mentorálással, olyan megoldások közzétételével, amiket mások is felszavaznak, és az Exercism-höz való hozzájárulással."
   }
 }
