@@ -272,5 +272,7 @@
   "concept:association-lists:name": "Асоціативні списки",
   "concept:association-lists:blurb": "Асоціативні списки зіставляють ключі зі значеннями у вигляді списку пар: ключі шукають за допомогою assq, assv і assoc, а асоціативний список оновлюють, будуючи новий.",
   "concept:hash-tables:name": "Хеш-таблиці",
-  "concept:hash-tables:blurb": "Хеш-таблиці R6RS зіставляють ключі зі значеннями та забезпечують швидкий пошук, а процедури, як-от hashtable-set!, hashtable-update! і hashtable-delete!, змінюють їх на місці."
+  "concept:hash-tables:blurb": "Хеш-таблиці R6RS зіставляють ключі зі значеннями та забезпечують швидкий пошук, а процедури, як-от hashtable-set!, hashtable-update! і hashtable-delete!, змінюють їх на місці.",
+  "concept:vectors:name": "Вектори",
+  "concept:vectors:blurb": "Вектори містять фіксовану кількість значень, до яких можна звернутися за індексом за сталий час, і які можна змінити на місці за допомогою vector-set!."
 }

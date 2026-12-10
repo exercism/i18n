@@ -272,5 +272,7 @@
   "concept:association-lists:name": "Listas de associação",
   "concept:association-lists:blurb": "As listas de associação mapeiam chaves para valores usando uma lista de pares: procure chaves com assq, assv e assoc e atualize uma alist criando uma nova.",
   "concept:hash-tables:name": "Tabelas hash",
-  "concept:hash-tables:blurb": "As tabelas hash do R6RS mapeiam chaves para valores com buscas rápidas e são modificadas no local por procedimentos como hashtable-set!, hashtable-update! e hashtable-delete!."
+  "concept:hash-tables:blurb": "As tabelas hash do R6RS mapeiam chaves para valores com buscas rápidas e são modificadas no local por procedimentos como hashtable-set!, hashtable-update! e hashtable-delete!.",
+  "concept:vectors:name": "Vetores",
+  "concept:vectors:blurb": "Vetores armazenam um número fixo de valores que podem ser acessados por índice em tempo constante e modificados no próprio local com `vector-set!`."
 }

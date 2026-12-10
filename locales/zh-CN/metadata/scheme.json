@@ -272,5 +272,7 @@
   "concept:association-lists:name": "关联数组",
   "concept:association-lists:blurb": "关联数组用一组键值对把键映射到值：用 assq、assv 和 assoc 查找键，需要更新时构建一个新的关联数组。",
   "concept:hash-tables:name": "哈希表",
-  "concept:hash-tables:blurb": "R6RS 哈希表能把键映射到值，查找速度很快，还可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等过程就地修改。"
+  "concept:hash-tables:blurb": "R6RS 哈希表能把键映射到值，查找速度很快，还可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等过程就地修改。",
+  "concept:vectors:name": "向量",
+  "concept:vectors:blurb": "向量保存固定数量的值，可以通过下标在常数时间内访问，并用 vector-set! 原地修改。"
 }

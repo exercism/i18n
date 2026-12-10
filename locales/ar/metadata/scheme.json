@@ -272,5 +272,7 @@
   "concept:association-lists:name": "قوائم الاقتران",
   "concept:association-lists:blurb": "تربط قوائم الاقتران المفاتيح بالقيم عبر قائمة من الأزواج: ابحث عن المفاتيح باستخدام `assq` و`assv` و`assoc`، وحدّث قائمة الاقتران ببناء قائمة جديدة.",
   "concept:hash-tables:name": "جداول التجزئة",
-  "concept:hash-tables:blurb": "تربط جداول التجزئة في R6RS المفاتيح بالقيم مع عمليات بحث سريعة، وتُعدّل في مكانها باستخدام إجراءات مثل `hashtable-set!` و`hashtable-update!` و`hashtable-delete!`."
+  "concept:hash-tables:blurb": "تربط جداول التجزئة في R6RS المفاتيح بالقيم مع عمليات بحث سريعة، وتُعدّل في مكانها باستخدام إجراءات مثل `hashtable-set!` و`hashtable-update!` و`hashtable-delete!`.",
+  "concept:vectors:name": "المتجهات",
+  "concept:vectors:blurb": "تحتفظ المتجهات بعدد ثابت من القيم يمكن الوصول إليها بالفهرس في وقت ثابت، ويمكن تغييرها في مكانها باستخدام `vector-set!`."
 }

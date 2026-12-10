@@ -272,5 +272,7 @@
   "concept:association-lists:name": "Listas de asociación",
   "concept:association-lists:blurb": "Las listas de asociación vinculan claves con valores mediante una lista de pares: busca claves con assq, assv y assoc, y actualiza una lista de asociación construyendo una nueva.",
   "concept:hash-tables:name": "Tablas hash",
-  "concept:hash-tables:blurb": "Las tablas hash de R6RS asignan claves a valores con búsquedas rápidas y se modifican en el lugar con procedimientos como hashtable-set!, hashtable-update! y hashtable-delete!."
+  "concept:hash-tables:blurb": "Las tablas hash de R6RS asignan claves a valores con búsquedas rápidas y se modifican en el lugar con procedimientos como hashtable-set!, hashtable-update! y hashtable-delete!.",
+  "concept:vectors:name": "Vectores",
+  "concept:vectors:blurb": "Los vectores contienen un número fijo de valores a los que se puede llegar por índice en tiempo constante, y que se pueden modificar en el lugar con vector-set!."
 }

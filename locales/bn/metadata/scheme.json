@@ -272,5 +272,7 @@
   "concept:association-lists:name": "অ্যাসোসিয়েশন লিস্ট",
   "concept:association-lists:blurb": "অ্যাসোসিয়েশন লিস্ট জোড়ার একটি তালিকা দিয়ে কী (key)-এর সাথে মান মিলিয়ে রাখে: assq, assv আর assoc দিয়ে কী (key) খুঁজে বের করা যায়, আর নতুন একটি অ্যালিস্ট বানিয়ে সেটি হালনাগাদ করা যায়।",
   "concept:hash-tables:name": "হ্যাশ টেবিল",
-  "concept:hash-tables:blurb": "R6RS হ্যাশ টেবিলে কী (key) থেকে মানে দ্রুত লুকআপ করা যায় এবং hashtable-set!, hashtable-update! ও hashtable-delete!-এর মতো প্রোসিডিউর দিয়ে সেগুলো ইন-প্লেস পরিবর্তন করা হয়।"
+  "concept:hash-tables:blurb": "R6RS হ্যাশ টেবিলে কী (key) থেকে মানে দ্রুত লুকআপ করা যায় এবং hashtable-set!, hashtable-update! ও hashtable-delete!-এর মতো প্রোসিডিউর দিয়ে সেগুলো ইন-প্লেস পরিবর্তন করা হয়।",
+  "concept:vectors:name": "ভেক্টর",
+  "concept:vectors:blurb": "ভেক্টরে নির্দিষ্ট সংখ্যক মান রাখা যায়, যেগুলো ধ্রুবক সময়ে ইনডেক্স দিয়ে পাওয়া যায় এবং vector-set! দিয়ে সরাসরি পরিবর্তন করা যায়।"
 }

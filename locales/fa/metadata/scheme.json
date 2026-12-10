@@ -272,5 +272,7 @@
   "concept:association-lists:name": "فهرست انجمنی",
   "concept:association-lists:blurb": "فهرست انجمنی کلیدها را با فهرستی از جفت‌ها به مقدارها نگاشت می‌کند: کلیدها را با `assq`، `assv` و `assoc` جست‌وجو کنید و یک `alist` را با ساختن فهرستی تازه به‌روزرسانی کنید.",
   "concept:hash-tables:name": "جدول هش",
-  "concept:hash-tables:blurb": "«جدول درهم‌سازی R6RS» کلیدها را به مقدارها نگاشت می‌کند و جست‌وجو در آن سریع است و به‌صورت درجا با رویه‌هایی مانند `hashtable-set!`، `hashtable-update!` و `hashtable-delete!` تغییر می‌کند."
+  "concept:hash-tables:blurb": "«جدول درهم‌سازی R6RS» کلیدها را به مقدارها نگاشت می‌کند و جست‌وجو در آن سریع است و به‌صورت درجا با رویه‌هایی مانند `hashtable-set!`، `hashtable-update!` و `hashtable-delete!` تغییر می‌کند.",
+  "concept:vectors:name": "بردار",
+  "concept:vectors:blurb": "بردار تعداد ثابتی از مقدارها را نگه می‌دارد که می‌توان با اندیس در زمان ثابت به آن‌ها دسترسی داشت و با `vector-set!` درجا تغییرشان داد."
 }

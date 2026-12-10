@@ -462,6 +462,11 @@ This page is generated from [the index](../../json/el/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/tail-recursion/introduction.md)): [Latest](../../../locales/el/content/8d/b6/796fe2b987dc82013eaffaf2bf5379fd3d69.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/tail-recursion/about.md)): [Latest](../../../locales/el/content/20/9e/f7ac211c552ce9eb636efd7264cb2ffe27b9.md)
 
+### Vectors (Διανύσματα)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/vectors/introduction.md)): [Latest](../../../locales/el/content/d8/48/bc68f1e4b6af1005e37e5fe85943259fd306.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/vectors/about.md)): [Latest](../../../locales/el/content/f3/c0/7cedc936f828f642d9c4ea600d419b250b3c.md)
+
 ## Track docs
 
 ### ABOUT.md

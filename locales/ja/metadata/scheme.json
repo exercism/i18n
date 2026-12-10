@@ -272,5 +272,7 @@
   "concept:association-lists:name": "連想リスト",
   "concept:association-lists:blurb": "連想リストは、キーと値の対応をペアのリストで表すものです。キーを探すときは`assq`・`assv`・`assoc`を使い、更新するときは新しい連想リストを作ります。",
   "concept:hash-tables:name": "ハッシュテーブル",
-  "concept:hash-tables:blurb": "R6RSのハッシュテーブルはキーを値に対応させて高速に検索でき、`hashtable-set!`や`hashtable-update!`、`hashtable-delete!`などの手続きでその場で変更できます。"
+  "concept:hash-tables:blurb": "R6RSのハッシュテーブルはキーを値に対応させて高速に検索でき、`hashtable-set!`や`hashtable-update!`、`hashtable-delete!`などの手続きでその場で変更できます。",
+  "concept:vectors:name": "ベクター",
+  "concept:vectors:blurb": "ベクターは決まった数の値を保持し、インデックスを指定すれば一定時間でアクセスでき、`vector-set!`を使えばその場で変更できます。"
 }

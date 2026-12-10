@@ -272,5 +272,7 @@
   "concept:association-lists:name": "연관 리스트",
   "concept:association-lists:blurb": "연관 리스트는 키와 값을 쌍으로 묶은 목록을 통해 연결해요. assq, assv, assoc으로 키를 조회하고, 새로운 목록을 만들어 alist를 갱신해요.",
   "concept:hash-tables:name": "해시 테이블",
-  "concept:hash-tables:blurb": "R6RS 해시 테이블은 키를 값에 매핑하며 빠르게 조회할 수 있고, hashtable-set!, hashtable-update!, hashtable-delete! 같은 프로시저로 제자리에서 변경할 수 있어요."
+  "concept:hash-tables:blurb": "R6RS 해시 테이블은 키를 값에 매핑하며 빠르게 조회할 수 있고, hashtable-set!, hashtable-update!, hashtable-delete! 같은 프로시저로 제자리에서 변경할 수 있어요.",
+  "concept:vectors:name": "벡터",
+  "concept:vectors:blurb": "벡터는 고정된 개수의 값을 담고 있으며, 인덱스로 상수 시간에 접근할 수 있고, vector-set!로 제자리에서 변경할 수 있어요."
 }

@@ -272,5 +272,7 @@
   "concept:association-lists:name": "Asszociációs listák",
   "concept:association-lists:blurb": "Az asszociációs listák kulcsokat rendelnek értékekhez párokból álló lista segítségével: a kulcsokat az assq, assv és assoc eljárással keresheted ki, egy asszociációs listát pedig úgy frissíthetsz, hogy felépítesz egy újat.",
   "concept:hash-tables:name": "Hashtáblák",
-  "concept:hash-tables:blurb": "Az R6RS hash-táblák gyors kereséssel rendelik a kulcsokhoz az értékeket, és helyben módosíthatod őket olyan eljárásokkal, mint a hashtable-set!, a hashtable-update! és a hashtable-delete!."
+  "concept:hash-tables:blurb": "Az R6RS hash-táblák gyors kereséssel rendelik a kulcsokhoz az értékeket, és helyben módosíthatod őket olyan eljárásokkal, mint a hashtable-set!, a hashtable-update! és a hashtable-delete!.",
+  "concept:vectors:name": "Vektorok",
+  "concept:vectors:blurb": "A vektorok rögzített számú értéket tárolnak, ezek index alapján konstans idő alatt elérhetők, és a vector-set! segítségével helyben megváltoztathatók."
 }

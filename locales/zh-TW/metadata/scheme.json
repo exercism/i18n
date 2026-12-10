@@ -272,5 +272,7 @@
   "concept:association-lists:name": "關聯串列",
   "concept:association-lists:blurb": "關聯串列用一連串的配對把鍵對應到值：用 assq、assv 和 assoc 查詢鍵，並透過建立新的關聯串列來更新。",
   "concept:hash-tables:name": "雜湊表",
-  "concept:hash-tables:blurb": "R6RS 雜湊表會把鍵對應到值，查詢速度很快，而且可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等程序就地修改。"
+  "concept:hash-tables:blurb": "R6RS 雜湊表會把鍵對應到值，查詢速度很快，而且可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等程序就地修改。",
+  "concept:vectors:name": "向量",
+  "concept:vectors:blurb": "向量可存放固定數量的值，能透過索引在常數時間內取得，並使用 vector-set! 就地修改。"
 }
