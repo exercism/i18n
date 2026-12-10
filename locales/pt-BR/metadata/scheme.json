@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Procedimentos de ordem superior",
   "concept:higher-order-procedures:blurb": "Procedimentos de ordem superior nativos que percorrem uma lista: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right e apply.",
   "concept:tail-recursion:name": "Recursão de cauda",
-  "concept:tail-recursion:blurb": "Chamadas de cauda, que o Scheme executa sem usar mais memória: acumuladores, let nomeado e do transformam uma recursão em um laço."
+  "concept:tail-recursion:blurb": "Chamadas de cauda, que o Scheme executa sem usar mais memória: acumuladores, let nomeado e do transformam uma recursão em um laço.",
+  "concept:association-lists:name": "Listas de associação",
+  "concept:association-lists:blurb": "As listas de associação mapeiam chaves para valores usando uma lista de pares: procure chaves com assq, assv e assoc e atualize uma alist criando uma nova."
 }

@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "高阶过程",
   "concept:higher-order-procedures:blurb": "内置的高阶过程能逐个处理数组：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 和 apply。",
   "concept:tail-recursion:name": "尾递归",
-  "concept:tail-recursion:blurb": "尾调用，Scheme 运行它时不会多占内存：累加器、具名 let 和 do 能把递归变成循环。"
+  "concept:tail-recursion:blurb": "尾调用，Scheme 运行它时不会多占内存：累加器、具名 let 和 do 能把递归变成循环。",
+  "concept:association-lists:name": "关联数组",
+  "concept:association-lists:blurb": "关联数组用一组键值对把键映射到值：用 assq、assv 和 assoc 查找键，需要更新时构建一个新的关联数组。"
 }

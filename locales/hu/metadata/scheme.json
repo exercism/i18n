@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Magasabb rendű eljárások",
   "concept:higher-order-procedures:blurb": "Beépített magasabb rendű eljárások, amelyek egy listán mennek végig: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right és apply.",
   "concept:tail-recursion:name": "Farokrekurzió",
-  "concept:tail-recursion:blurb": "Farokhívások, amelyeket a Scheme anélkül futtat, hogy több memóriát használna: az akkumulátorok, a nevesített let és a do ciklussá alakítják a rekurziót."
+  "concept:tail-recursion:blurb": "Farokhívások, amelyeket a Scheme anélkül futtat, hogy több memóriát használna: az akkumulátorok, a nevesített let és a do ciklussá alakítják a rekurziót.",
+  "concept:association-lists:name": "Asszociációs listák",
+  "concept:association-lists:blurb": "Az asszociációs listák kulcsokat rendelnek értékekhez párokból álló lista segítségével: a kulcsokat az assq, assv és assoc eljárással keresheted ki, egy asszociációs listát pedig úgy frissíthetsz, hogy felépítesz egy újat."
 }

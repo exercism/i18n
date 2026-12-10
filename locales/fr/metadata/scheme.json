@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Procédures d'ordre supérieur",
   "concept:higher-order-procedures:blurb": "Des procédures d'ordre supérieur intégrées qui parcourent une liste : map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right et apply.",
   "concept:tail-recursion:name": "Récursion terminale",
-  "concept:tail-recursion:blurb": "Les appels terminaux, que Scheme exécute sans utiliser plus de mémoire : les accumulateurs, le `let` nommé et `do` transforment une récursion en boucle."
+  "concept:tail-recursion:blurb": "Les appels terminaux, que Scheme exécute sans utiliser plus de mémoire : les accumulateurs, le `let` nommé et `do` transforment une récursion en boucle.",
+  "concept:association-lists:name": "Listes d'associations",
+  "concept:association-lists:blurb": "Les listes d'associations font correspondre des clés à des valeurs au moyen d'une liste de paires : on recherche les clés avec assq, assv et assoc, et on met à jour une _alist_ en en construisant une nouvelle."
 }

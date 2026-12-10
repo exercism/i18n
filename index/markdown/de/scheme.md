@@ -385,6 +385,11 @@ This page is generated from [the index](../../json/de/scheme.json) by `scripts/b
 
 ## Concepts
 
+### Association Lists (Assoziationslisten)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/association-lists/introduction.md)): [Latest](../../../locales/de/content/67/7a/03e08ccaeb78877db4550b4118e532444e4e.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/association-lists/about.md)): [Latest](../../../locales/de/content/df/8b/c3015b1266d6235f768ad6b0981b2fc8ea92.md)
+
 ### Basics (Grundlagen)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/de/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)

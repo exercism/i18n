@@ -385,6 +385,11 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ## Concepts
 
+### Association Lists (Listas de asociación)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/association-lists/introduction.md)): [Latest](../../../locales/es-419/content/67/7a/03e08ccaeb78877db4550b4118e532444e4e.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/association-lists/about.md)): [Latest](../../../locales/es-419/content/df/8b/c3015b1266d6235f768ad6b0981b2fc8ea92.md)
+
 ### Basics (Fundamentos)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/es-419/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)

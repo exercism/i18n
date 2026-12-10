@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Διαδικασίες Ανώτερης Τάξης",
   "concept:higher-order-procedures:blurb": "Ενσωματωμένες διαδικασίες ανώτερης τάξης που δουλεύουν πάνω σε μια λίστα: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right και apply.",
   "concept:tail-recursion:name": "Αναδρομή ουράς",
-  "concept:tail-recursion:blurb": "Οι κλήσεις ουράς, τις οποίες η Scheme εκτελεί χωρίς να χρησιμοποιεί περισσότερη μνήμη: οι συσσωρευτές, το named let και το do μετατρέπουν μια αναδρομή σε βρόχο."
+  "concept:tail-recursion:blurb": "Οι κλήσεις ουράς, τις οποίες η Scheme εκτελεί χωρίς να χρησιμοποιεί περισσότερη μνήμη: οι συσσωρευτές, το named let και το do μετατρέπουν μια αναδρομή σε βρόχο.",
+  "concept:association-lists:name": "Λίστες συσχέτισης",
+  "concept:association-lists:blurb": "Οι λίστες συσχέτισης αντιστοιχίζουν κλειδιά σε τιμές με μια λίστα ζευγών: ψάχνεις κλειδιά με τις assq, assv και assoc και ενημερώνεις μια λίστα συσχέτισης φτιάχνοντας μια νέα."
 }

@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "उच्च-क्रम प्रोसीजर",
   "concept:higher-order-procedures:blurb": "भाषा में पहले से मौजूद उच्च-क्रम प्रोसीजर पूरे ऐरे पर काम करते हैं: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right और apply.",
   "concept:tail-recursion:name": "टेल रिकर्ज़न",
-  "concept:tail-recursion:blurb": "टेल कॉल, जिन्हें Scheme ज़्यादा मेमोरी इस्तेमाल किए बिना चलाता है: एक्युमुलेटर, named let और do किसी रिकर्ज़न को लूप में बदल देते हैं।"
+  "concept:tail-recursion:blurb": "टेल कॉल, जिन्हें Scheme ज़्यादा मेमोरी इस्तेमाल किए बिना चलाता है: एक्युमुलेटर, named let और do किसी रिकर्ज़न को लूप में बदल देते हैं।",
+  "concept:association-lists:name": "एसोसिएशन लिस्ट",
+  "concept:association-lists:blurb": "एसोसिएशन लिस्ट जोड़ों की सूची से कीज़ को वैल्यूज़ से जोड़ती है: assq, assv और assoc से की खोजिए, और नई लिस्ट बनाकर अलिस्ट को अपडेट कीजिए।"
 }

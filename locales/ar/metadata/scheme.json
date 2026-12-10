@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "الإجراءات عالية الرتبة",
   "concept:higher-order-procedures:blurb": "إجراءات مدمجة عالية الرتبة تعمل على مصفوفة: map، for-each، filter، partition، find، for-all، exists، fold-left، fold-right و apply.",
   "concept:tail-recursion:name": "الاستدعاء الذاتي الذيلي",
-  "concept:tail-recursion:blurb": "الاستدعاءات الذيلية ينفّذها Scheme دون استهلاك ذاكرة إضافية، والمراكم و`let` المسمّاة و`do` تحوّل الاستدعاء الذاتي إلى حلقة."
+  "concept:tail-recursion:blurb": "الاستدعاءات الذيلية ينفّذها Scheme دون استهلاك ذاكرة إضافية، والمراكم و`let` المسمّاة و`do` تحوّل الاستدعاء الذاتي إلى حلقة.",
+  "concept:association-lists:name": "قوائم الاقتران",
+  "concept:association-lists:blurb": "تربط قوائم الاقتران المفاتيح بالقيم عبر قائمة من الأزواج: ابحث عن المفاتيح باستخدام `assq` و`assv` و`assoc`، وحدّث قائمة الاقتران ببناء قائمة جديدة."
 }

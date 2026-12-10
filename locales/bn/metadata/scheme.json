@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "হায়ার-অর্ডার প্রসিডিউর",
   "concept:higher-order-procedures:blurb": "বিল্ট-ইন হায়ার-অর্ডার প্রসিডিউর, যেগুলো একটি অ্যারের ওপর কাজ করে: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right এবং apply।",
   "concept:tail-recursion:name": "টেইল রিকার্শন",
-  "concept:tail-recursion:blurb": "টেইল কল, যা Scheme অতিরিক্ত মেমরি ব্যবহার না করেই চালায়: অ্যাকুমুলেটর, named let এবং do রিকার্শনকে একটি লুপে রূপান্তর করে।"
+  "concept:tail-recursion:blurb": "টেইল কল, যা Scheme অতিরিক্ত মেমরি ব্যবহার না করেই চালায়: অ্যাকুমুলেটর, named let এবং do রিকার্শনকে একটি লুপে রূপান্তর করে।",
+  "concept:association-lists:name": "অ্যাসোসিয়েশন লিস্ট",
+  "concept:association-lists:blurb": "অ্যাসোসিয়েশন লিস্ট জোড়ার একটি তালিকা দিয়ে কী (key)-এর সাথে মান মিলিয়ে রাখে: assq, assv আর assoc দিয়ে কী (key) খুঁজে বের করা যায়, আর নতুন একটি অ্যালিস্ট বানিয়ে সেটি হালনাগাদ করা যায়।"
 }

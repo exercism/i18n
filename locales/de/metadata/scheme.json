@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Höherwertige Prozeduren",
   "concept:higher-order-procedures:blurb": "Eingebaute höherwertige Prozeduren, die auf Listen arbeiten: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right und apply.",
   "concept:tail-recursion:name": "Endrekursion",
-  "concept:tail-recursion:blurb": "Endaufrufe, die Scheme ohne zusätzlichen Speicher ausführt: Akkumulatoren, benanntes let und do machen aus einer Rekursion eine Schleife."
+  "concept:tail-recursion:blurb": "Endaufrufe, die Scheme ohne zusätzlichen Speicher ausführt: Akkumulatoren, benanntes let und do machen aus einer Rekursion eine Schleife.",
+  "concept:association-lists:name": "Assoziationslisten",
+  "concept:association-lists:blurb": "Assoziationslisten bilden Schlüssel mit einer Liste von Paaren auf Werte ab: Schlüssel schlägst du mit assq, assv und assoc nach, und eine Alist aktualisierst du, indem du eine neue aufbaust."
 }

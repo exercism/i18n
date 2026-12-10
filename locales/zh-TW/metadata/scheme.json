@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "高階程序",
   "concept:higher-order-procedures:blurb": "內建的高階程序，能逐一處理陣列：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 與 apply。",
   "concept:tail-recursion:name": "尾端遞迴",
-  "concept:tail-recursion:blurb": "尾端呼叫：Scheme 執行這類呼叫時不會佔用更多記憶體，而累加器、具名 let 與 do 都能把遞迴轉成迴圈。"
+  "concept:tail-recursion:blurb": "尾端呼叫：Scheme 執行這類呼叫時不會佔用更多記憶體，而累加器、具名 let 與 do 都能把遞迴轉成迴圈。",
+  "concept:association-lists:name": "關聯串列",
+  "concept:association-lists:blurb": "關聯串列用一連串的配對把鍵對應到值：用 assq、assv 和 assoc 查詢鍵，並透過建立新的關聯串列來更新。"
 }

@@ -268,5 +268,7 @@
   "concept:higher-order-procedures:name": "Процедури вищого порядку",
   "concept:higher-order-procedures:blurb": "Вбудовані процедури вищого порядку, що працюють із масивом: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right та apply.",
   "concept:tail-recursion:name": "Хвостова рекурсія",
-  "concept:tail-recursion:blurb": "Хвостові виклики, які Scheme виконує, не витрачаючи додаткової памʼяті: акумулятори, іменований let і do перетворюють рекурсію на цикл."
+  "concept:tail-recursion:blurb": "Хвостові виклики, які Scheme виконує, не витрачаючи додаткової памʼяті: акумулятори, іменований let і do перетворюють рекурсію на цикл.",
+  "concept:association-lists:name": "Асоціативні списки",
+  "concept:association-lists:blurb": "Асоціативні списки зіставляють ключі зі значеннями у вигляді списку пар: ключі шукають за допомогою assq, assv і assoc, а асоціативний список оновлюють, будуючи новий."
 }
