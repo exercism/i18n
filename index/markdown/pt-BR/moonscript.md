@@ -607,8 +607,10 @@ This page is generated from [the index](../../json/pt-BR/moonscript.json) by `sc
 
 ### Basics (Noções básicas)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/pt-BR/content/8d/6f/10a656a1066630ec80c437d70dff07247d8b.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/pt-BR/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/pt-BR/content/b7/18/aa2bb77b9b7a09b5ee39553c67b2fba510a9.md)
+  - [`8d6f10a656`](../../../locales/pt-BR/content/8d/6f/10a656a1066630ec80c437d70dff07247d8b.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/pt-BR/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
+  - [`5af352db8d`](../../../locales/pt-BR/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
 
 ## Track docs
 
