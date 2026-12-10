@@ -260,5 +260,7 @@
   "concept:symbols:name": "符號",
   "concept:symbols:blurb": "符號是當成值使用的名稱：用 ' 和 quote 進行引用、用 eq? 比較符號，以及在符號與字串之間互相轉換。",
   "concept:chars:name": "字元",
-  "concept:chars:blurb": "字元：`#\\a`、`#\\space` 等字元常值，字元的比較、判斷與修改、碼位，以及字串與字元陣列之間的轉換。"
+  "concept:chars:blurb": "字元：`#\\a`、`#\\space` 等字元常值，字元的比較、判斷與修改、碼位，以及字串與字元陣列之間的轉換。",
+  "concept:let:name": "Let",
+  "concept:let:blurb": "使用 let、let* 和內部 define 建立區域名稱，並認識每個名稱存在的作用域。"
 }

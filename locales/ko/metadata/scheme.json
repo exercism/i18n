@@ -260,5 +260,7 @@
   "concept:symbols:name": "심볼",
   "concept:symbols:blurb": "심볼은 값으로 쓰이는 이름으로, 작은따옴표 '와 quote로 인용하고, eq?로 심볼을 비교하며, 심볼과 문자열 사이를 변환해요.",
   "concept:chars:name": "문자",
-  "concept:chars:blurb": "문자: #\\a와 #\\space 같은 리터럴, 문자 비교, 검사, 변경, 코드 포인트, 문자열과 문자 배열 사이의 변환을 다뤄요."
+  "concept:chars:blurb": "문자: #\\a와 #\\space 같은 리터럴, 문자 비교, 검사, 변경, 코드 포인트, 문자열과 문자 배열 사이의 변환을 다뤄요.",
+  "concept:let:name": "Let",
+  "concept:let:blurb": "let, let* 및 내부 define으로 지역 이름을 만들고, 각 이름이 존재하는 스코프를 살펴봐요."
 }

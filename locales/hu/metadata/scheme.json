@@ -260,5 +260,7 @@
   "concept:symbols:name": "Szimbólumok",
   "concept:symbols:blurb": "A szimbólumok értékként használt nevek: idézheted őket a ' és a quote segítségével, összehasonlíthatod őket az eq? operátorral, és át is alakíthatod őket szimbólumok és stringek között.",
   "concept:chars:name": "Karakterek",
-  "concept:chars:blurb": "Karakterek: literálok, például a #\\a és a #\\space, karakterek összehasonlítása, tesztelése és módosítása, kódpontok, valamint az átalakítás stringek és karakterlisták között."
+  "concept:chars:blurb": "Karakterek: literálok, például a #\\a és a #\\space, karakterek összehasonlítása, tesztelése és módosítása, kódpontok, valamint az átalakítás stringek és karakterlisták között.",
+  "concept:let:name": "Let",
+  "concept:let:blurb": "Helyi nevek a let, a let* és a belső define segítségével, és hogy az egyes nevek milyen scope-ban léteznek."
 }

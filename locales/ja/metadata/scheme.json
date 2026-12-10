@@ -260,5 +260,7 @@
   "concept:symbols:name": "シンボル",
   "concept:symbols:blurb": "シンボルは値として使われる名前です。`'`と`quote`によるクォート、`eq?`によるシンボルの比較、シンボルと文字列の相互変換を扱います。",
   "concept:chars:name": "文字",
-  "concept:chars:blurb": "文字：#\\aや#\\spaceのようなリテラル、文字の比較・検査・変更、コードポイント、文字列と文字の配列の相互変換。"
+  "concept:chars:blurb": "文字：#\\aや#\\spaceのようなリテラル、文字の比較・検査・変更、コードポイント、文字列と文字の配列の相互変換。",
+  "concept:let:name": "Let",
+  "concept:let:blurb": "`let`、`let*`、内部`define`を使ったローカル名と、それぞれの名前が存在するスコープについて学びます。"
 }

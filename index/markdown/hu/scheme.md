@@ -441,6 +441,11 @@ This page is generated from [the index](../../json/hu/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hu/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Let
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/introduction.md)): [Latest](../../../locales/hu/content/2e/97/79027dfc63286074904bc0c1ca254e2dcfa8.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/about.md)): [Latest](../../../locales/hu/content/73/f5/b0e9203f0bbce4327a063161683727bf54b5.md)
+
 ### Lists (Listák)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/hu/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)

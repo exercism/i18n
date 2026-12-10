@@ -260,5 +260,7 @@
   "concept:symbols:name": "Símbolos",
   "concept:symbols:blurb": "Os símbolos são nomes usados como valores: usar ' e quote para citar, comparar símbolos com eq? e converter entre símbolos e strings.",
   "concept:chars:name": "Carateres",
-  "concept:chars:blurb": "Carateres: literais como #\\a e #\\space, comparação, teste e alteração de carateres, pontos de código e conversão entre strings e listas de carateres."
+  "concept:chars:blurb": "Carateres: literais como #\\a e #\\space, comparação, teste e alteração de carateres, pontos de código e conversão entre strings e listas de carateres.",
+  "concept:let:name": "Let",
+  "concept:let:blurb": "Nomes locais com let, let* e definições internas com define, e o âmbito em que cada um desses nomes existe."
 }
