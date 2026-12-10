@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "Таблиці ключ-значення",
   "concept:key-value-tables:blurb": "Вивчаємо таблиці ключ-значення в MoonScript, скорочений запис :var, обчислювані ключі, видалення через nil, вкладені таблиці та перевірку на порожнечу за допомогою next.",
   "concept:error-handling:name": "Обробка помилок",
-  "concept:error-handling:blurb": "Вивчімо обробку помилок у Lua та MoonScript за допомогою error, assert, pcall, xpcall, debug.traceback і прийому повернення nil, err."
+  "concept:error-handling:blurb": "Вивчімо обробку помилок у Lua та MoonScript за допомогою error, assert, pcall, xpcall, debug.traceback і прийому повернення nil, err.",
+  "concept:list-comprehensions:name": "Спискові включення",
+  "concept:list-comprehensions:blurb": "Вивчімо спискові включення MoonScript для послідовностей і числових діапазонів, фільтрування за допомогою when і вкладені включення з кількома циклами for."
 }

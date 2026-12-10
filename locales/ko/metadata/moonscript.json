@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "키-값 테이블",
   "concept:key-value-tables:blurb": "MoonScript의 키-값 테이블, `:var` 축약 표기, 계산된 키, `nil`로 삭제하기, 중첩 테이블, `next`로 비어 있는지 확인하는 방법을 배워요.",
   "concept:error-handling:name": "오류 처리",
-  "concept:error-handling:blurb": "error, assert, pcall, xpcall, debug.traceback, 그리고 nil과 err를 반환하는 관용구로 Lua와 MoonScript의 오류 처리를 배워요."
+  "concept:error-handling:blurb": "error, assert, pcall, xpcall, debug.traceback, 그리고 nil과 err를 반환하는 관용구로 Lua와 MoonScript의 오류 처리를 배워요.",
+  "concept:list-comprehensions:name": "리스트 컴프리헨션",
+  "concept:list-comprehensions:blurb": "시퀀스와 숫자 범위에 대한 MoonScript 리스트 컴프리헨션을 배우고, `when`으로 필터링하는 방법과 중첩된 다중 `for` 컴프리헨션도 알아봐요."
 }

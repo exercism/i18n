@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "جداول المفاتيح والقيم",
   "concept:key-value-tables:blurb": "تعلّم جداول المفاتيح والقيم في MoonScript، والاختصار بـ `:var`، والمفاتيح المحسوبة، وحذف nil، والجداول المتداخلة، وفحوصات الفراغ باستخدام `next`.",
   "concept:error-handling:name": "معالجة الأخطاء",
-  "concept:error-handling:blurb": "تعلّم معالجة الأخطاء في Lua وMoonScript باستخدام `error` و`assert` و`pcall` و`xpcall` و`debug.traceback`، وأسلوب إرجاع `nil` و`err`."
+  "concept:error-handling:blurb": "تعلّم معالجة الأخطاء في Lua وMoonScript باستخدام `error` و`assert` و`pcall` و`xpcall` و`debug.traceback`، وأسلوب إرجاع `nil` و`err`.",
+  "concept:list-comprehensions:name": "استيعابات القوائم",
+  "concept:list-comprehensions:blurb": "تعلّم استيعابات القوائم في MoonScript على التسلسلات والنطاقات الرقمية، مع التصفية باستخدام `when`، والاستيعابات المتداخلة متعددة `for`."
 }

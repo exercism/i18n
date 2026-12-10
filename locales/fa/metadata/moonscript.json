@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "جدول کلید-مقدار",
   "concept:key-value-tables:blurb": "با جدول‌های کلید-مقدار در MoonScript، میان‌بر `:var`، کلیدهای محاسبه‌شده، حذف با `nil`، جدول‌های تودرتو و بررسی خالی بودن با `next` آشنا شوید.",
   "concept:error-handling:name": "مدیریت خطا",
-  "concept:error-handling:blurb": "مدیریت خطا در Lua و MoonScript را با `error`، `assert`، `pcall`، `xpcall`، `debug.traceback` و الگوی بازگرداندن `nil` و `err` یاد بگیرید."
+  "concept:error-handling:blurb": "مدیریت خطا در Lua و MoonScript را با `error`، `assert`، `pcall`، `xpcall`، `debug.traceback` و الگوی بازگرداندن `nil` و `err` یاد بگیرید.",
+  "concept:list-comprehensions:name": "درک لیست",
+  "concept:list-comprehensions:blurb": "در MoonScript درک فهرستی روی دنباله‌ها و بازه‌های عددی، فیلتر کردن با `when` و درک فهرستی تودرتو با چند `for` را بیاموزید."
 }

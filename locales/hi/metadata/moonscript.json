@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "की-वैल्यू टेबल",
   "concept:key-value-tables:blurb": "MoonScript की की-वैल्यू टेबल, `:var` का संक्षिप्त रूप, गणना से बनने वाली की, `nil` हटाना, नेस्टेड टेबल और `next` से खालीपन की जाँच करना सीखिए।",
   "concept:error-handling:name": "एरर हैंडलिंग",
-  "concept:error-handling:blurb": "Lua और MoonScript में एरर हैंडलिंग सीखिए: error, assert, pcall, xpcall, debug.traceback, और nil, err लौटाने का तरीका।"
+  "concept:error-handling:blurb": "Lua और MoonScript में एरर हैंडलिंग सीखिए: error, assert, pcall, xpcall, debug.traceback, और nil, err लौटाने का तरीका।",
+  "concept:list-comprehensions:name": "लिस्ट कॉम्प्रिहेंशन",
+  "concept:list-comprehensions:blurb": "MoonScript के लिस्ट कॉम्प्रिहेंशन सीखिए, जो सीक्वेंस और संख्यात्मक रेंज पर काम करते हैं, when से फ़िल्टर करते हैं, और कई for वाले नेस्टेड कॉम्प्रिहेंशन भी होते हैं।"
 }

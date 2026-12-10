@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "键值表",
   "concept:key-value-tables:blurb": "学习 MoonScript 键值表、:var 简写、计算键、删除 nil、嵌套表，以及用 next 检查表是否为空。",
   "concept:error-handling:name": "错误处理",
-  "concept:error-handling:blurb": "学习 Lua 和 MoonScript 的错误处理，包括 error、assert、pcall、xpcall、debug.traceback，以及返回 nil 和 err 的惯用法。"
+  "concept:error-handling:blurb": "学习 Lua 和 MoonScript 的错误处理，包括 error、assert、pcall、xpcall、debug.traceback，以及返回 nil 和 err 的惯用法。",
+  "concept:list-comprehensions:name": "列表推导式",
+  "concept:list-comprehensions:blurb": "学习针对序列和数值范围的 MoonScript 列表推导式，用 when 过滤，以及嵌套的多重 for 推导式。"
 }

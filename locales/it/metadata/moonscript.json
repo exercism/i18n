@@ -399,5 +399,7 @@
   "concept:key-value-tables:name": "Tabelle chiave-valore",
   "concept:key-value-tables:blurb": "Impara le tabelle chiave-valore di MoonScript, la scrittura abbreviata :var, le chiavi calcolate, l'eliminazione tramite nil, le tabelle annidate e i controlli di vuotezza con next.",
   "concept:error-handling:name": "Gestione degli errori",
-  "concept:error-handling:blurb": "Impara la gestione degli errori in Lua e MoonScript con error, assert, pcall, xpcall, debug.traceback e l'idioma che restituisce nil, err."
+  "concept:error-handling:blurb": "Impara la gestione degli errori in Lua e MoonScript con error, assert, pcall, xpcall, debug.traceback e l'idioma che restituisce nil, err.",
+  "concept:list-comprehensions:name": "Comprensioni di liste",
+  "concept:list-comprehensions:blurb": "Impara le comprensioni di liste di MoonScript su sequenze e intervalli numerici, il filtro con when e le comprensioni annidate con più for."
 }
