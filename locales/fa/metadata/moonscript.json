@@ -389,5 +389,7 @@
   "concept:strings:name": "رشته",
   "concept:strings:blurb": "با رشته‌های داخل کوتیشن تکی و دوتایی در MoonScript، درون‌یابی، الحاق، براکت‌های بلند، طول بر حسب بایت و متدهای اصلی رشته در Lua آشنا شوید.",
   "concept:conditionals:name": "دستورهای شرطی",
-  "concept:conditionals:blurb": "شرط‌های عبارت‌محورِ MoonScript، عملگرهای رابطه‌ای، `if`/`unless`، تغییردهنده‌های پسوندی، انتساب‌های شرطی و `switch`/`when` را یاد بگیرید."
+  "concept:conditionals:blurb": "شرط‌های عبارت‌محورِ MoonScript، عملگرهای رابطه‌ای، `if`/`unless`، تغییردهنده‌های پسوندی، انتساب‌های شرطی و `switch`/`when` را یاد بگیرید.",
+  "concept:sequences:name": "دنباله",
+  "concept:sequences:blurb": "با جدول‌های دنباله‌ی مبتنی بر یک در MoonScript، عملگر طول `#`، برش شامل هر دو انتها و کتابخانه‌ی جدول Lua 5.5 آشنا شوید."
 }

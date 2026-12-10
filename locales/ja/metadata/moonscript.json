@@ -389,5 +389,7 @@
   "concept:strings:name": "文字列",
   "concept:strings:blurb": "MoonScriptのシングルクォート文字列とダブルクォート文字列、補間、連結、長い括弧、バイト長、Luaの主要な文字列メソッドを学びます。",
   "concept:conditionals:name": "条件分岐",
-  "concept:conditionals:blurb": "MoonScriptの式指向の条件分岐、関係演算子、`if`/`unless`、後置修飾子、条件付き代入、`switch`/`when`を学びます。"
+  "concept:conditionals:blurb": "MoonScriptの式指向の条件分岐、関係演算子、`if`/`unless`、後置修飾子、条件付き代入、`switch`/`when`を学びます。",
+  "concept:sequences:name": "シーケンス",
+  "concept:sequences:blurb": "MoonScriptの1始まりのシーケンステーブル、`#`を使った長さ演算子、両端を含むスライス、Lua 5.5のテーブルライブラリを学びます。"
 }

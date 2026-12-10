@@ -389,5 +389,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "Aprenda as strings entre aspas simples e duplas do MoonScript, a interpolação, a concatenação, os colchetes longos, o comprimento em bytes e os principais métodos de string do Lua.",
   "concept:conditionals:name": "Condicionais",
-  "concept:conditionals:blurb": "Aprenda as condicionais orientadas a expressões do MoonScript, os operadores relacionais, if/unless, os modificadores posfixos, as atribuições condicionais e switch/when."
+  "concept:conditionals:blurb": "Aprenda as condicionais orientadas a expressões do MoonScript, os operadores relacionais, if/unless, os modificadores posfixos, as atribuições condicionais e switch/when.",
+  "concept:sequences:name": "Sequências",
+  "concept:sequences:blurb": "Aprenda as tabelas de sequência do MoonScript indexadas a partir de 1, o operador de comprimento #, o fatiamento inclusivo e a biblioteca de tabelas do Lua 5.5."
 }

@@ -389,5 +389,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "Aprende a manejar los strings de MoonScript entre comillas simples y dobles, la interpolación, la concatenación, los corchetes largos, la longitud en bytes y los métodos principales de string de Lua.",
   "concept:conditionals:name": "Condicionales",
-  "concept:conditionals:blurb": "Aprende los condicionales orientados a expresiones de MoonScript, los operadores relacionales, if/unless, los modificadores posfijos, las asignaciones condicionales y switch/when."
+  "concept:conditionals:blurb": "Aprende los condicionales orientados a expresiones de MoonScript, los operadores relacionales, if/unless, los modificadores posfijos, las asignaciones condicionales y switch/when.",
+  "concept:sequences:name": "Secuencias",
+  "concept:sequences:blurb": "Aprende las tablas de secuencia de MoonScript, que empiezan en 1, el operador de longitud #, el slicing inclusivo y la biblioteca de tablas de Lua 5.5."
 }

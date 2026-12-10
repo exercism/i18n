@@ -389,5 +389,7 @@
   "concept:strings:name": "স্ট্রিং",
   "concept:strings:blurb": "MoonScript-এর সিঙ্গেল- ও ডাবল-কোটেড স্ট্রিং, ইন্টারপোলেশন, কনক্যাটেনেশন, লং ব্র্যাকেট, বাইট দৈর্ঘ্য এবং Lua-র মূল স্ট্রিং মেথডগুলো শিখুন।",
   "concept:conditionals:name": "কন্ডিশনাল",
-  "concept:conditionals:blurb": "MoonScript-এর এক্সপ্রেশন-ভিত্তিক কন্ডিশনাল, রিলেশনাল অপারেটর, if/unless, পোস্টফিক্স মডিফায়ার, কন্ডিশন অ্যাসাইনমেন্ট ও switch/when শিখুন।"
+  "concept:conditionals:blurb": "MoonScript-এর এক্সপ্রেশন-ভিত্তিক কন্ডিশনাল, রিলেশনাল অপারেটর, if/unless, পোস্টফিক্স মডিফায়ার, কন্ডিশন অ্যাসাইনমেন্ট ও switch/when শিখুন।",
+  "concept:sequences:name": "সিকোয়েন্স",
+  "concept:sequences:blurb": "MoonScript-এর ১-ভিত্তিক সিকোয়েন্স টেবিল, # লেংথ অপারেটর, ইনক্লুসিভ স্লাইসিং এবং Lua 5.5 টেবিল লাইব্রেরি শিখুন।"
 }

@@ -389,5 +389,7 @@
   "concept:strings:name": "स्ट्रिंग",
   "concept:strings:blurb": "MoonScript की सिंगल कोट और डबल कोट वाली स्ट्रिंग, इंटरपोलेशन, कॉन्कैटिनेशन, लंबे ब्रैकेट, बाइट लंबाई और Lua के मुख्य स्ट्रिंग मेथड के बारे में जानिए।",
   "concept:conditionals:name": "शर्तें",
-  "concept:conditionals:blurb": "MoonScript में एक्सप्रेशन-केंद्रित कंडीशनल, रिलेशनल ऑपरेटर, if/unless, पोस्टफिक्स मॉडिफायर, शर्त असाइनमेंट और switch/when सीखिए।"
+  "concept:conditionals:blurb": "MoonScript में एक्सप्रेशन-केंद्रित कंडीशनल, रिलेशनल ऑपरेटर, if/unless, पोस्टफिक्स मॉडिफायर, शर्त असाइनमेंट और switch/when सीखिए।",
+  "concept:sequences:name": "अनुक्रम",
+  "concept:sequences:blurb": "MoonScript में 1 से शुरू होने वाली सीक्वेंस टेबल, # लंबाई ऑपरेटर, दोनों सिरों सहित स्लाइसिंग और Lua 5.5 की टेबल लाइब्रेरी के बारे में सीखिए।"
 }

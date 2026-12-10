@@ -389,5 +389,7 @@
   "concept:strings:name": "Stringhe",
   "concept:strings:blurb": "Impara a usare le stringhe di MoonScript con virgolette singole e doppie: interpolazione, concatenazione, parentesi lunghe, lunghezza in byte e i metodi principali delle stringhe di Lua.",
   "concept:conditionals:name": "Condizionali",
-  "concept:conditionals:blurb": "Scopri i condizionali orientati alle espressioni di MoonScript, gli operatori relazionali, if/unless, i modificatori postfix, le assegnazioni condizionali e switch/when."
+  "concept:conditionals:blurb": "Scopri i condizionali orientati alle espressioni di MoonScript, gli operatori relazionali, if/unless, i modificatori postfix, le assegnazioni condizionali e switch/when.",
+  "concept:sequences:name": "Sequenze",
+  "concept:sequences:blurb": "Impara le tabelle sequenza di MoonScript indicizzate a partire da 1, l'operatore di lunghezza #, lo slicing inclusivo e la libreria delle tabelle di Lua 5.5."
 }

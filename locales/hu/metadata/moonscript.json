@@ -389,5 +389,7 @@
   "concept:strings:name": "Stringek",
   "concept:strings:blurb": "Ismerd meg a MoonScript egyszeres és kettős idézőjeles stringjeit, a string-interpolációt, az összefűzést, a hosszú zárójeleket, a bájtban mért hosszt és a Lua alapvető string-metódusait.",
   "concept:conditionals:name": "Elágazások",
-  "concept:conditionals:blurb": "Ismerd meg a MoonScript kifejezésorientált feltételes szerkezeteit, relációs operátorait, az if/unless használatát, a postfix módosítókat, a feltételhez kötött értékadásokat, valamint a switch/when szerkezetet."
+  "concept:conditionals:blurb": "Ismerd meg a MoonScript kifejezésorientált feltételes szerkezeteit, relációs operátorait, az if/unless használatát, a postfix módosítókat, a feltételhez kötött értékadásokat, valamint a switch/when szerkezetet.",
+  "concept:sequences:name": "Szekvenciák",
+  "concept:sequences:blurb": "Ismerd meg a MoonScript 1-alapú szekvenciatábláit, a # hosszoperátort, a mindkét végpontot tartalmazó szeletelést és a Lua 5.5 táblakönyvtárát."
 }
