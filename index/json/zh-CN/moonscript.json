@@ -3,6 +3,7 @@
   "locale": "zh-CN",
   "names": {
     "concepts/basics": {"en":"Basics","zh-CN":"基础"},
+    "concepts/booleans": {"en":"Booleans","zh-CN":"布尔值"},
     "concepts/numbers": {"en":"Numbers","zh-CN":"数字"},
     "docs/INSTALLATION.md": {"en":"Installing MoonScript locally","zh-CN":"在本地安装 MoonScript"},
     "docs/LEARNING.md": {"en":"How to learn MoonScript","zh-CN":"如何学习 MoonScript"},
@@ -139,6 +140,8 @@
   "paths": {
     "concepts/basics/about.md": ["72a2a21272fd6cc42f54002c5a918766c7007fd9","5af352db8d120d88e0cf1d4e725e4959481e1207"],
     "concepts/basics/introduction.md": ["b718aa2bb77b9b7a09b5ee39553c67b2fba510a9","8d6f10a656a1066630ec80c437d70dff07247d8b"],
+    "concepts/booleans/about.md": ["5c600ae198be02794c777ff6fe952ddc098f6fa9"],
+    "concepts/booleans/introduction.md": ["858db9fb18301c6358d0b8087e01f2a5ae0c8c7e"],
     "concepts/numbers/about.md": ["cf736f1b028911a6db944b86f76586f394d44393"],
     "concepts/numbers/introduction.md": ["8f07791760e1cc2d290ab81d89fd27681f99476a"],
     "docs/ABOUT.md": ["260cbc8e125953fde6638ebb4f0a884c061195ee"],

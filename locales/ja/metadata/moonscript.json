@@ -383,5 +383,7 @@
   "concept:basics:name": "基本",
   "concept:basics:blurb": "MoonScriptの、2スペースによる意味を持つインデント、デフォルトでローカルになる変数、暗黙的に値を返すアロー関数、省略できる呼び出しの括弧、基本的な算術、モジュールが返すテーブルを学びましょう。",
   "concept:numbers:name": "数値",
-  "concept:numbers:blurb": "MoonScriptとLua 5.5の数値について、整数と浮動小数点数の違い、除算演算子、複合代入、ビット演算、mathライブラリを学びます。"
+  "concept:numbers:blurb": "MoonScriptとLua 5.5の数値について、整数と浮動小数点数の違い、除算演算子、複合代入、ビット演算、mathライブラリを学びます。",
+  "concept:booleans:name": "真偽値",
+  "concept:booleans:blurb": "MoonScriptの真偽値や`nil`、Luaの真偽判定のルール、等値演算子、短絡論理演算子、`or=`を使ったデフォルト代入について学びます。"
 }

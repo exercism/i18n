@@ -383,5 +383,7 @@
   "concept:basics:name": "Noções Básicas",
   "concept:basics:blurb": "Aprende a indentação significativa do MoonScript, as variáveis locais por omissão, as funções arrow com devolução implícita, os parênteses de chamada opcionais, a aritmética básica e as tabelas devolvidas pelos módulos.",
   "concept:numbers:name": "Números",
-  "concept:numbers:blurb": "Aprende os números em MoonScript e Lua 5.5, incluindo a diferença entre inteiros e números de vírgula flutuante, operadores de divisão, atualizações compostas, operações bit a bit e a biblioteca de matemática."
+  "concept:numbers:blurb": "Aprende os números em MoonScript e Lua 5.5, incluindo a diferença entre inteiros e números de vírgula flutuante, operadores de divisão, atualizações compostas, operações bit a bit e a biblioteca de matemática.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "Aprende os valores booleanos do MoonScript, o nil, as regras de veracidade do Lua, os operadores de igualdade, os operadores lógicos de curto-circuito e a atribuição por omissão com or=."
 }

@@ -383,5 +383,7 @@
   "concept:basics:name": "基础",
   "concept:basics:blurb": "学习 MoonScript 的这些特性：以 2 个空格为一级的有意义缩进、默认局部的变量、带隐式返回的箭头函数、可省略的调用括号、基本算术，以及模块返回的表。",
   "concept:numbers:name": "数字",
-  "concept:numbers:blurb": "学习 MoonScript 和 Lua 5.5 中的数字，包括整数与浮点数、除法运算符、复合更新、位运算以及数学库。"
+  "concept:numbers:blurb": "学习 MoonScript 和 Lua 5.5 中的数字，包括整数与浮点数、除法运算符、复合更新、位运算以及数学库。",
+  "concept:booleans:name": "布尔值",
+  "concept:booleans:blurb": "学习 MoonScript 的布尔值、nil、Lua 的真值判断规则、相等运算符、短路逻辑运算符，以及 or= 默认赋值。"
 }

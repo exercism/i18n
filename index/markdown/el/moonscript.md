@@ -612,6 +612,11 @@ This page is generated from [the index](../../json/el/moonscript.json) by `scrip
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/el/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
   - [`5af352db8d`](../../../locales/el/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
 
+### Booleans
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/el/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/el/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
+
 ### Numbers (Αριθμοί)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/el/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)

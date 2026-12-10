@@ -383,5 +383,7 @@
   "concept:basics:name": "Les bases",
   "concept:basics:blurb": "Apprends les espaces significatifs de MoonScript, les variables locales par défaut, les fonctions fléchées à renvoi implicite, les parenthèses d'appel facultatives, l'arithmétique de base et les tables renvoyées par les modules.",
   "concept:numbers:name": "Les nombres",
-  "concept:numbers:blurb": "Apprends à manipuler les nombres en MoonScript et en Lua 5.5 : les entiers et les nombres décimaux, les opérateurs de division, les affectations composées, les opérations bit à bit et la bibliothèque mathématique."
+  "concept:numbers:blurb": "Apprends à manipuler les nombres en MoonScript et en Lua 5.5 : les entiers et les nombres décimaux, les opérateurs de division, les affectations composées, les opérations bit à bit et la bibliothèque mathématique.",
+  "concept:booleans:name": "Booléens",
+  "concept:booleans:blurb": "Découvre les valeurs booléennes de MoonScript, `nil`, les règles de véracité de Lua, les opérateurs d'égalité, les opérateurs logiques à court-circuit et l'affectation par défaut avec `or=`."
 }

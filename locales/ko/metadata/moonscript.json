@@ -383,5 +383,7 @@
   "concept:basics:name": "기초",
   "concept:basics:blurb": "MoonScript의 2칸 들여쓰기로 코드 구조를 구분하는 방식, 기본적으로 지역 변수가 되는 변수, 암시적 반환을 하는 화살표 함수, 생략할 수 있는 호출 괄호, 기본 산술 연산, 모듈 반환 테이블을 배워 봐요.",
   "concept:numbers:name": "숫자",
-  "concept:numbers:blurb": "정수와 실수, 나눗셈 연산자, 복합 할당, 비트 연산, math 라이브러리를 포함해 MoonScript와 Lua 5.5의 숫자를 배워요."
+  "concept:numbers:blurb": "정수와 실수, 나눗셈 연산자, 복합 할당, 비트 연산, math 라이브러리를 포함해 MoonScript와 Lua 5.5의 숫자를 배워요.",
+  "concept:booleans:name": "불리언",
+  "concept:booleans:blurb": "MoonScript의 불리언 값과 nil, Lua의 참·거짓 판정 규칙, 동등 연산자, 단락 평가 논리 연산자, 그리고 or= 기본값 할당을 배워요."
 }

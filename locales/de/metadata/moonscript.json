@@ -383,5 +383,7 @@
   "concept:basics:name": "Grundlagen",
   "concept:basics:blurb": "Lerne die signifikante Einrückung von MoonScript mit zwei Leerzeichen, standardmäßig lokale Variablen, Arrow-Funktionen mit impliziten Rückgabewerten, optionale runde Klammern beim Aufruf, die Grundrechenarten und Tabellen als Rückgabewert von Modulen kennen.",
   "concept:numbers:name": "Zahlen",
-  "concept:numbers:blurb": "Lerne die Zahlen in MoonScript und Lua 5.5 kennen, darunter Ganzzahlen und Gleitkommazahlen, Divisionsoperatoren, zusammengesetzte Zuweisungen, bitweise Operationen und die Mathematikbibliothek."
+  "concept:numbers:blurb": "Lerne die Zahlen in MoonScript und Lua 5.5 kennen, darunter Ganzzahlen und Gleitkommazahlen, Divisionsoperatoren, zusammengesetzte Zuweisungen, bitweise Operationen und die Mathematikbibliothek.",
+  "concept:booleans:name": "Boolesche Werte",
+  "concept:booleans:blurb": "Lerne die booleschen Werte von MoonScript kennen, dazu nil, die Regeln von Lua für Wahrheitswerte, Vergleichsoperatoren, logische Kurzschlussoperatoren und die Standardzuweisung mit or=."
 }

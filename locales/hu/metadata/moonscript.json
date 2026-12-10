@@ -383,5 +383,7 @@
   "concept:basics:name": "Alapok",
   "concept:basics:blurb": "Ismerd meg a MoonScript jelentéshordozó behúzását, az alapértelmezés szerint lokális változókat, az implicit visszatérésű nyílfüggvényeket, az elhagyható hívási zárójeleket, az alapvető aritmetikát és a modulok visszatérési tábláit.",
   "concept:numbers:name": "Számok",
-  "concept:numbers:blurb": "Ismerd meg a MoonScript és a Lua 5.5 számait: az egész számok és a tizedes törtek közti különbséget, az osztás operátorait, az összetett frissítéseket, a bitműveleteket és a matematikai könyvtárat."
+  "concept:numbers:blurb": "Ismerd meg a MoonScript és a Lua 5.5 számait: az egész számok és a tizedes törtek közti különbséget, az osztás operátorait, az összetett frissítéseket, a bitműveleteket és a matematikai könyvtárat.",
+  "concept:booleans:name": "Booleanok",
+  "concept:booleans:blurb": "Ismerd meg a MoonScript Boolean-értékeit, a nil-t, a Lua igaz/hamis kiértékelési szabályait, az egyenlőségoperátorokat, a rövidzárásos logikai operátorokat és az or= alapértelmezett értékadást."
 }

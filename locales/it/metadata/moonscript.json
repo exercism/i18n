@@ -383,5 +383,7 @@
   "concept:basics:name": "Le basi",
   "concept:basics:blurb": "Impara l'indentazione significativa di MoonScript, le variabili locali per impostazione predefinita, le funzioni freccia con restituzione implicita, le parentesi di chiamata opzionali, l'aritmetica di base e le tabelle restituite dai moduli.",
   "concept:numbers:name": "Numeri",
-  "concept:numbers:blurb": "Impara i numeri di MoonScript e Lua 5.5: interi e numeri in virgola mobile, operatori di divisione, aggiornamenti composti, operazioni bit a bit e la libreria matematica."
+  "concept:numbers:blurb": "Impara i numeri di MoonScript e Lua 5.5: interi e numeri in virgola mobile, operatori di divisione, aggiornamenti composti, operazioni bit a bit e la libreria matematica.",
+  "concept:booleans:name": "Booleani",
+  "concept:booleans:blurb": "Impara i valori booleani di MoonScript, nil, le regole di verità di Lua, gli operatori di uguaglianza, gli operatori logici a cortocircuito e l'assegnazione predefinita con or=."
 }
