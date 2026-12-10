@@ -387,5 +387,7 @@
   "concept:booleans:name": "布尔值",
   "concept:booleans:blurb": "学习 MoonScript 的布尔值、nil、Lua 的真值判断规则、相等运算符、短路逻辑运算符，以及 or= 默认赋值。",
   "concept:strings:name": "字符串",
-  "concept:strings:blurb": "学习 MoonScript 的单引号与双引号字符串、插值、拼接、长括号、字节长度，以及 Lua 的核心字符串方法。"
+  "concept:strings:blurb": "学习 MoonScript 的单引号与双引号字符串、插值、拼接、长括号、字节长度，以及 Lua 的核心字符串方法。",
+  "concept:conditionals:name": "分支语句",
+  "concept:conditionals:blurb": "学习 MoonScript 面向表达式的条件语句、关系运算符、`if`/`unless`、后缀修饰符、条件赋值以及 `switch`/`when`。"
 }

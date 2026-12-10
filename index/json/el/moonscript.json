@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"el":"Τα βασικά","en":"Basics"},
     "concepts/booleans": {"el":"Booleans","en":"Booleans"},
+    "concepts/conditionals": {"el":"Συνθήκες","en":"Conditionals"},
     "concepts/numbers": {"el":"Αριθμοί","en":"Numbers"},
     "concepts/strings": {"el":"Συμβολοσειρές","en":"Strings"},
     "docs/INSTALLATION.md": {"el":"Εγκατάσταση του MoonScript τοπικά","en":"Installing MoonScript locally"},
@@ -143,6 +144,8 @@
     "concepts/basics/introduction.md": ["b718aa2bb77b9b7a09b5ee39553c67b2fba510a9","8d6f10a656a1066630ec80c437d70dff07247d8b"],
     "concepts/booleans/about.md": ["5c600ae198be02794c777ff6fe952ddc098f6fa9"],
     "concepts/booleans/introduction.md": ["858db9fb18301c6358d0b8087e01f2a5ae0c8c7e"],
+    "concepts/conditionals/about.md": ["554de48b1950cb498eced43b7eea4c6f398493af"],
+    "concepts/conditionals/introduction.md": ["289c593156a981806d13050400d70d3c4a506167"],
     "concepts/numbers/about.md": ["cf736f1b028911a6db944b86f76586f394d44393"],
     "concepts/numbers/introduction.md": ["8f07791760e1cc2d290ab81d89fd27681f99476a"],
     "concepts/strings/about.md": ["ea190f4db79a70cf523344999e913827bf67a909"],

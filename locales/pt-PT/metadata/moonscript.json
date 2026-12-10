@@ -387,5 +387,7 @@
   "concept:booleans:name": "Booleans",
   "concept:booleans:blurb": "Aprende os valores booleanos do MoonScript, o nil, as regras de veracidade do Lua, os operadores de igualdade, os operadores lógicos de curto-circuito e a atribuição por omissão com or=.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Aprende as strings com aspas simples e duplas do MoonScript, a interpolação, a concatenação, os parênteses retos longos, o comprimento em bytes e os principais métodos de strings do Lua."
+  "concept:strings:blurb": "Aprende as strings com aspas simples e duplas do MoonScript, a interpolação, a concatenação, os parênteses retos longos, o comprimento em bytes e os principais métodos de strings do Lua.",
+  "concept:conditionals:name": "Condicionais",
+  "concept:conditionals:blurb": "Aprende a usar as condicionais orientadas a expressões do MoonScript, os operadores relacionais, if/unless, os modificadores posfixos, as atribuições condicionais e switch/when."
 }

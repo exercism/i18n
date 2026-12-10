@@ -387,5 +387,7 @@
   "concept:booleans:name": "布林值",
   "concept:booleans:blurb": "學習 MoonScript 的布林值、nil、Lua 的真值判斷規則、相等運算子、短路邏輯運算子，以及 or= 的預設賦值。",
   "concept:strings:name": "字串",
-  "concept:strings:blurb": "學習 MoonScript 的單引號與雙引號字串、字串內插、串接、長括號、位元組長度，以及 Lua 核心字串方法。"
+  "concept:strings:blurb": "學習 MoonScript 的單引號與雙引號字串、字串內插、串接、長括號、位元組長度，以及 Lua 核心字串方法。",
+  "concept:conditionals:name": "條件式",
+  "concept:conditionals:blurb": "學習 MoonScript 以運算式為導向的條件式、關聯運算子、if/unless、後置修飾符、條件賦值，以及 switch/when。"
 }

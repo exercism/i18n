@@ -617,6 +617,11 @@ This page is generated from [the index](../../json/ar/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/ar/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/ar/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
 
+### Conditionals (الجمل الشرطية)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ar/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ar/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
+
 ### Numbers (الأعداد)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ar/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)

@@ -387,5 +387,7 @@
   "concept:booleans:name": "Booleanos",
   "concept:booleans:blurb": "Aprende los valores Boolean de MoonScript, nil, las reglas de veracidad de Lua, los operadores de igualdad, los operadores lógicos de cortocircuito y la asignación predeterminada con or=.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Aprende las strings de MoonScript entre comillas simples y dobles, la interpolación, la concatenación, los corchetes largos, la longitud en bytes y los métodos principales de strings de Lua."
+  "concept:strings:blurb": "Aprende las strings de MoonScript entre comillas simples y dobles, la interpolación, la concatenación, los corchetes largos, la longitud en bytes y los métodos principales de strings de Lua.",
+  "concept:conditionals:name": "Condicionales",
+  "concept:conditionals:blurb": "Aprende los condicionales orientados a expresiones de MoonScript, los operadores relacionales, if/unless, los modificadores posfijos, las asignaciones condicionales y switch/when."
 }
