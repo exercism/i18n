@@ -1325,7 +1325,8 @@ This page is generated from [the index](../../json/bn/csharp.json) by `scripts/b
 
 ### Installing C\# locally (স্থানীয়ভাবে C\# ইনস্টল করা)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/csharp/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/6d/48/02271bbde5f256951317783a1a70314e806d.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/csharp/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/83/ee/de5c537c2a24c3682e9788ca61c4c0dc1270.md)
+  - [`6d4802271b`](../../../locales/bn/content/6d/48/02271bbde5f256951317783a1a70314e806d.md)
 
 ### Testing on the C\# track (C\# ট্র্যাকে টেস্টিং)
 

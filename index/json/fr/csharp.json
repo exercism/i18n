@@ -412,7 +412,7 @@
     "concepts/while-loops/introduction.md": ["1ca57916e41fd937cfe50a944817e7b16fa4d910"],
     "docs/ABOUT.md": ["52c22e3a4c195b218e003628f152409321025157"],
     "docs/GENERATORS.md": ["04960cc32803625e017670be309ce198509f0e9b"],
-    "docs/INSTALLATION.md": ["6d4802271bbde5f256951317783a1a70314e806d"],
+    "docs/INSTALLATION.md": ["83eede5c537c2a24c3682e9788ca61c4c0dc1270","6d4802271bbde5f256951317783a1a70314e806d"],
     "docs/LEARNING.md": ["ea18573b4e0f9685b7c31706f6dc9d310d3fc6d4"],
     "docs/RESOURCES.md": ["ea61b3f13ebf2bfe3eb765cbdcc13380c0e5f05b"],
     "docs/TESTS.md": ["c91be08138054a3f84317ae74f50f06d0f958b7b"],

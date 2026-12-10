@@ -1325,7 +1325,8 @@ This page is generated from [the index](../../json/zh-CN/csharp.json) by `script
 
 ### Installing C\# locally (在本地安装 C\#)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/csharp/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-CN/content/6d/48/02271bbde5f256951317783a1a70314e806d.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/csharp/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-CN/content/83/ee/de5c537c2a24c3682e9788ca61c4c0dc1270.md)
+  - [`6d4802271b`](../../../locales/zh-CN/content/6d/48/02271bbde5f256951317783a1a70314e806d.md)
 
 ### Testing on the C\# track (在 C\# track 上测试)
 
