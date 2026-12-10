@@ -379,5 +379,7 @@
   "doc:resources:blurb": "MoonScript를 익히는 데 도움이 되는 유용한 자료 모음이에요.",
   "exercise:say-numbers:name": "말하기",
   "exercise:say-numbers:blurb": "0부터 999,999,999,999까지의 숫자가 주어지면, 그 숫자를 영어로 풀어 써요.",
-  "exercise:say-numbers:source": "JavaRanch CattleDrive, Assignment 4를 변형한 문제예요."
+  "exercise:say-numbers:source": "JavaRanch CattleDrive, Assignment 4를 변형한 문제예요.",
+  "concept:basics:name": "기초",
+  "concept:basics:blurb": "MoonScript의 2칸 들여쓰기로 코드 구조를 구분하는 방식, 기본적으로 지역 변수가 되는 변수, 암시적 반환을 하는 화살표 함수, 생략할 수 있는 호출 괄호, 기본 산술 연산, 모듈 반환 테이블을 배워 봐요."
 }

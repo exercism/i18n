@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "pt-PT",
   "names": {
+    "concepts/basics": {"en":"Basics","pt-PT":"Noções Básicas"},
     "docs/INSTALLATION.md": {"en":"Installing MoonScript locally","pt-PT":"Instalar o MoonScript localmente"},
     "docs/LEARNING.md": {"en":"How to learn MoonScript","pt-PT":"Como aprender MoonScript"},
     "docs/RESOURCES.md": {"en":"Useful MoonScript resources","pt-PT":"Recursos úteis sobre MoonScript"},
@@ -135,6 +136,8 @@
     "exercises/practice/zebra-puzzle": {"en":"Zebra Puzzle","pt-PT":"Enigma da Zebra"}
   },
   "paths": {
+    "concepts/basics/about.md": ["5af352db8d120d88e0cf1d4e725e4959481e1207"],
+    "concepts/basics/introduction.md": ["8d6f10a656a1066630ec80c437d70dff07247d8b"],
     "docs/ABOUT.md": ["260cbc8e125953fde6638ebb4f0a884c061195ee"],
     "docs/INSTALLATION.md": ["a14750cacde98b9caec8eed303e66f337ba20da4"],
     "docs/LEARNING.md": ["bfcddfc76febd4f2b71ea9a6cee4ab92231c3308"],

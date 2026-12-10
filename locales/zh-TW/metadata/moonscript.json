@@ -379,5 +379,7 @@
   "doc:resources:blurb": "一系列實用資源，幫助你精通 MoonScript。",
   "exercise:say-numbers:name": "說出來",
   "exercise:say-numbers:blurb": "給定一個 0 到 999,999,999,999 之間的數字，用英文拼出這個數字。",
-  "exercise:say-numbers:source": "改編自 JavaRanch CattleDrive 的作業 4"
+  "exercise:say-numbers:source": "改編自 JavaRanch CattleDrive 的作業 4",
+  "concept:basics:name": "基礎",
+  "concept:basics:blurb": "學習 MoonScript 以 2 個空格為單位的顯著縮排、預設為區域的變數、帶隱含回傳值的箭頭函式、可省略的呼叫括號、基本算術，以及模組回傳的 table。"
 }

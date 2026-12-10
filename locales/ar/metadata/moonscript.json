@@ -379,5 +379,7 @@
   "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان MoonScript",
   "exercise:say-numbers:name": "قل",
   "exercise:say-numbers:blurb": "إذا أُعطيت عددًا من 0 إلى 999,999,999,999، فاكتب هذا العدد بالحروف بالإنجليزية.",
-  "exercise:say-numbers:source": "تنويع على JavaRanch CattleDrive، Assignment 4"
+  "exercise:say-numbers:source": "تنويع على JavaRanch CattleDrive، Assignment 4",
+  "concept:basics:name": "الأساسيات",
+  "concept:basics:blurb": "تعلّم في MoonScript المسافات البادئة ذات الدلالة المكوّنة من مسافتين، والمتغيرات المحلية افتراضيًا، والدوال السهمية ذات الإرجاع الضمني، والأقواس الهلالية الاختيارية عند الاستدعاء، والعمليات الحسابية الأساسية، وجداول الإرجاع في الوحدات."
 }

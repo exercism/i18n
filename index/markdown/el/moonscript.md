@@ -603,6 +603,13 @@ This page is generated from [the index](../../json/el/moonscript.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/zebra-puzzle/.docs/instructions.md)): [Latest](../../../locales/el/content/ae/dc/e9b25e7ed65c8f05d32cdae4cbd12adbb245.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/zebra-puzzle/.docs/introduction.md)): [Latest](../../../locales/el/content/bb/ca/a6fd203b1287d74439822b072473408e4799.md)
 
+## Concepts
+
+### Basics (Τα βασικά)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/el/content/8d/6f/10a656a1066630ec80c437d70dff07247d8b.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/el/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
+
 ## Track docs
 
 ### ABOUT.md

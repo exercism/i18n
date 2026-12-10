@@ -379,5 +379,7 @@
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید که به شما کمک می‌کند بر MoonScript مسلط شوید.",
   "exercise:say-numbers:name": "گفتن",
   "exercise:say-numbers:blurb": "با گرفتن عددی از ۰ تا ۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹، آن عدد را به حروف انگلیسی بنویسید.",
-  "exercise:say-numbers:source": "نسخه‌ای متفاوت از JavaRanch CattleDrive، Assignment 4"
+  "exercise:say-numbers:source": "نسخه‌ای متفاوت از JavaRanch CattleDrive، Assignment 4",
+  "concept:basics:name": "مبانی",
+  "concept:basics:blurb": "تورفتگی معنادار دو‌فاصله‌ای MoonScript، متغیرهای به‌طور پیش‌فرض محلی، توابع پیکانی با بازگشت ضمنی، پرانتزهای اختیاری فراخوانی، حساب پایه و جدول‌های بازگشتی ماژول را یاد بگیرید."
 }

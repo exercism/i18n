@@ -379,5 +379,7 @@
   "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a MoonScriptet",
   "exercise:say-numbers:name": "Mondd",
   "exercise:say-numbers:blurb": "Egy 0 és 999 999 999 999 közötti számot írj ki betűvel angolul.",
-  "exercise:say-numbers:source": "A JavaRanch CattleDrive 4. feladatának egy változata"
+  "exercise:say-numbers:source": "A JavaRanch CattleDrive 4. feladatának egy változata",
+  "concept:basics:name": "Alapok",
+  "concept:basics:blurb": "Ismerd meg a MoonScript 2 szóközös, jelentéshordozó behúzását, az alapértelmezés szerint lokális változókat, az implicit visszatérésű nyílfüggvényeket, az elhagyható hívási zárójeleket, az alapvető aritmetikát és a modulok visszatérési tábláit."
 }

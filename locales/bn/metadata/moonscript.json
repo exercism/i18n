@@ -379,5 +379,7 @@
   "doc:resources:blurb": "MoonScript-এ দক্ষতা অর্জনে সহায়ক কাজের রিসোর্সের সংগ্রহ",
   "exercise:say-numbers:name": "বলুন",
   "exercise:say-numbers:blurb": "০ থেকে ৯৯৯,৯৯৯,৯৯৯,৯৯৯ পর্যন্ত একটি সংখ্যা দেওয়া হলে সেই সংখ্যাটি ইংরেজিতে বানান করে লিখুন।",
-  "exercise:say-numbers:source": "JavaRanch CattleDrive, Assignment 4-এর একটি ভিন্ন রূপ"
+  "exercise:say-numbers:source": "JavaRanch CattleDrive, Assignment 4-এর একটি ভিন্ন রূপ",
+  "concept:basics:name": "মৌলিক বিষয়",
+  "concept:basics:blurb": "MoonScript-এর ২-স্পেসের সিগনিফিক্যান্ট ইনডেন্টেশন, ডিফল্টে লোকাল ভ্যারিয়েবল, ইমপ্লিসিট রিটার্নসহ অ্যারো ফাংশন, ঐচ্ছিক কল বন্ধনী, মৌলিক পাটিগণিত এবং মডিউল রিটার্ন টেবিল সম্পর্কে জানুন।"
 }

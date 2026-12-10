@@ -379,5 +379,7 @@
   "doc:resources:blurb": "MoonScriptをマスターするのに役立つリソース集",
   "exercise:say-numbers:name": "言う",
   "exercise:say-numbers:blurb": "0から999,999,999,999までの数値が与えられたら、その数値を英語で書き表します。",
-  "exercise:say-numbers:source": "JavaRanch CattleDriveのAssignment 4をアレンジしたもの"
+  "exercise:say-numbers:source": "JavaRanch CattleDriveのAssignment 4をアレンジしたもの",
+  "concept:basics:name": "基本",
+  "concept:basics:blurb": "MoonScriptの、2スペースによる意味を持つインデント、デフォルトでローカルになる変数、暗黙的に値を返すアロー関数、省略できる呼び出しの括弧、基本的な算術、モジュールが返すテーブルを学びましょう。"
 }

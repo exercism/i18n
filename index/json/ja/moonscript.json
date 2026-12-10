@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "ja",
   "names": {
+    "concepts/basics": {"en":"Basics","ja":"基本"},
     "docs/INSTALLATION.md": {"en":"Installing MoonScript locally","ja":"MoonScriptをローカルにインストールする"},
     "docs/LEARNING.md": {"en":"How to learn MoonScript","ja":"MoonScriptの学び方"},
     "docs/RESOURCES.md": {"en":"Useful MoonScript resources","ja":"役立つMoonScriptのリソース"},
@@ -135,6 +136,8 @@
     "exercises/practice/zebra-puzzle": {"en":"Zebra Puzzle","ja":"シマウマのパズル"}
   },
   "paths": {
+    "concepts/basics/about.md": ["5af352db8d120d88e0cf1d4e725e4959481e1207"],
+    "concepts/basics/introduction.md": ["8d6f10a656a1066630ec80c437d70dff07247d8b"],
     "docs/ABOUT.md": ["260cbc8e125953fde6638ebb4f0a884c061195ee"],
     "docs/INSTALLATION.md": ["a14750cacde98b9caec8eed303e66f337ba20da4"],
     "docs/LEARNING.md": ["bfcddfc76febd4f2b71ea9a6cee4ab92231c3308"],

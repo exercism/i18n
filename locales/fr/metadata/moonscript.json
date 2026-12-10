@@ -379,5 +379,7 @@
   "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser MoonScript",
   "exercise:say-numbers:name": "Dis",
   "exercise:say-numbers:blurb": "Étant donné un nombre de 0 à 999 999 999 999, écrire ce nombre en toutes lettres en anglais.",
-  "exercise:say-numbers:source": "Une variation sur le JavaRanch CattleDrive, Assignment 4"
+  "exercise:say-numbers:source": "Une variation sur le JavaRanch CattleDrive, Assignment 4",
+  "concept:basics:name": "Les bases",
+  "concept:basics:blurb": "Apprends l'indentation significative à 2 espaces de MoonScript, les variables locales par défaut, les fonctions fléchées à renvoi implicite, les parenthèses d'appel facultatives, l'arithmétique de base et les tables renvoyées par les modules."
 }
