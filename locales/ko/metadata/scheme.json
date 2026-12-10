@@ -262,5 +262,7 @@
   "concept:chars:name": "문자",
   "concept:chars:blurb": "문자: #\\a와 #\\space 같은 리터럴, 문자 비교, 검사, 변경, 코드 포인트, 문자열과 문자 배열 사이의 변환을 다뤄요.",
   "concept:let:name": "Let",
-  "concept:let:blurb": "let, let* 및 내부 define으로 지역 이름을 만들고, 각 이름이 존재하는 스코프를 살펴봐요."
+  "concept:let:blurb": "let, let* 및 내부 define으로 지역 이름을 만들고, 각 이름이 존재하는 스코프를 살펴봐요.",
+  "concept:lambda:name": "람다",
+  "concept:lambda:blurb": "lambda를 사용한 익명 프로시저, 프로시저를 값으로 다루기, 프로시저를 받아 반환하는 프로시저, 그리고 자신이 만들어진 곳을 기억하는 클로저를 배워요."
 }

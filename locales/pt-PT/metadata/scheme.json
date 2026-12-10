@@ -262,5 +262,7 @@
   "concept:chars:name": "Carateres",
   "concept:chars:blurb": "Carateres: literais como #\\a e #\\space, comparação, teste e alteração de carateres, pontos de código e conversão entre strings e listas de carateres.",
   "concept:let:name": "Let",
-  "concept:let:blurb": "Nomes locais com let, let* e definições internas com define, e o âmbito em que cada um desses nomes existe."
+  "concept:let:blurb": "Nomes locais com let, let* e definições internas com define, e o âmbito em que cada um desses nomes existe.",
+  "concept:lambda:name": "Lambda",
+  "concept:lambda:blurb": "Procedimentos anónimos com lambda: procedimentos como valores, procedimentos que recebem e devolvem procedimentos, e closures que se lembram do sítio onde foram criadas."
 }

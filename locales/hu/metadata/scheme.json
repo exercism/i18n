@@ -262,5 +262,7 @@
   "concept:chars:name": "Karakterek",
   "concept:chars:blurb": "Karakterek: literálok, például a #\\a és a #\\space, karakterek összehasonlítása, tesztelése és módosítása, kódpontok, valamint az átalakítás stringek és karakterlisták között.",
   "concept:let:name": "Let",
-  "concept:let:blurb": "Helyi nevek a let, a let* és a belső define segítségével, és hogy az egyes nevek milyen scope-ban léteznek."
+  "concept:let:blurb": "Helyi nevek a let, a let* és a belső define segítségével, és hogy az egyes nevek milyen scope-ban léteznek.",
+  "concept:lambda:name": "Lambda",
+  "concept:lambda:blurb": "Névtelen eljárások a lambda segítségével: eljárások mint értékek, eljárások, amelyek eljárásokat fogadnak és adnak vissza, valamint closure-ök, amelyek emlékeznek arra, hogy hol hozták létre őket."
 }

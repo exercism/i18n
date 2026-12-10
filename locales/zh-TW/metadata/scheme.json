@@ -262,5 +262,7 @@
   "concept:chars:name": "字元",
   "concept:chars:blurb": "字元：`#\\a`、`#\\space` 等字元常值，字元的比較、判斷與修改、碼位，以及字串與字元陣列之間的轉換。",
   "concept:let:name": "Let",
-  "concept:let:blurb": "使用 let、let* 和內部 define 建立區域名稱，並認識每個名稱存在的作用域。"
+  "concept:let:blurb": "使用 let、let* 和內部 define 建立區域名稱，並認識每個名稱存在的作用域。",
+  "concept:lambda:name": "匿名函式",
+  "concept:lambda:blurb": "使用 lambda 的匿名程序：把程序當成值、接受並回傳程序的程序，以及會記住自己是在哪裡建立的閉包。"
 }

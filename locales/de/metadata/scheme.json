@@ -262,5 +262,7 @@
   "concept:chars:name": "Zeichen",
   "concept:chars:blurb": "Zeichen: Literale wie #\\a und #\\space, das Vergleichen, Testen und Ändern von Zeichen und Codepunkten sowie die Umwandlung zwischen Strings und Listen von Zeichen.",
   "concept:let:name": "Let",
-  "concept:let:blurb": "Lokale Namen mit let, let* und internem define sowie der Gültigkeitsbereich, in dem jeder Name existiert."
+  "concept:let:blurb": "Lokale Namen mit let, let* und internem define sowie der Gültigkeitsbereich, in dem jeder Name existiert.",
+  "concept:lambda:name": "Lambda",
+  "concept:lambda:blurb": "Anonyme Prozeduren mit lambda: Prozeduren als Werte, Prozeduren, die Prozeduren annehmen und zurückgeben, und Closures, die sich merken, wo sie erzeugt wurden."
 }

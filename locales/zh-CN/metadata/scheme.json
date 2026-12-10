@@ -262,5 +262,7 @@
   "concept:chars:name": "字符",
   "concept:chars:blurb": "字符：诸如 #\\a 和 #\\space 的字面量，字符的比较、测试与修改，码点，以及字符串与字符数组之间的转换。",
   "concept:let:name": "Let",
-  "concept:let:blurb": "用 let、let* 和内部 define 定义的局部名称，以及每个名称所在的作用域。"
+  "concept:let:blurb": "用 let、let* 和内部 define 定义的局部名称，以及每个名称所在的作用域。",
+  "concept:lambda:name": "Lambda",
+  "concept:lambda:blurb": "使用 lambda 的匿名过程：过程可以作为值，过程可以接受并返回过程，闭包会记住自己创建的位置。"
 }

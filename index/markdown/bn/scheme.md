@@ -405,6 +405,11 @@ This page is generated from [the index](../../json/bn/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/bn/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/bn/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Lambda (ল্যাম্বডা)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/introduction.md)): [Latest](../../../locales/bn/content/ad/35/52b81ca751072fc25fda235e50601212a5ed.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/about.md)): [Latest](../../../locales/bn/content/51/19/c2e9bd40208bab3c695acdd244ca26e860c4.md)
+
 ### Let
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/introduction.md)): [Latest](../../../locales/bn/content/2e/97/79027dfc63286074904bc0c1ca254e2dcfa8.md)

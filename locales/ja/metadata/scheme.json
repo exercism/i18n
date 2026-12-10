@@ -262,5 +262,7 @@
   "concept:chars:name": "文字",
   "concept:chars:blurb": "文字：#\\aや#\\spaceのようなリテラル、文字の比較・検査・変更、コードポイント、文字列と文字の配列の相互変換。",
   "concept:let:name": "Let",
-  "concept:let:blurb": "`let`、`let*`、内部`define`を使ったローカル名と、それぞれの名前が存在するスコープについて学びます。"
+  "concept:let:blurb": "`let`、`let*`、内部`define`を使ったローカル名と、それぞれの名前が存在するスコープについて学びます。",
+  "concept:lambda:name": "ラムダ",
+  "concept:lambda:blurb": "`lambda`による無名手続きでは、手続きを値として扱うこと、手続きを受け取ったり返したりする手続き、そして作られた場所を覚えているクロージャを扱います。"
 }
