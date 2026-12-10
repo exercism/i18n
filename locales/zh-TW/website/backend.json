@@ -74,7 +74,8 @@
       "moderation_domain_not_blocked": "該網域已不再被封鎖。",
       "mentor_request_lock_limit_reached": "你已鎖定數量上限的導師請求。請先完成或釋放其中一個，再開始新的請求。",
       "mentor_request_comment_blank": "請告訴導師你希望獲得哪方面的協助。",
-      "password_not_set": "你的帳號還沒有密碼。若要設定密碼，請先登出，然後在登入頁面使用「忘記密碼？」。"
+      "password_not_set": "你的帳號還沒有密碼。若要設定密碼，請先登出，然後在登入頁面使用「忘記密碼？」。",
+      "invalid_flair": "你只能展示自己擁有的 flair"
     }
   },
   "tracks": {

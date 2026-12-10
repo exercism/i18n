@@ -996,7 +996,12 @@
     "changePassword": "變更密碼"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "變更你的照片"
+    "photoForm.changeYourPhoto": "變更你的照片",
+    "photoForm.photoAndFlair": "相片與 Flair",
+    "photoForm.flair": "Flair",
+    "photoForm.chooseFlair": "選擇要顯示在大頭貼旁的 Flair",
+    "photoForm.noFlairAvailable": "目前沒有可用的 Flair。<0>加入 Insiders</0> 即可啟用你的 Flair",
+    "photoForm.saved": "已儲存"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "個人檔案",

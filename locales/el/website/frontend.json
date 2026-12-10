@@ -2597,7 +2597,12 @@
     "locatedInAlt": "Τοποθεσία"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Άλλαξε τη φωτογραφία σου"
+    "photoForm.changeYourPhoto": "Άλλαξε τη φωτογραφία σου",
+    "photoForm.photoAndFlair": "Φωτογραφία και εικονίδιο",
+    "photoForm.flair": "Εικονίδιο",
+    "photoForm.chooseFlair": "Διάλεξε ποιο εικονίδιο εμφανίζεται δίπλα στο άβατάρ σου",
+    "photoForm.noFlairAvailable": "Δεν υπάρχει διαθέσιμο εικονίδιο αυτή τη στιγμή. <0>Γίνε μέλος των Insiders</0> για να ενεργοποιήσεις το εικονίδιό σου",
+    "photoForm.saved": "Αποθηκεύτηκε"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "Προφίλ",

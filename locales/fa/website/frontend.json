@@ -379,7 +379,12 @@
     "changePassword": "تغییر رمز عبور"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "تغییر عکس شما"
+    "photoForm.changeYourPhoto": "تغییر عکس شما",
+    "photoForm.photoAndFlair": "عکس و نشان",
+    "photoForm.flair": "نشان",
+    "photoForm.chooseFlair": "انتخاب کنید کدام نشان کنار آواتار شما نمایش داده شود",
+    "photoForm.noFlairAvailable": "در حال حاضر هیچ نشانی موجود نیست. <0>به Insiders بپیوندید</0> تا نشانتان فعال شود",
+    "photoForm.saved": "ذخیره شد"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "پروفایل",

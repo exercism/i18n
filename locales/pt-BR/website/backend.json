@@ -74,7 +74,8 @@
       "moderation_domain_not_blocked": "Esse domínio não está mais bloqueado.",
       "mentor_request_lock_limit_reached": "Você já tem o número máximo de solicitações de mentoria bloqueadas. Conclua ou libere uma antes de iniciar outra.",
       "mentor_request_comment_blank": "Conte ao seu mentor com o que você gostaria de ajuda.",
-      "password_not_set": "Sua conta ainda não tem senha. Para definir uma, saia da conta e use \"Esqueceu sua senha?\" na página de login."
+      "password_not_set": "Sua conta ainda não tem senha. Para definir uma, saia da conta e use \"Esqueceu sua senha?\" na página de login.",
+      "invalid_flair": "Você só pode exibir um flair que você possui"
     }
   },
   "components": {

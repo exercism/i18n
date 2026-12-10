@@ -1895,7 +1895,12 @@
     "representerFeedback.gaveFeedbackSimilarSolution": "<0>{{author}}</0> дав цей зворотний звʼязок щодо рішення, дуже схожого на ваше"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Змінити фото"
+    "photoForm.changeYourPhoto": "Змінити фото",
+    "photoForm.photoAndFlair": "Фото і відзнака",
+    "photoForm.flair": "Відзнака",
+    "photoForm.chooseFlair": "Виберіть, яка відзнака показуватиметься поруч з аватаром",
+    "photoForm.noFlairAvailable": "Наразі немає доступних відзнак. <0>Приєднуйтеся до Insiders</0>, щоб активувати відзнаку",
+    "photoForm.saved": "Збережено"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "Профіль",

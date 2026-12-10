@@ -2244,7 +2244,12 @@
     "changePassword": "Passwort ändern"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Ändere dein Foto"
+    "photoForm.changeYourPhoto": "Ändere dein Foto",
+    "photoForm.photoAndFlair": "Foto und Flair",
+    "photoForm.flair": "Flair",
+    "photoForm.chooseFlair": "Wähle, welches Flair neben deinem Avatar erscheint",
+    "photoForm.noFlairAvailable": "Derzeit ist kein Flair verfügbar. <0>Tritt Insiders bei</0>, um dein Flair zu aktivieren",
+    "photoForm.saved": "Gespeichert"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "Profil",

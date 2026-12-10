@@ -2647,7 +2647,12 @@
     "changePassword": "Cambiar contraseña"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Cambiar tu foto"
+    "photoForm.changeYourPhoto": "Cambiar tu foto",
+    "photoForm.photoAndFlair": "Foto y Flair",
+    "photoForm.flair": "Flair",
+    "photoForm.chooseFlair": "Elige qué flair aparece junto a tu avatar",
+    "photoForm.noFlairAvailable": "No hay ningún flair disponible en este momento. <0>Únete a Insiders</0> para activar tu flair",
+    "photoForm.saved": "Guardado"
   },
   "components/mentoring/Queuetsx": {
     "queue.filterByStudentHandle": "Filtrar por nombre de usuario del estudiante"

@@ -453,7 +453,12 @@
     "changePassword": "تغيير كلمة المرور"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "غيّر صورتك"
+    "photoForm.changeYourPhoto": "غيّر صورتك",
+    "photoForm.photoAndFlair": "الصورة والزينة",
+    "photoForm.flair": "الزينة",
+    "photoForm.chooseFlair": "اختر الزينة التي تظهر بجانب صورتك الرمزية",
+    "photoForm.noFlairAvailable": "لا توجد زينة متاحة حاليًا. <0>انضم إلى Insiders</0> لتفعيل زينتك",
+    "photoForm.saved": "تم الحفظ"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "الملف الشخصي",

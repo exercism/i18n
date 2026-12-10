@@ -74,7 +74,8 @@
       "moderation_domain_not_blocked": "Diese Domain ist nicht mehr blockiert.",
       "mentor_request_lock_limit_reached": "Du hast bereits die maximale Anzahl an Mentor-Anfragen gesperrt. Schließe eine ab oder gib eine frei, bevor du eine neue startest.",
       "mentor_request_comment_blank": "Bitte sag deinem Mentor, womit du Hilfe brauchst.",
-      "password_not_set": "Dein Konto hat noch kein Passwort. Um eines festzulegen, melde dich ab und nutze „Passwort vergessen?“ auf der Anmeldeseite."
+      "password_not_set": "Dein Konto hat noch kein Passwort. Um eines festzulegen, melde dich ab und nutze „Passwort vergessen?“ auf der Anmeldeseite.",
+      "invalid_flair": "Du kannst nur Flairs anzeigen, die du besitzt"
     }
   },
   "devise": {

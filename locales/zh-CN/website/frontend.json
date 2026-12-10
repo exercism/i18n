@@ -1445,7 +1445,12 @@
     "changePassword": "更改密码"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "更改照片"
+    "photoForm.changeYourPhoto": "更改照片",
+    "photoForm.photoAndFlair": "照片与个性标识",
+    "photoForm.flair": "个性标识",
+    "photoForm.chooseFlair": "选择显示在头像旁边的个性标识",
+    "photoForm.noFlairAvailable": "当前没有可用的个性标识。<0>加入 Insiders</0>，即可激活你的个性标识。",
+    "photoForm.saved": "已保存"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "个人资料",

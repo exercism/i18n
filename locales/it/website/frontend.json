@@ -2480,7 +2480,12 @@
     "changePassword": "Cambia password"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Cambia la tua foto"
+    "photoForm.changeYourPhoto": "Cambia la tua foto",
+    "photoForm.photoAndFlair": "Foto e flair",
+    "photoForm.flair": "Flair",
+    "photoForm.chooseFlair": "Scegli quale flair mostrare accanto al tuo avatar",
+    "photoForm.noFlairAvailable": "Al momento non c'è nessun flair disponibile. <0>Iscriviti a Insiders</0> per attivare il tuo flair",
+    "photoForm.saved": "Salvato"
   },
   "components/track/dig-deeper-components/community-videos": {
     "communityVideos.submitItHere": "Invialo qui.",

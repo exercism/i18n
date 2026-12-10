@@ -2565,7 +2565,12 @@
     "success.alt": "Succès"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Modifier ta photo"
+    "photoForm.changeYourPhoto": "Modifier ta photo",
+    "photoForm.photoAndFlair": "Photo et pastille",
+    "photoForm.flair": "Pastille",
+    "photoForm.chooseFlair": "Choisis la pastille qui apparaît à côté de ton avatar",
+    "photoForm.noFlairAvailable": "Aucune pastille disponible pour le moment. <0>Rejoins Insiders</0> pour activer ta pastille",
+    "photoForm.saved": "Enregistré"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "Profil",

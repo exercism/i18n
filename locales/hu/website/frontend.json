@@ -1432,7 +1432,12 @@
     "changePassword": "Jelszó módosítása"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Fotó módosítása"
+    "photoForm.changeYourPhoto": "Fotó módosítása",
+    "photoForm.photoAndFlair": "Fotó és kitűző",
+    "photoForm.flair": "Kitűző",
+    "photoForm.chooseFlair": "Válaszd ki, melyik kitűző jelenjen meg az avatarod mellett",
+    "photoForm.noFlairAvailable": "Jelenleg nincs elérhető kitűző. <0>Csatlakozz az Insiders programhoz</0>, hogy aktiváld a kitűződet",
+    "photoForm.saved": "Elmentve"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "Profil",

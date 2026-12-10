@@ -135,7 +135,12 @@
     "changePassword": "পাসওয়ার্ড পরিবর্তন করুন"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "আপনার ছবি পরিবর্তন করুন"
+    "photoForm.changeYourPhoto": "আপনার ছবি পরিবর্তন করুন",
+    "photoForm.photoAndFlair": "ছবি ও ফ্লেয়ার",
+    "photoForm.flair": "ফ্লেয়ার",
+    "photoForm.chooseFlair": "আপনার অ্যাভাটারের পাশে কোন ফ্লেয়ার দেখাবে তা বেছে নিন",
+    "photoForm.noFlairAvailable": "এখন কোনো ফ্লেয়ার উপলব্ধ নেই। আপনার ফ্লেয়ার সক্রিয় করতে <0>Insiders-এ যোগ দিন</0>",
+    "photoForm.saved": "সংরক্ষিত"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "প্রোফাইল",

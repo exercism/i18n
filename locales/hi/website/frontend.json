@@ -989,7 +989,12 @@
     "changePassword": "पासवर्ड बदलें"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "अपनी फोटो बदलिए"
+    "photoForm.changeYourPhoto": "अपनी फोटो बदलिए",
+    "photoForm.photoAndFlair": "फोटो और फ्लेयर",
+    "photoForm.flair": "फ्लेयर",
+    "photoForm.chooseFlair": "चुनिए कि आपके अवतार के बगल में कौन सा फ्लेयर दिखे",
+    "photoForm.noFlairAvailable": "अभी कोई फ्लेयर उपलब्ध नहीं है। अपना फ्लेयर सक्रिय करने के लिए <0>Insiders से जुड़ें</0>",
+    "photoForm.saved": "सहेजा गया"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "प्रोफाइल",

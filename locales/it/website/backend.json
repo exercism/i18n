@@ -74,7 +74,8 @@
       "moderation_domain_not_blocked": "Quel dominio non è più bloccato.",
       "mentor_request_lock_limit_reached": "Hai già il numero massimo di richieste di mentoring bloccate. Concludine o liberane una prima di iniziarne un'altra.",
       "mentor_request_comment_blank": "Spiega al tuo mentore in cosa vorresti essere aiutato.",
-      "password_not_set": "Il tuo account non ha ancora una password. Per impostarne una, esci e usa \"Password dimenticata?\" nella pagina di accesso."
+      "password_not_set": "Il tuo account non ha ancora una password. Per impostarne una, esci e usa \"Password dimenticata?\" nella pagina di accesso.",
+      "invalid_flair": "Puoi mostrare solo un flair che possiedi"
     }
   },
   "tracks": {

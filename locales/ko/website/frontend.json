@@ -92,7 +92,12 @@
     "changePassword": "비밀번호 변경"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "사진 변경"
+    "photoForm.changeYourPhoto": "사진 변경",
+    "photoForm.photoAndFlair": "사진과 플레어",
+    "photoForm.flair": "플레어",
+    "photoForm.chooseFlair": "아바타 옆에 표시할 플레어를 선택해요",
+    "photoForm.noFlairAvailable": "현재 사용할 수 있는 플레어가 없어요. 플레어를 활성화하려면 <0>Insiders에 가입</0>해요",
+    "photoForm.saved": "저장됨"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "프로필",

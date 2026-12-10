@@ -74,7 +74,8 @@
       "moderation_domain_not_blocked": "Ez a domain már nincs letiltva.",
       "mentor_request_lock_limit_reached": "Már elérted a zárolt mentorálási kérések maximális számát. Fejezz be vagy oldj fel egyet, mielőtt újba kezdenél.",
       "mentor_request_comment_blank": "Kérjük, írd meg a mentorodnak, miben szeretnél segítséget.",
-      "password_not_set": "A fiókodhoz még nincs jelszó. Beállításához jelentkezz ki, és a bejelentkező oldalon használd az „Elfelejtetted a jelszavad?” lehetőséget."
+      "password_not_set": "A fiókodhoz még nincs jelszó. Beállításához jelentkezz ki, és a bejelentkező oldalon használd az „Elfelejtetted a jelszavad?” lehetőséget.",
+      "invalid_flair": "Csak olyan kitűzőt jeleníthetsz meg, amellyel rendelkezel"
     }
   },
   "about": {

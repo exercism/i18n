@@ -408,7 +408,12 @@
     "changePassword": "パスワードを変更"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "写真を変更"
+    "photoForm.changeYourPhoto": "写真を変更",
+    "photoForm.photoAndFlair": "写真とフレア",
+    "photoForm.flair": "フレア",
+    "photoForm.chooseFlair": "アバターの横に表示するフレアを選んでください",
+    "photoForm.noFlairAvailable": "現在利用できるフレアはありません。フレアを有効にするには、<0>Insidersに参加</0>してください",
+    "photoForm.saved": "保存しました"
   },
   "components/settings/ProfileForm.tsx": {
     "profileForm.profile": "プロフィール",

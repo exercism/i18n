@@ -1236,7 +1236,12 @@
     "changePassword": "Alterar senha"
   },
   "components/settings/PhotoForm.tsx": {
-    "photoForm.changeYourPhoto": "Altere sua foto"
+    "photoForm.changeYourPhoto": "Altere sua foto",
+    "photoForm.photoAndFlair": "Foto e flair",
+    "photoForm.flair": "Flair",
+    "photoForm.chooseFlair": "Escolha qual flair aparece ao lado do seu avatar",
+    "photoForm.noFlairAvailable": "Nenhum flair disponível no momento. <0>Participe do Insiders</0> para ativar seu flair",
+    "photoForm.saved": "Salvo"
   },
   "components/modals/complete-exercise-modal/exercise-completed-modal/Unlocks.tsx": {
     "unlocks.conceptsUnlocked_one": "Você desbloqueou <icon/> 1 conceito",
