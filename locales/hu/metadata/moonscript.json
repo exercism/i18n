@@ -395,5 +395,7 @@
   "concept:loops:name": "Ciklusok",
   "concept:loops:blurb": "Ismerd meg a MoonScript while ciklusait, numerikus for ciklusait, a * szekvenciaiterációt, a break és a continue utasítást, valamint a Lua 5.5 csak olvasható ciklusváltozóit.",
   "concept:functions:name": "Függvények",
-  "concept:functions:blurb": "Ismerd meg a MoonScript alapértelmezett paraméterértékeit, a több visszatérési értéket, a variadikus argumentumokat (...) és a kifejezett korai visszatérést."
+  "concept:functions:blurb": "Ismerd meg a MoonScript alapértelmezett paraméterértékeit, a több visszatérési értéket, a variadikus argumentumokat (...) és a kifejezett korai visszatérést.",
+  "concept:key-value-tables:name": "Kulcs-érték táblák",
+  "concept:key-value-tables:blurb": "Ismerd meg a MoonScript kulcs-érték tábláit, a :var rövidítést, a számított kulcsokat, az értékek nil-lel való törlését, az egymásba ágyazott táblákat és a next függvénnyel végzett ürességellenőrzést."
 }

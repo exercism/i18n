@@ -395,5 +395,7 @@
   "concept:loops:name": "Schleifen",
   "concept:loops:blurb": "Lerne in MoonScript while-Schleifen, numerische for-Schleifen, die Iteration über Sequenzen mit *, break, continue und schreibgeschützte Schleifenvariablen in Lua 5.5 kennen.",
   "concept:functions:name": "Funktionen",
-  "concept:functions:blurb": "Lerne in MoonScript Standardwerte für Parameter, mehrere Rückgabewerte, Argumente mit variabler Anzahl (...) und wie du explizit vorzeitig zurückkehrst."
+  "concept:functions:blurb": "Lerne in MoonScript Standardwerte für Parameter, mehrere Rückgabewerte, Argumente mit variabler Anzahl (...) und wie du explizit vorzeitig zurückkehrst.",
+  "concept:key-value-tables:name": "Schlüssel-Wert-Tabellen",
+  "concept:key-value-tables:blurb": "Lerne Schlüssel-Wert-Tabellen in MoonScript kennen: die Kurzschreibweise mit :var, berechnete Schlüssel, Löschen mit nil, verschachtelte Tabellen und das Prüfen auf leere Tabellen mit next."
 }

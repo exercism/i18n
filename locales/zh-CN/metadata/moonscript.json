@@ -395,5 +395,7 @@
   "concept:loops:name": "循环",
   "concept:loops:blurb": "学习 MoonScript 中的 while 循环、数值 for 循环、* 序列迭代、break、continue，以及 Lua 5.5 的只读循环变量。",
   "concept:functions:name": "函数",
-  "concept:functions:blurb": "学习 MoonScript 的默认形参值、多返回值、可变实参（...）以及显式的提前返回。"
+  "concept:functions:blurb": "学习 MoonScript 的默认形参值、多返回值、可变实参（...）以及显式的提前返回。",
+  "concept:key-value-tables:name": "键值表",
+  "concept:key-value-tables:blurb": "学习 MoonScript 键值表、:var 简写、计算键、删除 nil、嵌套表，以及用 next 检查表是否为空。"
 }

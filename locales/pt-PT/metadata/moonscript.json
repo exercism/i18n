@@ -395,5 +395,7 @@
   "concept:loops:name": "Ciclos",
   "concept:loops:blurb": "Aprende a usar os ciclos while do MoonScript, os ciclos for numéricos e a iteração de sequências com *, além de break, continue e variáveis de ciclo só de leitura do Lua 5.5.",
   "concept:functions:name": "Funções",
-  "concept:functions:blurb": "Aprende a usar valores predefinidos para os parâmetros em MoonScript, múltiplos valores devolvidos, argumentos variádicos (...) e devoluções antecipadas explícitas."
+  "concept:functions:blurb": "Aprende a usar valores predefinidos para os parâmetros em MoonScript, múltiplos valores devolvidos, argumentos variádicos (...) e devoluções antecipadas explícitas.",
+  "concept:key-value-tables:name": "Tabelas de chave-valor",
+  "concept:key-value-tables:blurb": "Aprende a usar tabelas de chave-valor em MoonScript, a sintaxe abreviada :var, chaves calculadas, remoção com nil, tabelas aninhadas e verificações de vazio com next."
 }

@@ -395,5 +395,7 @@
   "concept:loops:name": "लूप",
   "concept:loops:blurb": "MoonScript के while लूप, संख्यात्मक for लूप, * सीक्वेंस इटरेशन, break, continue और Lua 5.5 के रीड-ओनली लूप वेरिएबलो के बारे में सीखिए।",
   "concept:functions:name": "फंक्शन",
-  "concept:functions:blurb": "MoonScript में डिफ़ॉल्ट पैरामीटर वैल्यू, एक से अधिक रिटर्न वैल्यू, वेरिएडिक आर्गुमेंट (...) और स्पष्ट रूप से समय से पहले लौटना सीखिए।"
+  "concept:functions:blurb": "MoonScript में डिफ़ॉल्ट पैरामीटर वैल्यू, एक से अधिक रिटर्न वैल्यू, वेरिएडिक आर्गुमेंट (...) और स्पष्ट रूप से समय से पहले लौटना सीखिए।",
+  "concept:key-value-tables:name": "की-वैल्यू टेबल",
+  "concept:key-value-tables:blurb": "MoonScript की की-वैल्यू टेबल, `:var` का संक्षिप्त रूप, गणना से बनने वाली की, `nil` हटाना, नेस्टेड टेबल और `next` से खालीपन की जाँच करना सीखिए।"
 }

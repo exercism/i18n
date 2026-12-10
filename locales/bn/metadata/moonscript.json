@@ -395,5 +395,7 @@
   "concept:loops:name": "লুপ",
   "concept:loops:blurb": "MoonScript-এর while লুপ, numeric for লুপ, * দিয়ে সিকোয়েন্স ইটারেশন, break, continue এবং Lua 5.5-এর রিড-অনলি লুপ ভ্যারিয়েবল শিখুন।",
   "concept:functions:name": "ফাংশন",
-  "concept:functions:blurb": "MoonScript-এর ডিফল্ট প্যারামিটার মান, একাধিক রিটার্ন ভ্যালু, ভ্যারিয়াডিক আর্গুমেন্ট (...) এবং স্পষ্ট আর্লি রিটার্ন শিখুন।"
+  "concept:functions:blurb": "MoonScript-এর ডিফল্ট প্যারামিটার মান, একাধিক রিটার্ন ভ্যালু, ভ্যারিয়াডিক আর্গুমেন্ট (...) এবং স্পষ্ট আর্লি রিটার্ন শিখুন।",
+  "concept:key-value-tables:name": "কী (key)-ভ্যালু টেবিল",
+  "concept:key-value-tables:blurb": "MoonScript-এর কী (key)-ভ্যালু টেবিল, :var পানিং, গণনা করে তৈরি করা কী (key), nil দিয়ে মান মুছে ফেলা, নেস্টেড টেবিল এবং next দিয়ে খালি কিনা যাচাই করা শিখুন।"
 }

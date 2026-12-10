@@ -395,5 +395,7 @@
   "concept:loops:name": "Boucles",
   "concept:loops:blurb": "Apprends les boucles while de MoonScript, les boucles for numériques, l'itération sur les séquences avec *, break, continue, ainsi que les variables de boucle en lecture seule de Lua 5.5.",
   "concept:functions:name": "Fonctions",
-  "concept:functions:blurb": "Apprends les valeurs par défaut des paramètres en MoonScript, les valeurs de retour multiples, les arguments variadiques (...) et le retour anticipé explicite."
+  "concept:functions:blurb": "Apprends les valeurs par défaut des paramètres en MoonScript, les valeurs de retour multiples, les arguments variadiques (...) et le retour anticipé explicite.",
+  "concept:key-value-tables:name": "Tables clé-valeur",
+  "concept:key-value-tables:blurb": "Apprends à utiliser les tables clé-valeur de MoonScript, le raccourci :var, les clés calculées, la suppression de clés via nil, les tables imbriquées et les vérifications de vacuité avec next."
 }

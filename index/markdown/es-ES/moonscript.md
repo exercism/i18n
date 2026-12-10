@@ -627,6 +627,11 @@ This page is generated from [the index](../../json/es-ES/moonscript.json) by `sc
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/introduction.md)): [Latest](../../../locales/es-ES/content/5b/e4/39cfba38f00e4bda52a240ae9266dc48b6df.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/about.md)): [Latest](../../../locales/es-ES/content/33/fd/73af479b98d551834a2a867ed3fe1bca9623.md)
 
+### Key-Value Tables (Tablas de clave-valor)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/key-value-tables/introduction.md)): [Latest](../../../locales/es-ES/content/2e/28/1237f6107a9355a76b96a9941ea3f86e0137.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/key-value-tables/about.md)): [Latest](../../../locales/es-ES/content/03/4f/13fcd69f43832581c99ad67312ac2b2191d8.md)
+
 ### Loops (Bucles)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/es-ES/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)

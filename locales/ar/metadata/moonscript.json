@@ -395,5 +395,7 @@
   "concept:loops:name": "الحلقات",
   "concept:loops:blurb": "تعلّم حلقات `while` في MoonScript، وحلقات `for` العددية، والتكرار على متتالية باستخدام `*`، و`break` و`continue`، ومتغيرات الحلقة للقراءة فقط في Lua 5.5.",
   "concept:functions:name": "الدوال",
-  "concept:functions:blurb": "تعلّم قيم المعاملات الافتراضية في MoonScript، وإرجاع قيم متعددة، والوسائط المتغيرة (...)، والإرجاع المبكر الصريح."
+  "concept:functions:blurb": "تعلّم قيم المعاملات الافتراضية في MoonScript، وإرجاع قيم متعددة، والوسائط المتغيرة (...)، والإرجاع المبكر الصريح.",
+  "concept:key-value-tables:name": "جداول المفاتيح والقيم",
+  "concept:key-value-tables:blurb": "تعلّم جداول المفاتيح والقيم في MoonScript، والاختصار بـ `:var`، والمفاتيح المحسوبة، وحذف nil، والجداول المتداخلة، وفحوصات الفراغ باستخدام `next`."
 }

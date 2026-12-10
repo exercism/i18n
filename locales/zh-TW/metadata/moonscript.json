@@ -395,5 +395,7 @@
   "concept:loops:name": "迴圈",
   "concept:loops:blurb": "認識 MoonScript 的 `while`迴圈、數值`for`迴圈、* 序列疊代、`break`、`continue`，以及 Lua 5.5 的唯讀迴圈變數。",
   "concept:functions:name": "函式",
-  "concept:functions:blurb": "學習 MoonScript 的預設參數值、多重回傳值、可變數量引數（...），以及明確的提前回傳。"
+  "concept:functions:blurb": "學習 MoonScript 的預設參數值、多重回傳值、可變數量引數（...），以及明確的提前回傳。",
+  "concept:key-value-tables:name": "鍵值表",
+  "concept:key-value-tables:blurb": "學習 MoonScript 的鍵值表、:var 簡寫、計算鍵、用 nil 刪除、巢狀表，以及用 next 檢查是否為空。"
 }

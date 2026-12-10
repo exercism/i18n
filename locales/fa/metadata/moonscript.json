@@ -395,5 +395,7 @@
   "concept:loops:name": "حلقه",
   "concept:loops:blurb": "حلقه‌های `while`، حلقه‌های `for` عددی، پیمایش دنباله با `*`، `break`، `continue` و متغیرهای فقط‌خواندنی حلقه را در MoonScript یاد بگیرید.",
   "concept:functions:name": "تابع",
-  "concept:functions:blurb": "مقادیر پیش‌فرض پارامترها، چند مقدار بازگشتی، آرگومان‌های متغیر (...) و بازگشت صریح و زودهنگام را در MoonScript یاد بگیرید."
+  "concept:functions:blurb": "مقادیر پیش‌فرض پارامترها، چند مقدار بازگشتی، آرگومان‌های متغیر (...) و بازگشت صریح و زودهنگام را در MoonScript یاد بگیرید.",
+  "concept:key-value-tables:name": "جدول کلید-مقدار",
+  "concept:key-value-tables:blurb": "با جدول‌های کلید-مقدار در MoonScript، میان‌بر `:var`، کلیدهای محاسبه‌شده، حذف با `nil`، جدول‌های تودرتو و بررسی خالی بودن با `next` آشنا شوید."
 }
