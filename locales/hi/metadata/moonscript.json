@@ -391,5 +391,7 @@
   "concept:conditionals:name": "शर्तें",
   "concept:conditionals:blurb": "MoonScript में एक्सप्रेशन-केंद्रित कंडीशनल, रिलेशनल ऑपरेटर, if/unless, पोस्टफिक्स मॉडिफायर, शर्त असाइनमेंट और switch/when सीखिए।",
   "concept:sequences:name": "अनुक्रम",
-  "concept:sequences:blurb": "MoonScript में 1 से शुरू होने वाली सीक्वेंस टेबल, # लंबाई ऑपरेटर, दोनों सिरों सहित स्लाइसिंग और Lua 5.5 की टेबल लाइब्रेरी के बारे में सीखिए।"
+  "concept:sequences:blurb": "MoonScript में 1 से शुरू होने वाली सीक्वेंस टेबल, # लंबाई ऑपरेटर, दोनों सिरों सहित स्लाइसिंग और Lua 5.5 की टेबल लाइब्रेरी के बारे में सीखिए।",
+  "concept:loops:name": "लूप",
+  "concept:loops:blurb": "MoonScript के while लूप, संख्यात्मक for लूप, * सीक्वेंस इटरेशन, break, continue और Lua 5.5 के रीड-ओनली लूप वेरिएबलो के बारे में सीखिए।"
 }

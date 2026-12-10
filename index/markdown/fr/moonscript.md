@@ -622,6 +622,11 @@ This page is generated from [the index](../../json/fr/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/fr/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/fr/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
 
+### Loops (Boucles)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/fr/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/about.md)): [Latest](../../../locales/fr/content/51/2b/bc047fb5d19cdf8b790ae60dc893efc6b169.md)
+
 ### Numbers (Les nombres)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fr/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)

@@ -391,5 +391,7 @@
   "concept:conditionals:name": "条件分岐",
   "concept:conditionals:blurb": "MoonScriptの式指向の条件分岐、関係演算子、`if`/`unless`、後置修飾子、条件付き代入、`switch`/`when`を学びます。",
   "concept:sequences:name": "シーケンス",
-  "concept:sequences:blurb": "MoonScriptの1始まりのシーケンステーブル、`#`を使った長さ演算子、両端を含むスライス、Lua 5.5のテーブルライブラリを学びます。"
+  "concept:sequences:blurb": "MoonScriptの1始まりのシーケンステーブル、`#`を使った長さ演算子、両端を含むスライス、Lua 5.5のテーブルライブラリを学びます。",
+  "concept:loops:name": "ループ",
+  "concept:loops:blurb": "MoonScriptの`while`ループ、数値`for`ループ、`*`によるシーケンスの繰り返し、`break`、`continue`、Lua 5.5の読み取り専用ループ変数を学びます。"
 }

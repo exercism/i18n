@@ -391,5 +391,7 @@
   "concept:conditionals:name": "Bedingte Anweisungen",
   "concept:conditionals:blurb": "Lerne die ausdrucksorientierten bedingten Anweisungen von MoonScript, Vergleichsoperatoren, if/unless, Postfix-Modifikatoren, Zuweisungen in Bedingungen sowie switch/when kennen.",
   "concept:sequences:name": "Sequenzen",
-  "concept:sequences:blurb": "Lerne die 1-basierten Sequenztabellen von MoonScript, den Längenoperator #, inklusive Slicing und die Tabellenbibliothek von Lua 5.5 kennen."
+  "concept:sequences:blurb": "Lerne die 1-basierten Sequenztabellen von MoonScript, den Längenoperator #, inklusive Slicing und die Tabellenbibliothek von Lua 5.5 kennen.",
+  "concept:loops:name": "Schleifen",
+  "concept:loops:blurb": "Lerne in MoonScript while-Schleifen, numerische for-Schleifen, die Iteration über Sequenzen mit *, break, continue und schreibgeschützte Schleifenvariablen in Lua 5.5 kennen."
 }

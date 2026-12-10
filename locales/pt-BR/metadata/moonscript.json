@@ -391,5 +391,7 @@
   "concept:conditionals:name": "Condicionais",
   "concept:conditionals:blurb": "Aprenda as condicionais orientadas a expressões do MoonScript, os operadores relacionais, if/unless, os modificadores posfixos, as atribuições condicionais e switch/when.",
   "concept:sequences:name": "Sequências",
-  "concept:sequences:blurb": "Aprenda as tabelas de sequência do MoonScript indexadas a partir de 1, o operador de comprimento #, o fatiamento inclusivo e a biblioteca de tabelas do Lua 5.5."
+  "concept:sequences:blurb": "Aprenda as tabelas de sequência do MoonScript indexadas a partir de 1, o operador de comprimento #, o fatiamento inclusivo e a biblioteca de tabelas do Lua 5.5.",
+  "concept:loops:name": "Laços",
+  "concept:loops:blurb": "Aprenda laços while em MoonScript, laços for numéricos, iteração de sequências com *, break, continue e variáveis de laço somente leitura do Lua 5.5."
 }
