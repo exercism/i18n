@@ -266,5 +266,7 @@
   "concept:lambda:name": "匿名函式",
   "concept:lambda:blurb": "使用 lambda 的匿名程序：把程序當成值、接受並回傳程序的程序，以及會記住自己是在哪裡建立的閉包。",
   "concept:higher-order-procedures:name": "高階程序",
-  "concept:higher-order-procedures:blurb": "內建的高階程序，能逐一處理陣列：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 與 apply。"
+  "concept:higher-order-procedures:blurb": "內建的高階程序，能逐一處理陣列：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 與 apply。",
+  "concept:tail-recursion:name": "尾端遞迴",
+  "concept:tail-recursion:blurb": "尾端呼叫：Scheme 執行這類呼叫時不會佔用更多記憶體，而累加器、具名 let 與 do 都能把遞迴轉成迴圈。"
 }

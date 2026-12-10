@@ -266,5 +266,7 @@
   "concept:lambda:name": "람다",
   "concept:lambda:blurb": "lambda를 사용한 익명 프로시저, 프로시저를 값으로 다루기, 프로시저를 받아 반환하는 프로시저, 그리고 자신이 만들어진 곳을 기억하는 클로저를 배워요.",
   "concept:higher-order-procedures:name": "고차 프로시저",
-  "concept:higher-order-procedures:blurb": "리스트를 다루는 내장 고차 프로시저에는 map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right, apply가 있어요."
+  "concept:higher-order-procedures:blurb": "리스트를 다루는 내장 고차 프로시저에는 map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right, apply가 있어요.",
+  "concept:tail-recursion:name": "꼬리 재귀",
+  "concept:tail-recursion:blurb": "Scheme이 더 많은 메모리를 사용하지 않고 실행하는 꼬리 호출: 누산기, named let, do를 사용하면 재귀를 루프로 바꿀 수 있어요."
 }

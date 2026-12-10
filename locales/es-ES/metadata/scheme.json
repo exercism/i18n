@@ -266,5 +266,7 @@
   "concept:lambda:name": "Lambda",
   "concept:lambda:blurb": "Procedimientos anónimos con lambda: procedimientos como valores, procedimientos que reciben y devuelven procedimientos, y clausuras que recuerdan dónde se crearon.",
   "concept:higher-order-procedures:name": "Procedimientos de orden superior",
-  "concept:higher-order-procedures:blurb": "Procedimientos de orden superior integrados que trabajan sobre un array: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right y apply."
+  "concept:higher-order-procedures:blurb": "Procedimientos de orden superior integrados que trabajan sobre un array: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right y apply.",
+  "concept:tail-recursion:name": "Recursión de cola",
+  "concept:tail-recursion:blurb": "Las llamadas de cola, que Scheme ejecuta sin usar más memoria: los acumuladores, el let con nombre y do convierten una recursión en un bucle."
 }

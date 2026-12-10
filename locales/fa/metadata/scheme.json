@@ -266,5 +266,7 @@
   "concept:lambda:name": "لامبدا",
   "concept:lambda:blurb": "رویه‌های بی‌نام با lambda: رویه به‌عنوان مقدار، رویه‌هایی که رویه می‌گیرند و برمی‌گردانند، و بستارهایی که به یاد می‌آورند کجا ساخته شده‌اند.",
   "concept:higher-order-procedures:name": "توابع مرتبه‌بالا",
-  "concept:higher-order-procedures:blurb": "توابع مرتبه‌بالای از پیش تعریف‌شده که روی یک فهرست کار می‌کنند: `map`، `for-each`، `filter`، `partition`، `find`، `for-all`، `exists`، `fold-left`، `fold-right` و `apply`."
+  "concept:higher-order-procedures:blurb": "توابع مرتبه‌بالای از پیش تعریف‌شده که روی یک فهرست کار می‌کنند: `map`، `for-each`، `filter`، `partition`، `find`، `for-all`، `exists`، `fold-left`، `fold-right` و `apply`.",
+  "concept:tail-recursion:name": "بازگشت دنباله‌دار",
+  "concept:tail-recursion:blurb": "فراخوانی دنباله‌دار، که Scheme آن را بدون مصرف حافظه‌ی بیشتر اجرا می‌کند: انباشتگرها، `let` نام‌دار و `do` بازگشت را به حلقه تبدیل می‌کنند."
 }

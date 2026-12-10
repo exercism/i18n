@@ -266,5 +266,7 @@
   "concept:lambda:name": "Lambda",
   "concept:lambda:blurb": "Anonyme Prozeduren mit lambda: Prozeduren als Werte, Prozeduren, die Prozeduren annehmen und zurückgeben, und Closures, die sich merken, wo sie erzeugt wurden.",
   "concept:higher-order-procedures:name": "Höherwertige Prozeduren",
-  "concept:higher-order-procedures:blurb": "Eingebaute höherwertige Prozeduren, die auf Listen arbeiten: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right und apply."
+  "concept:higher-order-procedures:blurb": "Eingebaute höherwertige Prozeduren, die auf Listen arbeiten: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right und apply.",
+  "concept:tail-recursion:name": "Endrekursion",
+  "concept:tail-recursion:blurb": "Endaufrufe, die Scheme ohne zusätzlichen Speicher ausführt: Akkumulatoren, benanntes let und do machen aus einer Rekursion eine Schleife."
 }

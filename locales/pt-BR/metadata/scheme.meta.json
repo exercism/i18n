@@ -24,6 +24,8 @@
     "concept:strings:name": "5cd75fc1aeed84ee8306a09ffaf8138fbd66dd59",
     "concept:symbols:blurb": "7914b2e13cbc2383b42c7b6539f7dcb2db944a66",
     "concept:symbols:name": "bee2b1c15cea62747c723c1cd55845adcd3e3cbe",
+    "concept:tail-recursion:blurb": "e345f6f30cb9a19282e0e326b78c6ec5fae50901",
+    "concept:tail-recursion:name": "1594be4d5f5da788e63a63cecbd9e02070961e7c",
     "doc:installation:blurb": "e52d3347e2b018886674fccdba8571635a436772",
     "doc:installation:title": "7374620326b869c29796015900d519d2a9bba037",
     "doc:learning:blurb": "b577f3fb93fff0357657705940a909df9bb45b66",

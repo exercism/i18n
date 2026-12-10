@@ -266,5 +266,7 @@
   "concept:lambda:name": "Лямбда",
   "concept:lambda:blurb": "Анонімні процедури з lambda: процедури як значення, процедури, що приймають і повертають процедури, та замикання, які памʼятають, де їх було створено.",
   "concept:higher-order-procedures:name": "Процедури вищого порядку",
-  "concept:higher-order-procedures:blurb": "Вбудовані процедури вищого порядку, що працюють із масивом: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right та apply."
+  "concept:higher-order-procedures:blurb": "Вбудовані процедури вищого порядку, що працюють із масивом: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right та apply.",
+  "concept:tail-recursion:name": "Хвостова рекурсія",
+  "concept:tail-recursion:blurb": "Хвостові виклики, які Scheme виконує, не витрачаючи додаткової памʼяті: акумулятори, іменований let і do перетворюють рекурсію на цикл."
 }

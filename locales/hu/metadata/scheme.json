@@ -266,5 +266,7 @@
   "concept:lambda:name": "Lambda",
   "concept:lambda:blurb": "Névtelen eljárások a lambda segítségével: eljárások mint értékek, eljárások, amelyek eljárásokat fogadnak és adnak vissza, valamint closure-ök, amelyek emlékeznek arra, hogy hol hozták létre őket.",
   "concept:higher-order-procedures:name": "Magasabb rendű eljárások",
-  "concept:higher-order-procedures:blurb": "Beépített magasabb rendű eljárások, amelyek egy listán mennek végig: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right és apply."
+  "concept:higher-order-procedures:blurb": "Beépített magasabb rendű eljárások, amelyek egy listán mennek végig: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right és apply.",
+  "concept:tail-recursion:name": "Farokrekurzió",
+  "concept:tail-recursion:blurb": "Farokhívások, amelyeket a Scheme anélkül futtat, hogy több memóriát használna: az akkumulátorok, a nevesített let és a do ciklussá alakítják a rekurziót."
 }

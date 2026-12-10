@@ -266,5 +266,7 @@
   "concept:lambda:name": "لامبدا",
   "concept:lambda:blurb": "إجراءات مجهولة باستخدام `lambda`: الإجراءات كقيم، وإجراءات تقبل إجراءات وتُرجع إجراءات، وإغلاقات تتذكر المكان الذي أُنشئت فيه.",
   "concept:higher-order-procedures:name": "الإجراءات عالية الرتبة",
-  "concept:higher-order-procedures:blurb": "إجراءات مدمجة عالية الرتبة تعمل على مصفوفة: map، for-each، filter، partition، find، for-all، exists، fold-left، fold-right و apply."
+  "concept:higher-order-procedures:blurb": "إجراءات مدمجة عالية الرتبة تعمل على مصفوفة: map، for-each، filter، partition، find، for-all، exists، fold-left، fold-right و apply.",
+  "concept:tail-recursion:name": "الاستدعاء الذاتي الذيلي",
+  "concept:tail-recursion:blurb": "الاستدعاءات الذيلية ينفّذها Scheme دون استهلاك ذاكرة إضافية، والمراكم و`let` المسمّاة و`do` تحوّل الاستدعاء الذاتي إلى حلقة."
 }

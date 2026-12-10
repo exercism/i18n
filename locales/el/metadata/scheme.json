@@ -266,5 +266,7 @@
   "concept:lambda:name": "Λάμδα",
   "concept:lambda:blurb": "Ανώνυμες διαδικασίες με lambda: διαδικασίες ως τιμές, διαδικασίες που δέχονται και επιστρέφουν διαδικασίες, και closures που θυμούνται πού δημιουργήθηκαν.",
   "concept:higher-order-procedures:name": "Διαδικασίες Ανώτερης Τάξης",
-  "concept:higher-order-procedures:blurb": "Ενσωματωμένες διαδικασίες ανώτερης τάξης που δουλεύουν πάνω σε μια λίστα: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right και apply."
+  "concept:higher-order-procedures:blurb": "Ενσωματωμένες διαδικασίες ανώτερης τάξης που δουλεύουν πάνω σε μια λίστα: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right και apply.",
+  "concept:tail-recursion:name": "Αναδρομή ουράς",
+  "concept:tail-recursion:blurb": "Οι κλήσεις ουράς, τις οποίες η Scheme εκτελεί χωρίς να χρησιμοποιεί περισσότερη μνήμη: οι συσσωρευτές, το named let και το do μετατρέπουν μια αναδρομή σε βρόχο."
 }

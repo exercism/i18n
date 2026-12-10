@@ -266,5 +266,7 @@
   "concept:lambda:name": "ল্যাম্বডা",
   "concept:lambda:blurb": "lambda দিয়ে অ্যানোনিমাস প্রোসিডিউর: প্রোসিডিউরকে মান হিসেবে ব্যবহার, প্রোসিডিউর নেওয়া ও রিটার্ন করা এমন প্রোসিডিউর, এবং যে ক্লোজার মনে রাখে সেগুলো কোথায় তৈরি হয়েছিল।",
   "concept:higher-order-procedures:name": "হায়ার-অর্ডার প্রসিডিউর",
-  "concept:higher-order-procedures:blurb": "বিল্ট-ইন হায়ার-অর্ডার প্রসিডিউর, যেগুলো একটি অ্যারের ওপর কাজ করে: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right এবং apply।"
+  "concept:higher-order-procedures:blurb": "বিল্ট-ইন হায়ার-অর্ডার প্রসিডিউর, যেগুলো একটি অ্যারের ওপর কাজ করে: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right এবং apply।",
+  "concept:tail-recursion:name": "টেইল রিকার্শন",
+  "concept:tail-recursion:blurb": "টেইল কল, যা Scheme অতিরিক্ত মেমরি ব্যবহার না করেই চালায়: অ্যাকুমুলেটর, named let এবং do রিকার্শনকে একটি লুপে রূপান্তর করে।"
 }

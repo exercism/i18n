@@ -266,5 +266,7 @@
   "concept:lambda:name": "Lambda",
   "concept:lambda:blurb": "Procedure anonime con lambda: procedure come valori, procedure che accettano e restituiscono procedure, e closure che ricordano dove sono state create.",
   "concept:higher-order-procedures:name": "Procedure di ordine superiore",
-  "concept:higher-order-procedures:blurb": "Procedure di ordine superiore integrate che operano su una lista: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right e apply."
+  "concept:higher-order-procedures:blurb": "Procedure di ordine superiore integrate che operano su una lista: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right e apply.",
+  "concept:tail-recursion:name": "Ricorsione in coda",
+  "concept:tail-recursion:blurb": "Le chiamate in coda, che Scheme esegue senza usare più memoria: gli accumulatori, il let con nome e do trasformano una ricorsione in un ciclo."
 }

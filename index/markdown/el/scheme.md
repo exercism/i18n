@@ -447,6 +447,11 @@ This page is generated from [the index](../../json/el/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/symbols/introduction.md)): [Latest](../../../locales/el/content/1d/52/27131455315262478ae43c2b58e1c62fa9f4.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/symbols/about.md)): [Latest](../../../locales/el/content/2f/37/77a51b77057c8b607cd6730aee29e83aad64.md)
 
+### Tail Recursion (Αναδρομή ουράς)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/tail-recursion/introduction.md)): [Latest](../../../locales/el/content/8d/b6/796fe2b987dc82013eaffaf2bf5379fd3d69.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/tail-recursion/about.md)): [Latest](../../../locales/el/content/20/9e/f7ac211c552ce9eb636efd7264cb2ffe27b9.md)
+
 ## Track docs
 
 ### ABOUT.md
