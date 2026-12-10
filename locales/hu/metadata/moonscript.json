@@ -385,5 +385,7 @@
   "concept:numbers:name": "Számok",
   "concept:numbers:blurb": "Ismerd meg a MoonScript és a Lua 5.5 számait: az egész számok és a tizedes törtek közti különbséget, az osztás operátorait, az összetett frissítéseket, a bitműveleteket és a matematikai könyvtárat.",
   "concept:booleans:name": "Booleanok",
-  "concept:booleans:blurb": "Ismerd meg a MoonScript Boolean-értékeit, a nil-t, a Lua igaz/hamis kiértékelési szabályait, az egyenlőségoperátorokat, a rövidzárásos logikai operátorokat és az or= alapértelmezett értékadást."
+  "concept:booleans:blurb": "Ismerd meg a MoonScript Boolean-értékeit, a nil-t, a Lua igaz/hamis kiértékelési szabályait, az egyenlőségoperátorokat, a rövidzárásos logikai operátorokat és az or= alapértelmezett értékadást.",
+  "concept:strings:name": "Stringek",
+  "concept:strings:blurb": "Ismerd meg a MoonScript egyszeres és kettős idézőjeles stringjeit, a string-interpolációt, az összefűzést, a hosszú zárójeleket, a bájtban mért hosszt és a Lua alapvető string-metódusait."
 }

@@ -385,5 +385,7 @@
   "concept:numbers:name": "Numeri",
   "concept:numbers:blurb": "Impara i numeri di MoonScript e Lua 5.5: interi e numeri in virgola mobile, operatori di divisione, aggiornamenti composti, operazioni bit a bit e la libreria matematica.",
   "concept:booleans:name": "Booleani",
-  "concept:booleans:blurb": "Impara i valori booleani di MoonScript, nil, le regole di verità di Lua, gli operatori di uguaglianza, gli operatori logici a cortocircuito e l'assegnazione predefinita con or=."
+  "concept:booleans:blurb": "Impara i valori booleani di MoonScript, nil, le regole di verità di Lua, gli operatori di uguaglianza, gli operatori logici a cortocircuito e l'assegnazione predefinita con or=.",
+  "concept:strings:name": "Stringhe",
+  "concept:strings:blurb": "Impara a usare le stringhe di MoonScript con virgolette singole e doppie: interpolazione, concatenazione, parentesi lunghe, lunghezza in byte e i metodi principali delle stringhe di Lua."
 }

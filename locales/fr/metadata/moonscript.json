@@ -385,5 +385,7 @@
   "concept:numbers:name": "Les nombres",
   "concept:numbers:blurb": "Apprends à manipuler les nombres en MoonScript et en Lua 5.5 : les entiers et les nombres décimaux, les opérateurs de division, les affectations composées, les opérations bit à bit et la bibliothèque mathématique.",
   "concept:booleans:name": "Booléens",
-  "concept:booleans:blurb": "Découvre les valeurs booléennes de MoonScript, `nil`, les règles de véracité de Lua, les opérateurs d'égalité, les opérateurs logiques à court-circuit et l'affectation par défaut avec `or=`."
+  "concept:booleans:blurb": "Découvre les valeurs booléennes de MoonScript, `nil`, les règles de véracité de Lua, les opérateurs d'égalité, les opérateurs logiques à court-circuit et l'affectation par défaut avec `or=`.",
+  "concept:strings:name": "Chaînes de caractères",
+  "concept:strings:blurb": "Découvre les _strings_ de MoonScript entre guillemets simples et doubles, l'interpolation, la concaténation, les crochets longs, la longueur en octets et les méthodes de base de la bibliothèque _string_ de Lua."
 }

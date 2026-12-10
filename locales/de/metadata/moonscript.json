@@ -385,5 +385,7 @@
   "concept:numbers:name": "Zahlen",
   "concept:numbers:blurb": "Lerne die Zahlen in MoonScript und Lua 5.5 kennen, darunter Ganzzahlen und Gleitkommazahlen, Divisionsoperatoren, zusammengesetzte Zuweisungen, bitweise Operationen und die Mathematikbibliothek.",
   "concept:booleans:name": "Boolesche Werte",
-  "concept:booleans:blurb": "Lerne die booleschen Werte von MoonScript kennen, dazu nil, die Regeln von Lua für Wahrheitswerte, Vergleichsoperatoren, logische Kurzschlussoperatoren und die Standardzuweisung mit or=."
+  "concept:booleans:blurb": "Lerne die booleschen Werte von MoonScript kennen, dazu nil, die Regeln von Lua für Wahrheitswerte, Vergleichsoperatoren, logische Kurzschlussoperatoren und die Standardzuweisung mit or=.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Lerne, wie MoonScript Strings in einfachen und doppelten Anführungszeichen, Interpolation, Verkettung, lange Klammern, Bytelänge und grundlegende String-Methoden von Lua handhabt."
 }

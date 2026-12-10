@@ -622,6 +622,11 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-419/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/es-419/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
 
+### Strings
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/es-419/content/c3/0a/c28c084283b095688a00f3621c5b2dbd9942.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-419/content/ea/19/0f4db79a70cf523344999e913827bf67a909.md)
+
 ## Track docs
 
 ### ABOUT.md

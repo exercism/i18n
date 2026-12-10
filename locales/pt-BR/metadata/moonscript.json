@@ -385,5 +385,7 @@
   "concept:numbers:name": "Números",
   "concept:numbers:blurb": "Aprenda sobre números em MoonScript e Lua 5.5, incluindo inteiros versus números de ponto flutuante, operadores de divisão, atualizações compostas, operações bit a bit e a biblioteca matemática.",
   "concept:booleans:name": "Booleans",
-  "concept:booleans:blurb": "Aprenda os valores Boolean do MoonScript, o nil, as regras de veracidade do Lua, os operadores de igualdade, os operadores lógicos de curto-circuito e a atribuição de valor padrão com or=."
+  "concept:booleans:blurb": "Aprenda os valores Boolean do MoonScript, o nil, as regras de veracidade do Lua, os operadores de igualdade, os operadores lógicos de curto-circuito e a atribuição de valor padrão com or=.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Aprenda as strings entre aspas simples e duplas do MoonScript, a interpolação, a concatenação, os colchetes longos, o comprimento em bytes e os principais métodos de string do Lua."
 }

@@ -385,5 +385,7 @@
   "concept:numbers:name": "数字",
   "concept:numbers:blurb": "学习 MoonScript 和 Lua 5.5 中的数字，包括整数与浮点数、除法运算符、复合更新、位运算以及数学库。",
   "concept:booleans:name": "布尔值",
-  "concept:booleans:blurb": "学习 MoonScript 的布尔值、nil、Lua 的真值判断规则、相等运算符、短路逻辑运算符，以及 or= 默认赋值。"
+  "concept:booleans:blurb": "学习 MoonScript 的布尔值、nil、Lua 的真值判断规则、相等运算符、短路逻辑运算符，以及 or= 默认赋值。",
+  "concept:strings:name": "字符串",
+  "concept:strings:blurb": "学习 MoonScript 的单引号与双引号字符串、插值、拼接、长括号、字节长度，以及 Lua 的核心字符串方法。"
 }

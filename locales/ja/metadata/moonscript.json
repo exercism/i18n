@@ -385,5 +385,7 @@
   "concept:numbers:name": "数値",
   "concept:numbers:blurb": "MoonScriptとLua 5.5の数値について、整数と浮動小数点数の違い、除算演算子、複合代入、ビット演算、mathライブラリを学びます。",
   "concept:booleans:name": "真偽値",
-  "concept:booleans:blurb": "MoonScriptの真偽値や`nil`、Luaの真偽判定のルール、等値演算子、短絡論理演算子、`or=`を使ったデフォルト代入について学びます。"
+  "concept:booleans:blurb": "MoonScriptの真偽値や`nil`、Luaの真偽判定のルール、等値演算子、短絡論理演算子、`or=`を使ったデフォルト代入について学びます。",
+  "concept:strings:name": "文字列",
+  "concept:strings:blurb": "MoonScriptのシングルクォート文字列とダブルクォート文字列、補間、連結、長い括弧、バイト長、Luaの主要な文字列メソッドを学びます。"
 }
