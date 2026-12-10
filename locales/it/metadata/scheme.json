@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "Ricorsione in coda",
   "concept:tail-recursion:blurb": "Le chiamate in coda, che Scheme esegue senza usare più memoria: gli accumulatori, il let con nome e do trasformano una ricorsione in un ciclo.",
   "concept:association-lists:name": "Liste di associazione",
-  "concept:association-lists:blurb": "Le liste di associazione associano chiavi a valori tramite una lista di coppie: cerca le chiavi con assq, assv e assoc e aggiorna un'alist costruendone una nuova."
+  "concept:association-lists:blurb": "Le liste di associazione associano chiavi a valori tramite una lista di coppie: cerca le chiavi con assq, assv e assoc e aggiorna un'alist costruendone una nuova.",
+  "concept:hash-tables:name": "Tabelle hash",
+  "concept:hash-tables:blurb": "Le tabelle hash di R6RS associano chiavi a valori con ricerche veloci e si modificano sul posto tramite procedure come hashtable-set!, hashtable-update! e hashtable-delete!."
 }

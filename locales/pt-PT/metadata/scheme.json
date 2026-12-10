@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "Recursão terminal",
   "concept:tail-recursion:blurb": "Chamadas terminais, que o Scheme executa sem usar mais memória: os acumuladores, o named let e o do transformam uma recursão num ciclo.",
   "concept:association-lists:name": "Listas de associação",
-  "concept:association-lists:blurb": "As listas de associação associam chaves a valores através de uma lista de pares: procura chaves com assq, assv e assoc e atualiza uma alist construindo uma nova."
+  "concept:association-lists:blurb": "As listas de associação associam chaves a valores através de uma lista de pares: procura chaves com assq, assv e assoc e atualiza uma alist construindo uma nova.",
+  "concept:hash-tables:name": "Tabelas de dispersão",
+  "concept:hash-tables:blurb": "As tabelas de dispersão do R6RS associam chaves a valores com consultas rápidas e são alteradas no local recorrendo a procedimentos como hashtable-set!, hashtable-update! e hashtable-delete!."
 }

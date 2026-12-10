@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "末尾再帰",
   "concept:tail-recursion:blurb": "末尾呼び出しはSchemeがメモリを増やさずに実行できる呼び出しで、アキュムレーターや`named let`、`do`を使えば再帰をループに変えられます。",
   "concept:association-lists:name": "連想リスト",
-  "concept:association-lists:blurb": "連想リストは、キーと値の対応をペアのリストで表すものです。キーを探すときは`assq`・`assv`・`assoc`を使い、更新するときは新しい連想リストを作ります。"
+  "concept:association-lists:blurb": "連想リストは、キーと値の対応をペアのリストで表すものです。キーを探すときは`assq`・`assv`・`assoc`を使い、更新するときは新しい連想リストを作ります。",
+  "concept:hash-tables:name": "ハッシュテーブル",
+  "concept:hash-tables:blurb": "R6RSのハッシュテーブルはキーを値に対応させて高速に検索でき、`hashtable-set!`や`hashtable-update!`、`hashtable-delete!`などの手続きでその場で変更できます。"
 }

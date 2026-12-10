@@ -410,6 +410,11 @@ This page is generated from [the index](../../json/hi/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hi/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hi/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Hash Tables (हैश टेबल)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/introduction.md)): [Latest](../../../locales/hi/content/90/0c/f4f8a9e7919732b38c5ff3629602510a89df.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/about.md)): [Latest](../../../locales/hi/content/6a/f6/5537eca533e69b5f3212e2034977090b39f8.md)
+
 ### Higher-Order Procedures (उच्च-क्रम प्रोसीजर)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/higher-order-procedures/introduction.md)): [Latest](../../../locales/hi/content/cb/2c/2b5427bc3c8ad3af8343176d0fd47f0dd009.md)

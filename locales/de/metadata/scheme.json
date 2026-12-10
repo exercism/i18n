@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "Endrekursion",
   "concept:tail-recursion:blurb": "Endaufrufe, die Scheme ohne zusätzlichen Speicher ausführt: Akkumulatoren, benanntes let und do machen aus einer Rekursion eine Schleife.",
   "concept:association-lists:name": "Assoziationslisten",
-  "concept:association-lists:blurb": "Assoziationslisten bilden Schlüssel mit einer Liste von Paaren auf Werte ab: Schlüssel schlägst du mit assq, assv und assoc nach, und eine Alist aktualisierst du, indem du eine neue aufbaust."
+  "concept:association-lists:blurb": "Assoziationslisten bilden Schlüssel mit einer Liste von Paaren auf Werte ab: Schlüssel schlägst du mit assq, assv und assoc nach, und eine Alist aktualisierst du, indem du eine neue aufbaust.",
+  "concept:hash-tables:name": "Hash-Tabellen",
+  "concept:hash-tables:blurb": "R6RS-Hash-Tabellen ordnen Schlüssel Werten zu und ermöglichen schnelles Nachschlagen; sie werden mit Prozeduren wie hashtable-set!, hashtable-update! und hashtable-delete! direkt an Ort und Stelle geändert."
 }

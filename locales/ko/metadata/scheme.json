@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "꼬리 재귀",
   "concept:tail-recursion:blurb": "Scheme이 더 많은 메모리를 사용하지 않고 실행하는 꼬리 호출: 누산기, named let, do를 사용하면 재귀를 루프로 바꿀 수 있어요.",
   "concept:association-lists:name": "연관 리스트",
-  "concept:association-lists:blurb": "연관 리스트는 키와 값을 쌍으로 묶은 목록을 통해 연결해요. assq, assv, assoc으로 키를 조회하고, 새로운 목록을 만들어 alist를 갱신해요."
+  "concept:association-lists:blurb": "연관 리스트는 키와 값을 쌍으로 묶은 목록을 통해 연결해요. assq, assv, assoc으로 키를 조회하고, 새로운 목록을 만들어 alist를 갱신해요.",
+  "concept:hash-tables:name": "해시 테이블",
+  "concept:hash-tables:blurb": "R6RS 해시 테이블은 키를 값에 매핑하며 빠르게 조회할 수 있고, hashtable-set!, hashtable-update!, hashtable-delete! 같은 프로시저로 제자리에서 변경할 수 있어요."
 }

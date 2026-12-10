@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "टेल रिकर्ज़न",
   "concept:tail-recursion:blurb": "टेल कॉल, जिन्हें Scheme ज़्यादा मेमोरी इस्तेमाल किए बिना चलाता है: एक्युमुलेटर, named let और do किसी रिकर्ज़न को लूप में बदल देते हैं।",
   "concept:association-lists:name": "एसोसिएशन लिस्ट",
-  "concept:association-lists:blurb": "एसोसिएशन लिस्ट जोड़ों की सूची से कीज़ को वैल्यूज़ से जोड़ती है: assq, assv और assoc से की खोजिए, और नई लिस्ट बनाकर अलिस्ट को अपडेट कीजिए।"
+  "concept:association-lists:blurb": "एसोसिएशन लिस्ट जोड़ों की सूची से कीज़ को वैल्यूज़ से जोड़ती है: assq, assv और assoc से की खोजिए, और नई लिस्ट बनाकर अलिस्ट को अपडेट कीजिए।",
+  "concept:hash-tables:name": "हैश टेबल",
+  "concept:hash-tables:blurb": "R6RS हैश टेबल की को वैल्यू से जोड़ते हैं और तेज़ी से लुकअप करने देते हैं; इन्हें hashtable-set!, hashtable-update! और hashtable-delete! जैसे प्रोसीजरों से मौके पर ही बदला जाता है।"
 }

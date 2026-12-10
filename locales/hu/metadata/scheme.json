@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "Farokrekurzió",
   "concept:tail-recursion:blurb": "Farokhívások, amelyeket a Scheme anélkül futtat, hogy több memóriát használna: az akkumulátorok, a nevesített let és a do ciklussá alakítják a rekurziót.",
   "concept:association-lists:name": "Asszociációs listák",
-  "concept:association-lists:blurb": "Az asszociációs listák kulcsokat rendelnek értékekhez párokból álló lista segítségével: a kulcsokat az assq, assv és assoc eljárással keresheted ki, egy asszociációs listát pedig úgy frissíthetsz, hogy felépítesz egy újat."
+  "concept:association-lists:blurb": "Az asszociációs listák kulcsokat rendelnek értékekhez párokból álló lista segítségével: a kulcsokat az assq, assv és assoc eljárással keresheted ki, egy asszociációs listát pedig úgy frissíthetsz, hogy felépítesz egy újat.",
+  "concept:hash-tables:name": "Hashtáblák",
+  "concept:hash-tables:blurb": "Az R6RS hash-táblák gyors kereséssel rendelik a kulcsokhoz az értékeket, és helyben módosíthatod őket olyan eljárásokkal, mint a hashtable-set!, a hashtable-update! és a hashtable-delete!."
 }

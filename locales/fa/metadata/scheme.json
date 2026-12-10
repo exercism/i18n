@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "بازگشت دنباله‌دار",
   "concept:tail-recursion:blurb": "فراخوانی دنباله‌دار، که Scheme آن را بدون مصرف حافظه‌ی بیشتر اجرا می‌کند: انباشتگرها، `let` نام‌دار و `do` بازگشت را به حلقه تبدیل می‌کنند.",
   "concept:association-lists:name": "فهرست انجمنی",
-  "concept:association-lists:blurb": "فهرست انجمنی کلیدها را با فهرستی از جفت‌ها به مقدارها نگاشت می‌کند: کلیدها را با `assq`، `assv` و `assoc` جست‌وجو کنید و یک `alist` را با ساختن فهرستی تازه به‌روزرسانی کنید."
+  "concept:association-lists:blurb": "فهرست انجمنی کلیدها را با فهرستی از جفت‌ها به مقدارها نگاشت می‌کند: کلیدها را با `assq`، `assv` و `assoc` جست‌وجو کنید و یک `alist` را با ساختن فهرستی تازه به‌روزرسانی کنید.",
+  "concept:hash-tables:name": "جدول هش",
+  "concept:hash-tables:blurb": "«جدول درهم‌سازی R6RS» کلیدها را به مقدارها نگاشت می‌کند و جست‌وجو در آن سریع است و به‌صورت درجا با رویه‌هایی مانند `hashtable-set!`، `hashtable-update!` و `hashtable-delete!` تغییر می‌کند."
 }

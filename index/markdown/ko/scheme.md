@@ -410,6 +410,11 @@ This page is generated from [the index](../../json/ko/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ko/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ko/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Hash Tables (해시 테이블)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/introduction.md)): [Latest](../../../locales/ko/content/90/0c/f4f8a9e7919732b38c5ff3629602510a89df.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/about.md)): [Latest](../../../locales/ko/content/6a/f6/5537eca533e69b5f3212e2034977090b39f8.md)
+
 ### Higher-Order Procedures (고차 프로시저)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/higher-order-procedures/introduction.md)): [Latest](../../../locales/ko/content/cb/2c/2b5427bc3c8ad3af8343176d0fd47f0dd009.md)

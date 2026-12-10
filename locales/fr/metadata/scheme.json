@@ -270,5 +270,7 @@
   "concept:tail-recursion:name": "Récursion terminale",
   "concept:tail-recursion:blurb": "Les appels terminaux, que Scheme exécute sans utiliser plus de mémoire : les accumulateurs, le `let` nommé et `do` transforment une récursion en boucle.",
   "concept:association-lists:name": "Listes d'associations",
-  "concept:association-lists:blurb": "Les listes d'associations font correspondre des clés à des valeurs au moyen d'une liste de paires : on recherche les clés avec assq, assv et assoc, et on met à jour une _alist_ en en construisant une nouvelle."
+  "concept:association-lists:blurb": "Les listes d'associations font correspondre des clés à des valeurs au moyen d'une liste de paires : on recherche les clés avec assq, assv et assoc, et on met à jour une _alist_ en en construisant une nouvelle.",
+  "concept:hash-tables:name": "Tables de hachage",
+  "concept:hash-tables:blurb": "Les tables de hachage R6RS associent des clés à des valeurs pour des recherches rapides, et elles sont modifiées sur place au moyen de procédures telles que hashtable-set!, hashtable-update! et hashtable-delete!."
 }
