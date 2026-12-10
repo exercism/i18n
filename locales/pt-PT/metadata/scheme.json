@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "Tabelas de dispersão",
   "concept:hash-tables:blurb": "As tabelas de dispersão do R6RS associam chaves a valores com consultas rápidas e são alteradas no local recorrendo a procedimentos como hashtable-set!, hashtable-update! e hashtable-delete!.",
   "concept:vectors:name": "Vetores",
-  "concept:vectors:blurb": "Os vetores contêm um número fixo de valores que podem ser acedidos por índice em tempo constante e alterados no local com vector-set!."
+  "concept:vectors:blurb": "Os vetores contêm um número fixo de valores que podem ser acedidos por índice em tempo constante e alterados no local com vector-set!.",
+  "concept:equality:name": "Igualdade",
+  "concept:equality:blurb": "Os predicados de igualdade de Scheme: eq? para o mesmo objeto, eqv? para o mesmo valor simples, equal? para o mesmo conteúdo, e =, char=? e string=? para um único tipo de valor."
 }

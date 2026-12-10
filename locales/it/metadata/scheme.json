@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "Tabelle hash",
   "concept:hash-tables:blurb": "Le tabelle hash di R6RS associano chiavi a valori con ricerche veloci e si modificano sul posto tramite procedure come hashtable-set!, hashtable-update! e hashtable-delete!.",
   "concept:vectors:name": "Vettori",
-  "concept:vectors:blurb": "I vettori contengono un numero fisso di valori, accessibili tramite indice in tempo costante e modificabili sul posto con vector-set!."
+  "concept:vectors:blurb": "I vettori contengono un numero fisso di valori, accessibili tramite indice in tempo costante e modificabili sul posto con vector-set!.",
+  "concept:equality:name": "Uguaglianza",
+  "concept:equality:blurb": "I predicati di uguaglianza di Scheme: eq? per lo stesso oggetto, eqv? per lo stesso valore semplice, equal? per lo stesso contenuto, e =, char=? e string=? per un solo tipo di valore."
 }

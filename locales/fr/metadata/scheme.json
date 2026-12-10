@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "Tables de hachage",
   "concept:hash-tables:blurb": "Les tables de hachage R6RS associent des clés à des valeurs pour des recherches rapides, et elles sont modifiées sur place au moyen de procédures telles que hashtable-set!, hashtable-update! et hashtable-delete!.",
   "concept:vectors:name": "Vecteurs",
-  "concept:vectors:blurb": "Les vecteurs contiennent un nombre fixe de valeurs, accessibles par leur indice en temps constant, que l'on peut modifier sur place avec vector-set!."
+  "concept:vectors:blurb": "Les vecteurs contiennent un nombre fixe de valeurs, accessibles par leur indice en temps constant, que l'on peut modifier sur place avec vector-set!.",
+  "concept:equality:name": "Égalité",
+  "concept:equality:blurb": "Les prédicats d'égalité de Scheme : `eq?` pour le même objet, `eqv?` pour la même valeur simple, `equal?` pour le même contenu, et `=`, `char=?` et `string=?` pour un type de valeur donné."
 }

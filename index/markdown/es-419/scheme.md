@@ -410,6 +410,11 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Equality (Igualdad)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/es-419/content/40/09/5bd11cfa694fc8cf0db6b77028eb3da1d451.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/about.md)): [Latest](../../../locales/es-419/content/a3/c2/fc661100877a8c74460fef1fb0b13384867d.md)
+
 ### Hash Tables (Tablas hash)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/introduction.md)): [Latest](../../../locales/es-419/content/90/0c/f4f8a9e7919732b38c5ff3629602510a89df.md)

@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "হ্যাশ টেবিল",
   "concept:hash-tables:blurb": "R6RS হ্যাশ টেবিলে কী (key) থেকে মানে দ্রুত লুকআপ করা যায় এবং hashtable-set!, hashtable-update! ও hashtable-delete!-এর মতো প্রোসিডিউর দিয়ে সেগুলো ইন-প্লেস পরিবর্তন করা হয়।",
   "concept:vectors:name": "ভেক্টর",
-  "concept:vectors:blurb": "ভেক্টরে নির্দিষ্ট সংখ্যক মান রাখা যায়, যেগুলো ধ্রুবক সময়ে ইনডেক্স দিয়ে পাওয়া যায় এবং vector-set! দিয়ে সরাসরি পরিবর্তন করা যায়।"
+  "concept:vectors:blurb": "ভেক্টরে নির্দিষ্ট সংখ্যক মান রাখা যায়, যেগুলো ধ্রুবক সময়ে ইনডেক্স দিয়ে পাওয়া যায় এবং vector-set! দিয়ে সরাসরি পরিবর্তন করা যায়।",
+  "concept:equality:name": "সমতা",
+  "concept:equality:blurb": "Scheme-এর সমতার প্রেডিকেট: একই অবজেক্টের জন্য eq?, একই সাধারণ মানের জন্য eqv?, একই বিষয়বস্তুর জন্য equal?, আর এক ধরনের মানের জন্য =, char=? ও string=?."
 }

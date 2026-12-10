@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "Hash-Tabellen",
   "concept:hash-tables:blurb": "R6RS-Hash-Tabellen ordnen Schlüssel Werten zu und ermöglichen schnelles Nachschlagen; sie werden mit Prozeduren wie hashtable-set!, hashtable-update! und hashtable-delete! direkt an Ort und Stelle geändert.",
   "concept:vectors:name": "Vektoren",
-  "concept:vectors:blurb": "Vektoren speichern eine feste Anzahl von Werten, auf die man in konstanter Zeit über einen Index zugreifen und die man mit vector-set! direkt ändern kann."
+  "concept:vectors:blurb": "Vektoren speichern eine feste Anzahl von Werten, auf die man in konstanter Zeit über einen Index zugreifen und die man mit vector-set! direkt ändern kann.",
+  "concept:equality:name": "Gleichheit",
+  "concept:equality:blurb": "Schemes Gleichheitsprädikate: eq? für dasselbe Objekt, eqv? für denselben einfachen Wert, equal? für denselben Inhalt und =, char=? und string=? für einen einzelnen Werttyp."
 }

@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "哈希表",
   "concept:hash-tables:blurb": "R6RS 哈希表能把键映射到值，查找速度很快，还可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等过程就地修改。",
   "concept:vectors:name": "向量",
-  "concept:vectors:blurb": "向量保存固定数量的值，可以通过下标在常数时间内访问，并用 vector-set! 原地修改。"
+  "concept:vectors:blurb": "向量保存固定数量的值，可以通过下标在常数时间内访问，并用 vector-set! 原地修改。",
+  "concept:equality:name": "相等性",
+  "concept:equality:blurb": "Scheme 的相等性谓词：eq? 判断是否为同一个对象，eqv? 判断是否为同一个简单值，equal? 判断内容是否相同，而 =、char=? 和 string=? 用于比较同一类型的值。"
 }

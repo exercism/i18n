@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "ハッシュテーブル",
   "concept:hash-tables:blurb": "R6RSのハッシュテーブルはキーを値に対応させて高速に検索でき、`hashtable-set!`や`hashtable-update!`、`hashtable-delete!`などの手続きでその場で変更できます。",
   "concept:vectors:name": "ベクター",
-  "concept:vectors:blurb": "ベクターは決まった数の値を保持し、インデックスを指定すれば一定時間でアクセスでき、`vector-set!`を使えばその場で変更できます。"
+  "concept:vectors:blurb": "ベクターは決まった数の値を保持し、インデックスを指定すれば一定時間でアクセスでき、`vector-set!`を使えばその場で変更できます。",
+  "concept:equality:name": "等価性",
+  "concept:equality:blurb": "Schemeの等価述語には、同じオブジェクトかどうかを調べる`eq?`、同じ単純な値かどうかを調べる`eqv?`、同じ内容かどうかを調べる`equal?`、そして1種類の値だけを比較する`=`、`char=?`、`string=?`があります。"
 }

@@ -274,5 +274,7 @@
   "concept:hash-tables:name": "雜湊表",
   "concept:hash-tables:blurb": "R6RS 雜湊表會把鍵對應到值，查詢速度很快，而且可以用 hashtable-set!、hashtable-update! 和 hashtable-delete! 等程序就地修改。",
   "concept:vectors:name": "向量",
-  "concept:vectors:blurb": "向量可存放固定數量的值，能透過索引在常數時間內取得，並使用 vector-set! 就地修改。"
+  "concept:vectors:blurb": "向量可存放固定數量的值，能透過索引在常數時間內取得，並使用 vector-set! 就地修改。",
+  "concept:equality:name": "相等性",
+  "concept:equality:blurb": "Scheme 的相等性謂詞：eq? 用於同一個物件，eqv? 用於相同的簡單值，equal? 用於相同的內容，而 =、char=? 和 string=? 則用於同一種型別的值。"
 }
