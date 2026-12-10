@@ -381,5 +381,7 @@
   "exercise:say-numbers:blurb": "Dado un número del 0 al 999.999.999.999, escribe ese número con letras en inglés.",
   "exercise:say-numbers:source": "Una variación del JavaRanch CattleDrive, Assignment 4",
   "concept:basics:name": "Fundamentos",
-  "concept:basics:blurb": "Aprende los espacios en blanco significativos de MoonScript, las variables locales por defecto, las funciones flecha que devuelven de forma implícita, los paréntesis de llamada opcionales, la aritmética básica y las tablas de retorno de módulos."
+  "concept:basics:blurb": "Aprende los espacios en blanco significativos de MoonScript, las variables locales por defecto, las funciones flecha que devuelven de forma implícita, los paréntesis de llamada opcionales, la aritmética básica y las tablas de retorno de módulos.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Aprende los números de MoonScript y Lua 5.5, incluidos los enteros frente a los números decimales, los operadores de división, las actualizaciones compuestas, las operaciones bit a bit y la biblioteca math."
 }

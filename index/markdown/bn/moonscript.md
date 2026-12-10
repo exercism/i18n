@@ -612,6 +612,11 @@ This page is generated from [the index](../../json/bn/moonscript.json) by `scrip
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/bn/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
   - [`5af352db8d`](../../../locales/bn/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
 
+### Numbers (সংখ্যা)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/bn/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/bn/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
+
 ## Track docs
 
 ### ABOUT.md

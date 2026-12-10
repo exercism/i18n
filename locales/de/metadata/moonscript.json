@@ -381,5 +381,7 @@
   "exercise:say-numbers:blurb": "Schreibe eine Zahl von 0 bis 999.999.999.999 in englischen Wörtern aus.",
   "exercise:say-numbers:source": "Eine Variante des JavaRanch CattleDrive, Assignment 4",
   "concept:basics:name": "Grundlagen",
-  "concept:basics:blurb": "Lerne die signifikante Einrückung von MoonScript mit zwei Leerzeichen, standardmäßig lokale Variablen, Arrow-Funktionen mit impliziten Rückgabewerten, optionale runde Klammern beim Aufruf, die Grundrechenarten und Tabellen als Rückgabewert von Modulen kennen."
+  "concept:basics:blurb": "Lerne die signifikante Einrückung von MoonScript mit zwei Leerzeichen, standardmäßig lokale Variablen, Arrow-Funktionen mit impliziten Rückgabewerten, optionale runde Klammern beim Aufruf, die Grundrechenarten und Tabellen als Rückgabewert von Modulen kennen.",
+  "concept:numbers:name": "Zahlen",
+  "concept:numbers:blurb": "Lerne die Zahlen in MoonScript und Lua 5.5 kennen, darunter Ganzzahlen und Gleitkommazahlen, Divisionsoperatoren, zusammengesetzte Zuweisungen, bitweise Operationen und die Mathematikbibliothek."
 }

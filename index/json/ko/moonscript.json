@@ -3,6 +3,7 @@
   "locale": "ko",
   "names": {
     "concepts/basics": {"en":"Basics","ko":"기초"},
+    "concepts/numbers": {"en":"Numbers","ko":"숫자"},
     "docs/INSTALLATION.md": {"en":"Installing MoonScript locally","ko":"MoonScript 로컬 설치"},
     "docs/LEARNING.md": {"en":"How to learn MoonScript","ko":"MoonScript 학습 방법"},
     "docs/RESOURCES.md": {"en":"Useful MoonScript resources","ko":"유용한 MoonScript 자료"},
@@ -138,6 +139,8 @@
   "paths": {
     "concepts/basics/about.md": ["72a2a21272fd6cc42f54002c5a918766c7007fd9","5af352db8d120d88e0cf1d4e725e4959481e1207"],
     "concepts/basics/introduction.md": ["b718aa2bb77b9b7a09b5ee39553c67b2fba510a9","8d6f10a656a1066630ec80c437d70dff07247d8b"],
+    "concepts/numbers/about.md": ["cf736f1b028911a6db944b86f76586f394d44393"],
+    "concepts/numbers/introduction.md": ["8f07791760e1cc2d290ab81d89fd27681f99476a"],
     "docs/ABOUT.md": ["260cbc8e125953fde6638ebb4f0a884c061195ee"],
     "docs/INSTALLATION.md": ["a14750cacde98b9caec8eed303e66f337ba20da4"],
     "docs/LEARNING.md": ["bfcddfc76febd4f2b71ea9a6cee4ab92231c3308"],

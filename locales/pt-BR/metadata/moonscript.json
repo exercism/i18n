@@ -381,5 +381,7 @@
   "exercise:say-numbers:blurb": "Dado um número de 0 a 999.999.999.999, escreva esse número por extenso em inglês.",
   "exercise:say-numbers:source": "Uma variação do JavaRanch CattleDrive, Tarefa 4",
   "concept:basics:name": "Noções básicas",
-  "concept:basics:blurb": "Aprenda o espaço em branco significativo do MoonScript, variáveis locais por padrão, funções de seta com retorno implícito, parênteses opcionais em chamadas, aritmética básica e tabelas de retorno de módulos."
+  "concept:basics:blurb": "Aprenda o espaço em branco significativo do MoonScript, variáveis locais por padrão, funções de seta com retorno implícito, parênteses opcionais em chamadas, aritmética básica e tabelas de retorno de módulos.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Aprenda sobre números em MoonScript e Lua 5.5, incluindo inteiros versus números de ponto flutuante, operadores de divisão, atualizações compostas, operações bit a bit e a biblioteca matemática."
 }

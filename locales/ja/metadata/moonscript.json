@@ -381,5 +381,7 @@
   "exercise:say-numbers:blurb": "0から999,999,999,999までの数値が与えられたら、その数値を英語で書き表します。",
   "exercise:say-numbers:source": "JavaRanch CattleDriveのAssignment 4をアレンジしたもの",
   "concept:basics:name": "基本",
-  "concept:basics:blurb": "MoonScriptの、2スペースによる意味を持つインデント、デフォルトでローカルになる変数、暗黙的に値を返すアロー関数、省略できる呼び出しの括弧、基本的な算術、モジュールが返すテーブルを学びましょう。"
+  "concept:basics:blurb": "MoonScriptの、2スペースによる意味を持つインデント、デフォルトでローカルになる変数、暗黙的に値を返すアロー関数、省略できる呼び出しの括弧、基本的な算術、モジュールが返すテーブルを学びましょう。",
+  "concept:numbers:name": "数値",
+  "concept:numbers:blurb": "MoonScriptとLua 5.5の数値について、整数と浮動小数点数の違い、除算演算子、複合代入、ビット演算、mathライブラリを学びます。"
 }
