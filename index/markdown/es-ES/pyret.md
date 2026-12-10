@@ -76,7 +76,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 ### Collatz Conjecture (Conjetura de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/es-ES/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (El juego de la vida de Conway)
 
@@ -85,7 +86,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### D&D Character (Personaje de D&D)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/es-ES/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (Dardos)
@@ -160,7 +162,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### List Ops (Operaciones con arrays)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/es-ES/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -182,8 +185,10 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### Pascal's Triangle (Triángulo de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/es-ES/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/es-ES/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Números perfectos)
 
@@ -221,7 +226,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### Resistor Color Trio (Trío de colores de resistencia)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/es-ES/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Invertir un string)
 
@@ -239,8 +245,10 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/es-ES/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/es-ES/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifrado por rotación)
 
@@ -258,7 +266,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### Secret Handshake (Apretón de manos secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/es-ES/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series
@@ -267,7 +276,8 @@ This page is generated from [the index](../../json/es-ES/pyret.json) by `scripts
 
 ### Sieve (Criba)
 
-- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/es-ES/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/pyret/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Linked List (Lista enlazada simple)
