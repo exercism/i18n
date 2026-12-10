@@ -258,5 +258,7 @@
   "concept:strings:name": "Stringhe",
   "concept:strings:blurb": "Stringhe: letterali e sequenze di escape, lunghezza e sottostringhe, concatenazione e confronto di stringhe, modifica di maiuscole e minuscole, conversione tra numeri e stringhe.",
   "concept:symbols:name": "Simboli",
-  "concept:symbols:blurb": "I simboli sono nomi usati come valori: si quotano con ' e con quote, si confrontano con eq? e si convertono da e verso le stringhe."
+  "concept:symbols:blurb": "I simboli sono nomi usati come valori: si quotano con ' e con quote, si confrontano con eq? e si convertono da e verso le stringhe.",
+  "concept:chars:name": "Caratteri",
+  "concept:chars:blurb": "Caratteri: letterali come #\\a e #\\space, confronto, verifica e modifica di caratteri e punti di codice, e conversione tra stringhe e array di caratteri."
 }

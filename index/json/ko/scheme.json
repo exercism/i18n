@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","ko":"기초"},
     "concepts/booleans": {"en":"Booleans","ko":"불리언"},
+    "concepts/chars": {"en":"Chars","ko":"문자"},
     "concepts/conditionals": {"en":"Conditionals","ko":"조건문"},
     "concepts/lists": {"en":"Lists","ko":"배열"},
     "concepts/numbers": {"en":"Numbers","ko":"숫자"},
@@ -97,6 +98,8 @@
     "concepts/basics/introduction.md": ["54c024c7b84271f3756b6fd14e7cbe49b99f9cad"],
     "concepts/booleans/about.md": ["f8fb73214b562e4cbf3f9eea1a680f90702fdf40"],
     "concepts/booleans/introduction.md": ["63bbf12517a5d8f8f57f401276d3eb577461cc67"],
+    "concepts/chars/about.md": ["6d305600b9d45700e31e2828325c9541fd82150d"],
+    "concepts/chars/introduction.md": ["6057ce247151ee6725e2672a364f264253c0cf98"],
     "concepts/conditionals/about.md": ["a61e67c22a452dfc85f7fe238dfeb75112ad9c78"],
     "concepts/conditionals/introduction.md": ["d856aab14359950132f2580d1e96018844557746"],
     "concepts/lists/about.md": ["6f61ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b"],

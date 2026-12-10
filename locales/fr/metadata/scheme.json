@@ -258,5 +258,7 @@
   "concept:strings:name": "Chaînes de caractères",
   "concept:strings:blurb": "_Strings_ : littéraux et séquences d'échappement, longueur et sous-chaînes, concaténation et comparaison de _strings_, changement de casse et conversion entre nombres et _strings_.",
   "concept:symbols:name": "Symboles",
-  "concept:symbols:blurb": "Les symboles sont des noms utilisés comme valeurs : on les cite avec `'` et `quote`, on les compare avec `eq?`, et on convertit entre symboles et _strings_."
+  "concept:symbols:blurb": "Les symboles sont des noms utilisés comme valeurs : on les cite avec `'` et `quote`, on les compare avec `eq?`, et on convertit entre symboles et _strings_.",
+  "concept:chars:name": "Caractères",
+  "concept:chars:blurb": "Caractères : des littéraux comme #\\a et #\\space, comparer, tester et modifier des caractères, les points de code, et convertir entre des _strings_ et des tableaux de caractères."
 }

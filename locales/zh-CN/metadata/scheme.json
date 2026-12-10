@@ -258,5 +258,7 @@
   "concept:strings:name": "字符串",
   "concept:strings:blurb": "字符串：字面量与转义序列、长度与子串、拼接与比较、更改大小写，以及在数字与字符串之间相互转换。",
   "concept:symbols:name": "符号",
-  "concept:symbols:blurb": "符号是用作值的名字：用 ' 和 quote 来引用，用 eq? 比较符号，以及在符号和字符串之间相互转换。"
+  "concept:symbols:blurb": "符号是用作值的名字：用 ' 和 quote 来引用，用 eq? 比较符号，以及在符号和字符串之间相互转换。",
+  "concept:chars:name": "字符",
+  "concept:chars:blurb": "字符：诸如 #\\a 和 #\\space 的字面量，字符的比较、测试与修改，码点，以及字符串与字符数组之间的转换。"
 }

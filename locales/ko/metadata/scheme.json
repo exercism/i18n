@@ -258,5 +258,7 @@
   "concept:strings:name": "문자열",
   "concept:strings:blurb": "문자열: 리터럴과 이스케이프, 길이와 부분 문자열, 문자열 연결과 비교, 대소문자 변경, 숫자와 문자열 간 변환을 다뤄요.",
   "concept:symbols:name": "심볼",
-  "concept:symbols:blurb": "심볼은 값으로 쓰이는 이름으로, 작은따옴표 '와 quote로 인용하고, eq?로 심볼을 비교하며, 심볼과 문자열 사이를 변환해요."
+  "concept:symbols:blurb": "심볼은 값으로 쓰이는 이름으로, 작은따옴표 '와 quote로 인용하고, eq?로 심볼을 비교하며, 심볼과 문자열 사이를 변환해요.",
+  "concept:chars:name": "문자",
+  "concept:chars:blurb": "문자: #\\a와 #\\space 같은 리터럴, 문자 비교, 검사, 변경, 코드 포인트, 문자열과 문자 배열 사이의 변환을 다뤄요."
 }

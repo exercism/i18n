@@ -258,5 +258,7 @@
   "concept:strings:name": "文字列",
   "concept:strings:blurb": "文字列：リテラルとエスケープ、長さと部分文字列、文字列の連結と比較、大文字小文字の変換、数値と文字列の相互変換について扱います。",
   "concept:symbols:name": "シンボル",
-  "concept:symbols:blurb": "シンボルは値として使われる名前です。`'`と`quote`によるクォート、`eq?`によるシンボルの比較、シンボルと文字列の相互変換を扱います。"
+  "concept:symbols:blurb": "シンボルは値として使われる名前です。`'`と`quote`によるクォート、`eq?`によるシンボルの比較、シンボルと文字列の相互変換を扱います。",
+  "concept:chars:name": "文字",
+  "concept:chars:blurb": "文字：#\\aや#\\spaceのようなリテラル、文字の比較・検査・変更、コードポイント、文字列と文字の配列の相互変換。"
 }

@@ -258,5 +258,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "Strings: literais e sequências de escape, comprimento e substrings, junção e comparação de strings, alteração de maiúsculas e minúsculas e conversão entre números e strings.",
   "concept:symbols:name": "Símbolos",
-  "concept:symbols:blurb": "Símbolos são nomes usados como valores: citar com ' e quote, comparar símbolos com eq? e converter entre símbolos e strings."
+  "concept:symbols:blurb": "Símbolos são nomes usados como valores: citar com ' e quote, comparar símbolos com eq? e converter entre símbolos e strings.",
+  "concept:chars:name": "Caracteres",
+  "concept:chars:blurb": "Caracteres: literais como #\\a e #\\space, comparação, teste e alteração de caracteres, pontos de código e conversão entre strings e listas de caracteres."
 }

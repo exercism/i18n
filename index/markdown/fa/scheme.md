@@ -395,6 +395,11 @@ This page is generated from [the index](../../json/fa/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/fa/content/63/bb/f12517a5d8f8f57f401276d3eb577461cc67.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/fa/content/f8/fb/73214b562e4cbf3f9eea1a680f90702fdf40.md)
 
+### Chars (نویسه)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/chars/introduction.md)): [Latest](../../../locales/fa/content/60/57/ce247151ee6725e2672a364f264253c0cf98.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/chars/about.md)): [Latest](../../../locales/fa/content/6d/30/5600b9d45700e31e2828325c9541fd82150d.md)
+
 ### Conditionals (دستورهای شرطی)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/fa/content/d8/56/aab14359950132f2580d1e96018844557746.md)
