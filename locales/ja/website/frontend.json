@@ -342,8 +342,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Insiderになると、すべての演習で会話が無制限になります。",
     "insidersUpsellModal.fundedByDonations": "Exercismは寄付によって運営されています。月々の<strong>{{amount}}</strong>がExercismを誰にとっても無料に保ち、AIアシスタント、ダークモード、広告なしの体験などをアンロックします。",
     "insidersUpsellModal.changeOrCancel": "寄付は設定からいつでも変更・解約できます。",
-    "insidersUpsellModal.becomeAnInsider": "Insiderになる",
-    "insidersUpsellModal.broughtStraightBack": "その後はすぐにこの演習に戻ります。入力した内容は自動的に保存されます。",
     "insidersUpsellModal.youreAnInsider": "Insiderになりました！💙",
     "insidersUpsellModal.thankYouForSupporting": "Exercismを支援していただきありがとうございます。すべての演習でAIアシスタントが使えるようになり、ダークモード、広告なしの体験、その他Insidersでアンロックされる特典もすべて利用できます。"
   },

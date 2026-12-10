@@ -3689,10 +3689,6 @@
         }
       }
     },
-    "join": {
-      "title": "成为 Insider",
-      "message_html": "Exercism 靠捐款维持运营。你每月捐出的<strong>$10</strong>能让 Exercism 对所有人保持免费，并解锁 AI 助手、深色模式、无广告体验等更多功能。"
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "正在等待你的支付服务商确认。"

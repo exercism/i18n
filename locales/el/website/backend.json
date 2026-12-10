@@ -3807,10 +3807,6 @@
         }
       }
     },
-    "join": {
-      "title": "Γίνε Insider",
-      "message_html": "Το Exercism χρηματοδοτείται από δωρεές. Τα <strong>10 $</strong> σου τον μήνα κρατούν το Exercism δωρεάν για όλους και ξεκλειδώνουν τον AI Assistant, τη σκοτεινή λειτουργία, εμπειρία χωρίς διαφημίσεις και άλλα πολλά."
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "Αναμονή για επιβεβαίωση από τον πάροχο πληρωμών σου."

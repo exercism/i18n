@@ -3787,10 +3787,6 @@
         }
       }
     },
-    "join": {
-      "title": "Insider가 되어 보세요",
-      "message_html": "Exercism은 후원으로 운영돼요. 매달 <strong>10달러</strong>의 후원이 Exercism을 모두에게 무료로 유지해 주고, AI 어시스턴트, 다크 모드, 광고 없는 환경 등 다양한 혜택을 열어줘요."
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "결제 제공업체의 확인을 기다리고 있어요."

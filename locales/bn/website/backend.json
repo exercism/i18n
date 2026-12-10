@@ -4033,10 +4033,6 @@
         }
       }
     },
-    "join": {
-      "title": "একজন Insider হোন",
-      "message_html": "Exercism চলে দানের টাকায়। আপনার মাসিক <strong>$10</strong> Exercism-কে সবার জন্য বিনামূল্যে রাখে, আর খুলে দেয় AI অ্যাসিস্ট্যান্ট, ডার্ক মোড, বিজ্ঞাপনমুক্ত অভিজ্ঞতা সহ আরও অনেক কিছু।"
-    },
     "payment_pending": {
       "insiders_title": "Exercism Insiders",
       "payment_pending_message": "আপনার পেমেন্ট প্রোভাইডারের কাছ থেকে নিশ্চিতকরণের জন্য অপেক্ষা করা হচ্ছে।"

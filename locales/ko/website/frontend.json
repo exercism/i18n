@@ -159,8 +159,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "Insider가 되어 모든 연습 문제에서 대화를 무제한으로 나눠요.",
     "insidersUpsellModal.fundedByDonations": "Exercism은 후원으로 운영돼요. 매달 <strong>{{amount}}</strong>을 후원하면 Exercism이 모두에게 무료로 계속되고, AI 어시스턴트, 다크 모드, 광고 없는 환경 등 다양한 혜택이 열려요.",
     "insidersUpsellModal.changeOrCancel": "후원은 설정에서 언제든 변경하거나 취소할 수 있어요.",
-    "insidersUpsellModal.becomeAnInsider": "Insider 되기",
-    "insidersUpsellModal.broughtStraightBack": "완료하면 곧바로 이 연습 문제로 돌아와요. 작성 중인 내용은 입력하는 대로 저장돼요.",
     "insidersUpsellModal.youreAnInsider": "Insider가 되셨어요! 💙",
     "insidersUpsellModal.thankYouForSupporting": "Exercism을 후원해 주셔서 감사해요. 이제 모든 연습 문제에서 AI 어시스턴트가 열리고, 다크 모드, 광고 없는 환경 등 Insiders가 제공하는 모든 혜택을 이용할 수 있어요.",
     "insidersUpsellModal.receiptInYourInbox": "곧 받은 편지함으로 영수증을 보내드릴게요.",

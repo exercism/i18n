@@ -676,8 +676,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "成为 Insider，在每道练习上不限次数地对话。",
     "insidersUpsellModal.fundedByDonations": "Exercism 依靠捐赠运营。你每月捐赠 <strong>{{amount}}</strong>，就能让 Exercism 对所有人保持免费，并解锁 AI 助手、深色模式、无广告体验等更多内容。",
     "insidersUpsellModal.changeOrCancel": "你可以随时在设置中更改或取消捐赠。",
-    "insidersUpsellModal.becomeAnInsider": "成为 Insider",
-    "insidersUpsellModal.broughtStraightBack": "之后会直接回到这道练习；你输入的内容会边写边保存。",
     "insidersUpsellModal.youreAnInsider": "你已经是 Insider 了！💙",
     "insidersUpsellModal.thankYouForSupporting": "感谢你支持 Exercism。每道练习的 AI 助手都已解锁，同时还解锁了深色模式、无广告体验，以及 Insiders 带来的其他全部权益。",
     "insidersUpsellModal.receiptInYourInbox": "我们很快会把收据发到你的邮箱。",

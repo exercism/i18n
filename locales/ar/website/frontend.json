@@ -1196,8 +1196,6 @@
     "insidersUpsellModal.becomeAnInsiderFor": "كن من Insiders للحصول على محادثات بلا حدود في كل تمرين.",
     "insidersUpsellModal.fundedByDonations": "يُموَّل Exercism من التبرعات. تبرعك البالغ <strong>{{amount}}</strong> شهريًا يحافظ على مجانية Exercism للجميع، ويفتح لك المساعد الذكي والوضع الداكن وتجربة بدون إعلانات والمزيد.",
     "insidersUpsellModal.changeOrCancel": "يمكنك تغيير تبرعك أو إلغاؤه في أي وقت من الإعدادات.",
-    "insidersUpsellModal.becomeAnInsider": "كن من Insiders",
-    "insidersUpsellModal.broughtStraightBack": "ستعود مباشرة إلى هذا التمرين بعد ذلك؛ فعملك يُحفظ أثناء الكتابة.",
     "insidersUpsellModal.youreAnInsider": "أنت من Insiders! 💙",
     "insidersUpsellModal.thankYouForSupporting": "شكرًا لك على دعمك لمنصة Exercism. المساعد الذكي الخاص بك متاح في كل تمرين، إلى جانب الوضع الداكن وتجربة بدون إعلانات وكل ما تفتحه عضوية Insiders.",
     "assistantChatPanel.stuckAskYourAiAssistant": "واجهت صعوبة؟ اسأل مساعد الذكاء الاصطناعي",

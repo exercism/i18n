@@ -3146,10 +3146,6 @@
           "description": "Por último, mas não menos importante, ajudas a manter o Exercism vivo! Sem o teu apoio, não conseguimos pagar os servidores nem a nossa equipa. Obrigado por retribuíres e apoiares a educação gratuita 💙"
         }
       }
-    },
-    "join": {
-      "title": "Torna-te Insider",
-      "message_html": "O Exercism é financiado por donativos. Os teus <strong>$10</strong> por mês mantêm o Exercism gratuito para todos e desbloqueiam o Assistente de IA, o modo escuro, uma experiência sem anúncios e muito mais."
     }
   },
   "jiki": {
