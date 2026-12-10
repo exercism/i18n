@@ -393,5 +393,7 @@
   "concept:sequences:name": "التسلسلات",
   "concept:sequences:blurb": "تعرّف على جداول التسلسلات في MoonScript التي يبدأ فهرستها من 1، وعلى عامل الطول `#`، والتقطيع الذي يشمل الطرفين، ومكتبة الجداول في Lua 5.5.",
   "concept:loops:name": "الحلقات",
-  "concept:loops:blurb": "تعلّم حلقات `while` في MoonScript، وحلقات `for` العددية، والتكرار على متتالية باستخدام `*`، و`break` و`continue`، ومتغيرات الحلقة للقراءة فقط في Lua 5.5."
+  "concept:loops:blurb": "تعلّم حلقات `while` في MoonScript، وحلقات `for` العددية، والتكرار على متتالية باستخدام `*`، و`break` و`continue`، ومتغيرات الحلقة للقراءة فقط في Lua 5.5.",
+  "concept:functions:name": "الدوال",
+  "concept:functions:blurb": "تعلّم قيم المعاملات الافتراضية في MoonScript، وإرجاع قيم متعددة، والوسائط المتغيرة (...)، والإرجاع المبكر الصريح."
 }

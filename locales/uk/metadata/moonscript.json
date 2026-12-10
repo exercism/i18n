@@ -393,5 +393,7 @@
   "concept:sequences:name": "Послідовності",
   "concept:sequences:blurb": "Опануймо таблиці послідовностей MoonScript з індексацією від 1, оператор довжини #, зрізи, що включають обидві межі, і бібліотеку таблиць Lua 5.5.",
   "concept:loops:name": "Цикли",
-  "concept:loops:blurb": "Вивчімо цикли while у MoonScript, числові цикли for, ітерацію послідовності через *, break, continue та змінні циклу, доступні лише для читання, у Lua 5.5."
+  "concept:loops:blurb": "Вивчімо цикли while у MoonScript, числові цикли for, ітерацію послідовності через *, break, continue та змінні циклу, доступні лише для читання, у Lua 5.5.",
+  "concept:functions:name": "Функції",
+  "concept:functions:blurb": "Розгляньмо типові значення параметрів у MoonScript, кілька повернених значень, варіативні аргументи (...) й явне дострокове повернення."
 }

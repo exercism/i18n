@@ -393,5 +393,7 @@
   "concept:sequences:name": "Sequenze",
   "concept:sequences:blurb": "Impara le tabelle sequenza di MoonScript indicizzate a partire da 1, l'operatore di lunghezza #, lo slicing inclusivo e la libreria delle tabelle di Lua 5.5.",
   "concept:loops:name": "Cicli",
-  "concept:loops:blurb": "Impara i cicli while di MoonScript, i cicli for numerici, l'iterazione delle sequenze con *, break, continue e le variabili di ciclo in sola lettura di Lua 5.5."
+  "concept:loops:blurb": "Impara i cicli while di MoonScript, i cicli for numerici, l'iterazione delle sequenze con *, break, continue e le variabili di ciclo in sola lettura di Lua 5.5.",
+  "concept:functions:name": "Funzioni",
+  "concept:functions:blurb": "Impara i valori predefiniti dei parametri, i valori restituiti multipli, gli argomenti variadici (...) e il ritorno anticipato esplicito in MoonScript."
 }

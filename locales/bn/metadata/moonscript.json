@@ -393,5 +393,7 @@
   "concept:sequences:name": "সিকোয়েন্স",
   "concept:sequences:blurb": "MoonScript-এর ১-ভিত্তিক সিকোয়েন্স টেবিল, # লেংথ অপারেটর, ইনক্লুসিভ স্লাইসিং এবং Lua 5.5 টেবিল লাইব্রেরি শিখুন।",
   "concept:loops:name": "লুপ",
-  "concept:loops:blurb": "MoonScript-এর while লুপ, numeric for লুপ, * দিয়ে সিকোয়েন্স ইটারেশন, break, continue এবং Lua 5.5-এর রিড-অনলি লুপ ভ্যারিয়েবল শিখুন।"
+  "concept:loops:blurb": "MoonScript-এর while লুপ, numeric for লুপ, * দিয়ে সিকোয়েন্স ইটারেশন, break, continue এবং Lua 5.5-এর রিড-অনলি লুপ ভ্যারিয়েবল শিখুন।",
+  "concept:functions:name": "ফাংশন",
+  "concept:functions:blurb": "MoonScript-এর ডিফল্ট প্যারামিটার মান, একাধিক রিটার্ন ভ্যালু, ভ্যারিয়াডিক আর্গুমেন্ট (...) এবং স্পষ্ট আর্লি রিটার্ন শিখুন।"
 }

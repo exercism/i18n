@@ -393,5 +393,7 @@
   "concept:sequences:name": "Sequenzen",
   "concept:sequences:blurb": "Lerne die 1-basierten Sequenztabellen von MoonScript, den Längenoperator #, inklusive Slicing und die Tabellenbibliothek von Lua 5.5 kennen.",
   "concept:loops:name": "Schleifen",
-  "concept:loops:blurb": "Lerne in MoonScript while-Schleifen, numerische for-Schleifen, die Iteration über Sequenzen mit *, break, continue und schreibgeschützte Schleifenvariablen in Lua 5.5 kennen."
+  "concept:loops:blurb": "Lerne in MoonScript while-Schleifen, numerische for-Schleifen, die Iteration über Sequenzen mit *, break, continue und schreibgeschützte Schleifenvariablen in Lua 5.5 kennen.",
+  "concept:functions:name": "Funktionen",
+  "concept:functions:blurb": "Lerne in MoonScript Standardwerte für Parameter, mehrere Rückgabewerte, Argumente mit variabler Anzahl (...) und wie du explizit vorzeitig zurückkehrst."
 }

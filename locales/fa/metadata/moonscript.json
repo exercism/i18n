@@ -393,5 +393,7 @@
   "concept:sequences:name": "دنباله",
   "concept:sequences:blurb": "با جدول‌های دنباله‌ی مبتنی بر یک در MoonScript، عملگر طول `#`، برش شامل هر دو انتها و کتابخانه‌ی جدول Lua 5.5 آشنا شوید.",
   "concept:loops:name": "حلقه",
-  "concept:loops:blurb": "حلقه‌های `while`، حلقه‌های `for` عددی، پیمایش دنباله با `*`، `break`، `continue` و متغیرهای فقط‌خواندنی حلقه را در MoonScript یاد بگیرید."
+  "concept:loops:blurb": "حلقه‌های `while`، حلقه‌های `for` عددی، پیمایش دنباله با `*`، `break`، `continue` و متغیرهای فقط‌خواندنی حلقه را در MoonScript یاد بگیرید.",
+  "concept:functions:name": "تابع",
+  "concept:functions:blurb": "مقادیر پیش‌فرض پارامترها، چند مقدار بازگشتی، آرگومان‌های متغیر (...) و بازگشت صریح و زودهنگام را در MoonScript یاد بگیرید."
 }

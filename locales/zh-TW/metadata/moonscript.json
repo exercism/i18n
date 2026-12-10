@@ -393,5 +393,7 @@
   "concept:sequences:name": "序列",
   "concept:sequences:blurb": "學習 MoonScript 以 1 為起始的序列表、`#`長度運算子、包含兩端的切片，以及 Lua 5.5 的 table 函式庫。",
   "concept:loops:name": "迴圈",
-  "concept:loops:blurb": "認識 MoonScript 的 `while`迴圈、數值`for`迴圈、* 序列疊代、`break`、`continue`，以及 Lua 5.5 的唯讀迴圈變數。"
+  "concept:loops:blurb": "認識 MoonScript 的 `while`迴圈、數值`for`迴圈、* 序列疊代、`break`、`continue`，以及 Lua 5.5 的唯讀迴圈變數。",
+  "concept:functions:name": "函式",
+  "concept:functions:blurb": "學習 MoonScript 的預設參數值、多重回傳值、可變數量引數（...），以及明確的提前回傳。"
 }

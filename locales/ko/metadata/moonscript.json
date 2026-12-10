@@ -393,5 +393,7 @@
   "concept:sequences:name": "시퀀스",
   "concept:sequences:blurb": "MoonScript의 1부터 시작하는 시퀀스 테이블, # 길이 연산자, 끝을 포함하는 슬라이싱, Lua 5.5 테이블 라이브러리를 배워요.",
   "concept:loops:name": "루프",
-  "concept:loops:blurb": "MoonScript의 while문, 숫자 for문, * 시퀀스 반복, break, continue, Lua 5.5의 읽기 전용 루프 변수를 배워요."
+  "concept:loops:blurb": "MoonScript의 while문, 숫자 for문, * 시퀀스 반복, break, continue, Lua 5.5의 읽기 전용 루프 변수를 배워요.",
+  "concept:functions:name": "함수",
+  "concept:functions:blurb": "MoonScript의 매개변수 기본값, 여러 개의 반환값, 가변 인자(...), 명시적 조기 반환을 배워요."
 }

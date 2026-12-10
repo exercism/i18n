@@ -622,6 +622,11 @@ This page is generated from [the index](../../json/el/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/el/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/el/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
 
+### Functions (Συναρτήσεις)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/introduction.md)): [Latest](../../../locales/el/content/5b/e4/39cfba38f00e4bda52a240ae9266dc48b6df.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/about.md)): [Latest](../../../locales/el/content/33/fd/73af479b98d551834a2a867ed3fe1bca9623.md)
+
 ### Loops (Βρόχοι)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/el/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)

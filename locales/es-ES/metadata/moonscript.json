@@ -393,5 +393,7 @@
   "concept:sequences:name": "Secuencias",
   "concept:sequences:blurb": "Aprende las tablas de secuencia de MoonScript, que empiezan en 1, el operador de longitud #, el slicing inclusivo y la biblioteca de tablas de Lua 5.5.",
   "concept:loops:name": "Bucles",
-  "concept:loops:blurb": "Aprende los bucles while de MoonScript, los bucles for numéricos, la iteración de secuencias con *, break, continue y las variables de bucle de solo lectura de Lua 5.5."
+  "concept:loops:blurb": "Aprende los bucles while de MoonScript, los bucles for numéricos, la iteración de secuencias con *, break, continue y las variables de bucle de solo lectura de Lua 5.5.",
+  "concept:functions:name": "Funciones",
+  "concept:functions:blurb": "Aprende a usar valores predeterminados en los parámetros, a devolver varios valores, a trabajar con argumentos variádicos (...) y a devolver un valor antes de tiempo de forma explícita en MoonScript."
 }

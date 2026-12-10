@@ -393,5 +393,7 @@
   "concept:sequences:name": "Sequências",
   "concept:sequences:blurb": "Aprenda as tabelas de sequência do MoonScript indexadas a partir de 1, o operador de comprimento #, o fatiamento inclusivo e a biblioteca de tabelas do Lua 5.5.",
   "concept:loops:name": "Laços",
-  "concept:loops:blurb": "Aprenda laços while em MoonScript, laços for numéricos, iteração de sequências com *, break, continue e variáveis de laço somente leitura do Lua 5.5."
+  "concept:loops:blurb": "Aprenda laços while em MoonScript, laços for numéricos, iteração de sequências com *, break, continue e variáveis de laço somente leitura do Lua 5.5.",
+  "concept:functions:name": "Funções",
+  "concept:functions:blurb": "Aprenda valores padrão de parâmetros, múltiplos valores de retorno, argumentos variádicos (...) e retorno antecipado explícito em MoonScript."
 }

@@ -393,5 +393,7 @@
   "concept:sequences:name": "Szekvenciák",
   "concept:sequences:blurb": "Ismerd meg a MoonScript 1-alapú szekvenciatábláit, a # hosszoperátort, a mindkét végpontot tartalmazó szeletelést és a Lua 5.5 táblakönyvtárát.",
   "concept:loops:name": "Ciklusok",
-  "concept:loops:blurb": "Ismerd meg a MoonScript while ciklusait, numerikus for ciklusait, a * szekvenciaiterációt, a break és a continue utasítást, valamint a Lua 5.5 csak olvasható ciklusváltozóit."
+  "concept:loops:blurb": "Ismerd meg a MoonScript while ciklusait, numerikus for ciklusait, a * szekvenciaiterációt, a break és a continue utasítást, valamint a Lua 5.5 csak olvasható ciklusváltozóit.",
+  "concept:functions:name": "Függvények",
+  "concept:functions:blurb": "Ismerd meg a MoonScript alapértelmezett paraméterértékeit, a több visszatérési értéket, a variadikus argumentumokat (...) és a kifejezett korai visszatérést."
 }

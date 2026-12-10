@@ -393,5 +393,7 @@
   "concept:sequences:name": "Séquences",
   "concept:sequences:blurb": "Découvre les tables de séquences de MoonScript, indexées à partir de 1, l'opérateur de longueur `#`, le découpage inclusif et la bibliothèque de tables de Lua 5.5.",
   "concept:loops:name": "Boucles",
-  "concept:loops:blurb": "Apprends les boucles while de MoonScript, les boucles for numériques, l'itération sur les séquences avec *, break, continue, ainsi que les variables de boucle en lecture seule de Lua 5.5."
+  "concept:loops:blurb": "Apprends les boucles while de MoonScript, les boucles for numériques, l'itération sur les séquences avec *, break, continue, ainsi que les variables de boucle en lecture seule de Lua 5.5.",
+  "concept:functions:name": "Fonctions",
+  "concept:functions:blurb": "Apprends les valeurs par défaut des paramètres en MoonScript, les valeurs de retour multiples, les arguments variadiques (...) et le retour anticipé explicite."
 }

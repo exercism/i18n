@@ -393,5 +393,7 @@
   "concept:sequences:name": "अनुक्रम",
   "concept:sequences:blurb": "MoonScript में 1 से शुरू होने वाली सीक्वेंस टेबल, # लंबाई ऑपरेटर, दोनों सिरों सहित स्लाइसिंग और Lua 5.5 की टेबल लाइब्रेरी के बारे में सीखिए।",
   "concept:loops:name": "लूप",
-  "concept:loops:blurb": "MoonScript के while लूप, संख्यात्मक for लूप, * सीक्वेंस इटरेशन, break, continue और Lua 5.5 के रीड-ओनली लूप वेरिएबलो के बारे में सीखिए।"
+  "concept:loops:blurb": "MoonScript के while लूप, संख्यात्मक for लूप, * सीक्वेंस इटरेशन, break, continue और Lua 5.5 के रीड-ओनली लूप वेरिएबलो के बारे में सीखिए।",
+  "concept:functions:name": "फंक्शन",
+  "concept:functions:blurb": "MoonScript में डिफ़ॉल्ट पैरामीटर वैल्यू, एक से अधिक रिटर्न वैल्यू, वेरिएडिक आर्गुमेंट (...) और स्पष्ट रूप से समय से पहले लौटना सीखिए।"
 }
