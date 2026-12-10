@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "Τοπικά ονόματα με let, let* και εσωτερικό define, καθώς και η εμβέλεια στην οποία υπάρχει κάθε όνομα.",
   "concept:lambda:name": "Λάμδα",
-  "concept:lambda:blurb": "Ανώνυμες διαδικασίες με lambda: διαδικασίες ως τιμές, διαδικασίες που δέχονται και επιστρέφουν διαδικασίες, και closures που θυμούνται πού δημιουργήθηκαν."
+  "concept:lambda:blurb": "Ανώνυμες διαδικασίες με lambda: διαδικασίες ως τιμές, διαδικασίες που δέχονται και επιστρέφουν διαδικασίες, και closures που θυμούνται πού δημιουργήθηκαν.",
+  "concept:higher-order-procedures:name": "Διαδικασίες Ανώτερης Τάξης",
+  "concept:higher-order-procedures:blurb": "Ενσωματωμένες διαδικασίες ανώτερης τάξης που δουλεύουν πάνω σε μια λίστα: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right και apply."
 }

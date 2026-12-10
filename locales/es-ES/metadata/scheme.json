@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "Nombres locales con let, let* y define interno, y el scope en el que existe cada nombre.",
   "concept:lambda:name": "Lambda",
-  "concept:lambda:blurb": "Procedimientos anónimos con lambda: procedimientos como valores, procedimientos que reciben y devuelven procedimientos, y clausuras que recuerdan dónde se crearon."
+  "concept:lambda:blurb": "Procedimientos anónimos con lambda: procedimientos como valores, procedimientos que reciben y devuelven procedimientos, y clausuras que recuerdan dónde se crearon.",
+  "concept:higher-order-procedures:name": "Procedimientos de orden superior",
+  "concept:higher-order-procedures:blurb": "Procedimientos de orden superior integrados que trabajan sobre un array: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right y apply."
 }

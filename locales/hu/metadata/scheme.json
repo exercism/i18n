@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "Helyi nevek a let, a let* és a belső define segítségével, és hogy az egyes nevek milyen scope-ban léteznek.",
   "concept:lambda:name": "Lambda",
-  "concept:lambda:blurb": "Névtelen eljárások a lambda segítségével: eljárások mint értékek, eljárások, amelyek eljárásokat fogadnak és adnak vissza, valamint closure-ök, amelyek emlékeznek arra, hogy hol hozták létre őket."
+  "concept:lambda:blurb": "Névtelen eljárások a lambda segítségével: eljárások mint értékek, eljárások, amelyek eljárásokat fogadnak és adnak vissza, valamint closure-ök, amelyek emlékeznek arra, hogy hol hozták létre őket.",
+  "concept:higher-order-procedures:name": "Magasabb rendű eljárások",
+  "concept:higher-order-procedures:blurb": "Beépített magasabb rendű eljárások, amelyek egy listán mennek végig: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right és apply."
 }

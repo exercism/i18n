@@ -405,10 +405,16 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-ES/content/d8/56/aab14359950132f2580d1e96018844557746.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-ES/content/a6/1e/67c22a452dfc85f7fe238dfeb75112ad9c78.md)
 
+### Higher-Order Procedures (Procedimientos de orden superior)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/higher-order-procedures/introduction.md)): [Latest](../../../locales/es-ES/content/cb/2c/2b5427bc3c8ad3af8343176d0fd47f0dd009.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/higher-order-procedures/about.md)): [Latest](../../../locales/es-ES/content/32/81/a473018798207cd7620f18d761a4e7863315.md)
+
 ### Lambda
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/introduction.md)): [Latest](../../../locales/es-ES/content/ad/35/52b81ca751072fc25fda235e50601212a5ed.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/about.md)): [Latest](../../../locales/es-ES/content/51/19/c2e9bd40208bab3c695acdd244ca26e860c4.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/about.md)): [Latest](../../../locales/es-ES/content/17/6b/7c93aee93a4a5aab5c6333d6195646e35f1f.md)
+  - [`5119c2e9bd`](../../../locales/es-ES/content/51/19/c2e9bd40208bab3c695acdd244ca26e860c4.md)
 
 ### Let
 
@@ -428,7 +434,8 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 ### Recursion (Recursión)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/es-ES/content/b5/ac/a245920deea4a0bda2bd8133a373cd1e542d.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/es-ES/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/es-ES/content/da/9b/1329bdbbae10cd9a2d4ea7c719dbd579e90a.md)
+  - [`35082f135d`](../../../locales/es-ES/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
 
 ### Strings
 

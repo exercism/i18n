@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "Les noms locaux créés avec `let`, `let*` et les `define` internes, ainsi que la portée dans laquelle chaque nom existe.",
   "concept:lambda:name": "Lambda",
-  "concept:lambda:blurb": "Des procédures anonymes avec lambda : des procédures comme valeurs, des procédures qui prennent et renvoient des procédures, et des fermetures qui se souviennent de l'endroit où elles ont été créées."
+  "concept:lambda:blurb": "Des procédures anonymes avec lambda : des procédures comme valeurs, des procédures qui prennent et renvoient des procédures, et des fermetures qui se souviennent de l'endroit où elles ont été créées.",
+  "concept:higher-order-procedures:name": "Procédures d'ordre supérieur",
+  "concept:higher-order-procedures:blurb": "Des procédures d'ordre supérieur intégrées qui parcourent une liste : map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right et apply."
 }

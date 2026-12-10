@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "使用 let、let* 和內部 define 建立區域名稱，並認識每個名稱存在的作用域。",
   "concept:lambda:name": "匿名函式",
-  "concept:lambda:blurb": "使用 lambda 的匿名程序：把程序當成值、接受並回傳程序的程序，以及會記住自己是在哪裡建立的閉包。"
+  "concept:lambda:blurb": "使用 lambda 的匿名程序：把程序當成值、接受並回傳程序的程序，以及會記住自己是在哪裡建立的閉包。",
+  "concept:higher-order-procedures:name": "高階程序",
+  "concept:higher-order-procedures:blurb": "內建的高階程序，能逐一處理陣列：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 與 apply。"
 }

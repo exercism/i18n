@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "`let`、`let*`、内部`define`を使ったローカル名と、それぞれの名前が存在するスコープについて学びます。",
   "concept:lambda:name": "ラムダ",
-  "concept:lambda:blurb": "`lambda`による無名手続きでは、手続きを値として扱うこと、手続きを受け取ったり返したりする手続き、そして作られた場所を覚えているクロージャを扱います。"
+  "concept:lambda:blurb": "`lambda`による無名手続きでは、手続きを値として扱うこと、手続きを受け取ったり返したりする手続き、そして作られた場所を覚えているクロージャを扱います。",
+  "concept:higher-order-procedures:name": "高階手続き",
+  "concept:higher-order-procedures:blurb": "リストを操作する組み込みの高階手続きとして、`map`、`for-each`、`filter`、`partition`、`find`、`for-all`、`exists`、`fold-left`、`fold-right`、`apply`があります。"
 }

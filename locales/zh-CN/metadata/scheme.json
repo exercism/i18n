@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "用 let、let* 和内部 define 定义的局部名称，以及每个名称所在的作用域。",
   "concept:lambda:name": "Lambda",
-  "concept:lambda:blurb": "使用 lambda 的匿名过程：过程可以作为值，过程可以接受并返回过程，闭包会记住自己创建的位置。"
+  "concept:lambda:blurb": "使用 lambda 的匿名过程：过程可以作为值，过程可以接受并返回过程，闭包会记住自己创建的位置。",
+  "concept:higher-order-procedures:name": "高阶过程",
+  "concept:higher-order-procedures:blurb": "内置的高阶过程能逐个处理数组：map、for-each、filter、partition、find、for-all、exists、fold-left、fold-right 和 apply。"
 }

@@ -264,5 +264,7 @@
   "concept:let:name": "Let",
   "concept:let:blurb": "الأسماء المحلية عبر `let` و`let*` و`define` الداخلية، والنطاق الذي يوجد فيه كل اسم.",
   "concept:lambda:name": "لامبدا",
-  "concept:lambda:blurb": "إجراءات مجهولة باستخدام `lambda`: الإجراءات كقيم، وإجراءات تقبل إجراءات وتُرجع إجراءات، وإغلاقات تتذكر المكان الذي أُنشئت فيه."
+  "concept:lambda:blurb": "إجراءات مجهولة باستخدام `lambda`: الإجراءات كقيم، وإجراءات تقبل إجراءات وتُرجع إجراءات، وإغلاقات تتذكر المكان الذي أُنشئت فيه.",
+  "concept:higher-order-procedures:name": "الإجراءات عالية الرتبة",
+  "concept:higher-order-procedures:blurb": "إجراءات مدمجة عالية الرتبة تعمل على مصفوفة: map، for-each، filter، partition، find، for-all، exists، fold-left، fold-right و apply."
 }
