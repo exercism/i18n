@@ -397,5 +397,7 @@
   "concept:functions:name": "関数",
   "concept:functions:blurb": "MoonScriptのデフォルト引数の値、複数の戻り値、可変長引数（`...`）、明示的な早期リターンについて学びます。",
   "concept:key-value-tables:name": "キーと値のテーブル",
-  "concept:key-value-tables:blurb": "MoonScriptのキーと値のテーブル、`:var`による省略表記、計算されたキー、`nil`による削除、入れ子のテーブル、`next`を使った空かどうかの確認について学びます。"
+  "concept:key-value-tables:blurb": "MoonScriptのキーと値のテーブル、`:var`による省略表記、計算されたキー、`nil`による削除、入れ子のテーブル、`next`を使った空かどうかの確認について学びます。",
+  "concept:error-handling:name": "エラー処理",
+  "concept:error-handling:blurb": "`error`、`assert`、`pcall`、`xpcall`、`debug.traceback`、そして`nil`と`err`を返す書き方を使って、LuaとMoonScriptのエラー処理を学びましょう。"
 }

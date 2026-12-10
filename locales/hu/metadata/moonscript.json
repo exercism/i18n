@@ -397,5 +397,7 @@
   "concept:functions:name": "Függvények",
   "concept:functions:blurb": "Ismerd meg a MoonScript alapértelmezett paraméterértékeit, a több visszatérési értéket, a variadikus argumentumokat (...) és a kifejezett korai visszatérést.",
   "concept:key-value-tables:name": "Kulcs-érték táblák",
-  "concept:key-value-tables:blurb": "Ismerd meg a MoonScript kulcs-érték tábláit, a :var rövidítést, a számított kulcsokat, az értékek nil-lel való törlését, az egymásba ágyazott táblákat és a next függvénnyel végzett ürességellenőrzést."
+  "concept:key-value-tables:blurb": "Ismerd meg a MoonScript kulcs-érték tábláit, a :var rövidítést, a számított kulcsokat, az értékek nil-lel való törlését, az egymásba ágyazott táblákat és a next függvénnyel végzett ürességellenőrzést.",
+  "concept:error-handling:name": "Hibakezelés",
+  "concept:error-handling:blurb": "Ismerd meg a Lua és MoonScript hibakezelését az error, assert, pcall, xpcall, debug.traceback segítségével, valamint a nil, err visszatérési idiómával."
 }

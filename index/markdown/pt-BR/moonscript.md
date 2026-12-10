@@ -622,6 +622,11 @@ This page is generated from [the index](../../json/pt-BR/moonscript.json) by `sc
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/pt-BR/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/pt-BR/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
 
+### Error Handling (Tratamento de erros)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/pt-BR/content/ba/c7/7373470b2489fd8444150371a81fd611f6cc.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/pt-BR/content/e6/77/9d307a1f82365e44a8dc7c6958a85af51a99.md)
+
 ### Functions (Funções)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/introduction.md)): [Latest](../../../locales/pt-BR/content/5b/e4/39cfba38f00e4bda52a240ae9266dc48b6df.md)

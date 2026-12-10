@@ -397,5 +397,7 @@
   "concept:functions:name": "फंक्शन",
   "concept:functions:blurb": "MoonScript में डिफ़ॉल्ट पैरामीटर वैल्यू, एक से अधिक रिटर्न वैल्यू, वेरिएडिक आर्गुमेंट (...) और स्पष्ट रूप से समय से पहले लौटना सीखिए।",
   "concept:key-value-tables:name": "की-वैल्यू टेबल",
-  "concept:key-value-tables:blurb": "MoonScript की की-वैल्यू टेबल, `:var` का संक्षिप्त रूप, गणना से बनने वाली की, `nil` हटाना, नेस्टेड टेबल और `next` से खालीपन की जाँच करना सीखिए।"
+  "concept:key-value-tables:blurb": "MoonScript की की-वैल्यू टेबल, `:var` का संक्षिप्त रूप, गणना से बनने वाली की, `nil` हटाना, नेस्टेड टेबल और `next` से खालीपन की जाँच करना सीखिए।",
+  "concept:error-handling:name": "एरर हैंडलिंग",
+  "concept:error-handling:blurb": "Lua और MoonScript में एरर हैंडलिंग सीखिए: error, assert, pcall, xpcall, debug.traceback, और nil, err लौटाने का तरीका।"
 }

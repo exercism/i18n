@@ -397,5 +397,7 @@
   "concept:functions:name": "函数",
   "concept:functions:blurb": "学习 MoonScript 的默认形参值、多返回值、可变实参（...）以及显式的提前返回。",
   "concept:key-value-tables:name": "键值表",
-  "concept:key-value-tables:blurb": "学习 MoonScript 键值表、:var 简写、计算键、删除 nil、嵌套表，以及用 next 检查表是否为空。"
+  "concept:key-value-tables:blurb": "学习 MoonScript 键值表、:var 简写、计算键、删除 nil、嵌套表，以及用 next 检查表是否为空。",
+  "concept:error-handling:name": "错误处理",
+  "concept:error-handling:blurb": "学习 Lua 和 MoonScript 的错误处理，包括 error、assert、pcall、xpcall、debug.traceback，以及返回 nil 和 err 的惯用法。"
 }

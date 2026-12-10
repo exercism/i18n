@@ -397,5 +397,7 @@
   "concept:functions:name": "함수",
   "concept:functions:blurb": "MoonScript의 매개변수 기본값, 여러 개의 반환값, 가변 인자(...), 명시적 조기 반환을 배워요.",
   "concept:key-value-tables:name": "키-값 테이블",
-  "concept:key-value-tables:blurb": "MoonScript의 키-값 테이블, `:var` 축약 표기, 계산된 키, `nil`로 삭제하기, 중첩 테이블, `next`로 비어 있는지 확인하는 방법을 배워요."
+  "concept:key-value-tables:blurb": "MoonScript의 키-값 테이블, `:var` 축약 표기, 계산된 키, `nil`로 삭제하기, 중첩 테이블, `next`로 비어 있는지 확인하는 방법을 배워요.",
+  "concept:error-handling:name": "오류 처리",
+  "concept:error-handling:blurb": "error, assert, pcall, xpcall, debug.traceback, 그리고 nil과 err를 반환하는 관용구로 Lua와 MoonScript의 오류 처리를 배워요."
 }

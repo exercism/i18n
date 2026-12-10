@@ -397,5 +397,7 @@
   "concept:functions:name": "Funktionen",
   "concept:functions:blurb": "Lerne in MoonScript Standardwerte für Parameter, mehrere Rückgabewerte, Argumente mit variabler Anzahl (...) und wie du explizit vorzeitig zurückkehrst.",
   "concept:key-value-tables:name": "Schlüssel-Wert-Tabellen",
-  "concept:key-value-tables:blurb": "Lerne Schlüssel-Wert-Tabellen in MoonScript kennen: die Kurzschreibweise mit :var, berechnete Schlüssel, Löschen mit nil, verschachtelte Tabellen und das Prüfen auf leere Tabellen mit next."
+  "concept:key-value-tables:blurb": "Lerne Schlüssel-Wert-Tabellen in MoonScript kennen: die Kurzschreibweise mit :var, berechnete Schlüssel, Löschen mit nil, verschachtelte Tabellen und das Prüfen auf leere Tabellen mit next.",
+  "concept:error-handling:name": "Fehlerbehandlung",
+  "concept:error-handling:blurb": "Lerne die Fehlerbehandlung in Lua und MoonScript mit error, assert, pcall, xpcall, debug.traceback und dem Rückgabe-Idiom nil, err kennen."
 }

@@ -397,5 +397,7 @@
   "concept:functions:name": "Συναρτήσεις",
   "concept:functions:blurb": "Μάθε τις προεπιλεγμένες τιμές παραμέτρων της MoonScript, τις πολλαπλές τιμές επιστροφής, τα ορίσματα μεταβλητού πλήθους (...) και τη ρητή πρόωρη επιστροφή.",
   "concept:key-value-tables:name": "Πίνακες Κλειδιού-Τιμής",
-  "concept:key-value-tables:blurb": "Μάθε τους πίνακες κλειδιού-τιμής στη MoonScript, τη σύντμηση :var, τα υπολογισμένα κλειδιά, τη διαγραφή με nil, τους εμφωλευμένους πίνακες και τους ελέγχους κενού με το next."
+  "concept:key-value-tables:blurb": "Μάθε τους πίνακες κλειδιού-τιμής στη MoonScript, τη σύντμηση :var, τα υπολογισμένα κλειδιά, τη διαγραφή με nil, τους εμφωλευμένους πίνακες και τους ελέγχους κενού με το next.",
+  "concept:error-handling:name": "Διαχείριση Σφαλμάτων",
+  "concept:error-handling:blurb": "Μάθε τον χειρισμό σφαλμάτων σε Lua και MoonScript με τα error, assert, pcall, xpcall, debug.traceback και το ιδίωμα επιστροφής nil, err."
 }

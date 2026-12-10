@@ -397,5 +397,7 @@
   "concept:functions:name": "Fonctions",
   "concept:functions:blurb": "Apprends les valeurs par défaut des paramètres en MoonScript, les valeurs de retour multiples, les arguments variadiques (...) et le retour anticipé explicite.",
   "concept:key-value-tables:name": "Tables clé-valeur",
-  "concept:key-value-tables:blurb": "Apprends à utiliser les tables clé-valeur de MoonScript, le raccourci :var, les clés calculées, la suppression de clés via nil, les tables imbriquées et les vérifications de vacuité avec next."
+  "concept:key-value-tables:blurb": "Apprends à utiliser les tables clé-valeur de MoonScript, le raccourci :var, les clés calculées, la suppression de clés via nil, les tables imbriquées et les vérifications de vacuité avec next.",
+  "concept:error-handling:name": "Gestion des erreurs",
+  "concept:error-handling:blurb": "Apprends la gestion des erreurs en Lua et en MoonScript avec error, assert, pcall, xpcall, debug.traceback, ainsi que l'idiome qui consiste à renvoyer nil et err."
 }

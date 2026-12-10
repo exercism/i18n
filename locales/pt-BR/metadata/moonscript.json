@@ -397,5 +397,7 @@
   "concept:functions:name": "Funções",
   "concept:functions:blurb": "Aprenda valores padrão de parâmetros, múltiplos valores de retorno, argumentos variádicos (...) e retorno antecipado explícito em MoonScript.",
   "concept:key-value-tables:name": "Tabelas de chave-valor",
-  "concept:key-value-tables:blurb": "Aprenda tabelas de chave-valor em MoonScript, o atalho :var, chaves computadas, remoção de nil, tabelas aninhadas e verificações de vazio com next."
+  "concept:key-value-tables:blurb": "Aprenda tabelas de chave-valor em MoonScript, o atalho :var, chaves computadas, remoção de nil, tabelas aninhadas e verificações de vazio com next.",
+  "concept:error-handling:name": "Tratamento de erros",
+  "concept:error-handling:blurb": "Aprenda a lidar com erros em Lua e MoonScript usando error, assert, pcall, xpcall, debug.traceback e a convenção de retorno nil, err."
 }
