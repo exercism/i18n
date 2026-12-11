@@ -358,5 +358,7 @@
   "doc:tests:title": "Visual Basic ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Visual Basic अभ्यासों को टेस्ट करना सीखिए।",
   "doc:resources:title": "उपयोगी Visual Basic संसाधन",
-  "doc:resources:blurb": "Visual Basic में महारत हासिल करने में आपकी मदद करने के लिए उपयोगी संसाधनों का संग्रह।"
+  "doc:resources:blurb": "Visual Basic में महारत हासिल करने में आपकी मदद करने के लिए उपयोगी संसाधनों का संग्रह।",
+  "exercise:two-fer-old:blurb": "\"One for X, one for me.\" रूप का एक वाक्य बनाइए।",
+  "exercise:two-fer-old:name": "Two Fer (पुराना)"
 }

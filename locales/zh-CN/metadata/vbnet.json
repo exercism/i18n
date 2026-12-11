@@ -358,5 +358,7 @@
   "doc:tests:title": "在 Visual Basic 轨道上测试",
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Visual Basic 练习",
   "doc:resources:title": "实用的 Visual Basic 资源",
-  "doc:resources:blurb": "帮助你精通 Visual Basic 的实用资源合集"
+  "doc:resources:blurb": "帮助你精通 Visual Basic 的实用资源合集",
+  "exercise:two-fer-old:blurb": "生成一个形如 \"One for X, one for me.\" 的句子。",
+  "exercise:two-fer-old:name": "Two Fer（旧版）"
 }

@@ -358,5 +358,7 @@
   "doc:tests:title": "Visual Basic 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Visual Basic 연습 문제를 테스트하는 방법을 배워요",
   "doc:resources:title": "유용한 Visual Basic 자료",
-  "doc:resources:blurb": "Visual Basic을 능숙하게 다루는 데 도움이 되는 유용한 자료 모음"
+  "doc:resources:blurb": "Visual Basic을 능숙하게 다루는 데 도움이 되는 유용한 자료 모음",
+  "exercise:two-fer-old:blurb": "\"One for X, one for me.\" 형식의 문장을 만들어요.",
+  "exercise:two-fer-old:name": "Two Fer (구)"
 }

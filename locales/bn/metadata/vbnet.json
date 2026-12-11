@@ -358,5 +358,7 @@
   "doc:tests:title": "Visual Basic ট্র্যাকে টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Visual Basic অনুশীলনীগুলো কীভাবে টেস্ট করবেন তা জানুন",
   "doc:resources:title": "Visual Basic-এর প্রয়োজনীয় রিসোর্স",
-  "doc:resources:blurb": "Visual Basic-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের সংগ্রহ"
+  "doc:resources:blurb": "Visual Basic-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের সংগ্রহ",
+  "exercise:two-fer-old:blurb": "একটি বাক্য তৈরি করুন এই ধরনের: \"One for X, one for me.\"।",
+  "exercise:two-fer-old:name": "Two Fer (পুরোনো)"
 }

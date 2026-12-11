@@ -358,5 +358,7 @@
   "doc:tests:title": "Δοκιμές στη διαδρομή Visual Basic",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε Visual Basic στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη Visual Basic",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη Visual Basic"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη Visual Basic",
+  "exercise:two-fer-old:blurb": "Δημιούργησε μια πρόταση της μορφής \"One for X, one for me.\".",
+  "exercise:two-fer-old:name": "Two Fer (Παλιά)"
 }

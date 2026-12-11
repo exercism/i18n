@@ -320,7 +320,7 @@ This page is generated from [the index](../../json/hu/vbnet.json) by `scripts/bu
   - [`7beb257795`](../../../locales/hu/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
 - `introduction.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/hu/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/hu/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
@@ -574,6 +574,10 @@ This page is generated from [the index](../../json/hu/vbnet.json) by `scripts/bu
 
 - `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/hu/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
 - `introduction.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/hu/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
+
+### Two Fer (Old) (Two Fer (régi))
+
+- `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer-old/.docs/instructions.md)): [Latest](../../../locales/hu/content/bd/d7/2bde111ad97d06e7b5f1d23f20cc3fc2990c.md)
 
 ### Variable Length Quantity (Változó hosszúságú mennyiség)
 

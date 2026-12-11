@@ -528,6 +528,10 @@ This page is generated from [the index](../../json/de/vbnet.json) by `scripts/bu
 - `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/de/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
 - `introduction.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/de/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
 
+### Two Fer (Old) (Two Fer (Alt))
+
+- `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/two-fer-old/.docs/instructions.md)): [Latest](../../../locales/de/content/bd/d7/2bde111ad97d06e7b5f1d23f20cc3fc2990c.md)
+
 ### Variable Length Quantity (Zahlen variabler Länge)
 
 - `instructions.md` ([English](https://github.com/exercism/vbnet/blob/main/exercises/practice/variable-length-quantity/.docs/instructions.md)): [Latest](../../../locales/de/content/50/12/548268111bd52081b3774efc2a51a0271fd3.md)

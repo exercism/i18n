@@ -358,5 +358,7 @@
   "doc:tests:title": "Тестування в треку Visual Basic",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з Visual Basic на Exercism",
   "doc:resources:title": "Корисні ресурси з Visual Basic",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Visual Basic"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Visual Basic",
+  "exercise:two-fer-old:blurb": "Створіть речення такого вигляду: \"One for X, one for me.\".",
+  "exercise:two-fer-old:name": "Two Fer (стара)"
 }

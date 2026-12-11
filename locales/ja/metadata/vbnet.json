@@ -358,5 +358,7 @@
   "doc:tests:title": "Visual Basicトラックでのテスト",
   "doc:tests:blurb": "ExercismでVisual Basicの演習をテストする方法を学びます。",
   "doc:resources:title": "役立つVisual Basicのリソース",
-  "doc:resources:blurb": "Visual Basicをマスターするのに役立つリソースをまとめました。"
+  "doc:resources:blurb": "Visual Basicをマスターするのに役立つリソースをまとめました。",
+  "exercise:two-fer-old:blurb": "\"One for X, one for me.\"という形式の文を作成します。",
+  "exercise:two-fer-old:name": "Two Fer（旧）"
 }

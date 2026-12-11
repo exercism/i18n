@@ -358,5 +358,7 @@
   "doc:tests:title": "Tesztelés a Visual Basic kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Visual Basic feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos Visual Basic-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Visual Basicet"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Visual Basicet",
+  "exercise:two-fer-old:blurb": "Készíts egy „One for X, one for me.” formájú mondatot.",
+  "exercise:two-fer-old:name": "Two Fer (régi)"
 }
