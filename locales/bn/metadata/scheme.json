@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "বিটওয়াইজ অপারেশন",
   "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor ও bitwise-not দিয়ে ইন্টিজারের বিট নিয়ে কাজ করুন, সেগুলোকে বামে ও ডানে শিফট করুন এবং একক বিট পরীক্ষা করুন।",
   "concept:multiple-values:name": "একাধিক মান",
-  "concept:multiple-values:blurb": "values দিয়ে একটি প্রসিডিউর থেকে একাধিক মান রিটার্ন করুন এবং let-values, let*-values বা call-with-values দিয়ে সেগুলো গ্রহণ করুন।"
+  "concept:multiple-values:blurb": "values দিয়ে একটি প্রসিডিউর থেকে একাধিক মান রিটার্ন করুন এবং let-values, let*-values বা call-with-values দিয়ে সেগুলো গ্রহণ করুন।",
+  "concept:string-ports:name": "স্ট্রিং পোর্ট",
+  "concept:string-ports:blurb": "display ও write দিয়ে পোর্টে লিখুন, call-with-string-output-port দিয়ে আউটপুট একটি স্ট্রিংয়ে সংগ্রহ করুন, আর read দিয়ে একটি স্ট্রিং থেকে Scheme ডেটা পড়ুন।"
 }

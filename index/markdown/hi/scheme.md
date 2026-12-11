@@ -482,6 +482,11 @@ This page is generated from [the index](../../json/hi/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/introduction.md)): [Latest](../../../locales/hi/content/ad/71/698dac639ae2de95e1459a85c6471da02f0f.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/about.md)): [Latest](../../../locales/hi/content/67/db/7dd1b637bb61f1a6d68450a0731462c46393.md)
 
+### String Ports (स्ट्रिंग पोर्ट)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/string-ports/introduction.md)): [Latest](../../../locales/hi/content/e6/73/6fdfad12746b26b47a1d6dcac71b77c279cf.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/string-ports/about.md)): [Latest](../../../locales/hi/content/ba/5d/f1ddc3e62fd53350fac447cd840dfd996413.md)
+
 ### Strings (स्ट्रिंग)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/hi/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)

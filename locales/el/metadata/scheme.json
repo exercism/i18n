@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "Πράξεις σε επίπεδο bit",
   "concept:bitwise-operations:blurb": "Δούλεψε με τα bits των ακεραίων χρησιμοποιώντας τις bitwise-and, bitwise-ior, bitwise-xor και bitwise-not, μετακίνησέ τα αριστερά και δεξιά και έλεγξε μεμονωμένα bits.",
   "concept:multiple-values:name": "Πολλαπλές τιμές",
-  "concept:multiple-values:blurb": "Επίστρεψε πολλές τιμές από μια διαδικασία χρησιμοποιώντας τη values και λάβε τες με let-values, let*-values ή call-with-values."
+  "concept:multiple-values:blurb": "Επίστρεψε πολλές τιμές από μια διαδικασία χρησιμοποιώντας τη values και λάβε τες με let-values, let*-values ή call-with-values.",
+  "concept:string-ports:name": "Θύρες συμβολοσειρών",
+  "concept:string-ports:blurb": "Γράψε σε θύρες με display και write, συγκέντρωσε την έξοδο σε μια συμβολοσειρά με call-with-string-output-port και διάβασε δεδομένα Scheme από μια συμβολοσειρά με read."
 }

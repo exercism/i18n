@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "位元運算",
   "concept:bitwise-operations:blurb": "使用 bitwise-and、bitwise-ior、bitwise-xor 和 bitwise-not 處理整數的位元，將位元左移和右移，並測試單一位元。",
   "concept:multiple-values:name": "多重值",
-  "concept:multiple-values:blurb": "使用 values 從一個程序回傳多個值，並用 let-values、let*-values 或 call-with-values 接收這些值。"
+  "concept:multiple-values:blurb": "使用 values 從一個程序回傳多個值，並用 let-values、let*-values 或 call-with-values 接收這些值。",
+  "concept:string-ports:name": "字串埠",
+  "concept:string-ports:blurb": "使用 `display` 和 `write` 寫入埠，用 `call-with-string-output-port` 將輸出收集到字串中，並用 `read` 從字串讀取 Scheme 資料。"
 }

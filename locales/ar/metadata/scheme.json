@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "العمليات البتية",
   "concept:bitwise-operations:blurb": "اعمل على بتات الأعداد الصحيحة باستخدام `bitwise-and` و`bitwise-ior` و`bitwise-xor` و`bitwise-not`، وأزحها يسارًا ويمينًا، واختبر البتات المفردة.",
   "concept:multiple-values:name": "القيم المتعددة",
-  "concept:multiple-values:blurb": "أرجِع عدة قيم من إجراء باستخدام `values`، واستقبلها بواسطة `let-values` أو `let*-values` أو `call-with-values`."
+  "concept:multiple-values:blurb": "أرجِع عدة قيم من إجراء باستخدام `values`، واستقبلها بواسطة `let-values` أو `let*-values` أو `call-with-values`.",
+  "concept:string-ports:name": "منافذ السلاسل النصية",
+  "concept:string-ports:blurb": "اكتب إلى المنافذ باستخدام `display` و`write`، واجمع المخرجات في سلسلة نصية باستخدام `call-with-string-output-port`، واقرأ بيانات Scheme من سلسلة نصية باستخدام `read`."
 }

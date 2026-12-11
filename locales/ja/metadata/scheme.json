@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "ビット演算",
   "concept:bitwise-operations:blurb": "bitwise-and、bitwise-ior、bitwise-xor、bitwise-notを使って整数のビットを操作し、ビットを左右にシフトしたり、1つのビットを調べたりします。",
   "concept:multiple-values:name": "複数の値",
-  "concept:multiple-values:blurb": "`values`を使って手続きから複数の値を返し、`let-values`、`let*-values`、`call-with-values`で受け取ります。"
+  "concept:multiple-values:blurb": "`values`を使って手続きから複数の値を返し、`let-values`、`let*-values`、`call-with-values`で受け取ります。",
+  "concept:string-ports:name": "文字列ポート",
+  "concept:string-ports:blurb": "`display`と`write`でポートに書き込み、`call-with-string-output-port`で出力を文字列にまとめ、`read`で文字列からSchemeのデータを読み取ります。"
 }

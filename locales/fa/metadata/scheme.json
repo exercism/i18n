@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "عملیات بیتی",
   "concept:bitwise-operations:blurb": "روی بیت‌های اعداد صحیح با bitwise-and، bitwise-ior، bitwise-xor و bitwise-not کار کنید، آن‌ها را به چپ و راست شیفت دهید و بیت‌های منفرد را بررسی کنید.",
   "concept:multiple-values:name": "مقادیر چندگانه",
-  "concept:multiple-values:blurb": "چندین مقدار را با `values` از یک رویه برگردانید و آن‌ها را با `let-values`، `let*-values` یا `call-with-values` دریافت کنید."
+  "concept:multiple-values:blurb": "چندین مقدار را با `values` از یک رویه برگردانید و آن‌ها را با `let-values`، `let*-values` یا `call-with-values` دریافت کنید.",
+  "concept:string-ports:name": "پورت رشته‌ای",
+  "concept:string-ports:blurb": "با `display` و `write` در پورت‌ها بنویسید، خروجی را با `call-with-string-output-port` در یک رشته جمع کنید و داده‌ی Scheme را با `read` از یک رشته بخوانید."
 }

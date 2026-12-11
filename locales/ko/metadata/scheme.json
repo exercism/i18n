@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "비트 연산",
   "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor, bitwise-not으로 정수의 비트를 다루고, 비트를 왼쪽과 오른쪽으로 시프트하며, 개별 비트를 검사해요.",
   "concept:multiple-values:name": "다중 값",
-  "concept:multiple-values:blurb": "values를 사용해 프로시저에서 여러 값을 반환하고, let-values, let*-values 또는 call-with-values로 그 값들을 받아요."
+  "concept:multiple-values:blurb": "values를 사용해 프로시저에서 여러 값을 반환하고, let-values, let*-values 또는 call-with-values로 그 값들을 받아요.",
+  "concept:string-ports:name": "문자열 포트",
+  "concept:string-ports:blurb": "display와 write로 포트에 쓰고, call-with-string-output-port로 출력을 문자열에 모으며, read로 문자열에서 Scheme 데이터를 읽어요."
 }

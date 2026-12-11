@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "Побітові операції",
   "concept:bitwise-operations:blurb": "Працюймо з бітами цілих чисел за допомогою bitwise-and, bitwise-ior, bitwise-xor і bitwise-not, зсуваймо їх ліворуч і праворуч та перевіряймо окремі біти.",
   "concept:multiple-values:name": "Множинні значення",
-  "concept:multiple-values:blurb": "Повертайте кілька значень із процедури за допомогою values, а приймайте їх за допомогою let-values, let*-values або call-with-values."
+  "concept:multiple-values:blurb": "Повертайте кілька значень із процедури за допомогою values, а приймайте їх за допомогою let-values, let*-values або call-with-values.",
+  "concept:string-ports:name": "Рядкові порти",
+  "concept:string-ports:blurb": "Записуйте в порти за допомогою display і write, збирайте вихідні дані в рядок тексту (англ. string) за допомогою call-with-string-output-port, а також читайте дані Scheme з рядка тексту за допомогою read."
 }

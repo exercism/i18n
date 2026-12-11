@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "बिटवाइज़ ऑपरेशन",
   "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor और bitwise-not की मदद से पूर्णांकों के बिट पर काम कीजिए, उन्हें बाएँ और दाएँ खिसकाइए, और एक-एक बिट जाँचिए।",
   "concept:multiple-values:name": "एकाधिक वैल्यू",
-  "concept:multiple-values:blurb": "किसी प्रोसीजर से values की मदद से कई वैल्यू लौटाइए, और उन्हें let-values, let*-values या call-with-values से प्राप्त कीजिए।"
+  "concept:multiple-values:blurb": "किसी प्रोसीजर से values की मदद से कई वैल्यू लौटाइए, और उन्हें let-values, let*-values या call-with-values से प्राप्त कीजिए।",
+  "concept:string-ports:name": "स्ट्रिंग पोर्ट",
+  "concept:string-ports:blurb": "display और write से पोर्ट पर लिखिए, call-with-string-output-port से आउटपुट को एक स्ट्रिंग में इकट्ठा कीजिए, और read से स्ट्रिंग में से Scheme डेटा पढ़िए।"
 }

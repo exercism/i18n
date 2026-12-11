@@ -288,5 +288,7 @@
   "concept:bitwise-operations:name": "Operações bit a bit",
   "concept:bitwise-operations:blurb": "Trabalha os bits dos números inteiros com bitwise-and, bitwise-ior, bitwise-xor e bitwise-not, desloca-os para a esquerda e para a direita e testa bits individuais.",
   "concept:multiple-values:name": "Valores múltiplos",
-  "concept:multiple-values:blurb": "Devolve vários valores de um procedimento com values e recebe-os com let-values, let*-values ou call-with-values."
+  "concept:multiple-values:blurb": "Devolve vários valores de um procedimento com values e recebe-os com let-values, let*-values ou call-with-values.",
+  "concept:string-ports:name": "Portas de string",
+  "concept:string-ports:blurb": "Escreve para portas com display e write, recolhe o resultado numa string com call-with-string-output-port e lê dados de Scheme de uma string com read."
 }
