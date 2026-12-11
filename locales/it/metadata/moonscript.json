@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Comprensioni di tabelle",
   "concept:table-comprehensions:blurb": "Impara le comprensioni di tabelle di MoonScript con pairs, il filtraggio con when, l'inversione chiave-valore e l'indicizzazione di sequenze in mappe di ricerca.",
   "concept:string-formatting:name": "Formattazione di stringhe",
-  "concept:string-formatting:blurb": "Impara gli specificatori di string.format e i flag di allineamento, tostring e il parsing dei numeri dalla base 2 alla base 36 con tonumber."
+  "concept:string-formatting:blurb": "Impara gli specificatori di string.format e i flag di allineamento, tostring e il parsing dei numeri dalla base 2 alla base 36 con tonumber.",
+  "concept:lexical-scope:name": "Scope lessicale",
+  "concept:lexical-scope:blurb": "Impara lo scope locale per impostazione predefinita di MoonScript, le clausole esplicite local e using, le espressioni di blocco do e export."
 }

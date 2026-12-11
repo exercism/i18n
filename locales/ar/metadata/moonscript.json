@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "استيعابات الجداول",
   "concept:table-comprehensions:blurb": "تعلّم استيعابات الجداول في MoonScript باستخدام `pairs`، والتصفية باستخدام `when`، وعكس المفتاح والقيمة، وفهرسة المتتاليات في خرائط البحث.",
   "concept:string-formatting:name": "تنسيق السلاسل النصية",
-  "concept:string-formatting:blurb": "تعلّم محددات string.format وأعلام المحاذاة، وtostring، وتحليل الأعداد من الأساس 2 إلى الأساس 36 باستخدام tonumber."
+  "concept:string-formatting:blurb": "تعلّم محددات string.format وأعلام المحاذاة، وtostring، وتحليل الأعداد من الأساس 2 إلى الأساس 36 باستخدام tonumber.",
+  "concept:lexical-scope:name": "النطاق المعجمي",
+  "concept:lexical-scope:blurb": "تعرّف على النطاق المحلي افتراضيًا في MoonScript، وجمل `local` و`using` الصريحة، وتعبيرات كتلة `do`، و`export`."
 }

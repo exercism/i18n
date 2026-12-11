@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "表推导式",
   "concept:table-comprehensions:blurb": "学习 MoonScript 的表推导式：用 pairs 遍历、用 when 过滤、反转键值，以及把序列按索引建成查找表。",
   "concept:string-formatting:name": "字符串格式化",
-  "concept:string-formatting:blurb": "学习`string.format`的格式说明符和对齐标志、`tostring`，以及用`tonumber`解析 2 到 36 进制的数字。"
+  "concept:string-formatting:blurb": "学习`string.format`的格式说明符和对齐标志、`tostring`，以及用`tonumber`解析 2 到 36 进制的数字。",
+  "concept:lexical-scope:name": "词法作用域",
+  "concept:lexical-scope:blurb": "学习 MoonScript 默认局部的作用域规则、显式的 local 和 using 子句、do 块表达式，以及 export。"
 }

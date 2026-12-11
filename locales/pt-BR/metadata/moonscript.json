@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Compreensões de tabela",
   "concept:table-comprehensions:blurb": "Aprenda compreensões de tabela em MoonScript com pairs, filtragem com when, inversão de chave-valor e indexação de sequências em mapas de consulta.",
   "concept:string-formatting:name": "Formatação de strings",
-  "concept:string-formatting:blurb": "Aprenda os especificadores e as flags de alinhamento de string.format, o tostring e a conversão da base 2 até a base 36 com tonumber."
+  "concept:string-formatting:blurb": "Aprenda os especificadores e as flags de alinhamento de string.format, o tostring e a conversão da base 2 até a base 36 com tonumber.",
+  "concept:lexical-scope:name": "Escopo léxico",
+  "concept:lexical-scope:blurb": "Aprenda o escopo local por padrão do MoonScript, as cláusulas explícitas local e using, as expressões de bloco do e o export."
 }

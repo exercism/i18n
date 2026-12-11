@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Táblakomprehenziók",
   "concept:table-comprehensions:blurb": "Ismerd meg a MoonScript táblakomprehenzióit a pairs függvénnyel, a when kulcsszóval való szűréssel, a kulcs-érték párok megfordításával és a sorozatok keresőtáblákká alakításával.",
   "concept:string-formatting:name": "Stringformázás",
-  "concept:string-formatting:blurb": "Ismerd meg a string.format formátumjelölőit és igazítási jelzőit, a tostring függvényt, valamint a tonumber függvénnyel végzett számértelmezést a kettes és a 36-os számrendszer között."
+  "concept:string-formatting:blurb": "Ismerd meg a string.format formátumjelölőit és igazítási jelzőit, a tostring függvényt, valamint a tonumber függvénnyel végzett számértelmezést a kettes és a 36-os számrendszer között.",
+  "concept:lexical-scope:name": "Lexikális hatókör",
+  "concept:lexical-scope:blurb": "Ismerd meg a MoonScript alapértelmezés szerint helyi hatókörkezelését, a kifejezett local és using záradékokat, a do blokk-kifejezéseket és az export használatát."
 }

@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Compréhensions de tables",
   "concept:table-comprehensions:blurb": "Apprends les compréhensions de tables en MoonScript avec pairs, le filtrage avec when, l'inversion clé-valeur et l'indexation de séquences dans des tables de correspondance.",
   "concept:string-formatting:name": "Formatage de chaînes",
-  "concept:string-formatting:blurb": "Apprends les spécificateurs et les indicateurs d'alignement de string.format, tostring, ainsi que l'analyse de nombres de la base 2 à la base 36 avec tonumber."
+  "concept:string-formatting:blurb": "Apprends les spécificateurs et les indicateurs d'alignement de string.format, tostring, ainsi que l'analyse de nombres de la base 2 à la base 36 avec tonumber.",
+  "concept:lexical-scope:name": "Portée lexicale",
+  "concept:lexical-scope:blurb": "Découvre la portée locale par défaut de MoonScript, les clauses explicites `local` et `using`, les expressions de bloc `do` et `export`."
 }

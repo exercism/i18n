@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Περιεκτικοί Πίνακες",
   "concept:table-comprehensions:blurb": "Μάθε τους περιεκτικούς πίνακες της MoonScript με pairs, φιλτράρισμα με when, αντιστροφή κλειδιών-τιμών και ευρετηρίαση ακολουθιών σε πίνακες αναζήτησης.",
   "concept:string-formatting:name": "Μορφοποίηση συμβολοσειρών",
-  "concept:string-formatting:blurb": "Μάθε τους προσδιοριστές και τις σημαίες στοίχισης της string.format, την tostring και την ανάλυση από βάση 2 έως βάση 36 με την tonumber."
+  "concept:string-formatting:blurb": "Μάθε τους προσδιοριστές και τις σημαίες στοίχισης της string.format, την tostring και την ανάλυση από βάση 2 έως βάση 36 με την tonumber.",
+  "concept:lexical-scope:name": "Λεκτική Εμβέλεια",
+  "concept:lexical-scope:blurb": "Μάθε την τοπική εξ ορισμού εμβέλεια του MoonScript, τις ρητές ρήτρες local και using, τις εκφράσεις μπλοκ do και το export."
 }

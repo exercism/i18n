@@ -637,6 +637,11 @@ This page is generated from [the index](../../json/fa/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/key-value-tables/introduction.md)): [Latest](../../../locales/fa/content/2e/28/1237f6107a9355a76b96a9941ea3f86e0137.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/key-value-tables/about.md)): [Latest](../../../locales/fa/content/03/4f/13fcd69f43832581c99ad67312ac2b2191d8.md)
 
+### Lexical Scope (محدوده‌ی واژگانی)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lexical-scope/introduction.md)): [Latest](../../../locales/fa/content/60/4c/a67592c3ffc508df1aeadee40d0505476ef3.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lexical-scope/about.md)): [Latest](../../../locales/fa/content/21/ff/ec3e1225ddb67c5540afa84aab1b9ca1960d.md)
+
 ### List Comprehensions (درک لیست)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/introduction.md)): [Latest](../../../locales/fa/content/75/fc/c02578567e8c7c8fcc4ff1117620281b6298.md)

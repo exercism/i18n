@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "کامپرهنشن جدول",
   "concept:table-comprehensions:blurb": "کامپرهنشن جدول در MoonScript را همراه با `pairs`، فیلتر کردن با `when`، وارونه‌سازی کلید-مقدار و اندیس کردن دنباله‌ها در نقشه‌های جست‌وجو یاد بگیرید.",
   "concept:string-formatting:name": "قالب‌بندی رشته",
-  "concept:string-formatting:blurb": "مشخص‌کننده‌ها و پرچم‌های هم‌ترازی `string.format`، و همچنین `tostring` و تبدیل مبناهای ۲ تا ۳۶ با `tonumber` را یاد بگیرید."
+  "concept:string-formatting:blurb": "مشخص‌کننده‌ها و پرچم‌های هم‌ترازی `string.format`، و همچنین `tostring` و تبدیل مبناهای ۲ تا ۳۶ با `tonumber` را یاد بگیرید.",
+  "concept:lexical-scope:name": "محدوده‌ی واژگانی",
+  "concept:lexical-scope:blurb": "با محدوده‌بندی پیش‌فرض محلی MoonScript، بندهای صریح `local` و `using`، عبارت‌های بلوک `do` و `export` آشنا شوید."
 }

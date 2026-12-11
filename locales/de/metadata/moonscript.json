@@ -405,5 +405,7 @@
   "concept:table-comprehensions:name": "Tabellen-Comprehensions",
   "concept:table-comprehensions:blurb": "Lerne Tabellen-Comprehensions in MoonScript mit pairs, Filtern mit when, Umkehrung von Schlüssel-Wert-Paaren und Indizierung von Sequenzen in Lookup-Maps.",
   "concept:string-formatting:name": "String-Formatierung",
-  "concept:string-formatting:blurb": "Lerne die Formatbezeichner und Ausrichtungsflags von string.format, tostring sowie das Parsen von Basis 2 bis Basis 36 mit tonumber kennen."
+  "concept:string-formatting:blurb": "Lerne die Formatbezeichner und Ausrichtungsflags von string.format, tostring sowie das Parsen von Basis 2 bis Basis 36 mit tonumber kennen.",
+  "concept:lexical-scope:name": "Lexikalischer Gültigkeitsbereich",
+  "concept:lexical-scope:blurb": "Lerne, wie MoonScript standardmäßig lokale Gültigkeitsbereiche nutzt, was explizite local- und using-Klauseln sind, wie do-Blockausdrücke funktionieren und was export bewirkt."
 }
