@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "Formatage de chaînes",
   "concept:string-formatting:blurb": "Apprends les spécificateurs et les indicateurs d'alignement de string.format, tostring, ainsi que l'analyse de nombres de la base 2 à la base 36 avec tonumber.",
   "concept:lexical-scope:name": "Portée lexicale",
-  "concept:lexical-scope:blurb": "Découvre la portée locale par défaut de MoonScript, les clauses explicites `local` et `using`, les expressions de bloc `do` et `export`."
+  "concept:lexical-scope:blurb": "Découvre la portée locale par défaut de MoonScript, les clauses explicites `local` et `using`, les expressions de bloc `do` et `export`.",
+  "concept:iterators:name": "Itérateurs",
+  "concept:iterators:blurb": "Apprends le protocole d'itérateur générique `for` de Lua, `next`, la différence entre `pairs` et `ipairs`, les itérateurs sans état et les fonctions génératrices à état en MoonScript."
 }

@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "স্ট্রিং ফরম্যাটিং",
   "concept:string-formatting:blurb": "string.format স্পেসিফায়ার ও অ্যালাইনমেন্ট ফ্ল্যাগ, tostring, এবং tonumber দিয়ে বেস-২ থেকে বেস-৩৬ পর্যন্ত পার্সিং শিখুন।",
   "concept:lexical-scope:name": "লেক্সিকাল স্কোপ",
-  "concept:lexical-scope:blurb": "MoonScript-এর ডিফল্টে লোকাল স্কোপিং, স্পষ্ট local ও using ক্লজ, do ব্লক এক্সপ্রেশন এবং export শিখুন।"
+  "concept:lexical-scope:blurb": "MoonScript-এর ডিফল্টে লোকাল স্কোপিং, স্পষ্ট local ও using ক্লজ, do ব্লক এক্সপ্রেশন এবং export শিখুন।",
+  "concept:iterators:name": "ইটারেটর",
+  "concept:iterators:blurb": "Lua-এর generic for ইটারেটর প্রোটোকল, next, pairs বনাম ipairs, স্টেটলেস ইটারেটর এবং MoonScript-এ স্টেটফুল জেনারেটর ফাংশন সম্পর্কে শিখুন।"
 }

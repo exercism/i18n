@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "Форматування рядків тексту",
   "concept:string-formatting:blurb": "Вивчаємо специфікатори та прапорці вирівнювання string.format, tostring, а також розбір чисел у системах числення з основами від 2 до 36 за допомогою tonumber.",
   "concept:lexical-scope:name": "Лексична область видимості",
-  "concept:lexical-scope:blurb": "Дізнаймося, як у MoonScript працює типово локальна область видимості, а також про явні конструкції local і using, блокові вирази do та export."
+  "concept:lexical-scope:blurb": "Дізнаймося, як у MoonScript працює типово локальна область видимості, а також про явні конструкції local і using, блокові вирази do та export.",
+  "concept:iterators:name": "Ітератори",
+  "concept:iterators:blurb": "Розгляньмо протокол ітераторів `generic for` у Lua, функцію `next`, різницю між `pairs` та `ipairs`, ітератори без стану й генераторні функції зі станом у MoonScript."
 }

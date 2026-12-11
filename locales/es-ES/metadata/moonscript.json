@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "Formato de strings",
   "concept:string-formatting:blurb": "Aprende los especificadores y las opciones de alineación de string.format, tostring y la conversión de base 2 a base 36 con tonumber.",
   "concept:lexical-scope:name": "Scope léxico",
-  "concept:lexical-scope:blurb": "Aprende el scope local por defecto de MoonScript, las cláusulas explícitas local y using, las expresiones de bloque do y export."
+  "concept:lexical-scope:blurb": "Aprende el scope local por defecto de MoonScript, las cláusulas explícitas local y using, las expresiones de bloque do y export.",
+  "concept:iterators:name": "Iteradores",
+  "concept:iterators:blurb": "Aprende el protocolo de iteradores del for genérico de Lua, next, la diferencia entre pairs e ipairs, los iteradores sin estado y las funciones generadoras con estado en MoonScript."
 }

@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "字串格式化",
   "concept:string-formatting:blurb": "學習 `string.format` 的格式指定符與對齊旗標、`tostring`，以及用 `tonumber` 進行 2 到 36 進位的解析。",
   "concept:lexical-scope:name": "詞法作用域",
-  "concept:lexical-scope:blurb": "認識 MoonScript 預設為區域變數的作用域、明確的 local 與 using 子句、do 區塊運算式，以及 export。"
+  "concept:lexical-scope:blurb": "認識 MoonScript 預設為區域變數的作用域、明確的 local 與 using 子句、do 區塊運算式，以及 export。",
+  "concept:iterators:name": "疊代器",
+  "concept:iterators:blurb": "學習 Lua 的泛用 `for` 疊代器協定、`next`、`pairs` 與 `ipairs` 的比較、無狀態疊代器，以及有狀態的產生器函式。"
 }

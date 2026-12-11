@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "문자열 서식 지정",
   "concept:string-formatting:blurb": "string.format 형식 지정자와 정렬 플래그, tostring, tonumber를 사용한 2진법부터 36진법까지의 파싱을 배워요.",
   "concept:lexical-scope:name": "어휘적 스코프",
-  "concept:lexical-scope:blurb": "MoonScript에서 기본적으로 local로 선언되는 스코프, 명시적인 local 및 using 절, do 블록 표현식, export를 배워요."
+  "concept:lexical-scope:blurb": "MoonScript에서 기본적으로 local로 선언되는 스코프, 명시적인 local 및 using 절, do 블록 표현식, export를 배워요.",
+  "concept:iterators:name": "이터레이터",
+  "concept:iterators:blurb": "MoonScript에서 Lua의 제네릭 for 이터레이터 프로토콜, next, pairs와 ipairs의 차이, 상태가 없는 이터레이터, 상태를 가진 제너레이터 함수를 배워요."
 }

@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "स्ट्रिंग फॉर्मेटिंग",
   "concept:string-formatting:blurb": "string.format के स्पेसिफायर और अलाइनमेंट फ्लैग, tostring, और tonumber से आधार-2 से आधार-36 तक पार्सिंग करना सीखिए।",
   "concept:lexical-scope:name": "लेक्सिकल स्कोप",
-  "concept:lexical-scope:blurb": "MoonScript की डिफ़ॉल्ट रूप से लोकल स्कोपिंग, स्पष्ट local और using क्लॉज़, do ब्लॉक एक्सप्रेशन और export सीखिए।"
+  "concept:lexical-scope:blurb": "MoonScript की डिफ़ॉल्ट रूप से लोकल स्कोपिंग, स्पष्ट local और using क्लॉज़, do ब्लॉक एक्सप्रेशन और export सीखिए।",
+  "concept:iterators:name": "इटरेटर",
+  "concept:iterators:blurb": "MoonScript में Lua का जेनेरिक `for` इटरेटर प्रोटोकॉल, `next`, `pairs` बनाम `ipairs`, स्टेटलेस इटरेटर और स्टेटफुल जेनरेटर फंक्शन सीखिए।"
 }

@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "文字列の書式設定",
   "concept:string-formatting:blurb": "`string.format`の書式指定子と整列フラグ、`tostring`、そして`tonumber`を使った2進数から36進数までの解析を学びましょう。",
   "concept:lexical-scope:name": "レキシカルスコープ",
-  "concept:lexical-scope:blurb": "MoonScriptで変数がデフォルトでローカルになるスコープの仕組み、明示的な`local`と`using`の節、`do`ブロック式、`export`の使い方を学びます。"
+  "concept:lexical-scope:blurb": "MoonScriptで変数がデフォルトでローカルになるスコープの仕組み、明示的な`local`と`using`の節、`do`ブロック式、`export`の使い方を学びます。",
+  "concept:iterators:name": "イテレーター",
+  "concept:iterators:blurb": "MoonScriptで、Luaのジェネリック`for`イテレータープロトコル、`next`、`pairs`と`ipairs`の違い、ステートレスなイテレーター、状態を持つジェネレーター関数について学びます。"
 }

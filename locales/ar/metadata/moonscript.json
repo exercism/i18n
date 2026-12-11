@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "تنسيق السلاسل النصية",
   "concept:string-formatting:blurb": "تعلّم محددات string.format وأعلام المحاذاة، وtostring، وتحليل الأعداد من الأساس 2 إلى الأساس 36 باستخدام tonumber.",
   "concept:lexical-scope:name": "النطاق المعجمي",
-  "concept:lexical-scope:blurb": "تعرّف على النطاق المحلي افتراضيًا في MoonScript، وجمل `local` و`using` الصريحة، وتعبيرات كتلة `do`، و`export`."
+  "concept:lexical-scope:blurb": "تعرّف على النطاق المحلي افتراضيًا في MoonScript، وجمل `local` و`using` الصريحة، وتعبيرات كتلة `do`، و`export`.",
+  "concept:iterators:name": "المكرّرات",
+  "concept:iterators:blurb": "تعرّف على بروتوكول `for` العام للمكرِّرات في Lua، و`next`، والفرق بين `pairs` و`ipairs`، والمكرِّرات عديمة الحالة، ودوال مولِّدة ذات حالة في MoonScript."
 }

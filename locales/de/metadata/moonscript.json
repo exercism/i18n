@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "String-Formatierung",
   "concept:string-formatting:blurb": "Lerne die Formatbezeichner und Ausrichtungsflags von string.format, tostring sowie das Parsen von Basis 2 bis Basis 36 mit tonumber kennen.",
   "concept:lexical-scope:name": "Lexikalischer Gültigkeitsbereich",
-  "concept:lexical-scope:blurb": "Lerne, wie MoonScript standardmäßig lokale Gültigkeitsbereiche nutzt, was explizite local- und using-Klauseln sind, wie do-Blockausdrücke funktionieren und was export bewirkt."
+  "concept:lexical-scope:blurb": "Lerne, wie MoonScript standardmäßig lokale Gültigkeitsbereiche nutzt, was explizite local- und using-Klauseln sind, wie do-Blockausdrücke funktionieren und was export bewirkt.",
+  "concept:iterators:name": "Iteratoren",
+  "concept:iterators:blurb": "Lerne das generische for-Iteratorprotokoll von Lua, next, pairs gegenüber ipairs, zustandslose Iteratoren und zustandsbehaftete Generatorfunktionen in MoonScript kennen."
 }

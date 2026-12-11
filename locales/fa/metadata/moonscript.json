@@ -407,5 +407,7 @@
   "concept:string-formatting:name": "قالب‌بندی رشته",
   "concept:string-formatting:blurb": "مشخص‌کننده‌ها و پرچم‌های هم‌ترازی `string.format`، و همچنین `tostring` و تبدیل مبناهای ۲ تا ۳۶ با `tonumber` را یاد بگیرید.",
   "concept:lexical-scope:name": "محدوده‌ی واژگانی",
-  "concept:lexical-scope:blurb": "با محدوده‌بندی پیش‌فرض محلی MoonScript، بندهای صریح `local` و `using`، عبارت‌های بلوک `do` و `export` آشنا شوید."
+  "concept:lexical-scope:blurb": "با محدوده‌بندی پیش‌فرض محلی MoonScript، بندهای صریح `local` و `using`، عبارت‌های بلوک `do` و `export` آشنا شوید.",
+  "concept:iterators:name": "تکرارگر",
+  "concept:iterators:blurb": "پروتکل تکرارگر `for` جنریک در Lua، `next`، تفاوت `pairs` و `ipairs`، تکرارگرهای بی‌حالت و توابع مولد حالت‌دار را در MoonScript یاد بگیرید."
 }
