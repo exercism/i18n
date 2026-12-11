@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "استيعابات القوائم",
   "concept:list-comprehensions:blurb": "تعلّم استيعابات القوائم في MoonScript على التسلسلات والنطاقات الرقمية، مع التصفية باستخدام `when`، والاستيعابات المتداخلة متعددة `for`.",
   "concept:table-comprehensions:name": "استيعابات الجداول",
-  "concept:table-comprehensions:blurb": "تعلّم استيعابات الجداول في MoonScript باستخدام `pairs`، والتصفية باستخدام `when`، وعكس المفتاح والقيمة، وفهرسة المتتاليات في خرائط البحث."
+  "concept:table-comprehensions:blurb": "تعلّم استيعابات الجداول في MoonScript باستخدام `pairs`، والتصفية باستخدام `when`، وعكس المفتاح والقيمة، وفهرسة المتتاليات في خرائط البحث.",
+  "concept:string-formatting:name": "تنسيق السلاسل النصية",
+  "concept:string-formatting:blurb": "تعلّم محددات string.format وأعلام المحاذاة، وtostring، وتحليل الأعداد من الأساس 2 إلى الأساس 36 باستخدام tonumber."
 }

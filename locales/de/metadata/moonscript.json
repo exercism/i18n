@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "Listenkomprehension",
   "concept:list-comprehensions:blurb": "Lerne List Comprehensions über Sequenzen und Zahlenbereiche kennen, filtere mit when und verschachtele mehrere for-Comprehensions.",
   "concept:table-comprehensions:name": "Tabellen-Comprehensions",
-  "concept:table-comprehensions:blurb": "Lerne Tabellen-Comprehensions in MoonScript mit pairs, Filtern mit when, Umkehrung von Schlüssel-Wert-Paaren und Indizierung von Sequenzen in Lookup-Maps."
+  "concept:table-comprehensions:blurb": "Lerne Tabellen-Comprehensions in MoonScript mit pairs, Filtern mit when, Umkehrung von Schlüssel-Wert-Paaren und Indizierung von Sequenzen in Lookup-Maps.",
+  "concept:string-formatting:name": "String-Formatierung",
+  "concept:string-formatting:blurb": "Lerne die Formatbezeichner und Ausrichtungsflags von string.format, tostring sowie das Parsen von Basis 2 bis Basis 36 mit tonumber kennen."
 }

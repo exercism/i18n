@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "Compreensão de listas",
   "concept:list-comprehensions:blurb": "Aprenda compreensões de lista do MoonScript sobre sequências e intervalos numéricos, filtrando com `when` e compreensões aninhadas com vários `for`.",
   "concept:table-comprehensions:name": "Compreensões de tabela",
-  "concept:table-comprehensions:blurb": "Aprenda compreensões de tabela em MoonScript com pairs, filtragem com when, inversão de chave-valor e indexação de sequências em mapas de consulta."
+  "concept:table-comprehensions:blurb": "Aprenda compreensões de tabela em MoonScript com pairs, filtragem com when, inversão de chave-valor e indexação de sequências em mapas de consulta.",
+  "concept:string-formatting:name": "Formatação de strings",
+  "concept:string-formatting:blurb": "Aprenda os especificadores e as flags de alinhamento de string.format, o tostring e a conversão da base 2 até a base 36 com tonumber."
 }

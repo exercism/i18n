@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "陣列推導",
   "concept:list-comprehensions:blurb": "學習 MoonScript 的列表推導式，包括在序列與數值範圍上迭代、用 `when` 篩選，以及巢狀的多重 `for` 推導式。",
   "concept:table-comprehensions:name": "表推導式",
-  "concept:table-comprehensions:blurb": "學習 MoonScript 的表推導式，包括使用 pairs、以 when 篩選、鍵值反轉，以及將序列索引成查詢對照表。"
+  "concept:table-comprehensions:blurb": "學習 MoonScript 的表推導式，包括使用 pairs、以 when 篩選、鍵值反轉，以及將序列索引成查詢對照表。",
+  "concept:string-formatting:name": "字串格式化",
+  "concept:string-formatting:blurb": "學習 `string.format` 的格式指定符與對齊旗標、`tostring`，以及用 `tonumber` 進行 2 到 36 進位的解析。"
 }

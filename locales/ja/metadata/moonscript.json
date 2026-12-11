@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "リスト内包表記",
   "concept:list-comprehensions:blurb": "MoonScriptのリスト内包表記で、シーケンスや数値範囲を`when`で絞り込み、複数の`for`を入れ子にしたリスト内包表記まで学びましょう。",
   "concept:table-comprehensions:name": "テーブル内包表記",
-  "concept:table-comprehensions:blurb": "MoonScriptのテーブル内包表記を、`pairs`の利用、`when`による絞り込み、キーと値の反転、シーケンスをルックアップマップに変換するインデックス化を通して学びます。"
+  "concept:table-comprehensions:blurb": "MoonScriptのテーブル内包表記を、`pairs`の利用、`when`による絞り込み、キーと値の反転、シーケンスをルックアップマップに変換するインデックス化を通して学びます。",
+  "concept:string-formatting:name": "文字列の書式設定",
+  "concept:string-formatting:blurb": "`string.format`の書式指定子と整列フラグ、`tostring`、そして`tonumber`を使った2進数から36進数までの解析を学びましょう。"
 }

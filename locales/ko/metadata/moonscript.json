@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "리스트 컴프리헨션",
   "concept:list-comprehensions:blurb": "시퀀스와 숫자 범위에 대한 MoonScript 리스트 컴프리헨션을 배우고, `when`으로 필터링하는 방법과 중첩된 다중 `for` 컴프리헨션도 알아봐요.",
   "concept:table-comprehensions:name": "테이블 컴프리헨션",
-  "concept:table-comprehensions:blurb": "`pairs`로 순회하고 `when`으로 걸러내고 키와 값을 뒤집는 등, 시퀀스를 조회용 맵으로 인덱싱하는 MoonScript 테이블 컴프리헨션을 배워요."
+  "concept:table-comprehensions:blurb": "`pairs`로 순회하고 `when`으로 걸러내고 키와 값을 뒤집는 등, 시퀀스를 조회용 맵으로 인덱싱하는 MoonScript 테이블 컴프리헨션을 배워요.",
+  "concept:string-formatting:name": "문자열 서식 지정",
+  "concept:string-formatting:blurb": "string.format 형식 지정자와 정렬 플래그, tostring, tonumber를 사용한 2진법부터 36진법까지의 파싱을 배워요."
 }

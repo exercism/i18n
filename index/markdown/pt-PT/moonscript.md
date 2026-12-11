@@ -657,6 +657,11 @@ This page is generated from [the index](../../json/pt-PT/moonscript.json) by `sc
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/pt-PT/content/81/6e/103ccf33c1ac6465bf2e28f819627194c5e1.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/pt-PT/content/c4/96/0ec3afd21b75af684dfb98432141b2dcf8e0.md)
 
+### String Formatting (Formatação de strings)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/pt-PT/content/bb/12/c6622aeac4b9e8af1274bc4b86530e17eb72.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/pt-PT/content/22/d2/240d300574c3eef24afcff4df0906669ca84.md)
+
 ### Strings
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/pt-PT/content/c3/0a/c28c084283b095688a00f3621c5b2dbd9942.md)

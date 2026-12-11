@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "Listakomprehenziók",
   "concept:list-comprehensions:blurb": "Tanuld meg a MoonScript listakomprehenzióit szekvenciákon és számtartományokon, a when-nel való szűrést, valamint az egymásba ágyazott, több for-t tartalmazó komprehenziókat.",
   "concept:table-comprehensions:name": "Táblakomprehenziók",
-  "concept:table-comprehensions:blurb": "Ismerd meg a MoonScript táblakomprehenzióit a pairs függvénnyel, a when kulcsszóval való szűréssel, a kulcs-érték párok megfordításával és a sorozatok keresőtáblákká alakításával."
+  "concept:table-comprehensions:blurb": "Ismerd meg a MoonScript táblakomprehenzióit a pairs függvénnyel, a when kulcsszóval való szűréssel, a kulcs-érték párok megfordításával és a sorozatok keresőtáblákká alakításával.",
+  "concept:string-formatting:name": "Stringformázás",
+  "concept:string-formatting:blurb": "Ismerd meg a string.format formátumjelölőit és igazítási jelzőit, a tostring függvényt, valamint a tonumber függvénnyel végzett számértelmezést a kettes és a 36-os számrendszer között."
 }

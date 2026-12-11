@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "लिस्ट कॉम्प्रिहेंशन",
   "concept:list-comprehensions:blurb": "MoonScript के लिस्ट कॉम्प्रिहेंशन सीखिए, जो सीक्वेंस और संख्यात्मक रेंज पर काम करते हैं, when से फ़िल्टर करते हैं, और कई for वाले नेस्टेड कॉम्प्रिहेंशन भी होते हैं।",
   "concept:table-comprehensions:name": "टेबल कॉम्प्रिहेंशन",
-  "concept:table-comprehensions:blurb": "pairs के साथ MoonScript के टेबल कॉम्प्रिहेंशन सीखिए: when से छानना, की और वैल्यू की जगह उलटना, और सीक्वेंस को लुकअप मैप में इंडेक्स करना।"
+  "concept:table-comprehensions:blurb": "pairs के साथ MoonScript के टेबल कॉम्प्रिहेंशन सीखिए: when से छानना, की और वैल्यू की जगह उलटना, और सीक्वेंस को लुकअप मैप में इंडेक्स करना।",
+  "concept:string-formatting:name": "स्ट्रिंग फॉर्मेटिंग",
+  "concept:string-formatting:blurb": "string.format के स्पेसिफायर और अलाइनमेंट फ्लैग, tostring, और tonumber से आधार-2 से आधार-36 तक पार्सिंग करना सीखिए।"
 }

@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "Κατανοήσεις λιστών",
   "concept:list-comprehensions:blurb": "Μάθε τις κατανοήσεις λιστών της MoonScript πάνω σε ακολουθίες και αριθμητικά εύρη, το φιλτράρισμα με when και τις εμφωλευμένες κατανοήσεις με πολλαπλά for.",
   "concept:table-comprehensions:name": "Περιεκτικοί Πίνακες",
-  "concept:table-comprehensions:blurb": "Μάθε τους περιεκτικούς πίνακες της MoonScript με pairs, φιλτράρισμα με when, αντιστροφή κλειδιών-τιμών και ευρετηρίαση ακολουθιών σε πίνακες αναζήτησης."
+  "concept:table-comprehensions:blurb": "Μάθε τους περιεκτικούς πίνακες της MoonScript με pairs, φιλτράρισμα με when, αντιστροφή κλειδιών-τιμών και ευρετηρίαση ακολουθιών σε πίνακες αναζήτησης.",
+  "concept:string-formatting:name": "Μορφοποίηση συμβολοσειρών",
+  "concept:string-formatting:blurb": "Μάθε τους προσδιοριστές και τις σημαίες στοίχισης της string.format, την tostring και την ανάλυση από βάση 2 έως βάση 36 με την tonumber."
 }

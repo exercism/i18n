@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "Listas por comprensión",
   "concept:list-comprehensions:blurb": "Aprende a usar las comprensiones de listas de MoonScript sobre secuencias y rangos numéricos, a filtrar con when y a escribir comprensiones anidadas con varios for.",
   "concept:table-comprehensions:name": "Comprensiones de tablas",
-  "concept:table-comprehensions:blurb": "Aprende a usar las comprensiones de tablas de MoonScript con pairs, el filtrado con when, la inversión de clave y valor, y la indexación de secuencias en mapas de consulta."
+  "concept:table-comprehensions:blurb": "Aprende a usar las comprensiones de tablas de MoonScript con pairs, el filtrado con when, la inversión de clave y valor, y la indexación de secuencias en mapas de consulta.",
+  "concept:string-formatting:name": "Formato de strings",
+  "concept:string-formatting:blurb": "Aprende los especificadores y los indicadores de alineación de string.format, tostring y la conversión de base 2 a base 36 con tonumber."
 }

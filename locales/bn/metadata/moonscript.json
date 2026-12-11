@@ -403,5 +403,7 @@
   "concept:list-comprehensions:name": "লিস্ট কম্প্রিহেনশন",
   "concept:list-comprehensions:blurb": "সিকোয়েন্স ও সংখ্যার রেঞ্জের উপর MoonScript-এর লিস্ট কম্প্রিহেনশন, `when` দিয়ে ফিল্টার করা এবং নেস্টেড মাল্টি-`for` কম্প্রিহেনশন শিখুন।",
   "concept:table-comprehensions:name": "টেবিল কম্প্রিহেনশন",
-  "concept:table-comprehensions:blurb": "pairs দিয়ে MoonScript-এর টেবিল কম্প্রিহেনশন, when দিয়ে ফিল্টারিং, কী (key) ও ভ্যালুর ইনভার্সন এবং সিকোয়েন্সগুলোকে লুকআপ ম্যাপে ইনডেক্স করা শিখুন।"
+  "concept:table-comprehensions:blurb": "pairs দিয়ে MoonScript-এর টেবিল কম্প্রিহেনশন, when দিয়ে ফিল্টারিং, কী (key) ও ভ্যালুর ইনভার্সন এবং সিকোয়েন্সগুলোকে লুকআপ ম্যাপে ইনডেক্স করা শিখুন।",
+  "concept:string-formatting:name": "স্ট্রিং ফরম্যাটিং",
+  "concept:string-formatting:blurb": "string.format স্পেসিফায়ার ও অ্যালাইনমেন্ট ফ্ল্যাগ, tostring, এবং tonumber দিয়ে বেস-২ থেকে বেস-৩৬ পর্যন্ত পার্সিং শিখুন।"
 }
