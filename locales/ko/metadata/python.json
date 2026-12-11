@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "병렬 문자 빈도",
   "exercise:nucleotide-count:blurb": "DNA 문자열이 주어졌을 때, 각 뉴클레오타이드가 그 문자열에서 몇 번 나타나는지 세어요.",
   "exercise:nucleotide-count:source": "Rosalind의 Calculating DNA Nucleotides_problem",
-  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요."
+  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요.",
+  "exercise:save-the-cow:name": "소를 구해요",
+  "exercise:save-the-cow:blurb": "단어 맞히기 게임을 구현해요."
 }

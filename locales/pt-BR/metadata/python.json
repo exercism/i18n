@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "Frequência de Letras em Paralelo",
   "exercise:nucleotide-count:blurb": "Dada uma string de DNA, calcule quantas vezes cada nucleotídeo aparece nela.",
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem em Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "Conte a frequência de letras em textos usando computação paralela."
+  "exercise:parallel-letter-frequency:blurb": "Conte a frequência de letras em textos usando computação paralela.",
+  "exercise:save-the-cow:name": "Salve a vaca",
+  "exercise:save-the-cow:blurb": "Implemente um jogo de adivinhação de palavras."
 }

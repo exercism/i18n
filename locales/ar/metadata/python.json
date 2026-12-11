@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "تكرار الحروف بالتوازي",
   "exercise:nucleotide-count:blurb": "بالنظر إلى سلسلة نصية من DNA، احسب عدد مرات ظهور كل نوكليوتيدة فيها.",
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem في Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية."
+  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية.",
+  "exercise:save-the-cow:name": "أنقذ البقرة",
+  "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات."
 }

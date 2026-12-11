@@ -601,5 +601,7 @@
   "exercise:parallel-letter-frequency:name": "Паралельний підрахунок частоти літер",
   "exercise:nucleotide-count:blurb": "Порахуйте, скільки разів кожен нуклеотид трапляється в заданому рядку тексту (англ. string) ДНК.",
   "exercise:nucleotide-count:source": "Задача «Calculating DNA Nucleotides» на Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення."
+  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення.",
+  "exercise:save-the-cow:name": "Врятуйте корову",
+  "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів."
 }

@@ -601,5 +601,7 @@
   "exercise:parallel-letter-frequency:name": "Fréquence des lettres en parallèle",
   "exercise:nucleotide-count:blurb": "À partir d'une chaîne d'ADN, calcule combien de fois chaque nucléotide apparaît dans la chaîne.",
   "exercise:nucleotide-count:source": "Le problème Calculating DNA Nucleotides_problem sur Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle."
+  "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle.",
+  "exercise:save-the-cow:name": "Sauve la vache",
+  "exercise:save-the-cow:blurb": "Implémenter un jeu de devinettes de mots."
 }

@@ -601,5 +601,7 @@
   "exercise:parallel-letter-frequency:name": "Párhuzamos betűgyakoriság",
   "exercise:nucleotide-count:blurb": "Adott egy DNS-string, számold ki, hogy az egyes nukleotidok hányszor fordulnak elő benne.",
   "exercise:nucleotide-count:source": "A Calculating DNA Nucleotides probléma a Rosalindon",
-  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással."
+  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással.",
+  "exercise:save-the-cow:name": "Mentsd meg a tehenet",
+  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot."
 }

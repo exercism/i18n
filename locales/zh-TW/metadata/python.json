@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "平行字母頻率",
   "exercise:nucleotide-count:blurb": "給定一段 DNA 字串，計算每個核苷酸在字串中出現的次數。",
   "exercise:nucleotide-count:source": "Rosalind 上的 The Calculating DNA Nucleotides 問題",
-  "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。"
+  "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。",
+  "exercise:save-the-cow:name": "拯救乳牛",
+  "exercise:save-the-cow:blurb": "實作一個猜字遊戲。"
 }

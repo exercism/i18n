@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "并行字母频率",
   "exercise:nucleotide-count:blurb": "给定一个 DNA 字符串，统计字符串中每种核苷酸出现的次数。",
   "exercise:nucleotide-count:source": "出自 Rosalind 的 The Calculating DNA Nucleotides_problem",
-  "exercise:parallel-letter-frequency:blurb": "使用并行计算统计文本中字母出现的频率。"
+  "exercise:parallel-letter-frequency:blurb": "使用并行计算统计文本中字母出现的频率。",
+  "exercise:save-the-cow:name": "拯救奶牛",
+  "exercise:save-the-cow:blurb": "实现一个猜词游戏。"
 }

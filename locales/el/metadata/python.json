@@ -601,5 +601,7 @@
   "exercise:parallel-letter-frequency:name": "Παράλληλη συχνότητα γραμμάτων",
   "exercise:nucleotide-count:blurb": "Με δεδομένη μια συμβολοσειρά DNA, υπολόγισε πόσες φορές εμφανίζεται κάθε νουκλεοτίδιο στη συμβολοσειρά.",
   "exercise:nucleotide-count:source": "Το Calculating DNA Nucleotides_problem στη Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό."
+  "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό.",
+  "exercise:save-the-cow:name": "Σώσε την αγελάδα",
+  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων."
 }

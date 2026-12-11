@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "Parallele Buchstabenhäufigkeit",
   "exercise:nucleotide-count:blurb": "Bestimme für einen DNA-String, wie oft jedes Nukleotid darin vorkommt.",
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem bei Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung."
+  "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung.",
+  "exercise:save-the-cow:name": "Rette die Kuh",
+  "exercise:save-the-cow:blurb": "Implementiere ein Wortratespiel."
 }

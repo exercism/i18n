@@ -595,5 +595,7 @@
   "exercise:parallel-letter-frequency:name": "فراوانی موازی حروف",
   "exercise:nucleotide-count:blurb": "با داشتن یک رشته‌ی DNA حساب کنید هر نوکلئوتید چند بار در رشته ظاهر می‌شود.",
   "exercise:nucleotide-count:source": "مسئله‌ی Calculating DNA Nucleotides در Rosalind",
-  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید."
+  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید.",
+  "exercise:save-the-cow:name": "گاو را نجات دهید",
+  "exercise:save-the-cow:blurb": "یک بازی حدس کلمه پیاده‌سازی کنید."
 }
