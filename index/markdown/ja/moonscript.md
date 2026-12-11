@@ -642,6 +642,11 @@ This page is generated from [the index](../../json/ja/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/ja/content/4f/0a/6aec02191818f5d414f386c7a39f97b4b8df.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/ja/content/1e/d8/36a6847fcb5fe6ab1fced6b40a6b824b5168.md)
 
+### Date and Time (日付と時刻)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/introduction.md)): [Latest](../../../locales/ja/content/c0/5e/1ce0892827e3fa434629315db6320bfc9739.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/about.md)): [Latest](../../../locales/ja/content/fe/c6/e995fcb31030281ab5423f94a66c2ce057ec.md)
+
 ### Destructuring (分割代入)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/destructuring/introduction.md)): [Latest](../../../locales/ja/content/e8/ee/222639000a476c3a7260a582669eb9820d68.md)

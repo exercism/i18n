@@ -642,6 +642,11 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/es-419/content/4f/0a/6aec02191818f5d414f386c7a39f97b4b8df.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/es-419/content/1e/d8/36a6847fcb5fe6ab1fced6b40a6b824b5168.md)
 
+### Date and Time (Fecha y hora)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/introduction.md)): [Latest](../../../locales/es-419/content/c0/5e/1ce0892827e3fa434629315db6320bfc9739.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/about.md)): [Latest](../../../locales/es-419/content/fe/c6/e995fcb31030281ab5423f94a66c2ce057ec.md)
+
 ### Destructuring (Desestructuración)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/destructuring/introduction.md)): [Latest](../../../locales/es-419/content/e8/ee/222639000a476c3a7260a582669eb9820d68.md)

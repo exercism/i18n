@@ -427,5 +427,7 @@
   "concept:inheritance:name": "Herencia",
   "concept:inheritance:blurb": "Aprende a extender clases, a llamar al comportamiento del padre con super y a reaccionar ante nuevas subclases con __inherited.",
   "concept:class-metamethods:name": "Metamétodos de clase",
-  "concept:class-metamethods:blurb": "Aprende a definir metamétodos en una clase para que las instancias funcionen con print, operadores, comparaciones y llamadas."
+  "concept:class-metamethods:blurb": "Aprende a definir metamétodos en una clase para que las instancias funcionen con print, operadores, comparaciones y llamadas.",
+  "concept:date-and-time:name": "Fecha y hora",
+  "concept:date-and-time:blurb": "Aprende a trabajar con marcas de tiempo, a dar formato a las fechas y a descomponerlas con os.date, y a manejar las zonas horarias con la biblioteca tz."
 }

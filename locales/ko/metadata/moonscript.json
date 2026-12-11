@@ -427,5 +427,7 @@
   "concept:inheritance:name": "상속",
   "concept:inheritance:blurb": "클래스를 확장하고, super로 부모의 동작을 호출하며, __inherited으로 새로운 하위 클래스에 반응하는 방법을 배워요.",
   "concept:class-metamethods:name": "클래스 메타메서드",
-  "concept:class-metamethods:blurb": "클래스에서 메타메서드를 정의해 인스턴스가 print, 연산자, 비교, 호출과 함께 동작하도록 만드는 법을 배워요."
+  "concept:class-metamethods:blurb": "클래스에서 메타메서드를 정의해 인스턴스가 print, 연산자, 비교, 호출과 함께 동작하도록 만드는 법을 배워요.",
+  "concept:date-and-time:name": "날짜와 시간",
+  "concept:date-and-time:blurb": "타임스탬프를 다루고, os.date로 날짜 형식을 지정하거나 날짜를 분해하는 방법과 tz 라이브러리로 시간대를 처리하는 방법을 배워요."
 }

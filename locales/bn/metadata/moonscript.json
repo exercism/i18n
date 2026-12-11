@@ -427,5 +427,7 @@
   "concept:inheritance:name": "ইনহেরিটেন্স",
   "concept:inheritance:blurb": "ক্লাস এক্সটেন্ড করা, super দিয়ে প্যারেন্টের আচরণ কল করা এবং নতুন সাবক্লাসের ক্ষেত্রে __inherited দিয়ে সাড়া দেওয়া শিখুন।",
   "concept:class-metamethods:name": "ক্লাস মেটামেথড",
-  "concept:class-metamethods:blurb": "এমনভাবে ক্লাসে মেটামেথড ডিফাইন করা শিখুন, যাতে ইনস্ট্যান্সগুলো print, অপারেটর, তুলনা ও কলের সঙ্গে কাজ করে।"
+  "concept:class-metamethods:blurb": "এমনভাবে ক্লাসে মেটামেথড ডিফাইন করা শিখুন, যাতে ইনস্ট্যান্সগুলো print, অপারেটর, তুলনা ও কলের সঙ্গে কাজ করে।",
+  "concept:date-and-time:name": "তারিখ ও সময়",
+  "concept:date-and-time:blurb": "টাইমস্ট্যাম্প নিয়ে কাজ করতে, os.date দিয়ে তারিখ ফরম্যাট করতে ও ভেঙে দেখতে, এবং tz লাইব্রেরি দিয়ে টাইম জোন সামলাতে শিখুন।"
 }

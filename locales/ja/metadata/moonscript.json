@@ -427,5 +427,7 @@
   "concept:inheritance:name": "継承",
   "concept:inheritance:blurb": "クラスを拡張する方法、`super`で親の振る舞いを呼び出す方法、`__inherited`で新しいサブクラスに反応する方法を学びます。",
   "concept:class-metamethods:name": "クラスのメタメソッド",
-  "concept:class-metamethods:blurb": "クラスにメタメソッドを定義して、インスタンスが`print`、演算子、比較、呼び出しに対応できるようにしましょう。"
+  "concept:class-metamethods:blurb": "クラスにメタメソッドを定義して、インスタンスが`print`、演算子、比較、呼び出しに対応できるようにしましょう。",
+  "concept:date-and-time:name": "日付と時刻",
+  "concept:date-and-time:blurb": "タイムスタンプを扱い、`os.date`で日付を整形・分解し、`tz`ライブラリでタイムゾーンを扱えるようになります。"
 }

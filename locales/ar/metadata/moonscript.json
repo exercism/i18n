@@ -427,5 +427,7 @@
   "concept:inheritance:name": "الوراثة",
   "concept:inheritance:blurb": "تعلّم توسيع الأصناف، واستدعاء سلوك الصنف الأب باستخدام `super`، والتفاعل مع الأصناف الفرعية الجديدة باستخدام `__inherited`.",
   "concept:class-metamethods:name": "الطرق الفوقية للأصناف",
-  "concept:class-metamethods:blurb": "تعلّم كيف تُعرّف طرقًا فوقية في صنف حتى تعمل كائناته مع `print` والعوامل والمقارنات والاستدعاءات."
+  "concept:class-metamethods:blurb": "تعلّم كيف تُعرّف طرقًا فوقية في صنف حتى تعمل كائناته مع `print` والعوامل والمقارنات والاستدعاءات.",
+  "concept:date-and-time:name": "التاريخ والوقت",
+  "concept:date-and-time:blurb": "تعلّم التعامل مع الطوابع الزمنية، وتنسيق التواريخ وتفكيكها باستخدام `os.date`، والتعامل مع المناطق الزمنية باستخدام مكتبة `tz`."
 }
