@@ -417,5 +417,7 @@
   "concept:modules-and-imports:name": "モジュールとインポート",
   "concept:modules-and-imports:blurb": "コードをモジュールに整理し、`require`で一度だけ読み込み、`import`で名前や束縛されたメソッドを取り込む方法を学びましょう。",
   "concept:classes:name": "クラス",
-  "concept:classes:blurb": "コンストラクター、インスタンスフィールド、メソッド、クラスプロパティ、プライベートな状態、束縛メソッドを備えたクラスを定義する方法を学びます。"
+  "concept:classes:blurb": "コンストラクター、インスタンスフィールド、メソッド、クラスプロパティ、プライベートな状態、束縛メソッドを備えたクラスを定義する方法を学びます。",
+  "concept:lua-patterns:name": "Luaパターン",
+  "concept:lua-patterns:blurb": "Luaの文字列パターン（文字クラス、量指定子、アンカー、キャプチャ、`find`・`match`・`gmatch`・`gsub`による検索と置換）を学びましょう。"
 }

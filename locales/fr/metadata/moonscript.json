@@ -417,5 +417,7 @@
   "concept:modules-and-imports:name": "Modules et imports",
   "concept:modules-and-imports:blurb": "Apprends à organiser le code en modules, à les charger une seule fois avec require, et à récupérer des noms et des méthodes liées avec import.",
   "concept:classes:name": "Classes",
-  "concept:classes:blurb": "Apprends à définir des classes avec des constructeurs, des champs d’instance, des méthodes, des propriétés de classe, un état privé et des méthodes liées."
+  "concept:classes:blurb": "Apprends à définir des classes avec des constructeurs, des champs d’instance, des méthodes, des propriétés de classe, un état privé et des méthodes liées.",
+  "concept:lua-patterns:name": "Motifs Lua",
+  "concept:lua-patterns:blurb": "Apprends les motifs de chaînes Lua : classes de caractères, quantificateurs, ancres, captures, et la recherche et le remplacement avec find, match, gmatch et gsub."
 }

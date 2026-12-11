@@ -417,5 +417,7 @@
   "concept:modules-and-imports:name": "Módulos e importações",
   "concept:modules-and-imports:blurb": "Aprende a organizar o código em módulos, a carregá-los uma única vez com require e a trazer nomes e métodos associados com import.",
   "concept:classes:name": "Classes",
-  "concept:classes:blurb": "Aprende a definir classes com construtores, campos de instância, métodos, propriedades de classe, estado privado e métodos associados."
+  "concept:classes:blurb": "Aprende a definir classes com construtores, campos de instância, métodos, propriedades de classe, estado privado e métodos associados.",
+  "concept:lua-patterns:name": "Padrões de Lua",
+  "concept:lua-patterns:blurb": "Aprende os padrões de string em Lua: classes de carateres, quantificadores, âncoras e capturas, além de como pesquisar e substituir com find, match, gmatch e gsub."
 }

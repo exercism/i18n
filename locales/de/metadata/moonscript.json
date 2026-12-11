@@ -417,5 +417,7 @@
   "concept:modules-and-imports:name": "Module und Importe",
   "concept:modules-and-imports:blurb": "Lerne, Code in Module zu organisieren, sie mit `require` einmalig zu laden und mit `import` Namen und gebundene Methoden einzubinden.",
   "concept:classes:name": "Klassen",
-  "concept:classes:blurb": "Lerne, Klassen mit Konstruktoren, Instanzfeldern, Methoden, Klasseneigenschaften, privatem Zustand und gebundenen Methoden zu definieren."
+  "concept:classes:blurb": "Lerne, Klassen mit Konstruktoren, Instanzfeldern, Methoden, Klasseneigenschaften, privatem Zustand und gebundenen Methoden zu definieren.",
+  "concept:lua-patterns:name": "Lua-Muster",
+  "concept:lua-patterns:blurb": "Lerne die String-Muster von Lua kennen: Zeichenklassen, Quantoren, Anker, Captures sowie Suchen und Ersetzen mit find, match, gmatch und gsub."
 }

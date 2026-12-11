@@ -672,6 +672,11 @@ This page is generated from [the index](../../json/zh-CN/moonscript.json) by `sc
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/zh-CN/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/about.md)): [Latest](../../../locales/zh-CN/content/51/2b/bc047fb5d19cdf8b790ae60dc893efc6b169.md)
 
+### Lua Patterns (Lua 模式)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lua-patterns/introduction.md)): [Latest](../../../locales/zh-CN/content/1c/50/3ef86ef56796b54eca53367449710e0b76b4.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lua-patterns/about.md)): [Latest](../../../locales/zh-CN/content/35/8b/3945924fa187b5eae20abd7dfc915c690de1.md)
+
 ### Modules and Imports (模块与导入)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/introduction.md)): [Latest](../../../locales/zh-CN/content/97/ff/758d69387bca126678c76f99dcede3a68d21.md)
