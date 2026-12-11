@@ -419,5 +419,7 @@
   "concept:classes:name": "क्लास",
   "concept:classes:blurb": "कंस्ट्रक्टर, इंस्टेंस फील्ड, मेथड, क्लास प्रॉपर्टी, निजी स्थिति और बाउंड मेथड वाली क्लास बनाना सीखिए।",
   "concept:lua-patterns:name": "Lua पैटर्न",
-  "concept:lua-patterns:blurb": "Lua स्ट्रिंग पैटर्न सीखिए: कैरेक्टर क्लास, क्वांटिफायर, एंकर, कैप्चर, और find, match, gmatch तथा gsub से खोजना और बदलना।"
+  "concept:lua-patterns:blurb": "Lua स्ट्रिंग पैटर्न सीखिए: कैरेक्टर क्लास, क्वांटिफायर, एंकर, कैप्चर, और find, match, gmatch तथा gsub से खोजना और बदलना।",
+  "concept:utf8-strings:name": "UTF-8 स्ट्रिंग",
+  "concept:utf8-strings:blurb": "सीखिए कि बाइट और कोडपॉइंट में क्या अंतर है, और utf8 लाइब्रेरी से यूनिकोड टेक्स्ट को कैसे गिनें, जाँचें, काटें और बनाएँ।"
 }

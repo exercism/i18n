@@ -419,5 +419,7 @@
   "concept:classes:name": "Classi",
   "concept:classes:blurb": "Impara a definire classi con costruttori, campi di istanza, metodi, proprietà di classe, stato privato e metodi legati all'istanza.",
   "concept:lua-patterns:name": "Pattern di Lua",
-  "concept:lua-patterns:blurb": "Impara i pattern di stringa di Lua: classi di caratteri, quantificatori, ancore, catture, e come cercare e sostituire con find, match, gmatch e gsub."
+  "concept:lua-patterns:blurb": "Impara i pattern di stringa di Lua: classi di caratteri, quantificatori, ancore, catture, e come cercare e sostituire con find, match, gmatch e gsub.",
+  "concept:utf8-strings:name": "Stringhe UTF-8",
+  "concept:utf8-strings:blurb": "Impara in cosa i byte differiscono dai code point e come contare, esaminare, estrarre porzioni e costruire testo Unicode con la libreria utf8."
 }

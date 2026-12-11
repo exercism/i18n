@@ -419,5 +419,7 @@
   "concept:classes:name": "Classes",
   "concept:classes:blurb": "Aprenda a definir classes com construtores, campos de instância, métodos, propriedades de classe, estado privado e métodos vinculados.",
   "concept:lua-patterns:name": "Padrões de Lua",
-  "concept:lua-patterns:blurb": "Aprenda os padrões de string do Lua: classes de caracteres, quantificadores, âncoras, capturas, além de buscar e substituir com find, match, gmatch e gsub."
+  "concept:lua-patterns:blurb": "Aprenda os padrões de string do Lua: classes de caracteres, quantificadores, âncoras, capturas, além de buscar e substituir com find, match, gmatch e gsub.",
+  "concept:utf8-strings:name": "Strings UTF-8",
+  "concept:utf8-strings:blurb": "Saiba como os bytes diferem dos pontos de código e como contar, inspecionar, fatiar e construir texto Unicode com a biblioteca utf8."
 }

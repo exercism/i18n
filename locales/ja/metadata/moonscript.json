@@ -419,5 +419,7 @@
   "concept:classes:name": "クラス",
   "concept:classes:blurb": "コンストラクター、インスタンスフィールド、メソッド、クラスプロパティ、プライベートな状態、束縛メソッドを備えたクラスを定義する方法を学びます。",
   "concept:lua-patterns:name": "Luaパターン",
-  "concept:lua-patterns:blurb": "Luaの文字列パターン（文字クラス、量指定子、アンカー、キャプチャ、`find`・`match`・`gmatch`・`gsub`による検索と置換）を学びましょう。"
+  "concept:lua-patterns:blurb": "Luaの文字列パターン（文字クラス、量指定子、アンカー、キャプチャ、`find`・`match`・`gmatch`・`gsub`による検索と置換）を学びましょう。",
+  "concept:utf8-strings:name": "UTF-8文字列",
+  "concept:utf8-strings:blurb": "バイトがコードポイントとどう違うのか、そして`utf8`ライブラリを使ってUnicodeテキストを数えたり、調べたり、切り出したり、組み立てたりする方法を学びましょう。"
 }

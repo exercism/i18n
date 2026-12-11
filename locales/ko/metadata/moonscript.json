@@ -419,5 +419,7 @@
   "concept:classes:name": "클래스",
   "concept:classes:blurb": "생성자, 인스턴스 필드, 메서드, 클래스 속성, 비공개 상태, 바인딩된 메서드로 클래스를 정의하는 방법을 배워요.",
   "concept:lua-patterns:name": "Lua 패턴",
-  "concept:lua-patterns:blurb": "Lua 문자열 패턴을 배워봐요. 문자 클래스, 수량자, 앵커, 캡처와 함께 find, match, gmatch, gsub로 검색하고 바꾸는 방법도 살펴봐요."
+  "concept:lua-patterns:blurb": "Lua 문자열 패턴을 배워봐요. 문자 클래스, 수량자, 앵커, 캡처와 함께 find, match, gmatch, gsub로 검색하고 바꾸는 방법도 살펴봐요.",
+  "concept:utf8-strings:name": "UTF-8 문자열",
+  "concept:utf8-strings:blurb": "바이트와 코드 포인트가 어떻게 다른지 배우고, utf8 라이브러리로 유니코드 텍스트를 세고, 살펴보고, 잘라내고, 만드는 방법을 익혀요."
 }

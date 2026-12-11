@@ -419,5 +419,7 @@
   "concept:classes:name": "类",
   "concept:classes:blurb": "学习如何定义类，涵盖构造函数、实例字段、方法、类属性、私有状态和绑定方法。",
   "concept:lua-patterns:name": "Lua 模式",
-  "concept:lua-patterns:blurb": "学习 Lua 字符串模式：字符类、量词、锚点、捕获，以及用 find、match、gmatch 和 gsub 进行查找和替换。"
+  "concept:lua-patterns:blurb": "学习 Lua 字符串模式：字符类、量词、锚点、捕获，以及用 find、match、gmatch 和 gsub 进行查找和替换。",
+  "concept:utf8-strings:name": "UTF-8 字符串",
+  "concept:utf8-strings:blurb": "了解字节和码点有什么区别，以及如何用 utf8 库来统计、检查、切片和构建 Unicode 文本。"
 }

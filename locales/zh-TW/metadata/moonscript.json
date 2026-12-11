@@ -419,5 +419,7 @@
   "concept:classes:name": "類別",
   "concept:classes:blurb": "學習定義類別，包含建構子、實體欄位、方法、類別屬性、私有狀態與綁定方法。",
   "concept:lua-patterns:name": "Lua 模式",
-  "concept:lua-patterns:blurb": "學習 Lua 字串模式：字元類別、量詞、錨點、擷取，以及用 find、match、gmatch 和 gsub 來搜尋與取代。"
+  "concept:lua-patterns:blurb": "學習 Lua 字串模式：字元類別、量詞、錨點、擷取，以及用 find、match、gmatch 和 gsub 來搜尋與取代。",
+  "concept:utf8-strings:name": "UTF-8 字串",
+  "concept:utf8-strings:blurb": "了解位元組與碼位有什麼不同，以及如何用 utf8 函式庫計算、檢視、切片與建構 Unicode 文字。"
 }

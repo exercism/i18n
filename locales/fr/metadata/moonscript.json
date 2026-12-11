@@ -419,5 +419,7 @@
   "concept:classes:name": "Classes",
   "concept:classes:blurb": "Apprends à définir des classes avec des constructeurs, des champs d’instance, des méthodes, des propriétés de classe, un état privé et des méthodes liées.",
   "concept:lua-patterns:name": "Motifs Lua",
-  "concept:lua-patterns:blurb": "Apprends les motifs de chaînes Lua : classes de caractères, quantificateurs, ancres, captures, et la recherche et le remplacement avec find, match, gmatch et gsub."
+  "concept:lua-patterns:blurb": "Apprends les motifs de chaînes Lua : classes de caractères, quantificateurs, ancres, captures, et la recherche et le remplacement avec find, match, gmatch et gsub.",
+  "concept:utf8-strings:name": "Chaînes de caractères UTF-8",
+  "concept:utf8-strings:blurb": "Apprends la différence entre octets et points de code, ainsi que la façon de compter, d'inspecter, de découper et de construire du texte Unicode avec la bibliothèque utf8."
 }
