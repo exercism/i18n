@@ -147,6 +147,11 @@ This page is generated from [the index](../../json/zh-CN/cairo.json) by `scripts
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/linked-list/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ed/f4/055b38ca35950a3600fa268e267763b69a17.md)
 - `introduction.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/linked-list/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/6e/83/ae7b6e530aec64acc119d995eec9a678f228.md)
 
+### Lucian's Luscious Lasagna (Lucian 的美味千层面)
+
+- `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/lucians-luscious-lasagna-old/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/00/68/e2669b1c0ad146f7b498ff497aa4b6de79f4.md)
+- `hints.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/lucians-luscious-lasagna-old/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/c6/60/140b71e197e8ae127223ef978a95551dee2b.md)
+
 ### Luhn
 
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)

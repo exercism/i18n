@@ -311,5 +311,7 @@
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Cairo-feladataidat az Exercism-ön.",
   "doc:resources:title": "Hasznos Cairo-források",
   "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek a Cairo elsajátításában.",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "Lucian ínycsiklandó lasagnéja",
+  "exercise:lucians-luscious-lasagna-old:blurb": "Ismerd meg a Cairo alapjait egy lasagne-recept segítségével."
 }

@@ -311,5 +311,7 @@
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Cairo 练习",
   "doc:resources:title": "实用的 Cairo 资源",
   "doc:resources:blurb": "帮助你精通 Cairo 的一系列实用资源",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "Lucian 的美味千层面",
+  "exercise:lucians-luscious-lasagna-old:blurb": "通过一份千层面食谱了解 Cairo 的基础知识。"
 }

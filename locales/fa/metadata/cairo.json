@@ -311,5 +311,7 @@
   "doc:tests:blurb": "بیاموزید چگونه تمرین‌های Cairo خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید Cairo",
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به شما در تسلط بر Cairo",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "لازانیای لذیذ لوسیان",
+  "exercise:lucians-luscious-lasagna-old:blurb": "با دنبال کردن یک دستور پخت لازانیا، مبانی Cairo را یاد بگیرید."
 }

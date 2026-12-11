@@ -311,5 +311,7 @@
   "doc:tests:blurb": "Scopri come testare gli esercizi di Cairo su Exercism",
   "doc:resources:title": "Risorse utili su Cairo",
   "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare Cairo",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "Le deliziose lasagne di Lucian",
+  "exercise:lucians-luscious-lasagna-old:blurb": "Impara le basi di Cairo seguendo una ricetta per la lasagna."
 }

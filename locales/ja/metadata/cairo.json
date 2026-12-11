@@ -311,5 +311,7 @@
   "doc:tests:blurb": "ExercismでCairoの演習をテストする方法を学びます",
   "doc:resources:title": "Cairoの役立つリソース",
   "doc:resources:blurb": "Cairoをマスターするのに役立つリソースを集めました",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "ルシアンの絶品ラザニア",
+  "exercise:lucians-luscious-lasagna-old:blurb": "ラザニアのレシピに沿って、Cairoの基本を学びましょう。"
 }

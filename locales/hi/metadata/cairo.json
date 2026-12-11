@@ -311,5 +311,7 @@
   "doc:tests:blurb": "Exercism पर अपने Cairo अभ्यासों की जाँच करना सीखिए।",
   "doc:resources:title": "उपयोगी Cairo संसाधन",
   "doc:resources:blurb": "Cairo में महारत हासिल करने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह।",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "लूशियन की स्वादिष्ट लसानिया",
+  "exercise:lucians-luscious-lasagna-old:blurb": "लसान्या की रेसिपी का पालन करते हुए Cairo की बुनियादी बातें सीखिए।"
 }

@@ -311,5 +311,7 @@
   "exercise:chrono-realms-chrono-chain:blurb": "জাদুকরী Chrono Chain তৈরি করে স্মার্ট পয়েন্টার শিখুন",
   "exercise:cars-assemble:blurb": "একটি গাড়ির কারখানার অ্যাসেম্বলি লাইন বিশ্লেষণ করে সংখ্যা ও টাইপ কনভার্সন সম্পর্কে শিখুন।",
   "exercise:rpn-calculator:blurb": "রিভার্স পোলিশ নোটেশন মূল্যায়ন করতে `Array`-এর কিছু মেথড ব্যবহার করুন",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "লুসিয়ানের সুস্বাদু লাসাগনা",
+  "exercise:lucians-luscious-lasagna-old:blurb": "লাসাগনার রেসিপি অনুসরণ করে Cairo-এর মূল বিষয়গুলো শিখুন।"
 }

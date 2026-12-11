@@ -311,5 +311,7 @@
   "doc:tests:blurb": "學習如何在 Exercism 上測試你的 Cairo 練習。",
   "doc:resources:title": "實用的 Cairo 資源",
   "doc:resources:blurb": "一系列實用資源，幫助你精通 Cairo。",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "Lucian 的美味千層麵",
+  "exercise:lucians-luscious-lasagna-old:blurb": "跟著千層麵食譜，學習 Cairo 的基礎知識。"
 }

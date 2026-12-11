@@ -157,6 +157,11 @@ This page is generated from [the index](../../json/hu/cairo.json) by `scripts/bu
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/linked-list/.docs/instructions.md)): [Latest](../../../locales/hu/content/ed/f4/055b38ca35950a3600fa268e267763b69a17.md)
 - `introduction.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/linked-list/.docs/introduction.md)): [Latest](../../../locales/hu/content/6e/83/ae7b6e530aec64acc119d995eec9a678f228.md)
 
+### Lucian's Luscious Lasagna (Lucian ínycsiklandó lasagnéja)
+
+- `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/lucians-luscious-lasagna-old/.docs/instructions.md)): [Latest](../../../locales/hu/content/00/68/e2669b1c0ad146f7b498ff497aa4b6de79f4.md)
+- `hints.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/lucians-luscious-lasagna-old/.docs/hints.md)): [Latest](../../../locales/hu/content/c6/60/140b71e197e8ae127223ef978a95551dee2b.md)
+
 ### Luhn
 
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/hu/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
@@ -182,7 +187,7 @@ This page is generated from [the index](../../json/hu/cairo.json) by `scripts/bu
 
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/nucleotide-count/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/8d/9ba5a5ee79a79fc4ff3e1d942c6c7f7c68af.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/cairo/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/hu/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)

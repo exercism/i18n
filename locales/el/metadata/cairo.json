@@ -311,5 +311,7 @@
   "exercise:cars-assemble:blurb": "Μάθε για τους αριθμούς και τη μετατροπή τύπων αναλύοντας μια γραμμή συναρμολόγησης σε ένα εργοστάσιο αυτοκινήτων.",
   "exercise:rpn-calculator:blurb": "Χρησιμοποίησε μερικές από τις μεθόδους του `Array` για να υπολογίσεις αντίστροφη πολωνική σημειογραφία",
   "exercise:chrono-realms-time-tree:blurb": "<blurb>",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "Τα λαχταριστά λαζάνια του Lucian",
+  "exercise:lucians-luscious-lasagna-old:blurb": "Μάθε τα βασικά της Cairo ακολουθώντας μια συνταγή για λαζάνια."
 }

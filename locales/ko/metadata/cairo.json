@@ -311,5 +311,7 @@
   "doc:tests:blurb": "Exercism에서 Cairo 연습 문제를 테스트하는 방법을 배워요.",
   "doc:resources:title": "유용한 Cairo 자료",
   "doc:resources:blurb": "Cairo를 익히는 데 도움이 되는 유용한 자료 모음이에요.",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "루시안의 맛있는 라자냐",
+  "exercise:lucians-luscious-lasagna-old:blurb": "라자냐 레시피를 따라 하며 Cairo의 기초를 배워요."
 }

@@ -311,5 +311,7 @@
   "exercise:chrono-realms-chrono-chain:blurb": "Aprende sobre los punteros inteligentes construyendo la mágica Chrono Chain",
   "exercise:cars-assemble:blurb": "Aprende sobre números y conversión de tipos analizando una línea de ensamblaje en una fábrica de autos.",
   "exercise:rpn-calculator:blurb": "Usa algunos de los métodos de `Array` para evaluar notación polaca inversa",
-  "exercise:the-farm:blurb": "<blurb>"
+  "exercise:the-farm:blurb": "<blurb>",
+  "exercise:lucians-luscious-lasagna-old:name": "La deliciosa lasaña de Lucian",
+  "exercise:lucians-luscious-lasagna-old:blurb": "Aprende los conceptos básicos de Cairo siguiendo una receta de lasaña."
 }
