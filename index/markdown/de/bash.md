@@ -532,8 +532,10 @@ This page is generated from [the index](../../json/de/bash.json) by `scripts/bui
 
 ### Here Documents (Here-Dokumente)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/heredocs/introduction.md)): [Latest](../../../locales/de/content/5a/24/46a86872f23af71f58277f2283b67891810c.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/heredocs/about.md)): [Latest](../../../locales/de/content/b6/41/41bb0cdd7398570a3c178f5e049ef8cc4040.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/heredocs/introduction.md)): [Latest](../../../locales/de/content/1e/e1/e8a65cfb64cfb117aa65bf6ee3cd4c3ea91a.md)
+  - [`5a2446a868`](../../../locales/de/content/5a/24/46a86872f23af71f58277f2283b67891810c.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/heredocs/about.md)): [Latest](../../../locales/de/content/cf/a0/1dbcf4918bf54e60ab4d2079bffa7ce9fedb.md)
+  - [`b64141bb0c`](../../../locales/de/content/b6/41/41bb0cdd7398570a3c178f5e049ef8cc4040.md)
 
 ### Looping (Schleifen)
 
