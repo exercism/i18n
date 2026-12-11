@@ -4062,14 +4062,14 @@
     "forum_post": {
       "why": "Ezt az e-mailt azért kapod, mert figyeled ezt a témát.",
       "batching": "Ha többen válaszolnak, megvárjuk, hogy elolvasd a témát, és csak utána küldünk újra e-mailt róla.",
-      "title": "Új hozzászólás",
+      "title": "Új hozzászólás érkezett egy általad követett témaszálba.",
       "subject": "Új hozzászólás a(z) „%{thread_title}” témaszálban",
-      "intro": "%{author_handle} hozzászólt a(z) „%{thread_title}” témaszálhoz"
+      "intro": "@%{author_handle} hozzászólt a(z) „%{thread_title}” témaszálhoz."
     },
     "forum_mention": {
-      "title": "Megemlítettek",
+      "title": "Megemlítettek a fórumon.",
       "subject": "%{author_handle} megemlített téged itt: „%{thread_title}”",
-      "intro": "%{author_handle} megemlített téged itt: „%{thread_title}”",
+      "intro": "@%{author_handle} megemlített téged a(z) „%{thread_title}” témaszálban.",
       "why": "Ezt az e-mailt azért kapod, mert %{author_handle} megemlített téged a fórumon."
     },
     "forum_email": {
@@ -4083,9 +4083,9 @@
       "reply_markdown": "[Olvasd el és válaszolj az Exercism-ön](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Új témaszál",
+      "title": "Új témaszál egy általad figyelt kategóriában.",
       "subject": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
-      "intro": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
+      "intro": "@%{author_handle} új témaszálat indított „%{thread_title}” címmel a(z) „%{category_name}” kategóriában.",
       "why": "Azért kapod ezt az e-mailt, mert figyeled a(z) „%{category_name}” kategóriát a fórumon. Minden új témaszálról egyszer küldünk e-mailt."
     }
   },

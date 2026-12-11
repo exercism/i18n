@@ -4191,14 +4191,14 @@
     "forum_post": {
       "why": "이 스레드를 지켜보고 있어서 이 이메일을 보내드려요.",
       "batching": "답글이 더 달리면, 스레드를 다 읽을 때까지 기다렸다가 다시 이메일을 보내드릴게요.",
-      "title": "새 게시물",
+      "title": "회원님이 팔로우하는 스레드에 새 게시물이 올라왔어요.",
       "subject": "“%{thread_title}”에 새 게시물",
-      "intro": "%{author_handle} 님이 “%{thread_title}”에 글을 남겼어요"
+      "intro": "@%{author_handle} 님이 “%{thread_title}” 스레드에 글을 남겼어요."
     },
     "forum_mention": {
-      "title": "누군가 회원님을 언급했어요",
+      "title": "포럼에서 누군가 회원님을 언급했어요.",
       "subject": "%{author_handle}님이 “%{thread_title}”에서 회원님을 언급했어요",
-      "intro": "%{author_handle}님이 “%{thread_title}”에서 회원님을 언급했어요",
+      "intro": "@%{author_handle}님이 “%{thread_title}” 스레드에서 회원님을 언급했어요.",
       "why": "이 이메일은 %{author_handle}님이 포럼에서 회원님을 언급해서 보내드려요."
     },
     "forum_email": {
@@ -4212,9 +4212,9 @@
       "reply_markdown": "[Exercism에서 읽고 답장하기](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "새 스레드",
+      "title": "회원님이 지켜보는 카테고리에 새 스레드가 올라왔어요.",
       "subject": "%{author_handle} 님이 %{category_name}에 “%{thread_title}”이라는 새 스레드를 시작했어요",
-      "intro": "%{author_handle} 님이 %{category_name}에 “%{thread_title}”이라는 새 스레드를 시작했어요",
+      "intro": "@%{author_handle} 님이 “%{category_name}” 카테고리에 “%{thread_title}”이라는 새 스레드를 시작했어요.",
       "why": "포럼의 “%{category_name}” 카테고리를 지켜보고 있어서 이 이메일을 보내드려요. 이 카테고리에 새 스레드가 올라올 때마다 한 번씩만 보내드려요."
     }
   },

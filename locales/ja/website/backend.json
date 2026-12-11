@@ -4384,14 +4384,14 @@
     "forum_post": {
       "why": "このスレッドをウォッチしているため、このメールが届いています。",
       "batching": "ほかの方からの返信が増えても、スレッドを読んでいただくまで、この件について再度メールをお送りすることはありません。",
-      "title": "新しい投稿",
+      "title": "フォローしているスレッドに新しい投稿がありました",
       "subject": "「%{thread_title}」に新しい投稿",
-      "intro": "%{author_handle}さんが「%{thread_title}」に投稿しました"
+      "intro": "@%{author_handle}さんが「%{thread_title}」に投稿しました"
     },
     "forum_mention": {
-      "title": "メンションされました",
+      "title": "フォーラムでメンションされました",
       "subject": "%{author_handle}が“%{thread_title}”でメンションしました",
-      "intro": "%{author_handle}が“%{thread_title}”でメンションしました",
+      "intro": "@%{author_handle}さんが「%{thread_title}」でメンションしました",
       "why": "%{author_handle}がフォーラムでメンションしたため、このメールが届いています。"
     },
     "forum_email": {
@@ -4405,9 +4405,9 @@
       "reply_markdown": "[Exercismで読んで返信する](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "新しいスレッド",
+      "title": "ウォッチしているカテゴリに新しいスレッドができました",
       "subject": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
-      "intro": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
+      "intro": "@%{author_handle}さんが「%{category_name}」カテゴリで「%{thread_title}」という新しいスレッドを立てました",
       "why": "このメールが届くのは、フォーラムで「%{category_name}」をウォッチしているためです。新しいスレッドができるたびに、1回だけメールをお送りします。"
     }
   },

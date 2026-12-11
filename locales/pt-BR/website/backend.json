@@ -4488,14 +4488,14 @@
     "forum_post": {
       "why": "Você está recebendo este e-mail porque acompanha este tópico.",
       "batching": "Se mais pessoas responderem, vamos esperar até que você tenha lido o tópico antes de enviar outro e-mail sobre ele.",
-      "title": "Nova publicação",
+      "title": "Há uma nova publicação em um tópico que você está acompanhando.",
       "subject": "Nova publicação em “%{thread_title}”",
-      "intro": "%{author_handle} publicou em “%{thread_title}”"
+      "intro": "@%{author_handle} publicou no tópico “%{thread_title}”."
     },
     "forum_mention": {
-      "title": "Você recebeu uma menção",
+      "title": "Você recebeu uma menção no fórum.",
       "subject": "%{author_handle} mencionou você em “%{thread_title}”",
-      "intro": "%{author_handle} mencionou você em “%{thread_title}”",
+      "intro": "@%{author_handle} mencionou você no tópico “%{thread_title}”.",
       "why": "Você está recebendo este e-mail porque %{author_handle} mencionou você no fórum."
     },
     "forum_email": {
@@ -4509,9 +4509,9 @@
       "reply_markdown": "[Leia e responda no Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Novo tópico",
+      "title": "Novo tópico em uma categoria que você está acompanhando.",
       "subject": "%{author_handle} criou um novo tópico com o título “%{thread_title}” em %{category_name}",
-      "intro": "%{author_handle} criou um novo tópico com o título “%{thread_title}” em %{category_name}",
+      "intro": "@%{author_handle} criou um novo tópico com o título “%{thread_title}” na categoria “%{category_name}”.",
       "why": "Você está recebendo este e-mail porque acompanha “%{category_name}” no fórum. Enviamos um e-mail sobre cada novo tópico nele."
     }
   },

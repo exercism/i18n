@@ -4198,14 +4198,14 @@
     "forum_post": {
       "why": "این ایمیل را دریافت می‌کنید چون این تاپیک را دنبال می‌کنید.",
       "batching": "اگر افراد بیشتری پاسخ دهند، صبر می‌کنیم تا تاپیک را بخوانید و بعد دوباره درباره‌ی آن به شما ایمیل می‌زنیم.",
-      "title": "پست جدید",
+      "title": "در تاپیکی که دنبال می‌کنید، پست جدیدی هست.",
       "subject": "پست جدید در «%{thread_title}»",
-      "intro": "%{author_handle} در «%{thread_title}» پستی نوشت"
+      "intro": "@%{author_handle} در تاپیک «%{thread_title}» پستی نوشت."
     },
     "forum_mention": {
-      "title": "به شما اشاره شد",
+      "title": "در انجمن به شما اشاره شد.",
       "subject": "%{author_handle} در «%{thread_title}» به شما اشاره کرد",
-      "intro": "%{author_handle} در «%{thread_title}» به شما اشاره کرد",
+      "intro": "@%{author_handle} در تاپیک «%{thread_title}» به شما اشاره کرد.",
       "why": "این ایمیل را دریافت می‌کنید چون %{author_handle} در انجمن به شما اشاره کرد."
     },
     "forum_email": {
@@ -4219,9 +4219,9 @@
       "reply_markdown": "[در Exercism بخوانید و پاسخ دهید](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "تاپیک جدید",
+      "title": "تاپیک جدید در دسته‌ای که دنبال می‌کنید.",
       "subject": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
-      "intro": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
+      "intro": "@%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در دسته‌ی «%{category_name}» شروع کرد.",
       "why": "این ایمیل را دریافت می‌کنید چون «%{category_name}» را در انجمن دنبال می‌کنید. برای هر تاپیک جدید در آن، یک ایمیل برایتان می‌فرستیم."
     }
   },

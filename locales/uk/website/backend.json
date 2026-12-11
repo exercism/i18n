@@ -4258,14 +4258,14 @@
     "forum_post": {
       "why": "Цей лист надіслано, бо цю тему відстежують.",
       "batching": "Якщо відповідей стане більше, ми зачекаємо, доки тему прочитають, перш ніж знову надіслати лист про неї.",
-      "title": "Новий допис",
+      "title": "Новий допис у темі, за якою ми стежимо.",
       "subject": "Новий допис у темі «%{thread_title}»",
-      "intro": "У темі «%{thread_title}» зʼявився новий допис від %{author_handle}."
+      "intro": "У темі «%{thread_title}» зʼявився новий допис від @%{author_handle}."
     },
     "forum_mention": {
-      "title": "Згадка на форумі",
+      "title": "Нас згадали на форумі.",
       "subject": "Згадка від %{author_handle} у темі «%{thread_title}»",
-      "intro": "Згадка від %{author_handle} у темі «%{thread_title}»",
+      "intro": "Згадка від @%{author_handle} у темі «%{thread_title}».",
       "why": "Цей лист надіслано через згадку від %{author_handle} на форумі."
     },
     "forum_email": {
@@ -4279,8 +4279,8 @@
       "reply_markdown": "[Прочитати й відповісти на Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Нова тема",
-      "intro": "У розділі %{category_name} зʼявилася нова тема «%{thread_title}» від %{author_handle}.",
+      "title": "Нова тема в категорії, за якою ми стежимо.",
+      "intro": "У категорії «%{category_name}» зʼявилася нова тема «%{thread_title}» від @%{author_handle}.",
       "why": "Цей лист надійшов, бо ми стежимо за розділом «%{category_name}» на форумі. Про кожну нову тему в ньому ми надсилаємо один лист.",
       "subject": "У %{category_name} зʼявилася нова тема від %{author_handle} з назвою «%{thread_title}»"
     }

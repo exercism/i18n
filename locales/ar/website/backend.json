@@ -4685,14 +4685,14 @@
     "forum_post": {
       "why": "تصلك هذا البريد لأنك تتابع هذا الموضوع.",
       "batching": "إذا ردّ المزيد من الأشخاص، فسننتظر حتى تقرأ الموضوع قبل أن نرسل إليك بريدًا بشأنه مرة أخرى.",
-      "title": "منشور جديد",
+      "title": "هناك منشور جديد في موضوع تتابعه.",
       "subject": "منشور جديد في «%{thread_title}»",
-      "intro": "%{author_handle} نشر في «%{thread_title}»"
+      "intro": "@%{author_handle} نشر منشورًا في موضوع «%{thread_title}»."
     },
     "forum_mention": {
-      "title": "تمت الإشارة إليك",
+      "title": "تمت الإشارة إليك في المنتدى.",
       "subject": "أشار إليك %{author_handle} في «%{thread_title}»",
-      "intro": "أشار إليك %{author_handle} في «%{thread_title}»",
+      "intro": "أشار إليك @%{author_handle} في موضوع «%{thread_title}».",
       "why": "تصلك هذا البريد لأن %{author_handle} أشار إليك في المنتدى."
     },
     "forum_email": {
@@ -4706,9 +4706,9 @@
       "reply_markdown": "[اقرأ الرسالة وردّ عليها على Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "موضوع جديد",
+      "title": "موضوع جديد في قسم تتابعه.",
       "subject": "%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في %{category_name}",
-      "intro": "%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في %{category_name}",
+      "intro": "@%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في قسم «%{category_name}».",
       "why": "تصلك هذه الرسالة لأنك تتابع «%{category_name}» في المنتدى. نرسل إليك رسالة واحدة عن كل موضوع جديد فيه."
     }
   },

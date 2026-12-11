@@ -4490,14 +4490,14 @@
     "forum_post": {
       "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप इस थ्रेड को फॉलो करते हैं।",
       "batching": "अगर और लोग जवाब देते हैं, तो हम आपको इस बारे में फिर ईमेल करने से पहले तब तक रुकेंगे जब तक आप थ्रेड पढ़ न लें।",
-      "title": "नई पोस्ट",
+      "title": "आप जिस थ्रेड को फॉलो कर रहे हैं, उसमें एक नई पोस्ट आई है।",
       "subject": "“%{thread_title}” में नई पोस्ट",
-      "intro": "%{author_handle} ने “%{thread_title}” में पोस्ट किया"
+      "intro": "@%{author_handle} ने “%{thread_title}” थ्रेड में पोस्ट किया।"
     },
     "forum_mention": {
-      "title": "आपका उल्लेख किया गया",
+      "title": "फोरम पर आपका उल्लेख किया गया।",
       "subject": "%{author_handle} ने “%{thread_title}” में आपका उल्लेख किया",
-      "intro": "%{author_handle} ने “%{thread_title}” में आपका उल्लेख किया",
+      "intro": "@%{author_handle} ने “%{thread_title}” थ्रेड में आपका उल्लेख किया।",
       "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि %{author_handle} ने फोरम पर आपका उल्लेख किया।"
     },
     "forum_email": {
@@ -4511,9 +4511,9 @@
       "reply_markdown": "[Exercism पर पढ़ें और जवाब दें](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "नया थ्रेड",
+      "title": "आप जिस श्रेणी को देख रहे हैं, उसमें एक नया थ्रेड आया है।",
       "subject": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
-      "intro": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
+      "intro": "@%{author_handle} ने “%{category_name}” श्रेणी में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया।",
       "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप फोरम पर “%{category_name}” को देखते हैं। इसमें आने वाले हर नए थ्रेड के बारे में हम आपको एक बार ईमेल भेजते हैं।"
     }
   },

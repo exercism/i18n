@@ -4370,14 +4370,14 @@
     "forum_post": {
       "why": "你會收到這封電子郵件，是因為你關注了這個討論串。",
       "batching": "如果還有更多人回覆，我們會等你讀過這個討論串之後，再寄信通知你。",
-      "title": "新貼文",
+      "title": "你追蹤的討論串中有新貼文。",
       "subject": "「%{thread_title}」有新貼文",
-      "intro": "%{author_handle} 在「%{thread_title}」發文了"
+      "intro": "@%{author_handle} 在「%{thread_title}」討論串發文了。"
     },
     "forum_mention": {
-      "title": "有人提到了你",
+      "title": "有人在論壇上提到了你。",
       "subject": "%{author_handle} 在「%{thread_title}」中提到了你",
-      "intro": "%{author_handle} 在「%{thread_title}」中提到了你",
+      "intro": "@%{author_handle} 在「%{thread_title}」討論串中提到了你。",
       "why": "你會收到這封電子郵件，是因為 %{author_handle} 在論壇上提到了你。"
     },
     "forum_email": {
@@ -4391,9 +4391,9 @@
       "reply_markdown": "[在 Exercism 上閱讀並回覆](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "新討論串",
+      "title": "你關注的分類中有新討論串。",
       "subject": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
-      "intro": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
+      "intro": "@%{author_handle} 在「%{category_name}」分類發起了一個新討論串：「%{thread_title}」。",
       "why": "你會收到這封電子郵件，是因為你在論壇上關注了「%{category_name}」。每個新討論串我們只會寄一次通知給你。"
     }
   },

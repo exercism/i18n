@@ -4505,14 +4505,14 @@
     "forum_post": {
       "why": "Recibes este correo porque sigues este hilo.",
       "batching": "Si más gente responde, esperaremos a que hayas leído el hilo antes de volver a enviarte un correo sobre él.",
-      "title": "Nueva publicación",
+      "title": "Hay una publicación nueva en un hilo que sigues.",
       "subject": "Nueva publicación en «%{thread_title}»",
-      "intro": "%{author_handle} ha publicado en «%{thread_title}»"
+      "intro": "@%{author_handle} ha publicado en el hilo «%{thread_title}»."
     },
     "forum_mention": {
-      "title": "Te han mencionado",
+      "title": "Te han mencionado en el foro.",
       "subject": "%{author_handle} te ha mencionado en «%{thread_title}»",
-      "intro": "%{author_handle} te ha mencionado en «%{thread_title}»",
+      "intro": "@%{author_handle} te ha mencionado en el hilo «%{thread_title}».",
       "why": "Recibes este correo porque %{author_handle} te ha mencionado en el foro."
     },
     "forum_email": {
@@ -4526,9 +4526,9 @@
       "reply_markdown": "[Lee y responde en Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Nuevo hilo",
+      "title": "Hay un hilo nuevo en una categoría que sigues.",
       "subject": "%{author_handle} ha iniciado un hilo nuevo titulado «%{thread_title}» en %{category_name}",
-      "intro": "%{author_handle} ha iniciado un hilo nuevo titulado «%{thread_title}» en %{category_name}",
+      "intro": "@%{author_handle} ha iniciado un hilo nuevo titulado «%{thread_title}» en la categoría «%{category_name}».",
       "why": "Recibes este correo porque sigues «%{category_name}» en el foro. Te escribimos una sola vez por cada hilo nuevo que se abre en él."
     }
   },

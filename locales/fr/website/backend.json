@@ -4448,14 +4448,14 @@
     "forum_post": {
       "why": "Tu reçois cet e-mail parce que tu suis ce fil de discussion.",
       "batching": "Si d'autres personnes répondent, on attendra que tu aies lu le fil de discussion avant de te réécrire à ce sujet.",
-      "title": "Nouveau message",
+      "title": "Il y a un nouveau message dans un fil que tu suis.",
       "subject": "Nouveau message dans « %{thread_title} »",
-      "intro": "%{author_handle} a publié un message dans « %{thread_title} »"
+      "intro": "@%{author_handle} a publié un message dans le fil « %{thread_title} »."
     },
     "forum_mention": {
-      "title": "On t'a mentionné",
+      "title": "On t'a mentionné sur le forum.",
       "subject": "%{author_handle} t'a mentionné dans « %{thread_title} »",
-      "intro": "%{author_handle} t'a mentionné dans « %{thread_title} »",
+      "intro": "@%{author_handle} t'a mentionné dans le fil « %{thread_title} ».",
       "why": "Tu reçois cet e-mail parce que %{author_handle} t'a mentionné sur le forum."
     },
     "forum_email": {
@@ -4469,9 +4469,9 @@
       "reply_markdown": "[Lire et répondre sur Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Nouveau fil",
+      "title": "Un nouveau fil dans une catégorie que tu surveilles.",
       "subject": "%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans %{category_name}",
-      "intro": "%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans %{category_name}",
+      "intro": "@%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans la catégorie « %{category_name} ».",
       "why": "Tu reçois cet e-mail parce que tu suis « %{category_name} » sur le forum. On t'envoie un e-mail pour chaque nouveau fil qui y est publié."
     }
   },

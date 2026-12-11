@@ -4297,14 +4297,14 @@
     "forum_post": {
       "why": "আপনি এই থ্রেডটি ফলো করছেন বলেই এই ইমেইলটি পাচ্ছেন।",
       "batching": "আরও অনেকে উত্তর দিলে, আপনি থ্রেডটি পড়া পর্যন্ত আমরা অপেক্ষা করব, তারপরই আবার এই বিষয়ে ইমেইল পাঠাব।",
-      "title": "নতুন পোস্ট",
+      "title": "আপনি যে থ্রেডটি ফলো করছেন সেখানে নতুন একটি পোস্ট এসেছে।",
       "subject": "“%{thread_title}” এ নতুন পোস্ট",
-      "intro": "%{author_handle} “%{thread_title}” এ পোস্ট করেছেন"
+      "intro": "@%{author_handle} “%{thread_title}” থ্রেডে পোস্ট করেছেন।"
     },
     "forum_mention": {
-      "title": "আপনাকে মেনশন করা হয়েছে",
+      "title": "ফোরামে আপনাকে মেনশন করা হয়েছে।",
       "subject": "%{author_handle} আপনাকে “%{thread_title}” থ্রেডে মেনশন করেছেন",
-      "intro": "%{author_handle} আপনাকে “%{thread_title}” থ্রেডে মেনশন করেছেন",
+      "intro": "@%{author_handle} “%{thread_title}” থ্রেডে আপনাকে মেনশন করেছেন।",
       "why": "ফোরামে %{author_handle} আপনাকে মেনশন করেছেন বলেই এই ইমেইলটি পাচ্ছেন।"
     },
     "forum_email": {
@@ -4318,9 +4318,9 @@
       "reply_markdown": "[Exercism-এ পড়ুন ও উত্তর দিন](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "নতুন থ্রেড",
+      "title": "আপনি যে বিভাগটি দেখছেন সেখানে নতুন থ্রেড।",
       "subject": "%{author_handle} %{category_name} বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন",
-      "intro": "%{author_handle} %{category_name} বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন",
+      "intro": "@%{author_handle} “%{category_name}” বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন।",
       "why": "আপনি ফোরামে “%{category_name}” দেখেন বলে এই ইমেইলটি পাচ্ছেন। এর মধ্যে নতুন প্রতিটি থ্রেড সম্পর্কে আমরা আপনাকে একবার ইমেইল করি।"
     }
   },

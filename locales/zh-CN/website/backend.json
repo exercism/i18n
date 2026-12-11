@@ -4405,14 +4405,14 @@
     "forum_post": {
       "why": "你收到这封邮件，是因为你关注了这个帖子。",
       "batching": "如果回复的人多了，我们会等你读过这个帖子之后，再发邮件通知你。",
-      "title": "新帖子",
+      "title": "你关注的主题里有一条新帖子。",
       "subject": "“%{thread_title}”中有新帖子",
-      "intro": "%{author_handle} 在“%{thread_title}”中发表了帖子"
+      "intro": "@%{author_handle} 在“%{thread_title}”主题中发表了帖子。"
     },
     "forum_mention": {
-      "title": "有人提到了你",
+      "title": "有人在论坛上提到了你。",
       "subject": "%{author_handle} 在“%{thread_title}”中提到了你",
-      "intro": "%{author_handle} 在“%{thread_title}”中提到了你",
+      "intro": "@%{author_handle} 在“%{thread_title}”主题中提到了你。",
       "why": "你收到这封邮件，是因为 %{author_handle} 在论坛上提到了你。"
     },
     "forum_email": {
@@ -4426,9 +4426,9 @@
       "reply_markdown": "[在 Exercism 上阅读并回复](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "新主题",
+      "title": "你关注的分类中有新主题。",
       "subject": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
-      "intro": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
+      "intro": "@%{author_handle} 在“%{category_name}”分类中发布了一个新主题“%{thread_title}”。",
       "why": "你收到这封邮件，是因为你在论坛上关注了“%{category_name}”。该分类里每出现一个新主题，我们只会给你发一封邮件。"
     }
   },

@@ -4346,14 +4346,14 @@
     "forum_post": {
       "why": "Ricevi questa email perché segui questa discussione.",
       "batching": "Se risponderanno altre persone, aspetteremo che tu abbia letto la discussione prima di inviarti di nuovo un'email al riguardo.",
-      "title": "Nuovo post",
+      "title": "C'è un nuovo post in un thread che stai seguendo.",
       "subject": "Nuovo post in «%{thread_title}»",
-      "intro": "%{author_handle} ha scritto in «%{thread_title}»"
+      "intro": "@%{author_handle} ha scritto nel thread «%{thread_title}»."
     },
     "forum_mention": {
-      "title": "Ti hanno menzionato",
+      "title": "Ti hanno menzionato nel forum.",
       "subject": "%{author_handle} ti ha menzionato in «%{thread_title}»",
-      "intro": "%{author_handle} ti ha menzionato in «%{thread_title}»",
+      "intro": "@%{author_handle} ti ha menzionato nel thread «%{thread_title}».",
       "why": "Ricevi questa email perché %{author_handle} ti ha menzionato sul forum."
     },
     "forum_email": {
@@ -4367,9 +4367,9 @@
       "reply_markdown": "[Leggi e rispondi su Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Nuovo thread",
+      "title": "Nuovo thread in una categoria che stai osservando.",
       "subject": "%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» in %{category_name}",
-      "intro": "%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» in %{category_name}",
+      "intro": "@%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» nella categoria «%{category_name}».",
       "why": "Ricevi questa email perché segui «%{category_name}» sul forum. Ti scriviamo una sola volta per ogni nuovo thread che vi compare."
     }
   },

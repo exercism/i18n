@@ -4435,14 +4435,14 @@
     "forum_post": {
       "why": "Du erhältst diese E-Mail, weil du diesen Thread beobachtest.",
       "batching": "Wenn weitere Leute antworten, warten wir, bis du den Thread gelesen hast, bevor wir dir erneut eine E-Mail dazu schicken.",
-      "title": "Neuer Beitrag",
+      "title": "Es gibt einen neuen Beitrag in einem Thread, dem du folgst.",
       "subject": "Neuer Beitrag in „%{thread_title}“",
-      "intro": "%{author_handle} hat in „%{thread_title}“ geschrieben"
+      "intro": "@%{author_handle} hat im Thread „%{thread_title}“ geschrieben."
     },
     "forum_mention": {
-      "title": "Du wurdest erwähnt",
+      "title": "Du wurdest im Forum erwähnt.",
       "subject": "%{author_handle} hat dich in „%{thread_title}“ erwähnt",
-      "intro": "%{author_handle} hat dich in „%{thread_title}“ erwähnt",
+      "intro": "@%{author_handle} hat dich im Thread „%{thread_title}“ erwähnt.",
       "why": "Du erhältst diese E-Mail, weil %{author_handle} dich im Forum erwähnt hat."
     },
     "forum_email": {
@@ -4456,9 +4456,9 @@
       "reply_markdown": "[Auf Exercism lesen und antworten](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Neuer Thread",
+      "title": "Neuer Thread in einer Kategorie, die du beobachtest.",
       "subject": "%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in %{category_name} gestartet",
-      "intro": "%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in %{category_name} gestartet",
+      "intro": "@%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in der Kategorie „%{category_name}“ gestartet.",
       "why": "Du bekommst diese E-Mail, weil du „%{category_name}“ im Forum beobachtest. Wir schreiben dir einmal zu jedem neuen Thread darin."
     }
   },
