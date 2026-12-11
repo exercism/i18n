@@ -662,6 +662,11 @@ This page is generated from [the index](../../json/pt-BR/moonscript.json) by `sc
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/pt-BR/content/c3/0a/c28c084283b095688a00f3621c5b2dbd9942.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/strings/about.md)): [Latest](../../../locales/pt-BR/content/ea/19/0f4db79a70cf523344999e913827bf67a909.md)
 
+### Table Comprehensions (Compreensões de tabela)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/table-comprehensions/introduction.md)): [Latest](../../../locales/pt-BR/content/ab/27/6870e8c3345eb35df4cd5ad7e7bfc4842159.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/table-comprehensions/about.md)): [Latest](../../../locales/pt-BR/content/b0/b0/40515e0d8bea4fc601bddf4a12abe06541d0.md)
+
 ## Track docs
 
 ### ABOUT.md

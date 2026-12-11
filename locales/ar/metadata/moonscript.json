@@ -401,5 +401,7 @@
   "concept:error-handling:name": "معالجة الأخطاء",
   "concept:error-handling:blurb": "تعلّم معالجة الأخطاء في Lua وMoonScript باستخدام `error` و`assert` و`pcall` و`xpcall` و`debug.traceback`، وأسلوب إرجاع `nil` و`err`.",
   "concept:list-comprehensions:name": "استيعابات القوائم",
-  "concept:list-comprehensions:blurb": "تعلّم استيعابات القوائم في MoonScript على التسلسلات والنطاقات الرقمية، مع التصفية باستخدام `when`، والاستيعابات المتداخلة متعددة `for`."
+  "concept:list-comprehensions:blurb": "تعلّم استيعابات القوائم في MoonScript على التسلسلات والنطاقات الرقمية، مع التصفية باستخدام `when`، والاستيعابات المتداخلة متعددة `for`.",
+  "concept:table-comprehensions:name": "استيعابات الجداول",
+  "concept:table-comprehensions:blurb": "تعلّم استيعابات الجداول في MoonScript باستخدام `pairs`، والتصفية باستخدام `when`، وعكس المفتاح والقيمة، وفهرسة المتتاليات في خرائط البحث."
 }

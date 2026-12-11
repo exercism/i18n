@@ -401,5 +401,7 @@
   "concept:error-handling:name": "Διαχείριση Σφαλμάτων",
   "concept:error-handling:blurb": "Μάθε τον χειρισμό σφαλμάτων σε Lua και MoonScript με τα error, assert, pcall, xpcall, debug.traceback και το ιδίωμα επιστροφής nil, err.",
   "concept:list-comprehensions:name": "Κατανοήσεις λιστών",
-  "concept:list-comprehensions:blurb": "Μάθε τις κατανοήσεις λιστών της MoonScript πάνω σε ακολουθίες και αριθμητικά εύρη, το φιλτράρισμα με when και τις εμφωλευμένες κατανοήσεις με πολλαπλά for."
+  "concept:list-comprehensions:blurb": "Μάθε τις κατανοήσεις λιστών της MoonScript πάνω σε ακολουθίες και αριθμητικά εύρη, το φιλτράρισμα με when και τις εμφωλευμένες κατανοήσεις με πολλαπλά for.",
+  "concept:table-comprehensions:name": "Περιεκτικοί Πίνακες",
+  "concept:table-comprehensions:blurb": "Μάθε τους περιεκτικούς πίνακες της MoonScript με pairs, φιλτράρισμα με when, αντιστροφή κλειδιών-τιμών και ευρετηρίαση ακολουθιών σε πίνακες αναζήτησης."
 }

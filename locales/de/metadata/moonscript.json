@@ -401,5 +401,7 @@
   "concept:error-handling:name": "Fehlerbehandlung",
   "concept:error-handling:blurb": "Lerne die Fehlerbehandlung in Lua und MoonScript mit error, assert, pcall, xpcall, debug.traceback und dem Rückgabe-Idiom nil, err kennen.",
   "concept:list-comprehensions:name": "Listenkomprehension",
-  "concept:list-comprehensions:blurb": "Lerne List Comprehensions über Sequenzen und Zahlenbereiche kennen, filtere mit when und verschachtele mehrere for-Comprehensions."
+  "concept:list-comprehensions:blurb": "Lerne List Comprehensions über Sequenzen und Zahlenbereiche kennen, filtere mit when und verschachtele mehrere for-Comprehensions.",
+  "concept:table-comprehensions:name": "Tabellen-Comprehensions",
+  "concept:table-comprehensions:blurb": "Lerne Tabellen-Comprehensions in MoonScript mit pairs, Filtern mit when, Umkehrung von Schlüssel-Wert-Paaren und Indizierung von Sequenzen in Lookup-Maps."
 }

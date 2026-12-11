@@ -401,5 +401,7 @@
   "concept:error-handling:name": "錯誤處理",
   "concept:error-handling:blurb": "透過 error、assert、pcall、xpcall、debug.traceback，以及 nil、err 的回傳慣用法，學習 Lua 和 MoonScript 的錯誤處理。",
   "concept:list-comprehensions:name": "陣列推導",
-  "concept:list-comprehensions:blurb": "學習 MoonScript 的列表推導式，包括在序列與數值範圍上迭代、用 `when` 篩選，以及巢狀的多重 `for` 推導式。"
+  "concept:list-comprehensions:blurb": "學習 MoonScript 的列表推導式，包括在序列與數值範圍上迭代、用 `when` 篩選，以及巢狀的多重 `for` 推導式。",
+  "concept:table-comprehensions:name": "表推導式",
+  "concept:table-comprehensions:blurb": "學習 MoonScript 的表推導式，包括使用 pairs、以 when 篩選、鍵值反轉，以及將序列索引成查詢對照表。"
 }

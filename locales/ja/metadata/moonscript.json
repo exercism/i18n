@@ -401,5 +401,7 @@
   "concept:error-handling:name": "エラー処理",
   "concept:error-handling:blurb": "`error`、`assert`、`pcall`、`xpcall`、`debug.traceback`、そして`nil`と`err`を返す書き方を使って、LuaとMoonScriptのエラー処理を学びましょう。",
   "concept:list-comprehensions:name": "リスト内包表記",
-  "concept:list-comprehensions:blurb": "MoonScriptのリスト内包表記で、シーケンスや数値範囲を`when`で絞り込み、複数の`for`を入れ子にしたリスト内包表記まで学びましょう。"
+  "concept:list-comprehensions:blurb": "MoonScriptのリスト内包表記で、シーケンスや数値範囲を`when`で絞り込み、複数の`for`を入れ子にしたリスト内包表記まで学びましょう。",
+  "concept:table-comprehensions:name": "テーブル内包表記",
+  "concept:table-comprehensions:blurb": "MoonScriptのテーブル内包表記を、`pairs`の利用、`when`による絞り込み、キーと値の反転、シーケンスをルックアップマップに変換するインデックス化を通して学びます。"
 }

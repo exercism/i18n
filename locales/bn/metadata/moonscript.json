@@ -401,5 +401,7 @@
   "concept:error-handling:name": "এরর হ্যান্ডলিং",
   "concept:error-handling:blurb": "error, assert, pcall, xpcall, debug.traceback এবং nil, err রিটার্ন করার রীতি ব্যবহার করে Lua ও MoonScript-এ এরর হ্যান্ডলিং শিখুন।",
   "concept:list-comprehensions:name": "লিস্ট কম্প্রিহেনশন",
-  "concept:list-comprehensions:blurb": "সিকোয়েন্স ও সংখ্যার রেঞ্জের উপর MoonScript-এর লিস্ট কম্প্রিহেনশন, `when` দিয়ে ফিল্টার করা এবং নেস্টেড মাল্টি-`for` কম্প্রিহেনশন শিখুন।"
+  "concept:list-comprehensions:blurb": "সিকোয়েন্স ও সংখ্যার রেঞ্জের উপর MoonScript-এর লিস্ট কম্প্রিহেনশন, `when` দিয়ে ফিল্টার করা এবং নেস্টেড মাল্টি-`for` কম্প্রিহেনশন শিখুন।",
+  "concept:table-comprehensions:name": "টেবিল কম্প্রিহেনশন",
+  "concept:table-comprehensions:blurb": "pairs দিয়ে MoonScript-এর টেবিল কম্প্রিহেনশন, when দিয়ে ফিল্টারিং, কী (key) ও ভ্যালুর ইনভার্সন এবং সিকোয়েন্সগুলোকে লুকআপ ম্যাপে ইনডেক্স করা শিখুন।"
 }

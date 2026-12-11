@@ -401,5 +401,7 @@
   "concept:error-handling:name": "Hibakezelés",
   "concept:error-handling:blurb": "Ismerd meg a Lua és MoonScript hibakezelését az error, assert, pcall, xpcall, debug.traceback segítségével, valamint a nil, err visszatérési idiómával.",
   "concept:list-comprehensions:name": "Listakomprehenziók",
-  "concept:list-comprehensions:blurb": "Tanuld meg a MoonScript listakomprehenzióit szekvenciákon és számtartományokon, a when-nel való szűrést, valamint az egymásba ágyazott, több for-t tartalmazó komprehenziókat."
+  "concept:list-comprehensions:blurb": "Tanuld meg a MoonScript listakomprehenzióit szekvenciákon és számtartományokon, a when-nel való szűrést, valamint az egymásba ágyazott, több for-t tartalmazó komprehenziókat.",
+  "concept:table-comprehensions:name": "Táblakomprehenziók",
+  "concept:table-comprehensions:blurb": "Ismerd meg a MoonScript táblakomprehenzióit a pairs függvénnyel, a when kulcsszóval való szűréssel, a kulcs-érték párok megfordításával és a sorozatok keresőtáblákká alakításával."
 }

@@ -401,5 +401,7 @@
   "concept:error-handling:name": "Обробка помилок",
   "concept:error-handling:blurb": "Вивчімо обробку помилок у Lua та MoonScript за допомогою error, assert, pcall, xpcall, debug.traceback і прийому повернення nil, err.",
   "concept:list-comprehensions:name": "Спискові включення",
-  "concept:list-comprehensions:blurb": "Вивчімо спискові включення MoonScript для послідовностей і числових діапазонів, фільтрування за допомогою when і вкладені включення з кількома циклами for."
+  "concept:list-comprehensions:blurb": "Вивчімо спискові включення MoonScript для послідовностей і числових діапазонів, фільтрування за допомогою when і вкладені включення з кількома циклами for.",
+  "concept:table-comprehensions:name": "Табличні включення",
+  "concept:table-comprehensions:blurb": "Табличні включення MoonScript із парами, фільтруванням за допомогою when, інвертуванням ключів і значень та індексуванням послідовностей у таблиці пошуку."
 }
