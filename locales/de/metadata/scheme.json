@@ -278,5 +278,7 @@
   "concept:equality:name": "Gleichheit",
   "concept:equality:blurb": "Schemes Gleichheitsprädikate: eq? für dasselbe Objekt, eqv? für denselben einfachen Wert, equal? für denselben Inhalt und =, char=? und string=? für einen einzelnen Werttyp.",
   "concept:records:name": "Datensätze",
-  "concept:records:blurb": "Records fassen benannte Felder zu einem neuen Typ zusammen: define-record-type erzeugt den Konstruktor, das Prädikat und die Zugriffsfunktionen; veränderliche Felder erhalten Mutatoren."
+  "concept:records:blurb": "Records fassen benannte Felder zu einem neuen Typ zusammen: define-record-type erzeugt den Konstruktor, das Prädikat und die Zugriffsfunktionen; veränderliche Felder erhalten Mutatoren.",
+  "concept:errors:name": "Fehler",
+  "concept:errors:blurb": "Löse mit error, assertion-violation, assert und raise Ausnahmen aus, behandle sie mit guard und lies aus einer Condition die Angaben who, message und irritants aus."
 }

@@ -278,5 +278,7 @@
   "concept:equality:name": "समानता",
   "concept:equality:blurb": "Scheme के समानता प्रेडिकेट: एक ही ऑब्जेक्ट के लिए eq?, एक ही साधारण वैल्यू के लिए eqv?, एक ही सामग्री के लिए equal?, और एक ही टाइप की वैल्यू के लिए =, char=? तथा string=?।",
   "concept:records:name": "रिकॉर्ड",
-  "concept:records:blurb": "रिकॉर्ड नाम वाले फ़ील्ड को एक नए टाइप में समूहित करते हैं: define-record-type कंस्ट्रक्टर, प्रेडिकेट और एक्सेसर बनाता है, और बदलने योग्य फ़ील्ड के लिए म्यूटेटर बनते हैं।"
+  "concept:records:blurb": "रिकॉर्ड नाम वाले फ़ील्ड को एक नए टाइप में समूहित करते हैं: define-record-type कंस्ट्रक्टर, प्रेडिकेट और एक्सेसर बनाता है, और बदलने योग्य फ़ील्ड के लिए म्यूटेटर बनते हैं।",
+  "concept:errors:name": "एरर",
+  "concept:errors:blurb": "error, assertion-violation, assert और raise से एक्सेप्शन उत्पन्न कीजिए, guard से उन्हें संभालिए, और किसी कंडीशन के who, message और irritants पढ़िए।"
 }

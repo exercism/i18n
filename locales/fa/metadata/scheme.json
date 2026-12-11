@@ -278,5 +278,7 @@
   "concept:equality:name": "برابری",
   "concept:equality:blurb": "محمول‌های برابری در Scheme: `eq?` برای همان شیء، `eqv?` برای همان مقدار ساده، `equal?` برای همان محتوا و `=`، `char=?` و `string=?` برای یک نوع مقدار.",
   "concept:records:name": "رکورد",
-  "concept:records:blurb": "رکورد فیلدهای نام‌دار را در یک نوع جدید گروه‌بندی می‌کند: `define-record-type` سازنده، محمول و دسترسی‌دهنده‌ها را می‌سازد و فیلدهای تغییرپذیر تغییردهنده می‌گیرند."
+  "concept:records:blurb": "رکورد فیلدهای نام‌دار را در یک نوع جدید گروه‌بندی می‌کند: `define-record-type` سازنده، محمول و دسترسی‌دهنده‌ها را می‌سازد و فیلدهای تغییرپذیر تغییردهنده می‌گیرند.",
+  "concept:errors:name": "خطا",
+  "concept:errors:blurb": "استثناها را با `error`، `assertion-violation`، `assert` و `raise` ایجاد کنید، آن‌ها را با `guard` مدیریت کنید و `who`، `message` و `irritants` را از یک شرط بخوانید."
 }

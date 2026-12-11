@@ -278,5 +278,7 @@
   "concept:equality:name": "Uguaglianza",
   "concept:equality:blurb": "I predicati di uguaglianza di Scheme: eq? per lo stesso oggetto, eqv? per lo stesso valore semplice, equal? per lo stesso contenuto, e =, char=? e string=? per un solo tipo di valore.",
   "concept:records:name": "I record",
-  "concept:records:blurb": "I record raggruppano campi con un nome in un nuovo tipo: define-record-type crea il costruttore, il predicato e gli accessor, e i campi mutabili ottengono i mutatori."
+  "concept:records:blurb": "I record raggruppano campi con un nome in un nuovo tipo: define-record-type crea il costruttore, il predicato e gli accessor, e i campi mutabili ottengono i mutatori.",
+  "concept:errors:name": "Errori",
+  "concept:errors:blurb": "Solleva eccezioni con error, assertion-violation, assert e raise, gestiscile con guard e leggi who, message e irritants di una condition."
 }

@@ -278,5 +278,7 @@
   "concept:equality:name": "Рівність",
   "concept:equality:blurb": "Предикати рівності в Scheme: `eq?` для того самого обʼєкта, `eqv?` для того самого простого значення, `equal?` для того самого вмісту, а `=`, `char=?` і `string=?` для значень одного типу.",
   "concept:records:name": "Записи",
-  "concept:records:blurb": "Записи обʼєднують іменовані поля в новий тип: define-record-type створює конструктор, предикат і засоби доступу, а змінювані поля отримують засоби зміни."
+  "concept:records:blurb": "Записи обʼєднують іменовані поля в новий тип: define-record-type створює конструктор, предикат і засоби доступу, а змінювані поля отримують засоби зміни.",
+  "concept:errors:name": "Помилки",
+  "concept:errors:blurb": "Створювати винятки за допомогою error, assertion-violation, assert і raise, обробляти їх за допомогою guard, а також читати who, message та irritants умови."
 }

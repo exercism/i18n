@@ -12,6 +12,8 @@
     "concept:conditionals:name": "58afd4702f05e3b2dfbc16c33602514f1bad0c7f",
     "concept:equality:blurb": "759ffd5a6b2c2e0d35b0d76e6fdf3584f7afabe4",
     "concept:equality:name": "d1af70ea94f9c914f7a794c5b8d64b46bf4a9b77",
+    "concept:errors:blurb": "3b9e3c72dd2a77c45bd82f532bb0626148862a0d",
+    "concept:errors:name": "ed5d3ebf34b6885782841f7519fce597383d1eb6",
     "concept:hash-tables:blurb": "d30bfc56365b3d88ef96011b2aab08682abe1caa",
     "concept:hash-tables:name": "36937f85cebab0ccec5d5a0f3e7a4578202cb33d",
     "concept:higher-order-procedures:blurb": "22a77289042c2cbccabb561339caaddadea20959",

@@ -278,5 +278,7 @@
   "concept:equality:name": "المساواة",
   "concept:equality:blurb": "محمولات التساوي في Scheme: `eq?` للكائن نفسه، و`eqv?` للقيمة البسيطة نفسها، و`equal?` للمحتويات نفسها، و`=` و`char=?` و`string=?` لنوع واحد من القيم.",
   "concept:records:name": "السجلات",
-  "concept:records:blurb": "تجمع السجلات حقولًا مسماة في نوع جديد: تُنشئ `define-record-type` دالة البناء ودالة التحقق ودوال الوصول، وتُزوَّد الحقول القابلة للتعديل بدوال تعديل."
+  "concept:records:blurb": "تجمع السجلات حقولًا مسماة في نوع جديد: تُنشئ `define-record-type` دالة البناء ودالة التحقق ودوال الوصول، وتُزوَّد الحقول القابلة للتعديل بدوال تعديل.",
+  "concept:errors:name": "الأخطاء",
+  "concept:errors:blurb": "أطلق الاستثناءات باستخدام `error` و`assertion-violation` و`assert` و`raise`، وتعامل معها باستخدام `guard`، واقرأ `who` و`message` و`irritants` من الشرط."
 }

@@ -278,5 +278,7 @@
   "concept:equality:name": "Égalité",
   "concept:equality:blurb": "Les prédicats d'égalité de Scheme : `eq?` pour le même objet, `eqv?` pour la même valeur simple, `equal?` pour le même contenu, et `=`, `char=?` et `string=?` pour un type de valeur donné.",
   "concept:records:name": "Les enregistrements",
-  "concept:records:blurb": "Les enregistrements regroupent des champs nommés au sein d'un nouveau type : define-record-type crée le constructeur, le prédicat et les accesseurs, et les champs mutables reçoivent des mutateurs."
+  "concept:records:blurb": "Les enregistrements regroupent des champs nommés au sein d'un nouveau type : define-record-type crée le constructeur, le prédicat et les accesseurs, et les champs mutables reçoivent des mutateurs.",
+  "concept:errors:name": "Erreurs",
+  "concept:errors:blurb": "Lève des exceptions avec error, assertion-violation, assert et raise, gère-les avec guard, et lis le who, le message et les irritants d'une condition."
 }

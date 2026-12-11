@@ -278,5 +278,7 @@
   "concept:equality:name": "동등성",
   "concept:equality:blurb": "Scheme의 동등성 술어: 같은 객체에는 eq?, 같은 단순 값에는 eqv?, 같은 내용에는 equal?, 한 가지 타입의 값에는 =, char=?, string=?를 사용해요.",
   "concept:records:name": "레코드",
-  "concept:records:blurb": "레코드는 이름이 붙은 필드들을 새로운 타입으로 묶어요: define-record-type이 생성자, 술어, 접근자를 만들고, 변경 가능한 필드에는 변경자가 생겨요."
+  "concept:records:blurb": "레코드는 이름이 붙은 필드들을 새로운 타입으로 묶어요: define-record-type이 생성자, 술어, 접근자를 만들고, 변경 가능한 필드에는 변경자가 생겨요.",
+  "concept:errors:name": "오류",
+  "concept:errors:blurb": "`error`, `assertion-violation`, `assert`, `raise`로 예외를 발생시키고, `guard`로 처리하며, 컨디션의 who, message, irritants를 읽어요."
 }

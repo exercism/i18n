@@ -278,5 +278,7 @@
   "concept:equality:name": "等価性",
   "concept:equality:blurb": "Schemeの等価述語には、同じオブジェクトかどうかを調べる`eq?`、同じ単純な値かどうかを調べる`eqv?`、同じ内容かどうかを調べる`equal?`、そして1種類の値だけを比較する`=`、`char=?`、`string=?`があります。",
   "concept:records:name": "レコード",
-  "concept:records:blurb": "レコードは名前付きのフィールドをまとめて新しい型にするもので、`define-record-type`がコンストラクター、述語、アクセサーを作り、変更可能なフィールドにはミューテーターが用意されます。"
+  "concept:records:blurb": "レコードは名前付きのフィールドをまとめて新しい型にするもので、`define-record-type`がコンストラクター、述語、アクセサーを作り、変更可能なフィールドにはミューテーターが用意されます。",
+  "concept:errors:name": "エラー",
+  "concept:errors:blurb": "error、assertion-violation、assert、raiseで例外を発生させ、guardで処理し、コンディションのwho、message、irritantsを読み取ります。"
 }

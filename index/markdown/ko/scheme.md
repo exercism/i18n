@@ -415,6 +415,11 @@ This page is generated from [the index](../../json/ko/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/ko/content/40/09/5bd11cfa694fc8cf0db6b77028eb3da1d451.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/about.md)): [Latest](../../../locales/ko/content/a3/c2/fc661100877a8c74460fef1fb0b13384867d.md)
 
+### Errors (오류)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/ko/content/75/20/7a09cf32f01f437b26cb622a91530a35d060.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/errors/about.md)): [Latest](../../../locales/ko/content/de/c0/8702b16cddb686e80fb19955099fecfd50be.md)
+
 ### Hash Tables (해시 테이블)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/hash-tables/introduction.md)): [Latest](../../../locales/ko/content/90/0c/f4f8a9e7919732b38c5ff3629602510a89df.md)

@@ -278,5 +278,7 @@
   "concept:equality:name": "Igualdade",
   "concept:equality:blurb": "Os predicados de igualdade de Scheme: eq? para o mesmo objeto, eqv? para o mesmo valor simples, equal? para o mesmo conteúdo, e =, char=? e string=? para um único tipo de valor.",
   "concept:records:name": "Registos",
-  "concept:records:blurb": "Os registos agrupam campos nomeados num novo tipo: define-record-type cria o construtor, o predicado e as funções de acesso, e os campos mutáveis ganham mutadores."
+  "concept:records:blurb": "Os registos agrupam campos nomeados num novo tipo: define-record-type cria o construtor, o predicado e as funções de acesso, e os campos mutáveis ganham mutadores.",
+  "concept:errors:name": "Erros",
+  "concept:errors:blurb": "Lança exceções com error, assertion-violation, assert e raise, trata-as com guard e lê o who, o message e os irritants de uma condição."
 }
