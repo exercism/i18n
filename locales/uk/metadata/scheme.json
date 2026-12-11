@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "Раціональні числа",
   "concept:rational-numbers:blurb": "Точні дроби в Scheme: точна арифметика, чисельник і знаменник, перетворення за допомогою exact та inexact і пошук простих дробів за допомогою rationalize.",
   "concept:sorting:name": "Сортування",
-  "concept:sorting:blurb": "Сортуйте списки та вектори за допомогою list-sort, vector-sort і vector-sort!, використовуючи власні процедури порівняння, а нічиї розвʼязуйте за допомогою другого ключа."
+  "concept:sorting:blurb": "Сортуйте списки та вектори за допомогою list-sort, vector-sort і vector-sort!, використовуючи власні процедури порівняння, а нічиї розвʼязуйте за допомогою другого ключа.",
+  "concept:bitwise-operations:name": "Побітові операції",
+  "concept:bitwise-operations:blurb": "Працюймо з бітами цілих чисел за допомогою bitwise-and, bitwise-ior, bitwise-xor і bitwise-not, зсуваймо їх ліворуч і праворуч та перевіряймо окремі біти."
 }

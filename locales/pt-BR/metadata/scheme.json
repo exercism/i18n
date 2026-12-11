@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "Números racionais",
   "concept:rational-numbers:blurb": "As frações exatas do Scheme: aritmética precisa, numerador e denominador, conversão entre valores exatos e inexatos e como encontrar frações simples com rationalize.",
   "concept:sorting:name": "Ordenação",
-  "concept:sorting:blurb": "Ordene listas e vetores com list-sort, vector-sort e vector-sort!, usando procedimentos de comparação próprios, e desempate com uma segunda chave."
+  "concept:sorting:blurb": "Ordene listas e vetores com list-sort, vector-sort e vector-sort!, usando procedimentos de comparação próprios, e desempate com uma segunda chave.",
+  "concept:bitwise-operations:name": "Operações bit a bit",
+  "concept:bitwise-operations:blurb": "Trabalhe com os bits de números inteiros usando bitwise-and, bitwise-ior, bitwise-xor e bitwise-not, desloque-os para a esquerda e para a direita e teste bits individuais."
 }

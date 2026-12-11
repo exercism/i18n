@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "有理数",
   "concept:rational-numbers:blurb": "Scheme 的精确分数：精确运算、分子与分母、在精确数与不精确数之间转换，以及用 rationalize 找出简单的分数。",
   "concept:sorting:name": "排序",
-  "concept:sorting:blurb": "使用 list-sort、vector-sort 和 vector-sort! 对数组和向量排序，可以用自己写的比较过程，并用第二个键来打破平局。"
+  "concept:sorting:blurb": "使用 list-sort、vector-sort 和 vector-sort! 对数组和向量排序，可以用自己写的比较过程，并用第二个键来打破平局。",
+  "concept:bitwise-operations:name": "位运算",
+  "concept:bitwise-operations:blurb": "使用 bitwise-and、bitwise-ior、bitwise-xor 和 bitwise-not 对整数的位进行操作，左右移位，并测试单个位。"
 }

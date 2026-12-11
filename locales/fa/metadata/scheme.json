@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "اعداد گویا",
   "concept:rational-numbers:blurb": "کسرهای دقیق Scheme: محاسبات دقیق، صورت و مخرج، تبدیل میان مقادیر دقیق و غیردقیق، و یافتن کسرهای ساده با `rationalize`.",
   "concept:sorting:name": "مرتب‌سازی",
-  "concept:sorting:blurb": "فهرست‌ها و بردارها را با `list-sort`، `vector-sort` و `vector-sort!` و با استفاده از رویه‌های مقایسه‌ی دلخواه خود مرتب کنید و در صورت تساوی، با کلید دوم تصمیم بگیرید."
+  "concept:sorting:blurb": "فهرست‌ها و بردارها را با `list-sort`، `vector-sort` و `vector-sort!` و با استفاده از رویه‌های مقایسه‌ی دلخواه خود مرتب کنید و در صورت تساوی، با کلید دوم تصمیم بگیرید.",
+  "concept:bitwise-operations:name": "عملیات بیتی",
+  "concept:bitwise-operations:blurb": "روی بیت‌های اعداد صحیح با bitwise-and، bitwise-ior، bitwise-xor و bitwise-not کار کنید، آن‌ها را به چپ و راست شیفت دهید و بیت‌های منفرد را بررسی کنید."
 }

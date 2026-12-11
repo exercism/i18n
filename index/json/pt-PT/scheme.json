@@ -4,6 +4,7 @@
   "names": {
     "concepts/association-lists": {"en":"Association Lists","pt-PT":"Listas de associação"},
     "concepts/basics": {"en":"Basics","pt-PT":"Noções Básicas"},
+    "concepts/bitwise-operations": {"en":"Bitwise Operations","pt-PT":"Operações bit a bit"},
     "concepts/booleans": {"en":"Booleans","pt-PT":"Booleans"},
     "concepts/chars": {"en":"Chars","pt-PT":"Carateres"},
     "concepts/conditionals": {"en":"Conditionals","pt-PT":"Condicionais"},
@@ -110,6 +111,8 @@
     "concepts/association-lists/introduction.md": ["677a03e08ccaeb78877db4550b4118e532444e4e"],
     "concepts/basics/about.md": ["94b364cdabc42a4a691fce639f58a8ab3a68ead1"],
     "concepts/basics/introduction.md": ["54c024c7b84271f3756b6fd14e7cbe49b99f9cad"],
+    "concepts/bitwise-operations/about.md": ["b7446a2886d3486193b91a327f90049b9f0b8f95"],
+    "concepts/bitwise-operations/introduction.md": ["84c754dba4b624b106cac645d6d4e51d8286c281"],
     "concepts/booleans/about.md": ["f8fb73214b562e4cbf3f9eea1a680f90702fdf40"],
     "concepts/booleans/introduction.md": ["63bbf12517a5d8f8f57f401276d3eb577461cc67"],
     "concepts/chars/about.md": ["6d305600b9d45700e31e2828325c9541fd82150d"],

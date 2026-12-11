@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "الأعداد النسبية",
   "concept:rational-numbers:blurb": "الكسور الدقيقة في Scheme: حساب دقيق، والبسط والمقام، والتحويل بين الدقيق وغير الدقيق، وإيجاد كسور بسيطة باستخدام `rationalize`.",
   "concept:sorting:name": "الترتيب",
-  "concept:sorting:blurb": "رتّب المصفوفات والمتجهات باستخدام list-sort وvector-sort وvector-sort!، مع إجراءات مقارنة خاصة بك، واحسم التعادلات بمفتاح ثانٍ."
+  "concept:sorting:blurb": "رتّب المصفوفات والمتجهات باستخدام list-sort وvector-sort وvector-sort!، مع إجراءات مقارنة خاصة بك، واحسم التعادلات بمفتاح ثانٍ.",
+  "concept:bitwise-operations:name": "العمليات البتية",
+  "concept:bitwise-operations:blurb": "اعمل على بتات الأعداد الصحيحة باستخدام `bitwise-and` و`bitwise-ior` و`bitwise-xor` و`bitwise-not`، وأزحها يسارًا ويمينًا، واختبر البتات المفردة."
 }

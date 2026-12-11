@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "মূলদ সংখ্যা",
   "concept:rational-numbers:blurb": "Scheme-এর exact ভগ্নাংশ: নির্ভুল গণনা, লব ও হর, exact ও inexact দিয়ে রূপান্তর, এবং rationalize দিয়ে সরল ভগ্নাংশ খোঁজা।",
   "concept:sorting:name": "সর্টিং",
-  "concept:sorting:blurb": "list-sort, vector-sort ও vector-sort! এবং নিজের তৈরি তুলনা প্রোসিডিউর ব্যবহার করে লিস্ট ও ভেক্টর সাজান, আর সমান হলে দ্বিতীয় কী দিয়ে টাই ভাঙুন।"
+  "concept:sorting:blurb": "list-sort, vector-sort ও vector-sort! এবং নিজের তৈরি তুলনা প্রোসিডিউর ব্যবহার করে লিস্ট ও ভেক্টর সাজান, আর সমান হলে দ্বিতীয় কী দিয়ে টাই ভাঙুন।",
+  "concept:bitwise-operations:name": "বিটওয়াইজ অপারেশন",
+  "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor ও bitwise-not দিয়ে ইন্টিজারের বিট নিয়ে কাজ করুন, সেগুলোকে বামে ও ডানে শিফট করুন এবং একক বিট পরীক্ষা করুন।"
 }

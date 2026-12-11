@@ -431,6 +431,11 @@ This page is generated from [the index](../../json/hu/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
 
+### Bitwise Operations (Bitenkénti műveletek)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/hu/content/84/c7/54dba4b624b106cac645d6d4e51d8286c281.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/hu/content/b7/44/6a2886d3486193b91a327f90049b9f0b8f95.md)
+
 ### Booleans (Booleanok)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hu/content/63/bb/f12517a5d8f8f57f401276d3eb577461cc67.md)

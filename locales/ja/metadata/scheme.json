@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "有理数",
   "concept:rational-numbers:blurb": "Schemeの正確な分数では、正確な計算、分子と分母、`exact`と`inexact`による変換、`rationalize`を使った簡単な分数の見つけ方を学びます。",
   "concept:sorting:name": "ソート",
-  "concept:sorting:blurb": "`list-sort`、`vector-sort`、`vector-sort!`と自分で用意した比較手続きを使ってリストやベクターを並べ替え、同点の場合は2つ目のキーで順序を決めましょう。"
+  "concept:sorting:blurb": "`list-sort`、`vector-sort`、`vector-sort!`と自分で用意した比較手続きを使ってリストやベクターを並べ替え、同点の場合は2つ目のキーで順序を決めましょう。",
+  "concept:bitwise-operations:name": "ビット演算",
+  "concept:bitwise-operations:blurb": "bitwise-and、bitwise-ior、bitwise-xor、bitwise-notを使って整数のビットを操作し、ビットを左右にシフトしたり、1つのビットを調べたりします。"
 }

@@ -284,5 +284,7 @@
   "concept:rational-numbers:name": "Racionális számok",
   "concept:rational-numbers:blurb": "A Scheme pontos törtjei: precíz aritmetika, számláló és nevező, átalakítás pontos és pontatlan számok között, valamint egyszerű törtek keresése a rationalize eljárással.",
   "concept:sorting:name": "Rendezés",
-  "concept:sorting:blurb": "Rendezd a listákat és a vektorokat a list-sort, vector-sort és vector-sort! eljárással, saját összehasonlító eljárásokkal, a holtversenyeket pedig egy második kulccsal oldd fel."
+  "concept:sorting:blurb": "Rendezd a listákat és a vektorokat a list-sort, vector-sort és vector-sort! eljárással, saját összehasonlító eljárásokkal, a holtversenyeket pedig egy második kulccsal oldd fel.",
+  "concept:bitwise-operations:name": "Bitenkénti műveletek",
+  "concept:bitwise-operations:blurb": "Végezz műveleteket egész számok bitjeivel a bitwise-and, bitwise-ior, bitwise-xor és bitwise-not eljárással, tologasd a biteket balra és jobbra, és vizsgálj meg egyes biteket."
 }
