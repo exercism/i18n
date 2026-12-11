@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "UTF-8文字列",
   "concept:utf8-strings:blurb": "バイトがコードポイントとどう違うのか、そして`utf8`ライブラリを使ってUnicodeテキストを数えたり、調べたり、切り出したり、組み立てたりする方法を学びましょう。",
   "concept:coroutines:name": "コルーチン",
-  "concept:coroutines:blurb": "コルーチンを使って関数を一時停止したり再開したりする方法を学び、値の受け渡しや遅延ジェネレーターの作り方に取り組みます。"
+  "concept:coroutines:blurb": "コルーチンを使って関数を一時停止したり再開したりする方法を学び、値の受け渡しや遅延ジェネレーターの作り方に取り組みます。",
+  "concept:inheritance:name": "継承",
+  "concept:inheritance:blurb": "クラスを拡張する方法、`super`で親の振る舞いを呼び出す方法、`__inherited`で新しいサブクラスに反応する方法を学びます。"
 }

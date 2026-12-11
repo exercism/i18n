@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "Strings UTF-8",
   "concept:utf8-strings:blurb": "Aprende em que os bytes diferem dos pontos de código e como contar, inspecionar, fatiar e construir texto Unicode com a biblioteca utf8.",
   "concept:coroutines:name": "Corrotinas",
-  "concept:coroutines:blurb": "Aprende a pausar e a retomar funções com corrotinas, a passar valores para dentro e para fora e a criar geradores preguiçosos."
+  "concept:coroutines:blurb": "Aprende a pausar e a retomar funções com corrotinas, a passar valores para dentro e para fora e a criar geradores preguiçosos.",
+  "concept:inheritance:name": "Herança",
+  "concept:inheritance:blurb": "Aprende a estender classes, a chamar o comportamento da classe mãe com super e a reagir a novas subclasses com __inherited."
 }

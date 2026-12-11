@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "UTF-8 문자열",
   "concept:utf8-strings:blurb": "바이트와 코드 포인트가 어떻게 다른지 배우고, utf8 라이브러리로 유니코드 텍스트를 세고, 살펴보고, 잘라내고, 만드는 방법을 익혀요.",
   "concept:coroutines:name": "코루틴",
-  "concept:coroutines:blurb": "코루틴으로 함수를 잠시 멈추고 다시 이어서 실행하는 법을 배우고, 값을 주고받으며, 지연 제너레이터를 만들어 봐요."
+  "concept:coroutines:blurb": "코루틴으로 함수를 잠시 멈추고 다시 이어서 실행하는 법을 배우고, 값을 주고받으며, 지연 제너레이터를 만들어 봐요.",
+  "concept:inheritance:name": "상속",
+  "concept:inheritance:blurb": "클래스를 확장하고, super로 부모의 동작을 호출하며, __inherited으로 새로운 하위 클래스에 반응하는 방법을 배워요."
 }

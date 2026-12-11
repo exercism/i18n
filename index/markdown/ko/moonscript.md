@@ -652,6 +652,11 @@ This page is generated from [the index](../../json/ko/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/introduction.md)): [Latest](../../../locales/ko/content/5b/e4/39cfba38f00e4bda52a240ae9266dc48b6df.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/about.md)): [Latest](../../../locales/ko/content/33/fd/73af479b98d551834a2a867ed3fe1bca9623.md)
 
+### Inheritance (상속)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/introduction.md)): [Latest](../../../locales/ko/content/cc/4c/b440b14b0acc0cd6b3b563482789da3af0e6.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/about.md)): [Latest](../../../locales/ko/content/f1/56/53991dc8d27d839d11f79b8caaab45fb50f3.md)
+
 ### Iterators (이터레이터)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/iterators/introduction.md)): [Latest](../../../locales/ko/content/96/c3/f910a6f7e403eeda80b65dc73e0e16347e2e.md)

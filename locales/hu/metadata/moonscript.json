@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "UTF-8 stringek",
   "concept:utf8-strings:blurb": "Tanuld meg, miben különböznek a bájtok a kódpontoktól, és hogyan lehet az utf8 könyvtárral Unicode-szöveget megszámolni, megvizsgálni, felszeletelni és felépíteni.",
   "concept:coroutines:name": "Korutinok",
-  "concept:coroutines:blurb": "Tanuld meg korutinokkal szüneteltetni és folytatni a függvényeket, értékeket átadni be- és kifelé, valamint lusta generátorokat építeni."
+  "concept:coroutines:blurb": "Tanuld meg korutinokkal szüneteltetni és folytatni a függvényeket, értékeket átadni be- és kifelé, valamint lusta generátorokat építeni.",
+  "concept:inheritance:name": "Öröklés",
+  "concept:inheritance:blurb": "Ismerd meg, hogyan bővítheted az osztályokat, hogyan hívhatod meg a szülő viselkedését a super kulcsszóval, és hogyan reagálhatsz az új alosztályokra a __inherited segítségével."
 }

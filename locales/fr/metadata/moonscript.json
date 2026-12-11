@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "Chaînes de caractères UTF-8",
   "concept:utf8-strings:blurb": "Apprends la différence entre octets et points de code, ainsi que la façon de compter, d'inspecter, de découper et de construire du texte Unicode avec la bibliothèque utf8.",
   "concept:coroutines:name": "Coroutines",
-  "concept:coroutines:blurb": "Apprends à mettre en pause et à reprendre des fonctions grâce aux coroutines, à faire passer des valeurs dans les deux sens et à construire des générateurs paresseux."
+  "concept:coroutines:blurb": "Apprends à mettre en pause et à reprendre des fonctions grâce aux coroutines, à faire passer des valeurs dans les deux sens et à construire des générateurs paresseux.",
+  "concept:inheritance:name": "Héritage",
+  "concept:inheritance:blurb": "Apprends à étendre des classes, à appeler le comportement du parent avec `super` et à réagir à de nouvelles sous-classes avec `__inherited`."
 }

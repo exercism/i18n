@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "UTF-8 字符串",
   "concept:utf8-strings:blurb": "了解字节和码点有什么区别，以及如何用 utf8 库来统计、检查、切片和构建 Unicode 文本。",
   "concept:coroutines:name": "协程",
-  "concept:coroutines:blurb": "学习用协程暂停和恢复函数，传入传出值，并构建惰性生成器。"
+  "concept:coroutines:blurb": "学习用协程暂停和恢复函数，传入传出值，并构建惰性生成器。",
+  "concept:inheritance:name": "继承",
+  "concept:inheritance:blurb": "学习扩展类、用 super 调用父类的行为，并通过 __inherited 对新子类作出反应。"
 }

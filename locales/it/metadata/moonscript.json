@@ -423,5 +423,7 @@
   "concept:utf8-strings:name": "Stringhe UTF-8",
   "concept:utf8-strings:blurb": "Impara in cosa i byte differiscono dai code point e come contare, esaminare, estrarre porzioni e costruire testo Unicode con la libreria utf8.",
   "concept:coroutines:name": "Coroutine",
-  "concept:coroutines:blurb": "Impara a mettere in pausa e riprendere le funzioni con le coroutine, a passare valori dentro e fuori e a costruire generatori lazy."
+  "concept:coroutines:blurb": "Impara a mettere in pausa e riprendere le funzioni con le coroutine, a passare valori dentro e fuori e a costruire generatori lazy.",
+  "concept:inheritance:name": "Ereditarietà",
+  "concept:inheritance:blurb": "Impara a estendere le classi, a richiamare il comportamento della classe genitore con super e a reagire alle nuove sottoclassi con __inherited."
 }
