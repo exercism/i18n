@@ -200,5 +200,8 @@
   "doc:resources:blurb": "Ballerinaの習得に役立つリソースを集めました。",
   "exercise:service-invocation:source": "BallerinaのHTTPクライアントを紹介する演習です ",
   "exercise:http-salary-converter:source": "これは、BallerinaのHTTPサービスにおけるデータバインディングを紹介する演習です。",
-  "exercise:legacy-service-client:blurb": "非推奨"
+  "exercise:legacy-service-client:blurb": "非推奨",
+  "exercise:service-invocation-old:name": "サービス呼び出し（旧）",
+  "exercise:service-invocation-old:blurb": "APIの呼び出しは、インターネット上でコードを書くうえで大切な部分です。",
+  "exercise:service-invocation-old:source": "BallerinaのHTTPクライアントを紹介するための演習です "
 }

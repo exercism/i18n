@@ -200,5 +200,8 @@
   "doc:resources:blurb": "Una raccolta di risorse utili per padroneggiare Ballerina",
   "exercise:service-invocation:source": "Questo è un esercizio per introdurre gli utenti al client HTTP di Ballerina ",
   "exercise:http-salary-converter:source": "Questo è un esercizio per introdurre gli utenti all'uso del data binding dei servizi HTTP di Ballerina",
-  "exercise:legacy-service-client:blurb": "Deprecato"
+  "exercise:legacy-service-client:blurb": "Deprecato",
+  "exercise:service-invocation-old:name": "Chiamata al servizio (versione precedente)",
+  "exercise:service-invocation-old:blurb": "Chiamare le API è una parte importante quando si scrive codice su internet.",
+  "exercise:service-invocation-old:source": "Questo è un esercizio per introdurre gli utenti al client HTTP di Ballerina "
 }

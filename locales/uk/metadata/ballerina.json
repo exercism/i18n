@@ -215,5 +215,8 @@
   "exercise:database-payment-batches:source": "Ця вправа знайомить користувачів з використанням Ballerina для роботи з JDBC",
   "exercise:http-cake-is-a-lie:source": "Ця вправа знайомить користувачів із привʼязуванням даних у HTTP-сервісах Ballerina",
   "exercise:http-salary-converter:source": "Ця вправа знайомить користувачів із привʼязуванням даних у HTTP-сервісах Ballerina",
-  "exercise:legacy-service-client:blurb": "Застаріла вправа."
+  "exercise:legacy-service-client:blurb": "Застаріла вправа.",
+  "exercise:service-invocation-old:name": "Виклик сервісу (застарілий)",
+  "exercise:service-invocation-old:blurb": "Виклик API - важлива частина написання коду для інтернету.",
+  "exercise:service-invocation-old:source": "Ця вправа знайомить користувачів з HTTP-клієнтом Ballerina "
 }

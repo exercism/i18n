@@ -200,5 +200,8 @@
   "doc:resources:blurb": "Ballerina를 능숙하게 다루는 데 도움이 되는 유용한 자료 모음이에요",
   "exercise:service-invocation:source": "사용자에게 Ballerina HTTP 클라이언트를 소개하기 위한 연습 문제예요 ",
   "exercise:http-salary-converter:source": "사용자에게 Ballerina HTTP 서비스 데이터 바인딩 사용법을 소개하기 위한 연습 문제예요",
-  "exercise:legacy-service-client:blurb": "더 이상 사용되지 않아요"
+  "exercise:legacy-service-client:blurb": "더 이상 사용되지 않아요",
+  "exercise:service-invocation-old:name": "서비스 호출(구 버전)",
+  "exercise:service-invocation-old:blurb": "인터넷에서 코드를 작성할 때 API를 호출하는 일은 중요한 부분이에요.",
+  "exercise:service-invocation-old:source": "사용자에게 Ballerina HTTP 클라이언트를 소개하기 위한 연습 문제예요 "
 }

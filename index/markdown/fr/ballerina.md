@@ -266,6 +266,10 @@ This page is generated from [the index](../../json/fr/ballerina.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/service-invocation/.docs/instructions.md)): [Latest](../../../locales/fr/content/1f/94/c674050c063ac0fa4828d3d26651bcaa7c31.md)
 
+### Service Invocation (Old) (Invocation de service (ancienne))
+
+- `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/service-invocation-old/.docs/instructions.md)): [Latest](../../../locales/fr/content/1f/94/c674050c063ac0fa4828d3d26651bcaa7c31.md)
+
 ### Sieve (Crible)
 
 - `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/fr/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)

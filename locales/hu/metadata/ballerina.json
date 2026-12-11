@@ -215,5 +215,8 @@
   "exercise:database-payment-batches:source": "Ez a feladat a Ballerina JDBC-műveletekhez való használatát mutatja be.",
   "exercise:http-cake-is-a-lie:source": "Ez a feladat a Ballerina HTTP-szolgáltatás adatkötésének használatát mutatja be.",
   "exercise:http-salary-converter:source": "Ez a feladat a Ballerina HTTP-szolgáltatás adatkötésének használatát mutatja be.",
-  "exercise:legacy-service-client:blurb": "Elavult"
+  "exercise:legacy-service-client:blurb": "Elavult",
+  "exercise:service-invocation-old:name": "Szolgáltatáshívás (régi)",
+  "exercise:service-invocation-old:blurb": "Az API-k meghívása fontos része az interneten futó kód írásának.",
+  "exercise:service-invocation-old:source": "Ez a feladat a Ballerina HTTP-klienst mutatja be a felhasználóknak "
 }

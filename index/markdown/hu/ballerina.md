@@ -186,7 +186,7 @@ This page is generated from [the index](../../json/hu/ballerina.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/order-management/.docs/instructions.md)): [Latest](../../../locales/hu/content/f2/61/8bf7f3799eac82c85889dce30348afbeeddf.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/hu/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
@@ -278,6 +278,10 @@ This page is generated from [the index](../../json/hu/ballerina.json) by `script
 ### Service Invocation (Szolgáltatáshívás)
 
 - `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/service-invocation/.docs/instructions.md)): [Latest](../../../locales/hu/content/1f/94/c674050c063ac0fa4828d3d26651bcaa7c31.md)
+
+### Service Invocation (Old) (Szolgáltatáshívás (régi))
+
+- `instructions.md` ([English](https://github.com/exercism/ballerina/blob/main/exercises/practice/service-invocation-old/.docs/instructions.md)): [Latest](../../../locales/hu/content/1f/94/c674050c063ac0fa4828d3d26651bcaa7c31.md)
 
 ### Sieve (Szita)
 

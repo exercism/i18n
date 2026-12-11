@@ -200,5 +200,8 @@
   "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Ballerina",
   "exercise:service-invocation:source": "هذا تمرين لتعريف المستخدمين بعميل HTTP في Ballerina ",
   "exercise:http-salary-converter:source": "هذا تمرين لتعريف المستخدمين بربط البيانات في خدمة HTTP في Ballerina",
-  "exercise:legacy-service-client:blurb": "مهمل"
+  "exercise:legacy-service-client:blurb": "مهمل",
+  "exercise:service-invocation-old:name": "استدعاء الخدمة (القديم)",
+  "exercise:service-invocation-old:blurb": "يُعد استدعاء واجهات API جزءًا مهمًا من كتابة الكود على الإنترنت.",
+  "exercise:service-invocation-old:source": "هذا تمرين لتعريف المستخدمين بعميل HTTP في Ballerina "
 }

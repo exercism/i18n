@@ -200,5 +200,8 @@
   "doc:resources:blurb": "Ballerina पर अच्छी पकड़ बनाने में मदद करने वाले उपयोगी संसाधनों का संग्रह।",
   "exercise:service-invocation:source": "यह अभ्यास उपयोगकर्ताओं को Ballerina के HTTP क्लाइंट से परिचित कराने के लिए है। ",
   "exercise:http-salary-converter:source": "यह एक अभ्यास है जो उपयोगकर्ताओं को Ballerina की HTTP सेवा और डेटा बाइंडिंग के उपयोग से परिचित कराता है।",
-  "exercise:legacy-service-client:blurb": "अप्रचलित"
+  "exercise:legacy-service-client:blurb": "अप्रचलित",
+  "exercise:service-invocation-old:name": "सर्विस इनवोकेशन (पुराना)",
+  "exercise:service-invocation-old:blurb": "इंटरनेट पर कोड लिखने का एक ज़रूरी हिस्सा API कॉल करना है।",
+  "exercise:service-invocation-old:source": "यह अभ्यास उपयोगकर्ताओं को Ballerina HTTP क्लाइंट से परिचित कराने के लिए है "
 }

@@ -200,5 +200,8 @@
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید که به شما کمک می‌کند بر Ballerina مسلط شوید.",
   "exercise:service-invocation:source": "این تمرینی است برای آشنا کردن کاربران با کلاینت HTTP زبان Ballerina ",
   "exercise:http-salary-converter:source": "این تمرینی است برای آشنا کردن کاربران با اتصال داده در سرویس HTTP زبان Ballerina.",
-  "exercise:legacy-service-client:blurb": "منسوخ"
+  "exercise:legacy-service-client:blurb": "منسوخ",
+  "exercise:service-invocation-old:name": "فراخوانی سرویس (قدیمی)",
+  "exercise:service-invocation-old:blurb": "فراخوانی API بخش مهمی از نوشتن کد در اینترنت است.",
+  "exercise:service-invocation-old:source": "این تمرینی است برای آشنا کردن کاربران با کلاینت HTTP زبان Ballerina "
 }

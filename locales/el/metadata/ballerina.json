@@ -215,5 +215,8 @@
   "exercise:database-payment-batches:source": "Αυτή είναι μια άσκηση που εισάγει τους χρήστες στη χρήση της Ballerina για λειτουργίες JDBC.",
   "exercise:http-cake-is-a-lie:source": "Αυτή είναι μια άσκηση που εισάγει τους χρήστες στη χρήση του data binding των υπηρεσιών HTTP της Ballerina.",
   "exercise:http-salary-converter:source": "Αυτή είναι μια άσκηση που εισάγει τους χρήστες στη χρήση του data binding των υπηρεσιών HTTP της Ballerina.",
-  "exercise:legacy-service-client:blurb": "Καταργήθηκε"
+  "exercise:legacy-service-client:blurb": "Καταργήθηκε",
+  "exercise:service-invocation-old:name": "Επίκληση υπηρεσίας (Παλιά)",
+  "exercise:service-invocation-old:blurb": "Η κλήση API είναι σημαντικό κομμάτι όταν γράφεις κώδικα στο διαδίκτυο.",
+  "exercise:service-invocation-old:source": "Αυτή είναι μια άσκηση που μυεί τους χρήστες στον HTTP client της Ballerina "
 }

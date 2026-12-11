@@ -215,5 +215,8 @@
   "exercise:database-payment-batches:source": "Un exercice pour faire découvrir l'utilisation de Ballerina pour les opérations JDBC aux apprenants.",
   "exercise:http-cake-is-a-lie:source": "Un exercice pour faire découvrir la liaison de données des services HTTP de Ballerina aux apprenants.",
   "exercise:http-salary-converter:source": "Un exercice pour faire découvrir la liaison de données des services HTTP de Ballerina aux apprenants.",
-  "exercise:legacy-service-client:blurb": "Obsolète"
+  "exercise:legacy-service-client:blurb": "Obsolète",
+  "exercise:service-invocation-old:name": "Invocation de service (ancienne)",
+  "exercise:service-invocation-old:blurb": "Appeler des API est un élément important quand on écrit du code sur internet.",
+  "exercise:service-invocation-old:source": "Voici un exercice pour faire découvrir aux utilisateurs le client HTTP de Ballerina "
 }

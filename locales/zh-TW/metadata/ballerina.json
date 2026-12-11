@@ -200,5 +200,8 @@
   "doc:resources:blurb": "一系列實用的資源，幫助你精通 Ballerina",
   "exercise:service-invocation:source": "這是一個練習，向使用者介紹 Ballerina HTTP 用戶端 ",
   "exercise:http-salary-converter:source": "這是一個練習，向使用者介紹如何使用 Ballerina HTTP 服務的資料綁定",
-  "exercise:legacy-service-client:blurb": "已棄用"
+  "exercise:legacy-service-client:blurb": "已棄用",
+  "exercise:service-invocation-old:name": "服務呼叫（舊版）",
+  "exercise:service-invocation-old:blurb": "在網路上寫程式時，呼叫 API 是很重要的一環。",
+  "exercise:service-invocation-old:source": "這個練習旨在向使用者介紹 Ballerina HTTP 用戶端。"
 }
