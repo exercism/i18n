@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "은행 계좌",
   "exercise:bank-account:blurb": "개설/해지, 출금, 입금을 지원하는 은행 계좌를 시뮬레이션해요. 동시 트랜잭션에 주의해요!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Forth의 아주 단순한 부분 집합을 위한 평가기를 구현해요."
+  "exercise:forth:blurb": "Forth의 아주 단순한 부분 집합을 위한 평가기를 구현해요.",
+  "exercise:old-leap:name": "옛 윤년",
+  "exercise:old-leap:blurb": "윤년을 찾아보면서 산술 연산자와 불리언 표현식에 대해 배워봐요."
 }

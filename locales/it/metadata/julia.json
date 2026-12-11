@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "Conto bancario",
   "exercise:bank-account:blurb": "Simula un conto bancario che supporta aperture e chiusure, prelievi e depositi di denaro. Attenzione alle transazioni concorrenti!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Implementa un valutatore per un sottoinsieme molto semplice di Forth."
+  "exercise:forth:blurb": "Implementa un valutatore per un sottoinsieme molto semplice di Forth.",
+  "exercise:old-leap:name": "Vecchio anno bisestile",
+  "exercise:old-leap:blurb": "Scopri gli operatori aritmetici e le espressioni booleane cercando gli anni bisestili."
 }

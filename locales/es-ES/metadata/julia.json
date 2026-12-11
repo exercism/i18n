@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "Cuenta bancaria",
   "exercise:bank-account:blurb": "Simula una cuenta bancaria que permita abrirla y cerrarla, retirar y depositar dinero. ¡Cuidado con las transacciones concurrentes!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Implementa un evaluador para un subconjunto muy sencillo de Forth."
+  "exercise:forth:blurb": "Implementa un evaluador para un subconjunto muy sencillo de Forth.",
+  "exercise:old-leap:name": "Año bisiesto antiguo",
+  "exercise:old-leap:blurb": "Aprende sobre los operadores aritméticos y las expresiones booleanas buscando años bisiestos."
 }

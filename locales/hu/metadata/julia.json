@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "Bankszámla",
   "exercise:bank-account:blurb": "Szimulálj egy banki számlát, amely támogatja a nyitást/zárást, a pénzfelvételt és a befizetést. Vigyázz a párhuzamos tranzakciókra!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Valósíts meg egy kiértékelőt a Forth egy nagyon egyszerű részhalmazához."
+  "exercise:forth:blurb": "Valósíts meg egy kiértékelőt a Forth egy nagyon egyszerű részhalmazához.",
+  "exercise:old-leap:name": "Régi szökőév",
+  "exercise:old-leap:blurb": "Ismerd meg az aritmetikai operátorokat és a Boolean-kifejezéseket szökőévek keresésével."
 }

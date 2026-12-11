@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "حساب بنكي",
   "exercise:bank-account:blurb": "حاكِ حسابًا بنكيًا يدعم الفتح والإغلاق وسحب الأموال وإيداعها. احترس من المعاملات المتزامنة!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "نفّذ مُقيّمًا لمجموعة فرعية بسيطة جدًا من Forth."
+  "exercise:forth:blurb": "نفّذ مُقيّمًا لمجموعة فرعية بسيطة جدًا من Forth.",
+  "exercise:old-leap:name": "القفزة القديمة",
+  "exercise:old-leap:blurb": "تعرّف على العوامل الحسابية والتعبيرات المنطقية من خلال البحث عن السنوات الكبيسة."
 }

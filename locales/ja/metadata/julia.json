@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "銀行口座",
   "exercise:bank-account:blurb": "開設・閉鎖、引き出し、入金をサポートする銀行口座をシミュレートしてください。同時トランザクションに注意してください！",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Forthのごく単純なサブセットを評価するプログラムを実装します。"
+  "exercise:forth:blurb": "Forthのごく単純なサブセットを評価するプログラムを実装します。",
+  "exercise:old-leap:name": "旧うるう年",
+  "exercise:old-leap:blurb": "うるう年を探しながら、算術演算子と真偽値の式について学びましょう。"
 }

@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "Compte bancaire",
   "exercise:bank-account:blurb": "Simule un compte bancaire prenant en charge l'ouverture, la fermeture, les retraits et les dépôts d'argent. Attention aux transactions concurrentes !",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Implémente un évaluateur pour un sous-ensemble très simple de Forth."
+  "exercise:forth:blurb": "Implémente un évaluateur pour un sous-ensemble très simple de Forth.",
+  "exercise:old-leap:name": "Ancienne année bissextile",
+  "exercise:old-leap:blurb": "Découvre les opérateurs arithmétiques et les expressions booléennes en cherchant les années bissextiles."
 }

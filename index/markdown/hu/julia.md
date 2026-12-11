@@ -838,6 +838,12 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-high-score/.docs/introduction.md)): [Latest](../../../locales/hu/content/2f/d6/4764116f0839038fee90c9ab28b98328f4ad.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-high-score/.docs/hints.md)): [Latest](../../../locales/hu/content/43/6d/711c599133450c70263bc4d0fb36150da6ff.md)
 
+### Old Leap (Régi szökőév)
+
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-leap/.docs/instructions.md)): [Latest](../../../locales/hu/content/7e/0b/64f8d34d5edf19a0b16fd19e0379345bfe25.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-leap/.docs/introduction.md)): [Latest](../../../locales/hu/content/69/43/58600623a4d18273b3e6c265811a8c2392b0.md)
+- `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-leap/.docs/hints.md)): [Latest](../../../locales/hu/content/0c/4b/1c89798867969dda3e526701f9e6738e0169.md)
+
 ### Old Stage Heralding (Régi: Színpadi bemondás)
 
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/concept/old-stage-heralding/.docs/instructions.md)): [Latest](../../../locales/hu/content/d4/36/37b15251fe2ecd32b070709cd402946a7780.md)

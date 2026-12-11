@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "銀行帳戶",
   "exercise:bank-account:blurb": "模擬一個銀行帳戶，支援開戶／關戶、提款和存款。小心並行交易！",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "為一個非常簡單的 Forth 子集實作求值器。"
+  "exercise:forth:blurb": "為一個非常簡單的 Forth 子集實作求值器。",
+  "exercise:old-leap:name": "舊版閏年",
+  "exercise:old-leap:blurb": "透過尋找閏年，學習算術運算子和布林運算式。"
 }

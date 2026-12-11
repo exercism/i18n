@@ -483,5 +483,7 @@
   "exercise:bank-account:name": "Bankkonto",
   "exercise:bank-account:blurb": "Simuliere ein Bankkonto, das Öffnen und Schließen, Abhebungen und Einzahlungen unterstützt. Vorsicht vor gleichzeitigen Transaktionen!",
   "exercise:forth:name": "Forth",
-  "exercise:forth:blurb": "Implementiere einen Evaluator für eine sehr einfache Teilmenge von Forth."
+  "exercise:forth:blurb": "Implementiere einen Evaluator für eine sehr einfache Teilmenge von Forth.",
+  "exercise:old-leap:name": "Altes Schaltjahr",
+  "exercise:old-leap:blurb": "Lerne arithmetische Operatoren und boolesche Ausdrücke kennen, indem du nach Schaltjahren suchst."
 }
