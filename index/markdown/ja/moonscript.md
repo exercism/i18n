@@ -617,6 +617,11 @@ This page is generated from [the index](../../json/ja/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/ja/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/ja/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
 
+### Closures (クロージャー)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/introduction.md)): [Latest](../../../locales/ja/content/93/1e/f14eec865989b8ff468b0c8aba7c1c5a6e49.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/about.md)): [Latest](../../../locales/ja/content/1c/56/0e5fe6936af0f109086200bfc70e90c1cb32.md)
+
 ### Conditionals (条件分岐)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ja/content/28/9c/593156a981806d13050400d70d3c4a506167.md)

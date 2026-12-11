@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Lexikalischer Gültigkeitsbereich",
   "concept:lexical-scope:blurb": "Lerne, wie MoonScript standardmäßig lokale Gültigkeitsbereiche nutzt, was explizite local- und using-Klauseln sind, wie do-Blockausdrücke funktionieren und was export bewirkt.",
   "concept:iterators:name": "Iteratoren",
-  "concept:iterators:blurb": "Lerne das generische for-Iteratorprotokoll von Lua, next, pairs gegenüber ipairs, zustandslose Iteratoren und zustandsbehaftete Generatorfunktionen in MoonScript kennen."
+  "concept:iterators:blurb": "Lerne das generische for-Iteratorprotokoll von Lua, next, pairs gegenüber ipairs, zustandslose Iteratoren und zustandsbehaftete Generatorfunktionen in MoonScript kennen.",
+  "concept:closures:name": "Closures",
+  "concept:closures:blurb": "Lerne First-Class-Funktionen, lexikalische Closures über veränderliche Upvalues, Funktionsfabriken, Vergleichsfunktionen für table.sort und Inline-Callbacks in MoonScript kennen."
 }

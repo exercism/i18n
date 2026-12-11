@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","uk":"Основи"},
     "concepts/booleans": {"en":"Booleans","uk":"Булеві значення"},
+    "concepts/closures": {"en":"Closures","uk":"Замикання"},
     "concepts/conditionals": {"en":"Conditionals","uk":"Умовні конструкції"},
     "concepts/error-handling": {"en":"Error Handling","uk":"Обробка помилок"},
     "concepts/functions": {"en":"Functions","uk":"Функції"},
@@ -154,6 +155,8 @@
     "concepts/basics/introduction.md": ["b718aa2bb77b9b7a09b5ee39553c67b2fba510a9","8d6f10a656a1066630ec80c437d70dff07247d8b"],
     "concepts/booleans/about.md": ["5c600ae198be02794c777ff6fe952ddc098f6fa9"],
     "concepts/booleans/introduction.md": ["858db9fb18301c6358d0b8087e01f2a5ae0c8c7e"],
+    "concepts/closures/about.md": ["1c560e5fe6936af0f109086200bfc70e90c1cb32"],
+    "concepts/closures/introduction.md": ["931ef14eec865989b8ff468b0c8aba7c1c5a6e49"],
     "concepts/conditionals/about.md": ["554de48b1950cb498eced43b7eea4c6f398493af"],
     "concepts/conditionals/introduction.md": ["289c593156a981806d13050400d70d3c4a506167"],
     "concepts/error-handling/about.md": ["e6779d307a1f82365e44a8dc7c6958a85af51a99"],

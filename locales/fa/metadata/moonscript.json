@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "محدوده‌ی واژگانی",
   "concept:lexical-scope:blurb": "با محدوده‌بندی پیش‌فرض محلی MoonScript، بندهای صریح `local` و `using`، عبارت‌های بلوک `do` و `export` آشنا شوید.",
   "concept:iterators:name": "تکرارگر",
-  "concept:iterators:blurb": "پروتکل تکرارگر `for` جنریک در Lua، `next`، تفاوت `pairs` و `ipairs`، تکرارگرهای بی‌حالت و توابع مولد حالت‌دار را در MoonScript یاد بگیرید."
+  "concept:iterators:blurb": "پروتکل تکرارگر `for` جنریک در Lua، `next`، تفاوت `pairs` و `ipairs`، تکرارگرهای بی‌حالت و توابع مولد حالت‌دار را در MoonScript یاد بگیرید.",
+  "concept:closures:name": "بستار",
+  "concept:closures:blurb": "توابع درجه اول، بستارهای واژگانی روی متغیرهای بالادستی تغییرپذیر، کارخانه‌های ساخت تابع، مقایسه‌گرها برای `table.sort` و کال‌بک‌های درون‌خطی را در MoonScript یاد بگیرید."
 }

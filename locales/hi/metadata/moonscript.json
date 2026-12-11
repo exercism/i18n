@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "लेक्सिकल स्कोप",
   "concept:lexical-scope:blurb": "MoonScript की डिफ़ॉल्ट रूप से लोकल स्कोपिंग, स्पष्ट local और using क्लॉज़, do ब्लॉक एक्सप्रेशन और export सीखिए।",
   "concept:iterators:name": "इटरेटर",
-  "concept:iterators:blurb": "MoonScript में Lua का जेनेरिक `for` इटरेटर प्रोटोकॉल, `next`, `pairs` बनाम `ipairs`, स्टेटलेस इटरेटर और स्टेटफुल जेनरेटर फंक्शन सीखिए।"
+  "concept:iterators:blurb": "MoonScript में Lua का जेनेरिक `for` इटरेटर प्रोटोकॉल, `next`, `pairs` बनाम `ipairs`, स्टेटलेस इटरेटर और स्टेटफुल जेनरेटर फंक्शन सीखिए।",
+  "concept:closures:name": "क्लोज़र",
+  "concept:closures:blurb": "MoonScript में फर्स्ट-क्लास फंक्शन, परिवर्तनीय अपवैल्यू पर लेक्सिकल क्लोज़र, फंक्शन फैक्ट्री, table.sort के लिए कंपैरेटर और इनलाइन कॉलबैक सीखिए।"
 }

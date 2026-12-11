@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "詞法作用域",
   "concept:lexical-scope:blurb": "認識 MoonScript 預設為區域變數的作用域、明確的 local 與 using 子句、do 區塊運算式，以及 export。",
   "concept:iterators:name": "疊代器",
-  "concept:iterators:blurb": "學習 Lua 的泛用 `for` 疊代器協定、`next`、`pairs` 與 `ipairs` 的比較、無狀態疊代器，以及有狀態的產生器函式。"
+  "concept:iterators:blurb": "學習 Lua 的泛用 `for` 疊代器協定、`next`、`pairs` 與 `ipairs` 的比較、無狀態疊代器，以及有狀態的產生器函式。",
+  "concept:closures:name": "閉包",
+  "concept:closures:blurb": "在 MoonScript 中學習一級函式、對可變上值的詞法閉包、函式工廠、table.sort 的比較函式，以及行內回呼。"
 }

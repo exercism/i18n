@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "词法作用域",
   "concept:lexical-scope:blurb": "学习 MoonScript 默认局部的作用域规则、显式的 local 和 using 子句、do 块表达式，以及 export。",
   "concept:iterators:name": "迭代器",
-  "concept:iterators:blurb": "学习 Lua 的通用 for 迭代器协议、next、pairs 与 ipairs、无状态迭代器，以及 MoonScript 中的有状态生成器函数。"
+  "concept:iterators:blurb": "学习 Lua 的通用 for 迭代器协议、next、pairs 与 ipairs、无状态迭代器，以及 MoonScript 中的有状态生成器函数。",
+  "concept:closures:name": "闭包",
+  "concept:closures:blurb": "学习一等函数、捕获可变上值的词法闭包、函数工厂、用于 table.sort 的比较器，以及 MoonScript 中的内联回调。"
 }

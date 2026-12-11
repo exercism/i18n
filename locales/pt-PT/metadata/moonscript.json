@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Âmbito lexical",
   "concept:lexical-scope:blurb": "Aprende o âmbito local por omissão do MoonScript, as cláusulas explícitas local e using, as expressões de bloco do e o export.",
   "concept:iterators:name": "Iteradores",
-  "concept:iterators:blurb": "Aprende o protocolo de iterador do `for` genérico de Lua, `next`, `pairs` vs. `ipairs`, iteradores sem estado e funções geradoras com estado em MoonScript."
+  "concept:iterators:blurb": "Aprende o protocolo de iterador do `for` genérico de Lua, `next`, `pairs` vs. `ipairs`, iteradores sem estado e funções geradoras com estado em MoonScript.",
+  "concept:closures:name": "Closures",
+  "concept:closures:blurb": "Aprende funções de primeira classe, fechos lexicais sobre upvalues mutáveis, fábricas de funções, comparadores para table.sort e callbacks inline em MoonScript."
 }

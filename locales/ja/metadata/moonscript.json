@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "レキシカルスコープ",
   "concept:lexical-scope:blurb": "MoonScriptで変数がデフォルトでローカルになるスコープの仕組み、明示的な`local`と`using`の節、`do`ブロック式、`export`の使い方を学びます。",
   "concept:iterators:name": "イテレーター",
-  "concept:iterators:blurb": "MoonScriptで、Luaのジェネリック`for`イテレータープロトコル、`next`、`pairs`と`ipairs`の違い、ステートレスなイテレーター、状態を持つジェネレーター関数について学びます。"
+  "concept:iterators:blurb": "MoonScriptで、Luaのジェネリック`for`イテレータープロトコル、`next`、`pairs`と`ipairs`の違い、ステートレスなイテレーター、状態を持つジェネレーター関数について学びます。",
+  "concept:closures:name": "クロージャー",
+  "concept:closures:blurb": "MoonScriptで、第一級関数、変更可能なアップバリューを捕捉するレキシカルクロージャ、関数ファクトリー、`table.sort`用の比較関数、インラインコールバックを学びます。"
 }

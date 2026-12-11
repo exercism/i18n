@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Portée lexicale",
   "concept:lexical-scope:blurb": "Découvre la portée locale par défaut de MoonScript, les clauses explicites `local` et `using`, les expressions de bloc `do` et `export`.",
   "concept:iterators:name": "Itérateurs",
-  "concept:iterators:blurb": "Apprends le protocole d'itérateur générique `for` de Lua, `next`, la différence entre `pairs` et `ipairs`, les itérateurs sans état et les fonctions génératrices à état en MoonScript."
+  "concept:iterators:blurb": "Apprends le protocole d'itérateur générique `for` de Lua, `next`, la différence entre `pairs` et `ipairs`, les itérateurs sans état et les fonctions génératrices à état en MoonScript.",
+  "concept:closures:name": "Fermetures",
+  "concept:closures:blurb": "Découvre les fonctions de première classe, les fermetures lexicales sur des _upvalues_ mutables, les fabriques de fonctions, les comparateurs pour table.sort et les fonctions de rappel en ligne en MoonScript."
 }

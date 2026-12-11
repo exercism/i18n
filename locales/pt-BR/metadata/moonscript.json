@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Escopo léxico",
   "concept:lexical-scope:blurb": "Aprenda o escopo local por padrão do MoonScript, as cláusulas explícitas local e using, as expressões de bloco do e o export.",
   "concept:iterators:name": "Iteradores",
-  "concept:iterators:blurb": "Aprenda o protocolo de iterador genérico `for` do Lua, `next`, `pairs` vs. `ipairs`, iteradores sem estado e funções geradoras com estado em MoonScript."
+  "concept:iterators:blurb": "Aprenda o protocolo de iterador genérico `for` do Lua, `next`, `pairs` vs. `ipairs`, iteradores sem estado e funções geradoras com estado em MoonScript.",
+  "concept:closures:name": "Closures",
+  "concept:closures:blurb": "Aprenda funções de primeira classe, closures lexicais sobre upvalues mutáveis, fábricas de funções, comparadores para table.sort e callbacks inline em MoonScript."
 }

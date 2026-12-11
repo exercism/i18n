@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Лексична область видимості",
   "concept:lexical-scope:blurb": "Дізнаймося, як у MoonScript працює типово локальна область видимості, а також про явні конструкції local і using, блокові вирази do та export.",
   "concept:iterators:name": "Ітератори",
-  "concept:iterators:blurb": "Розгляньмо протокол ітераторів `generic for` у Lua, функцію `next`, різницю між `pairs` та `ipairs`, ітератори без стану й генераторні функції зі станом у MoonScript."
+  "concept:iterators:blurb": "Розгляньмо протокол ітераторів `generic for` у Lua, функцію `next`, різницю між `pairs` та `ipairs`, ітератори без стану й генераторні функції зі станом у MoonScript.",
+  "concept:closures:name": "Замикання",
+  "concept:closures:blurb": "Розглянемо функції першого класу, лексичні замикання над змінними із зовнішньої області видимості, які можна змінювати, фабрики функцій, функції порівняння для table.sort і вбудовані функції зворотного виклику в MoonScript."
 }

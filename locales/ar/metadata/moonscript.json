@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "النطاق المعجمي",
   "concept:lexical-scope:blurb": "تعرّف على النطاق المحلي افتراضيًا في MoonScript، وجمل `local` و`using` الصريحة، وتعبيرات كتلة `do`، و`export`.",
   "concept:iterators:name": "المكرّرات",
-  "concept:iterators:blurb": "تعرّف على بروتوكول `for` العام للمكرِّرات في Lua، و`next`، والفرق بين `pairs` و`ipairs`، والمكرِّرات عديمة الحالة، ودوال مولِّدة ذات حالة في MoonScript."
+  "concept:iterators:blurb": "تعرّف على بروتوكول `for` العام للمكرِّرات في Lua، و`next`، والفرق بين `pairs` و`ipairs`، والمكرِّرات عديمة الحالة، ودوال مولِّدة ذات حالة في MoonScript.",
+  "concept:closures:name": "الإغلاقات",
+  "concept:closures:blurb": "تعلّم الدوال من الدرجة الأولى، والإغلاقات المعجمية على قيم عليا قابلة للتغيير، ومصانع الدوال، ودوال المقارنة لـ `table.sort`، ودوال الاستدعاء العكسي المضمّنة في MoonScript."
 }

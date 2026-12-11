@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Scope lessicale",
   "concept:lexical-scope:blurb": "Impara lo scope locale per impostazione predefinita di MoonScript, le clausole esplicite local e using, le espressioni di blocco do e export.",
   "concept:iterators:name": "Iteratori",
-  "concept:iterators:blurb": "Impara il protocollo degli iteratori del for generico di Lua, next, pairs e ipairs a confronto, gli iteratori senza stato e le funzioni generatrici con stato in MoonScript."
+  "concept:iterators:blurb": "Impara il protocollo degli iteratori del for generico di Lua, next, pairs e ipairs a confronto, gli iteratori senza stato e le funzioni generatrici con stato in MoonScript.",
+  "concept:closures:name": "Closure",
+  "concept:closures:blurb": "Impara le funzioni di prima classe, le chiusure lessicali su upvalue modificabili, le fabbriche di funzioni, i comparatori per table.sort e le callback inline in MoonScript."
 }

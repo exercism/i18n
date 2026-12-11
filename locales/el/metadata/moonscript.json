@@ -409,5 +409,7 @@
   "concept:lexical-scope:name": "Λεκτική Εμβέλεια",
   "concept:lexical-scope:blurb": "Μάθε την τοπική εξ ορισμού εμβέλεια του MoonScript, τις ρητές ρήτρες local και using, τις εκφράσεις μπλοκ do και το export.",
   "concept:iterators:name": "Επαναλήπτες",
-  "concept:iterators:blurb": "Μάθε το πρωτόκολλο επαναλήπτη του generic for της Lua, το next, το pairs έναντι του ipairs, τους επαναλήπτες χωρίς κατάσταση και τις συναρτήσεις γεννήτριες με κατάσταση στη MoonScript."
+  "concept:iterators:blurb": "Μάθε το πρωτόκολλο επαναλήπτη του generic for της Lua, το next, το pairs έναντι του ipairs, τους επαναλήπτες χωρίς κατάσταση και τις συναρτήσεις γεννήτριες με κατάσταση στη MoonScript.",
+  "concept:closures:name": "Κλεισίματα",
+  "concept:closures:blurb": "Μάθε συναρτήσεις πρώτης κλάσης, λεξικά κλεισίματα πάνω σε μεταβλητές upvalues, κατασκευαστές συναρτήσεων, συγκριτές για τη table.sort και ενσωματωμένα callbacks στη MoonScript."
 }
