@@ -292,5 +292,7 @@
   "concept:string-ports:name": "منافذ السلاسل النصية",
   "concept:string-ports:blurb": "اكتب إلى المنافذ باستخدام `display` و`write`، واجمع المخرجات في سلسلة نصية باستخدام `call-with-string-output-port`، واقرأ بيانات Scheme من سلسلة نصية باستخدام `read`.",
   "concept:quasiquote:name": "Quasiquote",
-  "concept:quasiquote:blurb": "ابنِ القوائم والبيانات المتداخلة انطلاقًا من قالب باستخدام `quasiquote`، مع ملء الأجزاء بـ `unquote` (,) و`unquote-splicing` (,@)."
+  "concept:quasiquote:blurb": "ابنِ القوائم والبيانات المتداخلة انطلاقًا من قالب باستخدام `quasiquote`، مع ملء الأجزاء بـ `unquote` (,) و`unquote-splicing` (,@).",
+  "concept:macros:name": "الماكرو",
+  "concept:macros:blurb": "وسّع اللغة عبر define-syntax و syntax-rules: الأنماط، والقوالب، وعلامات الحذف، والحرفيات، ووحدات الماكرو التكرارية، والنظافة."
 }

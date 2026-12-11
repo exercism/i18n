@@ -292,5 +292,7 @@
   "concept:string-ports:name": "Рядкові порти",
   "concept:string-ports:blurb": "Записуйте в порти за допомогою display і write, збирайте вихідні дані в рядок тексту (англ. string) за допомогою call-with-string-output-port, а також читайте дані Scheme з рядка тексту за допомогою read.",
   "concept:quasiquote:name": "Квазіцитування",
-  "concept:quasiquote:blurb": "Будуймо списки та вкладені дані за шаблоном за допомогою квазіцитування, заповнюючи частини через unquote (,) та unquote-splicing (,@)."
+  "concept:quasiquote:blurb": "Будуймо списки та вкладені дані за шаблоном за допомогою квазіцитування, заповнюючи частини через unquote (,) та unquote-splicing (,@).",
+  "concept:macros:name": "Макроси",
+  "concept:macros:blurb": "Розширити мову за допомогою define-syntax і syntax-rules: зразки, шаблони, еліпсиси, літерали, рекурсивні макроси й гігієна."
 }

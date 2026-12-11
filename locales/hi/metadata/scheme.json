@@ -292,5 +292,7 @@
   "concept:string-ports:name": "स्ट्रिंग पोर्ट",
   "concept:string-ports:blurb": "display और write से पोर्ट पर लिखिए, call-with-string-output-port से आउटपुट को एक स्ट्रिंग में इकट्ठा कीजिए, और read से स्ट्रिंग में से Scheme डेटा पढ़िए।",
   "concept:quasiquote:name": "क्वासीकोट",
-  "concept:quasiquote:blurb": "क्वासीकोट की मदद से टेम्पलेट से ऐरे और नेस्टेड डेटा बनाइए और उनके भागों को अनक्वोट (,) तथा अनक्वोट-स्प्लिसिंग (,@) से भरिए।"
+  "concept:quasiquote:blurb": "क्वासीकोट की मदद से टेम्पलेट से ऐरे और नेस्टेड डेटा बनाइए और उनके भागों को अनक्वोट (,) तथा अनक्वोट-स्प्लिसिंग (,@) से भरिए।",
+  "concept:macros:name": "मैक्रो",
+  "concept:macros:blurb": "define-syntax और syntax-rules से भाषा का विस्तार कीजिए: पैटर्न, टेम्पलेट, एलिप्सिस, लिटरल, रिकर्सिव मैक्रो और हाइजीन।"
 }

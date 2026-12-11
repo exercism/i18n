@@ -292,5 +292,7 @@
   "concept:string-ports:name": "Θύρες συμβολοσειρών",
   "concept:string-ports:blurb": "Γράψε σε θύρες με display και write, συγκέντρωσε την έξοδο σε μια συμβολοσειρά με call-with-string-output-port και διάβασε δεδομένα Scheme από μια συμβολοσειρά με read.",
   "concept:quasiquote:name": "Quasiquote",
-  "concept:quasiquote:blurb": "Χτίσε λίστες και εμφωλευμένα δεδομένα από ένα πρότυπο με quasiquote, συμπληρώνοντας τμήματα με unquote (,) και unquote-splicing (,@)."
+  "concept:quasiquote:blurb": "Χτίσε λίστες και εμφωλευμένα δεδομένα από ένα πρότυπο με quasiquote, συμπληρώνοντας τμήματα με unquote (,) και unquote-splicing (,@).",
+  "concept:macros:name": "Μακροεντολές",
+  "concept:macros:blurb": "Επέκτεινε τη γλώσσα με τα define-syntax και syntax-rules: μοτίβα, πρότυπα, αποσιωπητικά, κυριολεκτικές τιμές, αναδρομικές μακροεντολές και υγιεινή."
 }

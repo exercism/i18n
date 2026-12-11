@@ -292,5 +292,7 @@
   "concept:string-ports:name": "String-Ports",
   "concept:string-ports:blurb": "Schreibe mit display und write in Ports, sammle die Ausgabe mit call-with-string-output-port in einem String und lies mit read Scheme-Daten aus einem String.",
   "concept:quasiquote:name": "Quasiquote",
-  "concept:quasiquote:blurb": "Baue Listen und verschachtelte Daten mit Quasiquote aus einer Vorlage auf und fülle Teile mit unquote (,) und unquote-splicing (,@) aus."
+  "concept:quasiquote:blurb": "Baue Listen und verschachtelte Daten mit Quasiquote aus einer Vorlage auf und fülle Teile mit unquote (,) und unquote-splicing (,@) aus.",
+  "concept:macros:name": "Makros",
+  "concept:macros:blurb": "Erweitere die Sprache mit define-syntax und syntax-rules: Muster, Vorlagen, Ellipsen, Literale, rekursive Makros und Hygiene."
 }

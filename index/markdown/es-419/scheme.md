@@ -451,6 +451,11 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-419/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-419/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
 
+### Macros
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/macros/introduction.md)): [Latest](../../../locales/es-419/content/f9/cd/c4902dd26c6307d3c56d461e12132238233c.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/macros/about.md)): [Latest](../../../locales/es-419/content/d5/c9/4fdff5a0cad7950ffafa214f885d533f6273.md)
+
 ### Multiple Values (Valores múltiples)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/multiple-values/introduction.md)): [Latest](../../../locales/es-419/content/d7/57/a58c128ab23e563f4e71105c6bc9dcbc7731.md)

@@ -292,5 +292,7 @@
   "concept:string-ports:name": "문자열 포트",
   "concept:string-ports:blurb": "display와 write로 포트에 쓰고, call-with-string-output-port로 출력을 문자열에 모으며, read로 문자열에서 Scheme 데이터를 읽어요.",
   "concept:quasiquote:name": "준인용",
-  "concept:quasiquote:blurb": "준인용으로 템플릿을 바탕으로 배열과 중첩 데이터를 만들고, 일부는 unquote (,)와 unquote-splicing (,@)로 채워요."
+  "concept:quasiquote:blurb": "준인용으로 템플릿을 바탕으로 배열과 중첩 데이터를 만들고, 일부는 unquote (,)와 unquote-splicing (,@)로 채워요.",
+  "concept:macros:name": "매크로",
+  "concept:macros:blurb": "define-syntax와 syntax-rules로 패턴, 템플릿, 줄임표, 리터럴, 재귀 매크로, 위생까지 아우르며 언어를 확장해요."
 }

@@ -292,5 +292,7 @@
   "concept:string-ports:name": "স্ট্রিং পোর্ট",
   "concept:string-ports:blurb": "display ও write দিয়ে পোর্টে লিখুন, call-with-string-output-port দিয়ে আউটপুট একটি স্ট্রিংয়ে সংগ্রহ করুন, আর read দিয়ে একটি স্ট্রিং থেকে Scheme ডেটা পড়ুন।",
   "concept:quasiquote:name": "কোয়াসিকোট",
-  "concept:quasiquote:blurb": "কোয়াসিকোট দিয়ে একটি টেমপ্লেট থেকে অ্যারে ও নেস্টেড ডেটা তৈরি করুন, আর unquote (,) ও unquote-splicing (,@) দিয়ে অংশগুলো পূরণ করুন।"
+  "concept:quasiquote:blurb": "কোয়াসিকোট দিয়ে একটি টেমপ্লেট থেকে অ্যারে ও নেস্টেড ডেটা তৈরি করুন, আর unquote (,) ও unquote-splicing (,@) দিয়ে অংশগুলো পূরণ করুন।",
+  "concept:macros:name": "ম্যাক্রো",
+  "concept:macros:blurb": "define-syntax ও syntax-rules দিয়ে ভাষাটি সম্প্রসারিত করুন: প্যাটার্ন, টেমপ্লেট, ইলিপসিস, লিটারেল, রিকার্সিভ ম্যাক্রো এবং হাইজিন।"
 }

@@ -292,5 +292,7 @@
   "concept:string-ports:name": "پورت رشته‌ای",
   "concept:string-ports:blurb": "با `display` و `write` در پورت‌ها بنویسید، خروجی را با `call-with-string-output-port` در یک رشته جمع کنید و داده‌ی Scheme را با `read` از یک رشته بخوانید.",
   "concept:quasiquote:name": "کوازی‌کوت",
-  "concept:quasiquote:blurb": "با کوازی‌کوت فهرست‌ها و داده‌های تودرتو را بر پایه‌ی یک قالب بسازید و بخش‌ها را با unquote (,) و unquote-splicing (,@) پر کنید."
+  "concept:quasiquote:blurb": "با کوازی‌کوت فهرست‌ها و داده‌های تودرتو را بر پایه‌ی یک قالب بسازید و بخش‌ها را با unquote (,) و unquote-splicing (,@) پر کنید.",
+  "concept:macros:name": "ماکروها",
+  "concept:macros:blurb": "زبان را با `define-syntax` و `syntax-rules` گسترش دهید: الگوها، قالب‌ها، سه‌نقطه‌ها، لیترال‌ها، ماکروهای بازگشتی و «بهداشت»."
 }

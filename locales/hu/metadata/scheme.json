@@ -292,5 +292,7 @@
   "concept:string-ports:name": "String portok",
   "concept:string-ports:blurb": "Írj a portokra a display és a write eljárással, gyűjtsd össze a kimenetet egy stringben a call-with-string-output-port segítségével, és olvass Scheme-adatokat egy stringből a read eljárással.",
   "concept:quasiquote:name": "Quasiquote",
-  "concept:quasiquote:blurb": "Építs listákat és egymásba ágyazott adatokat sablonból a quasiquote segítségével, a részeket unquote (,) és unquote-splicing (,@) használatával kitöltve."
+  "concept:quasiquote:blurb": "Építs listákat és egymásba ágyazott adatokat sablonból a quasiquote segítségével, a részeket unquote (,) és unquote-splicing (,@) használatával kitöltve.",
+  "concept:macros:name": "Makrók",
+  "concept:macros:blurb": "Bővítsd a nyelvet define-syntax és syntax-rules segítségével: minták, sablonok, ellipszisek, literálok, rekurzív makrók és higiénia."
 }
