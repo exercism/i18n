@@ -431,5 +431,7 @@
   "concept:date-and-time:name": "日期与时间",
   "concept:date-and-time:blurb": "学习处理时间戳，用`os.date`格式化和拆解日期，并用`tz`库处理时区。",
   "concept:metatables:name": "元表",
-  "concept:metatables:blurb": "学习直接使用元表：用 __index 提供回退值，用 __newindex 拦截写入，使用原始函数，以及只读代理表。"
+  "concept:metatables:blurb": "学习直接使用元表：用 __index 提供回退值，用 __newindex 拦截写入，使用原始函数，以及只读代理表。",
+  "concept:with-statement:name": "`with`语句",
+  "concept:with-statement:blurb": "学习如何用 with 代码块配置对象：点号和反斜杠快捷方式、with 值、命名目标，以及嵌套。"
 }

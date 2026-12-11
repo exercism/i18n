@@ -431,5 +431,7 @@
   "concept:date-and-time:name": "Fecha y hora",
   "concept:date-and-time:blurb": "Aprende a trabajar con marcas de tiempo, a dar formato a las fechas y a descomponerlas con os.date, y a gestionar las zonas horarias con la biblioteca tz.",
   "concept:metatables:name": "Metatablas",
-  "concept:metatables:blurb": "Aprende a usar las metatablas directamente: valores de reserva con __index, escrituras interceptadas con __newindex, las funciones raw y tablas proxy de solo lectura."
+  "concept:metatables:blurb": "Aprende a usar las metatablas directamente: valores de reserva con __index, escrituras interceptadas con __newindex, las funciones raw y tablas proxy de solo lectura.",
+  "concept:with-statement:name": "Instrucción with",
+  "concept:with-statement:blurb": "Aprende a configurar un objeto con un bloque with: los atajos de punto y barra invertida, el valor with, cómo nombrar el destino y el anidamiento."
 }

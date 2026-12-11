@@ -431,5 +431,7 @@
   "concept:date-and-time:name": "日期與時間",
   "concept:date-and-time:blurb": "學習處理時間戳，用`os.date`格式化與拆解日期，並用`tz`函式庫處理時區。",
   "concept:metatables:name": "元表",
-  "concept:metatables:blurb": "學習直接使用元表：以 __index 提供備用值、以 __newindex 攔截寫入、使用 raw 函式，以及建立唯讀的代理表。"
+  "concept:metatables:blurb": "學習直接使用元表：以 __index 提供備用值、以 __newindex 攔截寫入、使用 raw 函式，以及建立唯讀的代理表。",
+  "concept:with-statement:name": "`with` 敘述",
+  "concept:with-statement:blurb": "學會用 `with` 區塊設定物件：點號與反斜線簡寫、`with` 值、為目標命名，以及巢狀用法。"
 }

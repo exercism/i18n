@@ -431,5 +431,7 @@
   "concept:date-and-time:name": "日付と時刻",
   "concept:date-and-time:blurb": "タイムスタンプを扱い、`os.date`で日付を整形・分解し、`tz`ライブラリでタイムゾーンを扱えるようになります。",
   "concept:metatables:name": "メタテーブル",
-  "concept:metatables:blurb": "`__index`によるフォールバック値や、`__newindex`による書き込みの横取り、`raw`系の関数、読み取り専用のプロキシテーブルなど、メタテーブルを直接使う方法を学びましょう。"
+  "concept:metatables:blurb": "`__index`によるフォールバック値や、`__newindex`による書き込みの横取り、`raw`系の関数、読み取り専用のプロキシテーブルなど、メタテーブルを直接使う方法を学びましょう。",
+  "concept:with-statement:name": "`with`文",
+  "concept:with-statement:blurb": "`with`ブロックでオブジェクトを設定する方法を学びましょう。ドットとバックスラッシュの省略記法、`with`の値、対象の名前の指定、入れ子を扱います。"
 }

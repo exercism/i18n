@@ -737,6 +737,11 @@ This page is generated from [the index](../../json/de/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/utf8-strings/introduction.md)): [Latest](../../../locales/de/content/09/69/264be11ccf515cafeaabdcca31d36590b9d8.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/utf8-strings/about.md)): [Latest](../../../locales/de/content/98/20/3d138e0116fec45d2f751eb3a7c1083870d8.md)
 
+### With Statement (with-Anweisung)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/with-statement/introduction.md)): [Latest](../../../locales/de/content/7c/5e/cf6842fac9313b54e8c97b55f2f9daee90e3.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/with-statement/about.md)): [Latest](../../../locales/de/content/7f/7d/8c6bda576e2e22ef7e9ee1ff1d13c4805c1b.md)
+
 ## Track docs
 
 ### ABOUT.md

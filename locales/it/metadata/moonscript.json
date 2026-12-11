@@ -431,5 +431,7 @@
   "concept:date-and-time:name": "Data e ora",
   "concept:date-and-time:blurb": "Impara a lavorare con i timestamp, a formattare e scomporre le date con os.date e a gestire i fusi orari con la libreria tz.",
   "concept:metatables:name": "Metatabelle",
-  "concept:metatables:blurb": "Impara a usare le metatabelle direttamente: valori di fallback con __index, scritture intercettate con __newindex, le funzioni raw e le tabelle proxy di sola lettura."
+  "concept:metatables:blurb": "Impara a usare le metatabelle direttamente: valori di fallback con __index, scritture intercettate con __newindex, le funzioni raw e le tabelle proxy di sola lettura.",
+  "concept:with-statement:name": "Istruzione with",
+  "concept:with-statement:blurb": "Impara a configurare un oggetto con un blocco with: le scorciatoie con il punto e la barra rovesciata, il valore with, come dare un nome alla destinazione e l'annidamento."
 }
