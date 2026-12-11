@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "Πολλαπλές τιμές",
   "concept:multiple-values:blurb": "Επίστρεψε πολλές τιμές από μια διαδικασία χρησιμοποιώντας τη values και λάβε τες με let-values, let*-values ή call-with-values.",
   "concept:string-ports:name": "Θύρες συμβολοσειρών",
-  "concept:string-ports:blurb": "Γράψε σε θύρες με display και write, συγκέντρωσε την έξοδο σε μια συμβολοσειρά με call-with-string-output-port και διάβασε δεδομένα Scheme από μια συμβολοσειρά με read."
+  "concept:string-ports:blurb": "Γράψε σε θύρες με display και write, συγκέντρωσε την έξοδο σε μια συμβολοσειρά με call-with-string-output-port και διάβασε δεδομένα Scheme από μια συμβολοσειρά με read.",
+  "concept:quasiquote:name": "Quasiquote",
+  "concept:quasiquote:blurb": "Χτίσε λίστες και εμφωλευμένα δεδομένα από ένα πρότυπο με quasiquote, συμπληρώνοντας τμήματα με unquote (,) και unquote-splicing (,@)."
 }

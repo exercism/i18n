@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "Valores múltiplos",
   "concept:multiple-values:blurb": "Devolve vários valores de um procedimento com values e recebe-os com let-values, let*-values ou call-with-values.",
   "concept:string-ports:name": "Portas de string",
-  "concept:string-ports:blurb": "Escreve para portas com display e write, recolhe o resultado numa string com call-with-string-output-port e lê dados de Scheme de uma string com read."
+  "concept:string-ports:blurb": "Escreve para portas com display e write, recolhe o resultado numa string com call-with-string-output-port e lê dados de Scheme de uma string com read.",
+  "concept:quasiquote:name": "Quasiquote",
+  "concept:quasiquote:blurb": "Constrói listas e dados aninhados a partir de um modelo com quasiquote, preenchendo partes com unquote (,) e unquote-splicing (,@)."
 }

@@ -461,6 +461,11 @@ This page is generated from [the index](../../json/el/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/el/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/el/content/d4/74/105bf826e1ebccc5275be68302228810ee4a.md)
 
+### Quasiquote
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/quasiquote/introduction.md)): [Latest](../../../locales/el/content/05/40/fec737ceb068b231ddd7eead6d2525bc1b99.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/quasiquote/about.md)): [Latest](../../../locales/el/content/ef/4c/c0ce891dd38127084c699b243ae3ff073625.md)
+
 ### Rational Numbers (Ρητοί αριθμοί)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/rational-numbers/introduction.md)): [Latest](../../../locales/el/content/93/0b/c1dc2bfc2d12ceb2b124e14efbed34fd6c93.md)

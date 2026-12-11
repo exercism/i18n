@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "複数の値",
   "concept:multiple-values:blurb": "`values`を使って手続きから複数の値を返し、`let-values`、`let*-values`、`call-with-values`で受け取ります。",
   "concept:string-ports:name": "文字列ポート",
-  "concept:string-ports:blurb": "`display`と`write`でポートに書き込み、`call-with-string-output-port`で出力を文字列にまとめ、`read`で文字列からSchemeのデータを読み取ります。"
+  "concept:string-ports:blurb": "`display`と`write`でポートに書き込み、`call-with-string-output-port`で出力を文字列にまとめ、`read`で文字列からSchemeのデータを読み取ります。",
+  "concept:quasiquote:name": "準引用",
+  "concept:quasiquote:blurb": "準引用を使ってテンプレートから配列や入れ子のデータを組み立て、一部を非引用（`,`）と非引用スプライシング（`,@`）で埋めます。"
 }

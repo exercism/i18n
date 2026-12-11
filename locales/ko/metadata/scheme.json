@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "다중 값",
   "concept:multiple-values:blurb": "values를 사용해 프로시저에서 여러 값을 반환하고, let-values, let*-values 또는 call-with-values로 그 값들을 받아요.",
   "concept:string-ports:name": "문자열 포트",
-  "concept:string-ports:blurb": "display와 write로 포트에 쓰고, call-with-string-output-port로 출력을 문자열에 모으며, read로 문자열에서 Scheme 데이터를 읽어요."
+  "concept:string-ports:blurb": "display와 write로 포트에 쓰고, call-with-string-output-port로 출력을 문자열에 모으며, read로 문자열에서 Scheme 데이터를 읽어요.",
+  "concept:quasiquote:name": "준인용",
+  "concept:quasiquote:blurb": "준인용으로 템플릿을 바탕으로 배열과 중첩 데이터를 만들고, 일부는 unquote (,)와 unquote-splicing (,@)로 채워요."
 }

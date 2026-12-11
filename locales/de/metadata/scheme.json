@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "Mehrere Werte",
   "concept:multiple-values:blurb": "Gib mehrere Werte mit values aus einer Prozedur zurück und empfange sie mit let-values, let*-values oder call-with-values.",
   "concept:string-ports:name": "String-Ports",
-  "concept:string-ports:blurb": "Schreibe mit display und write in Ports, sammle die Ausgabe mit call-with-string-output-port in einem String und lies mit read Scheme-Daten aus einem String."
+  "concept:string-ports:blurb": "Schreibe mit display und write in Ports, sammle die Ausgabe mit call-with-string-output-port in einem String und lies mit read Scheme-Daten aus einem String.",
+  "concept:quasiquote:name": "Quasiquote",
+  "concept:quasiquote:blurb": "Baue Listen und verschachtelte Daten mit Quasiquote aus einer Vorlage auf und fülle Teile mit unquote (,) und unquote-splicing (,@) aus."
 }

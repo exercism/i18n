@@ -290,5 +290,7 @@
   "concept:multiple-values:name": "Множинні значення",
   "concept:multiple-values:blurb": "Повертайте кілька значень із процедури за допомогою values, а приймайте їх за допомогою let-values, let*-values або call-with-values.",
   "concept:string-ports:name": "Рядкові порти",
-  "concept:string-ports:blurb": "Записуйте в порти за допомогою display і write, збирайте вихідні дані в рядок тексту (англ. string) за допомогою call-with-string-output-port, а також читайте дані Scheme з рядка тексту за допомогою read."
+  "concept:string-ports:blurb": "Записуйте в порти за допомогою display і write, збирайте вихідні дані в рядок тексту (англ. string) за допомогою call-with-string-output-port, а також читайте дані Scheme з рядка тексту за допомогою read.",
+  "concept:quasiquote:name": "Квазіцитування",
+  "concept:quasiquote:blurb": "Будуймо списки та вкладені дані за шаблоном за допомогою квазіцитування, заповнюючи частини через unquote (,) та unquote-splicing (,@)."
 }
