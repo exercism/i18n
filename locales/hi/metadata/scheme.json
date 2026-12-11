@@ -280,5 +280,7 @@
   "concept:records:name": "रिकॉर्ड",
   "concept:records:blurb": "रिकॉर्ड नाम वाले फ़ील्ड को एक नए टाइप में समूहित करते हैं: define-record-type कंस्ट्रक्टर, प्रेडिकेट और एक्सेसर बनाता है, और बदलने योग्य फ़ील्ड के लिए म्यूटेटर बनते हैं।",
   "concept:errors:name": "एरर",
-  "concept:errors:blurb": "error, assertion-violation, assert और raise से एक्सेप्शन उत्पन्न कीजिए, guard से उन्हें संभालिए, और किसी कंडीशन के who, message और irritants पढ़िए।"
+  "concept:errors:blurb": "error, assertion-violation, assert और raise से एक्सेप्शन उत्पन्न कीजिए, guard से उन्हें संभालिए, और किसी कंडीशन के who, message और irritants पढ़िए।",
+  "concept:rational-numbers:name": "परिमेय संख्याएँ",
+  "concept:rational-numbers:blurb": "Scheme की सटीक भिन्नें: सटीक अंकगणित, अंश और हर, सटीक और असटीक संख्याओं के बीच बदलना, और rationalize की मदद से सरल भिन्नें ढूँढना।"
 }

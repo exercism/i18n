@@ -280,5 +280,7 @@
   "concept:records:name": "السجلات",
   "concept:records:blurb": "تجمع السجلات حقولًا مسماة في نوع جديد: تُنشئ `define-record-type` دالة البناء ودالة التحقق ودوال الوصول، وتُزوَّد الحقول القابلة للتعديل بدوال تعديل.",
   "concept:errors:name": "الأخطاء",
-  "concept:errors:blurb": "أطلق الاستثناءات باستخدام `error` و`assertion-violation` و`assert` و`raise`، وتعامل معها باستخدام `guard`، واقرأ `who` و`message` و`irritants` من الشرط."
+  "concept:errors:blurb": "أطلق الاستثناءات باستخدام `error` و`assertion-violation` و`assert` و`raise`، وتعامل معها باستخدام `guard`، واقرأ `who` و`message` و`irritants` من الشرط.",
+  "concept:rational-numbers:name": "الأعداد النسبية",
+  "concept:rational-numbers:blurb": "الكسور الدقيقة في Scheme: حساب دقيق، والبسط والمقام، والتحويل بين الدقيق وغير الدقيق، وإيجاد كسور بسيطة باستخدام `rationalize`."
 }

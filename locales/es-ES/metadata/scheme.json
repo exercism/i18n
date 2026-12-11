@@ -280,5 +280,7 @@
   "concept:records:name": "Registros",
   "concept:records:blurb": "Los registros agrupan campos con nombre en un nuevo tipo: define-record-type crea el constructor, el predicado y los accesores, y los campos mutables obtienen mutadores.",
   "concept:errors:name": "Errores",
-  "concept:errors:blurb": "Lanza excepciones con error, assertion-violation, assert y raise, gestiónalas con guard y lee los campos who, message e irritants de una condición."
+  "concept:errors:blurb": "Lanza excepciones con error, assertion-violation, assert y raise, gestiónalas con guard y lee los campos who, message e irritants de una condición.",
+  "concept:rational-numbers:name": "Números racionales",
+  "concept:rational-numbers:blurb": "Las fracciones exactas de Scheme: aritmética precisa, numerador y denominador, conversión con exact e inexact, y encontrar fracciones simples con rationalize."
 }

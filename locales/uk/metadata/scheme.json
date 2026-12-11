@@ -280,5 +280,7 @@
   "concept:records:name": "Записи",
   "concept:records:blurb": "Записи обʼєднують іменовані поля в новий тип: define-record-type створює конструктор, предикат і засоби доступу, а змінювані поля отримують засоби зміни.",
   "concept:errors:name": "Помилки",
-  "concept:errors:blurb": "Створювати винятки за допомогою error, assertion-violation, assert і raise, обробляти їх за допомогою guard, а також читати who, message та irritants умови."
+  "concept:errors:blurb": "Створювати винятки за допомогою error, assertion-violation, assert і raise, обробляти їх за допомогою guard, а також читати who, message та irritants умови.",
+  "concept:rational-numbers:name": "Раціональні числа",
+  "concept:rational-numbers:blurb": "Точні дроби в Scheme: точна арифметика, чисельник і знаменник, перетворення за допомогою exact та inexact і пошук простих дробів за допомогою rationalize."
 }

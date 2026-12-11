@@ -280,5 +280,7 @@
   "concept:records:name": "レコード",
   "concept:records:blurb": "レコードは名前付きのフィールドをまとめて新しい型にするもので、`define-record-type`がコンストラクター、述語、アクセサーを作り、変更可能なフィールドにはミューテーターが用意されます。",
   "concept:errors:name": "エラー",
-  "concept:errors:blurb": "error、assertion-violation、assert、raiseで例外を発生させ、guardで処理し、コンディションのwho、message、irritantsを読み取ります。"
+  "concept:errors:blurb": "error、assertion-violation、assert、raiseで例外を発生させ、guardで処理し、コンディションのwho、message、irritantsを読み取ります。",
+  "concept:rational-numbers:name": "有理数",
+  "concept:rational-numbers:blurb": "Schemeの正確な分数では、正確な計算、分子と分母、`exact`と`inexact`による変換、`rationalize`を使った簡単な分数の見つけ方を学びます。"
 }

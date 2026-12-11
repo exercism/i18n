@@ -280,5 +280,7 @@
   "concept:records:name": "Datensätze",
   "concept:records:blurb": "Records fassen benannte Felder zu einem neuen Typ zusammen: define-record-type erzeugt den Konstruktor, das Prädikat und die Zugriffsfunktionen; veränderliche Felder erhalten Mutatoren.",
   "concept:errors:name": "Fehler",
-  "concept:errors:blurb": "Löse mit error, assertion-violation, assert und raise Ausnahmen aus, behandle sie mit guard und lies aus einer Condition die Angaben who, message und irritants aus."
+  "concept:errors:blurb": "Löse mit error, assertion-violation, assert und raise Ausnahmen aus, behandle sie mit guard und lies aus einer Condition die Angaben who, message und irritants aus.",
+  "concept:rational-numbers:name": "Rationale Zahlen",
+  "concept:rational-numbers:blurb": "Schemes exakte Brüche: präzise Arithmetik mit Zähler und Nenner, Umwandlung mit exact und inexact sowie einfache Brüche mit rationalize finden."
 }

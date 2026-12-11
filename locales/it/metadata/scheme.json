@@ -280,5 +280,7 @@
   "concept:records:name": "I record",
   "concept:records:blurb": "I record raggruppano campi con un nome in un nuovo tipo: define-record-type crea il costruttore, il predicato e gli accessor, e i campi mutabili ottengono i mutatori.",
   "concept:errors:name": "Errori",
-  "concept:errors:blurb": "Solleva eccezioni con error, assertion-violation, assert e raise, gestiscile con guard e leggi who, message e irritants di una condition."
+  "concept:errors:blurb": "Solleva eccezioni con error, assertion-violation, assert e raise, gestiscile con guard e leggi who, message e irritants di una condition.",
+  "concept:rational-numbers:name": "Numeri razionali",
+  "concept:rational-numbers:blurb": "Le frazioni esatte di Scheme: aritmetica precisa, numeratore e denominatore, conversione tra numeri esatti e inesatti e ricerca di frazioni semplici con rationalize."
 }

@@ -280,5 +280,7 @@
   "concept:records:name": "Καταγραφές",
   "concept:records:blurb": "Οι εγγραφές ομαδοποιούν ονομασμένα πεδία σε έναν νέο τύπο: το define-record-type δημιουργεί τη συνάρτηση κατασκευής, το κατηγόρημα και τις συναρτήσεις πρόσβασης, ενώ τα μεταβλητά πεδία αποκτούν συναρτήσεις μεταβολής.",
   "concept:errors:name": "Σφάλματα",
-  "concept:errors:blurb": "Πέτα εξαιρέσεις με τα error, assertion-violation, assert και raise, χειρίσου τες με το guard και διάβασε τα who, message και irritants μιας condition."
+  "concept:errors:blurb": "Πέτα εξαιρέσεις με τα error, assertion-violation, assert και raise, χειρίσου τες με το guard και διάβασε τα who, message και irritants μιας condition.",
+  "concept:rational-numbers:name": "Ρητοί αριθμοί",
+  "concept:rational-numbers:blurb": "Τα ακριβή κλάσματα της Scheme: ακριβής αριθμητική, αριθμητής και παρονομαστής, μετατροπή μεταξύ ακριβών και μη ακριβών αριθμών, και εύρεση απλών κλασμάτων με το `rationalize`."
 }

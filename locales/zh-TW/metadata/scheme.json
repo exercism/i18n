@@ -280,5 +280,7 @@
   "concept:records:name": "記錄",
   "concept:records:blurb": "記錄會把具名欄位組成一個新的型別：define-record-type 會建立建構子、述詞和存取子，可變欄位則會產生修改子。",
   "concept:errors:name": "錯誤",
-  "concept:errors:blurb": "使用 error、assertion-violation、assert 和 raise 引發例外，用 guard 處理這些例外，並讀取條件的 who、message 和 irritants。"
+  "concept:errors:blurb": "使用 error、assertion-violation、assert 和 raise 引發例外，用 guard 處理這些例外，並讀取條件的 who、message 和 irritants。",
+  "concept:rational-numbers:name": "有理數",
+  "concept:rational-numbers:blurb": "Scheme 的精確分數：精確運算、分子與分母、以 exact 和 inexact 轉換，以及用 rationalize 找出簡單分數。"
 }

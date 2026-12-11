@@ -280,5 +280,7 @@
   "concept:records:name": "রেকর্ড",
   "concept:records:blurb": "রেকর্ড নামযুক্ত ফিল্ডগুলোকে একটি নতুন টাইপে গ্রুপ করে: define-record-type কনস্ট্রাক্টর, প্রেডিকেট ও অ্যাক্সেসর তৈরি করে, এবং মিউটেবল ফিল্ডগুলো মিউটেটর পায়।",
   "concept:errors:name": "এরর",
-  "concept:errors:blurb": "error, assertion-violation, assert ও raise দিয়ে এক্সসেপশন রেইজ করুন, guard দিয়ে সেগুলো হ্যান্ডেল করুন, আর একটি condition-এর who, message ও irritants পড়ুন।"
+  "concept:errors:blurb": "error, assertion-violation, assert ও raise দিয়ে এক্সসেপশন রেইজ করুন, guard দিয়ে সেগুলো হ্যান্ডেল করুন, আর একটি condition-এর who, message ও irritants পড়ুন।",
+  "concept:rational-numbers:name": "মূলদ সংখ্যা",
+  "concept:rational-numbers:blurb": "Scheme-এর exact ভগ্নাংশ: নির্ভুল গণনা, লব ও হর, exact ও inexact দিয়ে রূপান্তর, এবং rationalize দিয়ে সরল ভগ্নাংশ খোঁজা।"
 }

@@ -280,5 +280,7 @@
   "concept:records:name": "Les enregistrements",
   "concept:records:blurb": "Les enregistrements regroupent des champs nommés au sein d'un nouveau type : define-record-type crée le constructeur, le prédicat et les accesseurs, et les champs mutables reçoivent des mutateurs.",
   "concept:errors:name": "Erreurs",
-  "concept:errors:blurb": "Lève des exceptions avec error, assertion-violation, assert et raise, gère-les avec guard, et lis le who, le message et les irritants d'une condition."
+  "concept:errors:blurb": "Lève des exceptions avec error, assertion-violation, assert et raise, gère-les avec guard, et lis le who, le message et les irritants d'une condition.",
+  "concept:rational-numbers:name": "Nombres rationnels",
+  "concept:rational-numbers:blurb": "Les fractions exactes de Scheme : une arithmétique précise, le numérateur et le dénominateur, la conversion entre _exact_ et _inexact_, et la recherche de fractions simples avec `rationalize`."
 }

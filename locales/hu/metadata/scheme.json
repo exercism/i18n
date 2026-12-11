@@ -280,5 +280,7 @@
   "concept:records:name": "Rekordok",
   "concept:records:blurb": "A rekordok névvel ellátott mezőket fognak össze egy új típusba: a define-record-type hozza létre a konstruktort, a predikátumot és az elérőket, a módosítható mezők pedig módosítókat kapnak.",
   "concept:errors:name": "Hibák",
-  "concept:errors:blurb": "Kivételeket dobhatsz az error, assertion-violation, assert és raise eljárásokkal, kezelheted őket a guard segítségével, és kiolvashatod egy condition who, message és irritants mezőit."
+  "concept:errors:blurb": "Kivételeket dobhatsz az error, assertion-violation, assert és raise eljárásokkal, kezelheted őket a guard segítségével, és kiolvashatod egy condition who, message és irritants mezőit.",
+  "concept:rational-numbers:name": "Racionális számok",
+  "concept:rational-numbers:blurb": "A Scheme pontos törtjei: precíz aritmetika, számláló és nevező, átalakítás pontos és pontatlan számok között, valamint egyszerű törtek keresése a rationalize eljárással."
 }

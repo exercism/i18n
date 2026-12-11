@@ -280,5 +280,7 @@
   "concept:records:name": "레코드",
   "concept:records:blurb": "레코드는 이름이 붙은 필드들을 새로운 타입으로 묶어요: define-record-type이 생성자, 술어, 접근자를 만들고, 변경 가능한 필드에는 변경자가 생겨요.",
   "concept:errors:name": "오류",
-  "concept:errors:blurb": "`error`, `assertion-violation`, `assert`, `raise`로 예외를 발생시키고, `guard`로 처리하며, 컨디션의 who, message, irritants를 읽어요."
+  "concept:errors:blurb": "`error`, `assertion-violation`, `assert`, `raise`로 예외를 발생시키고, `guard`로 처리하며, 컨디션의 who, message, irritants를 읽어요.",
+  "concept:rational-numbers:name": "유리수",
+  "concept:rational-numbers:blurb": "Scheme의 정확한 분수: 정밀한 산술, 분자와 분모, exact와 inexact 사이의 변환, rationalize로 간단한 분수 찾기."
 }

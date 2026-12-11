@@ -451,6 +451,11 @@ This page is generated from [the index](../../json/el/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/el/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/el/content/d4/74/105bf826e1ebccc5275be68302228810ee4a.md)
 
+### Rational Numbers (Ρητοί αριθμοί)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/rational-numbers/introduction.md)): [Latest](../../../locales/el/content/93/0b/c1dc2bfc2d12ceb2b124e14efbed34fd6c93.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/rational-numbers/about.md)): [Latest](../../../locales/el/content/e2/e1/74dca7200760aa4f32db4907549cff20ad4d.md)
+
 ### Records (Καταγραφές)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/records/introduction.md)): [Latest](../../../locales/el/content/4e/46/a236078f892e3cab8a6f51046da2361defd0.md)

@@ -280,5 +280,7 @@
   "concept:records:name": "记录",
   "concept:records:blurb": "记录把命名的字段组合成一个新类型：`define-record-type` 负责生成构造函数、判断函数和访问函数，可变字段还会得到修改函数。",
   "concept:errors:name": "错误",
-  "concept:errors:blurb": "用 error、assertion-violation、assert 和 raise 抛出异常，用 guard 处理异常，并读取条件对象的 who、message 和 irritants。"
+  "concept:errors:blurb": "用 error、assertion-violation、assert 和 raise 抛出异常，用 guard 处理异常，并读取条件对象的 who、message 和 irritants。",
+  "concept:rational-numbers:name": "有理数",
+  "concept:rational-numbers:blurb": "Scheme 的精确分数：精确运算、分子与分母、在精确数与不精确数之间转换，以及用 rationalize 找出简单的分数。"
 }
