@@ -718,6 +718,11 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-419/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/es-419/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
 
+### Penlight
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/introduction.md)): [Latest](../../../locales/es-419/content/00/f9/5950326d54f90a3b56ed644b97c77d4dcd58.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/about.md)): [Latest](../../../locales/es-419/content/aa/ea/61a2dce0b42aba73e9957bcd289f3082dce4.md)
+
 ### Sequences (Secuencias)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/es-419/content/81/6e/103ccf33c1ac6465bf2e28f819627194c5e1.md)

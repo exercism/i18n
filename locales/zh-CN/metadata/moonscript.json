@@ -435,5 +435,7 @@
   "concept:with-statement:name": "`with`语句",
   "concept:with-statement:blurb": "学习如何用 with 代码块配置对象：点号和反斜杠快捷方式、with 值、命名目标，以及嵌套。",
   "concept:moon-utilities:name": "Moon 工具",
-  "concept:moon-utilities:blurb": "了解 MoonScript 的 moon 模块里提供的辅助函数：类型检查和实例检查、fold、copy、defaultbl 以及混入。"
+  "concept:moon-utilities:blurb": "了解 MoonScript 的 moon 模块里提供的辅助函数：类型检查和实例检查、fold、copy、defaultbl 以及混入。",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "学习 Penlight 的 List、Set 和 tablex 辅助函数，用它们处理序列、值集合和表。"
 }

@@ -435,5 +435,7 @@
   "concept:with-statement:name": "Εντολή with",
   "concept:with-statement:blurb": "Μάθε να διαμορφώνεις ένα αντικείμενο με ένα μπλοκ `with`: τις συντομεύσεις με την τελεία και την ανάστροφη κάθετο, την τιμή `with`, την ονομασία του στόχου και την εμφώλευση.",
   "concept:moon-utilities:name": "Βοηθητικά του Moon",
-  "concept:moon-utilities:blurb": "Μάθε τις βοηθητικές συναρτήσεις στο module moon του MoonScript: ελέγχους τύπου και στιγμιοτύπων, fold, copy, defaultbl και mixins."
+  "concept:moon-utilities:blurb": "Μάθε τις βοηθητικές συναρτήσεις στο module moon του MoonScript: ελέγχους τύπου και στιγμιοτύπων, fold, copy, defaultbl και mixins.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Μάθε τους βοηθούς List, Set και tablex του Penlight για να δουλεύεις με ακολουθίες, συλλογές τιμών και πίνακες."
 }

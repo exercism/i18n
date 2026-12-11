@@ -435,5 +435,7 @@
   "concept:with-statement:name": "دستور `with`",
   "concept:with-statement:blurb": "یاد بگیرید شیئی را با یک بلوک `with` پیکربندی کنید: میان‌برهای نقطه و بک‌اسلش، مقدار `with`، نام‌گذاری هدف و تودرتویی.",
   "concept:moon-utilities:name": "ابزارهای Moon",
-  "concept:moon-utilities:blurb": "توابع کمکی ماژول `moon` در MoonScript را یاد بگیرید: بررسی نوع و نمونه، `fold`، `copy`، `defaultbl` و میکسین‌ها."
+  "concept:moon-utilities:blurb": "توابع کمکی ماژول `moon` در MoonScript را یاد بگیرید: بررسی نوع و نمونه، `fold`، `copy`، `defaultbl` و میکسین‌ها.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "با ابزارهای کمکی List، Set و tablex در Penlight برای کار با دنباله‌ها، مجموعه‌های مقادیر و جدول‌ها آشنا شوید."
 }

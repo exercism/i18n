@@ -435,5 +435,7 @@
   "concept:with-statement:name": "With utasítás",
   "concept:with-statement:blurb": "Tanuld meg egy objektum beállítását with blokkal: a pont és a visszaperjel rövidítéseit, a with értékét, a cél megnevezését és az egymásba ágyazást.",
   "concept:moon-utilities:name": "Moon-segédeszközök",
-  "concept:moon-utilities:blurb": "Ismerd meg a MoonScript moon moduljának segédfüggvényeit: típus- és példányellenőrzéseket, a fold, copy és defaultbl függvényt, valamint a mixineket."
+  "concept:moon-utilities:blurb": "Ismerd meg a MoonScript moon moduljának segédfüggvényeit: típus- és példányellenőrzéseket, a fold, copy és defaultbl függvényt, valamint a mixineket.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Ismerd meg a Penlight List, Set és tablex segédmoduljait, amelyek segítenek a sorozatokkal, értékgyűjteményekkel és táblákkal való munkában."
 }

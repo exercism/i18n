@@ -435,5 +435,7 @@
   "concept:with-statement:name": "Instrucción with",
   "concept:with-statement:blurb": "Aprende a configurar un objeto con un bloque with: los atajos de punto y barra invertida, el valor with, cómo nombrar el destino y el anidamiento.",
   "concept:moon-utilities:name": "Utilidades de Moon",
-  "concept:moon-utilities:blurb": "Aprende las funciones auxiliares del módulo moon de MoonScript: comprobaciones de tipo y de instancia, fold, copy, defaultbl y mixins."
+  "concept:moon-utilities:blurb": "Aprende las funciones auxiliares del módulo moon de MoonScript: comprobaciones de tipo y de instancia, fold, copy, defaultbl y mixins.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Aprende a usar las utilidades List, Set y tablex de Penlight para trabajar con secuencias, colecciones de valores y tablas."
 }

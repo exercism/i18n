@@ -435,5 +435,7 @@
   "concept:with-statement:name": "উইথ স্টেটমেন্ট",
   "concept:with-statement:blurb": "with ব্লক দিয়ে একটি অবজেক্ট কনফিগার করা শিখুন: ডট ও ব্যাকস্ল্যাশ শর্টকাট, with ভ্যালু, টার্গেটের নাম দেওয়া এবং নেস্টিং।",
   "concept:moon-utilities:name": "Moon ইউটিলিটি",
-  "concept:moon-utilities:blurb": "MoonScript-এর moon মডিউলের হেল্পারগুলো শিখুন: টাইপ ও ইনস্ট্যান্স চেক, fold, copy, defaultbl এবং মিক্সিন।"
+  "concept:moon-utilities:blurb": "MoonScript-এর moon মডিউলের হেল্পারগুলো শিখুন: টাইপ ও ইনস্ট্যান্স চেক, fold, copy, defaultbl এবং মিক্সিন।",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "সিকোয়েন্স, মানের কালেকশন এবং টেবিল নিয়ে কাজ করার জন্য Penlight-এর List, Set ও tablex হেল্পারগুলি শিখুন।"
 }

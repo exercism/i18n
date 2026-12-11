@@ -435,5 +435,7 @@
   "concept:with-statement:name": "Instruction `with`",
   "concept:with-statement:blurb": "Apprends à configurer un objet à l'aide d'un bloc `with` : les raccourcis du point et de l'antislash, la valeur `with`, la façon de nommer la cible et l'imbrication.",
   "concept:moon-utilities:name": "Utilitaires Moon",
-  "concept:moon-utilities:blurb": "Apprends les fonctions utilitaires du module moon de MoonScript : vérifications de type et d'instance, fold, copy, defaultbl et mixins."
+  "concept:moon-utilities:blurb": "Apprends les fonctions utilitaires du module moon de MoonScript : vérifications de type et d'instance, fold, copy, defaultbl et mixins.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Découvre les utilitaires List, Set et tablex de Penlight pour manipuler des séquences, des collections de valeurs et des tables."
 }

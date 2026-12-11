@@ -435,5 +435,7 @@
   "concept:with-statement:name": "Istruzione with",
   "concept:with-statement:blurb": "Impara a configurare un oggetto con un blocco with: le scorciatoie con il punto e la barra rovesciata, il valore with, come dare un nome alla destinazione e l'annidamento.",
   "concept:moon-utilities:name": "Utility di Moon",
-  "concept:moon-utilities:blurb": "Impara le funzioni ausiliarie del modulo moon di MoonScript: controlli di tipo e di istanza, fold, copy, defaultbl e mixin."
+  "concept:moon-utilities:blurb": "Impara le funzioni ausiliarie del modulo moon di MoonScript: controlli di tipo e di istanza, fold, copy, defaultbl e mixin.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Impara a usare le funzioni ausiliarie List, Set e tablex di Penlight per lavorare con sequenze, collezioni di valori e tabelle."
 }

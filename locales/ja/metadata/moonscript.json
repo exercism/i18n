@@ -435,5 +435,7 @@
   "concept:with-statement:name": "`with`文",
   "concept:with-statement:blurb": "`with`ブロックでオブジェクトを設定する方法を学びましょう。ドットとバックスラッシュの省略記法、`with`の値、対象の名前の指定、入れ子を扱います。",
   "concept:moon-utilities:name": "Moonユーティリティ",
-  "concept:moon-utilities:blurb": "MoonScriptの`moon`モジュールにあるヘルパー（型チェックとインスタンスチェック、`fold`、`copy`、`defaultbl`、ミックスイン）を学びます。"
+  "concept:moon-utilities:blurb": "MoonScriptの`moon`モジュールにあるヘルパー（型チェックとインスタンスチェック、`fold`、`copy`、`defaultbl`、ミックスイン）を学びます。",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Penlightの`List`、`Set`、`tablex`ヘルパーを使って、シーケンスや値の集まり、テーブルを扱う方法を学びます。"
 }

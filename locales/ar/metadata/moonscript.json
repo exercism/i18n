@@ -435,5 +435,7 @@
   "concept:with-statement:name": "عبارة `with`",
   "concept:with-statement:blurb": "تعلّم تهيئة كائن باستخدام كتلة `with`: اختصارات النقطة والشرطة العكسية، وقيمة `with`، وتسمية الهدف، والتعشيش.",
   "concept:moon-utilities:name": "أدوات Moon",
-  "concept:moon-utilities:blurb": "تعرّف على الدوال المساعدة في وحدة `moon` من MoonScript: فحوصات النوع والمثيل، و`fold`، و`copy`، و`defaultbl`، والمزيجات."
+  "concept:moon-utilities:blurb": "تعرّف على الدوال المساعدة في وحدة `moon` من MoonScript: فحوصات النوع والمثيل، و`fold`، و`copy`، و`defaultbl`، والمزيجات.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "تعلّم أدوات List وSet وtablex في Penlight للتعامل مع المتتاليات ومجموعات القيم والجداول."
 }

@@ -435,5 +435,7 @@
   "concept:with-statement:name": "with-Anweisung",
   "concept:with-statement:blurb": "Lerne, ein Objekt mit einem with-Block zu konfigurieren: die Punkt- und Backslash-Kurzformen, der with-Wert, das Benennen des Ziels und das Verschachteln.",
   "concept:moon-utilities:name": "Moon-Hilfsfunktionen",
-  "concept:moon-utilities:blurb": "Lerne die Hilfsfunktionen im moon-Modul von MoonScript kennen: Typ- und Instanzprüfungen, fold, copy, defaultbl und Mixins."
+  "concept:moon-utilities:blurb": "Lerne die Hilfsfunktionen im moon-Modul von MoonScript kennen: Typ- und Instanzprüfungen, fold, copy, defaultbl und Mixins.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Lerne die Helfer List, Set und tablex aus Penlight kennen, mit denen du mit Sequenzen, Sammlungen von Werten und Tabellen arbeitest."
 }

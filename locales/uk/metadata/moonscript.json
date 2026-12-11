@@ -435,5 +435,7 @@
   "concept:with-statement:name": "Інструкція `with`",
   "concept:with-statement:blurb": "Навчімося налаштовувати обʼєкт за допомогою блоку `with`: скорочення з крапкою та зворотною скісною рискою, значення `with`, називання цілі та вкладеність.",
   "concept:moon-utilities:name": "Moon Utilities",
-  "concept:moon-utilities:blurb": "Ознайоммося з допоміжними функціями модуля moon у MoonScript: перевірки типу й екземпляра, fold, copy, defaultbl і міксини."
+  "concept:moon-utilities:blurb": "Ознайоммося з допоміжними функціями модуля moon у MoonScript: перевірки типу й екземпляра, fold, copy, defaultbl і міксини.",
+  "concept:penlight:name": "Penlight",
+  "concept:penlight:blurb": "Вивчімо допоміжні засоби List, Set і tablex бібліотеки Penlight для роботи з послідовностями, наборами значень і таблицями."
 }
