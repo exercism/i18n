@@ -415,5 +415,7 @@
   "concept:destructuring:name": "Destrukturálás",
   "concept:destructuring:blurb": "Tanuld meg szétbontani a táblákat változókra kulcs szerinti, sorrend szerinti és egymásba ágyazott destrukturálással, értékadásokban és függvényparaméterekben.",
   "concept:modules-and-imports:name": "Modulok és importok",
-  "concept:modules-and-imports:blurb": "Tanuld meg modulokba szervezni a kódot, a require-rel egyszer betölteni őket, majd az importtal neveket és kötött metódusokat behúzni."
+  "concept:modules-and-imports:blurb": "Tanuld meg modulokba szervezni a kódot, a require-rel egyszer betölteni őket, majd az importtal neveket és kötött metódusokat behúzni.",
+  "concept:classes:name": "Osztályok",
+  "concept:classes:blurb": "Tanulj meg osztályokat definiálni konstruktorokkal, példánymezőkkel, metódusokkal, osztálytulajdonságokkal, privát állapottal és kötött metódusokkal."
 }

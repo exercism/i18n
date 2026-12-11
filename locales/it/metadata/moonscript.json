@@ -415,5 +415,7 @@
   "concept:destructuring:name": "Destrutturazione",
   "concept:destructuring:blurb": "Impara a scomporre le tabelle in variabili con la destrutturazione per chiave, per sequenza e annidata, nelle assegnazioni e nei parametri delle funzioni.",
   "concept:modules-and-imports:name": "Moduli e importazioni",
-  "concept:modules-and-imports:blurb": "Impara a organizzare il codice in moduli, a caricarli una sola volta con require e a importare nomi e metodi legati con import."
+  "concept:modules-and-imports:blurb": "Impara a organizzare il codice in moduli, a caricarli una sola volta con require e a importare nomi e metodi legati con import.",
+  "concept:classes:name": "Classi",
+  "concept:classes:blurb": "Impara a definire classi con costruttori, campi di istanza, metodi, proprietà di classe, stato privato e metodi legati all'istanza."
 }

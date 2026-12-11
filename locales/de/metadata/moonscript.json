@@ -415,5 +415,7 @@
   "concept:destructuring:name": "Destrukturierung",
   "concept:destructuring:blurb": "Lerne, wie du Tabellen mit Schlüssel-, Sequenz- und verschachtelter Destrukturierung in Zuweisungen und Funktionsparametern in Variablen entpackst.",
   "concept:modules-and-imports:name": "Module und Importe",
-  "concept:modules-and-imports:blurb": "Lerne, Code in Module zu organisieren, sie mit `require` einmalig zu laden und mit `import` Namen und gebundene Methoden einzubinden."
+  "concept:modules-and-imports:blurb": "Lerne, Code in Module zu organisieren, sie mit `require` einmalig zu laden und mit `import` Namen und gebundene Methoden einzubinden.",
+  "concept:classes:name": "Klassen",
+  "concept:classes:blurb": "Lerne, Klassen mit Konstruktoren, Instanzfeldern, Methoden, Klasseneigenschaften, privatem Zustand und gebundenen Methoden zu definieren."
 }

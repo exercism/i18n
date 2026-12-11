@@ -415,5 +415,7 @@
   "concept:destructuring:name": "Déstructuration",
   "concept:destructuring:blurb": "Apprends à extraire des valeurs de tables dans des variables avec la déstructuration par clé, par séquence et la déstructuration imbriquée, dans les affectations et les paramètres de fonction.",
   "concept:modules-and-imports:name": "Modules et imports",
-  "concept:modules-and-imports:blurb": "Apprends à organiser le code en modules, à les charger une seule fois avec require, et à récupérer des noms et des méthodes liées avec import."
+  "concept:modules-and-imports:blurb": "Apprends à organiser le code en modules, à les charger une seule fois avec require, et à récupérer des noms et des méthodes liées avec import.",
+  "concept:classes:name": "Classes",
+  "concept:classes:blurb": "Apprends à définir des classes avec des constructeurs, des champs d’instance, des méthodes, des propriétés de classe, un état privé et des méthodes liées."
 }

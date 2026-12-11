@@ -617,6 +617,11 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/es-419/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/es-419/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
 
+### Classes (Clases)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/introduction.md)): [Latest](../../../locales/es-419/content/33/66/d1923e534d43dbd45bba3a7147d402bd5c8c.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/about.md)): [Latest](../../../locales/es-419/content/d9/4d/f76548d3c222193663935d4013316fe8d126.md)
+
 ### Closures (Clausuras)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/introduction.md)): [Latest](../../../locales/es-419/content/93/1e/f14eec865989b8ff468b0c8aba7c1c5a6e49.md)

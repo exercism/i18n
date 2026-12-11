@@ -415,5 +415,7 @@
   "concept:destructuring:name": "解构",
   "concept:destructuring:blurb": "学习在赋值和函数形参中使用键解构、序列解构和嵌套解构，把表解包成变量。",
   "concept:modules-and-imports:name": "模块与导入",
-  "concept:modules-and-imports:blurb": "学习如何把代码组织成模块，用 require 一次性加载它们，再用 import 引入名称和绑定方法。"
+  "concept:modules-and-imports:blurb": "学习如何把代码组织成模块，用 require 一次性加载它们，再用 import 引入名称和绑定方法。",
+  "concept:classes:name": "类",
+  "concept:classes:blurb": "学习如何定义类，涵盖构造函数、实例字段、方法、类属性、私有状态和绑定方法。"
 }

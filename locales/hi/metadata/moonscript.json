@@ -415,5 +415,7 @@
   "concept:destructuring:name": "डीस्ट्रक्चरिंग",
   "concept:destructuring:blurb": "की, सीक्वेंस और नेस्टेड डिस्ट्रक्चरिंग से असाइनमेंट और फंक्शन पैरामीटर में टेबल को खोलकर वेरिएबलो में रखना सीखिए।",
   "concept:modules-and-imports:name": "मॉड्यूल और इम्पोर्ट",
-  "concept:modules-and-imports:blurb": "कोड को मॉड्यूल में बाँटना, require से उन्हें एक ही बार लोड करना, और import से नाम तथा बाउंड मेथड लाना सीखिए।"
+  "concept:modules-and-imports:blurb": "कोड को मॉड्यूल में बाँटना, require से उन्हें एक ही बार लोड करना, और import से नाम तथा बाउंड मेथड लाना सीखिए।",
+  "concept:classes:name": "क्लास",
+  "concept:classes:blurb": "कंस्ट्रक्टर, इंस्टेंस फील्ड, मेथड, क्लास प्रॉपर्टी, निजी स्थिति और बाउंड मेथड वाली क्लास बनाना सीखिए।"
 }

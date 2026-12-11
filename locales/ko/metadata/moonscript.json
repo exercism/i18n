@@ -415,5 +415,7 @@
   "concept:destructuring:name": "구조 분해",
   "concept:destructuring:blurb": "할당과 함수 매개변수에서 키, 시퀀스, 중첩 구조 분해를 사용해 테이블을 변수로 풀어내는 방법을 배워요.",
   "concept:modules-and-imports:name": "모듈과 임포트",
-  "concept:modules-and-imports:blurb": "코드를 모듈로 나누어 정리하고, `require`로 한 번만 불러오며, `import`로 이름과 바인딩된 메서드를 가져오는 법을 배워요."
+  "concept:modules-and-imports:blurb": "코드를 모듈로 나누어 정리하고, `require`로 한 번만 불러오며, `import`로 이름과 바인딩된 메서드를 가져오는 법을 배워요.",
+  "concept:classes:name": "클래스",
+  "concept:classes:blurb": "생성자, 인스턴스 필드, 메서드, 클래스 속성, 비공개 상태, 바인딩된 메서드로 클래스를 정의하는 방법을 배워요."
 }

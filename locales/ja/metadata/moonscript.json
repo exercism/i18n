@@ -415,5 +415,7 @@
   "concept:destructuring:name": "分割代入",
   "concept:destructuring:blurb": "代入や関数の仮引数で、キー・シーケンス・入れ子の分割代入を使ってテーブルを変数に展開する方法を学びます。",
   "concept:modules-and-imports:name": "モジュールとインポート",
-  "concept:modules-and-imports:blurb": "コードをモジュールに整理し、`require`で一度だけ読み込み、`import`で名前や束縛されたメソッドを取り込む方法を学びましょう。"
+  "concept:modules-and-imports:blurb": "コードをモジュールに整理し、`require`で一度だけ読み込み、`import`で名前や束縛されたメソッドを取り込む方法を学びましょう。",
+  "concept:classes:name": "クラス",
+  "concept:classes:blurb": "コンストラクター、インスタンスフィールド、メソッド、クラスプロパティ、プライベートな状態、束縛メソッドを備えたクラスを定義する方法を学びます。"
 }

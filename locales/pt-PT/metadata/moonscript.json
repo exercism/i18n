@@ -415,5 +415,7 @@
   "concept:destructuring:name": "Desestruturação",
   "concept:destructuring:blurb": "Aprende a desempacotar tabelas em variáveis com desestruturação por chave, por sequência e aninhada, em atribuições e em parâmetros de função.",
   "concept:modules-and-imports:name": "Módulos e importações",
-  "concept:modules-and-imports:blurb": "Aprende a organizar o código em módulos, a carregá-los uma única vez com require e a trazer nomes e métodos associados com import."
+  "concept:modules-and-imports:blurb": "Aprende a organizar o código em módulos, a carregá-los uma única vez com require e a trazer nomes e métodos associados com import.",
+  "concept:classes:name": "Classes",
+  "concept:classes:blurb": "Aprende a definir classes com construtores, campos de instância, métodos, propriedades de classe, estado privado e métodos associados."
 }

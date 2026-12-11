@@ -415,5 +415,7 @@
   "concept:destructuring:name": "解構",
   "concept:destructuring:blurb": "學習在賦值與函式參數中，透過鍵、序列與巢狀解構，將表拆解成變數。",
   "concept:modules-and-imports:name": "模組與匯入",
-  "concept:modules-and-imports:blurb": "學習把程式碼組織成模組，用 require 載入一次，再用 import 引入名稱與綁定方法。"
+  "concept:modules-and-imports:blurb": "學習把程式碼組織成模組，用 require 載入一次，再用 import 引入名稱與綁定方法。",
+  "concept:classes:name": "類別",
+  "concept:classes:blurb": "學習定義類別，包含建構子、實體欄位、方法、類別屬性、私有狀態與綁定方法。"
 }
