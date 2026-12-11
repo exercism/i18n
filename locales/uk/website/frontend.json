@@ -3586,12 +3586,12 @@
     "edited": "Відредаговано <when />"
   },
   "components/forum/post/PostModerationNote.tsx": {
-    "forAuthor.awaiting_check": "Допис бачать лише його автор і модератори, доки його не перевірять.",
+    "forAuthor.awaiting_check": "Цей допис перевіряють наші системи модерації",
     "forAuthor.author_disabled": "Інші бачать цей допис як видалений.",
     "forAuthor.reported": "Цей допис потребує перевірки",
     "flaggedForAuthor.title": "На цей допис надійшла скарга",
     "flaggedForAuthor.body": ". Наші модератори незабаром його перевірять. До того часу його приховано.",
-    "forModerators.awaiting_check": "Допис бачать лише його автор і модератори, доки його не перевірять.",
+    "forModerators.awaiting_check": "Цей допис перевіряють наші системи модерації",
     "forModerators.flagged": "Цей допис потребує перевірки",
     "forModerators.author_in_purgatory": "Цей допис потребує перевірки",
     "forModerators.author_disabled": "Автора цього допису заблоковано, тому інші бачать допис як видалений.",

@@ -3525,12 +3525,12 @@
     "edited": "Editado <when />"
   },
   "components/forum/post/PostModerationNote.tsx": {
-    "forAuthor.awaiting_check": "Só tu e os moderadores podem ver este post até ser verificado.",
+    "forAuthor.awaiting_check": "Este post está a ser verificado pelos nossos sistemas de moderação.",
     "forAuthor.author_disabled": "Os outros veem este post como eliminado.",
     "forAuthor.reported": "Este post precisa de ser verificado",
     "flaggedForAuthor.title": "Este post foi sinalizado",
     "flaggedForAuthor.body": ". Os nossos moderadores vão verificá-lo em breve. Até lá, fica oculto.",
-    "forModerators.awaiting_check": "Só o autor e os moderadores podem ver este post até ser verificado.",
+    "forModerators.awaiting_check": "Este post está a ser verificado pelos nossos sistemas de moderação.",
     "forModerators.flagged": "Este post precisa de ser verificado",
     "forModerators.author_in_purgatory": "Este post precisa de ser verificado",
     "forModerators.author_disabled": "O autor está desativado, por isso os outros veem este post como eliminado.",

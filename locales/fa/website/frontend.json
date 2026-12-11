@@ -3032,12 +3032,12 @@
     "edited": "ویرایش شده <when />"
   },
   "components/forum/post/PostModerationNote.tsx": {
-    "forAuthor.awaiting_check": "تا زمانی که این پست بررسی نشود، فقط شما و ناظران می‌توانید آن را ببینید.",
+    "forAuthor.awaiting_check": "سیستم‌های نظارتی ما در حال بررسی این پست هستند.",
     "forAuthor.author_disabled": "دیگران این پست را حذف‌شده می‌بینند.",
     "forAuthor.reported": "این پست نیاز به بررسی دارد",
     "flaggedForAuthor.title": "این پست علامت‌گذاری شده است",
     "flaggedForAuthor.body": ". ناظران ما به‌زودی آن را بررسی می‌کنند. تا آن زمان پنهان است.",
-    "forModerators.awaiting_check": "تا زمانی که این پست بررسی نشود، فقط نویسنده‌ی آن و ناظران می‌توانند آن را ببینند.",
+    "forModerators.awaiting_check": "سیستم‌های نظارتی ما در حال بررسی این پست هستند.",
     "forModerators.flagged": "این پست نیاز به بررسی دارد",
     "forModerators.author_in_purgatory": "این پست نیاز به بررسی دارد",
     "forModerators.author_disabled": "نویسنده‌ی آن غیرفعال شده است، بنابراین دیگران این پست را حذف‌شده می‌بینند.",

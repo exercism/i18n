@@ -3360,12 +3360,12 @@
     "edited": "Editada <when />"
   },
   "components/forum/post/PostModerationNote.tsx": {
-    "forAuthor.awaiting_check": "Solo tú y los moderadores podéis ver esta publicación hasta que se revise.",
+    "forAuthor.awaiting_check": "Nuestros sistemas de moderación están revisando esta publicación",
     "forAuthor.author_disabled": "Los demás ven esta publicación como eliminada.",
     "forAuthor.reported": "Esta publicación debe revisarse",
     "flaggedForAuthor.title": "Esta publicación ha sido marcada",
     "flaggedForAuthor.body": ". Nuestros moderadores la revisarán en breve. Hasta entonces, permanecerá oculta.",
-    "forModerators.awaiting_check": "Solo su autor y los moderadores pueden ver esta publicación hasta que se revise.",
+    "forModerators.awaiting_check": "Nuestros sistemas de moderación están revisando esta publicación",
     "forModerators.flagged": "Esta publicación debe revisarse",
     "forModerators.author_in_purgatory": "Esta publicación debe revisarse",
     "forModerators.author_disabled": "Su autor está deshabilitado, así que los demás ven esta publicación como eliminada.",

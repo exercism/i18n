@@ -3203,12 +3203,12 @@
     "edited": "<when />に編集しました"
   },
   "components/forum/post/PostModerationNote.tsx": {
-    "forAuthor.awaiting_check": "確認が終わるまで、この投稿は本人とモデレーターにしか見えません。",
+    "forAuthor.awaiting_check": "この投稿は現在、モデレーションシステムによる確認中です",
     "forAuthor.author_disabled": "他のユーザーには、この投稿は削除済みとして表示されます。",
     "forAuthor.reported": "この投稿は確認が必要です",
     "flaggedForAuthor.title": "この投稿は通報されました",
     "flaggedForAuthor.body": "モデレーターがまもなく確認します。それまでは非表示になります。",
-    "forModerators.awaiting_check": "確認が終わるまで、この投稿を見られるのは投稿者とモデレーターだけです。",
+    "forModerators.awaiting_check": "この投稿は現在、モデレーションシステムによる確認中です",
     "forModerators.flagged": "この投稿は確認が必要です",
     "forModerators.author_in_purgatory": "この投稿は確認が必要です",
     "forModerators.author_disabled": "投稿者が無効化されているため、他のユーザーにはこの投稿が削除済みとして表示されます。",
