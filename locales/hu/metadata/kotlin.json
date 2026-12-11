@@ -324,5 +324,7 @@
   "concept:classes:name": "Osztályok",
   "concept:classes:blurb": "A Kotlin osztályokkal támogatja az objektumorientált programozási megközelítést.",
   "concept:when:name": "When",
-  "concept:when:blurb": "A When a hosszú if / else if / else láncok alternatívája."
+  "concept:when:blurb": "A When a hosszú if / else if / else láncok alternatívája.",
+  "concept:numbers:name": "Számok",
+  "concept:numbers:blurb": "A Kotlinban számos egész- és lebegőpontos típus, valamint egy matematikai könyvtár áll rendelkezésre a velük való munkához."
 }

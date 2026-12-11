@@ -312,5 +312,7 @@
   "concept:classes:name": "Classes",
   "concept:classes:blurb": "O Kotlin suporta classes, o que permite uma abordagem orientada a objetos à programação.",
   "concept:when:name": "When",
-  "concept:when:blurb": "O when é uma alternativa a cadeias longas de if / else if / else."
+  "concept:when:blurb": "O when é uma alternativa a cadeias longas de if / else if / else.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "O Kotlin tem vários tipos de inteiros e de números de vírgula flutuante, além de uma biblioteca matemática para os manipular."
 }

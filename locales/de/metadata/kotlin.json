@@ -312,5 +312,7 @@
   "concept:classes:name": "Klassen",
   "concept:classes:blurb": "Kotlin unterstützt Klassen und ermöglicht so einen objektorientierten Programmieransatz.",
   "concept:when:name": "When",
-  "concept:when:blurb": "When ist eine Alternative zu langen Ketten aus if, else if und else."
+  "concept:when:blurb": "When ist eine Alternative zu langen Ketten aus if, else if und else.",
+  "concept:numbers:name": "Zahlen",
+  "concept:numbers:blurb": "Kotlin bietet verschiedene Ganzzahl- und Gleitkommazahltypen sowie eine Mathematikbibliothek, mit der du sie bearbeiten kannst."
 }

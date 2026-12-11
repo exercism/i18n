@@ -312,5 +312,7 @@
   "concept:classes:name": "الأصناف",
   "concept:classes:blurb": "توفّر Kotlin دعمًا للأصناف لاتّباع أسلوب البرمجة كائني التوجه.",
   "concept:when:name": "When",
-  "concept:when:blurb": "تعد `when` بديلًا عن سلاسل `if` / `else if` / `else` الطويلة."
+  "concept:when:blurb": "تعد `when` بديلًا عن سلاسل `if` / `else if` / `else` الطويلة.",
+  "concept:numbers:name": "الأعداد",
+  "concept:numbers:blurb": "توفّر Kotlin أنواعًا متنوعة من الأعداد الصحيحة وأعداد الفاصلة العائمة، ومكتبة رياضية للتعامل معها."
 }

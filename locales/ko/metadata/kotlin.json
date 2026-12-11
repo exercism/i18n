@@ -312,5 +312,7 @@
   "concept:classes:name": "클래스",
   "concept:classes:blurb": "Kotlin은 객체 지향 방식으로 프로그래밍할 수 있도록 클래스를 지원해요.",
   "concept:when:name": "When",
-  "concept:when:blurb": "When은 긴 if / else if / else 체인의 대안이에요."
+  "concept:when:blurb": "When은 긴 if / else if / else 체인의 대안이에요.",
+  "concept:numbers:name": "숫자",
+  "concept:numbers:blurb": "Kotlin에는 다양한 정수형과 실수형이 있고, 이를 다루는 수학 라이브러리도 있어요."
 }

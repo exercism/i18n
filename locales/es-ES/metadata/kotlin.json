@@ -312,5 +312,7 @@
   "concept:classes:name": "Clases",
   "concept:classes:blurb": "Kotlin admite clases, lo que permite un enfoque de programación orientada a objetos.",
   "concept:when:name": "When",
-  "concept:when:blurb": "When es una alternativa a las largas cadenas de if / else if / else."
+  "concept:when:blurb": "When es una alternativa a las largas cadenas de if / else if / else.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Kotlin tiene varios tipos de números enteros y de coma flotante, además de una biblioteca matemática para manipularlos."
 }

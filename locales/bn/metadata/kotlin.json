@@ -312,5 +312,7 @@
   "concept:classes:name": "ক্লাস",
   "concept:classes:blurb": "Kotlin অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিংয়ের জন্য ক্লাসের সুবিধা দেয়।",
   "concept:when:name": "When",
-  "concept:when:blurb": "দীর্ঘ if / else if / else চেইনের বিকল্প হিসেবে When কাজ করে।"
+  "concept:when:blurb": "দীর্ঘ if / else if / else চেইনের বিকল্প হিসেবে When কাজ করে।",
+  "concept:numbers:name": "সংখ্যা",
+  "concept:numbers:blurb": "Kotlin-এ নানা ধরনের ইন্টিজার ও ফ্লোটিং পয়েন্ট টাইপ রয়েছে, আর সেগুলো নিয়ে কাজ করার জন্য আছে একটি ম্যাথ লাইব্রেরি।"
 }

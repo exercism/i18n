@@ -531,6 +531,11 @@ This page is generated from [the index](../../json/zh-TW/kotlin.json) by `script
 - `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/nullability/introduction.md)): [Latest](../../../locales/zh-TW/content/96/bd/85e50e1ff2fac8d4a8a525360dc4bd32625a.md)
 - `about.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/nullability/about.md)): [Latest](../../../locales/zh-TW/content/c5/3c/dcf2fd4157a8ce4f516da9913e11e0e47751.md)
 
+### Numbers (數字)
+
+- `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-TW/content/1d/54/9581702b42240b882a6123123859d853dc91.md)
+- `about.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/zh-TW/content/27/7f/411f24abf6bfb8db3def6234f20f19ca6f2b.md)
+
 ### Strings (字串)
 
 - `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/zh-TW/content/46/5b/38b329bd1211b893296ef5878609e36cb3a3.md)

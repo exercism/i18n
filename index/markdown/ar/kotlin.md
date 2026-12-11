@@ -531,6 +531,11 @@ This page is generated from [the index](../../json/ar/kotlin.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/nullability/introduction.md)): [Latest](../../../locales/ar/content/96/bd/85e50e1ff2fac8d4a8a525360dc4bd32625a.md)
 - `about.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/nullability/about.md)): [Latest](../../../locales/ar/content/c5/3c/dcf2fd4157a8ce4f516da9913e11e0e47751.md)
 
+### Numbers (الأعداد)
+
+- `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ar/content/1d/54/9581702b42240b882a6123123859d853dc91.md)
+- `about.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/ar/content/27/7f/411f24abf6bfb8db3def6234f20f19ca6f2b.md)
+
 ### Strings (السلاسل النصية)
 
 - `introduction.md` ([English](https://github.com/exercism/kotlin/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/ar/content/46/5b/38b329bd1211b893296ef5878609e36cb3a3.md)

@@ -324,5 +324,7 @@
   "concept:classes:name": "Κλάσεις",
   "concept:classes:blurb": "Η Kotlin υποστηρίζει κλάσεις για μια αντικειμενοστρεφή προσέγγιση στον προγραμματισμό.",
   "concept:when:name": "when",
-  "concept:when:blurb": "Το when είναι μια εναλλακτική στις μεγάλες αλυσίδες if / else if / else."
+  "concept:when:blurb": "Το when είναι μια εναλλακτική στις μεγάλες αλυσίδες if / else if / else.",
+  "concept:numbers:name": "Αριθμοί",
+  "concept:numbers:blurb": "Η Kotlin διαθέτει διάφορους τύπους ακεραίων και κινητής υποδιαστολής, καθώς και μια μαθηματική βιβλιοθήκη για να τους χειρίζεσαι."
 }

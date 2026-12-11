@@ -312,5 +312,7 @@
   "concept:classes:name": "क्लास",
   "concept:classes:blurb": "Kotlin में ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग के लिए क्लास का समर्थन है।",
   "concept:when:name": "when",
-  "concept:when:blurb": "when लंबी if / else if / else श्रृंखलाओं का विकल्प है।"
+  "concept:when:blurb": "when लंबी if / else if / else श्रृंखलाओं का विकल्प है।",
+  "concept:numbers:name": "संख्याएँ",
+  "concept:numbers:blurb": "Kotlin में कई तरह के पूर्णांक और फ्लोटिंग पॉइंट डेटा टाइप होते हैं, साथ ही इन पर काम करने के लिए एक गणित लाइब्रेरी भी है।"
 }

@@ -312,5 +312,7 @@
   "concept:classes:name": "类",
   "concept:classes:blurb": "Kotlin 支持类，可用于面向对象编程。",
   "concept:when:name": "when",
-  "concept:when:blurb": "when 是冗长的 if / else if / else 链的替代方案。"
+  "concept:when:blurb": "when 是冗长的 if / else if / else 链的替代方案。",
+  "concept:numbers:name": "数字",
+  "concept:numbers:blurb": "Kotlin 有多种整数和浮点类型，还有一个数学库可以用来操作它们。"
 }

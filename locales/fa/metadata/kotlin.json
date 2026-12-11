@@ -312,5 +312,7 @@
   "concept:classes:name": "کلاس",
   "concept:classes:blurb": "Kotlin از کلاس‌ها برای رویکرد شیءگرا در برنامه‌نویسی پشتیبانی می‌کند.",
   "concept:when:name": "`when`",
-  "concept:when:blurb": "`when` جایگزینی برای زنجیره‌های طولانی `if` / `else if` / `else` است."
+  "concept:when:blurb": "`when` جایگزینی برای زنجیره‌های طولانی `if` / `else if` / `else` است.",
+  "concept:numbers:name": "اعداد",
+  "concept:numbers:blurb": "Kotlin انواع متنوعی از نوع‌های عدد صحیح و ممیز شناور دارد و یک کتابخانه‌ی ریاضی برای کار با آن‌ها."
 }

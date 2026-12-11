@@ -324,5 +324,7 @@
   "concept:classes:name": "Класи",
   "concept:classes:blurb": "У Kotlin є підтримка класів для обʼєктно-орієнтованого підходу до програмування.",
   "concept:when:name": "When",
-  "concept:when:blurb": "When - це альтернатива довгим ланцюжкам if / else if / else."
+  "concept:when:blurb": "When - це альтернатива довгим ланцюжкам if / else if / else.",
+  "concept:numbers:name": "Числа",
+  "concept:numbers:blurb": "Kotlin має різноманітні типи цілих чисел і чисел з плаваючою комою, а також математичну бібліотеку для роботи з ними."
 }

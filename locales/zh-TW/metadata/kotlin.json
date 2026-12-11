@@ -312,5 +312,7 @@
   "concept:classes:name": "類別",
   "concept:classes:blurb": "Kotlin 支援類別，讓你以物件導向的方式來設計程式。",
   "concept:when:name": "When",
-  "concept:when:blurb": "`when`是冗長`if` / `else if` / `else`串鏈的替代方案。"
+  "concept:when:blurb": "`when`是冗長`if` / `else if` / `else`串鏈的替代方案。",
+  "concept:numbers:name": "數字",
+  "concept:numbers:blurb": "Kotlin 提供多種整數與浮點數型別，還有數學函式庫可以操作這些數字。"
 }

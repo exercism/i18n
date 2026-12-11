@@ -312,5 +312,7 @@
   "concept:classes:name": "クラス",
   "concept:classes:blurb": "Kotlinは、オブジェクト指向プログラミングのためのクラスをサポートしています。",
   "concept:when:name": "when",
-  "concept:when:blurb": "`when`は、長い`if`や`else if`、`else`の連鎖に代わるものです。"
+  "concept:when:blurb": "`when`は、長い`if`や`else if`、`else`の連鎖に代わるものです。",
+  "concept:numbers:name": "数値",
+  "concept:numbers:blurb": "Kotlinにはさまざまな整数型と浮動小数点型があり、それらを扱うための数学ライブラリも用意されています。"
 }
