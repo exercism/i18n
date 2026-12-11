@@ -421,5 +421,7 @@
   "concept:lua-patterns:name": "Lua 패턴",
   "concept:lua-patterns:blurb": "Lua 문자열 패턴을 배워봐요. 문자 클래스, 수량자, 앵커, 캡처와 함께 find, match, gmatch, gsub로 검색하고 바꾸는 방법도 살펴봐요.",
   "concept:utf8-strings:name": "UTF-8 문자열",
-  "concept:utf8-strings:blurb": "바이트와 코드 포인트가 어떻게 다른지 배우고, utf8 라이브러리로 유니코드 텍스트를 세고, 살펴보고, 잘라내고, 만드는 방법을 익혀요."
+  "concept:utf8-strings:blurb": "바이트와 코드 포인트가 어떻게 다른지 배우고, utf8 라이브러리로 유니코드 텍스트를 세고, 살펴보고, 잘라내고, 만드는 방법을 익혀요.",
+  "concept:coroutines:name": "코루틴",
+  "concept:coroutines:blurb": "코루틴으로 함수를 잠시 멈추고 다시 이어서 실행하는 법을 배우고, 값을 주고받으며, 지연 제너레이터를 만들어 봐요."
 }

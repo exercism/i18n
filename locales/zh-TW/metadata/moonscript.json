@@ -421,5 +421,7 @@
   "concept:lua-patterns:name": "Lua 模式",
   "concept:lua-patterns:blurb": "學習 Lua 字串模式：字元類別、量詞、錨點、擷取，以及用 find、match、gmatch 和 gsub 來搜尋與取代。",
   "concept:utf8-strings:name": "UTF-8 字串",
-  "concept:utf8-strings:blurb": "了解位元組與碼位有什麼不同，以及如何用 utf8 函式庫計算、檢視、切片與建構 Unicode 文字。"
+  "concept:utf8-strings:blurb": "了解位元組與碼位有什麼不同，以及如何用 utf8 函式庫計算、檢視、切片與建構 Unicode 文字。",
+  "concept:coroutines:name": "協程",
+  "concept:coroutines:blurb": "學習如何用協程暫停與恢復函式、傳入和傳出值，並建立惰性生成器。"
 }

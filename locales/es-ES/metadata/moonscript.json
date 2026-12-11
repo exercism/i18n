@@ -421,5 +421,7 @@
   "concept:lua-patterns:name": "Patrones de Lua",
   "concept:lua-patterns:blurb": "Aprende los patrones de string de Lua: clases de caracteres, cuantificadores, anclas, capturas, y búsqueda y sustitución con find, match, gmatch y gsub.",
   "concept:utf8-strings:name": "Strings UTF-8",
-  "concept:utf8-strings:blurb": "Aprende en qué se diferencian los bytes de los puntos de código y cómo contar, inspeccionar, cortar y construir texto Unicode con la biblioteca utf8."
+  "concept:utf8-strings:blurb": "Aprende en qué se diferencian los bytes de los puntos de código y cómo contar, inspeccionar, cortar y construir texto Unicode con la biblioteca utf8.",
+  "concept:coroutines:name": "Corrutinas",
+  "concept:coroutines:blurb": "Aprende a pausar y reanudar funciones con corrutinas, a pasar valores de entrada y de salida, y a crear generadores perezosos."
 }

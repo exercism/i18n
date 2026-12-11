@@ -421,5 +421,7 @@
   "concept:lua-patterns:name": "Lua-Muster",
   "concept:lua-patterns:blurb": "Lerne die String-Muster von Lua kennen: Zeichenklassen, Quantoren, Anker, Captures sowie Suchen und Ersetzen mit find, match, gmatch und gsub.",
   "concept:utf8-strings:name": "UTF-8-Strings",
-  "concept:utf8-strings:blurb": "Lerne, wie sich Bytes von Codepunkten unterscheiden und wie du mit der utf8-Bibliothek Unicode-Text zählst, untersuchst, zerlegst und aufbaust."
+  "concept:utf8-strings:blurb": "Lerne, wie sich Bytes von Codepunkten unterscheiden und wie du mit der utf8-Bibliothek Unicode-Text zählst, untersuchst, zerlegst und aufbaust.",
+  "concept:coroutines:name": "Koroutinen",
+  "concept:coroutines:blurb": "Lerne, Funktionen mit Koroutinen anzuhalten und wieder fortzusetzen, Werte hineinzugeben und herauszuholen und Lazy-Generatoren zu erstellen."
 }

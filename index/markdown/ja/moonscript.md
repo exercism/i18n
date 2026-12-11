@@ -632,6 +632,11 @@ This page is generated from [the index](../../json/ja/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ja/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ja/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
 
+### Coroutines (コルーチン)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/ja/content/4f/0a/6aec02191818f5d414f386c7a39f97b4b8df.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/ja/content/1e/d8/36a6847fcb5fe6ab1fced6b40a6b824b5168.md)
+
 ### Destructuring (分割代入)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/destructuring/introduction.md)): [Latest](../../../locales/ja/content/e8/ee/222639000a476c3a7260a582669eb9820d68.md)
