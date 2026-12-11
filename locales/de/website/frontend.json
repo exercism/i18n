@@ -2193,7 +2193,8 @@
     "student.title": "Mentoring (als Lernender)",
     "achievements.title": "Erfolge",
     "misc.title": "Sonstiges",
-    "errorMessage": "Deine Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut."
+    "errorMessage": "Deine Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "forum.title": "Forum"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Profil löschen?",
@@ -2737,10 +2738,10 @@
   },
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Ein Insider",
-    "flair.lifetime_insider": "Ein lebenslanger Insider",
-    "flair.founder": "Gründer",
-    "flair.staff": "Mitarbeiter",
-    "flair.top_oss_contributor": "Top-OSS-Mitwirkender",
+    "flair.lifetime_insider": "Lebenslanger Insider",
+    "flair.founder": "Exercism-Gründer",
+    "flair.staff": "Exercism-Mitarbeiter",
+    "flair.top_oss_contributor": "Top-Mitwirkender",
     "flair.moderator": "Moderator",
     "flair.supermentor": "Supermentor",
     "flair.alt": "Flair von {{title}}."
@@ -2772,5 +2773,802 @@
     "hoverCard.title": "Reputation",
     "hoverCard.value": "{{value}} Reputation",
     "hoverCard.description": "Die Reputation wächst, wenn jemand der Community hilft: durch Mentoring, durch das Veröffentlichen von Lösungen, die andere positiv bewerten, und durch Beiträge zu Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "Keine Übung",
+    "chooseTrackFirst": "Wähle zuerst einen Track"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "Tracks werden geladen"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "Seitennavigation",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page": "Seite {{page}}",
+    "pageOf": "Seite {{current}} von {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "Beitrag {{number}} in diesem Thread",
+    "cancel": "Abbrechen"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "Gelöst"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "Gelöst",
+    "unresolved": "Ungelöst"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "Kein Track"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "Du beobachtest diesen Thread nicht mehr"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "Kategorie",
+    "chooseCategory": "Wähle eine Kategorie"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "Inhalt des Beitrags (Markdown)",
+    "upload.rejected": "Wir konnten {{fileName}} nicht hochladen. {{reason}}.",
+    "upload.failed": "Wir konnten {{fileName}} nicht hochladen. {{reason}}",
+    "upload.tryAgain": "Bitte versuche es noch einmal."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "Neuer Thread",
+    "heading.reply": "Antwort an {{handle}}",
+    "heading.edit": "Beitrag #{{number}} bearbeiten",
+    "submit.saving": "Wird gespeichert…",
+    "submit.posting": "Wird gesendet…",
+    "submit.createThread": "Thread erstellen",
+    "submit.postReply": "Antwort senden",
+    "submit.saveChanges": "Änderungen speichern",
+    "problems.titleTooShort": "Gib deinem Thread einen Titel mit mindestens 5 Zeichen.",
+    "problems.noCategory": "Wähle eine Kategorie für deinen Thread.",
+    "problems.emptyPost": "Schreib etwas, bevor du den Beitrag sendest.",
+    "problems.emptyEdit": "Schreib etwas, bevor du speicherst.",
+    "problems.tooLong": "Dein Beitrag ist zu lang. Maximal erlaubt sind {{max}} Zeichen.",
+    "problems.stillUploading": "Warte, bis deine Bilder fertig hochgeladen sind.",
+    "problems.loggedOut": "Du wurdest abgemeldet. Kopiere deinen Beitrag, melde dich an und versuche es noch einmal.",
+    "problems.publishFailed": "Wir konnten deinen Beitrag nicht veröffentlichen. Er ist noch da, versuche es bitte noch einmal.",
+    "problems.saveFailed": "Wir konnten deine Änderungen nicht speichern. Sie sind noch da, versuche es bitte noch einmal."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "Abbrechen",
+    "placeholder": "Schreib in Markdown. Füge Bilder ein oder zieh sie hinein, um sie hochzuladen, und tippe @, um jemanden zu erwähnen.",
+    "markdownHint": "Die Formatierung nutzt Markdown. <guide>Schau in die Anleitung</guide>"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "Aktivität",
+    "threads": "Threads",
+    "thread": "Thread",
+    "people": "Personen",
+    "replies": "Antworten",
+    "views": "Aufrufe"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "Threads sortieren",
+    "latest": "Neueste",
+    "top": "Top",
+    "unread": "Ungelesen",
+    "new": "Neu"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "Angepinnt",
+    "locked": "Gesperrt",
+    "startedBy": "Gestartet von {{handle}}",
+    "replies_one": "<value>{{formattedCount}}</value><label> Antwort</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> Antworten</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> Aufruf</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> Aufrufe</label>",
+    "lastPostBy": "Letzter Beitrag von {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "Neu",
+    "unreadPosts_one": "{{count}} ungelesener Beitrag",
+    "unreadPosts_other": "{{count}} ungelesene Beiträge"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "Abbrechen"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "Im Kontext ansehen"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "Gepostet <posted/>, gemeldet <flagged/>",
+    "whyItWasFlagged": "Warum dieser Beitrag gemeldet wurde",
+    "approve": "Beitrag genehmigen",
+    "reject": "Beitrag ablehnen",
+    "rejectTitle": "Diesen Beitrag ablehnen?",
+    "cancel": "Abbrechen",
+    "disable.label": "Benutzer deaktivieren",
+    "disable.title": "{{handle}} deaktivieren?",
+    "disable.description": "Die Person kann sich dann nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
+    "rejectConsequence.hidden": "Nur das Team kann den Beitrag sehen.",
+    "rejectConsequence.deleted": "Der Beitrag wird gelöscht. Das lässt sich nicht rückgängig machen.",
+    "rejectConsequence.openingPostCleared": "Das ist der erste Beitrag. Die Antworten bleiben erhalten, und es wird „Dieser Beitrag wurde gelöscht“ angezeigt. Das lässt sich nicht rückgängig machen.",
+    "rejectConsequence.threadDeleted": "Niemand sonst hat auf diesen ersten Beitrag geantwortet, also wird der ganze Thread gelöscht. Das lässt sich nicht rückgängig machen."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "Keine Beiträge zu prüfen.",
+    "empty.user": "Niemand muss geprüft werden.",
+    "stepThrough.post": "Beiträge durchgehen",
+    "stepThrough.user": "Benutzer durchgehen",
+    "previous.post": "Vorheriger Beitrag",
+    "previous.user": "Vorheriger Benutzer",
+    "next.post": "Nächster Beitrag",
+    "next.user": "Nächster Benutzer",
+    "position": "{{current}} von {{total}}"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "Meldung",
+    "source.classifier": "Klassifikator",
+    "source.system": "System",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}} Meldung",
+    "reports_other": "{{formattedCount}} Meldungen",
+    "dismissed": "{{formattedCount}} verworfen",
+    "noneDismissed": "keine verworfen",
+    "verdicts.spam": "Spam",
+    "verdicts.abuse": "Missbrauch",
+    "verdicts.inappropriate": "Unangemessen",
+    "verdicts.offtopic": "Off-topic",
+    "verdicts.flagged": "Markiert",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "Ein Datum einfügen",
+    "date": "Datum",
+    "timeOptional": "Uhrzeit (optional)",
+    "timeZoneHint": "In deiner Zeitzone ({{timeZone}}). Andere sehen sie in ihrer.",
+    "cancel": "Abbrechen",
+    "insert": "Einfügen"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "Entwurf wird gespeichert…",
+    "saved": "Entwurf gespeichert",
+    "error": "Entwurf nicht gespeichert"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "Vorschau",
+    "layout": "Layout",
+    "layouts.split": "Nebeneinander",
+    "layouts.tabs": "Markdown- und Vorschau-Tabs"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "Größe der Vorschau ändern"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "Formatierung",
+    "formats.bold": "Fett",
+    "formats.italic": "Kursiv",
+    "formats.code": "Code",
+    "formats.link": "Link",
+    "formats.quote": "Zitat",
+    "formats.list": "Liste",
+    "formats.codeBlock": "Codeblock",
+    "formats.details": "Details",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Strg+{{key}}",
+    "image": "Bild",
+    "uploadImage": "Bild hochladen",
+    "date": "Datum",
+    "insertDate": "Ein Datum einfügen, das jedem Leser in seiner eigenen Zeitzone angezeigt wird"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "Emoji einfügen"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "Der Editor wurde nicht geladen.",
+    "tryAgain": "Erneut versuchen"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "Vorschau nicht verfügbar",
+    "placeholder": "Dein Beitrag erscheint hier, während du ihn schreibst."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "Nutzer erwähnen"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "Titel",
+    "titlePlaceholder": "Füge einen aussagekräftigen Titel hinzu, der den Kontext erklärt",
+    "category": "Kategorie",
+    "track": "Track (optional)",
+    "noTrack": "Kein Track",
+    "exercise": "Übung (optional)",
+    "language": "Sprache (optional)",
+    "noLanguage": "Keine bestimmte Sprache"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "Wir konnten {{handle}} nicht freigeben. Bitte versuch es noch einmal.",
+    "deleteFailed": "Wir konnten diesen Beitrag nicht löschen. Bitte versuch es noch einmal.",
+    "postDeleted": "Beitrag gelöscht.",
+    "threadDeleted": "Thread gelöscht.",
+    "decideFailed": "Wir konnten diese Entscheidung nicht speichern. Bitte versuch es noch einmal.",
+    "disableFailed": "Wir konnten {{handle}} nicht deaktivieren. Bitte versuch es noch einmal.",
+    "forAuthor.awaiting_check": "Nur du und das Moderationsteam können diesen Beitrag sehen, bis er geprüft wurde.",
+    "forAuthor.author_disabled": "Andere sehen diesen Beitrag als gelöscht.",
+    "forAuthor.reported": "Dieser Beitrag muss geprüft werden",
+    "flaggedForAuthor.title": "Dieser Beitrag wurde gemeldet",
+    "flaggedForAuthor.body": ". Unser Moderationsteam prüft ihn in Kürze. Bis dahin ist er ausgeblendet.",
+    "forModerators.awaiting_check": "Nur die Person, die ihn geschrieben hat, und das Moderationsteam können diesen Beitrag sehen, bis er geprüft wurde.",
+    "forModerators.flagged": "Dieser Beitrag muss geprüft werden",
+    "forModerators.author_in_purgatory": "Dieser Beitrag muss geprüft werden",
+    "forModerators.author_disabled": "Das Konto der schreibenden Person ist deaktiviert, deshalb sehen andere diesen Beitrag als gelöscht.",
+    "forModerators.reported": "Dieser Beitrag muss geprüft werden",
+    "approve": "Freigeben",
+    "delete": "Löschen",
+    "disableUser": "Nutzer deaktivieren",
+    "approveUserDialog.title": "{{handle}} freigeben?",
+    "approveUserDialog.description": "Die Person wird nicht mehr geprüft, und alle sehen, was sie geschrieben hat.",
+    "approveUserDialog.button": "Nutzer freigeben",
+    "deletePost.title": "Diesen Beitrag löschen?",
+    "deletePost.description": "Er wird aus dem Thread entfernt. Das lässt sich nicht rückgängig machen.",
+    "deletePost.button": "Beitrag löschen",
+    "deleteOpeningPost.title": "Diesen Beitrag löschen?",
+    "deleteOpeningPost.description": "Dieser Beitrag eröffnet den Thread. Der Thread und seine Antworten bleiben bestehen, und der Beitrag zeigt dann „Dieser Beitrag wurde gelöscht“. Das lässt sich nicht rückgängig machen.",
+    "deleteOpeningPost.button": "Beitrag löschen",
+    "deleteOpeningPostAndThread.title": "Diesen Beitrag löschen?",
+    "deleteOpeningPostAndThread.description": "Dieser Beitrag eröffnet den Thread, und niemand sonst hat eine Antwort, die andere sehen können. Deshalb wird der Thread mit ihm gelöscht. Das lässt sich nicht rückgängig machen.",
+    "deleteOpeningPostAndThread.button": "Beitrag löschen",
+    "disableUserDialog.title": "{{handle}} deaktivieren?",
+    "disableUserDialog.description": "Die Person kann sich dann nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
+    "disableUserDialog.button": "Nutzer deaktivieren"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "Bearbeitungsverlauf von Beitrag #{{number}}",
+    "loadFailed": "Wir konnten den Bearbeitungsverlauf nicht laden.",
+    "tryAgain": "Erneut versuchen",
+    "loading": "Versionen werden geladen",
+    "empty": "Es gibt keine früheren Versionen zum Anzeigen.",
+    "close": "Schließen",
+    "explainer": "Sieh dir an, was sich bei jeder Bearbeitung geändert hat. Entfernter Text ist rot, hinzugefügter Text grün."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "Kategorie",
+    "allCategories": "Alle Kategorien",
+    "track": "Track",
+    "anyTrack": "Alle Tracks",
+    "exercise": "Übung",
+    "anyExercise": "Alle Übungen",
+    "postedBy": "Geschrieben von",
+    "handle": "Handle",
+    "status": "Status",
+    "statuses.any": "Alle Status",
+    "statuses.open": "Offen",
+    "statuses.locked": "Gesperrt",
+    "statuses.resolved": "Gelöst",
+    "statuses.unresolved": "Ungelöst",
+    "statuses.noreplies": "Keine Antworten",
+    "sortBy": "Sortieren nach",
+    "orders.relevance": "Am relevantesten",
+    "orders.latest": "Neueste Aktivität",
+    "orders.oldest": "Älteste zuerst",
+    "orders.likes": "Meiste Likes",
+    "orders.views": "Meiste Aufrufe",
+    "postedAfter": "Gepostet nach",
+    "postedBefore": "Gepostet vor",
+    "minPosts": "Mindestens so viele Beiträge",
+    "yourThreads.label": "Deine Threads",
+    "yourThreads.posted": "Threads, in denen ich gepostet habe",
+    "yourThreads.started": "Threads, die ich gestartet habe",
+    "yourThreads.watching": "Threads, die ich beobachte"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "likes_one": "Like",
+    "likes_other": "Likes",
+    "watching_one": "beobachten",
+    "watching_other": "beobachten",
+    "posts_one": "Beitrag",
+    "posts_other": "Beiträge",
+    "views_one": "Aufruf",
+    "views_other": "Aufrufe"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> hat es gestartet",
+    "replied": "<strong>{{handle}}</strong> hat geantwortet",
+    "repliesFromPeople": "{{replies}} von {{people}}",
+    "replies_one": "{{formattedCount}} Antwort",
+    "replies_other": "{{formattedCount}} Antworten",
+    "people_one": "{{formattedCount}} Person",
+    "people_other": "{{formattedCount}} Personen",
+    "moreReplies_one": "{{formattedCount}} weitere Antwort",
+    "moreReplies_other": "{{formattedCount}} weitere Antworten"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "ein Beitrag, der gerade geprüft wird",
+    "deletedPost": "ein gelöschter Beitrag",
+    "posts": "Beiträge",
+    "replyToThisThread": "Auf diesen Thread antworten",
+    "locked": "Dieser Thread ist gesperrt",
+    "lockedForModerators": "Dieser Thread ist gesperrt. Nur Moderierende können darauf antworten."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "Diesen Thread beobachten",
+    "watchingThread": "Thread wird beobachtet",
+    "tipWatching": "Du beobachtest diesen Thread. Klick, um ihn nicht mehr zu beobachten.",
+    "tipNotWatching": "Du beobachtest diesen Thread nicht. Klick, um ihn zu beobachten."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "Keine E-Mails mehr zu diesem Thread?",
+    "thread.description": "Wir schicken dir keine E-Mails mehr zu neuen Beiträgen in diesem Thread.",
+    "thread.unwatched": "Du bekommst keine E-Mails mehr zu diesem Thread.",
+    "category.title": "Keine E-Mails mehr zu neuen Threads in „{{categoryName}}“?",
+    "category.description": "Wir schicken dir keine E-Mail mehr, wenn jemand in „{{categoryName}}“ einen Thread startet.",
+    "category.unwatched": "Du bekommst keine E-Mails mehr zu neuen Threads in „{{categoryName}}“.",
+    "unwatch": "Nicht mehr beobachten",
+    "keepWatching": "Weiter beobachten",
+    "invalidLink": "Dieser Link zum Beenden der Beobachtung ist abgelaufen oder ungültig.",
+    "failed": "Wir konnten die E-Mails nicht stoppen. Bitte versuch es noch einmal."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} ungelesen oder neu"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "Kategorien",
+    "allThreads": "Alle Threads",
+    "showingAllThreads": "Alle Threads werden angezeigt",
+    "allThreadsDescription": "Alles, neueste Aktivität zuerst.",
+    "areaOf": "Bereich von {{category}}",
+    "allAreas": "Alle Bereiche",
+    "track": "Track",
+    "anyTrack": "Alle Tracks",
+    "language": "Sprache",
+    "anyLanguage": "Alle Sprachen"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.label": "Diese Kategorie beobachten",
+    "category.watching": "Kategorie wird beobachtet",
+    "category.tipWatching": "Du beobachtest diese Kategorie. Klick, um sie nicht mehr zu beobachten.",
+    "category.tipNotWatching": "Du beobachtest diese Kategorie nicht. Klick, um sie zu beobachten.",
+    "area.label": "Diesen Bereich beobachten",
+    "area.watching": "Bereich wird beobachtet",
+    "area.tipWatching": "Du beobachtest diesen Bereich. Klick, um ihn nicht mehr zu beobachten.",
+    "area.tipNotWatching": "Du beobachtest diesen Bereich nicht. Klick, um ihn zu beobachten.",
+    "area.tipWatchingParent": "Du beobachtest jeden Bereich von {{category}}"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "Schließen",
+    "label": "Suchen nach",
+    "placeholder": "Threads und Beiträge durchsuchen",
+    "title": "Das Forum durchsuchen"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "Threads und Beiträge durchsuchen",
+    "start.text": "Gib ein paar Wörter ein oder wähle ein paar Filter aus.",
+    "failed": "Wir konnten die Ergebnisse nicht laden.",
+    "tryAgain": "Erneut versuchen",
+    "results_one": "{{formattedCount}} Ergebnis",
+    "results_other": "{{formattedCount}} Ergebnisse",
+    "noMatches.title": "Keine Treffer gefunden",
+    "noMatches.text": "Versuche es mit weniger Wörtern oder weniger Filtern.",
+    "searching": "Suche läuft",
+    "showMore": "Mehr anzeigen"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "Forum durchsuchen",
+    "intro": "Gib etwas ein, um Threads und Beiträge zu durchsuchen, oder nutze die erweiterte Suche, um sie zu filtern.",
+    "noMatches.title": "Keine Treffer gefunden",
+    "noMatches.text": "Versuche es mit weniger Wörtern oder weniger Filtern.",
+    "results_one": "{{formattedCount}} Ergebnis",
+    "results_other": "{{formattedCount}} Ergebnisse"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "Diesen Thread löschen?",
+    "description": "Der ganze Thread wird gelöscht. Das lässt sich nicht rückgängig machen.",
+    "descriptionWithReplies": "Der ganze Thread wird gelöscht. Auch alle Antworten darauf werden gelöscht. Das lässt sich nicht rückgängig machen.",
+    "confirm": "Thread löschen",
+    "confirmWithReplies": "Thread und Antworten löschen",
+    "deleted": "Thread gelöscht.",
+    "deleteFailed": "Das Löschen hat nicht geklappt. Bitte versuche es noch einmal."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}}-Übung",
+    "open": "Öffnen <arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "Moderationsoptionen",
+    "postsToCheck_one": "{{formattedCount}} Beitrag wurde gemeldet",
+    "postsToCheck_other": "{{formattedCount}} Beiträge wurden gemeldet",
+    "category": "Kategorie",
+    "track": "Track",
+    "noTrack": "Kein Track",
+    "exercise": "Übung",
+    "language": "Sprache",
+    "noLanguage": "Keine bestimmte Sprache",
+    "thread": "Thread",
+    "locked": "Gesperrt",
+    "lockedHint": "Niemand kann antworten",
+    "pinned": "Angepinnt",
+    "pinnedHint": "Ganz oben in der Kategorie",
+    "posts": "Beiträge",
+    "movePosts": "Beiträge verschieben",
+    "stopChoosingPosts": "Auswahl der Beiträge beenden",
+    "deleteThread": "Thread löschen",
+    "saveFailed": "Wir konnten das nicht speichern. Bitte versuch es erneut."
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "Wenn du den ersten Beitrag löschst, wird der ganze Thread gelöscht. Das lässt sich nicht rückgängig machen.",
+    "thread.button": "Thread löschen",
+    "threadWithReplies.title": "Diesen Thread löschen?",
+    "threadWithReplies.description": "Wenn du den ersten Beitrag löschst, wird der ganze Thread gelöscht. Auch alle Antworten darauf werden gelöscht. Das lässt sich nicht rückgängig machen.",
+    "threadWithReplies.button": "Thread und Antworten löschen",
+    "othersOpeningPost.title": "Diesen Beitrag löschen?",
+    "othersOpeningPost.description": "Der Thread und seine Antworten bleiben erhalten, und in dem Beitrag steht dann „Dieser Beitrag wurde gelöscht“. Das lässt sich nicht rückgängig machen.",
+    "othersOpeningPost.button": "Beitrag löschen",
+    "othersOpeningPostDeletesThread.title": "Diesen Beitrag löschen?",
+    "othersOpeningPostDeletesThread.description": "Niemand sonst hat eine Antwort, die andere sehen können, also wird der Thread mitgelöscht. Das lässt sich nicht rückgängig machen.",
+    "othersOpeningPostDeletesThread.button": "Beitrag löschen",
+    "delete": "Löschen",
+    "deleteFailed": "Das konnten wir nicht löschen. Bitte versuch es noch einmal.",
+    "postDeleted": "Beitrag gelöscht.",
+    "threadDeleted": "Thread gelöscht.",
+    "reply.title": "Diesen Beitrag löschen?",
+    "reply.description": "Damit wird der Beitrag aus dem Thread entfernt. Das lässt sich nicht rückgängig machen.",
+    "reply.button": "Beitrag löschen",
+    "openingPost.title": "Diesen Beitrag löschen?",
+    "openingPost.description": "Der Thread und seine Antworten bleiben erhalten, und in deinem Beitrag steht dann „Dieser Beitrag wurde gelöscht“. Das lässt sich nicht rückgängig machen.",
+    "openingPost.button": "Beitrag löschen",
+    "thread.title": "Diesen Thread löschen?"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "Bearbeitet von <strong>{{handle}}</strong> <when />",
+    "edits": "Bearbeitungen",
+    "older": "Ältere Bearbeitung",
+    "newer": "Neuere Bearbeitung",
+    "position": "Bearbeitung {{number}} von {{total}}",
+    "version": "Version {{number}}",
+    "currentVersion": "Version {{number}} (aktuell)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "Du hast diesen Beitrag gemeldet",
+    "flagForAModerator": "Für einen Moderator melden",
+    "thanksTitle": "Beitrag gemeldet",
+    "thanks": ". Danke, unsere Moderatoren prüfen ihn."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "Diesen Beitrag melden?",
+    "description": "Er wird verborgen, während ein Moderator ihn prüft. Das kannst du nicht rückgängig machen.",
+    "sending": "Wird gesendet…",
+    "flagPost": "Beitrag melden",
+    "whatsWrong": "Was stimmt damit nicht?",
+    "reasons.spam": "Spam oder Werbung",
+    "reasons.rude": "Unhöflich oder respektlos",
+    "reasons.offTopic": "Off-topic oder an der falschen Stelle",
+    "reasons.other": "Etwas anderes",
+    "moreInfo": "Weitere Infos",
+    "moreInfoOptional": "Weitere Infos (optional)",
+    "detailsPlaceholder": "Alles, was einem Moderator helfen könnte",
+    "sendFailed": "Wir konnten deine Meldung nicht senden. Bitte versuch es noch einmal."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "Beitrag verborgen",
+    "beingChecked": ". Dieser Beitrag wurde verborgen, während Moderatoren ihn prüfen.",
+    "deleted": "Dieser Beitrag wurde gelöscht",
+    "deleteThread": "Thread löschen"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_one": "{{count}} Like",
+    "likes_other": "{{count}} Likes",
+    "likeThisPost": "Dieser Beitrag gefällt mir",
+    "unlikeThisPost": "Dieser Beitrag gefällt mir nicht mehr",
+    "saveFailed": "Wir konnten dein „Gefällt mir“ nicht speichern. Bitte versuch es noch einmal."
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "Neuer Thread",
+    "loading": "Editor wird geladen"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "Beitrag bearbeiten",
+    "replyLabel": "Antwort-Editor",
+    "resize": "Größe des Editors ändern",
+    "loadingDraft": "Entwurf wird geladen",
+    "discardEdit.title": "Deine Änderungen an diesem Beitrag verwerfen?",
+    "discardEdit.description": "Deine Änderungen an diesem Beitrag gehen verloren.",
+    "discardEdit.button": "Änderungen verwerfen"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "Breadcrumb-Navigation"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "Community-Forum"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "Neuen Thread starten"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "Gelöst von <strong>{{handle}}</strong>",
+    "resolved": "Gelöst",
+    "markedAsResolvedBy": "Als Lösung markiert von {{handle}}",
+    "goToTheResolution": "Zur Lösung springen"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "Als Lösung markiert",
+    "unmarkLabel": "Als Lösung markiert. Markierung als Lösung aufheben",
+    "unmarkAsResolution": "Markierung als Lösung aufheben",
+    "noLongerTheResolution": "Nicht mehr als Lösung markiert"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "Link kopieren",
+    "copyLinkToPost": "Link zu diesem Beitrag kopieren",
+    "linkCopied": "Link kopiert!"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "Einloggen",
+    "signUp": "Registrieren",
+    "signedOut.unread.title": "Logge dich ein, um deine ungelesenen Threads zu sehen",
+    "signedOut.unread.text": "Wir merken uns, was du gelesen hast, und zeigen dir die neuen Antworten.",
+    "signedOut.new.title": "Logge dich ein, um zu sehen, was es Neues gibt",
+    "signedOut.new.text": "Hier siehst du die Threads, die seit deinem letzten Besuch gestartet wurden.",
+    "signedOut.mine.title": "Logge dich ein, um deine Threads zu sehen",
+    "signedOut.mine.text": "Threads, die du startest, auf die du antwortest oder die du beobachtest, erscheinen hier, damit du sie leicht wiederfindest.",
+    "empty.mine.title": "Keiner deiner Threads ist hier zu finden",
+    "empty.mine.text": "Wähle im Filter etwas anderes oder einen anderen Tab oder eine andere Kategorie.",
+    "empty.resolved.title": "Hier gibt es keine gelösten Threads",
+    "empty.resolved.text": "Wähle im Filter etwas anderes oder einen anderen Tab oder eine andere Kategorie.",
+    "empty.unresolved.title": "Hier gibt es keine ungelösten Threads",
+    "empty.unresolved.text": "Wähle im Filter etwas anderes oder einen anderen Tab oder eine andere Kategorie.",
+    "empty.unread.title": "Du bist auf dem neuesten Stand",
+    "empty.unread.text": "In Threads, die du gelesen hast, gibt es keine ungelesenen Beiträge.",
+    "empty.new.title": "Noch nichts Neues",
+    "empty.new.text": "Seit deinem letzten Besuch gibt es keine neuen Threads.",
+    "empty.none.title": "Hier gibt es noch keine Threads",
+    "empty.none.text": "Starte den ersten."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "Filter",
+    "filterOn": "Filter, {{count}} aktiv",
+    "startedByMe": "Von mir gestartet",
+    "involved": "Ich bin beteiligt",
+    "watching": "Ich beobachte",
+    "unresolved": "Ungelöst",
+    "resolved": "Gelöst",
+    "clear": "Zurücksetzen"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "Benutzer",
+    "recentActions.reason": "Grund",
+    "disableForm.heading": "Einen Benutzer deaktivieren",
+    "disableForm.handle": "Handle",
+    "disableForm.handlePlaceholder": "Der Handle der Person bei Exercism",
+    "disableForm.reason": "Grund (optional)",
+    "disableForm.submit": "Deaktivieren",
+    "disableForm.confirmTitle": "{{handle}} deaktivieren?",
+    "disableForm.confirmDescription": "Die Person kann sich dann nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
+    "table.handle": "Handle",
+    "table.name": "Name",
+    "table.lastAction": "Letzte Aktion",
+    "enable.label": "Aktivieren",
+    "enable.title": "{{handle}} aktivieren?",
+    "enable.description": "Die Person kann sich wieder anmelden, und ihre Beiträge werden wieder angezeigt.",
+    "pagination.label": "Seiten mit deaktivierten Benutzern",
+    "pagination.previous": "Zurück",
+    "pagination.next": "Weiter",
+    "pagination.pageOf": "Seite {{current}} von {{total}}",
+    "heading": "Ungezogene Nutzer",
+    "intro": "Deaktivierte Nutzer können sich nicht anmelden, und alles, was sie geschrieben haben, ist für andere verborgen. Stripe deaktiviert automatisch Konten, bei denen der Verdacht auf <cardTesting>Kreditkarten-Tests</cardTesting> besteht.",
+    "disabledUsers.heading": "Deaktivierte Nutzer",
+    "disabledUsers.empty": "Niemand ist deaktiviert.",
+    "recentActions.heading": "Letzte Aktionen",
+    "recentActions.empty": "Noch keine Aktionen.",
+    "recentActions.when": "Wann",
+    "recentActions.by": "Von",
+    "recentActions.action": "Aktion"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "Du warst zu schnell. Warte bitte einen Moment und versuch es dann noch einmal."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "Code kopieren",
+    "copied": "Kopiert!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "Du wurdest abgemeldet. Melde dich bitte an und versuch es dann noch einmal."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "Formeln dürfen bis zu {{max}} Zeichen lang sein.",
+    "definesMacro": "Formeln können keine Makros definieren.",
+    "cantDraw": "Diese Formel kann nicht dargestellt werden: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "Zum Beitrag von {{handle}} gehen",
+    "resolution": "✓ Lösung"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "Spoiler"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "gelöschter Benutzer"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "Filter werden geladen",
+    "failed": "Wir konnten die Filter nicht laden.",
+    "tryAgain": "Erneut versuchen"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "Das Forum durchsuchen",
+    "placeholder": "Alle Threads durchsuchen",
+    "filters": "Filter",
+    "clear": "Zurücksetzen",
+    "search": "Suchen"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "Suchen",
+    "clear": "Suche zurücksetzen",
+    "filters": "Filter"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "Filter",
+    "thisCategory": "Diese Kategorie",
+    "remove": "{{label}} entfernen"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "Suchen nach",
+    "placeholder": "Threads und Beiträge durchsuchen",
+    "search": "Suchen",
+    "showAdvanced": "Erweiterte Suche",
+    "hideAdvanced": "Erweiterte Suche ausblenden"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "Suchtipps",
+    "intro": "Gib diese Zeichen mit oder ohne Wörter in das Suchfeld ein. Nutze „Anführungszeichen“ für eine Wortgruppe, <code>{{or}}</code> für eines von zwei Wörtern und <code>-Wort</code>, um ein Wort auszuschließen.",
+    "examples.or2": "{{a}} oder {{b}}",
+    "examples.or3": "{{a}}, {{b}} oder {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} oder {{e}}",
+    "meanings.user": "Beiträge eines Nutzers",
+    "meanings.started": "Threads, die ein Nutzer gestartet hat",
+    "meanings.category": "Eine Kategorie oder eine Unterkategorie unter ihrer übergeordneten Kategorie",
+    "meanings.track": "Ein Track oder Threads ohne Track",
+    "meanings.exercise": "Eine Übung",
+    "meanings.locale": "Eine Sprache, für Threads in der Kategorie Translation",
+    "meanings.status": "Thread-Status",
+    "meanings.pinned": "Angeheftete Threads",
+    "meanings.where": "Nur Titel, Eröffnungsbeiträge oder Antworten",
+    "meanings.images": "Beiträge mit Bildern",
+    "meanings.counts": "Anzahl",
+    "meanings.dates": "Ein Jahr, ein Monat, ein Tag oder eine Anzahl Tage zurück. {{after}} beginnt am Anfang dieses Zeitraums, und {{before}} endet dort.",
+    "meanings.yours": "Deine eigenen Beiträge und Threads (angemeldet)",
+    "meanings.order": "Die Reihenfolge der Ergebnisse"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "In Prüfung",
+    "flagged": "Markiert",
+    "inPurgatorySince": "In Prüfung, <since/>",
+    "flaggedSince": "Markiert, <since/>",
+    "stats.joined": "Beigetreten",
+    "stats.trust": "Vertrauen",
+    "stats.reputation": "Reputation",
+    "stats.posts": "Beiträge",
+    "trustLevels.untrusted": "Nicht vertrauenswürdig",
+    "trustLevels.maturing": "Im Aufbau",
+    "trustLevels.trusted": "Vertrauenswürdig",
+    "otherRecentPosts_one": "{{formattedCount}} weiterer neuer Beitrag",
+    "otherRecentPosts_other": "{{formattedCount}} weitere neue Beiträge",
+    "moderationHistory": "Moderationsverlauf",
+    "historyEntry": "<date/>: {{description}} von {{actor}}",
+    "approve.label": "Nutzer dauerhaft freigeben",
+    "approve.title": "{{handle}} freigeben?",
+    "approve.description": "Dieser Account wird nicht mehr geprüft.",
+    "disable.label": "Nutzer deaktivieren",
+    "disable.title": "{{handle}} deaktivieren?",
+    "disable.description": "Die Person kann sich nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
+    "dismiss": "Markierung verwerfen",
+    "whatTriggeredTheReview": "Was die Prüfung ausgelöst hat",
+    "somethingTheyWrote": "Etwas, das die Person geschrieben hat",
+    "posted": "Veröffentlicht <date/>",
+    "blockedByClassifier": "Unser Klassifikator hat das Senden blockiert."
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "Reputation"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "Wir konnten den Lösungsstatus nicht aktualisieren. Bitte versuch es noch einmal."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "Community-Forum",
+    "general": "Allgemein"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "Wir konnten das nicht ändern. Bitte versuch es noch einmal."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "Wir konnten das nicht ändern. Bitte versuch es noch einmal."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "Editor wird geladen"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "Alle Threads",
+    "general": "Allgemein"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "Editor wird geladen"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "Blockierte Domains",
+    "intro": "Nutzer, deren E-Mail-Adresse zu einer dieser Domains gehört, können sich nicht anmelden und nicht spenden.",
+    "empty": "Es sind keine Domains blockiert.",
+    "blockForm.heading": "Domain blockieren",
+    "blockForm.domain": "Domain",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "Blockieren",
+    "table.domain": "Domain",
+    "table.blockedOn": "Blockiert am",
+    "table.remove": "Entfernen",
+    "unblock.title": "Blockierung für {{domain}} aufheben?",
+    "unblock.description": "Nutzer, deren E-Mail-Adresse zu dieser Domain gehört, können sich wieder anmelden und spenden.",
+    "unblock.confirm": "Blockierung aufheben"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "Zu prüfende Posts",
+    "intro": "Diese Posts wurden von unserem Klassifikator markiert oder gemeldet. Gib einen Post frei, wenn er in Ordnung ist. Er bleibt sichtbar und seine Meldungen werden verworfen. Lehne ihn ab, wenn er gegen die Regeln verstößt. Ein abgelehnter Forumsbeitrag wird gelöscht, und wenn du den ersten Beitrag eines Threads ablehnst, wird der ganze Thread gelöscht. Andere abgelehnte Posts sehen nur Mitarbeiter."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "Zu prüfende Nutzer",
+    "intro": "Diese Nutzer wurden von unserem Klassifikator markiert oder gemeldet. Bei einem Nutzer im Fegefeuer wird alles, was er geschrieben hat, anderen als ausstehend angezeigt, bis du entscheidest. Gib ihn frei, wenn er echt ist, oder deaktiviere ihn, wenn er spammt oder beleidigt."
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "Beiträge verschieben",
+    "choosePosts": "Wähle die Beiträge aus, die du verschieben möchtest",
+    "chosen_one": "{{formattedCount}} Beitrag ausgewählt",
+    "chosen_other": "{{formattedCount}} Beiträge ausgewählt",
+    "cancel": "Abbrechen",
+    "move": "Verschieben…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "Wir konnten die Beiträge nicht verschieben. Bitte versuch es erneut.",
+    "from": "Aus „{{title}}“",
+    "movePosts_one": "{{formattedCount}} Beitrag verschieben",
+    "movePosts_other": "{{formattedCount}} Beiträge verschieben",
+    "postsToMove": "Die zu verschiebenden Beiträge",
+    "moveThemTo": "Verschieben nach",
+    "newThread": "Ein neuer Thread",
+    "newThreadHint": "Beginnt mit dem ersten Beitrag, den du ausgewählt hast.",
+    "existingThread": "Ein bestehender Thread",
+    "existingThreadHint": "Sie werden nach Datum am Ende des Threads angehängt.",
+    "title": "Titel",
+    "titlePlaceholder": "Füge einen aussagekräftigen Titel hinzu, der den Kontext verdeutlicht",
+    "category": "Kategorie",
+    "cancel": "Abbrechen",
+    "moving": "Wird verschoben…",
+    "thread": "Thread",
+    "searchPlaceholder": "Suche einen Thread anhand seines Titels",
+    "noMatches": "Keine Treffer gefunden",
+    "threads": "Threads",
+    "movingTo": "Wird nach <strong>{{title}}</strong> verschoben"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "Ausgewählter Text",
+    "quote": "Zitieren",
+    "copyQuote": "Zitat kopieren",
+    "share": "Teilen",
+    "quoteCopied": "Zitat kopiert.",
+    "linkCopied": "Link zu diesem Beitrag kopiert."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "Thread auf einen Blick",
+    "locked": "Dieser Thread ist gesperrt",
+    "track": "Track:",
+    "language": "Sprache:"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "antwortet auf {{name}}",
+    "markedAsTheResolution": "Als Lösung markiert",
+    "noLongerTheResolution": "Nicht mehr als Lösung markiert",
+    "moveThisPost": "Diesen Beitrag verschieben",
+    "openingPostStays": "Der Eröffnungsbeitrag bleibt bei seinem Thread und kann deshalb nicht verschoben werden"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "Als Lösung markieren",
+    "edit": "Bearbeiten",
+    "reply": "Antworten"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "Bearbeitet <when />"
   }
 }

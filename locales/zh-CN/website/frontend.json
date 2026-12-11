@@ -2236,7 +2236,8 @@
     "student.title": "指导（作为学员）",
     "achievements.title": "成就",
     "misc.title": "其他",
-    "errorMessage": "无法保存你的偏好设置，请重试。"
+    "errorMessage": "无法保存你的偏好设置，请重试。",
+    "forum.title": "论坛"
   },
   "components/modals/Modal.tsx": {
     "modal.closeModal": "关闭弹窗"
@@ -2668,9 +2669,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insider 会员",
     "flair.lifetime_insider": "终身 Insider 会员",
-    "flair.founder": "创始人",
-    "flair.staff": "工作人员",
-    "flair.top_oss_contributor": "顶级开源贡献者",
+    "flair.founder": "Exercism 创始人",
+    "flair.staff": "Exercism 工作人员",
+    "flair.top_oss_contributor": "顶级贡献者",
     "flair.moderator": "版主",
     "flair.supermentor": "超级导师",
     "flair.alt": "{{title}} 的标记。"
@@ -2702,5 +2703,784 @@
     "hoverCard.title": "声望",
     "hoverCard.value": "{{value}} 声望",
     "hoverCard.description": "当一个人帮助社区时，声望就会增长：指导他人、发布自己的解答并获得其他人的点赞，以及为 Exercism 做贡献。"
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "暂无练习",
+    "chooseTrackFirst": "请先选择轨道"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "正在加载轨道"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "分页",
+    "previous": "上一页",
+    "next": "下一页",
+    "page": "第 {{page}} 页",
+    "pageOf": "第 {{current}} 页，共 {{total}} 页"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "本主题第 {{number}} 楼",
+    "cancel": "取消"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "已解决"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "已解决",
+    "unresolved": "未解决"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "暂无轨道"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "已不再关注"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "分类",
+    "chooseCategory": "选择分类"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "帖子内容（markdown）",
+    "upload.rejected": "我们无法上传 {{fileName}}。{{reason}}。",
+    "upload.failed": "我们无法上传 {{fileName}}。{{reason}}",
+    "upload.tryAgain": "请重试。"
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "新主题",
+    "heading.reply": "回复 {{handle}}",
+    "heading.edit": "编辑帖子 #{{number}}",
+    "submit.saving": "保存中…",
+    "submit.posting": "发布中…",
+    "submit.createThread": "创建主题",
+    "submit.postReply": "发表回复",
+    "submit.saveChanges": "保存更改",
+    "problems.titleTooShort": "请给你的主题起一个至少 5 个字符的标题。",
+    "problems.noCategory": "请为你的主题选择一个分类。",
+    "problems.emptyPost": "发布前请先写点内容。",
+    "problems.emptyEdit": "保存前请先写点内容。",
+    "problems.tooLong": "你的帖子太长了。上限是 {{max}} 个字符。",
+    "problems.stillUploading": "请等待图片上传完成。",
+    "problems.loggedOut": "你已退出登录。请复制你的帖子，然后重新登录再试一次。",
+    "problems.publishFailed": "我们无法发布你的帖子。内容仍在这里，请重试。",
+    "problems.saveFailed": "我们无法保存你的更改。内容仍在这里，请重试。"
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "取消",
+    "placeholder": "使用 markdown 写作。粘贴或拖入图片即可上传，输入 @ 可以提及某人。",
+    "markdownHint": "使用 Markdown 进行格式化。<guide>查看指南</guide>"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "用户",
+    "recentActions.reason": "原因",
+    "disableForm.heading": "禁用一个用户",
+    "disableForm.handle": "用户名",
+    "disableForm.handlePlaceholder": "他们的 Exercism 用户名",
+    "disableForm.reason": "原因（可选）",
+    "disableForm.submit": "禁用",
+    "disableForm.confirmTitle": "要禁用 {{handle}} 吗？",
+    "disableForm.confirmDescription": "该用户将无法登录，其写过的所有内容都会被隐藏。",
+    "table.handle": "用户名",
+    "table.name": "姓名",
+    "table.lastAction": "最近的操作",
+    "enable.label": "启用",
+    "enable.title": "要启用 {{handle}} 吗？",
+    "enable.description": "该用户将可以重新登录，其写过的内容也会重新显示。",
+    "pagination.label": "已禁用用户的分页",
+    "pagination.previous": "上一页",
+    "pagination.next": "下一页",
+    "pagination.pageOf": "第 {{current}} 页，共 {{total}} 页",
+    "heading": "问题用户",
+    "intro": "被停用的用户无法登录，他们写的所有内容对其他人都是隐藏的。Stripe 会自动停用尝试<cardTesting>信用卡测试</cardTesting>的账户。",
+    "disabledUsers.heading": "已停用的用户",
+    "disabledUsers.empty": "没有已停用的用户。",
+    "recentActions.heading": "最近的操作",
+    "recentActions.empty": "暂无操作。",
+    "recentActions.when": "时间",
+    "recentActions.by": "操作者",
+    "recentActions.action": "操作"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "你操作得太快了。请稍等片刻再试一次。"
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "复制代码",
+    "copied": "已复制！"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "你已退出登录。请重新登录后再试。"
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "数学公式最多可以有 {{max}} 个字符。",
+    "definesMacro": "数学公式不能定义宏。",
+    "cantDraw": "这段数学公式无法绘制：{{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}：",
+    "goToPost": "前往 {{handle}} 的帖子",
+    "resolution": "✓ 已解决"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "剧透"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "已注销用户"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "无法批准 {{handle}}，请重试。",
+    "deleteFailed": "无法删除这篇帖子，请重试。",
+    "postDeleted": "帖子已删除。",
+    "threadDeleted": "主题已删除。",
+    "decideFailed": "无法保存该决定，请重试。",
+    "disableFailed": "无法禁用 {{handle}}，请重试。",
+    "forAuthor.awaiting_check": "在审核完成之前，只有你和版主能看到这个帖子。",
+    "forAuthor.author_disabled": "其他人看到这个帖子时，它显示为已删除。",
+    "forAuthor.reported": "这个帖子需要审核",
+    "flaggedForAuthor.title": "这个帖子已被举报",
+    "flaggedForAuthor.body": "。版主会尽快审核，在此之前它处于隐藏状态。",
+    "forModerators.awaiting_check": "在审核完成之前，只有作者和版主能看到这个帖子。",
+    "forModerators.flagged": "这个帖子需要审核",
+    "forModerators.author_in_purgatory": "这个帖子需要审核",
+    "forModerators.author_disabled": "它的作者已被禁用，因此其他人看到这个帖子时，它显示为已删除。",
+    "forModerators.reported": "这个帖子需要审核",
+    "approve": "批准",
+    "delete": "删除",
+    "disableUser": "禁用用户",
+    "approveUserDialog.title": "批准 {{handle}}？",
+    "approveUserDialog.description": "之后不会再审核他们，所有人都能看到他们写的内容。",
+    "approveUserDialog.button": "批准用户",
+    "deletePost.title": "删除这个帖子？",
+    "deletePost.description": "它会从主题中移除。此操作无法撤销。",
+    "deletePost.button": "删除帖子",
+    "deleteOpeningPost.title": "删除这个帖子？",
+    "deleteOpeningPost.description": "这个帖子是主题的首帖。主题和其中的回复都会保留，帖子会显示“本帖已被删除”。此操作无法撤销。",
+    "deleteOpeningPost.button": "删除帖子",
+    "deleteOpeningPostAndThread.title": "删除这个帖子？",
+    "deleteOpeningPostAndThread.description": "这个帖子是主题的首帖，而且没有其他人的回复是别人能看到的，因此主题会连同它一起被删除。此操作无法撤销。",
+    "deleteOpeningPostAndThread.button": "删除帖子",
+    "disableUserDialog.title": "禁用 {{handle}}？",
+    "disableUserDialog.description": "他们将无法登录，他们写过的所有内容都会被隐藏。",
+    "disableUserDialog.button": "禁用用户"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "帖子 #{{number}} 的编辑历史",
+    "loadFailed": "无法加载编辑历史。",
+    "tryAgain": "重试",
+    "loading": "正在加载版本",
+    "empty": "没有更早的版本可以显示。",
+    "close": "关闭",
+    "explainer": "看看每次编辑都改动了什么。删除的文字显示为红色，添加的文字显示为绿色。"
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "分类",
+    "allCategories": "全部分类",
+    "track": "轨道",
+    "anyTrack": "任意轨道",
+    "exercise": "练习",
+    "anyExercise": "任意练习",
+    "postedBy": "发布者",
+    "handle": "用户名",
+    "status": "状态",
+    "statuses.any": "任意状态",
+    "statuses.open": "开放",
+    "statuses.locked": "已锁定",
+    "statuses.resolved": "已解决",
+    "statuses.unresolved": "未解决",
+    "statuses.noreplies": "无回复",
+    "sortBy": "排序方式",
+    "orders.relevance": "最相关",
+    "orders.latest": "最新活动",
+    "orders.oldest": "最早优先",
+    "orders.likes": "最多点赞",
+    "orders.views": "最多浏览",
+    "postedAfter": "发布时间晚于",
+    "postedBefore": "发布时间早于",
+    "minPosts": "帖子数至少为",
+    "yourThreads.label": "你的主题",
+    "yourThreads.posted": "我参与的主题",
+    "yourThreads.started": "我发起的主题",
+    "yourThreads.watching": "我关注的主题"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "正在关注该分类",
+    "category.tipWatching": "你正在关注这个分类。点击取消关注。",
+    "category.tipNotWatching": "你还没有关注这个分类。点击关注。",
+    "area.label": "关注这个区域",
+    "area.watching": "正在关注该区域",
+    "area.tipWatching": "你正在关注这个区域。点击取消关注。",
+    "area.tipNotWatching": "你还没有关注这个区域。点击关注。",
+    "area.tipWatchingParent": "你正在关注 {{category}} 的所有区域",
+    "category.label": "关注此分类"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "登录",
+    "signUp": "注册",
+    "signedOut.unread.title": "登录后即可查看未读的主题",
+    "signedOut.unread.text": "我们会记录你读过的内容，并为你显示新的回复。",
+    "signedOut.new.title": "登录后即可查看新内容",
+    "signedOut.new.text": "这里会显示你上次访问以来新发的主题。",
+    "signedOut.mine.title": "登录后即可查看你的主题",
+    "signedOut.mine.text": "你发起、回复或关注的主题都会显示在这里，方便你再次找到。",
+    "empty.mine.title": "这里没有你的主题",
+    "empty.mine.text": "试试筛选里的其他选项，或者换个标签页或分类。",
+    "empty.resolved.title": "这里没有已解决的主题",
+    "empty.resolved.text": "试试筛选里的其他选项，或者换个标签页或分类。",
+    "empty.unresolved.title": "这里没有未解决的主题",
+    "empty.unresolved.text": "试试筛选里的其他选项，或者换个标签页或分类。",
+    "empty.unread.title": "你都看完了",
+    "empty.unread.text": "你读过的主题里没有未读的帖子。",
+    "empty.new.title": "还没有新内容",
+    "empty.new.text": "你上次访问以来没有新主题。",
+    "empty.none.title": "这里还没有主题",
+    "empty.none.text": "来发第一个吧。"
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "筛选",
+    "filterOn": "筛选，已启用 {{count}} 项",
+    "startedByMe": "我发起的",
+    "involved": "我参与的",
+    "watching": "我关注的",
+    "unresolved": "未解决",
+    "resolved": "已解决",
+    "clear": "清除"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "thread": "主题",
+    "people": "参与者",
+    "replies": "回复",
+    "views": "浏览",
+    "activity": "动态",
+    "threads": "主题"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "移动帖子",
+    "stopChoosingPosts": "停止选择帖子",
+    "deleteThread": "删除主题",
+    "saveFailed": "保存失败，请重试。",
+    "title": "版主管理",
+    "postsToCheck_other": "{{formattedCount}} 个帖子被举报",
+    "category": "分类",
+    "track": "轨道",
+    "noTrack": "无轨道",
+    "exercise": "练习",
+    "language": "语言",
+    "noLanguage": "不限语言",
+    "thread": "主题",
+    "locked": "已锁定",
+    "lockedHint": "任何人都无法回复",
+    "pinned": "已置顶",
+    "pinnedHint": "置顶在所属分类的顶部",
+    "posts": "帖子"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "移动帖子",
+    "choosePosts": "选择要移动的帖子",
+    "chosen_other": "已选择 {{formattedCount}} 篇帖子",
+    "cancel": "取消",
+    "move": "移动…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "移动帖子失败，请重试。",
+    "from": "来自“{{title}}”",
+    "movePosts_other": "移动 {{formattedCount}} 篇帖子",
+    "postsToMove": "要移动的帖子",
+    "moveThemTo": "移动到",
+    "newThread": "新建主题",
+    "newThreadHint": "以你选择的第一个帖子开头。",
+    "existingThread": "已有主题",
+    "existingThreadHint": "这些帖子会按日期排到它的末尾。",
+    "title": "标题",
+    "titlePlaceholder": "添加一个描述性的标题，说明背景",
+    "category": "分类",
+    "cancel": "取消",
+    "moving": "正在移动…",
+    "thread": "主题",
+    "searchPlaceholder": "按标题搜索主题",
+    "noMatches": "没有找到匹配项",
+    "threads": "主题",
+    "movingTo": "正在移动到<strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "选中的文字",
+    "quote": "引用",
+    "copyQuote": "复制引用",
+    "share": "分享",
+    "quoteCopied": "引用已复制。",
+    "linkCopied": "指向本帖的链接已复制。"
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "主题概览",
+    "locked": "本帖已锁定",
+    "track": "赛道：",
+    "language": "语言："
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_other": "帖子",
+    "views_other": "浏览",
+    "likes_other": "个赞",
+    "watching_other": "人正在关注"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "关闭",
+    "label": "搜索",
+    "placeholder": "搜索主题和帖子",
+    "title": "搜索论坛"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "搜索主题和帖子",
+    "start.text": "输入一些关键词，或者选择一些筛选条件。",
+    "failed": "无法加载结果。",
+    "tryAgain": "再试一次",
+    "results_other": "{{formattedCount}} 个结果",
+    "noMatches.title": "没有找到匹配结果",
+    "noMatches.text": "试试减少关键词或筛选条件。",
+    "searching": "搜索中",
+    "showMore": "显示更多"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "搜索论坛",
+    "intro": "输入内容即可搜索主题和帖子，也可以使用高级搜索来筛选。",
+    "noMatches.title": "没有找到匹配结果",
+    "noMatches.text": "试试减少关键词或筛选条件。",
+    "results_other": "{{formattedCount}} 个结果"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "删除这个主题？",
+    "description": "整个主题都会被删除，且无法撤销。",
+    "descriptionWithReplies": "整个主题都会被删除，它的所有回复也会一并删除。此操作无法撤销。",
+    "confirm": "删除主题",
+    "confirmWithReplies": "删除主题和回复",
+    "deleted": "主题已删除。",
+    "deleteFailed": "无法删除。请重试。"
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}} 练习",
+    "open": "打开 <arrow>→</arrow>"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "正在加载筛选条件",
+    "failed": "无法加载筛选条件。",
+    "tryAgain": "重试"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "搜索论坛",
+    "placeholder": "搜索所有主题",
+    "filters": "筛选",
+    "clear": "清除",
+    "search": "搜索"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "搜索",
+    "clear": "清除搜索",
+    "filters": "筛选"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "筛选",
+    "thisCategory": "此分类",
+    "remove": "移除 {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "搜索内容",
+    "placeholder": "搜索主题和帖子",
+    "search": "搜索",
+    "showAdvanced": "高级搜索",
+    "hideAdvanced": "隐藏高级搜索"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "搜索技巧",
+    "intro": "把这些放进搜索框，后面可以跟关键词，也可以不跟。用“引号”表示一个短语，<code>{{or}}</code> 表示其中任意一个词，<code>-word</code> 表示排除某个词。",
+    "examples.or2": "{{a}} 或 {{b}}",
+    "examples.or3": "{{a}}、{{b}} 或 {{c}}",
+    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}} 或 {{e}}",
+    "meanings.user": "某位用户发的帖子",
+    "meanings.started": "某位用户发起的主题",
+    "meanings.category": "一个分类，或某个分类下的子分类",
+    "meanings.track": "某个学习路径，或不涉及任何学习路径的主题",
+    "meanings.exercise": "某个练习",
+    "meanings.locale": "某种语言，用于翻译类主题",
+    "meanings.status": "主题状态",
+    "meanings.pinned": "置顶主题",
+    "meanings.where": "仅限标题、首帖或回复",
+    "meanings.images": "带图片的帖子",
+    "meanings.counts": "计数",
+    "meanings.dates": "一年前、一个月前、一天前或若干天前。{{after}} 从该时段的起点开始，{{before}} 则到该时段为止。",
+    "meanings.yours": "你自己的帖子和主题（需登录）",
+    "meanings.order": "结果的排序"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "插入日期",
+    "date": "日期",
+    "timeOptional": "时间（可选）",
+    "timeZoneHint": "按你的时区（{{timeZone}}）显示，读者看到的是他们自己的时区。",
+    "cancel": "取消",
+    "insert": "插入"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "正在保存草稿…",
+    "saved": "草稿已保存",
+    "error": "草稿未保存"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "预览",
+    "layout": "布局",
+    "layouts.split": "并排显示",
+    "layouts.tabs": "Markdown 和预览标签页"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "调整预览大小"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "格式",
+    "formats.bold": "粗体",
+    "formats.italic": "斜体",
+    "formats.code": "代码",
+    "formats.link": "链接",
+    "formats.quote": "引用",
+    "formats.list": "列表",
+    "formats.codeBlock": "代码块",
+    "formats.details": "详细信息",
+    "withShortcut": "{{label}}（{{shortcut}}）",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "图片",
+    "uploadImage": "上传图片",
+    "date": "日期",
+    "insertDate": "插入日期，按每位读者的时区显示"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "插入表情符号"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "编辑器未能加载。",
+    "tryAgain": "重试"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "预览不可用",
+    "placeholder": "你的帖子会随着你的输入显示在这里。"
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "提及某个用户"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "标题",
+    "titlePlaceholder": "添加一个说明背景的描述性标题",
+    "category": "分类",
+    "track": "轨道（可选）",
+    "noTrack": "不指定轨道",
+    "exercise": "练习（可选）",
+    "language": "语言（可选）",
+    "noLanguage": "不限语言"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "声誉"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "无法更新解决方案。请重试。"
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "社区论坛",
+    "general": "综合"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "无法完成修改。请重试。"
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "无法完成修改。请重试。"
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "正在加载编辑器"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "所有主题",
+    "general": "综合"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "正在加载编辑器"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "已屏蔽的域名",
+    "intro": "使用这些域名邮箱的用户无法登录或捐赠。",
+    "empty": "没有已屏蔽的域名。",
+    "blockForm.heading": "屏蔽域名",
+    "blockForm.domain": "域名",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "屏蔽",
+    "table.domain": "域名",
+    "table.blockedOn": "屏蔽时间",
+    "table.remove": "移除",
+    "unblock.title": "停止屏蔽 {{domain}}？",
+    "unblock.description": "使用此域名邮箱的用户将可以重新登录和捐赠。",
+    "unblock.confirm": "停止屏蔽"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "待审核的帖子",
+    "intro": "这些帖子被我们的分类器标记，或被举报。如果帖子没有问题，就批准它，它会保持可见，相关的举报也会被撤销。如果它违反规则，就拒绝它。被拒绝的论坛帖子会被删除，而拒绝主题的首帖会删除整个主题。其他被拒绝的帖子只有工作人员能看到。"
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "待审核的用户",
+    "intro": "这些用户被我们的分类器标记，或被举报。处于待审核状态的用户，所写的一切在其他人看来都显示为待定，直到你做出决定。如果他们真诚可信，就批准；如果他们在发垃圾信息或辱骂他人，就停用他们。"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong>发起了这个话题",
+    "replied": "<strong>{{handle}}</strong>回复了",
+    "repliesFromPeople": "来自 {{people}} 的 {{replies}}",
+    "replies_other": "{{formattedCount}} 条回复",
+    "people_other": "{{formattedCount}} 个人",
+    "moreReplies_other": "还有 {{formattedCount}} 条回复"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "正在检查的帖子",
+    "deletedPost": "已删除的帖子",
+    "posts": "帖子",
+    "replyToThisThread": "回复这个话题",
+    "locked": "这个话题已锁定",
+    "lockedForModerators": "这个话题已锁定，只有版主可以回复。"
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "关注这个话题",
+    "watchingThread": "正在关注话题",
+    "tipWatching": "你正在关注这个话题。点击取消关注。",
+    "tipNotWatching": "你还没有关注这个话题。点击关注。"
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "停止接收这个话题的邮件？",
+    "thread.description": "我们将不再通过邮件通知你此话题中的新帖子。",
+    "thread.unwatched": "你不会再收到关于这个话题的邮件。",
+    "category.title": "停止接收“{{categoryName}}”中新话题的邮件？",
+    "category.description": "当有人在“{{categoryName}}”中发起话题时，我们不再通过邮件通知你。",
+    "category.unwatched": "你不会再收到关于“{{categoryName}}”中新话题的任何邮件。",
+    "unwatch": "取消关注",
+    "keepWatching": "继续关注",
+    "invalidLink": "此取消关注链接已过期或无效。",
+    "failed": "我们无法停止发送邮件。请重试。"
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} 条未读或新话题"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "分类",
+    "allThreads": "所有话题",
+    "showingAllThreads": "显示所有话题",
+    "allThreadsDescription": "全部内容，按最新活动排序。",
+    "areaOf": "{{category}} 领域",
+    "allAreas": "所有领域",
+    "track": "轨道",
+    "anyTrack": "任意轨道",
+    "language": "语言",
+    "anyLanguage": "任意语言"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likeThisPost": "点赞这个帖子",
+    "unlikeThisPost": "取消点赞",
+    "saveFailed": "没能保存你的点赞，请重试。",
+    "likes_other": "{{count}} 个赞"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "回复 {{name}}",
+    "markedAsTheResolution": "已标记为解决方案",
+    "noLongerTheResolution": "不再是解决方案",
+    "moveThisPost": "移动这个帖子",
+    "openingPostStays": "首帖会留在它所属的主题里，因此无法移动"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "标记为解决方案",
+    "edit": "编辑",
+    "reply": "回复"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "已编辑 <when />"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "删除首帖会删除整个主题帖。此操作无法撤销。",
+    "thread.button": "删除主题帖",
+    "threadWithReplies.title": "删除这个主题帖？",
+    "threadWithReplies.description": "删除首帖会删除整个主题帖，它的所有回复也会一并删除。此操作无法撤销。",
+    "threadWithReplies.button": "删除主题帖和回复",
+    "othersOpeningPost.title": "删除这条帖子？",
+    "othersOpeningPost.description": "主题帖和它的回复都会保留，这条帖子会显示“本帖已被删除”。此操作无法撤销。",
+    "othersOpeningPost.button": "删除帖子",
+    "othersOpeningPostDeletesThread.title": "删除这条帖子？",
+    "othersOpeningPostDeletesThread.description": "其他人都没有能让别人看到的回复，所以这个主题帖也会一并删除。此操作无法撤销。",
+    "othersOpeningPostDeletesThread.button": "删除帖子",
+    "delete": "删除",
+    "deleteFailed": "无法删除，请重试。",
+    "postDeleted": "帖子已删除。",
+    "threadDeleted": "主题已删除。",
+    "reply.title": "删除这篇帖子？",
+    "reply.description": "这会将帖子从主题中移除，且无法撤销。",
+    "reply.button": "删除帖子",
+    "openingPost.title": "删除这篇帖子？",
+    "openingPost.description": "主题及其回复都会保留，你的帖子会显示“此帖子已被删除”。此操作无法撤销。",
+    "openingPost.button": "删除帖子",
+    "thread.title": "删除这个主题？"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "由<strong>{{handle}}</strong>编辑于 <when />",
+    "edits": "编辑记录",
+    "older": "较早的编辑",
+    "newer": "较新的编辑",
+    "position": "第 {{number}} 次编辑，共 {{total}} 次",
+    "version": "版本 {{number}}",
+    "currentVersion": "版本 {{number}}（当前）"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "你已举报本帖",
+    "flagForAModerator": "向版主举报",
+    "thanksTitle": "帖子已举报",
+    "thanks": "。谢谢，我们的版主会检查。"
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "举报这条帖子？",
+    "description": "版主检查期间，它会被隐藏。此操作无法撤销。",
+    "sending": "发送中…",
+    "flagPost": "举报帖子",
+    "whatsWrong": "它有什么问题？",
+    "reasons.spam": "垃圾信息或广告",
+    "reasons.rude": "粗鲁或无礼",
+    "reasons.offTopic": "离题或发错了地方",
+    "reasons.other": "其他原因",
+    "moreInfo": "更多信息",
+    "moreInfoOptional": "更多信息（可选）",
+    "detailsPlaceholder": "任何能帮到版主的信息",
+    "sendFailed": "举报发送失败，请重试。"
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "帖子已隐藏",
+    "beingChecked": "。版主检查期间，本帖已被隐藏。",
+    "deleted": "本帖已被删除",
+    "deleteThread": "删除主题帖"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "新主题",
+    "loading": "正在加载编辑器"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "编辑帖子",
+    "replyLabel": "回复编辑器",
+    "resize": "调整编辑器大小",
+    "loadingDraft": "正在加载草稿",
+    "discardEdit.title": "放弃对这篇帖子的修改？",
+    "discardEdit.description": "你对这篇帖子的修改将会丢失。",
+    "discardEdit.button": "放弃修改"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "面包屑"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "社区论坛"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "发布新主题"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "由<strong>{{handle}}</strong>解决",
+    "resolved": "已解决",
+    "markedAsResolvedBy": "由 {{handle}} 标记为已解决",
+    "goToTheResolution": "前往解决方案"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "已标记为解决方案",
+    "unmarkLabel": "已标记为解决方案。取消标记为解决方案",
+    "unmarkAsResolution": "取消标记为解决方案",
+    "noLongerTheResolution": "不再是解决方案"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "复制链接",
+    "copyLinkToPost": "复制这篇帖子的链接",
+    "linkCopied": "链接已复制！"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "排序主题",
+    "latest": "最新",
+    "top": "热门",
+    "unread": "未读",
+    "new": "新"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "置顶",
+    "locked": "已锁定",
+    "startedBy": "由 {{handle}} 发起",
+    "replies_other": "<value>{{formattedCount}}</value><label> 条回复</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> 次浏览</label>",
+    "lastPostBy": "最后由 {{handle}} 发表"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "新",
+    "unreadPosts_other": "{{count}} 条未读帖子"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "取消"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "在上下文中查看"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "发布于 <posted/>，被举报 <flagged/>",
+    "whyItWasFlagged": "为什么被举报",
+    "approve": "批准帖子",
+    "reject": "拒绝帖子",
+    "rejectTitle": "拒绝这个帖子？",
+    "cancel": "取消",
+    "disable.label": "禁用用户",
+    "disable.title": "禁用 {{handle}}？",
+    "disable.description": "他们将无法登录，他们写过的所有内容都会被隐藏。",
+    "rejectConsequence.hidden": "只有工作人员能看到。",
+    "rejectConsequence.deleted": "它将被删除，且无法撤销。",
+    "rejectConsequence.openingPostCleared": "这是主题帖。回复会保留，并显示“此帖已被删除”。此操作无法撤销。",
+    "rejectConsequence.threadDeleted": "没有其他人回复这个主题帖，因此整个主题都会被删除。此操作无法撤销。"
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "没有需要审核的帖子。",
+    "empty.user": "没有人需要审核。",
+    "stepThrough.post": "逐个查看帖子",
+    "stepThrough.user": "逐个查看用户",
+    "previous.post": "上一个帖子",
+    "previous.user": "上一个用户",
+    "next.post": "下一个帖子",
+    "next.user": "下一个用户",
+    "position": "第 {{current}} 个，共 {{total}} 个"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "举报",
+    "source.classifier": "分类器",
+    "source.system": "系统",
+    "reporterWithReason": "<profile>{{handle}}</profile>：{{reason}}",
+    "history": "{{reports}}，{{dismissed}}",
+    "reports_other": "{{formattedCount}} 条举报",
+    "dismissed": "{{formattedCount}} 条已忽略",
+    "noneDismissed": "无已忽略的举报",
+    "verdicts.spam": "垃圾信息",
+    "verdicts.abuse": "滥用",
+    "verdicts.inappropriate": "不当",
+    "verdicts.offtopic": "偏离主题",
+    "verdicts.flagged": "已标记",
+    "verdictWithScore": "{{verdict}}，{{percentage}}%"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "审核中",
+    "flagged": "已标记",
+    "inPurgatorySince": "审核中，<since/>",
+    "flaggedSince": "已标记，<since/>",
+    "stats.joined": "加入时间",
+    "stats.trust": "信任",
+    "stats.reputation": "声望",
+    "stats.posts": "帖子",
+    "trustLevels.untrusted": "未受信任",
+    "trustLevels.maturing": "信任建立中",
+    "trustLevels.trusted": "已受信任",
+    "otherRecentPosts_other": "{{formattedCount}} 篇其他近期帖子",
+    "moderationHistory": "审核历史",
+    "historyEntry": "<date/>：{{description}}，由 {{actor}}",
+    "approve.label": "永久批准用户",
+    "approve.title": "批准 {{handle}}？",
+    "approve.description": "该用户不会再被审核。",
+    "disable.label": "禁用用户",
+    "disable.title": "禁用 {{handle}}？",
+    "disable.description": "该用户将无法登录，其写过的所有内容都会被隐藏。",
+    "dismiss": "忽略标记",
+    "whatTriggeredTheReview": "触发审核的原因",
+    "somethingTheyWrote": "用户写的内容",
+    "posted": "发布于 <date/>",
+    "blockedByClassifier": "被我们的分类器阻止发送。"
   }
 }

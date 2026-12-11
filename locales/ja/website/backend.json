@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "ロック中のメンターリクエストが上限に達しています。別のリクエストを始める前に、1件を完了するか解除してください。",
       "mentor_request_comment_blank": "メンターに、どんなことを手伝ってほしいかを伝えてください。",
       "password_not_set": "アカウントにはまだパスワードが設定されていません。設定するには、サインアウトして、サインインページで「パスワードをお忘れですか？」を使ってください。",
-      "invalid_flair": "所持しているフレアだけを表示できます"
+      "invalid_flair": "所持しているフレアだけを表示できます",
+      "forum_category_moderators_only": "このカテゴリーでスレッドを立てられるのはモデレーターだけです。",
+      "forum_category_not_found": "スレッドのカテゴリーを選んでください。",
+      "forum_invalid_date": "日付はYYYY-MM-DDの形式で書いてください。",
+      "forum_invalid_draft_key": "下書きキーはnew-threadまたはreply-<thread id>にしてください。",
+      "forum_invalid_flag": "lockedとpinnedはtrueまたはfalseにしてください。",
+      "forum_invalid_locale": "Exercismが翻訳されている言語のひとつではありません。",
+      "forum_invalid_time": "edited_sinceはISO 8601形式の時刻にしてください。",
+      "forum_list_not_found": "そのスレッド一覧は存在しません。",
+      "forum_own_post_not_likeable": "自分の投稿にいいねはできません。",
+      "forum_post_deleted": "その投稿は削除されています。",
+      "forum_post_pending_moderation": "その投稿はモデレーション待ちです。",
+      "forum_post_not_deletable": "削除できるのは自分の投稿だけです。",
+      "forum_post_not_editable": "編集できるのは自分の投稿だけです。",
+      "forum_post_not_found": "この投稿が見つかりませんでした。",
+      "forum_post_not_in_thread": "その投稿はこのスレッドへの返信ではありません。",
+      "forum_post_not_reportable": "この投稿は通報できません。",
+      "forum_report_limit_reached": "本日の通報回数の上限に達しました。",
+      "forum_moderator_required": "これを行えるのはモデレーターだけです。",
+      "forum_move_to_same_thread": "投稿の移動先となる別のスレッドを選んでください。",
+      "forum_opening_post_not_movable": "最初の投稿はスレッドから切り離せないため、移動できません。",
+      "forum_preview_too_long": "この投稿は長すぎるためプレビューできません。",
+      "forum_resolution_not_markable": "解決済みにできるのは、スレッドの作成者かモデレーターだけです。",
+      "forum_thread_locked": "このスレッドはロックされているため、新しい返信はできません。",
+      "forum_thread_has_replies": "他の人の返信があるため、このスレッドは削除できません。",
+      "forum_thread_not_deletable": "削除できるのは自分のスレッドだけです。",
+      "forum_thread_not_found": "このスレッドが見つかりませんでした。",
+      "uploaded_image_missing": "アップロードするファイルを添付してください。",
+      "uploaded_image_invalid": "アップロードできるのはファイルだけです。",
+      "conversation_not_allowed": "これらの相手とは会話を始められません。",
+      "conversation_not_found": "この会話が見つかりませんでした。",
+      "conversation_invalid_time": "時刻は2026-12-11T09:00:00Zのように、ISO 8601形式で書いてください。",
+      "conversation_recipients_not_found": "選んだ相手を全員見つけることができませんでした。ハンドルを確認してください。",
+      "conversation_message_not_found": "このメッセージが見つかりませんでした。",
+      "conversation_message_not_own": "変更できるのは自分のメッセージだけです。",
+      "conversation_preview_too_long": "このメッセージは長すぎるためプレビューできません。",
+      "forum_unwatch_token_invalid": "このウォッチ解除リンクは無効です。",
+      "invalid_renderer": "このMarkdownレンダラーは認識されません。"
     }
   },
   "components": {
@@ -146,8 +183,10 @@
         "your_journey": "学習の記録",
         "settings": "設定",
         "maintaining": "メンテナンス",
-        "sign_out": "ログアウト"
-      }
+        "sign_out": "ログアウト",
+        "messages": "メッセージ"
+      },
+      "unread_conversations": "未読の会話"
     },
     "nav_submenus": {
       "learn": {
@@ -2358,7 +2397,11 @@
     "email_on_mentor_timed_out_discussion_notification": "メンターが返信しなかったためにディスカッションがタイムアウトしたときにメールを受け取る",
     "email_on_student_replied_to_discussion_notification": "自分がメンタリングしているディスカッションに生徒が返信したときにメールを受け取る",
     "email_on_student_finished_discussion_notification": "自分がメンタリングしているディスカッションを生徒が終了したときにメールを受け取る",
-    "email_on_student_added_iteration_notification": "自分がメンタリングしている解答に生徒がイテレーションを追加したときにメールを受け取る"
+    "email_on_student_added_iteration_notification": "自分がメンタリングしている解答に生徒がイテレーションを追加したときにメールを受け取る",
+    "email_on_forum_thread_notification": "ウォッチしているフォーラムカテゴリーの新しいスレッドをメールで受け取る",
+    "email_on_forum_post_notification": "ウォッチしているフォーラムスレッドの新しい投稿をメールで受け取る",
+    "email_on_forum_mention_notification": "フォーラムで誰かが自分にメンションしたときにメールで受け取る",
+    "email_on_conversation_message_notification": "誰かからプライベートメッセージが届いたらメールで知らせる"
   },
   "serializers": {
     "track_for_select": {
@@ -2491,6 +2534,9 @@
     },
     "automation_feedback_editor": {
       "1": "<strong>%{exercise_title}</strong>の自動フィードバックを編集しました\n"
+    },
+    "forum_help": {
+      "1": "<strong>フォーラム</strong>で行き詰まった人の助けになりました\n"
     }
   },
   "dashboard": {
@@ -3546,6 +3592,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>そろそろメンタリングを受けてみませんか？</strong>メンターと一緒に学ぶことは、知識を大きく高める素晴らしい方法です。しかも完全に無料です。まずは解答を1つ選んで始めましょう。\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong>からメッセージが届きました\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong>が<strong>%{category_name}</strong>で「<strong>%{thread_title}</strong>」という新しいスレッドを立てました\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong>が「<strong>%{thread_title}</strong>」に投稿しました\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong>が「<strong>%{thread_title}</strong>」でメンションしました\n"
     }
   },
   "perks": {
@@ -3594,6 +3652,9 @@
       "doorkeeper/application": {
         "name": "名前",
         "redirect_uri": "リダイレクトURI"
+      },
+      "forum/post": {
+        "content_markdown": "投稿内容"
       }
     },
     "errors": {
@@ -3610,6 +3671,24 @@
             },
             "scopes": {
               "not_match_configured": "はサーバーに設定されているものと一致しません。"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "スレッドのトラックに属している必要があります"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "を添付してください",
+              "not_an_image": "はPNG、JPEG、GIF、WebP、SVGのいずれかの画像にしてください",
+              "too_big": "は5MB未満にしてください",
+              "invalid_svg": "は有効なSVG画像にしてください",
+              "svg_too_complex": "は変換できないほど複雑なSVG画像です"
             }
           }
         }
@@ -4301,6 +4380,35 @@
       "title": "生徒のディスカッションがタイムアウトしました",
       "subject": "生徒からの返信がなかったため、メンタリングセッションがタイムアウトしました。",
       "body_markdown": "%{user_handle}さん、こんにちは。\n\n%{track_title}トラックの%{exercise_title}に対する生徒（%{student_handle}）の解答についてのディスカッションが、タイムアウトしました。\n\n[ディスカッションを見る](%{discussion_url})\n"
+    },
+    "forum_post": {
+      "why": "このスレッドをウォッチしているため、このメールが届いています。",
+      "batching": "ほかの方からの返信が増えても、スレッドを読んでいただくまで、この件について再度メールをお送りすることはありません。",
+      "title": "新しい投稿",
+      "subject": "「%{thread_title}」に新しい投稿",
+      "intro": "%{author_handle}さんが「%{thread_title}」に投稿しました"
+    },
+    "forum_mention": {
+      "title": "メンションされました",
+      "subject": "%{author_handle}が“%{thread_title}”でメンションしました",
+      "intro": "%{author_handle}が“%{thread_title}”でメンションしました",
+      "why": "%{author_handle}がフォーラムでメンションしたため、このメールが届いています。"
+    },
+    "forum_email": {
+      "view_thread": "スレッドを見る",
+      "unwatch": "ウォッチを解除"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle}からメッセージが届きました",
+      "subject": "%{sender_handle}からExercismでメッセージが届きました",
+      "intro_markdown": "こんにちは、%{user_handle}。%{sender_handle}からメッセージが届きました：",
+      "reply_markdown": "[Exercismで読んで返信する](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "新しいスレッド",
+      "subject": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
+      "intro": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
+      "why": "このメールが届くのは、フォーラムで「%{category_name}」をウォッチしているためです。新しいスレッドができるたびに、1回だけメールをお送りします。"
     }
   },
   "favorites": {
@@ -4375,8 +4483,8 @@
         "alt": "%{title}のフレア",
         "insider": "ExercismのInsider",
         "lifetime_insider": "生涯Insider",
-        "founder": "創設者",
-        "staff": "スタッフ",
+        "founder": "Exercismの創設者",
+        "staff": "Exercismのスタッフ",
         "top_oss_contributor": "トップOSSコントリビューター",
         "moderator": "モデレーター",
         "supermentor": "スーパーメンター"
@@ -4508,6 +4616,185 @@
       "more_warnings": {
         "other": "…ほかに%{count}件の警告があります。"
       }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "お知らせと舞台裏",
+        "programming": "プログラミング",
+        "support": "バグ・問題・質問",
+        "support_questions": "質問",
+        "support_translation": "翻訳",
+        "support_accessibility": "アクセシビリティ",
+        "support_content": "演習とコンテンツ",
+        "support_account": "アカウント",
+        "support_other": "その他",
+        "building": "Exercismの開発",
+        "building_maintainer_admins": "メンテナーの管理者",
+        "building_moderators": "モデレーター",
+        "off_topic": "雑談",
+        "bootcamp": "ブートキャンプ"
+      },
+      "descriptions": {
+        "announcements": "Exercismチームからのニュースとアップデート。",
+        "programming": "演習で行き詰まったとき、解答について話したいとき、言語を学んでいるとき。",
+        "support": "Exercismのどこかが壊れているとき、または使い方について質問があるとき。",
+        "support_questions": "Exercismの使い方について。ダークモードがあるかどうかなど。",
+        "support_translation": "Exercismの翻訳について、また翻訳に関する問題について。",
+        "support_accessibility": "見えにくい、読みにくい、使いにくいところがあるとき。",
+        "support_content": "演習、コンセプト、ドキュメントの誤りについて。",
+        "support_account": "ログイン、設定、プロフィールについて。",
+        "support_other": "その他の問題について。",
+        "building": "トラック、演習、ツール、翻訳、ウェブサイトについて。",
+        "building_maintainer_admins": "Exercismのメンテナー管理者向けです。",
+        "building_moderators": "Exercismのモデレーター向けです。",
+        "off_topic": "それ以外のすべて。",
+        "bootcamp": "Exercismブートキャンプに参加した人向けです。"
+      }
+    },
+    "name": "フォーラム",
+    "title": "%{heading} | Exercism",
+    "general_track": "一般",
+    "threads": {
+      "index": {
+        "meta_description": "質問したり、学んでいることを共有したり、Exercismのコミュニティと交流したりしましょう。",
+        "all_threads": "すべてのスレッド",
+        "track_description": "Exercismのコミュニティフォーラム、%{categories}の%{about}。%{category_description}",
+        "about_exercise": "%{track}トラックの%{exercise}演習についてのスレッド",
+        "about_track": "%{track}についてのスレッド",
+        "about_no_track": "特定のトラックに関するものではないスレッド",
+        "locale_description": "Exercismのコミュニティフォーラムにある、%{language}についてのスレッドです。%{category_description}"
+      },
+      "new": {
+        "heading": "新しいスレッド"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "返信"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "フォーラムを検索"
+      }
+    }
+  },
+  "conversations": {
+    "copy": {
+      "delete_message": {
+        "title": "このメッセージを削除しますか？",
+        "description": "会話に参加している全員から削除されます。この操作は取り消せません。",
+        "button": "メッセージを削除"
+      },
+      "reply_label": "返信内容",
+      "reply_placeholder": "返信を書きましょう。Markdownが使えます。",
+      "send": "送信",
+      "send_hint": "Ctrl+Enterまたは⌘+Enterで送信できます。",
+      "save_hint": "Ctrl+Enterまたは⌘+Enterで保存できます。",
+      "discard_reply": {
+        "title": "返信を破棄しますか？",
+        "description": "書きかけの内容は失われます。",
+        "keep": "書き続ける",
+        "discard": "破棄する"
+      },
+      "error": "うまくいきませんでした。もう一度お試しください。",
+      "new_conversation": {
+        "button": "新しい会話を始める",
+        "button_short": "新規作成",
+        "cannot_start": "すべての人の安全のため、会話を始められるのは信頼度の高いユーザーだけです。",
+        "title": "新しい会話",
+        "who_admin": "Exercismのアカウントを持つ人なら誰にでもメッセージを送れます。メッセージは二人だけのやり取りになります。",
+        "who_super_trusted": "Exercismのアカウントを持つ人なら誰にでもメッセージを送れます。メッセージは二人だけのやり取りになります。",
+        "search_label": "誰にメッセージを送りますか？",
+        "search_placeholder": "ハンドルで検索",
+        "no_matches": "その文字列で始まるハンドルを持つ、メッセージを送れる相手は見つかりませんでした。",
+        "remove_person": "%{handle}を削除",
+        "message_label": "メッセージ",
+        "message_placeholder": "メッセージを書きましょう。Markdownが使えます。",
+        "start": "会話を始める",
+        "existing_conversation": "%{handles}とはすでに会話があります。メッセージはその会話に追加されます。その会話に移動するには、%{link}。",
+        "existing_conversation_link": "こちらをクリック"
+      },
+      "title": "プライベートメッセージ",
+      "back_to_list": "すべての会話",
+      "search_label": "会話を検索",
+      "search_no_matches": "一致するものが見つかりません",
+      "clear_search": "検索をクリア",
+      "load_earlier": "以前のメッセージを読み込む",
+      "loading_earlier": "以前のメッセージを読み込み中…",
+      "jump_to_latest": "最新へ移動",
+      "jump_to_top": "先頭へ移動",
+      "message_count": "%{count}件のメッセージ",
+      "message_count_one": "%{count}件のメッセージ",
+      "empty": "まだメッセージはありません",
+      "empty_text": "誰かからメッセージが届くと、その相手との会話がここに表示されます。",
+      "empty_text_can_start": "「新しい会話」から会話を始めるか、誰かからメッセージが届くのを待ちましょう。",
+      "unread": "未読のメッセージ",
+      "muted": "ミュート中",
+      "mute": "ミュート",
+      "unmute": "ミュートを解除",
+      "muted_explanation": "この会話に関するメールは届かず、未読として表示されることもありません。",
+      "unmuted_explanation": "この会話に新しいメッセージが届くと、メールで通知されます。",
+      "started_by": "%{handle}が開始",
+      "conversation_with": "会話の参加者",
+      "you_in_list": "自分",
+      "and": "と",
+      "and_others": "ほか%{count}人",
+      "you": "自分",
+      "new_messages": "新しいメッセージ",
+      "new_count": "新着%{count}件",
+      "no_messages": "この会話にはメッセージがありません。",
+      "edited": "編集済み",
+      "edit": "編集",
+      "delete": "削除",
+      "save": "保存",
+      "cancel": "キャンセル"
+    },
+    "index": {
+      "meta_title": "メッセージ | Exercism",
+      "meta_description": "Exercismでのプライベートな会話。"
+    },
+    "show": {
+      "meta_title": "%{handles}とのメッセージ | Exercism",
+      "meta_description": "Exercismでのプライベートな会話。"
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "投稿",
+      "mentoring_request": "メンタリングリクエスト",
+      "mentoring_post": "メンタリングの投稿",
+      "solution_comment": "解答へのコメント",
+      "forum_post": "フォーラムの投稿"
+    },
+    "contexts": {
+      "mentoring_request": "%{track}の%{exercise}についてのメンタリングリクエスト",
+      "first_reply": "%{track}の%{exercise}についての%{student}のメンタリングリクエストへの最初の返信",
+      "mentoring_post": "%{track}の%{exercise}について%{recipient}へのメンタリングの投稿",
+      "solution_comment": "%{track}の%{exercise}に対する%{owner}の解答へのコメント",
+      "forum_post": "「%{title}」へのフォーラムの投稿"
+    },
+    "actions": {
+      "none": "制限を解除しました",
+      "purgatory": "一時保留にしました",
+      "approved": "承認しました",
+      "disabled": "無効にしました",
+      "content_flagged": "投稿にフラグを付けました",
+      "content_approved": "投稿を承認しました",
+      "content_rejected": "投稿を却下しました",
+      "dismissed": "通報を却下しました"
+    },
+    "messages": {
+      "domain_blocked": "%{domain}をブロックしました。",
+      "domain_unblocked": "%{domain}のブロックを解除しました。",
+      "post_approved": "その投稿を承認しました。",
+      "post_rejected": "その投稿を却下しました。",
+      "item_dismissed": "その項目を却下しました。",
+      "user_approved": "%{handle}を承認しました。",
+      "user_disabled": "%{handle}を無効にしました。",
+      "user_reversed": "%{handle}は通常の状態に戻りました。"
     }
   }
 }

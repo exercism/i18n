@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "لقد وصلت بالفعل إلى الحد الأقصى لطلبات الإرشاد المقفلة. أنهِ أحدها أو حرّره قبل بدء طلب آخر.",
       "mentor_request_comment_blank": "من فضلك أخبر مرشدك بما تريد المساعدة فيه.",
       "password_not_set": "لا يحتوي حسابك على كلمة مرور بعد. لتعيين واحدة، سجّل الخروج واستخدم \"هل نسيت كلمة المرور؟\" في صفحة تسجيل الدخول.",
-      "invalid_flair": "يمكنك فقط عرض العلامة المميزة التي تملكها"
+      "invalid_flair": "يمكنك فقط عرض العلامة المميزة التي تملكها",
+      "forum_category_moderators_only": "لا يمكن إلا للمشرفين بدء مواضيع في هذا التصنيف.",
+      "forum_category_not_found": "اختر تصنيفًا لموضوعك.",
+      "forum_invalid_date": "يجب كتابة التواريخ بالصيغة YYYY-MM-DD.",
+      "forum_invalid_draft_key": "يجب أن يكون مفتاح المسودة `new-thread` أو `reply-<thread id>`",
+      "forum_invalid_flag": "يجب أن تكون قيمتا `locked` و`pinned` إما `true` أو `false`.",
+      "forum_invalid_locale": "هذه ليست إحدى اللغات التي تُترجم إليها Exercism.",
+      "forum_invalid_time": "يجب أن تكون قيمة `edited_since` وقتًا بصيغة ISO 8601.",
+      "forum_list_not_found": "قائمة المواضيع هذه غير موجودة.",
+      "forum_own_post_not_likeable": "لا يمكنك الإعجاب بمشاركتك",
+      "forum_post_deleted": "تم حذف هذه المشاركة.",
+      "forum_post_pending_moderation": "هذه المشاركة قيد الإشراف.",
+      "forum_post_not_deletable": "لا يمكنك حذف إلا مشاركاتك.",
+      "forum_post_not_editable": "لا يمكنك تعديل إلا مشاركاتك.",
+      "forum_post_not_found": "تعذّر العثور على هذه المشاركة",
+      "forum_post_not_in_thread": "هذه المشاركة ليست ردًّا في هذا الموضوع.",
+      "forum_post_not_reportable": "لا يمكنك الإبلاغ عن هذه المشاركة.",
+      "forum_report_limit_reached": "لقد بلغت الحد الأقصى للإبلاغات اليوم.",
+      "forum_moderator_required": "لا يمكن إلا للمشرفين فعل ذلك.",
+      "forum_move_to_same_thread": "اختر موضوعًا آخر لنقل المشاركات إليه.",
+      "forum_opening_post_not_movable": "تبقى المشاركة الافتتاحية مع موضوعها، لذا لا يمكن نقلها.",
+      "forum_preview_too_long": "هذه المشاركة أطول من أن تُعرض معاينة.",
+      "forum_resolution_not_markable": "لا يمكن إلا لكاتب الموضوع أو أحد المشرفين تحديد حل.",
+      "forum_thread_locked": "هذا الموضوع مغلق، لذا لا يمكن إضافة ردود جديدة إليه.",
+      "forum_thread_has_replies": "لا يمكنك حذف هذا الموضوع لأن آخرين قد ردّوا عليه.",
+      "forum_thread_not_deletable": "لا يمكنك حذف إلا مواضيعك.",
+      "forum_thread_not_found": "تعذّر العثور على هذا الموضوع",
+      "uploaded_image_missing": "يُرجى إرفاق ملف لرفعه",
+      "uploaded_image_invalid": "يجب أن يكون المرفوع ملفًا",
+      "conversation_not_allowed": "لا يمكنك بدء محادثة مع هؤلاء الأشخاص.",
+      "conversation_not_found": "تعذّر العثور على هذه المحادثة",
+      "conversation_invalid_time": "يجب كتابة الأوقات بصيغة ISO 8601، مثل 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "لم نعثر على كل من اخترتهم. يُرجى التحقق من معرّفات المستخدمين.",
+      "conversation_message_not_found": "تعذّر العثور على هذه الرسالة",
+      "conversation_message_not_own": "لا يمكنك تغيير إلا رسائلك.",
+      "conversation_preview_too_long": "هذه الرسالة أطول من أن تُعرض معاينة.",
+      "forum_unwatch_token_invalid": "رابط إلغاء المتابعة هذا غير صالح.",
+      "invalid_renderer": "عارض markdown هذا غير معروف"
     }
   },
   "components": {
@@ -251,8 +288,10 @@
         "your_journey": "رحلتك",
         "settings": "الإعدادات",
         "maintaining": "الصيانة",
-        "sign_out": "تسجيل الخروج"
-      }
+        "sign_out": "تسجيل الخروج",
+        "messages": "الرسائل"
+      },
+      "unread_conversations": "محادثات غير مقروءة"
     },
     "about_nav": {
       "about_exercism": "عن Exercism",
@@ -1074,7 +1113,11 @@
     "email_on_student_timed_out_discussion_notification": "تنتهي مهلة نقاش بسبب عدم ردّ الطالب",
     "email_on_mentor_timed_out_discussion_notification": "تنتهي مهلة نقاش بسبب عدم ردّ المرشد",
     "email_on_student_replied_to_discussion_notification": "يردّ طالب على نقاش أرشده",
-    "email_on_student_finished_discussion_notification": "ينهي طالب نقاشًا أرشده"
+    "email_on_student_finished_discussion_notification": "ينهي طالب نقاشًا أرشده",
+    "email_on_forum_thread_notification": "أرسل إليّ بريدًا إلكترونيًا عن المواضيع الجديدة في تصنيفات المنتدى التي أتابعها",
+    "email_on_forum_post_notification": "أرسل إليّ بريدًا إلكترونيًا عن المشاركات الجديدة في مواضيع المنتدى التي أتابعها",
+    "email_on_forum_mention_notification": "أرسل إليّ بريدًا إلكترونيًا عندما يذكرني أحدهم في المنتدى",
+    "email_on_conversation_message_notification": "راسلني بالبريد الإلكتروني عندما يرسل لي أحدهم رسالة خاصة"
   },
   "doorkeeper": {
     "applications": {
@@ -1568,6 +1611,18 @@
     },
     "expired_premium": {
       "1": "انتهت صلاحية عضويتك في Exercism Premium.\n"
+    },
+    "conversation_message": {
+      "1": "وصلتك رسالة من <strong>%{sender_handle}</strong>\n"
+    },
+    "forum_thread": {
+      "1": "بدأ <strong>%{author_handle}</strong> موضوعًا جديدًا بعنوان “<strong>%{thread_title}</strong>” في <strong>%{category_name}</strong>\n"
+    },
+    "forum_post": {
+      "1": "كتب <strong>%{author_handle}</strong> في “<strong>%{thread_title}</strong>”\n"
+    },
+    "forum_mention": {
+      "1": "أشار إليك <strong>%{author_handle}</strong> في “<strong>%{thread_title}</strong>”\n"
     }
   },
   "tracks": {
@@ -3677,6 +3732,9 @@
     },
     "arbitrary": {
       "1": "%{reason}\n"
+    },
+    "forum_help": {
+      "1": "ساعدت شخصًا على تجاوز مشكلته <strong>في المنتدى</strong>\n"
     }
   },
   "activerecord": {
@@ -3684,6 +3742,9 @@
       "doorkeeper/application": {
         "name": "الاسم",
         "redirect_uri": "URI لإعادة التوجيه"
+      },
+      "forum/post": {
+        "content_markdown": "منشورك"
       }
     },
     "errors": {
@@ -3700,6 +3761,24 @@
             },
             "scopes": {
               "not_match_configured": "لا يتطابق مع تلك المُهيّأة على الخادم."
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "يجب أن ينتمي إلى مسار الموضوع"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "يجب إرفاق الملف",
+              "not_an_image": "يجب أن يكون ملف صورة بصيغة PNG أو JPEG أو GIF أو WebP أو SVG",
+              "too_big": "يجب أن يكون أصغر من 5MB",
+              "invalid_svg": "يجب أن يكون صورة SVG صالحة",
+              "svg_too_complex": "صورة SVG معقدة جدًا بحيث يتعذر علينا تحويلها"
             }
           }
         }
@@ -4423,11 +4502,11 @@
       "profile_link_title": "رابط إلى الملف الشخصي لـ %{handle}",
       "flair": {
         "alt": "زينة %{title}",
-        "insider": "أحد أعضاء Insiders في Exercism",
+        "insider": "عضو Insiders",
         "lifetime_insider": "عضو Insiders مدى الحياة",
-        "founder": "مؤسس",
-        "staff": "فريق العمل",
-        "top_oss_contributor": "من أبرز المساهمين في المصادر المفتوحة",
+        "founder": "مؤسس Exercism",
+        "staff": "فريق عمل Exercism",
+        "top_oss_contributor": "من أبرز المساهمين",
         "moderator": "مشرف",
         "supermentor": "Supermentor"
       }
@@ -4602,6 +4681,35 @@
       "title": "انتهت مهلة مناقشة طالبك",
       "subject": "انتهت مهلة جلسة الإرشاد الخاصة بك بسبب عدم ردّ الطالب.",
       "body_markdown": "مرحبًا %{user_handle}،\n\nانتهت مهلة المناقشة مع طالبك (%{student_handle}) حول حلّه لتمرين %{exercise_title} على مسار %{track_title}.\n\n[اذهب إلى المناقشة](%{discussion_url})\n"
+    },
+    "forum_post": {
+      "why": "تصلك هذا البريد لأنك تتابع هذا الموضوع.",
+      "batching": "إذا ردّ المزيد من الأشخاص، فسننتظر حتى تقرأ الموضوع قبل أن نرسل إليك بريدًا بشأنه مرة أخرى.",
+      "title": "منشور جديد",
+      "subject": "منشور جديد في «%{thread_title}»",
+      "intro": "%{author_handle} نشر في «%{thread_title}»"
+    },
+    "forum_mention": {
+      "title": "تمت الإشارة إليك",
+      "subject": "أشار إليك %{author_handle} في «%{thread_title}»",
+      "intro": "أشار إليك %{author_handle} في «%{thread_title}»",
+      "why": "تصلك هذا البريد لأن %{author_handle} أشار إليك في المنتدى."
+    },
+    "forum_email": {
+      "view_thread": "عرض الموضوع",
+      "unwatch": "إلغاء المتابعة"
+    },
+    "conversation_message": {
+      "title": "وصلتك رسالة من %{sender_handle}",
+      "subject": "وصلتك رسالة من %{sender_handle} على Exercism",
+      "intro_markdown": "مرحبًا %{user_handle}، وصلتك رسالة من %{sender_handle}:",
+      "reply_markdown": "[اقرأ الرسالة وردّ عليها على Exercism](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "موضوع جديد",
+      "subject": "%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في %{category_name}",
+      "intro": "%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في %{category_name}",
+      "why": "تصلك هذه الرسالة لأنك تتابع «%{category_name}» في المنتدى. نرسل إليك رسالة واحدة عن كل موضوع جديد فيه."
     }
   },
   "premium_mailer": {
@@ -4863,6 +4971,185 @@
         "many": "…و%{count} تحذيرًا آخر.",
         "other": "…و%{count} تحذير آخر."
       }
+    }
+  },
+  "conversations": {
+    "copy": {
+      "delete_message": {
+        "title": "أحذف هذه الرسالة؟",
+        "description": "ستُحذف لكل من في المحادثة. لا يمكن التراجع عن هذا.",
+        "button": "احذف الرسالة"
+      },
+      "reply_label": "ردّك",
+      "reply_placeholder": "اكتب ردًّا. يمكنك استخدام Markdown.",
+      "send": "إرسال",
+      "send_hint": "اضغط Ctrl+Enter أو ⌘+Enter للإرسال.",
+      "save_hint": "اضغط Ctrl+Enter أو ⌘+Enter للحفظ.",
+      "discard_reply": {
+        "title": "أتريد تجاهل ردّك؟",
+        "description": "سيضيع ما كتبته.",
+        "keep": "واصل الكتابة",
+        "discard": "تجاهل"
+      },
+      "error": "لم ينجح ذلك. يُرجى المحاولة مرة أخرى.",
+      "new_conversation": {
+        "button": "ابدأ محادثة جديدة",
+        "button_short": "ابدأ جديدة",
+        "cannot_start": "حرصًا على سلامة الجميع، لا يمكن إلا للمستخدمين الموثوقين بدء محادثات.",
+        "title": "محادثة جديدة",
+        "who_admin": "يمكنك مراسلة أي شخص لديه حساب على Exercism. وستكون الرسائل خاصة بينكما.",
+        "who_super_trusted": "يمكنك مراسلة أي شخص لديه حساب على Exercism. وستكون الرسائل خاصة بينكما.",
+        "search_label": "من تريد مراسلته؟",
+        "search_placeholder": "ابحث باسم المستخدم",
+        "no_matches": "لا أحد ممن يمكنك مراسلتهم لديه اسم مستخدم يبدأ بهذا.",
+        "remove_person": "أزل %{handle}",
+        "message_label": "الرسالة",
+        "message_placeholder": "اكتب رسالتك. يمكنك استخدام Markdown.",
+        "start": "ابدأ المحادثة",
+        "existing_conversation": "لديك بالفعل محادثة مع %{handles}. ستُضاف رسالتك إلى تلك المحادثة. %{link} للانتقال إلى تلك المحادثة بدلًا من ذلك.",
+        "existing_conversation_link": "اضغط هنا"
+      },
+      "title": "رسائلك الخاصة",
+      "back_to_list": "كل المحادثات",
+      "search_label": "ابحث في المحادثات",
+      "search_no_matches": "لم يتم العثور على نتائج مطابقة",
+      "clear_search": "مسح البحث",
+      "load_earlier": "تحميل الرسائل الأقدم",
+      "loading_earlier": "جارٍ تحميل الرسائل الأقدم…",
+      "jump_to_latest": "انتقل إلى الأحدث",
+      "jump_to_top": "انتقل إلى الأعلى",
+      "message_count": "%{count} رسائل",
+      "message_count_one": "%{count} رسالة",
+      "empty": "لا توجد رسائل بعد",
+      "empty_text": "عندما يرسل إليك أحدهم رسالة، ستظهر محادثتك معه هنا.",
+      "empty_text_can_start": "ابدأ محادثة عبر «محادثة جديدة»، أو انتظر حتى يراسلك أحدهم.",
+      "unread": "رسائل غير مقروءة",
+      "muted": "مكتومة",
+      "mute": "اكتم",
+      "unmute": "ألغِ الكتم",
+      "muted_explanation": "لن تصلك رسائل بريد إلكتروني عن هذه المحادثة، ولن تظهر على أنها غير مقروءة.",
+      "unmuted_explanation": "ستصلك رسائل بريد إلكتروني عن الرسائل الجديدة في هذه المحادثة.",
+      "started_by": "بدأها %{handle}",
+      "conversation_with": "محادثة بين",
+      "you_in_list": "أنت",
+      "and": "و",
+      "and_others": "و%{count} آخرين",
+      "you": "أنت",
+      "new_messages": "رسائل جديدة",
+      "new_count": "%{count} جديدة",
+      "no_messages": "لا توجد رسائل في هذه المحادثة.",
+      "edited": "معدّلة",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "save": "حفظ",
+      "cancel": "إلغاء"
+    },
+    "index": {
+      "meta_title": "الرسائل | Exercism",
+      "meta_description": "محادثاتك الخاصة على Exercism."
+    },
+    "show": {
+      "meta_title": "رسائل مع %{handles} | Exercism",
+      "meta_description": "محادثة خاصة على Exercism."
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "الإعلانات وما يجري خلف الكواليس",
+        "programming": "البرمجة",
+        "support": "Bug والمشكلات والأسئلة",
+        "support_questions": "الأسئلة",
+        "support_translation": "الترجمة",
+        "support_accessibility": "إمكانية الوصول",
+        "support_content": "التمارين والمحتوى",
+        "support_account": "الحساب",
+        "support_other": "أخرى",
+        "building": "بناء Exercism",
+        "building_maintainer_admins": "مسؤولو الصيانة",
+        "building_moderators": "المشرفون",
+        "off_topic": "خارج الموضوع",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "أخبار وتحديثات من فريق Exercism.",
+        "programming": "التعثر عند تمرين، أو مناقشة حل، أو تعلم لغة.",
+        "support": "شيء ما في Exercism لا يعمل، أو لديك سؤال عن كيفية استخدامه.",
+        "support_questions": "كيفية استخدام Exercism، مثل ما إذا كان هناك وضع داكن.",
+        "support_translation": "ترجمة Exercism، والمشكلات المتعلقة بالترجمات.",
+        "support_accessibility": "شيء يصعب رؤيته أو قراءته أو استخدامه.",
+        "support_content": "أخطاء في التمارين والمفاهيم والتوثيق.",
+        "support_account": "تسجيل الدخول والإعدادات وملفك الشخصي.",
+        "support_other": "أي مشكلة أخرى.",
+        "building": "المسارات والتمارين والأدوات والترجمة والموقع الإلكتروني.",
+        "building_maintainer_admins": "مخصص لمسؤولي الصيانة في Exercism.",
+        "building_moderators": "مخصص لمشرفي Exercism.",
+        "off_topic": "كل ما عدا ذلك.",
+        "bootcamp": "لمن شاركوا في Bootcamp على Exercism."
+      }
+    },
+    "name": "المنتدى",
+    "title": "%{heading} | Exercism",
+    "general_track": "عام",
+    "threads": {
+      "index": {
+        "meta_description": "اطرح أسئلتك، وشارك ما تتعلمه، وتحدث مع مجتمع Exercism.",
+        "all_threads": "كل المواضيع",
+        "track_description": "%{about} في %{categories}، على منتدى مجتمع Exercism. %{category_description}",
+        "about_exercise": "مواضيع عن تمرين %{exercise} في مسار %{track}",
+        "about_track": "مواضيع عن %{track}",
+        "about_no_track": "مواضيع لا تتعلق بمسار معين",
+        "locale_description": "مواضيع حول %{language} في منتدى مجتمع Exercism. %{category_description}"
+      },
+      "new": {
+        "heading": "موضوع جديد"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "رد"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "ابحث في المنتدى"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "منشور",
+      "mentoring_request": "طلب إرشاد",
+      "mentoring_post": "منشور إرشادي",
+      "solution_comment": "تعليق على حل",
+      "forum_post": "منشور في المنتدى"
+    },
+    "contexts": {
+      "mentoring_request": "طلب إرشاد في مسار %{track}: %{exercise}",
+      "first_reply": "أول رد على طلب إرشاد %{student} في مسار %{track}: %{exercise}",
+      "mentoring_post": "منشور إرشادي إلى %{recipient} في مسار %{track}: %{exercise}",
+      "solution_comment": "تعليق على حل %{owner} في مسار %{track}: %{exercise}",
+      "forum_post": "منشور في المنتدى داخل “%{title}”"
+    },
+    "actions": {
+      "none": "أزال القيود",
+      "purgatory": "وُضع في حالة الانتظار",
+      "approved": "تمت الموافقة",
+      "disabled": "تم التعطيل",
+      "content_flagged": "أبلغ عن منشور",
+      "content_approved": "وافق على منشور",
+      "content_rejected": "رفض منشورًا",
+      "dismissed": "تجاهل بلاغًا"
+    },
+    "messages": {
+      "domain_blocked": "تم حظر %{domain} الآن.",
+      "domain_unblocked": "تم رفع الحظر عن %{domain}.",
+      "post_approved": "تمت الموافقة على ذلك المنشور.",
+      "post_rejected": "تم رفض ذلك المنشور.",
+      "item_dismissed": "تم تجاهل ذلك العنصر.",
+      "user_approved": "تمت الموافقة على %{handle}.",
+      "user_disabled": "تم تعطيل %{handle} الآن.",
+      "user_reversed": "عاد %{handle} إلى وضعه الطبيعي."
     }
   }
 }

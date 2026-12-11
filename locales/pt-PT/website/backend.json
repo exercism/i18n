@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "Já tens o número máximo de pedidos de mentoria bloqueados. Termina ou liberta um antes de começares outro.",
       "mentor_request_comment_blank": "Diz ao teu mentor em que gostarias de receber ajuda.",
       "password_not_set": "A tua conta ainda não tem palavra-passe. Para definires uma, termina sessão e usa «Esqueceste-te da palavra-passe?» na página de início de sessão.",
-      "invalid_flair": "Só podes mostrar um flair que tenhas"
+      "invalid_flair": "Só podes mostrar um flair que tenhas",
+      "forum_category_moderators_only": "Só os moderadores podem iniciar tópicos nesta categoria.",
+      "forum_category_not_found": "Escolhe uma categoria para o teu tópico.",
+      "forum_invalid_date": "As datas devem ser escritas como YYYY-MM-DD.",
+      "forum_invalid_draft_key": "A chave do rascunho tem de ser new-thread ou reply-<thread id>",
+      "forum_invalid_flag": "locked e pinned têm de ser true ou false.",
+      "forum_invalid_locale": "Essa não é uma das linguagens em que o Exercism está traduzido.",
+      "forum_invalid_time": "edited_since tem de ser um instante no formato ISO 8601.",
+      "forum_list_not_found": "Essa lista de tópicos não existe.",
+      "forum_own_post_not_likeable": "Não podes gostar da tua própria publicação",
+      "forum_post_deleted": "Essa publicação foi eliminada.",
+      "forum_post_pending_moderation": "Essa publicação está pendente de moderação.",
+      "forum_post_not_deletable": "Só podes eliminar as tuas próprias publicações.",
+      "forum_post_not_editable": "Só podes editar as tuas próprias publicações.",
+      "forum_post_not_found": "Não foi possível encontrar esta publicação",
+      "forum_post_not_in_thread": "Essa publicação não é uma resposta neste tópico.",
+      "forum_post_not_reportable": "Não podes denunciar esta publicação.",
+      "forum_report_limit_reached": "Atingiste o limite de denúncias de hoje.",
+      "forum_moderator_required": "Só os moderadores podem fazer isto.",
+      "forum_move_to_same_thread": "Escolhe outro tópico para onde mover as publicações.",
+      "forum_opening_post_not_movable": "A publicação inicial fica com o seu tópico, por isso não pode ser movida.",
+      "forum_preview_too_long": "Esta publicação é demasiado longa para pré-visualizar.",
+      "forum_resolution_not_markable": "Só o autor do tópico ou um moderador podem marcar uma resolução.",
+      "forum_thread_locked": "Este tópico está bloqueado, por isso não aceita novas respostas.",
+      "forum_thread_has_replies": "Não podes eliminar este tópico, porque outras pessoas já lhe responderam.",
+      "forum_thread_not_deletable": "Só podes eliminar os teus próprios tópicos.",
+      "forum_thread_not_found": "Não foi possível encontrar este tópico",
+      "uploaded_image_missing": "Anexa um ficheiro para carregar",
+      "uploaded_image_invalid": "O carregamento tem de ser um ficheiro",
+      "conversation_not_allowed": "Não podes iniciar uma conversa com estas pessoas.",
+      "conversation_not_found": "Não foi possível encontrar esta conversa",
+      "conversation_invalid_time": "Os instantes devem ser escritos em ISO 8601, como 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "Não conseguimos encontrar todas as pessoas que escolheste. Verifica os nomes de utilizador.",
+      "conversation_message_not_found": "Não foi possível encontrar esta mensagem",
+      "conversation_message_not_own": "Só podes alterar as tuas próprias mensagens.",
+      "conversation_preview_too_long": "Esta mensagem é demasiado longa para pré-visualizar.",
+      "forum_unwatch_token_invalid": "Este link para deixar de seguir não é válido.",
+      "invalid_renderer": "Este renderizador de Markdown não é reconhecido"
     }
   },
   "components": {
@@ -251,8 +288,10 @@
         "your_journey": "A tua jornada",
         "settings": "Definições",
         "maintaining": "Manutenção",
-        "sign_out": "Terminar sessão"
-      }
+        "sign_out": "Terminar sessão",
+        "messages": "Mensagens"
+      },
+      "unread_conversations": "Conversas não lidas"
     },
     "settings_nav": {
       "account_settings": "Definições da conta",
@@ -736,7 +775,11 @@
     "email_about_insiders": "Envia-me emails sobre a minha adesão ao Exercism Insiders",
     "email_on_general_update_notification": "Outras atualizações não essenciais da minha conta",
     "email_on_acquired_badge_notification": "Desbloqueio um novo distintivo",
-    "email_on_acquired_trophy_notification": "Desbloqueio um novo troféu"
+    "email_on_acquired_trophy_notification": "Desbloqueio um novo troféu",
+    "email_on_forum_thread_notification": "Envia-me um email sobre novos tópicos nas categorias do fórum que sigo",
+    "email_on_forum_post_notification": "Envia-me um email sobre novas publicações nos tópicos do fórum que sigo",
+    "email_on_forum_mention_notification": "Envia-me um email quando alguém me mencionar no fórum",
+    "email_on_conversation_message_notification": "Envia-me um email quando alguém me enviar uma mensagem privada"
   },
   "devise": {
     "confirmations": {
@@ -3318,6 +3361,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>Está na hora de receberes mentoria!</strong> Aprender com os nossos mentores é uma excelente forma de elevar os teus conhecimentos, e é 100% gratuito. Escolhe uma das tuas soluções para começar.\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong> enviou-te uma mensagem\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong> iniciou um novo tópico intitulado “<strong>%{thread_title}</strong>” em <strong>%{category_name}</strong>\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong> publicou em “<strong>%{thread_title}</strong>”\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> mencionou-te em “<strong>%{thread_title}</strong>”\n"
     }
   },
   "favorites": {
@@ -3392,11 +3447,11 @@
       "profile_link_title": "Ligação ao perfil de %{handle}",
       "flair": {
         "alt": "Flair de %{title}",
-        "insider": "Um Insider do Exercism",
-        "lifetime_insider": "Um Insider vitalício",
-        "founder": "Fundador",
-        "staff": "Equipa",
-        "top_oss_contributor": "Colaborador de topo em OSS",
+        "insider": "Insider",
+        "lifetime_insider": "Insider vitalício",
+        "founder": "Fundador do Exercism",
+        "staff": "Equipa do Exercism",
+        "top_oss_contributor": "Colaborador de topo",
         "moderator": "Moderador",
         "supermentor": "Supermentor"
       }
@@ -3849,6 +3904,9 @@
       "doorkeeper/application": {
         "name": "Nome",
         "redirect_uri": "URI de redirecionamento"
+      },
+      "forum/post": {
+        "content_markdown": "A tua publicação"
       }
     },
     "errors": {
@@ -3865,6 +3923,24 @@
             },
             "scopes": {
               "not_match_configured": "não corresponde aos configurados no servidor."
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "tem de ser anexado",
+              "not_an_image": "tem de ser uma imagem PNG, JPEG, GIF, WebP ou SVG",
+              "too_big": "tem de ser inferior a 5MB",
+              "invalid_svg": "tem de ser uma imagem SVG válida",
+              "svg_too_complex": "é uma imagem SVG demasiado complexa para convertermos"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "tem de pertencer ao percurso do tópico"
             }
           }
         }
@@ -4308,6 +4384,35 @@
       "title": "O teu aluno está à espera da tua resposta há %{num_days_waiting} dias",
       "subject": "%{student_handle} está à espera da tua resposta (lembrete de %{num_days_waiting} dias)",
       "body_markdown": "Olá %{user_handle},\n\nEste é um lembrete amigável de que o teu aluno (%{student_handle}) está à espera da tua resposta há %{num_days_waiting} dias na [discussão](%{discussion_url}) sobre a solução dele para o exercício %{exercise_title} na track %{track_title}.\n\nSe não for a tua vez e estiveres à espera do aluno, usa o botão \"É a vez do aluno…\" na interface de mentoria.\n\nA discussão expira dentro de %{num_days_to_time_out} dias se não responderes.\n\n[Ir para a discussão](%{discussion_url})"
+    },
+    "forum_post": {
+      "why": "Recebes este email porque segues este tópico.",
+      "batching": "Se mais pessoas responderem, só te voltamos a enviar um email sobre isto depois de teres lido o tópico.",
+      "title": "Nova publicação",
+      "subject": "Nova publicação em “%{thread_title}”",
+      "intro": "%{author_handle} publicou em “%{thread_title}”"
+    },
+    "forum_mention": {
+      "title": "Mencionaram-te",
+      "subject": "%{author_handle} mencionou-te em “%{thread_title}”",
+      "intro": "%{author_handle} mencionou-te em “%{thread_title}”",
+      "why": "Recebes este email porque %{author_handle} te mencionou no fórum."
+    },
+    "forum_email": {
+      "view_thread": "Ver tópico",
+      "unwatch": "Deixar de seguir"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} enviou-te uma mensagem",
+      "subject": "%{sender_handle} enviou-te uma mensagem no Exercism",
+      "intro_markdown": "Olá, %{user_handle}, %{sender_handle} enviou-te uma mensagem:",
+      "reply_markdown": "[Lê e responde no Exercism](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "Novo tópico",
+      "subject": "%{author_handle} iniciou um novo tópico com o título “%{thread_title}” em %{category_name}",
+      "intro": "%{author_handle} iniciou um novo tópico com o título “%{thread_title}” em %{category_name}",
+      "why": "Recebes este email porque segues “%{category_name}” no fórum. Enviamos-te um email por cada novo tópico publicado aí."
     }
   },
   "serializers": {
@@ -4458,6 +4563,9 @@
     },
     "automation_feedback_editor": {
       "1": "Editaste feedback de automação para <strong>%{exercise_title}</strong>\n"
+    },
+    "forum_help": {
+      "1": "Ajudaste alguém a desenrascar-se <strong>no fórum</strong>\n"
     }
   },
   "premium_mailer": {
@@ -4656,6 +4764,185 @@
         "many": "…e mais %{count} avisos.",
         "other": "…e mais %{count} avisos."
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "Mensagens | Exercism",
+      "meta_description": "As tuas conversas privadas no Exercism."
+    },
+    "show": {
+      "meta_title": "Mensagens com %{handles} | Exercism",
+      "meta_description": "Uma conversa privada no Exercism."
+    },
+    "copy": {
+      "title": "As tuas mensagens privadas",
+      "back_to_list": "Todas as conversas",
+      "search_label": "Pesquisar conversas",
+      "search_no_matches": "Sem resultados",
+      "clear_search": "Limpar a pesquisa",
+      "load_earlier": "Carregar mensagens anteriores",
+      "loading_earlier": "A carregar mensagens anteriores…",
+      "jump_to_latest": "Ir para a mais recente",
+      "jump_to_top": "Ir para o topo",
+      "message_count": "%{count} mensagens",
+      "message_count_one": "%{count} mensagem",
+      "empty": "Ainda não há mensagens",
+      "empty_text": "Quando alguém te enviar uma mensagem, a conversa com essa pessoa aparece aqui.",
+      "empty_text_can_start": "Inicia uma conversa com Nova conversa ou espera que alguém te envie uma mensagem.",
+      "unread": "Mensagens não lidas",
+      "muted": "Silenciada",
+      "mute": "Silenciar",
+      "unmute": "Reativar",
+      "muted_explanation": "Não vais receber emails sobre esta conversa e ela não aparecerá como não lida.",
+      "unmuted_explanation": "Vais receber emails sobre novas mensagens nesta conversa.",
+      "started_by": "Iniciada por %{handle}",
+      "conversation_with": "Conversa entre",
+      "you_in_list": "tu",
+      "and": "e",
+      "and_others": "e %{count} outras pessoas",
+      "you": "Tu",
+      "new_messages": "Novas mensagens",
+      "new_count": "%{count} novas",
+      "no_messages": "Não há mensagens nesta conversa.",
+      "edited": "editada",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "delete_message": {
+        "title": "Eliminar esta mensagem?",
+        "description": "Será eliminada para todos os participantes da conversa. Isto não pode ser anulado.",
+        "button": "Eliminar mensagem"
+      },
+      "reply_label": "A tua resposta",
+      "reply_placeholder": "Escreve uma resposta. Podes usar Markdown.",
+      "send": "Enviar",
+      "send_hint": "Carrega em Ctrl+Enter ou ⌘+Enter para enviar.",
+      "save_hint": "Carrega em Ctrl+Enter ou ⌘+Enter para guardar.",
+      "discard_reply": {
+        "title": "Descartar a tua resposta?",
+        "description": "O que escreveste será perdido.",
+        "keep": "Continuar a escrever",
+        "discard": "Descartar"
+      },
+      "error": "Não funcionou. Tenta novamente.",
+      "new_conversation": {
+        "button": "Iniciar nova conversa",
+        "button_short": "Iniciar nova",
+        "cannot_start": "Por segurança de todos, só utilizadores de elevada confiança podem iniciar conversas.",
+        "title": "Nova conversa",
+        "who_admin": "Podes enviar mensagens a qualquer pessoa com uma conta no Exercism. As mensagens ficam privadas entre vocês.",
+        "who_super_trusted": "Podes enviar mensagens a qualquer pessoa com uma conta no Exercism. As mensagens ficam privadas entre vocês.",
+        "search_label": "A quem queres enviar mensagem?",
+        "search_placeholder": "Pesquisar por handle",
+        "no_matches": "Ninguém a quem possas enviar mensagem tem um handle que comece assim.",
+        "remove_person": "Remover %{handle}",
+        "message_label": "Mensagem",
+        "message_placeholder": "Escreve a tua mensagem. Podes usar Markdown.",
+        "start": "Iniciar conversa",
+        "existing_conversation": "Já tens uma conversa com %{handles}. A tua mensagem será adicionada a essa conversa. %{link} para ires para essa conversa.",
+        "existing_conversation_link": "Clica aqui"
+      }
+    }
+  },
+  "forum": {
+    "threads": {
+      "index": {
+        "locale_description": "Tópicos sobre %{language}, no fórum da comunidade do Exercism. %{category_description}",
+        "meta_description": "Faz perguntas, partilha o que estás a aprender e conversa com a comunidade do Exercism.",
+        "all_threads": "Todos os tópicos",
+        "track_description": "%{about} em %{categories}, no fórum da comunidade do Exercism. %{category_description}",
+        "about_exercise": "Tópicos sobre o exercício %{exercise} no percurso %{track}",
+        "about_track": "Tópicos sobre %{track}",
+        "about_no_track": "Tópicos que não são sobre nenhum percurso em particular"
+      },
+      "new": {
+        "heading": "Novo tópico"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "Resposta"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "Procurar no fórum"
+      }
+    },
+    "categories": {
+      "names": {
+        "announcements": "Anúncios e bastidores",
+        "programming": "Programação",
+        "support": "Bugs, problemas e perguntas",
+        "support_questions": "Perguntas",
+        "support_translation": "Tradução",
+        "support_accessibility": "Acessibilidade",
+        "support_content": "Exercícios e conteúdos",
+        "support_account": "Conta",
+        "support_other": "Outro",
+        "building": "Construir o Exercism",
+        "building_maintainer_admins": "Administradores de mantenedores",
+        "building_moderators": "Moderadores",
+        "off_topic": "Fora do tema",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "Notícias e novidades da equipa do Exercism.",
+        "programming": "Ficar preso num exercício, discutir uma solução, aprender uma linguagem.",
+        "support": "Algo no Exercism não está a funcionar, ou tens uma dúvida sobre como o usar.",
+        "support_questions": "Como usar o Exercism, por exemplo se existe um modo escuro.",
+        "support_translation": "Traduzir o Exercism e problemas com traduções.",
+        "support_accessibility": "Algo que é difícil de ver, ler ou usar.",
+        "support_content": "Erros em exercícios, conceitos e documentação.",
+        "support_account": "Iniciar sessão, definições e o teu perfil.",
+        "support_other": "Qualquer outro problema.",
+        "building": "Percursos, exercícios, ferramentas, tradução e o site.",
+        "building_maintainer_admins": "Para os administradores de mantenedores do Exercism.",
+        "building_moderators": "Para os moderadores do Exercism.",
+        "off_topic": "Tudo o resto.",
+        "bootcamp": "Para quem participou no Bootcamp do Exercism."
+      }
+    },
+    "name": "Fórum",
+    "title": "%{heading} | Exercism",
+    "general_track": "Geral"
+  },
+  "moderation": {
+    "labels": {
+      "post": "Publicação",
+      "mentoring_request": "Pedido de mentoria",
+      "mentoring_post": "Mensagem de mentoria",
+      "solution_comment": "Comentário à solução",
+      "forum_post": "Publicação no fórum"
+    },
+    "contexts": {
+      "mentoring_request": "Pedido de mentoria em %{track}: %{exercise}",
+      "first_reply": "Primeira resposta ao pedido de mentoria de %{student} em %{track}: %{exercise}",
+      "mentoring_post": "Mensagem de mentoria para %{recipient} em %{track}: %{exercise}",
+      "solution_comment": "Comentário à solução de %{owner} para %{track}: %{exercise}",
+      "forum_post": "Publicação no fórum em “%{title}”"
+    },
+    "actions": {
+      "none": "Restrições removidas",
+      "purgatory": "Colocado em purgatório",
+      "approved": "Aprovado",
+      "disabled": "Desativado",
+      "content_flagged": "Sinalizou uma publicação",
+      "content_approved": "Aprovou uma publicação",
+      "content_rejected": "Rejeitou uma publicação",
+      "dismissed": "Ignorou uma denúncia"
+    },
+    "messages": {
+      "domain_blocked": "%{domain} está agora bloqueado.",
+      "domain_unblocked": "%{domain} já não está bloqueado.",
+      "post_approved": "Aprovaste essa publicação.",
+      "post_rejected": "Rejeitaste essa publicação.",
+      "item_dismissed": "Ignoraste esse item.",
+      "user_approved": "%{handle} está aprovado.",
+      "user_disabled": "%{handle} está agora desativado.",
+      "user_reversed": "%{handle} voltou ao normal."
     }
   }
 }

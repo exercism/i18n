@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "Έχεις ήδη τον μέγιστο αριθμό κλειδωμένων αιτημάτων καθοδήγησης. Ολοκλήρωσε ή απελευθέρωσε ένα πριν ξεκινήσεις άλλο.",
       "mentor_request_comment_blank": "Πες στον μέντορά σου με τι θα ήθελες βοήθεια.",
       "password_not_set": "Ο λογαριασμός σου δεν έχει ακόμη κωδικό πρόσβασης. Για να ορίσεις έναν, αποσυνδέσου και χρησιμοποίησε την επιλογή \"Ξέχασες τον κωδικό σου;\" στη σελίδα σύνδεσης.",
-      "invalid_flair": "Μπορείς να εμφανίσεις μόνο ένα εικονίδιο που διαθέτεις"
+      "invalid_flair": "Μπορείς να εμφανίσεις μόνο ένα εικονίδιο που διαθέτεις",
+      "forum_category_moderators_only": "Μόνο οι συντονιστές μπορούν να ξεκινήσουν νήματα σε αυτή την κατηγορία.",
+      "forum_category_not_found": "Διάλεξε μια κατηγορία για το νήμα σου.",
+      "forum_invalid_date": "Οι ημερομηνίες πρέπει να γράφονται ως YYYY-MM-DD.",
+      "forum_invalid_draft_key": "Το κλειδί του πρόχειρου πρέπει να είναι new-thread ή reply-<thread id>",
+      "forum_invalid_flag": "Τα locked και pinned πρέπει να είναι true ή false.",
+      "forum_invalid_locale": "Αυτή δεν είναι μία από τις γλώσσες στις οποίες μεταφράζεται το Exercism.",
+      "forum_invalid_time": "Το edited_since πρέπει να είναι ώρα σε μορφή ISO 8601.",
+      "forum_list_not_found": "Αυτή η λίστα νημάτων δεν υπάρχει.",
+      "forum_own_post_not_likeable": "Δε μπορείς να κάνεις like στη δική σου ανάρτηση",
+      "forum_post_deleted": "Αυτή η ανάρτηση έχει διαγραφεί.",
+      "forum_post_pending_moderation": "Αυτή η ανάρτηση αναμένει έλεγχο από συντονιστή.",
+      "forum_post_not_deletable": "Μπορείς να διαγράψεις μόνο τις δικές σου αναρτήσεις.",
+      "forum_post_not_editable": "Μπορείς να επεξεργαστείς μόνο τις δικές σου αναρτήσεις.",
+      "forum_post_not_found": "Δε βρέθηκε αυτή η ανάρτηση",
+      "forum_post_not_in_thread": "Αυτή η ανάρτηση δεν είναι απάντηση σε αυτό το νήμα.",
+      "forum_post_not_reportable": "Δε μπορείς να αναφέρεις αυτή την ανάρτηση.",
+      "forum_report_limit_reached": "Έφτασες στο σημερινό όριο αναφορών.",
+      "forum_moderator_required": "Μόνο οι συντονιστές μπορούν να το κάνουν αυτό.",
+      "forum_move_to_same_thread": "Διάλεξε άλλο νήμα για να μετακινήσεις τις αναρτήσεις.",
+      "forum_opening_post_not_movable": "Η αρχική ανάρτηση μένει στο νήμα της, οπότε δε μπορεί να μετακινηθεί.",
+      "forum_preview_too_long": "Αυτή η ανάρτηση είναι πολύ μεγάλη για προεπισκόπηση.",
+      "forum_resolution_not_markable": "Μόνο ο συγγραφέας του νήματος ή ένας συντονιστής μπορεί να σημειώσει μια λύση.",
+      "forum_thread_locked": "Αυτό το νήμα είναι κλειδωμένο, οπότε δε δέχεται νέες απαντήσεις.",
+      "forum_thread_has_replies": "Δε μπορείς να διαγράψεις αυτό το νήμα, γιατί άλλοι έχουν απαντήσει σε αυτό.",
+      "forum_thread_not_deletable": "Μπορείς να διαγράψεις μόνο τα δικά σου νήματα.",
+      "forum_thread_not_found": "Δε βρέθηκε αυτό το νήμα",
+      "uploaded_image_missing": "Επισύναψε ένα αρχείο για μεταφόρτωση",
+      "uploaded_image_invalid": "Αυτό που μεταφορτώνεις πρέπει να είναι αρχείο",
+      "conversation_not_allowed": "Δε μπορείς να ξεκινήσεις συνομιλία με αυτά τα άτομα.",
+      "conversation_not_found": "Δε βρέθηκε αυτή η συνομιλία",
+      "conversation_invalid_time": "Οι ώρες πρέπει να γράφονται σε μορφή ISO 8601, όπως 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "Δε βρήκαμε όλους όσους διάλεξες. Έλεγξε τα ονόματα χρήστη τους.",
+      "conversation_message_not_found": "Δε βρέθηκε αυτό το μήνυμα",
+      "conversation_message_not_own": "Μπορείς να αλλάξεις μόνο τα δικά σου μηνύματα.",
+      "conversation_preview_too_long": "Αυτό το μήνυμα είναι πολύ μεγάλο για προεπισκόπηση.",
+      "forum_unwatch_token_invalid": "Αυτός ο σύνδεσμος διακοπής παρακολούθησης δεν είναι έγκυρος.",
+      "invalid_renderer": "Αυτός ο renderer markdown δεν αναγνωρίζεται"
     }
   },
   "devise": {
@@ -784,8 +821,10 @@
         "your_journey": "Το ταξίδι σου",
         "settings": "Ρυθμίσεις",
         "maintaining": "Συντήρηση",
-        "sign_out": "Αποσύνδεση"
-      }
+        "sign_out": "Αποσύνδεση",
+        "messages": "Μηνύματα"
+      },
+      "unread_conversations": "Αδιάβαστες συνομιλίες"
     },
     "returning_user_modal": {
       "level": {
@@ -2169,7 +2208,11 @@
     "email_on_mentor_timed_out_discussion_notification": "Μια συζήτηση έληξε επειδή ο μέντορας δεν απάντησε",
     "email_on_student_replied_to_discussion_notification": "Ένας μαθητής απαντά σε μια συζήτηση που καθοδηγώ",
     "email_on_student_finished_discussion_notification": "Ένας μαθητής ολοκλήρωσε μια συζήτηση που καθοδηγώ",
-    "email_on_student_added_iteration_notification": "Ένας μαθητής προσθέτει μια επανάληψη σε μια λύση που καθοδηγώ"
+    "email_on_student_added_iteration_notification": "Ένας μαθητής προσθέτει μια επανάληψη σε μια λύση που καθοδηγώ",
+    "email_on_forum_thread_notification": "Στείλε μου email για νέα νήματα σε κατηγορίες φόρουμ που παρακολουθώ",
+    "email_on_forum_post_notification": "Στείλε μου email για νέες αναρτήσεις σε νήματα φόρουμ που παρακολουθώ",
+    "email_on_forum_mention_notification": "Στείλε μου email όταν κάποιος με αναφέρει στο φόρουμ",
+    "email_on_conversation_message_notification": "Στείλε μου email όταν κάποιος μου στέλνει προσωπικό μήνυμα"
   },
   "errors": {
     "messages": {
@@ -2205,6 +2248,9 @@
       "doorkeeper/application": {
         "name": "Όνομα",
         "redirect_uri": "URI ανακατεύθυνσης"
+      },
+      "forum/post": {
+        "content_markdown": "Η ανάρτησή σου"
       }
     },
     "errors": {
@@ -2221,6 +2267,24 @@
             },
             "scopes": {
               "not_match_configured": "δεν ταιριάζει με αυτά που έχουν ρυθμιστεί στον διακομιστή."
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "πρέπει να ανήκει στη διαδρομή του νήματος"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "πρέπει να έχει επισυναφθεί",
+              "not_an_image": "πρέπει να είναι εικόνα PNG, JPEG, GIF, WebP ή SVG",
+              "too_big": "πρέπει να είναι μικρότερο από 5MB",
+              "invalid_svg": "πρέπει να είναι έγκυρη εικόνα SVG",
+              "svg_too_complex": "είναι εικόνα SVG πολύ περίπλοκη για να τη μετατρέψουμε"
             }
           }
         }
@@ -3638,6 +3702,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>Ήρθε η ώρα να λάβεις καθοδήγηση!</strong> Το να μαθαίνεις με τους μέντορές μας είναι ένας καταπληκτικός τρόπος να αναβαθμίσεις τις γνώσεις σου, και είναι 100% δωρεάν. Διάλεξε μία από τις λύσεις σου για να ξεκινήσεις.\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong> σου έστειλε ένα μήνυμα\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong> ξεκίνησε ένα νέο νήμα με τίτλο \"<strong>%{thread_title}</strong>\" στην κατηγορία <strong>%{category_name}</strong>\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong> δημοσίευσε στο \"<strong>%{thread_title}</strong>\"\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> σε ανέφερε στο \"<strong>%{thread_title}</strong>\"\n"
     }
   },
   "mentoring": {
@@ -4031,6 +4107,35 @@
       "title": "Ο μέντοράς σου ολοκλήρωσε τη συζήτηση",
       "subject": "%{mentor_handle} ολοκλήρωσε τη συζήτησή σου στο %{track_title}/%{exercise_title}",
       "body_markdown": "Γεια σου %{user_handle},\n\nΟ μέντοράς σου (%{mentor_handle}) ολοκλήρωσε τη συζήτηση για τη λύση σου στην άσκηση %{exercise_title} στο track %{track_title}.\n\n[Πήγαινε στη συζήτηση](%{discussion_url})"
+    },
+    "forum_post": {
+      "why": "Λαμβάνεις αυτό το email επειδή παρακολουθείς αυτό το νήμα.",
+      "batching": "Αν απαντήσουν κι άλλα άτομα, θα περιμένουμε να διαβάσεις το νήμα πριν σου ξαναστείλουμε email γι' αυτό.",
+      "title": "Νέα δημοσίευση",
+      "subject": "Νέα δημοσίευση στο νήμα \"%{thread_title}\"",
+      "intro": "Νέα δημοσίευση από %{author_handle} στο νήμα \"%{thread_title}\""
+    },
+    "forum_mention": {
+      "title": "Σε ανέφεραν",
+      "subject": "%{author_handle} σε ανέφερε στο \"%{thread_title}\"",
+      "intro": "%{author_handle} σε ανέφερε στο \"%{thread_title}\"",
+      "why": "Λαμβάνεις αυτό το email επειδή σε ανέφερε στο φόρουμ ο χρήστης %{author_handle}."
+    },
+    "forum_email": {
+      "view_thread": "Δες το νήμα",
+      "unwatch": "Σταμάτα την παρακολούθηση"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} σου έστειλε ένα μήνυμα",
+      "subject": "%{sender_handle} σου έστειλε ένα μήνυμα στο Exercism",
+      "intro_markdown": "Γεια σου %{user_handle}, ο χρήστης %{sender_handle} σου έστειλε ένα μήνυμα:",
+      "reply_markdown": "[Διάβασε και απάντησε στο Exercism](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "Νέο νήμα",
+      "subject": "%{author_handle} ξεκίνησε ένα νέο νήμα με τίτλο \"%{thread_title}\" στην κατηγορία %{category_name}",
+      "intro": "%{author_handle} ξεκίνησε ένα νέο νήμα με τίτλο \"%{thread_title}\" στην κατηγορία %{category_name}",
+      "why": "Λαμβάνεις αυτό το email επειδή παρακολουθείς την κατηγορία \"%{category_name}\" στο φόρουμ. Σου στέλνουμε ένα email για κάθε νέο νήμα σε αυτή."
     }
   },
   "premium_mailer": {
@@ -4288,6 +4393,9 @@
     },
     "automation_feedback_editor": {
       "1": "Επεξεργάστηκες αυτόματη ανατροφοδότηση για <strong>%{exercise_title}</strong>\n"
+    },
+    "forum_help": {
+      "1": "Βοήθησες κάποιον να ξεμπλοκάρει <strong>στο φόρουμ</strong>\n"
     }
   },
   "training_data": {
@@ -4373,11 +4481,11 @@
       "profile_link_title": "Σύνδεσμος στο προφίλ του χρήστη %{handle}",
       "flair": {
         "alt": "Εικονίδιο χρήστη %{title}",
-        "insider": "Insider του Exercism",
+        "insider": "Insider",
         "lifetime_insider": "Insider εφ' όρου ζωής",
-        "founder": "Ιδρυτής",
-        "staff": "Προσωπικό",
-        "top_oss_contributor": "Κορυφαίος συνεισφέρων OSS",
+        "founder": "Ιδρυτής του Exercism",
+        "staff": "Προσωπικό του Exercism",
+        "top_oss_contributor": "Κορυφαίος συνεισφέρων",
         "moderator": "Συντονιστής",
         "supermentor": "Σούπερ μέντορας"
       }
@@ -4585,6 +4693,185 @@
         "one": "…και %{count} ακόμη προειδοποίηση.",
         "other": "…και %{count} ακόμη προειδοποιήσεις."
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "Μηνύματα | Exercism",
+      "meta_description": "Οι προσωπικές σου συνομιλίες στο Exercism."
+    },
+    "show": {
+      "meta_title": "Μηνύματα με %{handles} | Exercism",
+      "meta_description": "Μια προσωπική συνομιλία στο Exercism."
+    },
+    "copy": {
+      "title": "Τα προσωπικά σου μηνύματα",
+      "back_to_list": "Όλες οι συνομιλίες",
+      "search_label": "Αναζήτηση συνομιλιών",
+      "search_no_matches": "Δεν βρέθηκαν αποτελέσματα",
+      "clear_search": "Καθάρισε την αναζήτηση",
+      "load_earlier": "Φόρτωσε παλαιότερα μηνύματα",
+      "loading_earlier": "Φόρτωση παλαιότερων μηνυμάτων…",
+      "jump_to_latest": "Μετάβαση στο πιο πρόσφατο",
+      "jump_to_top": "Μετάβαση στην αρχή",
+      "message_count": "%{count} μηνύματα",
+      "message_count_one": "%{count} μήνυμα",
+      "empty": "Δεν υπάρχουν μηνύματα ακόμη",
+      "empty_text": "Όταν κάποιος σου στείλει μήνυμα, η συνομιλία σου μαζί του θα εμφανίζεται εδώ.",
+      "empty_text_can_start": "Ξεκίνα μια συνομιλία με το \"Νέα συνομιλία\" ή περίμενε να σου στείλει κάποιος μήνυμα.",
+      "unread": "Αδιάβαστα μηνύματα",
+      "muted": "Σε σίγαση",
+      "mute": "Σίγαση",
+      "unmute": "Κατάργηση σίγασης",
+      "muted_explanation": "Δε θα λαμβάνεις email για αυτή τη συνομιλία και δεν θα εμφανίζεται ως αδιάβαστη.",
+      "unmuted_explanation": "Θα λαμβάνεις email για τα νέα μηνύματα σε αυτή τη συνομιλία.",
+      "started_by": "Ξεκίνησε από %{handle}",
+      "conversation_with": "Συνομιλία μεταξύ",
+      "you_in_list": "εσύ",
+      "and": "και",
+      "and_others": "και %{count} ακόμη άτομα",
+      "you": "Εσύ",
+      "new_messages": "Νέα μηνύματα",
+      "new_count": "%{count} νέα",
+      "no_messages": "Δεν υπάρχουν μηνύματα σε αυτή τη συνομιλία.",
+      "edited": "επεξεργασμένο",
+      "edit": "Επεξεργασία",
+      "delete": "Διαγραφή",
+      "save": "Αποθήκευση",
+      "cancel": "Ακύρωση",
+      "delete_message": {
+        "title": "Διαγραφή αυτού του μηνύματος;",
+        "description": "Θα διαγραφεί για όλους στη συνομιλία. Αυτό δεν μπορεί να αναιρεθεί.",
+        "button": "Διαγραφή μηνύματος"
+      },
+      "reply_label": "Η απάντησή σου",
+      "reply_placeholder": "Γράψε μια απάντηση. Μπορείς να χρησιμοποιήσεις Markdown.",
+      "send": "Αποστολή",
+      "send_hint": "Πάτησε Ctrl+Enter ή ⌘+Enter για αποστολή.",
+      "save_hint": "Πάτησε Ctrl+Enter ή ⌘+Enter για αποθήκευση.",
+      "discard_reply": {
+        "title": "Απόρριψη της απάντησής σου;",
+        "description": "Ό,τι έχεις γράψει θα χαθεί.",
+        "keep": "Συνέχισε να γράφεις",
+        "discard": "Απόρριψη"
+      },
+      "error": "Κάτι πήγε στραβά. Δοκίμασε ξανά.",
+      "new_conversation": {
+        "button": "Ξεκίνα νέα συνομιλία",
+        "button_short": "Ξεκίνα νέα",
+        "cannot_start": "Για την ασφάλεια όλων, μόνο χρήστες υψηλής εμπιστοσύνης μπορούν να ξεκινήσουν συνομιλίες.",
+        "title": "Νέα συνομιλία",
+        "who_admin": "Μπορείς να στείλεις μήνυμα σε οποιονδήποτε έχει λογαριασμό στο Exercism. Τα μηνύματα θα είναι ιδιωτικά μεταξύ σας.",
+        "who_super_trusted": "Μπορείς να στείλεις μήνυμα σε οποιονδήποτε έχει λογαριασμό στο Exercism. Τα μηνύματα θα είναι ιδιωτικά μεταξύ σας.",
+        "search_label": "Σε ποιον θέλεις να στείλεις μήνυμα;",
+        "search_placeholder": "Αναζήτηση με όνομα χρήστη",
+        "no_matches": "Κανείς από αυτούς που μπορείς να στείλεις μήνυμα δεν έχει όνομα χρήστη που να ξεκινά έτσι.",
+        "remove_person": "Αφαίρεση %{handle}",
+        "message_label": "Μήνυμα",
+        "message_placeholder": "Γράψε το μήνυμά σου. Μπορείς να χρησιμοποιήσεις Markdown.",
+        "start": "Ξεκίνα συνομιλία",
+        "existing_conversation": "Έχεις ήδη συνομιλία με %{handles}. Το μήνυμά σου θα προστεθεί σε εκείνη τη συνομιλία. %{link} για να πας σε εκείνη τη συνομιλία.",
+        "existing_conversation_link": "Κάνε κλικ εδώ"
+      }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "Ανακοινώσεις και παρασκήνιο",
+        "programming": "Προγραμματισμός",
+        "support": "Bugs, προβλήματα και ερωτήσεις",
+        "support_questions": "Ερωτήσεις",
+        "support_translation": "Μετάφραση",
+        "support_accessibility": "Προσβασιμότητα",
+        "support_content": "Ασκήσεις και περιεχόμενο",
+        "support_account": "Λογαριασμός",
+        "support_other": "Άλλο",
+        "building": "Χτίζοντας το Exercism",
+        "building_maintainer_admins": "Συντηρητές-διαχειριστές",
+        "building_moderators": "Συντονιστές",
+        "off_topic": "Εκτός θέματος",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "Νέα και ενημερώσεις από την ομάδα του Exercism.",
+        "programming": "Κόλλησες σε μια άσκηση, συζητάς μια λύση, μαθαίνεις μια γλώσσα.",
+        "support": "Κάτι στο Exercism δεν λειτουργεί σωστά ή έχεις μια ερώτηση για τη χρήση του.",
+        "support_questions": "Πώς να χρησιμοποιείς το Exercism, όπως για παράδειγμα αν υπάρχει dark mode.",
+        "support_translation": "Η μετάφραση του Exercism και προβλήματα με τις μεταφράσεις.",
+        "support_accessibility": "Κάτι είναι δύσκολο να το δεις, να το διαβάσεις ή να το χρησιμοποιήσεις.",
+        "support_content": "Λάθη σε ασκήσεις, έννοιες και τεκμηρίωση.",
+        "support_account": "Σύνδεση, ρυθμίσεις και το προφίλ σου.",
+        "support_other": "Οποιοδήποτε άλλο πρόβλημα.",
+        "building": "Διαδρομές, ασκήσεις, εργαλεία, μετάφραση και ο ιστότοπος.",
+        "building_maintainer_admins": "Για τους συντηρητές-διαχειριστές του Exercism.",
+        "building_moderators": "Για τους συντονιστές του Exercism.",
+        "off_topic": "Όλα τα υπόλοιπα.",
+        "bootcamp": "Για όσους συμμετείχαν στο Bootcamp του Exercism."
+      }
+    },
+    "name": "Φόρουμ",
+    "title": "%{heading} | Exercism",
+    "general_track": "Γενικά",
+    "threads": {
+      "index": {
+        "meta_description": "Κάνε ερωτήσεις, μοιράσου αυτά που μαθαίνεις και συνομίλησε με την κοινότητα του Exercism.",
+        "all_threads": "Όλα τα νήματα",
+        "track_description": "%{about} σε %{categories}, στο φόρουμ της κοινότητας του Exercism. %{category_description}",
+        "about_exercise": "Νήματα για την άσκηση %{exercise} στη διαδρομή %{track}",
+        "about_track": "Νήματα για τη διαδρομή %{track}",
+        "about_no_track": "Νήματα που δεν αφορούν κάποια συγκεκριμένη διαδρομή",
+        "locale_description": "Νήματα για %{language}, στο φόρουμ της κοινότητας του Exercism. %{category_description}"
+      },
+      "new": {
+        "heading": "Νέο νήμα"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "Απάντηση"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "Αναζήτηση στο φόρουμ"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "Ανάρτηση",
+      "mentoring_request": "Αίτημα καθοδήγησης",
+      "mentoring_post": "Ανάρτηση καθοδήγησης",
+      "solution_comment": "Σχόλιο σε λύση",
+      "forum_post": "Ανάρτηση στο φόρουμ"
+    },
+    "contexts": {
+      "mentoring_request": "Αίτημα καθοδήγησης στη διαδρομή %{track}: %{exercise}",
+      "first_reply": "Πρώτη απάντηση στο αίτημα καθοδήγησης από %{student} στη διαδρομή %{track}: %{exercise}",
+      "mentoring_post": "Ανάρτηση καθοδήγησης προς %{recipient} στη διαδρομή %{track}: %{exercise}",
+      "solution_comment": "Σχόλιο στη λύση που υπέβαλε %{owner} στη διαδρομή %{track}: %{exercise}",
+      "forum_post": "Ανάρτηση στο φόρουμ στο \"%{title}\""
+    },
+    "actions": {
+      "none": "Αφαίρεση περιορισμών",
+      "purgatory": "Τέθηκε σε αναμονή ελέγχου",
+      "approved": "Εγκρίθηκε",
+      "disabled": "Απενεργοποιήθηκε",
+      "content_flagged": "Επισήμανε μια ανάρτηση",
+      "content_approved": "Ενέκρινε μια ανάρτηση",
+      "content_rejected": "Απέρριψε μια ανάρτηση",
+      "dismissed": "Αγνόησε μια αναφορά"
+    },
+    "messages": {
+      "domain_blocked": "Το %{domain} είναι πλέον αποκλεισμένο.",
+      "domain_unblocked": "Το %{domain} δεν είναι πλέον αποκλεισμένο.",
+      "post_approved": "Εγκρίθηκε αυτή η ανάρτηση.",
+      "post_rejected": "Απορρίφθηκε αυτή η ανάρτηση.",
+      "item_dismissed": "Αγνοήθηκε αυτό το στοιχείο.",
+      "user_approved": "%{handle} εγκρίθηκε.",
+      "user_disabled": "%{handle} απενεργοποιήθηκε.",
+      "user_reversed": "%{handle} επανήλθε στο κανονικό."
     }
   }
 }

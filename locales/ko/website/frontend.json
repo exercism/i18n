@@ -1765,7 +1765,8 @@
     "student.title": "멘토링 (멘티로서)",
     "achievements.title": "업적",
     "misc.title": "기타",
-    "errorMessage": "설정을 저장하지 못했어요. 다시 시도해 주세요."
+    "errorMessage": "설정을 저장하지 못했어요. 다시 시도해 주세요.",
+    "forum.title": "포럼"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "프로필을 삭제할까요?",
@@ -2668,9 +2669,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insider 회원",
     "flair.lifetime_insider": "평생 Insider 회원",
-    "flair.founder": "창립자",
-    "flair.staff": "스태프",
-    "flair.top_oss_contributor": "최고 OSS 기여자",
+    "flair.founder": "Exercism 창립자",
+    "flair.staff": "Exercism 스태프",
+    "flair.top_oss_contributor": "최고 기여자",
     "flair.moderator": "중재자",
     "flair.supermentor": "슈퍼멘토",
     "flair.alt": "{{title}} 표식."
@@ -2702,5 +2703,784 @@
     "hoverCard.title": "평판",
     "hoverCard.value": "평판 {{value}}",
     "hoverCard.description": "누군가 커뮤니티를 도울수록 평판이 쌓여요. 멘토링을 하거나, 다른 사람들이 추천하는 풀이를 공개하거나, Exercism에 기여하는 식으로요."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "연습 문제 없음",
+    "chooseTrackFirst": "트랙을 먼저 선택해 주세요"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "트랙을 불러오는 중"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "페이지네이션",
+    "previous": "이전",
+    "next": "다음",
+    "page": "{{page}}페이지",
+    "pageOf": "{{total}}페이지 중 {{current}}페이지"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "이 스레드의 {{number}}번 게시물",
+    "cancel": "취소"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "해결됨"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "해결됨",
+    "unresolved": "미해결"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "트랙 없음"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "더 이상 지켜보지 않음"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "카테고리",
+    "chooseCategory": "카테고리를 선택해 주세요"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "게시물 내용 (마크다운)",
+    "upload.rejected": "{{fileName}} 파일을 업로드하지 못했어요. {{reason}}.",
+    "upload.failed": "{{fileName}} 파일을 업로드하지 못했어요. {{reason}}",
+    "upload.tryAgain": "다시 시도해 주세요."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "새 스레드",
+    "heading.reply": "{{handle}}님에게 답글",
+    "heading.edit": "게시물 #{{number}} 수정",
+    "submit.saving": "저장 중…",
+    "submit.posting": "게시 중…",
+    "submit.createThread": "스레드 만들기",
+    "submit.postReply": "답글 게시",
+    "submit.saveChanges": "변경사항 저장",
+    "problems.titleTooShort": "스레드 제목을 5자 이상으로 작성해 주세요.",
+    "problems.noCategory": "스레드의 카테고리를 선택해 주세요.",
+    "problems.emptyPost": "게시하기 전에 내용을 작성해 주세요.",
+    "problems.emptyEdit": "저장하기 전에 내용을 작성해 주세요.",
+    "problems.tooLong": "게시물이 너무 길어요. 최대 {{max}}자까지 작성할 수 있어요.",
+    "problems.stillUploading": "이미지 업로드가 끝날 때까지 기다려 주세요.",
+    "problems.loggedOut": "로그아웃되었어요. 게시물을 복사한 뒤 다시 로그인하고 시도해 주세요.",
+    "problems.publishFailed": "게시물을 게시하지 못했어요. 게시물은 그대로 남아 있으니 다시 시도해 주세요.",
+    "problems.saveFailed": "변경사항을 저장하지 못했어요. 변경사항은 그대로 남아 있으니 다시 시도해 주세요."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "취소",
+    "placeholder": "마크다운으로 작성해요. 이미지를 붙여넣거나 끌어다 놓으면 업로드되고, @를 입력해 다른 사람을 멘션할 수 있어요.",
+    "markdownHint": "서식은 Markdown으로 작성해요. <guide>가이드 보기</guide>"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "{{handle}} 님을 승인하지 못했어요. 다시 시도해 주세요.",
+    "deleteFailed": "이 게시물을 삭제하지 못했어요. 다시 시도해 주세요.",
+    "postDeleted": "게시물을 삭제했어요.",
+    "threadDeleted": "스레드를 삭제했어요.",
+    "decideFailed": "결정을 저장하지 못했어요. 다시 시도해 주세요.",
+    "disableFailed": "{{handle}} 님을 비활성화하지 못했어요. 다시 시도해 주세요.",
+    "forAuthor.awaiting_check": "검토가 끝날 때까지는 중재자와 작성자만 이 게시글을 볼 수 있어요.",
+    "forAuthor.author_disabled": "다른 사람에게는 이 게시글이 삭제된 것으로 보여요.",
+    "forAuthor.reported": "이 게시글은 검토가 필요해요",
+    "flaggedForAuthor.title": "이 게시글은 신고되었어요",
+    "flaggedForAuthor.body": ". 중재자가 곧 확인할 거예요. 그때까지는 이 게시글이 숨겨져 있어요.",
+    "forModerators.awaiting_check": "검토가 끝날 때까지는 작성자와 중재자만 이 게시글을 볼 수 있어요.",
+    "forModerators.flagged": "이 게시글은 검토가 필요해요",
+    "forModerators.author_in_purgatory": "이 게시글은 검토가 필요해요",
+    "forModerators.author_disabled": "작성자가 비활성화되어 다른 사람에게는 이 게시글이 삭제된 것으로 보여요.",
+    "forModerators.reported": "이 게시글은 검토가 필요해요",
+    "approve": "승인",
+    "delete": "삭제",
+    "disableUser": "사용자 비활성화",
+    "approveUserDialog.title": "{{handle}} 님을 승인할까요?",
+    "approveUserDialog.description": "이 사용자는 더 이상 검토되지 않고, 작성한 내용을 모두가 볼 수 있게 돼요.",
+    "approveUserDialog.button": "사용자 승인",
+    "deletePost.title": "이 게시글을 삭제할까요?",
+    "deletePost.description": "스레드에서 이 게시글이 삭제돼요. 되돌릴 수 없어요.",
+    "deletePost.button": "게시글 삭제",
+    "deleteOpeningPost.title": "이 게시글을 삭제할까요?",
+    "deleteOpeningPost.description": "이 게시글은 스레드의 첫 글이에요. 스레드와 답글은 그대로 남고, 이 게시글에는 “이 게시글은 삭제되었어요”라고 표시돼요. 되돌릴 수 없어요.",
+    "deleteOpeningPost.button": "게시글 삭제",
+    "deleteOpeningPostAndThread.title": "이 게시글을 삭제할까요?",
+    "deleteOpeningPostAndThread.description": "이 게시글은 스레드의 첫 글이고, 다른 사람이 볼 수 있는 답글도 없어서 스레드까지 함께 삭제돼요. 되돌릴 수 없어요.",
+    "deleteOpeningPostAndThread.button": "게시글 삭제",
+    "disableUserDialog.title": "{{handle}} 님을 비활성화할까요?",
+    "disableUserDialog.description": "이 사용자는 로그인할 수 없게 되고, 작성한 내용은 모두 숨겨져요.",
+    "disableUserDialog.button": "사용자 비활성화"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "게시물 #{{number}}의 수정 기록",
+    "loadFailed": "수정 기록을 불러오지 못했어요.",
+    "tryAgain": "다시 시도",
+    "loading": "버전 불러오는 중",
+    "empty": "표시할 이전 버전이 없어요.",
+    "close": "닫기",
+    "explainer": "각 수정에서 무엇이 바뀌었는지 확인해 보세요. 삭제된 텍스트는 빨간색, 추가된 텍스트는 초록색으로 표시돼요."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "카테고리",
+    "allCategories": "모든 카테고리",
+    "track": "트랙",
+    "anyTrack": "모든 트랙",
+    "exercise": "연습 문제",
+    "anyExercise": "모든 연습 문제",
+    "postedBy": "작성자",
+    "handle": "핸들",
+    "status": "상태",
+    "statuses.any": "모든 상태",
+    "statuses.open": "열림",
+    "statuses.locked": "잠김",
+    "statuses.resolved": "해결됨",
+    "statuses.unresolved": "미해결",
+    "statuses.noreplies": "답글 없음",
+    "sortBy": "정렬 기준",
+    "orders.relevance": "관련도순",
+    "orders.latest": "최신 활동순",
+    "orders.oldest": "오래된 순",
+    "orders.likes": "좋아요 많은 순",
+    "orders.views": "조회수 많은 순",
+    "postedAfter": "게시일 이후",
+    "postedBefore": "게시일 이전",
+    "minPosts": "최소 게시물 수",
+    "yourThreads.label": "내 스레드",
+    "yourThreads.posted": "내가 참여한 스레드",
+    "yourThreads.started": "내가 시작한 스레드",
+    "yourThreads.watching": "내가 지켜보는 스레드"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "닫기",
+    "label": "검색어",
+    "placeholder": "스레드와 게시글 검색",
+    "title": "포럼 검색"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "스레드와 게시글 검색",
+    "start.text": "단어를 입력하거나 필터를 선택해 보세요.",
+    "failed": "결과를 불러오지 못했어요.",
+    "tryAgain": "다시 시도",
+    "results_other": "{{formattedCount}}개의 결과",
+    "noMatches.title": "일치하는 결과가 없어요",
+    "noMatches.text": "단어나 필터를 줄여서 시도해 보세요.",
+    "searching": "검색 중",
+    "showMore": "더 보기"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "포럼 검색",
+    "intro": "검색어를 입력해 스레드와 게시글을 검색하거나, 고급 검색으로 결과를 필터링해 보세요.",
+    "noMatches.title": "일치하는 결과가 없어요",
+    "noMatches.text": "단어나 필터를 줄여서 시도해 보세요.",
+    "results_other": "{{formattedCount}}개의 결과"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "이 스레드를 삭제할까요?",
+    "description": "스레드 전체가 삭제돼요. 되돌릴 수 없어요.",
+    "descriptionWithReplies": "스레드 전체가 삭제되고, 모든 답글도 함께 삭제돼요. 되돌릴 수 없어요.",
+    "confirm": "스레드 삭제",
+    "confirmWithReplies": "스레드와 답글 삭제",
+    "deleted": "스레드를 삭제했어요.",
+    "deleteFailed": "삭제하지 못했어요. 다시 시도해 주세요."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}} 연습 문제",
+    "open": "열기 <arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "중재자 도구",
+    "postsToCheck_other": "{{formattedCount}}개의 게시글이 신고되었어요",
+    "category": "카테고리",
+    "track": "트랙",
+    "noTrack": "트랙 없음",
+    "exercise": "연습 문제",
+    "language": "언어",
+    "noLanguage": "특정 언어 없음",
+    "thread": "스레드",
+    "locked": "잠김",
+    "lockedHint": "아무도 답글을 달 수 없어요",
+    "pinned": "고정됨",
+    "pinnedHint": "카테고리 상단에 고정",
+    "posts": "게시글",
+    "movePosts": "게시물 이동",
+    "stopChoosingPosts": "게시물 선택 중지",
+    "deleteThread": "스레드 삭제",
+    "saveFailed": "저장하지 못했어요. 다시 시도해 주세요."
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "사용자",
+    "recentActions.reason": "사유",
+    "disableForm.heading": "사용자 비활성화",
+    "disableForm.handle": "핸들",
+    "disableForm.handlePlaceholder": "상대방의 Exercism 핸들",
+    "disableForm.reason": "사유 (선택 사항)",
+    "disableForm.submit": "비활성화",
+    "disableForm.confirmTitle": "{{handle}} 사용자를 비활성화할까요?",
+    "disableForm.confirmDescription": "로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
+    "table.handle": "핸들",
+    "table.name": "이름",
+    "table.lastAction": "마지막 활동",
+    "enable.label": "활성화",
+    "enable.title": "{{handle}} 사용자를 활성화할까요?",
+    "enable.description": "다시 로그인할 수 있게 되고, 작성한 내용이 다시 표시돼요.",
+    "pagination.label": "비활성화된 사용자 페이지",
+    "pagination.previous": "이전",
+    "pagination.next": "다음",
+    "pagination.pageOf": "{{current}} / {{total}} 페이지",
+    "heading": "문제 사용자",
+    "intro": "비활성화된 사용자는 로그인할 수 없고, 작성한 모든 글이 다른 사람에게 숨겨져요. Stripe는 <cardTesting>카드 테스트</cardTesting>를 시도하는 계정을 자동으로 비활성화해요.",
+    "disabledUsers.heading": "비활성화된 사용자",
+    "disabledUsers.empty": "비활성화된 사용자가 없어요.",
+    "recentActions.heading": "최근 조치",
+    "recentActions.empty": "아직 조치가 없어요.",
+    "recentActions.when": "일시",
+    "recentActions.by": "수행자",
+    "recentActions.action": "조치"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "너무 빨라요. 잠시 기다렸다가 다시 시도해 주세요."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "코드 복사",
+    "copied": "복사했어요!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "로그아웃되었어요. 다시 로그인한 뒤 시도해 주세요."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "수식은 최대 {{max}}자까지 입력할 수 있어요.",
+    "definesMacro": "수식에서는 매크로를 정의할 수 없어요.",
+    "cantDraw": "이 수식을 그릴 수 없어요: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "{{handle}} 님의 게시물로 이동",
+    "resolution": "✓ 해결"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "스포일러"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "삭제된 사용자"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "category": "카테고리",
+    "track": "트랙 (선택 사항)",
+    "noTrack": "트랙 없음",
+    "exercise": "연습 문제 (선택 사항)",
+    "language": "언어 (선택 사항)",
+    "noLanguage": "특정 언어 없음",
+    "title": "제목",
+    "titlePlaceholder": "맥락을 알 수 있도록 내용을 잘 설명하는 제목을 붙여 주세요"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "새 스레드",
+    "loading": "작성기를 불러오는 중"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "게시물 수정",
+    "replyLabel": "답글 작성기",
+    "resize": "작성기 크기 조절",
+    "loadingDraft": "초안 불러오는 중",
+    "discardEdit.title": "이 게시물의 변경 사항을 버릴까요?",
+    "discardEdit.description": "이 게시물에 적용한 변경 사항이 사라져요.",
+    "discardEdit.button": "변경 사항 버리기"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "이동 경로"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "커뮤니티 포럼"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "새 스레드 시작하기"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "<strong>{{handle}}</strong>님이 해결했어요",
+    "resolved": "해결됨",
+    "markedAsResolvedBy": "{{handle}}님이 해결 답변으로 표시했어요",
+    "goToTheResolution": "해결 답변으로 이동"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "해결 답변으로 표시됨",
+    "unmarkLabel": "해결 답변으로 표시되어 있어요. 해결 답변 표시를 해제해요",
+    "unmarkAsResolution": "해결 답변 표시 해제",
+    "noLongerTheResolution": "더 이상 해결 답변이 아니에요"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "링크 복사",
+    "copyLinkToPost": "이 게시물 링크 복사",
+    "linkCopied": "링크를 복사했어요!"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "삭제",
+    "deleteFailed": "삭제하지 못했어요. 다시 시도해 주세요.",
+    "postDeleted": "게시물을 삭제했어요.",
+    "threadDeleted": "스레드를 삭제했어요.",
+    "reply.title": "이 게시물을 삭제할까요?",
+    "reply.description": "이 게시물이 스레드에서 삭제돼요. 되돌릴 수 없어요.",
+    "reply.button": "게시물 삭제",
+    "openingPost.title": "이 게시물을 삭제할까요?",
+    "openingPost.description": "스레드와 답글은 그대로 남고, 게시물에는 “이 게시물은 삭제되었습니다”라고 표시돼요. 되돌릴 수 없어요.",
+    "openingPost.button": "게시물 삭제",
+    "thread.title": "이 스레드를 삭제할까요?",
+    "thread.description": "첫 게시물을 삭제하면 스레드 전체가 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+    "thread.button": "스레드 삭제",
+    "threadWithReplies.title": "이 스레드를 삭제할까요?",
+    "threadWithReplies.description": "첫 게시물을 삭제하면 스레드 전체가 삭제돼요. 스레드에 달린 답글도 모두 함께 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+    "threadWithReplies.button": "스레드와 답글 삭제",
+    "othersOpeningPost.title": "이 게시물을 삭제할까요?",
+    "othersOpeningPost.description": "스레드와 답글은 그대로 남고, 게시물에는 “이 게시물은 삭제되었어요”라고 표시돼요. 이 작업은 되돌릴 수 없어요.",
+    "othersOpeningPost.button": "게시물 삭제",
+    "othersOpeningPostDeletesThread.title": "이 게시물을 삭제할까요?",
+    "othersOpeningPostDeletesThread.description": "다른 사람이 볼 수 있는 답글이 없어서 이 게시물과 함께 스레드도 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+    "othersOpeningPostDeletesThread.button": "게시물 삭제"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "분류기",
+    "source.system": "시스템",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_other": "신고 {{formattedCount}}건",
+    "dismissed": "기각 {{formattedCount}}건",
+    "noneDismissed": "기각된 신고 없음",
+    "verdicts.spam": "스팸",
+    "verdicts.abuse": "남용",
+    "verdicts.inappropriate": "부적절",
+    "verdicts.offtopic": "주제 이탈",
+    "verdicts.flagged": "신고됨",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%",
+    "source.report": "신고"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "심사 대기 중",
+    "flagged": "신고됨",
+    "inPurgatorySince": "심사 대기 중, <since/>",
+    "flaggedSince": "신고됨, <since/>",
+    "stats.joined": "가입",
+    "stats.trust": "신뢰",
+    "stats.reputation": "평판",
+    "stats.posts": "게시물",
+    "trustLevels.untrusted": "미신뢰",
+    "trustLevels.maturing": "신뢰 형성 중",
+    "trustLevels.trusted": "신뢰됨",
+    "otherRecentPosts_other": "최근 게시물 {{formattedCount}}개 더",
+    "moderationHistory": "관리 이력",
+    "historyEntry": "<date/>: {{description}} ({{actor}})",
+    "approve.label": "사용자 영구 승인",
+    "approve.title": "{{handle}} 사용자를 승인할까요?",
+    "approve.description": "다시는 검사하지 않아요.",
+    "disable.label": "사용자 비활성화",
+    "disable.title": "{{handle}} 사용자를 비활성화할까요?",
+    "disable.description": "로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
+    "dismiss": "신고 기각",
+    "whatTriggeredTheReview": "검토가 시작된 이유",
+    "somethingTheyWrote": "작성한 내용",
+    "posted": "<date/>에 게시됨",
+    "blockedByClassifier": "분류기가 전송을 차단했어요."
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "필터를 불러오는 중",
+    "failed": "필터를 불러오지 못했어요.",
+    "tryAgain": "다시 시도해요"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "포럼 검색",
+    "placeholder": "모든 스레드 검색",
+    "filters": "필터",
+    "clear": "지우기",
+    "search": "검색"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "검색",
+    "clear": "검색어 지우기",
+    "filters": "필터"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "필터",
+    "thisCategory": "이 카테고리",
+    "remove": "{{label}} 삭제"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "검색어",
+    "placeholder": "스레드와 게시물 검색",
+    "search": "검색",
+    "showAdvanced": "고급 검색",
+    "hideAdvanced": "고급 검색 숨기기"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "검색 팁",
+    "intro": "검색창에 이것들을 단어와 함께 넣어도 되고, 단어 없이 넣어도 돼요. 구문을 찾을 때는 “따옴표”를, 둘 중 아무 단어나 찾을 때는 <code>{{or}}</code>를, 특정 단어를 뺄 때는 <code>-word</code>를 사용해요.",
+    "examples.or2": "{{a}} 또는 {{b}}",
+    "examples.or3": "{{a}}, {{b}} 또는 {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} 또는 {{e}}",
+    "meanings.user": "사용자가 작성한 게시물",
+    "meanings.started": "사용자가 시작한 스레드",
+    "meanings.category": "카테고리, 또는 상위 카테고리 아래의 하위 카테고리",
+    "meanings.track": "트랙, 또는 트랙이 없는 스레드",
+    "meanings.exercise": "연습 문제",
+    "meanings.locale": "번역 스레드에 쓰이는 언어",
+    "meanings.status": "스레드 상태",
+    "meanings.pinned": "고정된 스레드",
+    "meanings.where": "제목, 첫 게시물 또는 답글만",
+    "meanings.images": "이미지가 있는 게시물",
+    "meanings.counts": "개수",
+    "meanings.dates": "1년 전, 한 달 전, 하루 전 또는 며칠 전을 뜻해요. {{after}} 값은 그 기간의 시작을, {{before}} 값은 그 기간의 끝을 가리켜요.",
+    "meanings.yours": "내 게시물과 스레드 (로그인한 경우)",
+    "meanings.order": "결과 정렬 순서"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likeThisPost": "이 게시글 좋아요",
+    "unlikeThisPost": "이 게시글 좋아요 취소",
+    "saveFailed": "좋아요를 저장하지 못했어요. 다시 시도해 주세요.",
+    "likes_other": "좋아요 {{count}}개"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "{{name}} 님에게 답글 작성 중",
+    "markedAsTheResolution": "해결책으로 표시됨",
+    "noLongerTheResolution": "더 이상 해결책이 아님",
+    "moveThisPost": "이 게시글 이동",
+    "openingPostStays": "첫 게시글은 스레드에 속해 있어서 이동할 수 없어요"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "해결책으로 표시",
+    "edit": "수정",
+    "reply": "답글"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "<when /> 수정됨"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "<when />에 <strong>{{handle}}</strong>님이 편집했어요",
+    "edits": "편집 기록",
+    "older": "이전 편집",
+    "newer": "이후 편집",
+    "position": "{{total}}개 중 {{number}}번째 편집",
+    "version": "버전 {{number}}",
+    "currentVersion": "버전 {{number}} (현재)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "이 게시물을 신고했어요",
+    "flagForAModerator": "관리자에게 신고",
+    "thanksTitle": "신고가 접수됐어요",
+    "thanks": ". 감사해요. 관리자가 확인할 거예요."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "이 게시물을 신고할까요?",
+    "description": "관리자가 확인하는 동안 이 게시물은 숨겨져요. 이 작업은 되돌릴 수 없어요.",
+    "sending": "보내는 중…",
+    "flagPost": "게시물 신고",
+    "whatsWrong": "어떤 점이 문제인가요?",
+    "reasons.spam": "스팸 또는 광고",
+    "reasons.rude": "무례하거나 불쾌한 표현",
+    "reasons.offTopic": "주제와 관련 없거나 잘못된 위치",
+    "reasons.other": "기타",
+    "moreInfo": "추가 정보",
+    "moreInfoOptional": "추가 정보 (선택)",
+    "detailsPlaceholder": "관리자에게 도움이 될 만한 내용을 적어 주세요",
+    "sendFailed": "신고를 보내지 못했어요. 다시 시도해 주세요."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "게시물이 숨겨졌어요",
+    "beingChecked": ". 관리자가 확인하는 동안 이 게시물은 숨겨졌어요.",
+    "deleted": "이 게시물은 삭제되었어요",
+    "deleteThread": "스레드 삭제"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "활동",
+    "threads": "스레드",
+    "thread": "스레드",
+    "people": "참여자",
+    "replies": "답글",
+    "views": "조회"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "스레드 정렬",
+    "latest": "최신",
+    "top": "인기",
+    "unread": "읽지 않음",
+    "new": "새 글"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "고정됨",
+    "locked": "잠김",
+    "startedBy": "{{handle}}님이 시작한 글",
+    "replies_other": "<value>{{formattedCount}}</value><label>개의 답글</label>",
+    "views_other": "<value>{{formattedCount}}</value><label>회 조회</label>",
+    "lastPostBy": "{{handle}}님의 마지막 글"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "새 글",
+    "unreadPosts_other": "읽지 않은 글 {{count}}개"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "취소"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "맥락에서 보기"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "게시: <posted/>, 신고: <flagged/>",
+    "whyItWasFlagged": "신고된 이유",
+    "approve": "게시물 승인",
+    "reject": "게시물 거부",
+    "rejectTitle": "이 게시물을 거부할까요?",
+    "cancel": "취소",
+    "disable.label": "사용자 비활성화",
+    "disable.title": "{{handle}}님을 비활성화할까요?",
+    "disable.description": "이 사용자는 로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
+    "rejectConsequence.hidden": "운영진만 볼 수 있어요.",
+    "rejectConsequence.deleted": "삭제되고 되돌릴 수 없어요.",
+    "rejectConsequence.openingPostCleared": "첫 게시물이에요. 답글은 그대로 남고, 이 게시물에는 “삭제된 게시물이에요”라고 표시돼요. 되돌릴 수 없어요.",
+    "rejectConsequence.threadDeleted": "이 첫 게시물에 아무도 답글을 달지 않았기 때문에 스레드 전체가 삭제돼요. 되돌릴 수 없어요."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "검토할 게시물이 없어요.",
+    "empty.user": "검토할 사용자가 없어요.",
+    "stepThrough.post": "게시물 하나씩 보기",
+    "stepThrough.user": "사용자 하나씩 보기",
+    "previous.post": "이전 게시물",
+    "previous.user": "이전 사용자",
+    "next.post": "다음 게시물",
+    "next.user": "다음 사용자",
+    "position": "{{total}}개 중 {{current}}"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "카테고리 구독 중",
+    "category.tipWatching": "이 카테고리를 구독하고 있어요. 클릭하면 구독을 취소할 수 있어요.",
+    "category.tipNotWatching": "이 카테고리를 구독하지 않고 있어요. 클릭하면 구독할 수 있어요.",
+    "area.label": "이 영역 구독하기",
+    "area.watching": "영역 구독 중",
+    "area.tipWatching": "이 영역을 구독하고 있어요. 클릭하면 구독을 취소할 수 있어요.",
+    "area.tipNotWatching": "이 영역을 구독하지 않고 있어요. 클릭하면 구독할 수 있어요.",
+    "area.tipWatchingParent": "{{category}}의 모든 영역을 구독하고 있어요",
+    "category.label": "이 카테고리 지켜보기"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "로그인",
+    "signUp": "회원가입",
+    "signedOut.unread.title": "로그인하면 읽지 않은 스레드를 볼 수 있어요",
+    "signedOut.unread.text": "읽은 내용을 기억하고 새 답글을 보여드릴게요.",
+    "signedOut.new.title": "로그인하면 새로운 내용을 볼 수 있어요",
+    "signedOut.new.text": "마지막 방문 이후에 시작된 스레드를 보여줘요.",
+    "signedOut.mine.title": "로그인하면 내 스레드를 볼 수 있어요",
+    "signedOut.mine.text": "내가 시작하거나 답글을 남기거나 구독한 스레드는 여기에 표시되어 다시 찾기 쉬워요.",
+    "empty.mine.title": "여기에 표시할 내 스레드가 없어요",
+    "empty.mine.text": "필터에서 다른 항목을 선택하거나 다른 탭이나 카테고리를 선택해 보세요.",
+    "empty.resolved.title": "해결된 스레드가 없어요",
+    "empty.resolved.text": "필터에서 다른 항목을 선택하거나 다른 탭이나 카테고리를 선택해 보세요.",
+    "empty.unresolved.title": "미해결 스레드가 없어요",
+    "empty.unresolved.text": "필터에서 다른 항목을 선택하거나 다른 탭이나 카테고리를 선택해 보세요.",
+    "empty.unread.title": "모두 확인했어요",
+    "empty.unread.text": "읽은 스레드에 읽지 않은 게시물이 없어요.",
+    "empty.new.title": "아직 새로운 내용이 없어요",
+    "empty.new.text": "마지막 방문 이후 새로 시작된 스레드가 없어요.",
+    "empty.none.title": "아직 스레드가 없어요",
+    "empty.none.text": "첫 스레드를 시작해 보세요."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "필터",
+    "filterOn": "필터, {{count}}개 적용 중",
+    "startedByMe": "내가 시작한",
+    "involved": "내가 참여한",
+    "watching": "내가 구독한",
+    "unresolved": "미해결",
+    "resolved": "해결됨",
+    "clear": "초기화"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "날짜 삽입",
+    "date": "날짜",
+    "timeOptional": "시간 (선택 사항)",
+    "timeZoneHint": "내 시간대({{timeZone}}) 기준으로 입력해요. 읽는 사람에게는 각자의 시간대로 보여요.",
+    "cancel": "취소",
+    "insert": "삽입"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "임시 저장 중…",
+    "saved": "임시 저장됨",
+    "error": "임시 저장하지 못했어요"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "미리보기",
+    "layout": "배치",
+    "layouts.split": "나란히 보기",
+    "layouts.tabs": "Markdown 및 미리보기 탭"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "미리보기 크기 조정"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "서식",
+    "formats.bold": "굵게",
+    "formats.italic": "기울임꼴",
+    "formats.code": "코드",
+    "formats.link": "링크",
+    "formats.quote": "인용",
+    "formats.list": "목록",
+    "formats.codeBlock": "코드 블록",
+    "formats.details": "상세 정보",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "이미지",
+    "uploadImage": "이미지 업로드",
+    "date": "날짜",
+    "insertDate": "날짜를 삽입하면 읽는 사람의 시간대로 표시돼요"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "이모지 삽입"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "편집기를 불러오지 못했어요.",
+    "tryAgain": "다시 시도"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "미리보기를 사용할 수 없어요",
+    "placeholder": "글을 작성하면 여기에 미리 보여요."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "사용자 멘션"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "게시물 이동",
+    "choosePosts": "이동할 게시물을 선택해요",
+    "chosen_other": "게시물 {{formattedCount}}개 선택됨",
+    "cancel": "취소",
+    "move": "이동…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "게시물을 이동하지 못했어요. 다시 시도해 주세요.",
+    "from": "“{{title}}”에서",
+    "movePosts_other": "게시물 {{formattedCount}}개 이동",
+    "postsToMove": "이동할 게시물",
+    "moveThemTo": "이동할 곳",
+    "newThread": "새 스레드",
+    "newThreadHint": "선택한 첫 번째 게시물로 시작해요.",
+    "existingThread": "기존 스레드",
+    "existingThreadHint": "날짜순으로 스레드 끝에 추가돼요.",
+    "title": "제목",
+    "titlePlaceholder": "맥락을 알 수 있도록 설명이 담긴 제목을 추가해요",
+    "category": "카테고리",
+    "cancel": "취소",
+    "moving": "이동 중…",
+    "thread": "스레드",
+    "searchPlaceholder": "제목으로 스레드 검색",
+    "noMatches": "일치하는 항목이 없어요",
+    "threads": "스레드",
+    "movingTo": "<strong>{{title}}</strong> 위치로 이동 중"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "선택한 텍스트",
+    "quote": "인용",
+    "copyQuote": "인용 복사",
+    "share": "공유",
+    "quoteCopied": "인용을 복사했어요.",
+    "linkCopied": "이 게시물의 링크를 복사했어요."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "스레드 요약",
+    "locked": "이 스레드는 잠겨 있어요",
+    "track": "트랙:",
+    "language": "언어:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_other": "게시물",
+    "views_other": "조회수",
+    "likes_other": "좋아요",
+    "watching_other": "지켜보는 중"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "시작한 사람: <strong>{{handle}}</strong>",
+    "replied": "답글 작성자: <strong>{{handle}}</strong>",
+    "repliesFromPeople": "답글 {{replies}}, 참여자 {{people}}",
+    "replies_other": "답글 {{formattedCount}}개",
+    "people_other": "{{formattedCount}}명",
+    "moreReplies_other": "답글 {{formattedCount}}개 더"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "검토 중인 게시물",
+    "deletedPost": "삭제된 게시물",
+    "posts": "게시물",
+    "replyToThisThread": "이 스레드에 답글 달기",
+    "locked": "이 스레드는 잠겨 있어요",
+    "lockedForModerators": "이 스레드는 잠겨 있어요. 모더레이터만 답글을 달 수 있어요."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "이 스레드 지켜보기",
+    "watchingThread": "스레드 지켜보는 중",
+    "tipWatching": "이 스레드를 지켜보고 있어요. 클릭하면 지켜보기를 해제해요.",
+    "tipNotWatching": "이 스레드를 지켜보지 않고 있어요. 클릭하면 지켜보기 시작해요."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "이 스레드에 관한 이메일을 그만 받을까요?",
+    "thread.description": "이 스레드에 새 게시물이 올라와도 더 이상 이메일을 보내지 않아요.",
+    "thread.unwatched": "이 스레드에 관한 이메일을 더 이상 받지 않아요.",
+    "category.title": "“{{categoryName}}”의 새 스레드에 관한 이메일을 그만 받을까요?",
+    "category.description": "“{{categoryName}}”에서 새 스레드가 시작되어도 더 이상 이메일을 보내지 않아요.",
+    "category.unwatched": "“{{categoryName}}”의 새 스레드에 관한 이메일을 더 이상 받지 않아요.",
+    "unwatch": "지켜보기 해제",
+    "keepWatching": "계속 지켜보기",
+    "invalidLink": "이 지켜보기 해제 링크는 만료되었거나 유효하지 않아요.",
+    "failed": "이메일을 중단하지 못했어요. 다시 시도해 주세요."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "읽지 않음 또는 새 글 {{count}}개"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "카테고리",
+    "allThreads": "모든 스레드",
+    "showingAllThreads": "모든 스레드 표시 중",
+    "allThreadsDescription": "모든 스레드를 최신 활동 순으로 보여줘요.",
+    "areaOf": "{{category}} 영역",
+    "allAreas": "모든 영역",
+    "track": "트랙",
+    "anyTrack": "모든 트랙",
+    "language": "언어",
+    "anyLanguage": "모든 언어"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "평판"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "해결 상태를 업데이트하지 못했어요. 다시 시도해 주세요."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "커뮤니티 포럼",
+    "general": "일반"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "해당 항목을 변경하지 못했어요. 다시 시도해 주세요."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "해당 항목을 변경하지 못했어요. 다시 시도해 주세요."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "작성기를 불러오는 중"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "전체 스레드",
+    "general": "일반"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "작성기를 불러오는 중"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "차단된 도메인",
+    "intro": "이 도메인 중 하나를 사용하는 이메일 주소가 있는 사용자는 로그인하거나 후원할 수 없어요.",
+    "empty": "차단된 도메인이 없어요.",
+    "blockForm.heading": "도메인 차단하기",
+    "blockForm.domain": "도메인",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "차단",
+    "table.domain": "도메인",
+    "table.blockedOn": "차단일",
+    "table.remove": "삭제",
+    "unblock.title": "{{domain}} 차단을 해제할까요?",
+    "unblock.description": "이 도메인을 사용하는 이메일 주소가 있는 사용자는 다시 로그인하고 후원할 수 있게 돼요.",
+    "unblock.confirm": "차단 해제하기"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "검토할 게시물",
+    "intro": "이 게시물들은 저희 분류기가 표시했거나 신고된 게시물이에요. 문제가 없다면 게시물을 승인해요. 그러면 게시물은 계속 표시되고 신고는 기각돼요. 규칙을 위반했다면 거부해요. 거부된 포럼 게시물은 삭제되고, 스레드의 첫 게시물을 거부하면 스레드 전체가 삭제돼요. 그 밖에 거부된 게시물은 스태프만 볼 수 있어요."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "검토할 사용자",
+    "intro": "이 사용자들은 저희 분류기가 표시했거나 신고된 사용자예요. 심사 대기 상태의 사용자는 결정을 내릴 때까지 작성한 모든 글이 다른 사람에게 보류 중인 것으로 표시돼요. 정상적인 사용자라면 승인하고, 스팸을 보내거나 욕설을 한다면 비활성화해요."
   }
 }

@@ -316,7 +316,8 @@
     "student.title": "মেন্টরিং (একজন শিক্ষার্থী হিসেবে)",
     "achievements.title": "অর্জনসমূহ",
     "misc.title": "বিবিধ",
-    "errorMessage": "আপনার পছন্দ সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+    "errorMessage": "আপনার পছন্দ সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "forum.title": "ফোরাম"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "প্রোফাইল মুছে ফেলবেন?",
@@ -2738,9 +2739,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "একজন ইনসাইডার",
     "flair.lifetime_insider": "আজীবন ইনসাইডার",
-    "flair.founder": "প্রতিষ্ঠাতা",
-    "flair.staff": "স্টাফ",
-    "flair.top_oss_contributor": "শীর্ষ OSS কন্ট্রিবিউটর",
+    "flair.founder": "Exercism-এর প্রতিষ্ঠাতা",
+    "flair.staff": "Exercism-এর স্টাফ",
+    "flair.top_oss_contributor": "শীর্ষ কন্ট্রিবিউটর",
     "flair.moderator": "মডারেটর",
     "flair.supermentor": "সুপারমেন্টর",
     "flair.alt": "{{title}}-এর ফ্লেয়ার।"
@@ -2772,5 +2773,802 @@
     "hoverCard.title": "রেপুটেশন",
     "hoverCard.value": "{{value}} রেপুটেশন",
     "hoverCard.description": "কেউ কমিউনিটিকে সাহায্য করলে রেপুটেশন বাড়ে: মেন্টরিং করা, অন্যরা আপভোট দেয় এমন সমাধান প্রকাশ করা, এবং Exercism-এ অবদান রাখা।"
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "কোনো অনুশীলনী নেই",
+    "chooseTrackFirst": "আগে একটি ট্র্যাক বেছে নিন"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "ট্র্যাকগুলো লোড হচ্ছে"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "পেজিনেশন",
+    "previous": "আগের",
+    "next": "পরের",
+    "page": "পৃষ্ঠা {{page}}",
+    "pageOf": "পৃষ্ঠা {{current}} / {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "এই থ্রেডে {{number}} নম্বর পোস্ট",
+    "cancel": "বাতিল করুন"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "সমাধান হয়েছে"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "সমাধান হয়েছে",
+    "unresolved": "সমাধান হয়নি"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "কোনো ট্র্যাক নেই"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "আর ফলো করছেন না"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "ক্যাটাগরি",
+    "chooseCategory": "একটি ক্যাটাগরি বেছে নিন"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "পোস্টের বিষয়বস্তু (মার্কডাউন)",
+    "upload.rejected": "আমরা {{fileName}} আপলোড করতে পারিনি: {{reason}}।",
+    "upload.failed": "আমরা {{fileName}} আপলোড করতে পারিনি। {{reason}}",
+    "upload.tryAgain": "অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "নতুন থ্রেড",
+    "heading.reply": "{{handle}} ব্যবহারকারীকে উত্তর দিন",
+    "heading.edit": "পোস্ট #{{number}} সম্পাদনা করুন",
+    "submit.saving": "সংরক্ষণ করা হচ্ছে…",
+    "submit.posting": "পোস্ট করা হচ্ছে…",
+    "submit.createThread": "থ্রেড তৈরি করুন",
+    "submit.postReply": "উত্তর পোস্ট করুন",
+    "submit.saveChanges": "পরিবর্তন সংরক্ষণ করুন",
+    "problems.titleTooShort": "আপনার থ্রেডের শিরোনাম কমপক্ষে ৫ অক্ষরের দিন।",
+    "problems.noCategory": "আপনার থ্রেডের জন্য একটি ক্যাটাগরি বেছে নিন।",
+    "problems.emptyPost": "পোস্ট করার আগে কিছু লিখুন।",
+    "problems.emptyEdit": "সংরক্ষণ করার আগে কিছু লিখুন।",
+    "problems.tooLong": "আপনার পোস্টটি অনেক বড়। সীমা {{max}} অক্ষর।",
+    "problems.stillUploading": "আপনার ছবিগুলো আপলোড শেষ হওয়া পর্যন্ত অপেক্ষা করুন।",
+    "problems.loggedOut": "আপনি লগ আউট হয়েছেন। আপনার পোস্ট কপি করুন, তারপর লগ ইন করে আবার চেষ্টা করুন।",
+    "problems.publishFailed": "আমরা আপনার পোস্ট প্রকাশ করতে পারিনি। এটি এখনও এখানেই আছে, তাই অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "problems.saveFailed": "আমরা আপনার পরিবর্তনগুলো সংরক্ষণ করতে পারিনি। সেগুলো এখনও এখানেই আছে, তাই অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "বাতিল করুন",
+    "placeholder": "মার্কডাউনে লিখুন। ছবি আপলোড করতে সেগুলো পেস্ট করুন বা ড্রপ করুন, এবং কাউকে মেনশন করতে @ টাইপ করুন।",
+    "markdownHint": "ফরম্যাটিংয়ের জন্য Markdown ব্যবহার করা হয়। <guide>গাইডটি দেখুন</guide>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "একটি তারিখ যোগ করুন",
+    "date": "তারিখ",
+    "timeOptional": "সময় (ঐচ্ছিক)",
+    "timeZoneHint": "আপনার টাইম জোনে ({{timeZone}})। পাঠকরা এটি দেখেন তাঁদের নিজের টাইম জোনে।",
+    "cancel": "বাতিল করুন",
+    "insert": "যোগ করুন"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "খসড়া সংরক্ষণ করা হচ্ছে…",
+    "saved": "খসড়া সংরক্ষিত হয়েছে",
+    "error": "খসড়া সংরক্ষিত হয়নি"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "প্রিভিউ",
+    "layout": "লেআউট",
+    "layouts.split": "পাশাপাশি",
+    "layouts.tabs": "Markdown ও প্রিভিউ ট্যাব"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "প্রিভিউয়ের আকার পরিবর্তন করুন"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "ফরম্যাটিং",
+    "formats.bold": "বোল্ড",
+    "formats.italic": "ইটালিক",
+    "formats.code": "কোড",
+    "formats.link": "লিংক",
+    "formats.quote": "কোট",
+    "formats.list": "লিস্ট",
+    "formats.codeBlock": "কোড ব্লক",
+    "formats.details": "বিস্তারিত",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "ছবি",
+    "uploadImage": "একটি ছবি আপলোড করুন",
+    "date": "তারিখ",
+    "insertDate": "একটি তারিখ যোগ করুন, যা প্রত্যেক পাঠক নিজের টাইম জোনে দেখবেন"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "একটি ইমোজি যোগ করুন"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "এডিটরটি লোড হয়নি।",
+    "tryAgain": "আবার চেষ্টা করুন"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "প্রিভিউ পাওয়া যাচ্ছে না",
+    "placeholder": "আপনি লিখতে লেখতেই আপনার পোস্ট এখানে দেখা যাবে।"
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "একজন ব্যবহারকারীকে মেনশন করুন"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "শিরোনাম",
+    "titlePlaceholder": "প্রসঙ্গ বোঝাতে একটি বর্ণনামূলক শিরোনাম যোগ করুন",
+    "category": "ক্যাটাগরি",
+    "track": "ট্র্যাক (ঐচ্ছিক)",
+    "noTrack": "কোনো ট্র্যাক নয়",
+    "exercise": "অনুশীলনী (ঐচ্ছিক)",
+    "language": "ভাষা (ঐচ্ছিক)",
+    "noLanguage": "নির্দিষ্ট কোনো ভাষা নয়"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "আমরা {{handle}} অ্যাকাউন্টটি অনুমোদন করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "deleteFailed": "আমরা এই পোস্টটি মুছে ফেলতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "postDeleted": "পোস্ট মুছে ফেলা হয়েছে।",
+    "threadDeleted": "থ্রেড মুছে ফেলা হয়েছে।",
+    "decideFailed": "আমরা ওই সিদ্ধান্তটি সংরক্ষণ করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "disableFailed": "আমরা {{handle}} অ্যাকাউন্টটি নিষ্ক্রিয় করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "forAuthor.awaiting_check": "এটি যাচাই না হওয়া পর্যন্ত শুধু আপনি এবং মডারেটররা এই পোস্টটি দেখতে পাবেন।",
+    "forAuthor.author_disabled": "অন্যরা এই পোস্টটিকে ডিলিট করা হয়েছে বলে দেখে।",
+    "forAuthor.reported": "এই পোস্টটি যাচাই করা প্রয়োজন",
+    "flaggedForAuthor.title": "এই পোস্টটি ফ্ল্যাগ করা হয়েছে",
+    "flaggedForAuthor.body": ". আমাদের মডারেটররা শিগগিরই এটি যাচাই করবেন। ততক্ষণ এটি লুকানো থাকবে।",
+    "forModerators.awaiting_check": "এটি যাচাই না হওয়া পর্যন্ত শুধু এর লেখক এবং মডারেটররা এই পোস্টটি দেখতে পাবেন।",
+    "forModerators.flagged": "এই পোস্টটি যাচাই করা প্রয়োজন",
+    "forModerators.author_in_purgatory": "এই পোস্টটি যাচাই করা প্রয়োজন",
+    "forModerators.author_disabled": "এর লেখক নিষ্ক্রিয় করা হয়েছে, তাই অন্যরা এই পোস্টটিকে ডিলিট করা হিসেবে দেখে।",
+    "forModerators.reported": "এই পোস্টটি যাচাই করা প্রয়োজন",
+    "approve": "অনুমোদন করুন",
+    "delete": "ডিলিট করুন",
+    "disableUser": "ব্যবহারকারী নিষ্ক্রিয় করুন",
+    "approveUserDialog.title": "{{handle}} নামের ব্যবহারকারীকে অনুমোদন করবেন?",
+    "approveUserDialog.description": "তাদের আর যাচাই করা হবে না, এবং সবাই তাদের লেখা দেখতে পাবে।",
+    "approveUserDialog.button": "ব্যবহারকারী অনুমোদন করুন",
+    "deletePost.title": "এই পোস্টটি ডিলিট করবেন?",
+    "deletePost.description": "এটি থ্রেড থেকে সরিয়ে ফেলা হবে। এটি আর ফেরানো যাবে না।",
+    "deletePost.button": "পোস্ট ডিলিট করুন",
+    "deleteOpeningPost.title": "এই পোস্টটি ডিলিট করবেন?",
+    "deleteOpeningPost.description": "এই পোস্টটি দিয়ে থ্রেড শুরু হয়েছে। থ্রেড এবং এর উত্তরগুলো থাকবে, এবং পোস্টটিতে লেখা থাকবে “এই পোস্টটি ডিলিট করা হয়েছে”। এটি আর ফেরানো যাবে না।",
+    "deleteOpeningPost.button": "পোস্ট ডিলিট করুন",
+    "deleteOpeningPostAndThread.title": "এই পোস্টটি ডিলিট করবেন?",
+    "deleteOpeningPostAndThread.description": "এই পোস্টটি দিয়ে থ্রেড শুরু হয়েছে, এবং অন্য কারও এমন কোনো উত্তর নেই যা অন্যরা দেখতে পায়, তাই থ্রেডটিও এর সাথে ডিলিট করা হবে। এটি আর ফেরানো যাবে না।",
+    "deleteOpeningPostAndThread.button": "পোস্ট ডিলিট করুন",
+    "disableUserDialog.title": "{{handle}} নামের ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
+    "disableUserDialog.description": "তারা সাইন ইন করতে পারবেন না, এবং তাদের লেখা সবকিছু লুকানো থাকবে।",
+    "disableUserDialog.button": "ব্যবহারকারী নিষ্ক্রিয় করুন"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "পোস্ট #{{number}} এর সম্পাদনার ইতিহাস",
+    "loadFailed": "আমরা সম্পাদনার ইতিহাস লোড করতে পারিনি।",
+    "tryAgain": "আবার চেষ্টা করুন",
+    "loading": "ভার্সনগুলো লোড হচ্ছে",
+    "empty": "দেখানোর মতো আগের কোনো ভার্সন নেই।",
+    "close": "বন্ধ করুন",
+    "explainer": "প্রতিটি সম্পাদনায় কী বদলেছে তা দেখুন। মুছে ফেলা টেক্সট লাল এবং যোগ করা টেক্সট সবুজ।"
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "ক্যাটাগরি",
+    "allCategories": "সব ক্যাটাগরি",
+    "track": "ট্র্যাক",
+    "anyTrack": "যেকোনো ট্র্যাক",
+    "exercise": "অনুশীলনী",
+    "anyExercise": "যেকোনো অনুশীলনী",
+    "postedBy": "পোস্ট করেছেন",
+    "handle": "হ্যান্ডেল",
+    "status": "স্ট্যাটাস",
+    "statuses.any": "যেকোনো স্ট্যাটাস",
+    "statuses.open": "খোলা",
+    "statuses.locked": "লক করা",
+    "statuses.resolved": "সমাধান হয়েছে",
+    "statuses.unresolved": "সমাধান হয়নি",
+    "statuses.noreplies": "কোনো উত্তর নেই",
+    "sortBy": "সাজানোর ক্রম",
+    "orders.relevance": "সবচেয়ে প্রাসঙ্গিক",
+    "orders.latest": "সাম্প্রতিক কার্যকলাপ",
+    "orders.oldest": "পুরোনোটি আগে",
+    "orders.likes": "সবচেয়ে বেশি লাইক",
+    "orders.views": "সবচেয়ে বেশি ভিউ",
+    "postedAfter": "এর পরে পোস্ট করা",
+    "postedBefore": "এর আগে পোস্ট করা",
+    "minPosts": "কমপক্ষে এই সংখ্যক পোস্ট",
+    "yourThreads.label": "আপনার থ্রেড",
+    "yourThreads.posted": "যেসব থ্রেডে আমি পোস্ট করেছি",
+    "yourThreads.started": "যেসব থ্রেড আমি শুরু করেছি",
+    "yourThreads.watching": "আমি যে থ্রেডগুলো দেখছি"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "ফিল্টার লোড হচ্ছে",
+    "failed": "আমরা ফিল্টারগুলো লোড করতে পারিনি।",
+    "tryAgain": "আবার চেষ্টা করুন"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "ফোরামে খুঁজুন",
+    "placeholder": "সব থ্রেডে খুঁজুন",
+    "filters": "ফিল্টার",
+    "clear": "মুছুন",
+    "search": "খুঁজুন"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "খুঁজুন",
+    "clear": "সার্চটি মুছে ফেলুন",
+    "filters": "ফিল্টার"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "ফিল্টার",
+    "thisCategory": "এই ক্যাটাগরি",
+    "remove": "{{label}} সরান"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "যা খুঁজছেন",
+    "placeholder": "থ্রেড ও পোস্টে খুঁজুন",
+    "search": "খুঁজুন",
+    "showAdvanced": "অ্যাডভান্সড সার্চ",
+    "hideAdvanced": "অ্যাডভান্সড সার্চ লুকান"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "সার্চের টিপস",
+    "intro": "এগুলো শব্দসহ বা শব্দ ছাড়াই সার্চ বক্সে লিখুন। একটি ফ্রেজের জন্য “কোটেশন” ব্যবহার করুন, যেকোনো একটি শব্দের জন্য <code>{{or}}</code> এবং একটি শব্দ বাদ দিতে <code>-word</code> ব্যবহার করুন।",
+    "examples.or2": "{{a}} বা {{b}}",
+    "examples.or3": "{{a}}, {{b}} বা {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} বা {{e}}",
+    "meanings.user": "একজন ব্যবহারকারীর পোস্ট",
+    "meanings.started": "একজন ব্যবহারকারী যে থ্রেডগুলো শুরু করেছেন",
+    "meanings.category": "একটি ক্যাটাগরি, বা তার প্যারেন্টের অধীন একটি সাবক্যাটাগরি",
+    "meanings.track": "একটি ট্র্যাক, বা কোনো ট্র্যাক নিয়ে নয় এমন থ্রেড",
+    "meanings.exercise": "একটি অনুশীলনী",
+    "meanings.locale": "একটি ভাষা, অনুবাদ থ্রেডের জন্য",
+    "meanings.status": "থ্রেডের স্ট্যাটাস",
+    "meanings.pinned": "পিন করা থ্রেড",
+    "meanings.where": "শুধু শিরোনাম, প্রথম পোস্ট বা উত্তর",
+    "meanings.images": "ছবিসহ পোস্ট",
+    "meanings.counts": "গণনা",
+    "meanings.dates": "এক বছর, এক মাস, এক দিন বা কয়েক দিন আগে। {{after}} ওই সময়ের শুরু থেকে ধরে, আর {{before}} সেখানেই থামে।",
+    "meanings.yours": "আপনার নিজের পোস্ট ও থ্রেড (সাইন ইন করা অবস্থায়)",
+    "meanings.order": "ফলাফলের ক্রম"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "title": "ফোরামে খুঁজুন",
+    "close": "বন্ধ করুন",
+    "label": "যা খুঁজছেন",
+    "placeholder": "থ্রেড ও পোস্ট খুঁজুন"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "থ্রেড ও পোস্ট খুঁজুন",
+    "start.text": "কয়েকটি শব্দ লিখুন, অথবা কিছু ফিল্টার বেছে নিন।",
+    "failed": "আমরা ফলাফলগুলো লোড করতে পারিনি।",
+    "tryAgain": "আবার চেষ্টা করুন",
+    "results_one": "{{formattedCount}}টি ফলাফল",
+    "results_other": "{{formattedCount}}টি ফলাফল",
+    "noMatches.title": "কোনো মিল পাওয়া যায়নি",
+    "noMatches.text": "কম শব্দ বা কম ফিল্টার দিয়ে চেষ্টা করুন।",
+    "searching": "খোঁজা হচ্ছে",
+    "showMore": "আরও দেখুন"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "ফোরামে খুঁজুন",
+    "intro": "থ্রেড ও পোস্ট খুঁজতে কিছু লিখুন, অথবা সেগুলো ফিল্টার করতে অ্যাডভান্সড সার্চ ব্যবহার করুন।",
+    "noMatches.title": "কোনো মিল পাওয়া যায়নি",
+    "noMatches.text": "কম শব্দ বা কম ফিল্টার দিয়ে চেষ্টা করুন।",
+    "results_one": "{{formattedCount}}টি ফলাফল",
+    "results_other": "{{formattedCount}}টি ফলাফল"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "এই থ্রেডটি মুছে ফেলবেন?",
+    "description": "পুরো থ্রেডটি মুছে ফেলা হবে। এটি ফিরিয়ে আনা যাবে না।",
+    "descriptionWithReplies": "পুরো থ্রেডটি মুছে ফেলা হবে। এর সব উত্তরও মুছে ফেলা হবে। এটি ফিরিয়ে আনা যাবে না।",
+    "confirm": "থ্রেড মুছুন",
+    "confirmWithReplies": "থ্রেড ও উত্তরগুলো মুছুন",
+    "deleted": "থ্রেড মোছা হয়েছে।",
+    "deleteFailed": "আমরা এটি মুছে ফেলতে পারিনি। আবার চেষ্টা করুন।"
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}} অনুশীলনী",
+    "open": "খুলুন <arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "মডারেটর নিয়ন্ত্রণ",
+    "postsToCheck_one": "{{formattedCount}}টি পোস্ট ফ্ল্যাগ করা হয়েছে",
+    "postsToCheck_other": "{{formattedCount}}টি পোস্ট ফ্ল্যাগ করা হয়েছে",
+    "category": "ক্যাটাগরি",
+    "track": "ট্র্যাক",
+    "noTrack": "কোনো ট্র্যাক নেই",
+    "exercise": "অনুশীলনী",
+    "language": "ভাষা",
+    "noLanguage": "কোনো নির্দিষ্ট ভাষা নেই",
+    "thread": "থ্রেড",
+    "locked": "লক করা",
+    "lockedHint": "কেউ উত্তর দিতে পারবে না",
+    "pinned": "পিন করা",
+    "pinnedHint": "এর ক্যাটাগরির শীর্ষে",
+    "posts": "পোস্ট",
+    "movePosts": "পোস্ট সরান",
+    "stopChoosingPosts": "পোস্ট বাছাই বন্ধ করুন",
+    "deleteThread": "থ্রেড মুছুন",
+    "saveFailed": "এটি সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "কার্যকলাপ",
+    "threads": "থ্রেড",
+    "thread": "থ্রেড",
+    "people": "লোকজন",
+    "replies": "উত্তর",
+    "views": "ভিউ"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "থ্রেড সাজান",
+    "latest": "সর্বশেষ",
+    "top": "শীর্ষ",
+    "unread": "অপঠিত",
+    "new": "নতুন"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "পিন করা",
+    "locked": "লক করা",
+    "startedBy": "{{handle}} শুরু করেছেন",
+    "replies_one": "<value>{{formattedCount}}</value><label> উত্তর</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> উত্তর</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> ভিউ</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> ভিউ</label>",
+    "lastPostBy": "সর্বশেষ পোস্ট করেছেন {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "নতুন",
+    "unreadPosts_one": "{{count}}টি অপঠিত পোস্ট",
+    "unreadPosts_other": "{{count}}টি অপঠিত পোস্ট"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "বাতিল করুন"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "প্রসঙ্গে দেখুন"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "পোস্ট করা হয়েছে <posted/>, ফ্ল্যাগ করা হয়েছে <flagged/>",
+    "whyItWasFlagged": "কেন এটি ফ্ল্যাগ করা হয়েছিল",
+    "approve": "পোস্ট অনুমোদন করুন",
+    "reject": "পোস্ট প্রত্যাখ্যান করুন",
+    "rejectTitle": "এই পোস্টটি প্রত্যাখ্যান করবেন?",
+    "cancel": "বাতিল করুন",
+    "disable.label": "ইউজার নিষ্ক্রিয় করুন",
+    "disable.title": "ইউজার {{handle}} নিষ্ক্রিয় করবেন?",
+    "disable.description": "তিনি আর সাইন ইন করতে পারবেন না, এবং তিনি যা কিছু লিখেছেন তা সব লুকানো থাকবে।",
+    "rejectConsequence.hidden": "শুধু স্টাফরাই এটি দেখতে পাবেন।",
+    "rejectConsequence.deleted": "এটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।",
+    "rejectConsequence.openingPostCleared": "এটি শুরুর পোস্ট। উত্তরগুলো থেকে যাবে, আর সেখানে লেখা থাকবে “This post has been deleted”। এটি আর ফেরানো যাবে না।",
+    "rejectConsequence.threadDeleted": "এই শুরুর পোস্টে আর কেউ উত্তর দেননি, তাই পুরো থ্রেডটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।"
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "পরীক্ষা করার মতো কোনো পোস্ট নেই।",
+    "empty.user": "পরীক্ষা করার মতো কেউ নেই।",
+    "stepThrough.post": "পোস্টগুলো একে একে দেখুন",
+    "stepThrough.user": "ইউজারদের একে একে দেখুন",
+    "previous.post": "আগের পোস্ট",
+    "previous.user": "আগের ইউজার",
+    "next.post": "পরের পোস্ট",
+    "next.user": "পরের ইউজার",
+    "position": "মোট {{total}}টির মধ্যে {{current}}টি"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "রিপোর্ট",
+    "source.classifier": "ক্লাসিফায়ার",
+    "source.system": "সিস্টেম",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}}টি রিপোর্ট",
+    "reports_other": "{{formattedCount}}টি রিপোর্ট",
+    "dismissed": "{{formattedCount}}টি বাতিল করা হয়েছে",
+    "noneDismissed": "কোনোটি বাতিল করা হয়নি",
+    "verdicts.spam": "স্প্যাম",
+    "verdicts.abuse": "অপব্যবহার",
+    "verdicts.inappropriate": "অনুপযুক্ত",
+    "verdicts.offtopic": "অফ-টপিক",
+    "verdicts.flagged": "ফ্ল্যাগ করা হয়েছে",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "রেপুটেশন"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "আমরা সমাধানটি আপডেট করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "কমিউনিটি ফোরাম",
+    "general": "সাধারণ"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "আমরা এটি পরিবর্তন করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "আমরা এটি পরিবর্তন করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "কম্পোজার লোড হচ্ছে"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "সব থ্রেড",
+    "general": "সাধারণ"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "কম্পোজার লোড হচ্ছে"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "ব্লক করা ডোমেইন",
+    "intro": "এই ডোমেইনগুলোর একটিতে ইমেইল থাকা ব্যবহারকারীরা সাইন ইন করতে বা ডোনেট করতে পারেন না।",
+    "empty": "কোনো ডোমেইন ব্লক করা নেই।",
+    "blockForm.heading": "একটি ডোমেইন ব্লক করুন",
+    "blockForm.domain": "ডোমেইন",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "ব্লক করুন",
+    "table.domain": "ডোমেইন",
+    "table.blockedOn": "ব্লক করার তারিখ",
+    "table.remove": "সরান",
+    "unblock.title": "{{domain}} ব্লক করা বন্ধ করবেন?",
+    "unblock.description": "এই ডোমেইনে ইমেইল থাকা ব্যবহারকারীরা আবার সাইন ইন করতে ও ডোনেট করতে পারবেন।",
+    "unblock.confirm": "ব্লক করা বন্ধ করুন"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "যাচাই করার পোস্ট",
+    "intro": "এই পোস্টগুলো আমাদের ক্লাসিফায়ার ফ্ল্যাগ করেছে বা রিপোর্ট করা হয়েছে। পোস্টটি ঠিক থাকলে অনুমোদন করুন। এটি দৃশ্যমান থাকবে এবং এর রিপোর্টগুলো বাতিল হয়ে যাবে। নিয়ম ভাঙলে এটি প্রত্যাখ্যান করুন। প্রত্যাখ্যাত ফোরাম পোস্ট মুছে ফেলা হয়, আর কোনো থ্রেডের প্রথম পোস্ট প্রত্যাখ্যান করলে পুরো থ্রেডটিই মুছে যায়। অন্য প্রত্যাখ্যাত পোস্ট কেবল স্টাফরা দেখতে পান।"
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "যাচাই করার ব্যবহারকারী",
+    "intro": "এই ব্যবহারকারীদের আমাদের ক্লাসিফায়ার ফ্ল্যাগ করেছে বা রিপোর্ট করা হয়েছে। পার্গেটরিতে থাকা ব্যবহারকারীর লেখা সবকিছু আপনার সিদ্ধান্ত না হওয়া পর্যন্ত অন্যদের কাছে পেন্ডিং হিসেবে দেখানো হয়। তারা সৎ হলে অনুমোদন করুন, আর স্প্যাম বা অপব্যবহার করলে তাদের নিষ্ক্রিয় করুন।"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "heading": "দুষ্টু ব্যবহারকারী",
+    "intro": "নিষ্ক্রিয় ব্যবহারকারীরা সাইন ইন করতে পারেন না, এবং তাদের লেখা সবকিছু অন্যদের থেকে লুকানো থাকে। <cardTesting>কার্ড টেস্টিং</cardTesting> করার চেষ্টা করা অ্যাকাউন্ট Stripe স্বয়ংক্রিয়ভাবে নিষ্ক্রিয় করে দেয়।",
+    "disabledUsers.heading": "নিষ্ক্রিয় ব্যবহারকারী",
+    "disabledUsers.empty": "কেউ নিষ্ক্রিয় নয়।",
+    "recentActions.heading": "সাম্প্রতিক অ্যাকশন",
+    "recentActions.empty": "এখনো কোনো অ্যাকশন নেই।",
+    "recentActions.when": "কখন",
+    "recentActions.by": "কে",
+    "recentActions.action": "অ্যাকশন",
+    "recentActions.user": "ব্যবহারকারী",
+    "recentActions.reason": "কারণ",
+    "disableForm.heading": "একজন ব্যবহারকারীকে নিষ্ক্রিয় করুন",
+    "disableForm.handle": "হ্যান্ডেল",
+    "disableForm.handlePlaceholder": "তাদের Exercism হ্যান্ডেল",
+    "disableForm.reason": "কারণ (ঐচ্ছিক)",
+    "disableForm.submit": "নিষ্ক্রিয় করুন",
+    "disableForm.confirmTitle": "{{handle}} ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
+    "disableForm.confirmDescription": "তারা সাইন ইন করতে পারবেন না, এবং তারা যা লিখেছেন তা লুকানো থাকবে।",
+    "table.handle": "হ্যান্ডেল",
+    "table.name": "নাম",
+    "table.lastAction": "সর্বশেষ অ্যাকশন",
+    "enable.label": "সক্রিয় করুন",
+    "enable.title": "{{handle}} ব্যবহারকারীকে সক্রিয় করবেন?",
+    "enable.description": "তারা আবার সাইন ইন করতে পারবেন, এবং তারা যা লিখেছেন তা আবার দেখা যাবে।",
+    "pagination.label": "নিষ্ক্রিয় ব্যবহারকারীদের তালিকার পৃষ্ঠাগুলো",
+    "pagination.previous": "পূর্ববর্তী",
+    "pagination.next": "পরবর্তী",
+    "pagination.pageOf": "মোট {{total}} পৃষ্ঠার মধ্যে {{current}} নম্বর পৃষ্ঠা"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "পার্গেটারিতে",
+    "flagged": "ফ্ল্যাগ করা হয়েছে",
+    "inPurgatorySince": "পার্গেটারিতে, <since/>",
+    "flaggedSince": "ফ্ল্যাগ করা হয়েছে, <since/>",
+    "stats.joined": "যোগদান",
+    "stats.trust": "ট্রাস্ট",
+    "stats.reputation": "রেপুটেশন",
+    "stats.posts": "পোস্ট",
+    "trustLevels.untrusted": "আনট্রাস্টেড",
+    "trustLevels.maturing": "ম্যাচিওরিং",
+    "trustLevels.trusted": "ট্রাস্টেড",
+    "otherRecentPosts_one": "আরও {{formattedCount}}টি সাম্প্রতিক পোস্ট",
+    "otherRecentPosts_other": "আরও {{formattedCount}}টি সাম্প্রতিক পোস্ট",
+    "moderationHistory": "মডারেশন হিস্ট্রি",
+    "historyEntry": "<date/>: {{actor}} কর্তৃক {{description}}",
+    "approve.label": "ব্যবহারকারীকে স্থায়ীভাবে অনুমোদন করুন",
+    "approve.title": "{{handle}} ব্যবহারকারীকে অনুমোদন করবেন?",
+    "approve.description": "এই ব্যবহারকারীকে আর যাচাই করা হবে না।",
+    "disable.label": "ব্যবহারকারী নিষ্ক্রিয় করুন",
+    "disable.title": "{{handle}} ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
+    "disable.description": "তিনি আর সাইন ইন করতে পারবেন না, এবং তিনি যা কিছু লিখেছেন সব লুকিয়ে ফেলা হবে।",
+    "dismiss": "ফ্ল্যাগ বাতিল করুন",
+    "whatTriggeredTheReview": "রিভিউটি কী কারণে শুরু হয়েছিল",
+    "somethingTheyWrote": "তিনি যা কিছু লিখেছিলেন",
+    "posted": "<date/> পোস্ট করা হয়েছে",
+    "blockedByClassifier": "আমাদের ক্লাসিফায়ার এটি পাঠানো থেকে ব্লক করেছে।"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "পোস্ট সরান",
+    "choosePosts": "সরানোর জন্য পোস্ট বাছাই করুন",
+    "chosen_one": "{{formattedCount}}টি পোস্ট বাছাই করা হয়েছে",
+    "chosen_other": "{{formattedCount}}টি পোস্ট বাছাই করা হয়েছে",
+    "cancel": "বাতিল করুন",
+    "move": "সরান…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "পোস্টগুলো সরানো যায়নি। আবার চেষ্টা করুন।",
+    "from": "“{{title}}” থেকে",
+    "movePosts_one": "{{formattedCount}}টি পোস্ট সরান",
+    "movePosts_other": "{{formattedCount}}টি পোস্ট সরান",
+    "postsToMove": "সরানোর জন্য পোস্টগুলো",
+    "moveThemTo": "এগুলো সরানোর গন্তব্য",
+    "newThread": "একটি নতুন থ্রেড",
+    "newThreadHint": "আপনি যে প্রথম পোস্টটি বেছেছেন, তা দিয়ে শুরু হবে।",
+    "existingThread": "একটি বিদ্যমান থ্রেড",
+    "existingThreadHint": "তারিখ অনুযায়ী এগুলো এর শেষে যুক্ত হবে।",
+    "title": "শিরোনাম",
+    "titlePlaceholder": "প্রসঙ্গ বোঝাতে একটি বর্ণনামূলক শিরোনাম যোগ করুন",
+    "category": "ক্যাটাগরি",
+    "cancel": "বাতিল করুন",
+    "moving": "সরানো হচ্ছে…",
+    "thread": "থ্রেড",
+    "searchPlaceholder": "শিরোনাম দিয়ে থ্রেড খুঁজুন",
+    "noMatches": "কোনো মিল পাওয়া যায়নি",
+    "threads": "থ্রেড",
+    "movingTo": "<strong>{{title}}</strong>-এ সরানো হচ্ছে"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "নির্বাচিত লেখা",
+    "quote": "উদ্ধৃতি",
+    "copyQuote": "উদ্ধৃতি কপি করুন",
+    "share": "শেয়ার করুন",
+    "quoteCopied": "উদ্ধৃতি কপি করা হয়েছে।",
+    "linkCopied": "এই পোস্টের লিঙ্ক কপি করা হয়েছে।"
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "থ্রেড এক নজরে",
+    "locked": "এই থ্রেডটি লক করা আছে",
+    "track": "ট্র্যাক:",
+    "language": "ভাষা:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "পোস্ট",
+    "posts_other": "পোস্ট",
+    "views_one": "ভিউ",
+    "views_other": "ভিউ",
+    "likes_one": "লাইক",
+    "likes_other": "লাইক",
+    "watching_one": "ফলো করছেন",
+    "watching_other": "ফলো করছেন"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "আপনি খুব দ্রুত এগিয়ে গেছেন। একটু অপেক্ষা করে আবার চেষ্টা করুন।"
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "কোড কপি করুন",
+    "copied": "কপি হয়েছে!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "আপনাকে লগ আউট করা হয়েছে। অনুগ্রহ করে লগ ইন করে আবার চেষ্টা করুন।"
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "ম্যাথ সর্বোচ্চ {{max}} ক্যারেক্টার পর্যন্ত হতে পারে।",
+    "definesMacro": "ম্যাথ ম্যাক্রো ডিফাইন করতে পারে না।",
+    "cantDraw": "এই ম্যাথ আঁকা যাচ্ছে না: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "{{handle}} ব্যবহারকারীর পোস্টে যান",
+    "resolution": "✓ সমাধান"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "স্পয়লার"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "মুছে ফেলা ব্যবহারকারী"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "নতুন থ্রেড",
+    "loading": "কম্পোজার লোড হচ্ছে"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "পোস্ট এডিট করুন",
+    "replyLabel": "রিপ্লাই কম্পোজার",
+    "resize": "কম্পোজারের আকার পরিবর্তন করুন",
+    "loadingDraft": "ড্রাফট লোড হচ্ছে",
+    "discardEdit.title": "এই পোস্টে আপনার পরিবর্তনগুলো বাতিল করবেন?",
+    "discardEdit.description": "এই পোস্টে আপনার পরিবর্তনগুলো হারিয়ে যাবে।",
+    "discardEdit.button": "পরিবর্তনগুলো বাতিল করুন"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "ব্রেডক্রাম্ব"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "কমিউনিটি ফোরাম"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "নতুন থ্রেড শুরু করুন"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "সমাধান করেছেন <strong>{{handle}}</strong>",
+    "resolved": "সমাধান হয়েছে",
+    "markedAsResolvedBy": "{{handle}} সমাধান হিসেবে চিহ্নিত করেছেন",
+    "goToTheResolution": "সমাধানে যান"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "সমাধান হিসেবে চিহ্নিত",
+    "unmarkLabel": "সমাধান হিসেবে চিহ্নিত। সমাধান হিসেবে চিহ্নিতকরণ বাতিল করুন",
+    "unmarkAsResolution": "সমাধান হিসেবে চিহ্নিতকরণ বাতিল করুন",
+    "noLongerTheResolution": "আর সমাধান হিসেবে চিহ্নিত নয়"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "লিংক কপি করুন",
+    "copyLinkToPost": "এই পোস্টের লিংক কপি করুন",
+    "linkCopied": "লিংক কপি হয়েছে!"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "ডিলিট করুন",
+    "deleteFailed": "এটি ডিলিট করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "postDeleted": "পোস্ট ডিলিট হয়েছে।",
+    "threadDeleted": "থ্রেড ডিলিট হয়েছে।",
+    "reply.title": "এই পোস্টটি ডিলিট করবেন?",
+    "reply.description": "এতে পোস্টটি থ্রেড থেকে মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।",
+    "reply.button": "পোস্ট ডিলিট করুন",
+    "openingPost.title": "এই পোস্টটি ডিলিট করবেন?",
+    "openingPost.description": "থ্রেড ও এর রিপ্লাইগুলো থাকবে, আর আপনার পোস্টে লেখা থাকবে “এই পোস্টটি ডিলিট করা হয়েছে”। এটি ফিরিয়ে আনা যাবে না।",
+    "openingPost.button": "পোস্ট ডিলিট করুন",
+    "thread.title": "এই থ্রেডটি ডিলিট করবেন?",
+    "thread.description": "শুরুর পোস্টটি মুছে ফেললে পুরো থ্রেডটিই মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।",
+    "thread.button": "থ্রেড মুছুন",
+    "threadWithReplies.title": "এই থ্রেডটি মুছবেন?",
+    "threadWithReplies.description": "শুরুর পোস্টটি মুছে ফেললে পুরো থ্রেডটিই মুছে যাবে। এর সব উত্তরও মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।",
+    "threadWithReplies.button": "থ্রেড ও উত্তরগুলো মুছুন",
+    "othersOpeningPost.title": "এই পোস্টটি মুছবেন?",
+    "othersOpeningPost.description": "থ্রেড ও এর উত্তরগুলো থেকে যাবে, আর পোস্টটিতে লেখা থাকবে “এই পোস্টটি মুছে ফেলা হয়েছে”। এটি ফিরিয়ে আনা যাবে না।",
+    "othersOpeningPost.button": "পোস্ট মুছুন",
+    "othersOpeningPostDeletesThread.title": "এই পোস্টটি মুছবেন?",
+    "othersOpeningPostDeletesThread.description": "অন্য কারও এমন কোনো উত্তর নেই যা অন্যরা দেখতে পাবে, তাই পোস্টটির সঙ্গে থ্রেডটিও মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।",
+    "othersOpeningPostDeletesThread.button": "পোস্ট মুছুন"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "<when /> <strong>{{handle}}</strong> সম্পাদনা করেছেন",
+    "edits": "সম্পাদনা",
+    "older": "আগের সম্পাদনা",
+    "newer": "পরের সম্পাদনা",
+    "position": "{{total}}-এর মধ্যে {{number}} নম্বর সম্পাদনা",
+    "version": "সংস্করণ {{number}}",
+    "currentVersion": "সংস্করণ {{number}} (বর্তমান)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "আপনি এই পোস্টটি ফ্ল্যাগ করেছেন",
+    "flagForAModerator": "মডারেটরের জন্য ফ্ল্যাগ করুন",
+    "thanksTitle": "পোস্ট ফ্ল্যাগ করা হয়েছে",
+    "thanks": "। ধন্যবাদ, আমাদের মডারেটররা এটি দেখে নেবেন।"
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "এই পোস্টটি ফ্ল্যাগ করবেন?",
+    "description": "একজন মডারেটর এটি যাচাই করার সময় এটি লুকানো থাকবে। এটি আপনি ফিরিয়ে আনতে পারবেন না।",
+    "sending": "পাঠানো হচ্ছে…",
+    "flagPost": "পোস্ট ফ্ল্যাগ করুন",
+    "whatsWrong": "এতে সমস্যা কী?",
+    "reasons.spam": "স্প্যাম বা বিজ্ঞাপন",
+    "reasons.rude": "অভদ্র বা অসম্মানজনক",
+    "reasons.offTopic": "বিষয়ের বাইরে বা ভুল জায়গায়",
+    "reasons.other": "অন্য কিছু",
+    "moreInfo": "আরও তথ্য",
+    "moreInfoOptional": "আরও তথ্য (ঐচ্ছিক)",
+    "detailsPlaceholder": "মডারেটরের কাজে লাগতে পারে এমন কিছু",
+    "sendFailed": "আপনার ফ্ল্যাগ পাঠানো যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "পোস্ট লুকানো হয়েছে",
+    "beingChecked": "। মডারেটররা যাচাই করার সময় এই পোস্টটি লুকিয়ে রাখা হয়েছে।",
+    "deleted": "এই পোস্টটি মুছে ফেলা হয়েছে",
+    "deleteThread": "থ্রেড মুছুন"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_one": "{{count}}টি লাইক",
+    "likes_other": "{{count}}টি লাইক",
+    "likeThisPost": "এই পোস্টটি লাইক করুন",
+    "unlikeThisPost": "এই পোস্টটি আনলাইক করুন",
+    "saveFailed": "আপনার লাইক সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "{{name}} নামের ব্যক্তিকে উত্তর দেওয়া হচ্ছে",
+    "markedAsTheResolution": "সমাধান হিসেবে চিহ্নিত",
+    "noLongerTheResolution": "আর সমাধান হিসেবে চিহ্নিত নয়",
+    "moveThisPost": "এই পোস্টটি সরান",
+    "openingPostStays": "শুরুর পোস্টটি তার থ্রেডের সাথে থাকে, তাই এটি সরানো যায় না"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "সমাধান হিসেবে চিহ্নিত করুন",
+    "edit": "সম্পাদনা করুন",
+    "reply": "উত্তর দিন"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "<when /> সম্পাদনা করা হয়েছে"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> এটি শুরু করেছেন",
+    "replied": "<strong>{{handle}}</strong> উত্তর দিয়েছেন",
+    "repliesFromPeople": "{{people}} থেকে {{replies}}",
+    "replies_one": "{{formattedCount}}টি উত্তর",
+    "replies_other": "{{formattedCount}}টি উত্তর",
+    "people_one": "{{formattedCount}} জন",
+    "people_other": "{{formattedCount}} জন",
+    "moreReplies_one": "আরও {{formattedCount}}টি উত্তর",
+    "moreReplies_other": "আরও {{formattedCount}}টি উত্তর"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "যাচাই করা হচ্ছে এমন একটি পোস্ট",
+    "deletedPost": "একটি মুছে ফেলা পোস্ট",
+    "posts": "পোস্ট",
+    "replyToThisThread": "এই থ্রেডে উত্তর দিন",
+    "locked": "এই থ্রেডটি লক করা আছে",
+    "lockedForModerators": "এই থ্রেডটি লক করা আছে। শুধু মডারেটররা এতে উত্তর দিতে পারেন।"
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "এই থ্রেডটি ফলো করুন",
+    "watchingThread": "থ্রেড ফলো করছেন",
+    "tipWatching": "আপনি এই থ্রেডটি ফলো করছেন। আনফলো করতে ক্লিক করুন।",
+    "tipNotWatching": "আপনি এই থ্রেডটি ফলো করছেন না। ফলো করতে ক্লিক করুন।"
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "এই থ্রেড সম্পর্কে ইমেইল বন্ধ করবেন?",
+    "thread.description": "এই থ্রেডে নতুন পোস্টের বিষয়ে আমরা আর আপনাকে ইমেইল করব না।",
+    "thread.unwatched": "এই থ্রেড সম্পর্কে আপনি আর কোনো ইমেইল পাবেন না।",
+    "category.title": "“{{categoryName}}” ক্যাটাগরিতে নতুন থ্রেড সম্পর্কে ইমেইল বন্ধ করবেন?",
+    "category.description": "“{{categoryName}}” ক্যাটাগরিতে কেউ নতুন থ্রেড শুরু করলে আমরা আর আপনাকে ইমেইল করব না।",
+    "category.unwatched": "“{{categoryName}}” ক্যাটাগরিতে নতুন থ্রেড সম্পর্কে আপনি আর কোনো ইমেইল পাবেন না।",
+    "unwatch": "আনফলো",
+    "keepWatching": "ফলো চালিয়ে যান",
+    "invalidLink": "এই আনফলো লিংকটির মেয়াদ শেষ বা এটি বৈধ নয়।",
+    "failed": "আমরা ইমেইল বন্ধ করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}}টি অপঠিত বা নতুন"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "ক্যাটাগরি",
+    "allThreads": "সব থ্রেড",
+    "showingAllThreads": "সব থ্রেড দেখানো হচ্ছে",
+    "allThreadsDescription": "সবকিছু, সর্বশেষ কার্যকলাপ আগে।",
+    "areaOf": "{{category}} ক্যাটাগরির এলাকা",
+    "allAreas": "সব এলাকা",
+    "track": "ট্র্যাক",
+    "anyTrack": "যেকোনো ট্র্যাক",
+    "language": "ভাষা",
+    "anyLanguage": "যেকোনো ভাষা"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.label": "এই ক্যাটাগরিটি ফলো করুন",
+    "category.watching": "ক্যাটাগরি নজরে রাখছেন",
+    "category.tipWatching": "আপনি এই ক্যাটাগরিটি নজরে রাখছেন। নজরে রাখা বন্ধ করতে ক্লিক করুন।",
+    "category.tipNotWatching": "আপনি এই ক্যাটাগরিটি নজরে রাখছেন না। নজরে রাখতে ক্লিক করুন।",
+    "area.label": "এই এলাকাটি নজরে রাখুন",
+    "area.watching": "এলাকা নজরে রাখছেন",
+    "area.tipWatching": "আপনি এই এলাকাটি নজরে রাখছেন। নজরে রাখা বন্ধ করতে ক্লিক করুন।",
+    "area.tipNotWatching": "আপনি এই এলাকাটি নজরে রাখছেন না। নজরে রাখতে ক্লিক করুন।",
+    "area.tipWatchingParent": "আপনি {{category}} ক্যাটাগরির প্রতিটি এলাকা নজরে রাখছেন"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "লগ ইন করুন",
+    "signUp": "সাইন আপ করুন",
+    "signedOut.unread.title": "আপনার অপঠিত থ্রেড দেখতে লগ ইন করুন",
+    "signedOut.unread.text": "আপনি কী পড়েছেন তা আমরা মনে রাখব এবং নতুন উত্তরগুলো দেখাব।",
+    "signedOut.new.title": "নতুন কী আছে দেখতে লগ ইন করুন",
+    "signedOut.new.text": "এখানে আপনার শেষবার আসার পর থেকে শুরু হওয়া থ্রেডগুলো দেখানো হয়।",
+    "signedOut.mine.title": "আপনার থ্রেডগুলো দেখতে লগ ইন করুন",
+    "signedOut.mine.text": "আপনি যে থ্রেডগুলো শুরু করেন, উত্তর দেন বা নজরে রাখেন সেগুলো এখানে দেখা যাবে, যাতে সহজেই আবার খুঁজে পান।",
+    "empty.mine.title": "আপনার থ্রেডগুলোর কোনোটিই এখানে নেই",
+    "empty.mine.text": "ফিল্টারে অন্য একটি বিকল্প বেছে নিন, অথবা অন্য ট্যাব বা ক্যাটাগরি দেখুন।",
+    "empty.resolved.title": "এখানে কোনো সমাধানকৃত থ্রেড নেই",
+    "empty.resolved.text": "ফিল্টারে অন্য একটি বিকল্প বেছে নিন, অথবা অন্য ট্যাব বা ক্যাটাগরি দেখুন।",
+    "empty.unresolved.title": "এখানে কোনো অসমাধানকৃত থ্রেড নেই",
+    "empty.unresolved.text": "ফিল্টারে অন্য একটি বিকল্প বেছে নিন, অথবা অন্য ট্যাব বা ক্যাটাগরি দেখুন।",
+    "empty.unread.title": "আপনি সবকিছু পড়ে ফেলেছেন",
+    "empty.unread.text": "আপনি যে থ্রেডগুলো পড়েছেন সেগুলোতে কোনো অপঠিত পোস্ট নেই।",
+    "empty.new.title": "এখনও নতুন কিছু নেই",
+    "empty.new.text": "আপনার শেষবার আসার পর থেকে কোনো নতুন থ্রেড নেই।",
+    "empty.none.title": "এখানে এখনও কোনো থ্রেড নেই",
+    "empty.none.text": "প্রথম থ্রেডটি আপনিই শুরু করুন।"
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "ফিল্টার",
+    "filterOn": "ফিল্টার, {{count}}টি চালু",
+    "startedByMe": "আমার শুরু করা",
+    "involved": "আমি জড়িত",
+    "watching": "আমি নজরে রাখছি",
+    "unresolved": "অসমাধানকৃত",
+    "resolved": "সমাধানকৃত",
+    "clear": "মুছুন"
   }
 }

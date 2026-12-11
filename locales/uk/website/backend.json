@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "Уже заблоковано максимальну кількість запитів до наставника. Завершіть або звільніть один із них, перш ніж починати новий.",
       "mentor_request_comment_blank": "Будь ласка, розкажіть наставнику, з чим потрібна допомога.",
       "password_not_set": "У вашому обліковому записі ще немає пароля. Щоб його встановити, вийдіть з облікового запису і скористайтеся посиланням «Забули пароль?» на сторінці входу.",
-      "invalid_flair": "Можна показувати лише власну відзнаку"
+      "invalid_flair": "Можна показувати лише власну відзнаку",
+      "forum_category_moderators_only": "Створювати теми в цій категорії можуть лише модератори.",
+      "forum_category_not_found": "Виберіть категорію для своєї теми.",
+      "forum_invalid_date": "Дати потрібно записувати у форматі YYYY-MM-DD.",
+      "forum_invalid_draft_key": "Ключ чернетки має бути new-thread або reply-<thread id>",
+      "forum_invalid_flag": "locked і pinned мають бути true або false.",
+      "forum_invalid_locale": "Це не одна з мов, на які перекладено Exercism.",
+      "forum_invalid_time": "edited_since має бути часом у форматі ISO 8601.",
+      "forum_list_not_found": "Такого списку тем не існує.",
+      "forum_own_post_not_likeable": "Не можна вподобати власний допис",
+      "forum_post_deleted": "Цей допис видалено.",
+      "forum_post_pending_moderation": "Цей допис очікує модерації.",
+      "forum_post_not_deletable": "Видалити можна лише власні дописи.",
+      "forum_post_not_editable": "Редагувати можна лише власні дописи.",
+      "forum_post_not_found": "Не вдалося знайти цей допис",
+      "forum_post_not_in_thread": "Цей допис не є відповіддю в цій темі.",
+      "forum_post_not_reportable": "Не можна поскаржитися на цей допис.",
+      "forum_report_limit_reached": "Денний ліміт скарг вичерпано.",
+      "forum_moderator_required": "Це можуть робити лише модератори.",
+      "forum_move_to_same_thread": "Виберіть іншу тему, куди перемістити дописи.",
+      "forum_opening_post_not_movable": "Початковий допис залишається у своїй темі, тому його не можна перемістити.",
+      "forum_preview_too_long": "Цей допис задовгий для попереднього перегляду.",
+      "forum_resolution_not_markable": "Позначити рішення може лише автор теми або модератор.",
+      "forum_thread_locked": "Цю тему заблоковано, тому в ній не можна залишати нові відповіді.",
+      "forum_thread_has_replies": "Цю тему не можна видалити, бо на неї вже відповіли інші люди.",
+      "forum_thread_not_deletable": "Видалити можна лише власні теми.",
+      "forum_thread_not_found": "Не вдалося знайти цю тему",
+      "uploaded_image_missing": "Будь ласка, прикріпіть файл для завантаження",
+      "uploaded_image_invalid": "Завантажувані дані мають бути файлом",
+      "conversation_not_allowed": "З цими людьми не можна почати розмову.",
+      "conversation_not_found": "Не вдалося знайти цю розмову",
+      "conversation_invalid_time": "Час потрібно записувати у форматі ISO 8601, наприклад 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "Ми не знайшли декого з вибраних людей. Перевірте, будь ласка, їхні імена користувачів.",
+      "conversation_message_not_found": "Не вдалося знайти це повідомлення",
+      "conversation_message_not_own": "Змінювати можна лише власні повідомлення.",
+      "conversation_preview_too_long": "Це повідомлення задовге для попереднього перегляду.",
+      "forum_unwatch_token_invalid": "Це посилання для скасування стеження недійсне.",
+      "invalid_renderer": "Цей рендерер Markdown не розпізнано"
     }
   },
   "tracks": {
@@ -1614,6 +1651,9 @@
       "doorkeeper/application": {
         "name": "Назва",
         "redirect_uri": "URI перенаправлення"
+      },
+      "forum/post": {
+        "content_markdown": "Текст допису"
       }
     },
     "errors": {
@@ -1630,6 +1670,24 @@
             },
             "scopes": {
               "not_match_configured": "не збігається з налаштованими на сервері."
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "має належати до треку цієї гілки"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "має бути прикріплений",
+              "not_an_image": "має бути зображенням у форматі PNG, JPEG, GIF, WebP або SVG",
+              "too_big": "має бути меншим за 5 МБ",
+              "invalid_svg": "має бути коректним зображенням SVG",
+              "svg_too_complex": "це зображення SVG надто складне, щоб ми могли його перетворити"
             }
           }
         }
@@ -1971,8 +2029,10 @@
         "your_journey": "Подорож",
         "settings": "Налаштування",
         "maintaining": "Супровід",
-        "sign_out": "Вийти"
-      }
+        "sign_out": "Вийти",
+        "messages": "Повідомлення"
+      },
+      "unread_conversations": "Непрочитані розмови"
     },
     "nav_submenus": {
       "discover": {
@@ -2569,7 +2629,11 @@
     "email_on_student_finished_discussion_notification": "Учень завершує обговорення, яке я веду як наставник",
     "email_on_student_added_iteration_notification": "Учень додає ітерацію до рішення, над яким я працюю як наставник",
     "email_on_automated_feedback_added_notification": "До мого рішення додають автоматичний зворотний звʼязок",
-    "email_on_nudge_notification": "Надсилати мені підказки про те, як отримати максимум від Exercism"
+    "email_on_nudge_notification": "Надсилати мені підказки про те, як отримати максимум від Exercism",
+    "email_on_forum_thread_notification": "Надсилати мені листи про нові теми в категоріях форуму, за якими я стежу",
+    "email_on_forum_post_notification": "Надсилати мені листи про нові дописи в темах форуму, за якими я стежу",
+    "email_on_forum_mention_notification": "Надсилати мені лист, коли хтось згадує мене на форумі",
+    "email_on_conversation_message_notification": "Надсилати мені листа, коли хтось пише мені особисте повідомлення"
   },
   "about": {
     "individual_supporters": {
@@ -3478,6 +3542,18 @@
     },
     "mentor_finished_discussion": {
       "1": "%{mentor_name} завершив обговорення рішення для %{track_title}:%{exercise_title}\n"
+    },
+    "conversation_message": {
+      "1": "Нове повідомлення від <strong>%{sender_handle}</strong>\n"
+    },
+    "forum_thread": {
+      "1": "Нова тема «<strong>%{thread_title}</strong>» у <strong>%{category_name}</strong> від <strong>%{author_handle}</strong>\n"
+    },
+    "forum_post": {
+      "1": "Нове повідомлення від <strong>%{author_handle}</strong> у темі «<strong>%{thread_title}</strong>»\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> згадує вас у темі «<strong>%{thread_title}</strong>»\n"
     }
   },
   "profiles": {
@@ -4048,6 +4124,9 @@
     },
     "automation_feedback_editor": {
       "1": "Відредаговано автоматичний відгук для <strong>%{exercise_title}</strong>\n"
+    },
+    "forum_help": {
+      "1": "Завдяки вам хтось розібрався <strong>на форумі</strong>\n"
     }
   },
   "notifications_mailer": {
@@ -4175,6 +4254,35 @@
     "onboarding_community": {
       "subject": "Уже привіталися в Discord чи на нашому форумі?",
       "body_markdown": "Привіт!\n\nСподіваємося, що перші дні на [Exercism](https://exercism.org) приносять задоволення.  \nХочемо трохи розповісти про нашу дивовижну спільноту, поки триває знайомство з платформою.\n\nExercism - це проєкт з відкритим кодом, який працює завдяки спільноті.  \nНасправді ми одна з найбільших організацій з відкритим кодом на [GitHub](https://github.com/exercism/), у нас понад 350 репозиторіїв.  \nНаша спільнота будується на цінностях емпатії, доброти та інклюзивності.  \nПодивіться це відео або читайте далі нижче 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\nУ нас є кілька просторів спільноти, які можуть зацікавити та сподобатися:\n\n- Наш канал у [Discord](https://exercism.org/r/discord) дає змогу поспілкуватися зі спільнотою Exercism, долучитися до спільнотних дзвінків і швидко отримати підтримку.\n- Наш [форум](https://exercism.org/r/forum) чудово підходить, щоб поставити ґрунтовніші запитання, поділитися ідеями та знайти однодумців, захоплених програмуванням.\n- Наш [канал на YouTube](https://exercism.org/r/youtube) - це простір, де зібрано найкращий відеоконтент: освітні розбори, новини Exercism, історії спільноти та інтервʼю з експертами галузі.\n- На [Twitch](https://exercism.org/r/twitch) ми проводимо прямі трансляції за участю нашої спільноти та гостей зі світу програмування.\n\nБудемо раді бачити всіх у лавах нашої спільноти.  \nДосвідчений розробник чи початківець, тут знайдеться місце для кожного.  \nТож не соромтеся, приходьте привітатися та долучайтеся!\n\nЗ повагою,  \n\nДжеремі Вокер  \nСпівзасновник і CEO Exercism\n\n[Відвідати Exercism](%{root_url})"
+    },
+    "forum_post": {
+      "why": "Цей лист надіслано, бо цю тему відстежують.",
+      "batching": "Якщо відповідей стане більше, ми зачекаємо, доки тему прочитають, перш ніж знову надіслати лист про неї.",
+      "title": "Новий допис",
+      "subject": "Новий допис у темі «%{thread_title}»",
+      "intro": "У темі «%{thread_title}» зʼявився новий допис від %{author_handle}."
+    },
+    "forum_mention": {
+      "title": "Згадка на форумі",
+      "subject": "Згадка від %{author_handle} у темі «%{thread_title}»",
+      "intro": "Згадка від %{author_handle} у темі «%{thread_title}»",
+      "why": "Цей лист надіслано через згадку від %{author_handle} на форумі."
+    },
+    "forum_email": {
+      "view_thread": "Переглянути тему",
+      "unwatch": "Не відстежувати"
+    },
+    "conversation_message": {
+      "title": "Повідомлення від %{sender_handle}",
+      "subject": "Повідомлення від %{sender_handle} на Exercism",
+      "intro_markdown": "Вітаємо, %{user_handle}! Повідомлення від %{sender_handle}:",
+      "reply_markdown": "[Прочитати й відповісти на Exercism](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "Нова тема",
+      "intro": "У розділі %{category_name} зʼявилася нова тема «%{thread_title}» від %{author_handle}.",
+      "why": "Цей лист надійшов, бо ми стежимо за розділом «%{category_name}» на форумі. Про кожну нову тему в ньому ми надсилаємо один лист.",
+      "subject": "У %{category_name} зʼявилася нова тема від %{author_handle} з назвою «%{thread_title}»"
     }
   },
   "premium_mailer": {
@@ -4509,9 +4617,9 @@
         "alt": "Значок користувача %{title}",
         "insider": "Учасник Insiders",
         "lifetime_insider": "Довічний учасник Insiders",
-        "founder": "Засновник",
-        "staff": "Команда",
-        "top_oss_contributor": "Найкращий контрибʼютор OSS",
+        "founder": "Засновник Exercism",
+        "staff": "Команда Exercism",
+        "top_oss_contributor": "Найкращий контрибʼютор",
         "moderator": "Модератор",
         "supermentor": "Супернаставник"
       }
@@ -4721,6 +4829,185 @@
         "many": "…і ще %{count} попереджень.",
         "other": "…і ще %{count} попередження."
       }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "Оголошення та залаштунки",
+        "programming": "Програмування",
+        "support": "Помилки, проблеми та запитання",
+        "support_questions": "Запитання",
+        "support_translation": "Переклад",
+        "support_accessibility": "Доступність",
+        "support_content": "Вправи та матеріали",
+        "support_account": "Обліковий запис",
+        "support_other": "Інше",
+        "building": "Розбудова Exercism",
+        "building_maintainer_admins": "Адміністратори супровідників",
+        "building_moderators": "Модератори",
+        "off_topic": "Поза темою",
+        "bootcamp": "Буткемп"
+      },
+      "descriptions": {
+        "announcements": "Новини та оновлення від команди Exercism.",
+        "programming": "Застрягли на вправі, обговорюємо рішення або вивчаємо мову.",
+        "support": "Щось на Exercism зламалося або виникло запитання, як цим користуватися.",
+        "support_questions": "Як користуватися Exercism, наприклад, чи є темна тема.",
+        "support_translation": "Переклад Exercism і проблеми з перекладами.",
+        "support_accessibility": "Щось важко побачити, прочитати чи використати.",
+        "support_content": "Помилки у вправах, концепціях і документації.",
+        "support_account": "Вхід, налаштування та профіль.",
+        "support_other": "Будь-яка інша проблема.",
+        "building": "Треки, вправи, інструментарій, переклад і сайт.",
+        "building_maintainer_admins": "Для адміністраторів супровідників Exercism.",
+        "building_moderators": "Для модераторів Exercism.",
+        "off_topic": "Усе інше.",
+        "bootcamp": "Для тих, хто брав участь у Буткемпі Exercism."
+      }
+    },
+    "name": "Форум",
+    "title": "%{heading} | Exercism",
+    "general_track": "Загальний",
+    "threads": {
+      "index": {
+        "meta_description": "Тут можна ставити запитання, ділитися тим, що вивчаємо, і спілкуватися зі спільнотою Exercism.",
+        "all_threads": "Усі гілки",
+        "track_description": "%{about} у категоріях %{categories} на форумі спільноти Exercism. %{category_description}",
+        "about_exercise": "Гілки про вправу %{exercise} на треку %{track}",
+        "about_track": "Гілки про трек %{track}",
+        "about_no_track": "Гілки без привʼязки до конкретного треку",
+        "locale_description": "Теми про %{language} на форумі спільноти Exercism. %{category_description}"
+      },
+      "new": {
+        "heading": "Нова тема"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "Відповідь"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "Пошук на форумі"
+      }
+    }
+  },
+  "conversations": {
+    "copy": {
+      "delete_message": {
+        "title": "Видалити це повідомлення?",
+        "description": "Його буде видалено для всіх учасників розмови. Цю дію неможливо скасувати.",
+        "button": "Видалити повідомлення"
+      },
+      "reply_label": "Відповідь",
+      "reply_placeholder": "Напишіть відповідь. Можна використовувати Markdown.",
+      "send": "Надіслати",
+      "send_hint": "Натисніть Ctrl+Enter або ⌘+Enter, щоб надіслати.",
+      "save_hint": "Натисніть Ctrl+Enter або ⌘+Enter, щоб зберегти.",
+      "discard_reply": {
+        "title": "Відкинути відповідь?",
+        "description": "Написаний текст буде втрачено.",
+        "keep": "Продовжити писати",
+        "discard": "Відкинути"
+      },
+      "error": "Не вдалося. Спробуйте ще раз.",
+      "new_conversation": {
+        "button": "Почати нову розмову",
+        "button_short": "Почати нову",
+        "cannot_start": "Задля безпеки всіх починати розмови можуть лише користувачі з високим рівнем довіри.",
+        "title": "Нова розмова",
+        "who_admin": "Можна написати будь-кому, хто має обліковий запис Exercism. Це листування буде приватним.",
+        "who_super_trusted": "Можна написати будь-кому, хто має обліковий запис Exercism. Це листування буде приватним.",
+        "search_label": "Кому надіслати повідомлення?",
+        "search_placeholder": "Пошук за іменем користувача",
+        "no_matches": "Серед тих, кому можна написати, немає імені користувача, що починається з цього.",
+        "remove_person": "Видалити %{handle}",
+        "message_label": "Повідомлення",
+        "message_placeholder": "Напишіть повідомлення. Можна використовувати Markdown.",
+        "start": "Почати розмову",
+        "existing_conversation": "Розмова з %{handles} уже існує. Повідомлення буде додано до неї. %{link}, щоб перейти до цієї розмови.",
+        "existing_conversation_link": "Натисніть тут"
+      },
+      "title": "Приватні повідомлення",
+      "back_to_list": "Усі розмови",
+      "search_label": "Пошук розмов",
+      "search_no_matches": "Нічого не знайдено",
+      "clear_search": "Очистити пошук",
+      "load_earlier": "Завантажити попередні повідомлення",
+      "loading_earlier": "Завантажуємо попередні повідомлення…",
+      "jump_to_latest": "Перейти до найновіших",
+      "jump_to_top": "Перейти до початку",
+      "message_count": "%{count} повідомлень",
+      "message_count_one": "%{count} повідомлення",
+      "empty": "Повідомлень ще немає",
+      "empty_text": "Коли хтось надсилає повідомлення, розмова з цією людиною зʼявиться тут.",
+      "empty_text_can_start": "Почніть розмову кнопкою «Нова розмова» або зачекайте, доки хтось напише.",
+      "unread": "Непрочитані повідомлення",
+      "muted": "Сповіщення вимкнено",
+      "mute": "Вимкнути сповіщення",
+      "unmute": "Увімкнути сповіщення",
+      "muted_explanation": "Листи про цю розмову не надходитимуть, і вона не позначатиметься як непрочитана.",
+      "unmuted_explanation": "Про нові повідомлення в цій розмові надходитимуть листи.",
+      "started_by": "Ініціатор розмови: %{handle}",
+      "conversation_with": "Розмова між",
+      "you_in_list": "ви",
+      "and": "та",
+      "and_others": "та ще %{count} учасників",
+      "you": "Ви",
+      "new_messages": "Нові повідомлення",
+      "new_count": "%{count} нових",
+      "no_messages": "У цій розмові немає повідомлень.",
+      "edited": "змінено",
+      "edit": "Редагувати",
+      "delete": "Видалити",
+      "save": "Зберегти",
+      "cancel": "Скасувати"
+    },
+    "index": {
+      "meta_title": "Повідомлення | Exercism",
+      "meta_description": "Приватні розмови на Exercism."
+    },
+    "show": {
+      "meta_title": "Повідомлення з %{handles} | Exercism",
+      "meta_description": "Приватна розмова на Exercism."
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "Пост",
+      "mentoring_request": "Запит на наставництво",
+      "mentoring_post": "Повідомлення наставника",
+      "solution_comment": "Коментар до рішення",
+      "forum_post": "Пост на форумі"
+    },
+    "contexts": {
+      "mentoring_request": "Запит на наставництво з треку %{track}: %{exercise}",
+      "first_reply": "Перша відповідь на запит на наставництво з треку %{track}: %{exercise} від %{student}",
+      "mentoring_post": "Повідомлення наставника для %{recipient} з треку %{track}: %{exercise}",
+      "solution_comment": "Коментар до рішення %{owner} з треку %{track}: %{exercise}",
+      "forum_post": "Пост на форумі в темі «%{title}»"
+    },
+    "actions": {
+      "none": "Знято обмеження",
+      "purgatory": "Переведено в обмежений режим",
+      "approved": "Схвалено",
+      "disabled": "Вимкнено",
+      "content_flagged": "Пост позначено скаргою",
+      "content_approved": "Пост схвалено",
+      "content_rejected": "Пост відхилено",
+      "dismissed": "Скаргу відхилено"
+    },
+    "messages": {
+      "domain_blocked": "Домен %{domain} тепер заблоковано.",
+      "domain_unblocked": "Домен %{domain} більше не заблоковано.",
+      "post_approved": "Пост схвалено.",
+      "post_rejected": "Пост відхилено.",
+      "item_dismissed": "Елемент відхилено.",
+      "user_approved": "Користувача %{handle} схвалено.",
+      "user_disabled": "Користувача %{handle} заблоковано.",
+      "user_reversed": "Користувач %{handle} знову в звичайному режимі."
     }
   }
 }

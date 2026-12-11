@@ -2482,7 +2482,8 @@
     "student.title": "Καθοδήγηση (ως μαθητής)",
     "achievements.title": "Επιτεύγματα",
     "misc.title": "Διάφορα",
-    "errorMessage": "Δεν ήταν δυνατή η αποθήκευση της προτίμησής σου. Δοκίμασε ξανά."
+    "errorMessage": "Δεν ήταν δυνατή η αποθήκευση της προτίμησής σου. Δοκίμασε ξανά.",
+    "forum.title": "Φόρουμ"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Διαγραφή προφίλ;",
@@ -2744,9 +2745,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Μυημένος",
     "flair.lifetime_insider": "Μυημένος εφ' όρου ζωής",
-    "flair.founder": "Ιδρυτής",
-    "flair.staff": "Προσωπικό",
-    "flair.top_oss_contributor": "Κορυφαίος συνεισφέρων OSS",
+    "flair.founder": "Ιδρυτής του Exercism",
+    "flair.staff": "Προσωπικό του Exercism",
+    "flair.top_oss_contributor": "Κορυφαίος συνεισφέρων",
     "flair.moderator": "Συντονιστής",
     "flair.supermentor": "Σούπερ μέντορας",
     "flair.alt": "Εικονίδιο: {{title}}"
@@ -2778,5 +2779,802 @@
     "hoverCard.title": "Φήμη",
     "hoverCard.value": "{{value}} φήμη",
     "hoverCard.description": "Η φήμη μεγαλώνει όσο κάποιος βοηθά την κοινότητα: κάνοντας καθοδήγηση, δημοσιεύοντας λύσεις που οι άλλοι ψηφίζουν θετικά και συνεισφέροντας στο Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "Καμία άσκηση",
+    "chooseTrackFirst": "Διάλεξε πρώτα μια διαδρομή"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "Φόρτωση των διαδρομών"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "Σελιδοποίηση",
+    "previous": "Προηγούμενη",
+    "next": "Επόμενη",
+    "page": "Σελίδα {{page}}",
+    "pageOf": "Σελίδα {{current}} από {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "Ανάρτηση {{number}} σε αυτό το νήμα",
+    "cancel": "Άκυρο"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "Επιλύθηκε"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "Επιλύθηκε",
+    "unresolved": "Δεν επιλύθηκε"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "Καμία διαδρομή"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "Δεν παρακολουθείς πλέον"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "Κατηγορία",
+    "chooseCategory": "Διάλεξε μια κατηγορία"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "Περιεχόμενο ανάρτησης (markdown)",
+    "upload.rejected": "Δε μπορέσαμε να ανεβάσουμε το αρχείο {{fileName}}. {{reason}}.",
+    "upload.failed": "Δε μπορέσαμε να ανεβάσουμε το αρχείο {{fileName}}. {{reason}}",
+    "upload.tryAgain": "Δοκίμασε ξανά."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "Νέο νήμα",
+    "heading.reply": "Απάντηση σε {{handle}}",
+    "heading.edit": "Επεξεργασία ανάρτησης #{{number}}",
+    "submit.saving": "Αποθήκευση…",
+    "submit.posting": "Ανάρτηση…",
+    "submit.createThread": "Δημιουργία νήματος",
+    "submit.postReply": "Ανάρτηση απάντησης",
+    "submit.saveChanges": "Αποθήκευση αλλαγών",
+    "problems.titleTooShort": "Δώσε στο νήμα σου έναν τίτλο με τουλάχιστον 5 χαρακτήρες.",
+    "problems.noCategory": "Διάλεξε μια κατηγορία για το νήμα σου.",
+    "problems.emptyPost": "Γράψε κάτι πριν κάνεις ανάρτηση.",
+    "problems.emptyEdit": "Γράψε κάτι πριν κάνεις αποθήκευση.",
+    "problems.tooLong": "Η ανάρτησή σου είναι πολύ μεγάλη. Το όριο είναι {{max}} χαρακτήρες.",
+    "problems.stillUploading": "Περίμενε να ολοκληρωθεί το ανέβασμα των εικόνων σου.",
+    "problems.loggedOut": "Έχεις αποσυνδεθεί. Αντίγραψε την ανάρτησή σου και μετά συνδέσου ξανά και δοκίμασε πάλι.",
+    "problems.publishFailed": "Δε μπορέσαμε να δημοσιεύσουμε την ανάρτησή σου. Είναι ακόμα εδώ, οπότε δοκίμασε ξανά.",
+    "problems.saveFailed": "Δε μπορέσαμε να αποθηκεύσουμε τις αλλαγές σου. Είναι ακόμα εδώ, οπότε δοκίμασε ξανά."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "Άκυρο",
+    "placeholder": "Γράψε σε markdown. Επικόλλησε ή σύρε εικόνες για να τις ανεβάσεις και πληκτρολόγησε @ για να αναφέρεις κάποιον.",
+    "markdownHint": "Η μορφοποίηση γίνεται με Markdown. <guide>Δες τον οδηγό</guide>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "Μετακίνηση δημοσιεύσεων",
+    "stopChoosingPosts": "Σταμάτα να επιλέγεις δημοσιεύσεις",
+    "deleteThread": "Διαγραφή νήματος",
+    "saveFailed": "Δεν μπορέσαμε να το αποθηκεύσουμε. Δοκίμασε ξανά.",
+    "title": "Έλεγχοι συντονιστή",
+    "postsToCheck_one": "{{formattedCount}} δημοσίευση έχει επισημανθεί",
+    "postsToCheck_other": "{{formattedCount}} δημοσιεύσεις έχουν επισημανθεί",
+    "category": "Κατηγορία",
+    "track": "Διαδρομή",
+    "noTrack": "Καμία διαδρομή",
+    "exercise": "Άσκηση",
+    "language": "Γλώσσα",
+    "noLanguage": "Καμία συγκεκριμένη γλώσσα",
+    "thread": "Νήμα",
+    "locked": "Κλειδωμένο",
+    "lockedHint": "Κανείς δεν μπορεί να απαντήσει",
+    "pinned": "Καρφιτσωμένο",
+    "pinnedHint": "Στην κορυφή της κατηγορίας του",
+    "posts": "Δημοσιεύσεις"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "Μετακίνηση δημοσιεύσεων",
+    "choosePosts": "Επίλεξε τις δημοσιεύσεις που θα μετακινηθούν",
+    "chosen_one": "Επιλέχθηκε {{formattedCount}} δημοσίευση",
+    "chosen_other": "Επιλέχθηκαν {{formattedCount}} δημοσιεύσεις",
+    "cancel": "Άκυρο",
+    "move": "Μετακίνηση…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "Δεν μπορέσαμε να μετακινήσουμε τις δημοσιεύσεις. Δοκίμασε ξανά.",
+    "from": "Από \"{{title}}\"",
+    "movePosts_one": "Μετακίνηση {{formattedCount}} δημοσίευσης",
+    "movePosts_other": "Μετακίνηση {{formattedCount}} δημοσιεύσεων",
+    "postsToMove": "Οι δημοσιεύσεις που θα μετακινηθούν",
+    "moveThemTo": "Μετακίνησέ τις σε",
+    "newThread": "Νέο νήμα",
+    "newThreadHint": "Ξεκινά με την πρώτη δημοσίευση που επέλεξες.",
+    "existingThread": "Υπάρχον νήμα",
+    "existingThreadHint": "Πηγαίνουν στο τέλος του, με βάση την ημερομηνία.",
+    "title": "Τίτλος",
+    "titlePlaceholder": "Πρόσθεσε έναν περιγραφικό τίτλο για να δώσεις πλαίσιο",
+    "category": "Κατηγορία",
+    "cancel": "Άκυρο",
+    "moving": "Μετακίνηση…",
+    "thread": "Νήμα",
+    "searchPlaceholder": "Αναζήτησε ένα νήμα με τον τίτλο του",
+    "noMatches": "Δεν βρέθηκαν αντιστοιχίες",
+    "threads": "Νήματα",
+    "movingTo": "Μετακίνηση σε <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "Επιλεγμένο κείμενο",
+    "quote": "Παράθεση",
+    "copyQuote": "Αντιγραφή παράθεσης",
+    "share": "Κοινοποίηση",
+    "quoteCopied": "Η παράθεση αντιγράφηκε.",
+    "linkCopied": "Ο σύνδεσμος προς αυτή τη δημοσίευση αντιγράφηκε."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "Το νήμα με μια ματιά",
+    "locked": "Αυτό το νήμα είναι κλειδωμένο",
+    "track": "Διαδρομή:",
+    "language": "Γλώσσα:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "δημοσίευση",
+    "posts_other": "δημοσιεύσεις",
+    "views_one": "προβολή",
+    "views_other": "προβολές",
+    "likes_one": "μου αρέσει",
+    "likes_other": "μου αρέσουν",
+    "watching_one": "παρακολουθεί",
+    "watching_other": "παρακολουθούν"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "Εισαγωγή ημερομηνίας",
+    "date": "Ημερομηνία",
+    "timeOptional": "Ώρα (προαιρετικά)",
+    "timeZoneHint": "Στη ζώνη ώρας σου ({{timeZone}}). Οι αναγνώστες τη βλέπουν στη δική τους.",
+    "cancel": "Άκυρο",
+    "insert": "Εισαγωγή"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "Αποθήκευση προσχεδίου…",
+    "saved": "Το προσχέδιο αποθηκεύτηκε",
+    "error": "Το προσχέδιο δεν αποθηκεύτηκε"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "Προεπισκόπηση",
+    "layout": "Διάταξη",
+    "layouts.split": "Δίπλα δίπλα",
+    "layouts.tabs": "Καρτέλες Markdown και Προεπισκόπησης"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "Αλλαγή μεγέθους προεπισκόπησης"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "Μορφοποίηση",
+    "formats.bold": "Έντονα",
+    "formats.italic": "Πλάγια",
+    "formats.code": "Code",
+    "formats.link": "Σύνδεσμος",
+    "formats.quote": "Παράθεση",
+    "formats.list": "Λίστα",
+    "formats.codeBlock": "Μπλοκ κώδικα",
+    "formats.details": "Λεπτομέρειες",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "Εικόνα",
+    "uploadImage": "Ανέβασε μια εικόνα",
+    "date": "Ημερομηνία",
+    "insertDate": "Εισαγωγή ημερομηνίας, που εμφανίζεται στη ζώνη ώρας κάθε αναγνώστη"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "Εισαγωγή emoji"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "Ο επεξεργαστής δεν φόρτωσε.",
+    "tryAgain": "Δοκίμασε ξανά"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "Η προεπισκόπηση δεν είναι διαθέσιμη",
+    "placeholder": "Η ανάρτησή σου θα εμφανιστεί εδώ καθώς γράφεις."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "Επισήμανση χρήστη"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "Τίτλος",
+    "titlePlaceholder": "Πρόσθεσε έναν περιγραφικό τίτλο για να δώσεις πλαίσιο",
+    "category": "Κατηγορία",
+    "track": "Διαδρομή (προαιρετική)",
+    "noTrack": "Καμία διαδρομή",
+    "exercise": "Άσκηση (προαιρετική)",
+    "language": "Γλώσσα (προαιρετική)",
+    "noLanguage": "Καμία συγκεκριμένη γλώσσα"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "Δεν μπορέσαμε να εγκρίνουμε το {{handle}}. Δοκίμασε ξανά.",
+    "deleteFailed": "Δεν μπορέσαμε να διαγράψουμε αυτή τη δημοσίευση. Δοκίμασε ξανά.",
+    "postDeleted": "Η δημοσίευση διαγράφηκε.",
+    "threadDeleted": "Το νήμα διαγράφηκε.",
+    "decideFailed": "Δεν μπορέσαμε να αποθηκεύσουμε αυτή την απόφαση. Δοκίμασε ξανά.",
+    "disableFailed": "Δεν μπορέσαμε να απενεργοποιήσουμε το {{handle}}. Δοκίμασε ξανά.",
+    "forAuthor.awaiting_check": "Μόνο εσύ και οι συντονιστές μπορείτε να δείτε αυτή τη δημοσίευση μέχρι να ελεγχθεί.",
+    "forAuthor.author_disabled": "Οι άλλοι βλέπουν αυτή τη δημοσίευση ως διαγραμμένη.",
+    "forAuthor.reported": "Αυτή η δημοσίευση χρειάζεται έλεγχο",
+    "flaggedForAuthor.title": "Αυτή η δημοσίευση έχει επισημανθεί",
+    "flaggedForAuthor.body": ". Οι συντονιστές μας θα την ελέγξουν σύντομα. Μέχρι τότε είναι κρυμμένη.",
+    "forModerators.awaiting_check": "Μόνο ο συγγραφέας της και οι συντονιστές μπορούν να δουν αυτή τη δημοσίευση μέχρι να ελεγχθεί.",
+    "forModerators.flagged": "Αυτή η δημοσίευση χρειάζεται έλεγχο",
+    "forModerators.author_in_purgatory": "Αυτή η δημοσίευση χρειάζεται έλεγχο",
+    "forModerators.author_disabled": "Ο συγγραφέας της είναι απενεργοποιημένος, οπότε οι άλλοι βλέπουν αυτή τη δημοσίευση ως διαγραμμένη.",
+    "forModerators.reported": "Αυτή η δημοσίευση χρειάζεται έλεγχο",
+    "approve": "Έγκρινε",
+    "delete": "Διάγραψε",
+    "disableUser": "Απενεργοποίησε τον χρήστη",
+    "approveUserDialog.title": "Έγκριση του χρήστη {{handle}};",
+    "approveUserDialog.description": "Δεν θα ξαναελεγχτεί και όλοι θα βλέπουν ό,τι έγραψε.",
+    "approveUserDialog.button": "Έγκριση χρήστη",
+    "deletePost.title": "Διαγραφή αυτής της δημοσίευσης;",
+    "deletePost.description": "Θα αφαιρεθεί από το νήμα. Αυτό δεν μπορεί να αναιρεθεί.",
+    "deletePost.button": "Διαγραφή δημοσίευσης",
+    "deleteOpeningPost.title": "Διαγραφή αυτής της δημοσίευσης;",
+    "deleteOpeningPost.description": "Αυτή η δημοσίευση ξεκινά το νήμα. Το νήμα και οι απαντήσεις του θα παραμείνουν και η δημοσίευση θα λέει “This post has been deleted”. Αυτό δεν μπορεί να αναιρεθεί.",
+    "deleteOpeningPost.button": "Διαγραφή δημοσίευσης",
+    "deleteOpeningPostAndThread.title": "Διαγραφή αυτής της δημοσίευσης;",
+    "deleteOpeningPostAndThread.description": "Αυτή η δημοσίευση ξεκινά το νήμα και κανείς άλλος δεν έχει απάντηση που να μπορούν να δουν οι υπόλοιποι, οπότε το νήμα θα διαγραφεί μαζί της. Αυτό δεν μπορεί να αναιρεθεί.",
+    "deleteOpeningPostAndThread.button": "Διαγραφή δημοσίευσης",
+    "disableUserDialog.title": "Απενεργοποίηση του χρήστη {{handle}};",
+    "disableUserDialog.description": "Δεν θα μπορεί να συνδεθεί και ό,τι έγραψε θα κρυφτεί.",
+    "disableUserDialog.button": "Απενεργοποίηση χρήστη"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "Ιστορικό επεξεργασιών της δημοσίευσης #{{number}}",
+    "loadFailed": "Δεν μπορέσαμε να φορτώσουμε το ιστορικό επεξεργασιών.",
+    "tryAgain": "Δοκίμασε ξανά",
+    "loading": "Φόρτωση εκδόσεων",
+    "empty": "Δεν υπάρχουν προηγούμενες εκδόσεις για εμφάνιση.",
+    "close": "Κλείσιμο",
+    "explainer": "Δες τι άλλαξε σε κάθε επεξεργασία. Το κείμενο που αφαιρέθηκε είναι κόκκινο και το κείμενο που προστέθηκε είναι πράσινο."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "Κατηγορία",
+    "allCategories": "Όλες οι κατηγορίες",
+    "track": "Διαδρομή",
+    "anyTrack": "Οποιαδήποτε διαδρομή",
+    "exercise": "Άσκηση",
+    "anyExercise": "Οποιαδήποτε άσκηση",
+    "postedBy": "Δημοσιεύτηκε από",
+    "handle": "Όνομα χρήστη",
+    "status": "Κατάσταση",
+    "statuses.any": "Οποιαδήποτε κατάσταση",
+    "statuses.open": "Ανοιχτό",
+    "statuses.locked": "Κλειδωμένο",
+    "statuses.resolved": "Επιλυμένο",
+    "statuses.unresolved": "Ανεπίλυτο",
+    "statuses.noreplies": "Χωρίς απαντήσεις",
+    "sortBy": "Ταξινόμηση κατά",
+    "orders.relevance": "Πιο σχετικά",
+    "orders.latest": "Πιο πρόσφατη δραστηριότητα",
+    "orders.oldest": "Παλαιότερα πρώτα",
+    "orders.likes": "Περισσότερα like",
+    "orders.views": "Περισσότερες προβολές",
+    "postedAfter": "Δημοσιεύτηκε μετά",
+    "postedBefore": "Δημοσιεύτηκε πριν",
+    "minPosts": "Τουλάχιστον τόσες δημοσιεύσεις",
+    "yourThreads.label": "Τα νήματά σου",
+    "yourThreads.posted": "Νήματα στα οποία δημοσίευσα",
+    "yourThreads.started": "Νήματα που ξεκίνησα",
+    "yourThreads.watching": "Νήματα που παρακολουθώ"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "Χρήστης",
+    "recentActions.reason": "Αιτία",
+    "disableForm.heading": "Απενεργοποίησε έναν χρήστη",
+    "disableForm.handle": "Όνομα χρήστη",
+    "disableForm.handlePlaceholder": "Το όνομα χρήστη τους στο Exercism",
+    "disableForm.reason": "Αιτία (προαιρετικά)",
+    "disableForm.submit": "Απενεργοποίησε",
+    "disableForm.confirmTitle": "Να απενεργοποιηθεί ο χρήστης {{handle}};",
+    "disableForm.confirmDescription": "Δεν θα μπορεί να συνδεθεί και όλα όσα έγραψε θα κρυφτούν.",
+    "table.handle": "Όνομα χρήστη",
+    "table.name": "Όνομα",
+    "table.lastAction": "Τελευταία ενέργεια",
+    "enable.label": "Ενεργοποίησε",
+    "enable.title": "Να ενεργοποιηθεί ο χρήστης {{handle}};",
+    "enable.description": "Θα μπορεί να συνδεθεί ξανά και όσα έγραψε θα εμφανιστούν ξανά.",
+    "pagination.label": "Σελίδες ανενεργών χρηστών",
+    "pagination.previous": "Προηγούμενη",
+    "pagination.next": "Επόμενη",
+    "pagination.pageOf": "Σελίδα {{current}} από {{total}}",
+    "heading": "Άτακτοι χρήστες",
+    "intro": "Οι απενεργοποιημένοι χρήστες δεν μπορούν να συνδεθούν και ό,τι έχουν γράψει κρύβεται από τους άλλους. Το Stripe απενεργοποιεί αυτόματα λογαριασμούς που επιχειρούν <cardTesting>δοκιμές καρτών</cardTesting>.",
+    "disabledUsers.heading": "Απενεργοποιημένοι χρήστες",
+    "disabledUsers.empty": "Κανένας δεν είναι απενεργοποιημένος.",
+    "recentActions.heading": "Πρόσφατες ενέργειες",
+    "recentActions.empty": "Δεν υπάρχουν ενέργειες ακόμα.",
+    "recentActions.when": "Πότε",
+    "recentActions.by": "Από",
+    "recentActions.action": "Ενέργεια"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "Πήγες πολύ γρήγορα. Περίμενε λίγο και δοκίμασε ξανά."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "Αντιγραφή κώδικα",
+    "copied": "Αντιγράφηκε!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "Έχεις αποσυνδεθεί. Συνδέσου και δοκίμασε ξανά."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "Η μαθηματική έκφραση μπορεί να έχει έως {{max}} χαρακτήρες.",
+    "definesMacro": "Η μαθηματική έκφραση δεν μπορεί να ορίζει μακροεντολές.",
+    "cantDraw": "Αυτή η μαθηματική έκφραση δεν μπορεί να σχεδιαστεί: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "Πήγαινε στη δημοσίευση του χρήστη {{handle}}",
+    "resolution": "✓ Επίλυση"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "Spoiler"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "διαγραμμένος χρήστης"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "Κλείσιμο",
+    "label": "Αναζήτηση για",
+    "placeholder": "Αναζήτησε νήματα και δημοσιεύσεις",
+    "title": "Αναζήτηση στο φόρουμ"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "Αναζήτηση νημάτων και δημοσιεύσεων",
+    "start.text": "Πληκτρολόγησε μερικές λέξεις ή διάλεξε μερικά φίλτρα.",
+    "failed": "Δεν μπορέσαμε να φορτώσουμε τα αποτελέσματα.",
+    "tryAgain": "Δοκίμασε ξανά",
+    "results_one": "{{formattedCount}} αποτέλεσμα",
+    "results_other": "{{formattedCount}} αποτελέσματα",
+    "noMatches.title": "Δεν βρέθηκαν αποτελέσματα",
+    "noMatches.text": "Δοκίμασε με λιγότερες λέξεις ή λιγότερα φίλτρα.",
+    "searching": "Γίνεται αναζήτηση",
+    "showMore": "Εμφάνισε περισσότερα"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "Αναζήτηση στο φόρουμ",
+    "intro": "Πληκτρολόγησε κάτι για να αναζητήσεις νήματα και δημοσιεύσεις ή χρησιμοποίησε τη σύνθετη αναζήτηση για να τα φιλτράρεις.",
+    "noMatches.title": "Δεν βρέθηκαν αποτελέσματα",
+    "noMatches.text": "Δοκίμασε με λιγότερες λέξεις ή λιγότερα φίλτρα.",
+    "results_one": "{{formattedCount}} αποτέλεσμα",
+    "results_other": "{{formattedCount}} αποτελέσματα"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "Να διαγραφεί αυτό το νήμα;",
+    "description": "Ολόκληρο το νήμα θα διαγραφεί. Αυτό δεν μπορεί να αναιρεθεί.",
+    "descriptionWithReplies": "Ολόκληρο το νήμα θα διαγραφεί. Θα διαγραφούν και όλες οι απαντήσεις του. Αυτό δεν μπορεί να αναιρεθεί.",
+    "confirm": "Διαγραφή νήματος",
+    "confirmWithReplies": "Διαγραφή νήματος και απαντήσεων",
+    "deleted": "Το νήμα διαγράφηκε.",
+    "deleteFailed": "Δεν μπορέσαμε να το διαγράψουμε. Δοκίμασε ξανά."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "άσκηση {{track}}",
+    "open": "Άνοιγμα <arrow>→</arrow>"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "Δραστηριότητα",
+    "threads": "Νήματα",
+    "thread": "Νήμα",
+    "people": "Άτομα",
+    "replies": "Απαντήσεις",
+    "views": "Προβολές"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "Ταξινόμηση νημάτων",
+    "latest": "Πρόσφατα",
+    "top": "Κορυφαία",
+    "unread": "Αδιάβαστα",
+    "new": "Νέα"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "Καρφιτσωμένο",
+    "locked": "Κλειδωμένο",
+    "startedBy": "Ξεκίνησε από {{handle}}",
+    "replies_one": "<value>{{formattedCount}}</value><label> απάντηση</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> απαντήσεις</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> προβολή</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> προβολές</label>",
+    "lastPostBy": "Τελευταία δημοσίευση από {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "Νέο",
+    "unreadPosts_one": "{{count}} αδιάβαστη δημοσίευση",
+    "unreadPosts_other": "{{count}} αδιάβαστες δημοσιεύσεις"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "Άκυρο"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "Προβολή στο πλαίσιο"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "Δημοσιεύτηκε <posted/>, επισημάνθηκε <flagged/>",
+    "whyItWasFlagged": "Γιατί επισημάνθηκε",
+    "approve": "Έγκριση δημοσίευσης",
+    "reject": "Απόρριψη δημοσίευσης",
+    "rejectTitle": "Απόρριψη αυτής της δημοσίευσης;",
+    "cancel": "Άκυρο",
+    "disable.label": "Απενεργοποίηση χρήστη",
+    "disable.title": "Απενεργοποίηση χρήστη {{handle}};",
+    "disable.description": "Δεν θα μπορεί να συνδεθεί και όλα όσα έγραψε θα κρυφτούν.",
+    "rejectConsequence.hidden": "Μόνο το προσωπικό θα το βλέπει.",
+    "rejectConsequence.deleted": "Θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί.",
+    "rejectConsequence.openingPostCleared": "Αυτή είναι η αρχική δημοσίευση. Οι απαντήσεις θα παραμείνουν και θα εμφανίζεται το μήνυμα “This post has been deleted”. Αυτό δεν μπορεί να αναιρεθεί.",
+    "rejectConsequence.threadDeleted": "Κανείς άλλος δεν έχει απαντήσει σε αυτή την αρχική δημοσίευση, οπότε ολόκληρο το νήμα θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "Καμία δημοσίευση δεν χρειάζεται έλεγχο.",
+    "empty.user": "Κανείς δεν χρειάζεται έλεγχο.",
+    "stepThrough.post": "Δες τις δημοσιεύσεις μία μία",
+    "stepThrough.user": "Δες τους χρήστες έναν έναν",
+    "previous.post": "Προηγούμενη δημοσίευση",
+    "previous.user": "Προηγούμενος χρήστης",
+    "next.post": "Επόμενη δημοσίευση",
+    "next.user": "Επόμενος χρήστης",
+    "position": "{{current}} από {{total}}"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "Αναφορά",
+    "source.classifier": "Ταξινομητής",
+    "source.system": "Σύστημα",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}} αναφορά",
+    "reports_other": "{{formattedCount}} αναφορές",
+    "dismissed": "{{formattedCount}} απορρίφθηκαν",
+    "noneDismissed": "καμία δεν απορρίφθηκε",
+    "verdicts.spam": "Spam",
+    "verdicts.abuse": "Κατάχρηση",
+    "verdicts.inappropriate": "Ακατάλληλο",
+    "verdicts.offtopic": "Εκτός θέματος",
+    "verdicts.flagged": "Σημασμένο",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "Φόρτωση φίλτρων",
+    "failed": "Δεν μπορέσαμε να φορτώσουμε τα φίλτρα.",
+    "tryAgain": "Δοκίμασε ξανά"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "Αναζήτηση στο φόρουμ",
+    "placeholder": "Αναζήτηση σε όλα τα νήματα",
+    "filters": "Φίλτρα",
+    "clear": "Καθαρισμός",
+    "search": "Αναζήτηση"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "Αναζήτηση",
+    "clear": "Καθαρισμός της αναζήτησης",
+    "filters": "Φίλτρα"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "Φίλτρα",
+    "thisCategory": "Αυτή η κατηγορία",
+    "remove": "Αφαίρεση {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "Αναζήτηση για",
+    "placeholder": "Αναζήτηση σε νήματα και αναρτήσεις",
+    "search": "Αναζήτηση",
+    "showAdvanced": "Σύνθετη αναζήτηση",
+    "hideAdvanced": "Απόκρυψη σύνθετης αναζήτησης"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "Συμβουλές αναζήτησης",
+    "intro": "Βάλε τα παρακάτω στο πεδίο αναζήτησης, με ή χωρίς λέξεις. Χρησιμοποίησε εισαγωγικά για μια φράση, <code>{{or}}</code> για οποιαδήποτε από τις δύο λέξεις και <code>-word</code> για να αφήσεις μια λέξη έξω.",
+    "examples.or2": "{{a}} ή {{b}}",
+    "examples.or3": "{{a}}, {{b}} ή {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} ή {{e}}",
+    "meanings.user": "Αναρτήσεις από έναν χρήστη",
+    "meanings.started": "Νήματα που ξεκίνησε ένας χρήστης",
+    "meanings.category": "Μια κατηγορία ή μια υποκατηγορία κάτω από τη γονική της",
+    "meanings.track": "Μια διαδρομή ή νήματα που δεν αφορούν καμία διαδρομή",
+    "meanings.exercise": "Μια άσκηση",
+    "meanings.locale": "Μια γλώσσα, για νήματα μετάφρασης",
+    "meanings.status": "Κατάσταση νήματος",
+    "meanings.pinned": "Καρφιτσωμένα νήματα",
+    "meanings.where": "Μόνο τίτλους, αρχικές αναρτήσεις ή απαντήσεις",
+    "meanings.images": "Αναρτήσεις με εικόνες",
+    "meanings.counts": "Αριθμοί",
+    "meanings.dates": "Ένα έτος, ένας μήνας, μια ημέρα ή ένας αριθμός ημερών πριν. {{after}} ξεκινά από την αρχή αυτής της περιόδου και {{before}} σταματά εκεί.",
+    "meanings.yours": "Οι δικές σου αναρτήσεις και τα νήματά σου (αφού συνδεθείς)",
+    "meanings.order": "Η σειρά των αποτελεσμάτων"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "Σε αναμονή ελέγχου",
+    "flagged": "Σημασμένο",
+    "inPurgatorySince": "Σε αναμονή ελέγχου, <since/>",
+    "flaggedSince": "Σημασμένο, <since/>",
+    "stats.joined": "Εγγραφή",
+    "stats.trust": "Εμπιστοσύνη",
+    "stats.reputation": "Φήμη",
+    "stats.posts": "Αναρτήσεις",
+    "trustLevels.untrusted": "Αναξιόπιστος",
+    "trustLevels.maturing": "Σε ωρίμανση",
+    "trustLevels.trusted": "Αξιόπιστος",
+    "otherRecentPosts_one": "{{formattedCount}} άλλη πρόσφατη ανάρτηση",
+    "otherRecentPosts_other": "{{formattedCount}} άλλες πρόσφατες αναρτήσεις",
+    "moderationHistory": "Ιστορικό συντονισμού",
+    "historyEntry": "<date/>: {{description}} από {{actor}}",
+    "approve.label": "Μόνιμη έγκριση χρήστη",
+    "approve.title": "Έγκριση χρήστη {{handle}};",
+    "approve.description": "Δε θα ελεγχθεί ξανά.",
+    "disable.label": "Απενεργοποίηση χρήστη",
+    "disable.title": "Απενεργοποίηση χρήστη {{handle}};",
+    "disable.description": "Δε θα μπορεί να συνδεθεί και ό,τι έχει γράψει θα κρυφτεί.",
+    "dismiss": "Απόρριψη σήμανσης",
+    "whatTriggeredTheReview": "Τι προκάλεσε τον έλεγχο",
+    "somethingTheyWrote": "Κάτι που έγραψε",
+    "posted": "Δημοσιεύτηκε <date/>",
+    "blockedByClassifier": "Ο ταξινομητής μας εμπόδισε την αποστολή."
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "Φήμη"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "Δεν μπορέσαμε να ενημερώσουμε την επίλυση. Δοκίμασε ξανά."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "Φόρουμ Κοινότητας",
+    "general": "Γενικά"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "Δεν μπορέσαμε να το αλλάξουμε. Δοκίμασε ξανά."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "Δεν μπορέσαμε να το αλλάξουμε. Δοκίμασε ξανά."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "Φόρτωση του επεξεργαστή"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "Όλα τα νήματα",
+    "general": "Γενικά"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "Φόρτωση του επεξεργαστή"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "Αποκλεισμένοι τομείς",
+    "intro": "Οι χρήστες με διεύθυνση email σε έναν από αυτούς τους τομείς δεν μπορούν να συνδεθούν ούτε να κάνουν δωρεά.",
+    "empty": "Δεν υπάρχουν αποκλεισμένοι τομείς.",
+    "blockForm.heading": "Αποκλεισμός τομέα",
+    "blockForm.domain": "Τομέας",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "Αποκλεισμός",
+    "table.domain": "Τομέας",
+    "table.blockedOn": "Αποκλείστηκε",
+    "table.remove": "Αφαίρεση",
+    "unblock.title": "Να σταματήσεις τον αποκλεισμό του τομέα {{domain}};",
+    "unblock.description": "Οι χρήστες με διεύθυνση email σε αυτόν τον τομέα θα μπορούν να συνδεθούν ξανά και να κάνουν δωρεά.",
+    "unblock.confirm": "Διακοπή αποκλεισμού"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "Αναρτήσεις προς έλεγχο",
+    "intro": "Αυτές οι αναρτήσεις επισημάνθηκαν από τον ταξινομητή μας ή αναφέρθηκαν. Έγκρινε μια ανάρτηση αν είναι εντάξει: παραμένει ορατή και οι αναφορές της απορρίπτονται. Απόρριψέ την αν παραβιάζει τους κανόνες. Μια απορριφθείσα ανάρτηση στο φόρουμ διαγράφεται, και η απόρριψη της αρχικής ανάρτησης ενός νήματος διαγράφει ολόκληρο το νήμα. Τις υπόλοιπες απορριφθείσες αναρτήσεις τις βλέπει μόνο το προσωπικό."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "Χρήστες προς έλεγχο",
+    "intro": "Αυτοί οι χρήστες επισημάνθηκαν από τον ταξινομητή μας ή αναφέρθηκαν. Για έναν χρήστη σε καραντίνα, ό,τι έχει γράψει εμφανίζεται στους άλλους ως εκκρεμές μέχρι να αποφασίσεις. Έγκρισέ τον αν είναι γνήσιος ή απενεργοποίησέ τον αν κάνει spam ή είναι υβριστικός."
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "Παρακολουθείς την κατηγορία",
+    "category.tipWatching": "Παρακολουθείς αυτή την κατηγορία. Κάνε κλικ για να σταματήσεις την παρακολούθηση.",
+    "category.tipNotWatching": "Δεν παρακολουθείς αυτή την κατηγορία. Κάνε κλικ για να την παρακολουθήσεις.",
+    "area.label": "Παρακολούθησε αυτή την περιοχή",
+    "area.watching": "Παρακολουθείς την περιοχή",
+    "area.tipWatching": "Παρακολουθείς αυτή την περιοχή. Κάνε κλικ για να σταματήσεις την παρακολούθηση.",
+    "area.tipNotWatching": "Δεν παρακολουθείς αυτή την περιοχή. Κάνε κλικ για να την παρακολουθήσεις.",
+    "area.tipWatchingParent": "Παρακολουθείς κάθε περιοχή στην κατηγορία {{category}}",
+    "category.label": "Παρακολούθησε αυτή την κατηγορία"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "Συνδέσου",
+    "signUp": "Γράψου",
+    "signedOut.unread.title": "Συνδέσου για να δεις τα μη αναγνωσμένα νήματά σου",
+    "signedOut.unread.text": "Θα κρατάμε σημείωση για το τι έχεις διαβάσει και θα σου δείχνουμε τις νέες απαντήσεις.",
+    "signedOut.new.title": "Συνδέσου για να δεις τι νέο υπάρχει",
+    "signedOut.new.text": "Εδώ εμφανίζονται τα νήματα που ξεκίνησαν από την τελευταία σου επίσκεψη.",
+    "signedOut.mine.title": "Συνδέσου για να δεις τα νήματά σου",
+    "signedOut.mine.text": "Τα νήματα που ξεκινάς, στα οποία απαντάς ή που παρακολουθείς θα εμφανίζονται εδώ, ώστε να τα βρίσκεις εύκολα ξανά.",
+    "empty.mine.title": "Κανένα από τα νήματά σου δεν βρίσκεται εδώ",
+    "empty.mine.text": "Δοκίμασε άλλη επιλογή στο Φίλτρο ή άλλη καρτέλα ή κατηγορία.",
+    "empty.resolved.title": "Δεν υπάρχουν επιλυμένα νήματα εδώ",
+    "empty.resolved.text": "Δοκίμασε άλλη επιλογή στο Φίλτρο ή άλλη καρτέλα ή κατηγορία.",
+    "empty.unresolved.title": "Δεν υπάρχουν ανεπίλυτα νήματα εδώ",
+    "empty.unresolved.text": "Δοκίμασε άλλη επιλογή στο Φίλτρο ή άλλη καρτέλα ή κατηγορία.",
+    "empty.unread.title": "Τα έχεις δει όλα",
+    "empty.unread.text": "Δεν υπάρχουν μη αναγνωσμένες δημοσιεύσεις σε νήματα που έχεις διαβάσει.",
+    "empty.new.title": "Τίποτα νέο ακόμα",
+    "empty.new.text": "Δεν υπάρχουν νέα νήματα από την τελευταία σου επίσκεψη.",
+    "empty.none.title": "Δεν υπάρχουν νήματα εδώ ακόμα",
+    "empty.none.text": "Γίνε ο πρώτος που θα ξεκινήσει ένα."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "Φίλτρο",
+    "filterOn": "Φίλτρο, {{count}} ενεργά",
+    "startedByMe": "Ξεκίνησα εγώ",
+    "involved": "Συμμετέχω",
+    "watching": "Παρακολουθώ",
+    "unresolved": "Ανεπίλυτα",
+    "resolved": "Επιλυμένα",
+    "clear": "Καθαρισμός"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "Η διαγραφή της αρχικής δημοσίευσης διαγράφει όλο το νήμα. Δε μπορεί να αναιρεθεί.",
+    "thread.button": "Διαγραφή νήματος",
+    "threadWithReplies.title": "Διαγραφή αυτού του νήματος;",
+    "threadWithReplies.description": "Η διαγραφή της αρχικής δημοσίευσης διαγράφει όλο το νήμα. Θα διαγραφούν και όλες οι απαντήσεις του. Δε μπορεί να αναιρεθεί.",
+    "threadWithReplies.button": "Διαγραφή νήματος και απαντήσεων",
+    "othersOpeningPost.title": "Διαγραφή αυτής της δημοσίευσης;",
+    "othersOpeningPost.description": "Το νήμα και οι απαντήσεις του θα παραμείνουν, και η δημοσίευση θα λέει “Αυτή η δημοσίευση έχει διαγραφεί”. Δε μπορεί να αναιρεθεί.",
+    "othersOpeningPost.button": "Διαγραφή δημοσίευσης",
+    "othersOpeningPostDeletesThread.title": "Διαγραφή αυτής της δημοσίευσης;",
+    "othersOpeningPostDeletesThread.description": "Κανείς άλλος δεν έχει απάντηση που να βλέπουν οι υπόλοιποι, οπότε το νήμα θα διαγραφεί μαζί με αυτή. Δε μπορεί να αναιρεθεί.",
+    "othersOpeningPostDeletesThread.button": "Διαγραφή δημοσίευσης",
+    "delete": "Διαγραφή",
+    "deleteFailed": "Δεν μπορέσαμε να το διαγράψουμε. Δοκίμασε ξανά.",
+    "postDeleted": "Η ανάρτηση διαγράφηκε.",
+    "threadDeleted": "Το νήμα διαγράφηκε.",
+    "reply.title": "Διαγραφή αυτής της ανάρτησης;",
+    "reply.description": "Η ανάρτηση θα αφαιρεθεί από το νήμα. Η ενέργεια δεν μπορεί να αναιρεθεί.",
+    "reply.button": "Διαγραφή ανάρτησης",
+    "openingPost.title": "Διαγραφή αυτής της ανάρτησης;",
+    "openingPost.description": "Το νήμα και οι απαντήσεις του θα παραμείνουν, και η ανάρτησή σου θα λέει \"Αυτή η ανάρτηση έχει διαγραφεί\". Η ενέργεια δεν μπορεί να αναιρεθεί.",
+    "openingPost.button": "Διαγραφή ανάρτησης",
+    "thread.title": "Διαγραφή αυτού του νήματος;"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "Επεξεργάστηκε από <strong>{{handle}}</strong> <when />",
+    "edits": "Επεξεργασίες",
+    "older": "Παλαιότερη επεξεργασία",
+    "newer": "Νεότερη επεξεργασία",
+    "position": "Επεξεργασία {{number}} από {{total}}",
+    "version": "Έκδοση {{number}}",
+    "currentVersion": "Έκδοση {{number}} (τρέχουσα)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "Έκανες αναφορά σε αυτή τη δημοσίευση",
+    "flagForAModerator": "Αναφορά σε συντονιστή",
+    "thanksTitle": "Η δημοσίευση αναφέρθηκε",
+    "thanks": ". Ευχαριστούμε, οι συντονιστές μας θα την ελέγξουν."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "Αναφορά αυτής της δημοσίευσης;",
+    "description": "Θα κρυφτεί όσο την ελέγχει ένας συντονιστής. Δεν μπορείς να το αναιρέσεις.",
+    "sending": "Αποστολή…",
+    "flagPost": "Αναφορά δημοσίευσης",
+    "whatsWrong": "Τι πρόβλημα έχει;",
+    "reasons.spam": "Spam ή διαφήμιση",
+    "reasons.rude": "Αγενές ή ασεβές",
+    "reasons.offTopic": "Εκτός θέματος ή σε λάθος σημείο",
+    "reasons.other": "Κάτι άλλο",
+    "moreInfo": "Περισσότερες πληροφορίες",
+    "moreInfoOptional": "Περισσότερες πληροφορίες (προαιρετικά)",
+    "detailsPlaceholder": "Οτιδήποτε θα βοηθούσε έναν συντονιστή",
+    "sendFailed": "Δε μπορέσαμε να στείλουμε την αναφορά σου. Δοκίμασε ξανά."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "Η δημοσίευση κρύφτηκε",
+    "beingChecked": ". Η δημοσίευση κρύφτηκε μέχρι να την ελέγξουν οι συντονιστές.",
+    "deleted": "Αυτή η δημοσίευση έχει διαγραφεί",
+    "deleteThread": "Διαγραφή νήματος"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_one": "{{count}} μου αρέσει",
+    "likes_other": "{{count}} μου αρέσει",
+    "likeThisPost": "Μου αρέσει αυτή η δημοσίευση",
+    "unlikeThisPost": "Αφαίρεσε το μου αρέσει",
+    "saveFailed": "Δεν μπορέσαμε να αποθηκεύσουμε το μου αρέσει σου. Δοκίμασε ξανά."
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "Ξεκίνησε από <strong>{{handle}}</strong>",
+    "replied": "Απάντηση από <strong>{{handle}}</strong>",
+    "repliesFromPeople": "{{replies}} από {{people}}",
+    "replies_one": "{{formattedCount}} απάντηση",
+    "replies_other": "{{formattedCount}} απαντήσεις",
+    "people_one": "{{formattedCount}} άτομο",
+    "people_other": "{{formattedCount}} άτομα",
+    "moreReplies_one": "{{formattedCount}} ακόμη απάντηση",
+    "moreReplies_other": "{{formattedCount}} ακόμη απαντήσεις"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "μια ανάρτηση που ελέγχεται",
+    "deletedPost": "μια διαγραμμένη ανάρτηση",
+    "posts": "Αναρτήσεις",
+    "replyToThisThread": "Απάντησε σε αυτό το θέμα",
+    "locked": "Αυτό το θέμα είναι κλειδωμένο",
+    "lockedForModerators": "Αυτό το θέμα είναι κλειδωμένο. Μόνο οι συντονιστές μπορούν να απαντήσουν σε αυτό."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "Παρακολούθησε αυτό το θέμα",
+    "watchingThread": "Παρακολούθηση θέματος",
+    "tipWatching": "Παρακολουθείς αυτό το θέμα. Κάνε κλικ για να σταματήσεις την παρακολούθηση.",
+    "tipNotWatching": "Δεν παρακολουθείς αυτό το θέμα. Κάνε κλικ για να το παρακολουθήσεις."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "Να σταματήσουν τα email για αυτό το θέμα;",
+    "thread.description": "Δεν θα σου στέλνουμε πια email για νέες αναρτήσεις σε αυτό το θέμα.",
+    "thread.unwatched": "Δεν θα λαμβάνεις πια email για αυτό το θέμα.",
+    "category.title": "Να σταματήσουν τα email για νέα θέματα στην κατηγορία \"{{categoryName}}\";",
+    "category.description": "Δεν θα σου στέλνουμε πια email όταν κάποιος ξεκινάει ένα θέμα στην κατηγορία \"{{categoryName}}\".",
+    "category.unwatched": "Δεν θα λαμβάνεις πια email για νέα θέματα στην κατηγορία \"{{categoryName}}\".",
+    "unwatch": "Διακοπή παρακολούθησης",
+    "keepWatching": "Συνέχισε την παρακολούθηση",
+    "invalidLink": "Ο σύνδεσμος διακοπής παρακολούθησης έχει λήξει ή δεν είναι έγκυρος.",
+    "failed": "Δεν μπορέσαμε να σταματήσουμε τα email. Δοκίμασε ξανά."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} μη αναγνωσμένα ή νέα"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "Κατηγορίες",
+    "allThreads": "Όλα τα θέματα",
+    "showingAllThreads": "Εμφάνιση όλων των θεμάτων",
+    "allThreadsDescription": "Όλα, πρώτα η πιο πρόσφατη δραστηριότητα.",
+    "areaOf": "Περιοχή: {{category}}",
+    "allAreas": "Όλες οι περιοχές",
+    "track": "Διαδρομή",
+    "anyTrack": "Οποιαδήποτε διαδρομή",
+    "language": "Γλώσσα",
+    "anyLanguage": "Οποιαδήποτε γλώσσα"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "Νέο νήμα",
+    "loading": "Φόρτωση του επεξεργαστή σύνταξης"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "Επεξεργασία ανάρτησης",
+    "replyLabel": "Επεξεργαστής απάντησης",
+    "resize": "Αλλαγή μεγέθους του επεξεργαστή σύνταξης",
+    "loadingDraft": "Φόρτωση προσχεδίου",
+    "discardEdit.title": "Απόρριψη των αλλαγών σου σε αυτήν την ανάρτηση;",
+    "discardEdit.description": "Οι αλλαγές σου σε αυτήν την ανάρτηση θα χαθούν.",
+    "discardEdit.button": "Απόρριψη αλλαγών"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "Διαδρομή πλοήγησης"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "Φόρουμ κοινότητας"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "Ξεκίνα νέο νήμα"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "Επιλύθηκε από <strong>{{handle}}</strong>",
+    "resolved": "Επιλύθηκε",
+    "markedAsResolvedBy": "Η επίλυση σημειώθηκε από {{handle}}",
+    "goToTheResolution": "Πήγαινε στην επίλυση"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "Σημειώθηκε ως επίλυση",
+    "unmarkLabel": "Σημειώθηκε ως επίλυση. Αφαίρεση σήμανσης ως επίλυση",
+    "unmarkAsResolution": "Αφαίρεση σήμανσης ως επίλυση",
+    "noLongerTheResolution": "Δεν είναι πλέον η επίλυση"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "Αντιγραφή συνδέσμου",
+    "copyLinkToPost": "Αντιγραφή συνδέσμου προς αυτήν την ανάρτηση",
+    "linkCopied": "Ο σύνδεσμος αντιγράφηκε!"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "απαντάει σε {{name}}",
+    "markedAsTheResolution": "Σημειώθηκε ως λύση",
+    "noLongerTheResolution": "Δεν είναι πια η λύση",
+    "moveThisPost": "Μετακίνησε αυτή τη δημοσίευση",
+    "openingPostStays": "Η αρχική δημοσίευση μένει στο νήμα της, οπότε δεν μπορεί να μετακινηθεί"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "Σημείωσε ως λύση",
+    "edit": "Επεξεργασία",
+    "reply": "Απάντηση"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "Επεξεργάστηκε <when />"
   }
 }

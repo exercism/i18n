@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "잠금 처리된 멘토링 요청이 이미 최대치예요. 다른 요청을 시작하려면 하나를 끝내거나 잠금을 풀어 주세요.",
       "mentor_request_comment_blank": "멘토에게 어떤 도움을 받고 싶은지 알려 주세요.",
       "password_not_set": "아직 계정에 비밀번호가 설정되어 있지 않아요. 비밀번호를 설정하려면 로그아웃한 뒤 로그인 페이지에서 \"비밀번호를 잊으셨나요?\"를 이용해 주세요.",
-      "invalid_flair": "보유한 플레어만 표시할 수 있어요"
+      "invalid_flair": "보유한 플레어만 표시할 수 있어요",
+      "forum_category_moderators_only": "이 카테고리에서는 운영자만 스레드를 시작할 수 있어요.",
+      "forum_category_not_found": "스레드에 맞는 카테고리를 선택해요.",
+      "forum_invalid_date": "날짜는 YYYY-MM-DD 형식으로 작성해야 해요.",
+      "forum_invalid_draft_key": "초안 키는 new-thread 또는 reply-<thread id>여야 해요",
+      "forum_invalid_flag": "locked와 pinned 값은 true 또는 false여야 해요.",
+      "forum_invalid_locale": "Exercism이 번역하는 언어 중 하나가 아니에요.",
+      "forum_invalid_time": "edited_since 값은 ISO 8601 형식의 시간이어야 해요.",
+      "forum_list_not_found": "해당 스레드 목록은 존재하지 않아요.",
+      "forum_own_post_not_likeable": "본인 게시글에는 좋아요를 누를 수 없어요",
+      "forum_post_deleted": "해당 게시글은 삭제됐어요.",
+      "forum_post_pending_moderation": "해당 게시글은 검토 대기 중이에요.",
+      "forum_post_not_deletable": "본인 게시글만 삭제할 수 있어요.",
+      "forum_post_not_editable": "본인 게시글만 수정할 수 있어요.",
+      "forum_post_not_found": "이 게시글을 찾을 수 없어요",
+      "forum_post_not_in_thread": "해당 게시글은 이 스레드의 답글이 아니에요.",
+      "forum_post_not_reportable": "이 게시글은 신고할 수 없어요.",
+      "forum_report_limit_reached": "오늘의 신고 한도에 도달했어요.",
+      "forum_moderator_required": "운영자만 이 작업을 할 수 있어요.",
+      "forum_move_to_same_thread": "게시글을 옮길 다른 스레드를 선택해요.",
+      "forum_opening_post_not_movable": "첫 게시글은 스레드에 그대로 남아야 하므로 옮길 수 없어요.",
+      "forum_preview_too_long": "이 게시글은 너무 길어서 미리 볼 수 없어요.",
+      "forum_resolution_not_markable": "스레드 작성자나 운영자만 해결됨으로 표시할 수 있어요.",
+      "forum_thread_locked": "이 스레드는 잠겨 있어서 새 답글을 받을 수 없어요.",
+      "forum_thread_has_replies": "다른 사람들이 답글을 남겨서 이 스레드는 삭제할 수 없어요.",
+      "forum_thread_not_deletable": "본인 스레드만 삭제할 수 있어요.",
+      "forum_thread_not_found": "이 스레드를 찾을 수 없어요",
+      "uploaded_image_missing": "업로드할 파일을 첨부해 주세요",
+      "uploaded_image_invalid": "업로드할 항목은 파일이어야 해요",
+      "conversation_not_allowed": "이 사람들과 대화를 시작할 수 없어요.",
+      "conversation_not_found": "이 대화를 찾을 수 없어요",
+      "conversation_invalid_time": "시간은 2026-12-11T09:00:00Z처럼 ISO 8601 형식으로 작성해야 해요.",
+      "conversation_recipients_not_found": "선택한 사람을 모두 찾을 수 없었어요. 핸들을 확인해 주세요.",
+      "conversation_message_not_found": "이 메시지를 찾을 수 없어요",
+      "conversation_message_not_own": "본인 메시지만 변경할 수 있어요.",
+      "conversation_preview_too_long": "이 메시지는 너무 길어서 미리 볼 수 없어요.",
+      "forum_unwatch_token_invalid": "이 지켜보기 해제 링크는 유효하지 않아요.",
+      "invalid_renderer": "이 마크다운 렌더러는 인식할 수 없어요"
     }
   },
   "components": {
@@ -231,8 +268,10 @@
         "your_journey": "나의 여정",
         "settings": "설정",
         "maintaining": "관리 중",
-        "sign_out": "로그아웃"
-      }
+        "sign_out": "로그아웃",
+        "messages": "메시지"
+      },
+      "unread_conversations": "읽지 않은 대화"
     },
     "nav_submenus": {
       "learn": {
@@ -2358,7 +2397,11 @@
     "email_about_insiders": "제 Exercism Insiders 멤버십에 대해 이메일로 알려주세요",
     "email_on_general_update_notification": "계정의 기타 중요하지 않은 업데이트",
     "email_on_acquired_badge_notification": "새 배지를 획득할 때",
-    "email_on_acquired_trophy_notification": "새 트로피를 획득할 때"
+    "email_on_acquired_trophy_notification": "새 트로피를 획득할 때",
+    "email_on_forum_thread_notification": "내가 지켜보는 포럼 카테고리에 새 스레드가 올라오면 이메일로 알려 주세요",
+    "email_on_forum_post_notification": "내가 지켜보는 포럼 스레드에 새 게시글이 올라오면 이메일로 알려 주세요",
+    "email_on_forum_mention_notification": "포럼에서 누군가 나를 멘션하면 이메일로 알려 주세요",
+    "email_on_conversation_message_notification": "누군가 비공개 메시지를 보내면 이메일로 알려주세요"
   },
   "layouts": {
     "mailer": {
@@ -2490,6 +2533,9 @@
       "doorkeeper/application": {
         "name": "이름",
         "redirect_uri": "리디렉션 URI"
+      },
+      "forum/post": {
+        "content_markdown": "내 게시물"
       }
     },
     "errors": {
@@ -2506,6 +2552,24 @@
             },
             "scopes": {
               "not_match_configured": "서버에 설정된 범위와 일치하지 않아요."
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "스레드의 트랙에 속해야 해요"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "첨부되어야 해요",
+              "not_an_image": "PNG, JPEG, GIF, WebP 또는 SVG 이미지여야 해요",
+              "too_big": "5MB보다 작아야 해요",
+              "invalid_svg": "유효한 SVG 이미지여야 해요",
+              "svg_too_complex": "변환하기에 너무 복잡한 SVG 이미지예요"
             }
           }
         }
@@ -3581,9 +3645,9 @@
         "alt": "%{title}님의 이름표 장식",
         "insider": "Exercism Insiders 회원",
         "lifetime_insider": "평생 Insiders 회원",
-        "founder": "창립자",
-        "staff": "스태프",
-        "top_oss_contributor": "최고 OSS 기여자",
+        "founder": "Exercism 창립자",
+        "staff": "Exercism 스태프",
+        "top_oss_contributor": "최고 기여자",
         "moderator": "모더레이터",
         "supermentor": "슈퍼멘토"
       }
@@ -3670,6 +3734,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>이제 멘토링을 받아볼 시간이에요!</strong> 멘토와 함께 공부하는 것은 지식을 한 단계 끌어올리는 멋진 방법이고, 100% 무료예요. 시작할 풀이를 하나 골라 봐요.\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong>님이 메시지를 보냈어요\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong>님이 “<strong>%{thread_title}</strong>”라는 새 스레드를 <strong>%{category_name}</strong>에 시작했어요\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong>님이 “<strong>%{thread_title}</strong>”에 글을 남겼어요\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong>님이 “<strong>%{thread_title}</strong>”에서 언급했어요\n"
     }
   },
   "exercises": {
@@ -4111,6 +4187,35 @@
       "title": "공개를 기다리는 새 트로피가 있어요!",
       "subject": "새 트로피를 획득했어요",
       "body_markdown": "안녕하세요 %{user_handle}님,\n\n축하해요! %{track_title} 트랙에서 새 트로피를 획득했어요.\n%{track_title} 트랙 페이지를 방문해 트로피 진열장에서 무엇을 받았는지 확인해 보세요.\n[내가 획득한 트로피를 확인해 봐요!](%{track_url})\n"
+    },
+    "forum_post": {
+      "why": "이 스레드를 지켜보고 있어서 이 이메일을 보내드려요.",
+      "batching": "답글이 더 달리면, 스레드를 다 읽을 때까지 기다렸다가 다시 이메일을 보내드릴게요.",
+      "title": "새 게시물",
+      "subject": "“%{thread_title}”에 새 게시물",
+      "intro": "%{author_handle} 님이 “%{thread_title}”에 글을 남겼어요"
+    },
+    "forum_mention": {
+      "title": "누군가 회원님을 언급했어요",
+      "subject": "%{author_handle}님이 “%{thread_title}”에서 회원님을 언급했어요",
+      "intro": "%{author_handle}님이 “%{thread_title}”에서 회원님을 언급했어요",
+      "why": "이 이메일은 %{author_handle}님이 포럼에서 회원님을 언급해서 보내드려요."
+    },
+    "forum_email": {
+      "view_thread": "스레드 보기",
+      "unwatch": "지켜보기 해제"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle}님이 메시지를 보냈어요",
+      "subject": "%{sender_handle}님이 Exercism에서 메시지를 보냈어요",
+      "intro_markdown": "안녕하세요 %{user_handle}님, %{sender_handle}님이 메시지를 보냈어요:",
+      "reply_markdown": "[Exercism에서 읽고 답장하기](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "새 스레드",
+      "subject": "%{author_handle} 님이 %{category_name}에 “%{thread_title}”이라는 새 스레드를 시작했어요",
+      "intro": "%{author_handle} 님이 %{category_name}에 “%{thread_title}”이라는 새 스레드를 시작했어요",
+      "why": "포럼의 “%{category_name}” 카테고리를 지켜보고 있어서 이 이메일을 보내드려요. 이 카테고리에 새 스레드가 올라올 때마다 한 번씩만 보내드려요."
     }
   },
   "serializers": {
@@ -4249,6 +4354,9 @@
     },
     "automation_feedback_editor": {
       "1": "<strong>%{exercise_title}</strong>에 대한 자동화 피드백을 수정하셨어요\n"
+    },
+    "forum_help": {
+      "1": "누군가가 막힌 문제를 해결하도록 <strong>포럼에서</strong> 도왔어요\n"
     }
   },
   "localization": {
@@ -4513,6 +4621,185 @@
       "more_warnings": {
         "other": "…그 외에 경고가 %{count}개 더 있어요."
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "메시지 | Exercism",
+      "meta_description": "Exercism에서 나누는 비공개 대화예요."
+    },
+    "show": {
+      "meta_title": "메시지: %{handles} | Exercism",
+      "meta_description": "Exercism에서 나누는 비공개 대화예요."
+    },
+    "copy": {
+      "title": "내 비공개 메시지",
+      "back_to_list": "모든 대화",
+      "search_label": "대화 검색",
+      "search_no_matches": "검색 결과가 없어요",
+      "clear_search": "검색어 지우기",
+      "load_earlier": "이전 메시지 불러오기",
+      "loading_earlier": "이전 메시지를 불러오는 중…",
+      "jump_to_latest": "최신 메시지로 이동",
+      "jump_to_top": "맨 위로 이동",
+      "message_count": "%{count}개의 메시지",
+      "message_count_one": "%{count}개의 메시지",
+      "empty": "아직 메시지가 없어요",
+      "empty_text": "누군가 메시지를 보내면, 그 사람과의 대화가 여기에 표시돼요.",
+      "empty_text_can_start": "'새 대화'로 대화를 시작하거나, 누군가 메시지를 보낼 때까지 기다려요.",
+      "unread": "읽지 않은 메시지",
+      "muted": "알림 꺼짐",
+      "mute": "알림 끄기",
+      "unmute": "알림 켜기",
+      "muted_explanation": "이 대화에 대한 이메일을 받지 않으며, 읽지 않은 상태로 표시되지 않아요.",
+      "unmuted_explanation": "이 대화의 새 메시지에 대한 이메일을 받게 돼요.",
+      "started_by": "%{handle}님이 시작했어요",
+      "conversation_with": "대화 참여자",
+      "you_in_list": "나",
+      "and": "그리고",
+      "and_others": "그리고 %{count}명 더",
+      "you": "나",
+      "new_messages": "새 메시지",
+      "new_count": "새 메시지 %{count}개",
+      "no_messages": "이 대화에는 메시지가 없어요.",
+      "edited": "수정됨",
+      "edit": "수정",
+      "delete": "삭제",
+      "save": "저장",
+      "cancel": "취소",
+      "delete_message": {
+        "title": "이 메시지를 삭제할까요?",
+        "description": "대화에 참여한 모든 사람에게서 삭제돼요. 되돌릴 수 없어요.",
+        "button": "메시지 삭제"
+      },
+      "reply_label": "내 답장",
+      "reply_placeholder": "답장을 작성해요. Markdown을 사용할 수 있어요.",
+      "send": "보내기",
+      "send_hint": "보내려면 Ctrl+Enter 또는 ⌘+Enter를 눌러요.",
+      "save_hint": "저장하려면 Ctrl+Enter 또는 ⌘+Enter를 눌러요.",
+      "discard_reply": {
+        "title": "답장을 버릴까요?",
+        "description": "작성한 내용이 사라져요.",
+        "keep": "계속 작성",
+        "discard": "버리기"
+      },
+      "error": "잘 안 됐어요. 다시 시도해 주세요.",
+      "new_conversation": {
+        "button": "새 대화 시작",
+        "button_short": "새로 시작",
+        "cannot_start": "모두의 안전을 위해 신뢰도가 높은 사용자만 대화를 시작할 수 있어요.",
+        "title": "새 대화",
+        "who_admin": "Exercism 계정이 있는 사람이라면 누구에게나 메시지를 보낼 수 있어요. 주고받은 메시지는 두 사람만 볼 수 있어요.",
+        "who_super_trusted": "Exercism 계정이 있는 사람이라면 누구에게나 메시지를 보낼 수 있어요. 주고받은 메시지는 두 사람만 볼 수 있어요.",
+        "search_label": "누구에게 메시지를 보낼까요?",
+        "search_placeholder": "핸들로 검색",
+        "no_matches": "메시지를 보낼 수 있는 사람 중에 그 글자로 시작하는 핸들을 가진 사람이 없어요.",
+        "remove_person": "%{handle} 삭제",
+        "message_label": "메시지",
+        "message_placeholder": "메시지를 작성해요. Markdown을 사용할 수 있어요.",
+        "start": "대화 시작",
+        "existing_conversation": "이미 %{handles} 님과 나눈 대화가 있어요. 보낸 메시지는 그 대화에 추가돼요. 대신 그 대화로 이동하려면 %{link}.",
+        "existing_conversation_link": "여기를 클릭하세요"
+      }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "공지사항과 비하인드 이야기",
+        "programming": "프로그래밍",
+        "support": "버그, 문제, 질문",
+        "support_questions": "질문",
+        "support_translation": "번역",
+        "support_accessibility": "접근성",
+        "support_content": "연습 문제 & 콘텐츠",
+        "support_account": "계정",
+        "support_other": "기타",
+        "building": "Exercism 만들기",
+        "building_maintainer_admins": "메인테이너 관리자",
+        "building_moderators": "모더레이터",
+        "off_topic": "자유 주제",
+        "bootcamp": "부트캠프"
+      },
+      "descriptions": {
+        "announcements": "Exercism 팀의 소식과 업데이트를 전해드려요.",
+        "programming": "연습 문제에서 막혔을 때, 풀이를 함께 이야기할 때, 언어를 배울 때 이용해요.",
+        "support": "Exercism에서 뭔가 고장 났거나 사용법이 궁금할 때 이용해요.",
+        "support_questions": "다크 모드가 있는지처럼 Exercism 사용 방법이 궁금할 때 이용해요.",
+        "support_translation": "Exercism 번역과 번역 관련 문제를 다뤄요.",
+        "support_accessibility": "보거나 읽거나 사용하기 어려운 부분을 다뤄요.",
+        "support_content": "연습 문제, 개념, 문서의 오류를 다뤄요.",
+        "support_account": "로그인, 설정, 프로필에 관한 이야기예요.",
+        "support_other": "그 밖의 다른 문제를 다뤄요.",
+        "building": "트랙, 연습 문제, 도구, 번역, 웹사이트를 다뤄요.",
+        "building_maintainer_admins": "Exercism 메인테이너 관리자를 위한 공간이에요.",
+        "building_moderators": "Exercism 모더레이터를 위한 공간이에요.",
+        "off_topic": "그 밖의 모든 이야기를 나눠요.",
+        "bootcamp": "Exercism 부트캠프에 참여했던 분들을 위한 공간이에요."
+      }
+    },
+    "name": "포럼",
+    "title": "%{heading} | Exercism",
+    "general_track": "일반",
+    "threads": {
+      "index": {
+        "meta_description": "질문을 올리고, 배우는 것을 나누고, Exercism 커뮤니티와 이야기를 나눠보세요.",
+        "all_threads": "전체 스레드",
+        "track_description": "%{about}. Exercism 커뮤니티 포럼의 %{categories} 카테고리에서 확인해 보세요. %{category_description}",
+        "about_exercise": "%{track} 트랙의 %{exercise} 연습 문제에 관한 스레드",
+        "about_track": "%{track} 트랙에 관한 스레드",
+        "about_no_track": "특정 트랙과 상관없는 스레드",
+        "locale_description": "Exercism 커뮤니티 포럼의 %{language} 관련 스레드예요. %{category_description}"
+      },
+      "new": {
+        "heading": "새 스레드"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "답글"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "포럼 검색"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "게시물",
+      "mentoring_request": "멘토링 요청",
+      "mentoring_post": "멘토링 게시물",
+      "solution_comment": "풀이 댓글",
+      "forum_post": "포럼 게시물"
+    },
+    "contexts": {
+      "mentoring_request": "%{track} 트랙의 %{exercise} 연습 문제에 대한 멘토링 요청",
+      "first_reply": "%{track} 트랙의 %{exercise} 연습 문제에 대한 %{student}님의 멘토링 요청에 달린 첫 답글",
+      "mentoring_post": "%{track} 트랙의 %{exercise} 연습 문제에 관해 %{recipient}님에게 남긴 멘토링 게시물",
+      "solution_comment": "%{track} 트랙의 %{exercise} 연습 문제에 대한 %{owner}님의 풀이에 남긴 댓글",
+      "forum_post": "“%{title}”에 올라온 포럼 게시물"
+    },
+    "actions": {
+      "none": "제한 해제",
+      "purgatory": "검토 대기 상태로 변경",
+      "approved": "승인됨",
+      "disabled": "비활성화됨",
+      "content_flagged": "게시물을 신고함",
+      "content_approved": "게시물을 승인함",
+      "content_rejected": "게시물을 거부함",
+      "dismissed": "신고를 기각함"
+    },
+    "messages": {
+      "domain_blocked": "이제 %{domain} 차단이 적용돼요.",
+      "domain_unblocked": "이제 %{domain} 차단이 해제돼요.",
+      "post_approved": "그 게시물을 승인했어요.",
+      "post_rejected": "그 게시물을 거부했어요.",
+      "item_dismissed": "그 항목을 기각했어요.",
+      "user_approved": "%{handle}님이 승인되었어요.",
+      "user_disabled": "%{handle}님 계정이 이제 비활성화되었어요.",
+      "user_reversed": "%{handle}님이 정상 상태로 돌아왔어요."
     }
   }
 }

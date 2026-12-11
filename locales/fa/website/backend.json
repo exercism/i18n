@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "شما از قبل به حداکثر تعداد درخواست‌های منتور قفل‌شده رسیده‌اید. پیش از شروع یکی دیگر، یکی را تمام کنید یا آزادش کنید.",
       "mentor_request_comment_blank": "لطفاً به منتور خود بگویید در چه زمینه‌ای می‌خواهید کمک بگیرید.",
       "password_not_set": "حساب شما هنوز رمز عبور ندارد. برای تعیین رمز عبور، از حساب خود خارج شوید و در صفحه‌ی ورود از گزینه‌ی «رمز عبور خود را فراموش کرده‌اید؟» استفاده کنید.",
-      "invalid_flair": "فقط می‌توانید نشانی را که دارید نمایش دهید"
+      "invalid_flair": "فقط می‌توانید نشانی را که دارید نمایش دهید",
+      "forum_category_moderators_only": "فقط مدیران می‌توانند در این دسته موضوع ایجاد کنند.",
+      "forum_category_not_found": "برای موضوع خود یک دسته انتخاب کنید.",
+      "forum_invalid_date": "تاریخ‌ها باید به شکل YYYY-MM-DD نوشته شوند.",
+      "forum_invalid_draft_key": "کلید پیش‌نویس باید new-thread یا reply-<thread id> باشد",
+      "forum_invalid_flag": "مقدار locked و pinned باید «درست» یا «غلط» باشد.",
+      "forum_invalid_locale": "این زبان یکی از زبان‌هایی نیست که Exercism به آن ترجمه شده است.",
+      "forum_invalid_time": "edited_since باید یک زمان ISO 8601 باشد.",
+      "forum_list_not_found": "چنین فهرستی از موضوع‌ها وجود ندارد.",
+      "forum_own_post_not_likeable": "نمی‌توانید پست خودتان را بپسندید",
+      "forum_post_deleted": "این پست حذف شده است.",
+      "forum_post_pending_moderation": "این پست در انتظار بررسی مدیران است.",
+      "forum_post_not_deletable": "فقط می‌توانید پست‌های خودتان را حذف کنید.",
+      "forum_post_not_editable": "فقط می‌توانید پست‌های خودتان را ویرایش کنید.",
+      "forum_post_not_found": "این پست پیدا نشد",
+      "forum_post_not_in_thread": "این پست پاسخی در این موضوع نیست.",
+      "forum_post_not_reportable": "نمی‌توانید این پست را گزارش دهید.",
+      "forum_report_limit_reached": "به سقف گزارش‌های امروز رسیده‌اید.",
+      "forum_moderator_required": "فقط مدیران می‌توانند این کار را انجام دهند.",
+      "forum_move_to_same_thread": "موضوع دیگری را برای انتقال پست‌ها انتخاب کنید.",
+      "forum_opening_post_not_movable": "پست نخست همراه با موضوعش می‌ماند، بنابراین نمی‌تواند منتقل شود.",
+      "forum_preview_too_long": "این پست برای پیش‌نمایش بیش از حد طولانی است.",
+      "forum_resolution_not_markable": "فقط نویسنده‌ی موضوع یا یک مدیر می‌تواند راه‌حل را علامت بزند.",
+      "forum_thread_locked": "این موضوع قفل شده است، بنابراین پاسخ جدیدی نمی‌پذیرد.",
+      "forum_thread_has_replies": "نمی‌توانید این موضوع را حذف کنید، چون دیگران به آن پاسخ داده‌اند.",
+      "forum_thread_not_deletable": "فقط می‌توانید موضوع‌های خودتان را حذف کنید.",
+      "forum_thread_not_found": "این موضوع پیدا نشد",
+      "uploaded_image_missing": "لطفاً فایلی برای بارگذاری پیوست کنید",
+      "uploaded_image_invalid": "فایل بارگذاری‌شده باید یک فایل باشد",
+      "conversation_not_allowed": "نمی‌توانید با این افراد گفتگو را آغاز کنید.",
+      "conversation_not_found": "این گفتگو پیدا نشد",
+      "conversation_invalid_time": "زمان‌ها باید در قالب ISO 8601 نوشته شوند، مانند 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "نتوانستیم همه‌ی افرادی را که انتخاب کردید پیدا کنیم. لطفاً نام‌های کاربری‌شان را بررسی کنید.",
+      "conversation_message_not_found": "این پیام پیدا نشد",
+      "conversation_message_not_own": "فقط می‌توانید پیام‌های خودتان را تغییر دهید.",
+      "conversation_preview_too_long": "این پیام برای پیش‌نمایش بیش از حد طولانی است.",
+      "forum_unwatch_token_invalid": "این پیوند لغو دنبال‌کردن معتبر نیست.",
+      "invalid_renderer": "این نمایش‌دهنده‌ی Markdown شناخته نمی‌شود"
     }
   },
   "jiki": {
@@ -299,8 +336,10 @@
         "your_journey": "سفر شما",
         "settings": "تنظیمات",
         "maintaining": "نگهداری",
-        "sign_out": "خروج"
-      }
+        "sign_out": "خروج",
+        "messages": "پیام‌ها"
+      },
+      "unread_conversations": "گفتگوهای خوانده‌نشده"
     },
     "nav_submenus": {
       "learn": {
@@ -1120,7 +1159,11 @@
     "email_on_mentor_timed_out_discussion_notification": "مهلت یک بحث به دلیل پاسخ ندادن مربی به پایان می‌رسد",
     "email_on_student_replied_to_discussion_notification": "دانش‌آموزی به بحثی که من مربی‌گری می‌کنم پاسخ می‌دهد",
     "email_on_student_finished_discussion_notification": "دانش‌آموزی بحثی را که من مربی‌گری می‌کنم تمام می‌کند",
-    "email_on_student_added_iteration_notification": "دانش‌آموزی نسخه‌ای به راه‌حلی که من مربی‌گری می‌کنم اضافه می‌کند"
+    "email_on_student_added_iteration_notification": "دانش‌آموزی نسخه‌ای به راه‌حلی که من مربی‌گری می‌کنم اضافه می‌کند",
+    "email_on_forum_thread_notification": "درباره‌ی موضوع‌های جدید در دسته‌های انجمنی که دنبال می‌کنم برایم ایمیل بفرستید",
+    "email_on_forum_post_notification": "درباره‌ی پست‌های جدید در موضوع‌های انجمنی که دنبال می‌کنم برایم ایمیل بفرستید",
+    "email_on_forum_mention_notification": "وقتی کسی در انجمن به من اشاره می‌کند برایم ایمیل بفرستید",
+    "email_on_conversation_message_notification": "وقتی کسی برایم پیام خصوصی می‌فرستد، برایم ایمیل بفرستید"
   },
   "about": {
     "show": {
@@ -1700,6 +1743,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>وقتش رسیده که مربی بگیرید!</strong> یادگیری با مربی‌های ما راهی شگفت‌انگیز برای ارتقای دانش شماست و ۱۰۰٪ رایگان است. یکی از راه‌حل‌های خود را برای شروع انتخاب کنید.\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong> پیامی برای شما فرستاد\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong> بحث تازه‌ای با عنوان «<strong>%{thread_title}</strong>» در <strong>%{category_name}</strong> آغاز کرد\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong> در «<strong>%{thread_title}</strong>» پستی گذاشت\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> در «<strong>%{thread_title}</strong>» به شما اشاره کرد\n"
     }
   },
   "tracks": {
@@ -3452,6 +3507,9 @@
     },
     "arbitrary": {
       "1": "%{reason}\n"
+    },
+    "forum_help": {
+      "1": "شما به کسی کمک کردید تا <strong>در انجمن</strong> از بن‌بست بیرون بیاید\n"
     }
   },
   "insiders": {
@@ -3644,6 +3702,9 @@
       "doorkeeper/application": {
         "name": "اسم",
         "redirect_uri": "URI تغییر مسیر"
+      },
+      "forum/post": {
+        "content_markdown": "پست شما"
       }
     },
     "errors": {
@@ -3660,6 +3721,24 @@
             },
             "scopes": {
               "not_match_configured": "با موارد پیکربندی‌شده روی سرور مطابقت ندارد."
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "باید پیوست شود",
+              "not_an_image": "باید تصویری از نوع PNG، JPEG، GIF، WebP یا SVG باشد",
+              "too_big": "باید کوچک‌تر از ۵ مگابایت باشد",
+              "invalid_svg": "باید تصویر SVG معتبری باشد",
+              "svg_too_complex": "تصویر SVG آن برای تبدیل بیش از حد پیچیده است"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "باید به مسیر همان گفت‌وگو تعلق داشته باشد"
             }
           }
         }
@@ -4115,6 +4194,35 @@
       "title": "جایزه‌ی جدیدی منتظر است تا آن را رونمایی کنید!",
       "subject": "جایزه‌ی جدیدی باز کردید",
       "body_markdown": "سلام %{user_handle}،\n\nتبریک! جایزه‌ی جدیدی در مسیر %{track_title} باز کرده‌اید.\nبه صفحه‌ی مسیر %{track_title} بروید و قفسه‌ی جایزه‌ها را ببینید تا بفهمید چه چیزی به دست آورده‌اید.\n[نشانم بده چه چیزی باز کرده‌ام!](%{track_url})\n"
+    },
+    "forum_post": {
+      "why": "این ایمیل را دریافت می‌کنید چون این تاپیک را دنبال می‌کنید.",
+      "batching": "اگر افراد بیشتری پاسخ دهند، صبر می‌کنیم تا تاپیک را بخوانید و بعد دوباره درباره‌ی آن به شما ایمیل می‌زنیم.",
+      "title": "پست جدید",
+      "subject": "پست جدید در «%{thread_title}»",
+      "intro": "%{author_handle} در «%{thread_title}» پستی نوشت"
+    },
+    "forum_mention": {
+      "title": "به شما اشاره شد",
+      "subject": "%{author_handle} در «%{thread_title}» به شما اشاره کرد",
+      "intro": "%{author_handle} در «%{thread_title}» به شما اشاره کرد",
+      "why": "این ایمیل را دریافت می‌کنید چون %{author_handle} در انجمن به شما اشاره کرد."
+    },
+    "forum_email": {
+      "view_thread": "مشاهده‌ی تاپیک",
+      "unwatch": "لغو دنبال‌کردن"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} برای شما پیامی فرستاد",
+      "subject": "%{sender_handle} در Exercism برای شما پیامی فرستاد",
+      "intro_markdown": "سلام %{user_handle}، %{sender_handle} برای شما پیامی فرستاده است:",
+      "reply_markdown": "[در Exercism بخوانید و پاسخ دهید](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "تاپیک جدید",
+      "subject": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
+      "intro": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
+      "why": "این ایمیل را دریافت می‌کنید چون «%{category_name}» را در انجمن دنبال می‌کنید. برای هر تاپیک جدید در آن، یک ایمیل برایتان می‌فرستیم."
     }
   },
   "community": {
@@ -4444,11 +4552,11 @@
       "profile_link_title": "پیوند به پروفایل %{handle}",
       "flair": {
         "alt": "تزئین %{title}",
-        "insider": "یک Insider در Exercism",
-        "lifetime_insider": "یک Insider مادام‌العمر",
-        "founder": "مؤسس",
-        "staff": "عضو تیم",
-        "top_oss_contributor": "مشارکت‌کننده‌ی برتر متن‌باز",
+        "insider": "Insider",
+        "lifetime_insider": "Insider مادام‌العمر",
+        "founder": "مؤسس Exercism",
+        "staff": "عضو تیم Exercism",
+        "top_oss_contributor": "مشارکت‌کننده‌ی برتر",
         "moderator": "ناظر",
         "supermentor": "Supermentor"
       }
@@ -4585,6 +4693,185 @@
         "one": "…و %{count} هشدار دیگر.",
         "other": "…و %{count} هشدار دیگر."
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "پیام‌ها | Exercism",
+      "meta_description": "گفتگوهای خصوصی شما در Exercism."
+    },
+    "show": {
+      "meta_title": "پیام‌ها با %{handles} | Exercism",
+      "meta_description": "یک گفتگوی خصوصی در Exercism."
+    },
+    "copy": {
+      "title": "پیام‌های خصوصی شما",
+      "back_to_list": "همه‌ی گفتگوها",
+      "search_label": "جستجوی گفتگوها",
+      "search_no_matches": "نتیجه‌ای پیدا نشد",
+      "clear_search": "پاک کردن جستجو",
+      "load_earlier": "بارگذاری پیام‌های قبلی",
+      "loading_earlier": "در حال بارگذاری پیام‌های قبلی…",
+      "jump_to_latest": "رفتن به آخرین پیام",
+      "jump_to_top": "رفتن به ابتدا",
+      "message_count": "%{count} پیام",
+      "message_count_one": "%{count} پیام",
+      "empty": "هنوز پیامی وجود ندارد",
+      "empty_text": "وقتی کسی برای شما پیامی بفرستد، گفتگوی شما با او اینجا نمایش داده می‌شود.",
+      "empty_text_can_start": "با «گفتگوی جدید» یک گفتگو شروع کنید، یا منتظر بمانید تا کسی برای شما پیام بفرستد.",
+      "unread": "پیام‌های خوانده‌نشده",
+      "muted": "بی‌صدا شده",
+      "mute": "بی‌صدا کردن",
+      "unmute": "باصدا کردن",
+      "muted_explanation": "ایمیلی درباره‌ی این گفتگو دریافت نمی‌کنید و این گفتگو به‌عنوان خوانده‌نشده نمایش داده نمی‌شود.",
+      "unmuted_explanation": "درباره‌ی پیام‌های جدید این گفتگو ایمیل دریافت می‌کنید.",
+      "started_by": "شروع‌شده توسط %{handle}",
+      "conversation_with": "گفتگو میان",
+      "you_in_list": "شما",
+      "and": "و",
+      "and_others": "و %{count} نفر دیگر",
+      "you": "شما",
+      "new_messages": "پیام‌های جدید",
+      "new_count": "%{count} جدید",
+      "no_messages": "هیچ پیامی در این گفتگو وجود ندارد.",
+      "edited": "ویرایش شده",
+      "edit": "ویرایش",
+      "delete": "حذف",
+      "save": "ذخیره",
+      "cancel": "لغو",
+      "delete_message": {
+        "title": "این پیام حذف شود؟",
+        "description": "این پیام برای همه‌ی افراد حاضر در گفتگو حذف می‌شود و این کار قابل بازگشت نیست.",
+        "button": "حذف پیام"
+      },
+      "reply_label": "پاسخ شما",
+      "reply_placeholder": "پاسختان را بنویسید. می‌توانید از Markdown استفاده کنید.",
+      "send": "ارسال",
+      "send_hint": "برای ارسال، Ctrl+Enter یا ⌘+Enter را فشار دهید.",
+      "save_hint": "برای ذخیره، Ctrl+Enter یا ⌘+Enter را فشار دهید.",
+      "discard_reply": {
+        "title": "پاسخ خود را دور بریزید؟",
+        "description": "آنچه نوشته‌اید از دست می‌رود.",
+        "keep": "ادامه‌ی نوشتن",
+        "discard": "دور انداختن"
+      },
+      "error": "این کار انجام نشد. لطفاً دوباره امتحان کنید.",
+      "new_conversation": {
+        "button": "شروع گفتگوی جدید",
+        "button_short": "شروع جدید",
+        "cannot_start": "برای امنیت همه، فقط کاربران بسیار مورد اعتماد می‌توانند گفتگو شروع کنند.",
+        "title": "گفتگوی جدید",
+        "who_admin": "می‌توانید به هر کسی که حساب Exercism دارد پیام بدهید. پیام‌ها بین شما و او خصوصی می‌ماند.",
+        "who_super_trusted": "می‌توانید به هر کسی که حساب Exercism دارد پیام بدهید. پیام‌ها بین شما و او خصوصی می‌ماند.",
+        "search_label": "می‌خواهید به چه کسی پیام بدهید؟",
+        "search_placeholder": "جستجو بر اساس نام کاربری",
+        "no_matches": "نام کاربری هیچ‌یک از افرادی که می‌توانید به آن‌ها پیام بدهید با این شروع نمی‌شود.",
+        "remove_person": "حذف %{handle}",
+        "message_label": "پیام",
+        "message_placeholder": "پیام خود را بنویسید. می‌توانید از Markdown استفاده کنید.",
+        "start": "شروع گفتگو",
+        "existing_conversation": "شما از قبل با %{handles} گفتگویی دارید. پیام شما به همان گفتگو اضافه می‌شود. برای رفتن به آن گفتگو، %{link}.",
+        "existing_conversation_link": "اینجا کلیک کنید"
+      }
+    }
+  },
+  "forum": {
+    "threads": {
+      "index": {
+        "locale_description": "بحث‌هایی درباره‌ی %{language} در انجمن Exercism. %{category_description}",
+        "meta_description": "پرسش بپرسید، از آنچه یاد می‌گیرید بگویید و با جامعه‌ی Exercism گفت‌وگو کنید.",
+        "all_threads": "همه‌ی گفت‌وگوها",
+        "track_description": "%{about} در %{categories}، در انجمن Exercism. %{category_description}",
+        "about_exercise": "گفت‌وگوهایی درباره‌ی تمرین %{exercise} در مسیر %{track}",
+        "about_track": "گفت‌وگوهایی درباره‌ی مسیر %{track}",
+        "about_no_track": "گفت‌وگوهایی بدون مسیر مشخص"
+      },
+      "new": {
+        "heading": "بحث جدید"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "پاسخ"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "جست‌وجو در انجمن"
+      }
+    },
+    "categories": {
+      "names": {
+        "announcements": "اطلاعیه‌ها و پشت صحنه",
+        "programming": "برنامه‌نویسی",
+        "support": "Bugها، مشکلات و پرسش‌ها",
+        "support_questions": "پرسش‌ها",
+        "support_translation": "ترجمه",
+        "support_accessibility": "دسترس‌پذیری",
+        "support_content": "تمرین‌ها و محتوا",
+        "support_account": "حساب کاربری",
+        "support_other": "سایر",
+        "building": "ساختن Exercism",
+        "building_maintainer_admins": "مدیران نگه‌دارنده",
+        "building_moderators": "ناظران",
+        "off_topic": "خارج از موضوع",
+        "bootcamp": "بوت‌کمپ"
+      },
+      "descriptions": {
+        "announcements": "اخبار و به‌روزرسانی‌های تیم Exercism.",
+        "programming": "گیر کردن در یک تمرین، گفت‌وگو درباره‌ی یک راه‌حل، یادگیری یک زبان.",
+        "support": "چیزی در Exercism خراب است، یا پرسشی درباره‌ی استفاده از آن دارید.",
+        "support_questions": "نحوه‌ی استفاده از Exercism، مثلاً اینکه حالت تاریک دارد یا نه.",
+        "support_translation": "ترجمه‌ی Exercism و مشکلات مربوط به ترجمه‌ها.",
+        "support_accessibility": "چیزی که دیدن، خواندن یا استفاده از آن سخت است.",
+        "support_content": "اشتباه‌ها در تمرین‌ها، مفاهیم و مستندات.",
+        "support_account": "ورود، تنظیمات و نمایه‌ی شما.",
+        "support_other": "هر مشکل دیگری.",
+        "building": "مسیرها، تمرین‌ها، ابزارها، ترجمه و وب‌سایت.",
+        "building_maintainer_admins": "برای مدیران نگه‌دارنده‌ی Exercism.",
+        "building_moderators": "برای ناظران Exercism.",
+        "off_topic": "همه‌چیز دیگر.",
+        "bootcamp": "برای کسانی که در بوت‌کمپ Exercism شرکت کرده‌اند."
+      }
+    },
+    "name": "انجمن",
+    "title": "%{heading} | Exercism",
+    "general_track": "عمومی"
+  },
+  "moderation": {
+    "labels": {
+      "post": "پست",
+      "mentoring_request": "درخواست منتورینگ",
+      "mentoring_post": "پست منتورینگ",
+      "solution_comment": "نظر راه‌حل",
+      "forum_post": "پست انجمن"
+    },
+    "contexts": {
+      "mentoring_request": "درخواست منتورینگ در %{track}: %{exercise}",
+      "first_reply": "اولین پاسخ به درخواست منتورینگ %{student} در %{track}: %{exercise}",
+      "mentoring_post": "پست منتورینگ برای %{recipient} در %{track}: %{exercise}",
+      "solution_comment": "نظر درباره‌ی راه‌حل %{owner} برای %{track}: %{exercise}",
+      "forum_post": "پست انجمن در «%{title}»"
+    },
+    "actions": {
+      "none": "محدودیت‌ها برداشته شد",
+      "purgatory": "به وضعیت انتظار تأیید منتقل شد",
+      "approved": "تأیید شد",
+      "disabled": "غیرفعال شد",
+      "content_flagged": "علامت‌گذاری یک پست",
+      "content_approved": "تأیید یک پست",
+      "content_rejected": "رد یک پست",
+      "dismissed": "نادیده گرفتن یک گزارش"
+    },
+    "messages": {
+      "domain_blocked": "%{domain} اکنون مسدود است.",
+      "domain_unblocked": "%{domain} دیگر مسدود نیست.",
+      "post_approved": "آن پست تأیید شد.",
+      "post_rejected": "آن پست رد شد.",
+      "item_dismissed": "آن مورد نادیده گرفته شد.",
+      "user_approved": "%{handle} تأیید شد.",
+      "user_disabled": "%{handle} اکنون غیرفعال است.",
+      "user_reversed": "%{handle} به وضعیت عادی برگشته است."
     }
   }
 }
