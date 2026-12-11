@@ -433,5 +433,7 @@
   "concept:metatables:name": "Metatabellen",
   "concept:metatables:blurb": "Lerne, Metatabellen direkt zu nutzen: Ersatzwerte mit __index, abgefangene Schreibzugriffe mit __newindex, die Raw-Funktionen und schreibgeschützte Proxy-Tabellen.",
   "concept:with-statement:name": "with-Anweisung",
-  "concept:with-statement:blurb": "Lerne, ein Objekt mit einem with-Block zu konfigurieren: die Punkt- und Backslash-Kurzformen, der with-Wert, das Benennen des Ziels und das Verschachteln."
+  "concept:with-statement:blurb": "Lerne, ein Objekt mit einem with-Block zu konfigurieren: die Punkt- und Backslash-Kurzformen, der with-Wert, das Benennen des Ziels und das Verschachteln.",
+  "concept:moon-utilities:name": "Moon-Hilfsfunktionen",
+  "concept:moon-utilities:blurb": "Lerne die Hilfsfunktionen im moon-Modul von MoonScript kennen: Typ- und Instanzprüfungen, fold, copy, defaultbl und Mixins."
 }

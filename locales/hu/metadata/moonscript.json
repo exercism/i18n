@@ -433,5 +433,7 @@
   "concept:metatables:name": "Metatáblák",
   "concept:metatables:blurb": "Tanuld meg közvetlenül használni a metatáblákat: tartalék értékek a __index révén, elfogott írásműveletek a __newindex révén, a raw függvények, valamint a csak olvasható proxytáblák.",
   "concept:with-statement:name": "With utasítás",
-  "concept:with-statement:blurb": "Tanuld meg egy objektum beállítását with blokkal: a pont és a visszaperjel rövidítéseit, a with értékét, a cél megnevezését és az egymásba ágyazást."
+  "concept:with-statement:blurb": "Tanuld meg egy objektum beállítását with blokkal: a pont és a visszaperjel rövidítéseit, a with értékét, a cél megnevezését és az egymásba ágyazást.",
+  "concept:moon-utilities:name": "Moon-segédeszközök",
+  "concept:moon-utilities:blurb": "Ismerd meg a MoonScript moon moduljának segédfüggvényeit: típus- és példányellenőrzéseket, a fold, copy és defaultbl függvényt, valamint a mixineket."
 }

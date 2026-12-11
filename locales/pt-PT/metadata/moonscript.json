@@ -433,5 +433,7 @@
   "concept:metatables:name": "Metatabelas",
   "concept:metatables:blurb": "Aprende a usar metatabelas diretamente: valores de recurso com __index, escritas intercetadas com __newindex, as funções raw e tabelas proxy só de leitura.",
   "concept:with-statement:name": "Instrução with",
-  "concept:with-statement:blurb": "Aprende a configurar um objeto com um bloco with: os atalhos de ponto e barra invertida, o valor de with, dar nome ao alvo e o aninhamento."
+  "concept:with-statement:blurb": "Aprende a configurar um objeto com um bloco with: os atalhos de ponto e barra invertida, o valor de with, dar nome ao alvo e o aninhamento.",
+  "concept:moon-utilities:name": "Utilitários Moon",
+  "concept:moon-utilities:blurb": "Aprende os auxiliares do módulo moon do MoonScript: verificações de tipos e de instâncias, fold, copy, defaultbl e mixins."
 }

@@ -433,5 +433,7 @@
   "concept:metatables:name": "الجداول الوصفية",
   "concept:metatables:blurb": "تعلّم استخدام الجداول الوصفية مباشرةً: قيم احتياطية عبر `__index`، وكتابات معترَضة عبر `__newindex`، والدوال الخام، وجداول وكيلة للقراءة فقط.",
   "concept:with-statement:name": "عبارة `with`",
-  "concept:with-statement:blurb": "تعلّم تهيئة كائن باستخدام كتلة `with`: اختصارات النقطة والشرطة العكسية، وقيمة `with`، وتسمية الهدف، والتعشيش."
+  "concept:with-statement:blurb": "تعلّم تهيئة كائن باستخدام كتلة `with`: اختصارات النقطة والشرطة العكسية، وقيمة `with`، وتسمية الهدف، والتعشيش.",
+  "concept:moon-utilities:name": "أدوات Moon",
+  "concept:moon-utilities:blurb": "تعرّف على الدوال المساعدة في وحدة `moon` من MoonScript: فحوصات النوع والمثيل، و`fold`، و`copy`، و`defaultbl`، والمزيجات."
 }

@@ -707,6 +707,11 @@ This page is generated from [the index](../../json/ja/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/introduction.md)): [Latest](../../../locales/ja/content/97/ff/758d69387bca126678c76f99dcede3a68d21.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/about.md)): [Latest](../../../locales/ja/content/e7/c7/f02bcf701e39ce37d71bee9aac683d785db4.md)
 
+### Moon Utilities (Moonユーティリティ)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/introduction.md)): [Latest](../../../locales/ja/content/a2/c4/b72c24b25b75e8c677a99ddf3ce14289a41b.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/about.md)): [Latest](../../../locales/ja/content/17/73/00df746db7e562791d50626340421514f3ab.md)
+
 ### Numbers (数値)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ja/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)

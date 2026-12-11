@@ -433,5 +433,7 @@
   "concept:metatables:name": "元表",
   "concept:metatables:blurb": "学习直接使用元表：用 __index 提供回退值，用 __newindex 拦截写入，使用原始函数，以及只读代理表。",
   "concept:with-statement:name": "`with`语句",
-  "concept:with-statement:blurb": "学习如何用 with 代码块配置对象：点号和反斜杠快捷方式、with 值、命名目标，以及嵌套。"
+  "concept:with-statement:blurb": "学习如何用 with 代码块配置对象：点号和反斜杠快捷方式、with 值、命名目标，以及嵌套。",
+  "concept:moon-utilities:name": "Moon 工具",
+  "concept:moon-utilities:blurb": "了解 MoonScript 的 moon 模块里提供的辅助函数：类型检查和实例检查、fold、copy、defaultbl 以及混入。"
 }

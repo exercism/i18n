@@ -433,5 +433,7 @@
   "concept:metatables:name": "元表",
   "concept:metatables:blurb": "學習直接使用元表：以 __index 提供備用值、以 __newindex 攔截寫入、使用 raw 函式，以及建立唯讀的代理表。",
   "concept:with-statement:name": "`with` 敘述",
-  "concept:with-statement:blurb": "學會用 `with` 區塊設定物件：點號與反斜線簡寫、`with` 值、為目標命名，以及巢狀用法。"
+  "concept:with-statement:blurb": "學會用 `with` 區塊設定物件：點號與反斜線簡寫、`with` 值、為目標命名，以及巢狀用法。",
+  "concept:moon-utilities:name": "Moon 工具",
+  "concept:moon-utilities:blurb": "認識 MoonScript 的 moon 模組中的輔助工具：型別與實例檢查、fold、copy、defaultbl 和 mixins。"
 }

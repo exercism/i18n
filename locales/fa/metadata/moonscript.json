@@ -433,5 +433,7 @@
   "concept:metatables:name": "متاتیبل",
   "concept:metatables:blurb": "استفاده‌ی مستقیم از متاتیبل‌ها را یاد بگیرید: مقادیر جایگزین با `__index`، نوشتن‌های رهگیری‌شده با `__newindex`، توابع خام و جدول‌های پروکسی فقط‌خواندنی.",
   "concept:with-statement:name": "دستور `with`",
-  "concept:with-statement:blurb": "یاد بگیرید شیئی را با یک بلوک `with` پیکربندی کنید: میان‌برهای نقطه و بک‌اسلش، مقدار `with`، نام‌گذاری هدف و تودرتویی."
+  "concept:with-statement:blurb": "یاد بگیرید شیئی را با یک بلوک `with` پیکربندی کنید: میان‌برهای نقطه و بک‌اسلش، مقدار `with`، نام‌گذاری هدف و تودرتویی.",
+  "concept:moon-utilities:name": "ابزارهای Moon",
+  "concept:moon-utilities:blurb": "توابع کمکی ماژول `moon` در MoonScript را یاد بگیرید: بررسی نوع و نمونه، `fold`، `copy`، `defaultbl` و میکسین‌ها."
 }

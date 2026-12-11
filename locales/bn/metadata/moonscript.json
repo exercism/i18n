@@ -433,5 +433,7 @@
   "concept:metatables:name": "মেটাটেবল",
   "concept:metatables:blurb": "সরাসরি মেটাটেবল ব্যবহার করা শিখুন: __index দিয়ে ফলব্যাক মান, __newindex দিয়ে ইন্টারসেপ্ট করা রাইট, র ফাংশন এবং রিড-অনলি প্রক্সি টেবিল।",
   "concept:with-statement:name": "উইথ স্টেটমেন্ট",
-  "concept:with-statement:blurb": "with ব্লক দিয়ে একটি অবজেক্ট কনফিগার করা শিখুন: ডট ও ব্যাকস্ল্যাশ শর্টকাট, with ভ্যালু, টার্গেটের নাম দেওয়া এবং নেস্টিং।"
+  "concept:with-statement:blurb": "with ব্লক দিয়ে একটি অবজেক্ট কনফিগার করা শিখুন: ডট ও ব্যাকস্ল্যাশ শর্টকাট, with ভ্যালু, টার্গেটের নাম দেওয়া এবং নেস্টিং।",
+  "concept:moon-utilities:name": "Moon ইউটিলিটি",
+  "concept:moon-utilities:blurb": "MoonScript-এর moon মডিউলের হেল্পারগুলো শিখুন: টাইপ ও ইনস্ট্যান্স চেক, fold, copy, defaultbl এবং মিক্সিন।"
 }

@@ -433,5 +433,7 @@
   "concept:metatables:name": "Metatables",
   "concept:metatables:blurb": "Aprenda a usar metatables diretamente: valores de fallback com __index, escritas interceptadas com __newindex, as funções raw e tabelas proxy somente leitura.",
   "concept:with-statement:name": "Instrução with",
-  "concept:with-statement:blurb": "Aprenda a configurar um objeto com um bloco with: os atalhos de ponto e barra invertida, o valor de with, como nomear o alvo e o aninhamento."
+  "concept:with-statement:blurb": "Aprenda a configurar um objeto com um bloco with: os atalhos de ponto e barra invertida, o valor de with, como nomear o alvo e o aninhamento.",
+  "concept:moon-utilities:name": "Utilitários do Moon",
+  "concept:moon-utilities:blurb": "Aprenda as funções auxiliares do módulo moon do MoonScript: verificações de tipo e de instância, fold, copy, defaultbl e mixins."
 }
