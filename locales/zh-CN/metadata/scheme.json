@@ -276,5 +276,7 @@
   "concept:vectors:name": "向量",
   "concept:vectors:blurb": "向量保存固定数量的值，可以通过下标在常数时间内访问，并用 vector-set! 原地修改。",
   "concept:equality:name": "相等性",
-  "concept:equality:blurb": "Scheme 的相等性谓词：eq? 判断是否为同一个对象，eqv? 判断是否为同一个简单值，equal? 判断内容是否相同，而 =、char=? 和 string=? 用于比较同一类型的值。"
+  "concept:equality:blurb": "Scheme 的相等性谓词：eq? 判断是否为同一个对象，eqv? 判断是否为同一个简单值，equal? 判断内容是否相同，而 =、char=? 和 string=? 用于比较同一类型的值。",
+  "concept:records:name": "记录",
+  "concept:records:blurb": "记录把命名的字段组合成一个新类型：`define-record-type` 负责生成构造函数、判断函数和访问函数，可变字段还会得到修改函数。"
 }

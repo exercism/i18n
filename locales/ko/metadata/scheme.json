@@ -276,5 +276,7 @@
   "concept:vectors:name": "벡터",
   "concept:vectors:blurb": "벡터는 고정된 개수의 값을 담고 있으며, 인덱스로 상수 시간에 접근할 수 있고, vector-set!로 제자리에서 변경할 수 있어요.",
   "concept:equality:name": "동등성",
-  "concept:equality:blurb": "Scheme의 동등성 술어: 같은 객체에는 eq?, 같은 단순 값에는 eqv?, 같은 내용에는 equal?, 한 가지 타입의 값에는 =, char=?, string=?를 사용해요."
+  "concept:equality:blurb": "Scheme의 동등성 술어: 같은 객체에는 eq?, 같은 단순 값에는 eqv?, 같은 내용에는 equal?, 한 가지 타입의 값에는 =, char=?, string=?를 사용해요.",
+  "concept:records:name": "레코드",
+  "concept:records:blurb": "레코드는 이름이 붙은 필드들을 새로운 타입으로 묶어요: define-record-type이 생성자, 술어, 접근자를 만들고, 변경 가능한 필드에는 변경자가 생겨요."
 }

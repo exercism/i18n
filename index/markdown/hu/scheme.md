@@ -482,6 +482,11 @@ This page is generated from [the index](../../json/hu/scheme.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hu/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hu/content/d4/74/105bf826e1ebccc5275be68302228810ee4a.md)
 
+### Records (Rekordok)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/records/introduction.md)): [Latest](../../../locales/hu/content/4e/46/a236078f892e3cab8a6f51046da2361defd0.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/records/about.md)): [Latest](../../../locales/hu/content/6e/13/4f2ce17e95444a2745cb3fe0291ad3ab4480.md)
+
 ### Recursion (Rekurzió)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/hu/content/b5/ac/a245920deea4a0bda2bd8133a373cd1e542d.md)

@@ -276,5 +276,7 @@
   "concept:vectors:name": "Vettori",
   "concept:vectors:blurb": "I vettori contengono un numero fisso di valori, accessibili tramite indice in tempo costante e modificabili sul posto con vector-set!.",
   "concept:equality:name": "Uguaglianza",
-  "concept:equality:blurb": "I predicati di uguaglianza di Scheme: eq? per lo stesso oggetto, eqv? per lo stesso valore semplice, equal? per lo stesso contenuto, e =, char=? e string=? per un solo tipo di valore."
+  "concept:equality:blurb": "I predicati di uguaglianza di Scheme: eq? per lo stesso oggetto, eqv? per lo stesso valore semplice, equal? per lo stesso contenuto, e =, char=? e string=? per un solo tipo di valore.",
+  "concept:records:name": "I record",
+  "concept:records:blurb": "I record raggruppano campi con un nome in un nuovo tipo: define-record-type crea il costruttore, il predicato e gli accessor, e i campi mutabili ottengono i mutatori."
 }
