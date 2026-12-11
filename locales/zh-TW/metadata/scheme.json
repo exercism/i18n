@@ -282,5 +282,7 @@
   "concept:errors:name": "錯誤",
   "concept:errors:blurb": "使用 error、assertion-violation、assert 和 raise 引發例外，用 guard 處理這些例外，並讀取條件的 who、message 和 irritants。",
   "concept:rational-numbers:name": "有理數",
-  "concept:rational-numbers:blurb": "Scheme 的精確分數：精確運算、分子與分母、以 exact 和 inexact 轉換，以及用 rationalize 找出簡單分數。"
+  "concept:rational-numbers:blurb": "Scheme 的精確分數：精確運算、分子與分母、以 exact 和 inexact 轉換，以及用 rationalize 找出簡單分數。",
+  "concept:sorting:name": "排序",
+  "concept:sorting:blurb": "使用 list-sort、vector-sort 和 vector-sort! 排序陣列與向量，搭配自訂的比較程序，並以第二個鍵打破平手。"
 }

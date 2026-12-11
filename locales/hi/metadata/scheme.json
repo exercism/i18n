@@ -282,5 +282,7 @@
   "concept:errors:name": "एरर",
   "concept:errors:blurb": "error, assertion-violation, assert और raise से एक्सेप्शन उत्पन्न कीजिए, guard से उन्हें संभालिए, और किसी कंडीशन के who, message और irritants पढ़िए।",
   "concept:rational-numbers:name": "परिमेय संख्याएँ",
-  "concept:rational-numbers:blurb": "Scheme की सटीक भिन्नें: सटीक अंकगणित, अंश और हर, सटीक और असटीक संख्याओं के बीच बदलना, और rationalize की मदद से सरल भिन्नें ढूँढना।"
+  "concept:rational-numbers:blurb": "Scheme की सटीक भिन्नें: सटीक अंकगणित, अंश और हर, सटीक और असटीक संख्याओं के बीच बदलना, और rationalize की मदद से सरल भिन्नें ढूँढना।",
+  "concept:sorting:name": "सॉर्टिंग",
+  "concept:sorting:blurb": "अपने खुद के तुलना प्रोसीजर इस्तेमाल करके list-sort, vector-sort और vector-sort! की मदद से लिस्ट और वेक्टर को क्रम में लगाइए और बराबर आने पर दूसरी कुंजी से क्रम तय कीजिए।"
 }

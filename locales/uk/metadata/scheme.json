@@ -282,5 +282,7 @@
   "concept:errors:name": "Помилки",
   "concept:errors:blurb": "Створювати винятки за допомогою error, assertion-violation, assert і raise, обробляти їх за допомогою guard, а також читати who, message та irritants умови.",
   "concept:rational-numbers:name": "Раціональні числа",
-  "concept:rational-numbers:blurb": "Точні дроби в Scheme: точна арифметика, чисельник і знаменник, перетворення за допомогою exact та inexact і пошук простих дробів за допомогою rationalize."
+  "concept:rational-numbers:blurb": "Точні дроби в Scheme: точна арифметика, чисельник і знаменник, перетворення за допомогою exact та inexact і пошук простих дробів за допомогою rationalize.",
+  "concept:sorting:name": "Сортування",
+  "concept:sorting:blurb": "Сортуйте списки та вектори за допомогою list-sort, vector-sort і vector-sort!, використовуючи власні процедури порівняння, а нічиї розвʼязуйте за допомогою другого ключа."
 }

@@ -282,5 +282,7 @@
   "concept:errors:name": "Hibák",
   "concept:errors:blurb": "Kivételeket dobhatsz az error, assertion-violation, assert és raise eljárásokkal, kezelheted őket a guard segítségével, és kiolvashatod egy condition who, message és irritants mezőit.",
   "concept:rational-numbers:name": "Racionális számok",
-  "concept:rational-numbers:blurb": "A Scheme pontos törtjei: precíz aritmetika, számláló és nevező, átalakítás pontos és pontatlan számok között, valamint egyszerű törtek keresése a rationalize eljárással."
+  "concept:rational-numbers:blurb": "A Scheme pontos törtjei: precíz aritmetika, számláló és nevező, átalakítás pontos és pontatlan számok között, valamint egyszerű törtek keresése a rationalize eljárással.",
+  "concept:sorting:name": "Rendezés",
+  "concept:sorting:blurb": "Rendezd a listákat és a vektorokat a list-sort, vector-sort és vector-sort! eljárással, saját összehasonlító eljárásokkal, a holtversenyeket pedig egy második kulccsal oldd fel."
 }

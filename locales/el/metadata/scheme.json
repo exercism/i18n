@@ -282,5 +282,7 @@
   "concept:errors:name": "Σφάλματα",
   "concept:errors:blurb": "Πέτα εξαιρέσεις με τα error, assertion-violation, assert και raise, χειρίσου τες με το guard και διάβασε τα who, message και irritants μιας condition.",
   "concept:rational-numbers:name": "Ρητοί αριθμοί",
-  "concept:rational-numbers:blurb": "Τα ακριβή κλάσματα της Scheme: ακριβής αριθμητική, αριθμητής και παρονομαστής, μετατροπή μεταξύ ακριβών και μη ακριβών αριθμών, και εύρεση απλών κλασμάτων με το `rationalize`."
+  "concept:rational-numbers:blurb": "Τα ακριβή κλάσματα της Scheme: ακριβής αριθμητική, αριθμητής και παρονομαστής, μετατροπή μεταξύ ακριβών και μη ακριβών αριθμών, και εύρεση απλών κλασμάτων με το `rationalize`.",
+  "concept:sorting:name": "Ταξινόμηση",
+  "concept:sorting:blurb": "Ταξινόμησε λίστες και διανύσματα με τις list-sort, vector-sort και vector-sort!, χρησιμοποιώντας δικές σου διαδικασίες σύγκρισης, και λύσε τις ισοπαλίες με ένα δεύτερο κλειδί."
 }

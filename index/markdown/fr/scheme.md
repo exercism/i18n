@@ -467,6 +467,11 @@ This page is generated from [the index](../../json/fr/scheme.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/fr/content/da/9b/1329bdbbae10cd9a2d4ea7c719dbd579e90a.md)
   - [`35082f135d`](../../../locales/fr/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
 
+### Sorting (Tri)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/introduction.md)): [Latest](../../../locales/fr/content/ad/71/698dac639ae2de95e1459a85c6471da02f0f.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/about.md)): [Latest](../../../locales/fr/content/67/db/7dd1b637bb61f1a6d68450a0731462c46393.md)
+
 ### Strings (Chaînes de caractères)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/fr/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)

@@ -282,5 +282,7 @@
   "concept:errors:name": "오류",
   "concept:errors:blurb": "`error`, `assertion-violation`, `assert`, `raise`로 예외를 발생시키고, `guard`로 처리하며, 컨디션의 who, message, irritants를 읽어요.",
   "concept:rational-numbers:name": "유리수",
-  "concept:rational-numbers:blurb": "Scheme의 정확한 분수: 정밀한 산술, 분자와 분모, exact와 inexact 사이의 변환, rationalize로 간단한 분수 찾기."
+  "concept:rational-numbers:blurb": "Scheme의 정확한 분수: 정밀한 산술, 분자와 분모, exact와 inexact 사이의 변환, rationalize로 간단한 분수 찾기.",
+  "concept:sorting:name": "정렬",
+  "concept:sorting:blurb": "list-sort, vector-sort, vector-sort!을 사용해 배열과 벡터를 정렬하고, 직접 만든 비교 프로시저로 동점은 두 번째 키로 가려요."
 }

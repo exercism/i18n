@@ -282,5 +282,7 @@
   "concept:errors:name": "Errori",
   "concept:errors:blurb": "Solleva eccezioni con error, assertion-violation, assert e raise, gestiscile con guard e leggi who, message e irritants di una condition.",
   "concept:rational-numbers:name": "Numeri razionali",
-  "concept:rational-numbers:blurb": "Le frazioni esatte di Scheme: aritmetica precisa, numeratore e denominatore, conversione tra numeri esatti e inesatti e ricerca di frazioni semplici con rationalize."
+  "concept:rational-numbers:blurb": "Le frazioni esatte di Scheme: aritmetica precisa, numeratore e denominatore, conversione tra numeri esatti e inesatti e ricerca di frazioni semplici con rationalize.",
+  "concept:sorting:name": "Ordinamento",
+  "concept:sorting:blurb": "Ordina liste e vettori con list-sort, vector-sort e vector-sort!, usando procedure di confronto personalizzate e risolvendo i pareggi con una seconda chiave."
 }

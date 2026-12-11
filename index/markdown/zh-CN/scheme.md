@@ -467,6 +467,11 @@ This page is generated from [the index](../../json/zh-CN/scheme.json) by `script
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/zh-CN/content/da/9b/1329bdbbae10cd9a2d4ea7c719dbd579e90a.md)
   - [`35082f135d`](../../../locales/zh-CN/content/35/08/2f135db44d879b564ecf21e6183cb7bf8b6e.md)
 
+### Sorting (排序)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/introduction.md)): [Latest](../../../locales/zh-CN/content/ad/71/698dac639ae2de95e1459a85c6471da02f0f.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/sorting/about.md)): [Latest](../../../locales/zh-CN/content/67/db/7dd1b637bb61f1a6d68450a0731462c46393.md)
+
 ### Strings (字符串)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/zh-CN/content/87/01/049fc919ea67a837a9cec448f0b30fed584d.md)

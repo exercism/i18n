@@ -282,5 +282,7 @@
   "concept:errors:name": "خطا",
   "concept:errors:blurb": "استثناها را با `error`، `assertion-violation`، `assert` و `raise` ایجاد کنید، آن‌ها را با `guard` مدیریت کنید و `who`، `message` و `irritants` را از یک شرط بخوانید.",
   "concept:rational-numbers:name": "اعداد گویا",
-  "concept:rational-numbers:blurb": "کسرهای دقیق Scheme: محاسبات دقیق، صورت و مخرج، تبدیل میان مقادیر دقیق و غیردقیق، و یافتن کسرهای ساده با `rationalize`."
+  "concept:rational-numbers:blurb": "کسرهای دقیق Scheme: محاسبات دقیق، صورت و مخرج، تبدیل میان مقادیر دقیق و غیردقیق، و یافتن کسرهای ساده با `rationalize`.",
+  "concept:sorting:name": "مرتب‌سازی",
+  "concept:sorting:blurb": "فهرست‌ها و بردارها را با `list-sort`، `vector-sort` و `vector-sort!` و با استفاده از رویه‌های مقایسه‌ی دلخواه خود مرتب کنید و در صورت تساوی، با کلید دوم تصمیم بگیرید."
 }

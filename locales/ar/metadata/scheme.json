@@ -282,5 +282,7 @@
   "concept:errors:name": "الأخطاء",
   "concept:errors:blurb": "أطلق الاستثناءات باستخدام `error` و`assertion-violation` و`assert` و`raise`، وتعامل معها باستخدام `guard`، واقرأ `who` و`message` و`irritants` من الشرط.",
   "concept:rational-numbers:name": "الأعداد النسبية",
-  "concept:rational-numbers:blurb": "الكسور الدقيقة في Scheme: حساب دقيق، والبسط والمقام، والتحويل بين الدقيق وغير الدقيق، وإيجاد كسور بسيطة باستخدام `rationalize`."
+  "concept:rational-numbers:blurb": "الكسور الدقيقة في Scheme: حساب دقيق، والبسط والمقام، والتحويل بين الدقيق وغير الدقيق، وإيجاد كسور بسيطة باستخدام `rationalize`.",
+  "concept:sorting:name": "الترتيب",
+  "concept:sorting:blurb": "رتّب المصفوفات والمتجهات باستخدام list-sort وvector-sort وvector-sort!، مع إجراءات مقارنة خاصة بك، واحسم التعادلات بمفتاح ثانٍ."
 }
