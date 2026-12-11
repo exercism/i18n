@@ -2993,7 +2993,8 @@
     "resolvedBy": "<strong>{{handle}}</strong>님이 해결했어요",
     "resolved": "해결됨",
     "markedAsResolvedBy": "{{handle}}님이 해결 답변으로 표시했어요",
-    "goToTheResolution": "해결 답변으로 이동"
+    "goToTheResolution": "해결 답변으로 이동",
+    "jumpToPost": "게시물로 이동"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "해결 답변으로 표시됨",

@@ -3194,7 +3194,8 @@
     "resolvedBy": "<strong>{{handle}}</strong> oldotta meg",
     "resolved": "Megoldva",
     "markedAsResolvedBy": "{{handle}} jelölte megoldásként",
-    "goToTheResolution": "Ugrás a megoldáshoz"
+    "goToTheResolution": "Ugrás a megoldáshoz",
+    "jumpToPost": "Ugrás a bejegyzésre"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "Megoldásként megjelölve",

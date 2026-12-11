@@ -3423,7 +3423,8 @@
     "resolvedBy": "由 <strong>{{handle}}</strong> 標記為已解決",
     "resolved": "已解決",
     "markedAsResolvedBy": "由 {{handle}} 標記為解答",
-    "goToTheResolution": "前往解答"
+    "goToTheResolution": "前往解答",
+    "jumpToPost": "跳到貼文"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "已標記為解答",

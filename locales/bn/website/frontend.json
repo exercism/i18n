@@ -3382,7 +3382,8 @@
     "resolvedBy": "সমাধান করেছেন <strong>{{handle}}</strong>",
     "resolved": "সমাধান হয়েছে",
     "markedAsResolvedBy": "{{handle}} সমাধান হিসেবে চিহ্নিত করেছেন",
-    "goToTheResolution": "সমাধানে যান"
+    "goToTheResolution": "সমাধানে যান",
+    "jumpToPost": "পোস্টে যান"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "সমাধান হিসেবে চিহ্নিত",

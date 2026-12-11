@@ -3362,7 +3362,8 @@
     "resolvedBy": "حل‌شده توسط <strong>{{handle}}</strong>",
     "resolved": "حل‌شده",
     "markedAsResolvedBy": "راه‌حل توسط {{handle}} علامت زده شد",
-    "goToTheResolution": "رفتن به راه‌حل"
+    "goToTheResolution": "رفتن به راه‌حل",
+    "jumpToPost": "رفتن به پست"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "به‌عنوان راه‌حل علامت خورده است",

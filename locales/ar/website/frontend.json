@@ -3402,7 +3402,8 @@
     "resolvedBy": "حُلّ بواسطة <strong>{{handle}}</strong>",
     "resolved": "تم الحل",
     "markedAsResolvedBy": "تم تعليم الحل بواسطة {{handle}}",
-    "goToTheResolution": "الانتقال إلى الحل"
+    "goToTheResolution": "الانتقال إلى الحل",
+    "jumpToPost": "الانتقال إلى المنشور"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "معلّم كالحل",

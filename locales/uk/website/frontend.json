@@ -3404,7 +3404,8 @@
     "resolvedBy": "Вирішено: <strong>{{handle}}</strong>",
     "resolved": "Вирішено",
     "markedAsResolvedBy": "Позначено як вирішення: {{handle}}",
-    "goToTheResolution": "Перейти до вирішення"
+    "goToTheResolution": "Перейти до вирішення",
+    "jumpToPost": "Перейти до допису"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "Позначено як вирішення",

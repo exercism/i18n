@@ -3553,7 +3553,8 @@
     "resolvedBy": "Επιλύθηκε από <strong>{{handle}}</strong>",
     "resolved": "Επιλύθηκε",
     "markedAsResolvedBy": "Η επίλυση σημειώθηκε από {{handle}}",
-    "goToTheResolution": "Πήγαινε στην επίλυση"
+    "goToTheResolution": "Πήγαινε στην επίλυση",
+    "jumpToPost": "Μετάβαση στη δημοσίευση"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "Σημειώθηκε ως επίλυση",

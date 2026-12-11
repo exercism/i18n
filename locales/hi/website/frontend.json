@@ -3063,7 +3063,8 @@
     "resolvedBy": "<strong>{{handle}}</strong> ने सुलझाया",
     "resolved": "सुलझ गया",
     "markedAsResolvedBy": "{{handle}} ने इसे समाधान के रूप में चिह्नित किया",
-    "goToTheResolution": "समाधान पर जाएँ"
+    "goToTheResolution": "समाधान पर जाएँ",
+    "jumpToPost": "पोस्ट पर जाएँ"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "समाधान के रूप में चिह्नित",

@@ -3407,7 +3407,8 @@
     "resolvedBy": "Resolvido por <strong>{{handle}}</strong>",
     "resolved": "Resolvido",
     "markedAsResolvedBy": "Resolução assinalada por {{handle}}",
-    "goToTheResolution": "Ir para a resolução"
+    "goToTheResolution": "Ir para a resolução",
+    "jumpToPost": "Ir para a publicação"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "Assinalada como a resolução",

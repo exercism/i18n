@@ -3380,7 +3380,8 @@
     "resolvedBy": "由<strong>{{handle}}</strong>解决",
     "resolved": "已解决",
     "markedAsResolvedBy": "由 {{handle}} 标记为已解决",
-    "goToTheResolution": "前往解决方案"
+    "goToTheResolution": "前往解决方案",
+    "jumpToPost": "跳到帖子"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "已标记为解决方案",

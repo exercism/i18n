@@ -689,6 +689,7 @@
     "components/forum/layout/ForumLayout.tsx:communityForum": "bd379f931429a321f964328dc9c61d50b10a1c50",
     "components/forum/layout/NewThreadLink.tsx:startNewThread": "0f085e4fa3234a06da5c5dc2a9e15b7fe1242bf4",
     "components/forum/post/AnswerBox.tsx:goToTheResolution": "80c1259a558405845a372d45a7e815403ecbe87d",
+    "components/forum/post/AnswerBox.tsx:jumpToPost": "8b95830c45a4c47267aab7adf155e2896d7644a2",
     "components/forum/post/AnswerBox.tsx:markedAsResolvedBy": "de000f51ea26e2cbc0e5dce76df664088e562794",
     "components/forum/post/AnswerBox.tsx:resolved": "bbd5a13607179972775043fee7a8b1f5e4109f4e",
     "components/forum/post/AnswerBox.tsx:resolvedBy": "9e2d115aa8a54581251671aea3779af415be4295",

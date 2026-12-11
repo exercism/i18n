@@ -2918,7 +2918,8 @@
     "resolvedBy": "<strong>{{handle}}</strong>が解決しました",
     "resolved": "解決済み",
     "markedAsResolvedBy": "{{handle}}が解決済みにしました",
-    "goToTheResolution": "解決策へ移動"
+    "goToTheResolution": "解決策へ移動",
+    "jumpToPost": "投稿へ移動"
   },
   "components/forum/post/AnswerTag.tsx": {
     "markedAsTheResolution": "解決策としてマーク済み",
