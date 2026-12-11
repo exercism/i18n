@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "Már elérted a zárolt mentorálási kérések maximális számát. Fejezz be vagy oldj fel egyet, mielőtt újba kezdenél.",
       "mentor_request_comment_blank": "Kérjük, írd meg a mentorodnak, miben szeretnél segítséget.",
       "password_not_set": "A fiókodhoz még nincs jelszó. Beállításához jelentkezz ki, és a bejelentkező oldalon használd az „Elfelejtetted a jelszavad?” lehetőséget.",
-      "invalid_flair": "Csak olyan kitűzőt jeleníthetsz meg, amellyel rendelkezel"
+      "invalid_flair": "Csak olyan kitűzőt jeleníthetsz meg, amellyel rendelkezel",
+      "forum_category_moderators_only": "Ebben a kategóriában csak moderátorok indíthatnak témát.",
+      "forum_category_not_found": "Válassz kategóriát a témádhoz.",
+      "forum_invalid_date": "A dátumokat YYYY-MM-DD formátumban kell megadni.",
+      "forum_invalid_draft_key": "A piszkozat kulcsa csak new-thread vagy reply-<thread id> lehet.",
+      "forum_invalid_flag": "A locked és a pinned értéke igaz vagy hamis lehet.",
+      "forum_invalid_locale": "Ez nem szerepel azon nyelvek között, amelyekre az Exercism le van fordítva.",
+      "forum_invalid_time": "Az edited_since csak ISO 8601 szerinti időpont lehet.",
+      "forum_list_not_found": "Ilyen témalista nem létezik.",
+      "forum_own_post_not_likeable": "A saját bejegyzésedet nem kedvelheted",
+      "forum_post_deleted": "Ez a bejegyzés törlődött.",
+      "forum_post_pending_moderation": "Ez a bejegyzés moderálásra vár.",
+      "forum_post_not_deletable": "Csak a saját bejegyzéseidet törölheted.",
+      "forum_post_not_editable": "Csak a saját bejegyzéseidet szerkesztheted.",
+      "forum_post_not_found": "Ez a bejegyzés nem található",
+      "forum_post_not_in_thread": "Ez a bejegyzés nem válasz ebben a témában.",
+      "forum_post_not_reportable": "Ezt a bejegyzést nem jelentheted.",
+      "forum_report_limit_reached": "Elérted a mai bejelentési korlátot.",
+      "forum_moderator_required": "Ezt csak moderátorok tehetik meg.",
+      "forum_move_to_same_thread": "Válassz egy másik témát, ahová áthelyezheted a bejegyzéseket.",
+      "forum_opening_post_not_movable": "A nyitó bejegyzés a témájánál marad, ezért nem helyezhető át.",
+      "forum_preview_too_long": "Ez a bejegyzés túl hosszú az előnézethez.",
+      "forum_resolution_not_markable": "Megoldást csak a téma szerzője vagy egy moderátor jelölhet meg.",
+      "forum_thread_locked": "Ez a téma zárolva van, ezért nem érkezhet hozzá új válasz.",
+      "forum_thread_has_replies": "Ezt a témát nem törölheted, mert mások már válaszoltak rá.",
+      "forum_thread_not_deletable": "Csak a saját témáidat törölheted.",
+      "forum_thread_not_found": "Ez a téma nem található",
+      "uploaded_image_missing": "Csatolj egy fájlt a feltöltéshez",
+      "uploaded_image_invalid": "Csak fájlt tölthetsz fel",
+      "conversation_not_allowed": "Ezekkel az emberekkel nem indíthatsz beszélgetést.",
+      "conversation_not_found": "Ez a beszélgetés nem található",
+      "conversation_invalid_time": "Az időpontokat ISO 8601 formátumban kell megadni, például így: 2026-12-11T09:00:00Z.",
+      "conversation_recipients_not_found": "Nem találtuk meg mindenkit, akit kiválasztottál. Ellenőrizd a felhasználóneveket.",
+      "conversation_message_not_found": "Ez az üzenet nem található",
+      "conversation_message_not_own": "Csak a saját üzeneteidet módosíthatod.",
+      "conversation_preview_too_long": "Ez az üzenet túl hosszú az előnézethez.",
+      "forum_unwatch_token_invalid": "Ez a figyelés lemondását szolgáló hivatkozás érvénytelen.",
+      "invalid_renderer": "Ez a markdown-megjelenítő ismeretlen"
     }
   },
   "about": {
@@ -482,7 +519,11 @@
     "email_about_insiders": "Értesíts e-mailben az Exercism Insiders tagságomról",
     "email_on_general_update_notification": "A fiókom egyéb, nem lényeges frissítései",
     "email_on_acquired_badge_notification": "Új jelvényt oldok fel",
-    "email_on_acquired_trophy_notification": "Új trófeát oldok fel"
+    "email_on_acquired_trophy_notification": "Új trófeát oldok fel",
+    "email_on_forum_thread_notification": "Küldj e-mailt az általam figyelt fórumkategóriák új témáiról",
+    "email_on_forum_post_notification": "Küldj e-mailt az általam figyelt fórumtémák új bejegyzéseiről",
+    "email_on_forum_mention_notification": "Küldj e-mailt, ha valaki megemlít a fórumon",
+    "email_on_conversation_message_notification": "Küldj e-mailt, ha valaki privát üzenetet küld nekem"
   },
   "devise": {
     "confirmations": {
@@ -966,6 +1007,18 @@
     },
     "expired_premium": {
       "1": "Lejárt az Exercism Premium tagságod.\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong> üzenetet küldött neked\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong> új témát indított „<strong>%{thread_title}</strong>” címmel itt: <strong>%{category_name}</strong>\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong> bejegyzést írt a(z) „<strong>%{thread_title}</strong>” témában\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> megemlített téged a(z) „<strong>%{thread_title}</strong>” témában\n"
     }
   },
   "errors": {
@@ -1002,6 +1055,9 @@
       "doorkeeper/application": {
         "name": "Név",
         "redirect_uri": "Átirányítási URI"
+      },
+      "forum/post": {
+        "content_markdown": "A hozzászólásod"
       }
     },
     "errors": {
@@ -1018,6 +1074,24 @@
             },
             "scopes": {
               "not_match_configured": "nem egyezik a szerveren beállítottakkal."
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "a téma kurzusához kell tartoznia"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "csatolni kell",
+              "not_an_image": "PNG, JPEG, GIF, WebP vagy SVG képnek kell lennie",
+              "too_big": "kisebbnek kell lennie 5 MB-nál",
+              "invalid_svg": "érvényes SVG képnek kell lennie",
+              "svg_too_complex": "olyan SVG kép, amely túl összetett ahhoz, hogy átalakítsuk"
             }
           }
         }
@@ -1085,6 +1159,9 @@
     },
     "automation_feedback_editor": {
       "1": "Automatizálási visszajelzést szerkesztettél a(z) <strong>%{exercise_title}</strong> feladathoz\n"
+    },
+    "forum_help": {
+      "1": "Segítettél valakinek továbblépni <strong>a fórumon</strong>\n"
     }
   },
   "tracks": {
@@ -2658,8 +2735,10 @@
         "your_journey": "Az utad",
         "settings": "Beállítások",
         "maintaining": "Karbantartás",
-        "sign_out": "Kijelentkezés"
-      }
+        "sign_out": "Kijelentkezés",
+        "messages": "Üzenetek"
+      },
+      "unread_conversations": "Olvasatlan beszélgetések"
     },
     "mentoring": {
       "try_mentoring_button": {
@@ -3979,6 +4058,35 @@
       "body_markdown": "Szia %{user_handle},\n\nA mentorod (%{mentor_handle}) befejezte a(z) %{exercise_title} feladatra a(z) %{track_title} kurzuson adott megoldásodhoz tartozó mentorálási beszélgetést.\n\n[Ugrás a mentorálási beszélgetésre](%{discussion_url})",
       "title": "A mentorod befejezte a mentorálási beszélgetést",
       "subject": "%{mentor_handle} befejezte a mentorálási beszélgetésedet a(z) %{track_title}/%{exercise_title} feladaton"
+    },
+    "forum_post": {
+      "why": "Ezt az e-mailt azért kapod, mert figyeled ezt a témát.",
+      "batching": "Ha többen válaszolnak, megvárjuk, hogy elolvasd a témát, és csak utána küldünk újra e-mailt róla.",
+      "title": "Új hozzászólás",
+      "subject": "Új hozzászólás a(z) „%{thread_title}” témaszálban",
+      "intro": "%{author_handle} hozzászólt a(z) „%{thread_title}” témaszálhoz"
+    },
+    "forum_mention": {
+      "title": "Megemlítettek",
+      "subject": "%{author_handle} megemlített téged itt: „%{thread_title}”",
+      "intro": "%{author_handle} megemlített téged itt: „%{thread_title}”",
+      "why": "Ezt az e-mailt azért kapod, mert %{author_handle} megemlített téged a fórumon."
+    },
+    "forum_email": {
+      "view_thread": "Téma megtekintése",
+      "unwatch": "Figyelés leállítása"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} üzenetet küldött neked",
+      "subject": "%{sender_handle} üzenetet küldött neked az Exercism-ön",
+      "intro_markdown": "Szia %{user_handle}! %{sender_handle} üzenetet küldött neked:",
+      "reply_markdown": "[Olvasd el és válaszolj az Exercism-ön](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "Új témaszál",
+      "subject": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
+      "intro": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
+      "why": "Azért kapod ezt az e-mailt, mert figyeled a(z) „%{category_name}” kategóriát a fórumon. Minden új témaszálról egyszer küldünk e-mailt."
     }
   },
   "premium_mailer": {
@@ -4399,11 +4507,11 @@
       "profile_link_title": "Hivatkozás %{handle} profiljára",
       "flair": {
         "alt": "%{title} kitűzője",
-        "insider": "Egy Exercism Insiders-tag",
+        "insider": "Egy Insiders-tag",
         "lifetime_insider": "Egy örökös Insiders-tag",
-        "founder": "Alapító",
-        "staff": "Munkatárs",
-        "top_oss_contributor": "Legjobb OSS-közreműködő",
+        "founder": "Az Exercism alapítója",
+        "staff": "Az Exercism munkatársa",
+        "top_oss_contributor": "Legjobb közreműködő",
         "moderator": "Moderátor",
         "supermentor": "Szupermentor"
       }
@@ -4584,6 +4692,185 @@
         "one": "…és még %{count} figyelmeztetés.",
         "other": "…és még %{count} figyelmeztetés."
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "Üzenetek | Exercism",
+      "meta_description": "A privát beszélgetéseid az Exercism-ön."
+    },
+    "show": {
+      "meta_title": "Üzenetek %{handles} felhasználóval | Exercism",
+      "meta_description": "Egy privát beszélgetés az Exercism-ön."
+    },
+    "copy": {
+      "title": "A privát üzeneteid",
+      "back_to_list": "Összes beszélgetés",
+      "search_label": "Beszélgetések keresése",
+      "search_no_matches": "Nincs találat",
+      "clear_search": "Keresés törlése",
+      "load_earlier": "Korábbi üzenetek betöltése",
+      "loading_earlier": "Korábbi üzenetek betöltése…",
+      "jump_to_latest": "Ugrás a legutolsóhoz",
+      "jump_to_top": "Ugrás az elejére",
+      "message_count": "%{count} üzenet",
+      "message_count_one": "%{count} üzenet",
+      "empty": "Még nincsenek üzenetek",
+      "empty_text": "Amikor valaki üzenetet küld neked, itt fog megjelenni a vele folytatott beszélgetésed.",
+      "empty_text_can_start": "Indíts beszélgetést az Új beszélgetés gombbal, vagy várj, amíg valaki ír neked.",
+      "unread": "Olvasatlan üzenetek",
+      "muted": "Némítva",
+      "mute": "Némítás",
+      "unmute": "Némítás feloldása",
+      "muted_explanation": "Nem kapsz e-mailt erről a beszélgetésről, és nem fog olvasatlanként megjelenni.",
+      "unmuted_explanation": "E-mailt kapsz a beszélgetés új üzeneteiről.",
+      "started_by": "%{handle} indította",
+      "conversation_with": "Beszélgetés a következők között",
+      "you_in_list": "te",
+      "and": "és",
+      "and_others": "és még %{count} ember",
+      "you": "Te",
+      "new_messages": "Új üzenetek",
+      "new_count": "%{count} új",
+      "no_messages": "Ebben a beszélgetésben nincsenek üzenetek.",
+      "edited": "szerkesztve",
+      "edit": "Szerkesztés",
+      "delete": "Törlés",
+      "save": "Mentés",
+      "cancel": "Mégse",
+      "delete_message": {
+        "title": "Törlöd ezt az üzenetet?",
+        "description": "A beszélgetés minden résztvevőjénél törlődik. Ezt nem lehet visszavonni.",
+        "button": "Üzenet törlése"
+      },
+      "reply_label": "A válaszod",
+      "reply_placeholder": "Írj egy választ. Használhatsz Markdown-t.",
+      "send": "Küldés",
+      "send_hint": "A küldéshez nyomd meg a Ctrl+Enter vagy a ⌘+Enter kombinációt.",
+      "save_hint": "A mentéshez nyomd meg a Ctrl+Enter vagy a ⌘+Enter kombinációt.",
+      "discard_reply": {
+        "title": "Elveted a válaszodat?",
+        "description": "Amit írtál, elveszik.",
+        "keep": "Írás folytatása",
+        "discard": "Elvetés"
+      },
+      "error": "Ez nem sikerült. Próbáld újra.",
+      "new_conversation": {
+        "button": "Új beszélgetés indítása",
+        "button_short": "Új indítása",
+        "cannot_start": "Mindenki biztonsága érdekében csak a megbízható felhasználók indíthatnak beszélgetést.",
+        "title": "Új beszélgetés",
+        "who_admin": "Bárkinek írhatsz, akinek van Exercism-fiókja. Az üzenetek csak kettőtök között maradnak.",
+        "who_super_trusted": "Bárkinek írhatsz, akinek van Exercism-fiókja. Az üzenetek csak kettőtök között maradnak.",
+        "search_label": "Kinek szeretnél üzenni?",
+        "search_placeholder": "Keresés felhasználónév alapján",
+        "no_matches": "Nincs olyan felhasználó, akinek üzenhetsz, és a felhasználóneve így kezdődik.",
+        "remove_person": "%{handle} eltávolítása",
+        "message_label": "Üzenet",
+        "message_placeholder": "Írd meg az üzenetedet. Használhatsz Markdown-t.",
+        "start": "Beszélgetés indítása",
+        "existing_conversation": "Már van beszélgetésed ezekkel: %{handles}. Az üzeneted abba a beszélgetésbe kerül. %{link}, ha inkább ahhoz a beszélgetéshez mennél.",
+        "existing_conversation_link": "Kattints ide"
+      }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "Bejelentések és kulisszatitkok",
+        "programming": "Programozás",
+        "support": "Hibák, problémák és kérdések",
+        "support_questions": "Kérdések",
+        "support_translation": "Fordítás",
+        "support_accessibility": "Akadálymentesség",
+        "support_content": "Feladatok és tartalom",
+        "support_account": "Fiók",
+        "support_other": "Egyéb",
+        "building": "Az Exercism építése",
+        "building_maintainer_admins": "Karbantartó adminok",
+        "building_moderators": "Moderátorok",
+        "off_topic": "Off-topic",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "Hírek és újdonságok az Exercism csapatától.",
+        "programming": "Elakadtál egy feladatnál, megbeszélnéd a megoldásodat, vagy épp nyelvet tanulsz.",
+        "support": "Valami nem működik az Exercism-ön, vagy kérdésed van a használatával kapcsolatban.",
+        "support_questions": "Az Exercism használatáról, például hogy van-e sötét mód.",
+        "support_translation": "Az Exercism fordítása és a fordításokkal kapcsolatos problémák.",
+        "support_accessibility": "Valamit nehéz látni, olvasni vagy használni.",
+        "support_content": "Hibák a feladatokban, fogalmakban és a dokumentációban.",
+        "support_account": "Bejelentkezés, beállítások és a profilod.",
+        "support_other": "Bármilyen más probléma.",
+        "building": "Kurzusok, feladatok, tooling, fordítás és a weboldal.",
+        "building_maintainer_admins": "Az Exercism karbantartó adminjainak szól.",
+        "building_moderators": "Az Exercism moderátorainak szól.",
+        "off_topic": "Minden más.",
+        "bootcamp": "Azoknak, akik részt vettek az Exercism Bootcampen."
+      }
+    },
+    "name": "Fórum",
+    "title": "%{heading} | Exercism",
+    "general_track": "Általános",
+    "threads": {
+      "index": {
+        "meta_description": "Tegyél fel kérdéseket, oszd meg, amit tanulsz, és beszélgess az Exercism közösségével.",
+        "all_threads": "Minden téma",
+        "track_description": "%{about} a(z) %{categories} kategóriában, az Exercism közösségi fórumán. %{category_description}",
+        "about_exercise": "Témák a(z) %{exercise} feladatról a(z) %{track} kurzuson",
+        "about_track": "Témák a(z) %{track} kurzusról",
+        "about_no_track": "Témák, amelyek egyetlen kurzushoz sem kapcsolódnak",
+        "locale_description": "A(z) %{language} nyelvvel kapcsolatos témák az Exercism közösségi fórumán. %{category_description}"
+      },
+      "new": {
+        "heading": "Új téma"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "Válasz"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "Keresés a fórumon"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "Bejegyzés",
+      "mentoring_request": "Mentorálási kérés",
+      "mentoring_post": "Mentorálási bejegyzés",
+      "solution_comment": "Megjegyzés a megoldáshoz",
+      "forum_post": "Fórumbejegyzés"
+    },
+    "contexts": {
+      "mentoring_request": "Mentorálási kérés a(z) %{track} kurzuson: %{exercise}",
+      "first_reply": "Első válasz %{student} mentorálási kérésére a(z) %{track} kurzuson: %{exercise}",
+      "mentoring_post": "Mentorálási bejegyzés %{recipient} részére a(z) %{track} kurzuson: %{exercise}",
+      "solution_comment": "Megjegyzés %{owner} megoldásához a(z) %{track} kurzushoz: %{exercise}",
+      "forum_post": "Fórumbejegyzés a(z) „%{title}” témában"
+    },
+    "actions": {
+      "none": "Korlátozások feloldva",
+      "purgatory": "Purgatóriumba helyezve",
+      "approved": "Jóváhagyva",
+      "disabled": "Letiltva",
+      "content_flagged": "Bejegyzés megjelölve",
+      "content_approved": "Bejegyzés jóváhagyva",
+      "content_rejected": "Bejegyzés elutasítva",
+      "dismissed": "Jelentés figyelmen kívül hagyva"
+    },
+    "messages": {
+      "domain_blocked": "%{domain} mostantól le van tiltva.",
+      "domain_unblocked": "%{domain} már nincs letiltva.",
+      "post_approved": "Jóváhagytad azt a bejegyzést.",
+      "post_rejected": "Elutasítottad azt a bejegyzést.",
+      "item_dismissed": "Figyelmen kívül hagytad azt az elemet.",
+      "user_approved": "%{handle} jóváhagyva.",
+      "user_disabled": "%{handle} mostantól le van tiltva.",
+      "user_reversed": "%{handle} újra normál állapotban van."
     }
   }
 }

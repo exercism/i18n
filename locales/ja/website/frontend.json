@@ -153,7 +153,8 @@
     "student.title": "メンタリング（学習者として）",
     "achievements.title": "実績",
     "misc.title": "その他",
-    "errorMessage": "設定を保存できませんでした。もう一度お試しください。"
+    "errorMessage": "設定を保存できませんでした。もう一度お試しください。",
+    "forum.title": "フォーラム"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "プロフィールを削除しますか？",
@@ -2668,9 +2669,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insider",
     "flair.lifetime_insider": "ライフタイムInsider",
-    "flair.founder": "創設者",
-    "flair.staff": "スタッフ",
-    "flair.top_oss_contributor": "OSSのトップコントリビューター",
+    "flair.founder": "Exercism創設者",
+    "flair.staff": "Exercismスタッフ",
+    "flair.top_oss_contributor": "トップコントリビューター",
     "flair.moderator": "モデレーター",
     "flair.supermentor": "スーパーメンター",
     "flair.alt": "{{title}}のフレア。"
@@ -2702,5 +2703,784 @@
     "hoverCard.title": "レピュテーション",
     "hoverCard.value": "レピュテーション{{value}}",
     "hoverCard.description": "メンタリング、他の人から高評価される解答の公開、Exercismへの貢献など、コミュニティを助ける活動によってレピュテーションは増えていきます。"
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "演習なし",
+    "chooseTrackFirst": "先にトラックを選んでください"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "トラックを読み込んでいます"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "ページネーション",
+    "previous": "前へ",
+    "next": "次へ",
+    "page": "{{page}}ページ",
+    "pageOf": "{{total}}ページ中{{current}}ページ"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "このスレッドの投稿{{number}}",
+    "cancel": "キャンセル"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "解決済み"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "解決済み",
+    "unresolved": "未解決"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "トラックなし"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "ウォッチを解除しました"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "カテゴリー",
+    "chooseCategory": "カテゴリーを選んでください"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "投稿内容（markdown）",
+    "upload.rejected": "{{fileName}}をアップロードできませんでした。{{reason}}",
+    "upload.failed": "{{fileName}}をアップロードできませんでした。{{reason}}",
+    "upload.tryAgain": "もう一度お試しください。"
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "新しいスレッド",
+    "heading.reply": "{{handle}}への返信",
+    "heading.edit": "投稿#{{number}}を編集",
+    "submit.saving": "保存中…",
+    "submit.posting": "投稿中…",
+    "submit.createThread": "スレッドを作成",
+    "submit.postReply": "返信を投稿",
+    "submit.saveChanges": "変更を保存",
+    "problems.titleTooShort": "スレッドのタイトルは5文字以上にしてください。",
+    "problems.noCategory": "スレッドのカテゴリーを選んでください。",
+    "problems.emptyPost": "投稿する前に何か書いてください。",
+    "problems.emptyEdit": "保存する前に何か書いてください。",
+    "problems.tooLong": "投稿が長すぎます。上限は{{max}}文字です。",
+    "problems.stillUploading": "画像のアップロードが完了するまでお待ちください。",
+    "problems.loggedOut": "ログアウトされています。投稿をコピーしてから、ログインしてやり直してください。",
+    "problems.publishFailed": "投稿を公開できませんでした。内容は残っているので、もう一度お試しください。",
+    "problems.saveFailed": "変更を保存できませんでした。内容は残っているので、もう一度お試しください。"
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "キャンセル",
+    "placeholder": "markdownで書けます。画像を貼り付けるかドロップするとアップロードされ、@を入力すると相手をメンションできます。",
+    "markdownHint": "書式の設定にはMarkdownを使います。<guide>ガイドを見る</guide>"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "ユーザー",
+    "recentActions.reason": "理由",
+    "disableForm.heading": "ユーザーを無効にする",
+    "disableForm.handle": "ハンドル",
+    "disableForm.handlePlaceholder": "その人のExercismのハンドル",
+    "disableForm.reason": "理由（任意）",
+    "disableForm.submit": "無効にする",
+    "disableForm.confirmTitle": "{{handle}}を無効にしますか？",
+    "disableForm.confirmDescription": "サインインできなくなり、これまでに書いたものはすべて非表示になります。",
+    "table.handle": "ハンドル",
+    "table.name": "名前",
+    "table.lastAction": "最後のアクション",
+    "enable.label": "有効にする",
+    "enable.title": "{{handle}}を有効にしますか？",
+    "enable.description": "再びサインインできるようになり、書いたものがまた表示されるようになります。",
+    "pagination.label": "無効にしたユーザーのページ",
+    "pagination.previous": "前へ",
+    "pagination.next": "次へ",
+    "pagination.pageOf": "{{total}}ページ中{{current}}ページ",
+    "heading": "要注意ユーザー",
+    "intro": "無効化されたユーザーはサインインできず、そのユーザーが書いたものはすべてほかの人から隠されます。Stripeは、<cardTesting>カードテスト</cardTesting>を試みたアカウントを自動的に無効化します。",
+    "disabledUsers.heading": "無効化されたユーザー",
+    "disabledUsers.empty": "無効化されたユーザーはいません。",
+    "recentActions.heading": "最近の操作",
+    "recentActions.empty": "操作はまだありません。",
+    "recentActions.when": "日時",
+    "recentActions.by": "実行者",
+    "recentActions.action": "操作"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "操作が速すぎます。少し待ってから、もう一度お試しください。"
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "コードをコピー",
+    "copied": "コピーしました！"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "ログアウトされました。ログインしてから、もう一度お試しください。"
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "数式は最大{{max}}文字までです。",
+    "definesMacro": "数式ではマクロを定義できません。",
+    "cantDraw": "この数式は描画できません：{{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}：",
+    "goToPost": "{{handle}}の投稿へ移動",
+    "resolution": "✓ 解決策"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "ネタバレ"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "削除されたユーザー"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "閉じる",
+    "label": "検索キーワード",
+    "placeholder": "スレッドと投稿を検索",
+    "title": "フォーラムを検索"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "スレッドと投稿を検索",
+    "start.text": "言葉を入力するか、フィルターを選んでください。",
+    "failed": "結果を読み込めませんでした。",
+    "tryAgain": "もう一度試す",
+    "results_other": "{{formattedCount}}件の結果",
+    "noMatches.title": "一致するものが見つかりません",
+    "noMatches.text": "言葉やフィルターを減らしてみてください。",
+    "searching": "検索中",
+    "showMore": "もっと見る"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "フォーラムを検索",
+    "intro": "スレッドや投稿を検索するには、言葉を入力してください。詳細検索を使えば、絞り込むこともできます。",
+    "noMatches.title": "一致するものが見つかりません",
+    "noMatches.text": "言葉やフィルターを減らしてみてください。",
+    "results_other": "{{formattedCount}}件の結果"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "このスレッドを削除しますか？",
+    "description": "スレッド全体が削除されます。この操作は取り消せません。",
+    "descriptionWithReplies": "スレッド全体が削除されます。返信もすべて削除されます。この操作は取り消せません。",
+    "confirm": "スレッドを削除",
+    "confirmWithReplies": "スレッドと返信を削除",
+    "deleted": "スレッドを削除しました。",
+    "deleteFailed": "削除できませんでした。もう一度お試しください。"
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}}の演習",
+    "open": "開く<arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "モデレーター用の操作",
+    "postsToCheck_other": "{{formattedCount}}件の投稿が通報されています",
+    "category": "カテゴリー",
+    "track": "トラック",
+    "noTrack": "トラックなし",
+    "exercise": "演習",
+    "language": "言語",
+    "noLanguage": "特定の言語なし",
+    "thread": "スレッド",
+    "locked": "ロック済み",
+    "lockedHint": "誰も返信できません",
+    "pinned": "ピン留め",
+    "pinnedHint": "カテゴリーの先頭に表示されます",
+    "posts": "投稿",
+    "movePosts": "投稿を移動",
+    "stopChoosingPosts": "投稿の選択をやめる",
+    "deleteThread": "スレッドを削除",
+    "saveFailed": "保存できませんでした。もう一度お試しください。"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "category": "カテゴリー",
+    "track": "トラック（任意）",
+    "noTrack": "トラックなし",
+    "exercise": "演習（任意）",
+    "language": "言語（任意）",
+    "noLanguage": "特定の言語なし",
+    "title": "タイトル",
+    "titlePlaceholder": "内容が伝わるタイトルを入力してください"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "新しいスレッド",
+    "loading": "投稿エディターを読み込み中"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "投稿を編集",
+    "replyLabel": "返信エディター",
+    "resize": "エディターのサイズを変更",
+    "loadingDraft": "下書きを読み込み中",
+    "discardEdit.title": "この投稿への変更を破棄しますか？",
+    "discardEdit.description": "この投稿への変更は失われます。",
+    "discardEdit.button": "変更を破棄"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "パンくずリスト"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "コミュニティフォーラム"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "新しいスレッドを開始"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "<strong>{{handle}}</strong>が解決しました",
+    "resolved": "解決済み",
+    "markedAsResolvedBy": "{{handle}}が解決済みにしました",
+    "goToTheResolution": "解決策へ移動"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "解決策としてマーク済み",
+    "unmarkLabel": "解決策としてマーク済みです。解決策のマークを解除",
+    "unmarkAsResolution": "解決策のマークを解除",
+    "noLongerTheResolution": "解決策ではなくなりました"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "リンクをコピー",
+    "copyLinkToPost": "この投稿へのリンクをコピー",
+    "linkCopied": "リンクをコピーしました！"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "削除",
+    "deleteFailed": "削除できませんでした。もう一度お試しください。",
+    "postDeleted": "投稿を削除しました。",
+    "threadDeleted": "スレッドを削除しました。",
+    "reply.title": "この投稿を削除しますか？",
+    "reply.description": "この投稿はスレッドから削除されます。元に戻すことはできません。",
+    "reply.button": "投稿を削除",
+    "openingPost.title": "この投稿を削除しますか？",
+    "openingPost.description": "スレッドと返信は残り、投稿には「この投稿は削除されました」と表示されます。元に戻すことはできません。",
+    "openingPost.button": "投稿を削除",
+    "thread.title": "このスレッドを削除しますか？",
+    "thread.description": "最初の投稿を削除すると、スレッド全体が削除されます。この操作は元に戻せません。",
+    "thread.button": "スレッドを削除",
+    "threadWithReplies.title": "このスレッドを削除しますか？",
+    "threadWithReplies.description": "最初の投稿を削除すると、スレッド全体が削除されます。返信もすべて削除されます。この操作は元に戻せません。",
+    "threadWithReplies.button": "スレッドと返信を削除",
+    "othersOpeningPost.title": "この投稿を削除しますか？",
+    "othersOpeningPost.description": "スレッドと返信はそのまま残り、投稿には「この投稿は削除されました」と表示されます。この操作は元に戻せません。",
+    "othersOpeningPost.button": "投稿を削除",
+    "othersOpeningPostDeletesThread.title": "この投稿を削除しますか？",
+    "othersOpeningPostDeletesThread.description": "ほかに返信を公開している人がいないため、スレッドも一緒に削除されます。この操作は元に戻せません。",
+    "othersOpeningPostDeletesThread.button": "投稿を削除"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "日付を挿入",
+    "date": "日付",
+    "timeOptional": "時刻（任意）",
+    "timeZoneHint": "自分のタイムゾーン（{{timeZone}}）での時刻です。読者にはそれぞれのタイムゾーンで表示されます。",
+    "cancel": "キャンセル",
+    "insert": "挿入"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "下書きを保存中…",
+    "saved": "下書きを保存しました",
+    "error": "下書きを保存できませんでした"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "プレビュー",
+    "layout": "レイアウト",
+    "layouts.split": "左右に並べて表示",
+    "layouts.tabs": "Markdownとプレビューのタブ"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "プレビューのサイズを変更"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "書式設定",
+    "formats.bold": "太字",
+    "formats.italic": "斜体",
+    "formats.code": "コード",
+    "formats.link": "リンク",
+    "formats.quote": "引用",
+    "formats.list": "リスト",
+    "formats.codeBlock": "コードブロック",
+    "formats.details": "詳細",
+    "withShortcut": "{{label}}（{{shortcut}}）",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "画像",
+    "uploadImage": "画像をアップロード",
+    "date": "日付",
+    "insertDate": "日付を挿入（読者ごとのタイムゾーンで表示されます）"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "絵文字を挿入"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "エディターを読み込めませんでした。",
+    "tryAgain": "もう一度試す"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "プレビューを利用できません",
+    "placeholder": "書いた内容はここに表示されます。"
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "ユーザーをメンション"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "カテゴリーをウォッチ中",
+    "category.tipWatching": "このカテゴリーをウォッチしています。クリックするとウォッチを解除します。",
+    "category.tipNotWatching": "このカテゴリーをウォッチしていません。クリックするとウォッチします。",
+    "area.label": "このエリアをウォッチ",
+    "area.watching": "エリアをウォッチ中",
+    "area.tipWatching": "このエリアをウォッチしています。クリックするとウォッチを解除します。",
+    "area.tipNotWatching": "このエリアをウォッチしていません。クリックするとウォッチします。",
+    "area.tipWatchingParent": "{{category}}のすべてのエリアをウォッチしています",
+    "category.label": "このカテゴリーをウォッチ"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "ログイン",
+    "signUp": "新規登録",
+    "signedOut.unread.title": "ログインすると、未読のスレッドを確認できます",
+    "signedOut.unread.text": "読んだ内容を記録して、新しい返信を表示します。",
+    "signedOut.new.title": "ログインすると、新着スレッドを確認できます",
+    "signedOut.new.text": "前回の訪問以降に始まったスレッドが表示されます。",
+    "signedOut.mine.title": "ログインすると、自分のスレッドを確認できます",
+    "signedOut.mine.text": "自分が立てたスレッドや、返信したスレッド、ウォッチしているスレッドがここに表示されるので、すぐに見つけられます。",
+    "empty.mine.title": "自分のスレッドはここにはありません",
+    "empty.mine.text": "フィルターで別の項目を選ぶか、別のタブやカテゴリーを試してみてください。",
+    "empty.resolved.title": "解決済みのスレッドはここにはありません",
+    "empty.resolved.text": "フィルターで別の項目を選ぶか、別のタブやカテゴリーを試してみてください。",
+    "empty.unresolved.title": "未解決のスレッドはここにはありません",
+    "empty.unresolved.text": "フィルターで別の項目を選ぶか、別のタブやカテゴリーを試してみてください。",
+    "empty.unread.title": "すべて確認済みです",
+    "empty.unread.text": "読んだスレッドに未読の投稿はありません。",
+    "empty.new.title": "新しいものはまだありません",
+    "empty.new.text": "前回の訪問以降の新しいスレッドはありません。",
+    "empty.none.title": "ここにはまだスレッドがありません",
+    "empty.none.text": "最初のスレッドを立ててみましょう。"
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "フィルター",
+    "filterOn": "フィルター、{{count}}件適用中",
+    "startedByMe": "自分が立てたスレッド",
+    "involved": "参加しているスレッド",
+    "watching": "ウォッチ中のスレッド",
+    "unresolved": "未解決",
+    "resolved": "解決済み",
+    "clear": "クリア"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "thread": "スレッド",
+    "people": "参加者",
+    "replies": "返信",
+    "views": "閲覧数",
+    "activity": "アクティビティ",
+    "threads": "スレッド"
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "yourThreads.watching": "ウォッチ中のスレッド",
+    "category": "カテゴリー",
+    "allCategories": "すべてのカテゴリー",
+    "track": "トラック",
+    "anyTrack": "すべてのトラック",
+    "exercise": "演習",
+    "anyExercise": "すべての演習",
+    "postedBy": "投稿者",
+    "handle": "ハンドル",
+    "status": "ステータス",
+    "statuses.any": "すべてのステータス",
+    "statuses.open": "オープン",
+    "statuses.locked": "ロック済み",
+    "statuses.resolved": "解決済み",
+    "statuses.unresolved": "未解決",
+    "statuses.noreplies": "返信なし",
+    "sortBy": "並び替え",
+    "orders.relevance": "関連度が高い順",
+    "orders.latest": "最新のアクティビティ",
+    "orders.oldest": "古い順",
+    "orders.likes": "いいねが多い順",
+    "orders.views": "閲覧数が多い順",
+    "postedAfter": "この日時以降の投稿",
+    "postedBefore": "この日時以前の投稿",
+    "minPosts": "投稿数がこの数以上",
+    "yourThreads.label": "自分のスレッド",
+    "yourThreads.posted": "自分が投稿したスレッド",
+    "yourThreads.started": "自分が作成したスレッド"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "フィルターを読み込み中",
+    "failed": "フィルターを読み込めませんでした。",
+    "tryAgain": "もう一度試す"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "フォーラムを検索",
+    "placeholder": "すべてのスレッドを検索",
+    "filters": "フィルター",
+    "clear": "クリア",
+    "search": "検索"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "検索",
+    "clear": "検索をクリア",
+    "filters": "フィルター"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "フィルター",
+    "thisCategory": "このカテゴリー",
+    "remove": "{{label}}を削除"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "検索キーワード",
+    "placeholder": "スレッドと投稿を検索",
+    "search": "検索",
+    "showAdvanced": "詳細検索",
+    "hideAdvanced": "詳細検索を閉じる"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "検索のヒント",
+    "intro": "これらを単語と一緒に、または単語なしで検索ボックスに入れてみましょう。“引用符”で囲むとフレーズとして検索でき、<code>{{or}}</code>はどちらかの単語、<code>-word</code>はその単語を除外します。",
+    "examples.or2": "{{a}}または{{b}}",
+    "examples.or3": "{{a}}、{{b}}、または{{c}}",
+    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}}、または{{e}}",
+    "meanings.user": "特定のユーザーによる投稿",
+    "meanings.started": "特定のユーザーが始めたスレッド",
+    "meanings.category": "カテゴリー、または親カテゴリーの下のサブカテゴリー",
+    "meanings.track": "トラック、またはどのトラックにも属さないスレッド",
+    "meanings.exercise": "演習",
+    "meanings.locale": "言語。翻訳スレッドで使います",
+    "meanings.status": "スレッドのステータス",
+    "meanings.pinned": "ピン留めされたスレッド",
+    "meanings.where": "タイトル、最初の投稿、返信のいずれかのみ",
+    "meanings.images": "画像付きの投稿",
+    "meanings.counts": "件数",
+    "meanings.dates": "1年前、1か月前、1日前、または指定した日数前。{{after}}はその期間の始まりから、{{before}}はその期間の終わりまでを対象にします。",
+    "meanings.yours": "自分の投稿とスレッド（ログイン時）",
+    "meanings.order": "検索結果の並び順"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "<when />に<strong>{{handle}}</strong>が編集",
+    "edits": "編集履歴",
+    "older": "古い編集",
+    "newer": "新しい編集",
+    "position": "{{total}}件中{{number}}件目の編集",
+    "version": "バージョン{{number}}",
+    "currentVersion": "バージョン{{number}}（現在）"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "この投稿を通報しました",
+    "flagForAModerator": "モデレーターに通報する",
+    "thanksTitle": "投稿を通報しました",
+    "thanks": "。ご協力ありがとうございます。モデレーターが確認します。"
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "この投稿を通報しますか？",
+    "description": "モデレーターが確認する間、この投稿は非表示になります。この操作は取り消せません。",
+    "sending": "送信中…",
+    "flagPost": "投稿を通報",
+    "whatsWrong": "どのような問題がありますか？",
+    "reasons.spam": "スパムまたは広告",
+    "reasons.rude": "失礼・無礼な内容",
+    "reasons.offTopic": "話題から外れている、または場違い",
+    "reasons.other": "その他",
+    "moreInfo": "詳細情報",
+    "moreInfoOptional": "詳細情報（任意）",
+    "detailsPlaceholder": "モデレーターの参考になることがあればお書きください",
+    "sendFailed": "通報を送信できませんでした。もう一度お試しください。"
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "投稿は非表示です",
+    "beingChecked": "。この投稿は、モデレーターが確認する間、非表示になっています。",
+    "deleted": "この投稿は削除されました",
+    "deleteThread": "スレッドを削除"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_other": "いいね{{count}}件",
+    "likeThisPost": "この投稿にいいねする",
+    "unlikeThisPost": "いいねを取り消す",
+    "saveFailed": "いいねを保存できませんでした。もう一度お試しください。"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "{{name}}に返信しています",
+    "markedAsTheResolution": "解決策としてマーク済み",
+    "noLongerTheResolution": "解決策ではなくなりました",
+    "moveThisPost": "この投稿を移動",
+    "openingPostStays": "最初の投稿はスレッドと一緒に残るため、移動できません"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "解決策としてマーク",
+    "edit": "編集",
+    "reply": "返信"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "<when />に編集しました"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "forAuthor.awaiting_check": "確認が終わるまで、この投稿は本人とモデレーターにしか見えません。",
+    "forAuthor.author_disabled": "他のユーザーには、この投稿は削除済みとして表示されます。",
+    "forAuthor.reported": "この投稿は確認が必要です",
+    "flaggedForAuthor.title": "この投稿は通報されました",
+    "flaggedForAuthor.body": "モデレーターがまもなく確認します。それまでは非表示になります。",
+    "forModerators.awaiting_check": "確認が終わるまで、この投稿を見られるのは投稿者とモデレーターだけです。",
+    "forModerators.flagged": "この投稿は確認が必要です",
+    "forModerators.author_in_purgatory": "この投稿は確認が必要です",
+    "forModerators.author_disabled": "投稿者が無効化されているため、他のユーザーにはこの投稿が削除済みとして表示されます。",
+    "forModerators.reported": "この投稿は確認が必要です",
+    "approve": "承認",
+    "delete": "削除",
+    "disableUser": "ユーザーを無効化",
+    "approveUserDialog.title": "{{handle}}を承認しますか？",
+    "approveUserDialog.description": "今後確認されることはなく、投稿した内容は誰にでも表示されます。",
+    "approveUserDialog.button": "ユーザーを承認",
+    "deletePost.title": "この投稿を削除しますか？",
+    "deletePost.description": "スレッドから削除されます。この操作は取り消せません。",
+    "deletePost.button": "投稿を削除",
+    "deleteOpeningPost.title": "この投稿を削除しますか？",
+    "deleteOpeningPost.description": "この投稿はスレッドの最初の投稿です。スレッドと返信は残り、この投稿には「この投稿は削除されました」と表示されます。この操作は取り消せません。",
+    "deleteOpeningPost.button": "投稿を削除",
+    "deleteOpeningPostAndThread.title": "この投稿を削除しますか？",
+    "deleteOpeningPostAndThread.description": "この投稿はスレッドの最初の投稿で、ほかに表示されている返信もないため、スレッドごと削除されます。この操作は取り消せません。",
+    "deleteOpeningPostAndThread.button": "投稿を削除",
+    "disableUserDialog.title": "{{handle}}を無効化しますか？",
+    "disableUserDialog.description": "サインインできなくなり、投稿した内容はすべて非表示になります。",
+    "disableUserDialog.button": "ユーザーを無効化",
+    "approveFailed": "{{handle}}を承認できませんでした。もう一度お試しください。",
+    "deleteFailed": "この投稿を削除できませんでした。もう一度お試しください。",
+    "postDeleted": "投稿を削除しました。",
+    "threadDeleted": "スレッドを削除しました。",
+    "decideFailed": "その判断を保存できませんでした。もう一度お試しください。",
+    "disableFailed": "{{handle}}を無効にできませんでした。もう一度お試しください。"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "投稿を移動",
+    "choosePosts": "移動する投稿を選択",
+    "chosen_other": "{{formattedCount}}件の投稿を選択しました",
+    "cancel": "キャンセル",
+    "move": "移動…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "投稿を移動できませんでした。もう一度お試しください。",
+    "from": "「{{title}}」から",
+    "movePosts_other": "{{formattedCount}}件の投稿を移動",
+    "postsToMove": "移動する投稿",
+    "moveThemTo": "移動先",
+    "newThread": "新しいスレッド",
+    "newThreadHint": "選択した最初の投稿から始まります。",
+    "existingThread": "既存のスレッド",
+    "existingThreadHint": "スレッドの末尾に日付順で追加されます。",
+    "title": "タイトル",
+    "titlePlaceholder": "内容がわかるタイトルを入力してください",
+    "category": "カテゴリー",
+    "cancel": "キャンセル",
+    "moving": "移動中…",
+    "thread": "スレッド",
+    "searchPlaceholder": "タイトルでスレッドを検索",
+    "noMatches": "該当するスレッドはありません",
+    "threads": "スレッド",
+    "movingTo": "<strong>{{title}}</strong>に移動中"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "選択したテキスト",
+    "quote": "引用",
+    "copyQuote": "引用をコピー",
+    "share": "共有",
+    "quoteCopied": "引用をコピーしました。",
+    "linkCopied": "この投稿へのリンクをコピーしました。"
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "スレッドの概要",
+    "locked": "このスレッドはロックされています",
+    "track": "トラック：",
+    "language": "言語："
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_other": "投稿",
+    "views_other": "閲覧",
+    "likes_other": "いいね",
+    "watching_other": "ウォッチ中"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "レピュテーション"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "解決状態を更新できませんでした。もう一度お試しください。"
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "コミュニティフォーラム",
+    "general": "全般"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "変更できませんでした。もう一度お試しください。"
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "変更できませんでした。もう一度お試しください。"
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "投稿エディターを読み込み中"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "すべてのスレッド",
+    "general": "全般"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "投稿エディターを読み込み中"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "ブロック中のドメイン",
+    "intro": "これらのドメインのメールアドレスを持つユーザーは、サインインも寄付もできません。",
+    "empty": "ブロック中のドメインはありません。",
+    "blockForm.heading": "ドメインをブロック",
+    "blockForm.domain": "ドメイン",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "ブロック",
+    "table.domain": "ドメイン",
+    "table.blockedOn": "ブロック日時",
+    "table.remove": "解除",
+    "unblock.title": "{{domain}}のブロックを解除しますか？",
+    "unblock.description": "このドメインのメールアドレスを持つユーザーは、再びサインインして寄付できるようになります。",
+    "unblock.confirm": "ブロックを解除"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "確認する投稿",
+    "intro": "これらの投稿は、自動判定でフラグが付けられたか、通報されたものです。問題がなければ承認してください。投稿は表示されたままになり、通報は却下されます。ルールに違反している場合は却下してください。フォーラムの投稿を却下するとその投稿は削除され、スレッドの最初の投稿を却下するとスレッド全体が削除されます。それ以外の却下された投稿は、スタッフだけが閲覧できます。"
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "確認するユーザー",
+    "intro": "これらのユーザーは、自動判定でフラグが付けられたか、通報されたユーザーです。保留状態のユーザーが書いたものは、判断を下すまでほかの人には保留中として表示されます。正当なユーザーであれば承認し、スパムや嫌がらせをしている場合は無効化してください。"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "分類器",
+    "source.system": "システム",
+    "reporterWithReason": "<profile>{{handle}}</profile>：{{reason}}",
+    "history": "{{reports}}、{{dismissed}}",
+    "reports_other": "{{formattedCount}}件の通報",
+    "dismissed": "{{formattedCount}}件を却下",
+    "noneDismissed": "却下なし",
+    "verdicts.spam": "スパム",
+    "verdicts.abuse": "攻撃的な内容",
+    "verdicts.inappropriate": "不適切",
+    "verdicts.offtopic": "トピック外",
+    "verdicts.flagged": "フラグあり",
+    "verdictWithScore": "{{verdict}}、{{percentage}}%",
+    "source.report": "通報"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "保留中",
+    "flagged": "フラグあり",
+    "inPurgatorySince": "保留中、<since/>",
+    "flaggedSince": "フラグあり、<since/>",
+    "stats.joined": "参加",
+    "stats.trust": "信頼度",
+    "stats.reputation": "評判",
+    "stats.posts": "投稿",
+    "trustLevels.untrusted": "未信頼",
+    "trustLevels.maturing": "成長中",
+    "trustLevels.trusted": "信頼済み",
+    "otherRecentPosts_other": "他に{{formattedCount}}件の最近の投稿",
+    "moderationHistory": "モデレーション履歴",
+    "historyEntry": "<date/>：{{actor}}による{{description}}",
+    "approve.label": "ユーザーを恒久的に承認",
+    "approve.title": "{{handle}}を承認しますか？",
+    "approve.description": "今後、審査されることはありません。",
+    "disable.label": "ユーザーを無効化",
+    "disable.title": "{{handle}}を無効化しますか？",
+    "disable.description": "サインインできなくなり、書き込んだ内容はすべて非表示になります。",
+    "dismiss": "フラグを却下",
+    "whatTriggeredTheReview": "審査のきっかけ",
+    "somethingTheyWrote": "書き込んだ内容",
+    "posted": "<date/>に投稿",
+    "blockedByClassifier": "分類器により送信がブロックされました。"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong>がスレッドを開始しました",
+    "replied": "<strong>{{handle}}</strong>が返信しました",
+    "repliesFromPeople": "{{people}}による{{replies}}",
+    "replies_other": "{{formattedCount}}件の返信",
+    "people_other": "{{formattedCount}}人",
+    "moreReplies_other": "さらに{{formattedCount}}件の返信"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "確認中の投稿",
+    "deletedPost": "削除された投稿",
+    "posts": "投稿",
+    "replyToThisThread": "このスレッドに返信",
+    "locked": "このスレッドはロックされています",
+    "lockedForModerators": "このスレッドはロックされています。返信できるのはモデレーターだけです。"
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "このスレッドをウォッチ",
+    "watchingThread": "スレッドをウォッチ中",
+    "tipWatching": "このスレッドをウォッチしています。クリックするとウォッチを解除します。",
+    "tipNotWatching": "このスレッドはウォッチしていません。クリックするとウォッチします。"
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "このスレッドのメール通知を停止しますか？",
+    "thread.description": "このスレッドに新しい投稿があっても、メールは届かなくなります。",
+    "thread.unwatched": "このスレッドに関するメールは届かなくなります。",
+    "category.title": "「{{categoryName}}」の新しいスレッドのメール通知を停止しますか？",
+    "category.description": "「{{categoryName}}」で新しいスレッドが始まっても、メールは届かなくなります。",
+    "category.unwatched": "「{{categoryName}}」の新しいスレッドに関するメールは届かなくなります。",
+    "unwatch": "ウォッチを解除",
+    "keepWatching": "ウォッチを続ける",
+    "invalidLink": "このウォッチ解除リンクは期限切れか、無効です。",
+    "failed": "メール通知を停止できませんでした。もう一度お試しください。"
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}}件の未読または新着"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "カテゴリー",
+    "allThreads": "すべてのスレッド",
+    "showingAllThreads": "すべてのスレッドを表示中",
+    "allThreadsDescription": "すべてのスレッドを、新しいアクティビティ順に表示します。",
+    "areaOf": "{{category}}のエリア",
+    "allAreas": "すべてのエリア",
+    "track": "トラック",
+    "anyTrack": "すべてのトラック",
+    "language": "言語",
+    "anyLanguage": "すべての言語"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "投稿#{{number}}の編集履歴",
+    "loadFailed": "編集履歴を読み込めませんでした。",
+    "tryAgain": "もう一度試す",
+    "loading": "バージョンを読み込み中",
+    "empty": "表示できる以前のバージョンはありません。",
+    "close": "閉じる",
+    "explainer": "各編集で何が変わったかを確認できます。削除されたテキストは赤、追加されたテキストは緑で表示されます。"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "スレッドの並び替え",
+    "latest": "最新",
+    "top": "トップ",
+    "unread": "未読",
+    "new": "新着"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "ピン留め",
+    "locked": "ロック中",
+    "startedBy": "{{handle}}が開始",
+    "replies_other": "<value>{{formattedCount}}</value><label>件の返信</label>",
+    "views_other": "<value>{{formattedCount}}</value><label>件の閲覧</label>",
+    "lastPostBy": "最終投稿：{{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "新着",
+    "unreadPosts_other": "{{count}}件の未読投稿"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "キャンセル"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "文脈の中で見る"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "投稿：<posted/>、通報：<flagged/>",
+    "whyItWasFlagged": "通報された理由",
+    "approve": "投稿を承認",
+    "reject": "投稿を却下",
+    "rejectTitle": "この投稿を却下しますか？",
+    "cancel": "キャンセル",
+    "disable.label": "ユーザーを無効化",
+    "disable.title": "{{handle}}を無効化しますか？",
+    "disable.description": "サインインできなくなり、これまでの投稿はすべて非表示になります。",
+    "rejectConsequence.hidden": "スタッフだけが見ることができます。",
+    "rejectConsequence.deleted": "削除されます。元に戻すことはできません。",
+    "rejectConsequence.openingPostCleared": "これは最初の投稿です。返信は残りますが、この投稿には「この投稿は削除されました」と表示されます。元に戻すことはできません。",
+    "rejectConsequence.threadDeleted": "この最初の投稿には誰も返信していないため、スレッド全体が削除されます。元に戻すことはできません。"
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "確認が必要な投稿はありません。",
+    "empty.user": "確認が必要なユーザーはいません。",
+    "stepThrough.post": "投稿を1つずつ確認する",
+    "stepThrough.user": "ユーザーを1つずつ確認する",
+    "previous.post": "前の投稿",
+    "previous.user": "前のユーザー",
+    "next.post": "次の投稿",
+    "next.user": "次のユーザー",
+    "position": "{{total}}件中{{current}}件"
   }
 }

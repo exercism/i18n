@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "你已鎖定數量上限的導師請求。請先完成或釋放其中一個，再開始新的請求。",
       "mentor_request_comment_blank": "請告訴導師你希望獲得哪方面的協助。",
       "password_not_set": "你的帳號還沒有密碼。若要設定密碼，請先登出，然後在登入頁面使用「忘記密碼？」。",
-      "invalid_flair": "你只能展示自己擁有的 flair"
+      "invalid_flair": "你只能展示自己擁有的 flair",
+      "forum_category_moderators_only": "只有版主可以在這個分類中發起討論串。",
+      "forum_category_not_found": "請為你的討論串選擇一個分類。",
+      "forum_invalid_date": "日期必須以 YYYY-MM-DD 的格式書寫。",
+      "forum_invalid_draft_key": "草稿鍵必須是 new-thread 或 reply-<thread id>",
+      "forum_invalid_flag": "locked 和 pinned 必須是 true 或 false。",
+      "forum_invalid_locale": "這不是 Exercism 有提供翻譯的語言之一。",
+      "forum_invalid_time": "edited_since 必須是 ISO 8601 時間。",
+      "forum_list_not_found": "那個討論串列表不存在。",
+      "forum_own_post_not_likeable": "你不能對自己的貼文按讚",
+      "forum_post_deleted": "那則貼文已被刪除。",
+      "forum_post_pending_moderation": "那則貼文正在等待審核。",
+      "forum_post_not_deletable": "你只能刪除自己的貼文。",
+      "forum_post_not_editable": "你只能編輯自己的貼文。",
+      "forum_post_not_found": "找不到這則貼文",
+      "forum_post_not_in_thread": "那則貼文不是這個討論串中的回覆。",
+      "forum_post_not_reportable": "你無法檢舉這則貼文。",
+      "forum_report_limit_reached": "你已達到今天的檢舉上限。",
+      "forum_moderator_required": "只有版主可以做這件事。",
+      "forum_move_to_same_thread": "請選擇另一個討論串來移動這些貼文。",
+      "forum_opening_post_not_movable": "首篇貼文會留在原本的討論串，所以無法移動。",
+      "forum_preview_too_long": "這則貼文太長，無法預覽。",
+      "forum_resolution_not_markable": "只有討論串的作者或版主可以標記為已解決。",
+      "forum_thread_locked": "這個討論串已鎖定，無法接受新的回覆。",
+      "forum_thread_has_replies": "你無法刪除這個討論串，因為已經有其他人回覆了。",
+      "forum_thread_not_deletable": "你只能刪除自己的討論串。",
+      "forum_thread_not_found": "找不到這個討論串",
+      "uploaded_image_missing": "請附上要上傳的檔案",
+      "uploaded_image_invalid": "上傳的內容必須是檔案",
+      "conversation_not_allowed": "你無法與這些人開始對話。",
+      "conversation_not_found": "找不到這段對話",
+      "conversation_invalid_time": "時間必須以 ISO 8601 書寫，例如 2026-12-11T09:00:00Z。",
+      "conversation_recipients_not_found": "我們找不到你選擇的所有人。請檢查他們的使用者名稱。",
+      "conversation_message_not_found": "找不到這則訊息",
+      "conversation_message_not_own": "你只能修改自己的訊息。",
+      "conversation_preview_too_long": "這則訊息太長，無法預覽。",
+      "forum_unwatch_token_invalid": "這個取消追蹤連結無效。",
+      "invalid_renderer": "無法辨識這個 Markdown 渲染器"
     }
   },
   "tracks": {
@@ -1597,8 +1634,10 @@
         "your_journey": "你的歷程",
         "settings": "設定",
         "maintaining": "維護",
-        "sign_out": "登出"
-      }
+        "sign_out": "登出",
+        "messages": "訊息"
+      },
+      "unread_conversations": "未讀對話"
     },
     "advert": {
       "tag_text": "優惠",
@@ -2080,6 +2119,9 @@
       "doorkeeper/application": {
         "name": "名稱",
         "redirect_uri": "重新導向 URI"
+      },
+      "forum/post": {
+        "content_markdown": "你的貼文"
       }
     },
     "errors": {
@@ -2096,6 +2138,24 @@
             },
             "scopes": {
               "not_match_configured": "與伺服器上設定的範圍不符。"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "必須屬於該討論串的軌道"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "必須附加檔案",
+              "not_an_image": "必須是 PNG、JPEG、GIF、WebP 或 SVG 圖片",
+              "too_big": "必須小於 5MB",
+              "invalid_svg": "必須是有效的 SVG 圖片",
+              "svg_too_complex": "是過於複雜、我們無法轉換的 SVG 圖片"
             }
           }
         }
@@ -2289,7 +2349,11 @@
     "email_on_mentor_timed_out_discussion_notification": "討論因導師未回覆而逾時",
     "email_on_student_replied_to_discussion_notification": "學生回覆我引導的討論",
     "email_on_student_finished_discussion_notification": "學生完成我引導的討論",
-    "email_on_student_added_iteration_notification": "學生在我引導的解答中新增疊代"
+    "email_on_student_added_iteration_notification": "學生在我引導的解答中新增疊代",
+    "email_on_forum_thread_notification": "當我追蹤的論壇分類有新的討論串時，寄電子郵件通知我",
+    "email_on_forum_post_notification": "當我追蹤的論壇討論串有新的貼文時，寄電子郵件通知我",
+    "email_on_forum_mention_notification": "當有人在論壇提到我時，寄電子郵件通知我",
+    "email_on_conversation_message_notification": "當有人傳送私訊給我時，寄電子郵件通知我"
   },
   "jiki": {
     "scrolling_testimonials": {
@@ -3188,6 +3252,9 @@
     },
     "arbitrary": {
       "1": "%{reason}\n"
+    },
+    "forum_help": {
+      "1": "你在<strong>論壇上</strong>幫助別人擺脫了卡關\n"
     }
   },
   "about": {
@@ -3959,6 +4026,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>該找人引導你了！</strong>和我們的導師一起學習，是提升知識的絕佳方式，而且 100% 免費。選一個你的解答開始吧。\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong>傳了訊息給你\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong>在<strong>%{category_name}</strong>發表了新討論串：「<strong>%{thread_title}</strong>」\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong>在「<strong>%{thread_title}</strong>」發表了貼文\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong>在「<strong>%{thread_title}</strong>」提到了你\n"
     }
   },
   "training_data": {
@@ -4287,6 +4366,35 @@
       "title": "你學員的討論已逾時",
       "subject": "由於學員未回覆，你的引導時段已逾時。",
       "body_markdown": "嗨，%{user_handle}：\n\n你和學員（%{student_handle}）在 %{track_title} 學習軌道上針對他對 %{exercise_title} 的解答所進行的討論已逾時。\n\n[前往討論](%{discussion_url})\n"
+    },
+    "forum_post": {
+      "why": "你會收到這封電子郵件，是因為你關注了這個討論串。",
+      "batching": "如果還有更多人回覆，我們會等你讀過這個討論串之後，再寄信通知你。",
+      "title": "新貼文",
+      "subject": "「%{thread_title}」有新貼文",
+      "intro": "%{author_handle} 在「%{thread_title}」發文了"
+    },
+    "forum_mention": {
+      "title": "有人提到了你",
+      "subject": "%{author_handle} 在「%{thread_title}」中提到了你",
+      "intro": "%{author_handle} 在「%{thread_title}」中提到了你",
+      "why": "你會收到這封電子郵件，是因為 %{author_handle} 在論壇上提到了你。"
+    },
+    "forum_email": {
+      "view_thread": "查看討論串",
+      "unwatch": "取消關注"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} 傳了訊息給你",
+      "subject": "%{sender_handle} 在 Exercism 上傳了訊息給你",
+      "intro_markdown": "嗨，%{user_handle}，%{sender_handle} 傳了訊息給你：",
+      "reply_markdown": "[在 Exercism 上閱讀並回覆](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "新討論串",
+      "subject": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
+      "intro": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
+      "why": "你會收到這封電子郵件，是因為你在論壇上關注了「%{category_name}」。每個新討論串我們只會寄一次通知給你。"
     }
   },
   "premium_mailer": {
@@ -4381,9 +4489,9 @@
         "alt": "%{title} 的裝飾",
         "insider": "Exercism Insider 會員",
         "lifetime_insider": "終身 Insider 會員",
-        "founder": "創辦人",
-        "staff": "工作人員",
-        "top_oss_contributor": "頂尖 OSS 貢獻者",
+        "founder": "Exercism 創辦人",
+        "staff": "Exercism 工作人員",
+        "top_oss_contributor": "頂尖貢獻者",
         "moderator": "版主",
         "supermentor": "超級導師"
       }
@@ -4509,6 +4617,185 @@
       "more_warnings": {
         "other": "……還有 %{count} 個警告。"
       }
+    }
+  },
+  "conversations": {
+    "copy": {
+      "delete_message": {
+        "title": "要刪除這則訊息嗎？",
+        "description": "對話中的所有人都會看不到這則訊息。此操作無法復原。",
+        "button": "刪除訊息"
+      },
+      "reply_label": "你的回覆",
+      "reply_placeholder": "撰寫回覆。你可以使用 Markdown。",
+      "send": "傳送",
+      "send_hint": "按下 Ctrl+Enter 或 ⌘+Enter 即可傳送。",
+      "save_hint": "按下 Ctrl+Enter 或 ⌘+Enter 即可儲存。",
+      "discard_reply": {
+        "title": "要捨棄你的回覆嗎？",
+        "description": "你寫的內容將會遺失。",
+        "keep": "繼續撰寫",
+        "discard": "捨棄"
+      },
+      "error": "沒有成功。請再試一次。",
+      "new_conversation": {
+        "button": "發起新對話",
+        "button_short": "發起新的",
+        "cannot_start": "為了所有人的安全，只有高信任度的使用者可以發起對話。",
+        "title": "新對話",
+        "who_admin": "你可以傳訊息給任何擁有 Exercism 帳號的人。訊息只有你們兩人之間看得到。",
+        "who_super_trusted": "你可以傳訊息給任何擁有 Exercism 帳號的人。訊息只有你們兩人之間看得到。",
+        "search_label": "你想傳訊息給誰？",
+        "search_placeholder": "以使用者名稱搜尋",
+        "no_matches": "沒有可以傳訊息的對象，其使用者名稱是以這些字元開頭的。",
+        "remove_person": "移除 %{handle}",
+        "message_label": "訊息",
+        "message_placeholder": "撰寫你的訊息。你可以使用 Markdown。",
+        "start": "開始對話",
+        "existing_conversation": "你已經和 %{handles} 有進行中的對話。你的訊息將會加入該對話。%{link}以改為前往該對話。",
+        "existing_conversation_link": "點這裡"
+      },
+      "title": "你的私人訊息",
+      "back_to_list": "所有對話",
+      "search_label": "搜尋對話",
+      "search_no_matches": "找不到相符的結果",
+      "clear_search": "清除搜尋",
+      "load_earlier": "載入先前的訊息",
+      "loading_earlier": "正在載入先前的訊息…",
+      "jump_to_latest": "跳到最新",
+      "jump_to_top": "跳到最上方",
+      "message_count": "%{count} 則訊息",
+      "message_count_one": "%{count} 則訊息",
+      "empty": "還沒有任何訊息",
+      "empty_text": "當有人傳訊息給你時，你和對方的對話就會顯示在這裡。",
+      "empty_text_can_start": "用「新增對話」開始一段對話，或是等別人傳訊息給你吧。",
+      "unread": "未讀訊息",
+      "muted": "已靜音",
+      "mute": "靜音",
+      "unmute": "取消靜音",
+      "muted_explanation": "你不會收到這段對話的電子郵件通知，它也不會顯示為未讀。",
+      "unmuted_explanation": "這段對話有新訊息時，你會收到電子郵件通知。",
+      "started_by": "由 %{handle} 發起",
+      "conversation_with": "對話成員",
+      "you_in_list": "你",
+      "and": "和",
+      "and_others": "以及其他 %{count} 人",
+      "you": "你",
+      "new_messages": "新訊息",
+      "new_count": "%{count} 則新訊息",
+      "no_messages": "這段對話中沒有任何訊息。",
+      "edited": "已編輯",
+      "edit": "編輯",
+      "delete": "刪除",
+      "save": "儲存",
+      "cancel": "取消"
+    },
+    "index": {
+      "meta_title": "訊息 | Exercism",
+      "meta_description": "你在 Exercism 上的私人對話。"
+    },
+    "show": {
+      "meta_title": "與 %{handles} 的訊息 | Exercism",
+      "meta_description": "Exercism 上的一段私人對話。"
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "公告與幕後消息",
+        "programming": "程式設計",
+        "support": "bug、問題與疑問",
+        "support_questions": "提問",
+        "support_translation": "翻譯",
+        "support_accessibility": "無障礙",
+        "support_content": "練習與內容",
+        "support_account": "帳號",
+        "support_other": "其他",
+        "building": "打造 Exercism",
+        "building_maintainer_admins": "維護者管理員",
+        "building_moderators": "版主",
+        "off_topic": "離題",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "Exercism 團隊的最新消息與更新。",
+        "programming": "卡在某個練習、討論解法、學習一門程式語言。",
+        "support": "Exercism 上有東西壞掉了，或是你有使用上的疑問。",
+        "support_questions": "如何使用 Exercism，例如有沒有深色模式。",
+        "support_translation": "翻譯 Exercism，以及翻譯相關的問題。",
+        "support_accessibility": "有東西難以看清、閱讀或使用。",
+        "support_content": "練習、概念與文件中的錯誤。",
+        "support_account": "登入、設定與你的個人檔案。",
+        "support_other": "任何其他問題。",
+        "building": "軌道、練習、工具、翻譯與網站。",
+        "building_maintainer_admins": "供 Exercism 的維護者管理員使用。",
+        "building_moderators": "供 Exercism 的版主使用。",
+        "off_topic": "其他所有事情。",
+        "bootcamp": "給參加過 Exercism Bootcamp 的人。"
+      }
+    },
+    "name": "論壇",
+    "title": "%{heading} | Exercism",
+    "general_track": "一般",
+    "threads": {
+      "index": {
+        "meta_description": "提出疑問、分享你正在學的東西，並與 Exercism 社群交流。",
+        "all_threads": "所有討論串",
+        "track_description": "%{about}，在 Exercism 社群論壇的 %{categories} 中。 %{category_description}",
+        "about_exercise": "關於 %{track} 軌道中 %{exercise} 練習的討論串",
+        "about_track": "關於 %{track} 軌道的討論串",
+        "about_no_track": "不屬於特定軌道的討論串",
+        "locale_description": "關於 %{language} 的討論串，都在 Exercism 社群論壇上。%{category_description}"
+      },
+      "new": {
+        "heading": "新討論串"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "回覆"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "搜尋論壇"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "貼文",
+      "mentoring_request": "引導請求",
+      "mentoring_post": "引導貼文",
+      "solution_comment": "解法評論",
+      "forum_post": "論壇貼文"
+    },
+    "contexts": {
+      "mentoring_request": "在 %{track} 中 %{exercise} 的引導請求",
+      "first_reply": "對 %{student} 在 %{track} 中 %{exercise} 的引導請求的第一則回覆",
+      "mentoring_post": "在 %{track} 中 %{exercise} 傳給 %{recipient} 的引導貼文",
+      "solution_comment": "對 %{owner} 在 %{track} 中 %{exercise} 解法的評論",
+      "forum_post": "「%{title}」中的論壇貼文"
+    },
+    "actions": {
+      "none": "已移除限制",
+      "purgatory": "已放入待審區",
+      "approved": "已核准",
+      "disabled": "已停用",
+      "content_flagged": "標記了貼文",
+      "content_approved": "核准了貼文",
+      "content_rejected": "拒絕了貼文",
+      "dismissed": "忽略了檢舉"
+    },
+    "messages": {
+      "domain_blocked": "已封鎖 %{domain}。",
+      "domain_unblocked": "已解除封鎖 %{domain}。",
+      "post_approved": "已核准該貼文。",
+      "post_rejected": "已拒絕該貼文。",
+      "item_dismissed": "已忽略該項目。",
+      "user_approved": "%{handle} 已通過核准。",
+      "user_disabled": "%{handle} 已停用。",
+      "user_reversed": "%{handle} 已恢復正常。"
     }
   }
 }

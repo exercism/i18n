@@ -1793,7 +1793,8 @@
     "student.title": "Mentorálás (tanulóként)",
     "achievements.title": "Eredmények",
     "misc.title": "Egyéb",
-    "errorMessage": "A beállításodat nem sikerült elmenteni. Próbáld újra."
+    "errorMessage": "A beállításodat nem sikerült elmenteni. Próbáld újra.",
+    "forum.title": "Fórum"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Törlöd a profilodat?",
@@ -2757,9 +2758,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insiders-tag",
     "flair.lifetime_insider": "Élethosszig tartó Insiders-tag",
-    "flair.founder": "Alapító",
-    "flair.staff": "Munkatárs",
-    "flair.top_oss_contributor": "Legjobb OSS-közreműködő",
+    "flair.founder": "Exercism-alapító",
+    "flair.staff": "Exercism-munkatárs",
+    "flair.top_oss_contributor": "Legjobb közreműködő",
     "flair.moderator": "Moderátor",
     "flair.supermentor": "Szupermentor",
     "flair.alt": "{{title}} kitűzője."
@@ -2791,5 +2792,802 @@
     "hoverCard.title": "Reputáció",
     "hoverCard.value": "{{value}} reputáció",
     "hoverCard.description": "A reputáció azzal nő, ahogy valaki segít a közösségnek: mentorálással, olyan megoldások közzétételével, amiket mások is felszavaznak, és az Exercism-höz való hozzájárulással."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "Nincs feladat",
+    "chooseTrackFirst": "Először válassz kurzust"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "Kurzusok betöltése"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "Lapozás",
+    "previous": "Előző",
+    "next": "Következő",
+    "page": "{{page}}. oldal",
+    "pageOf": "{{current}}/{{total}}. oldal"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "{{number}}. hozzászólás ebben a témában",
+    "cancel": "Mégse"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "Megoldva"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "Megoldva",
+    "unresolved": "Nincs megoldva"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "Nincs kurzus"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "Már nem követed"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "Kategória",
+    "chooseCategory": "Válassz kategóriát"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "A hozzászólás tartalma (markdown)",
+    "upload.rejected": "Nem sikerült feltöltenünk a(z) {{fileName}} fájlt. Az oka: {{reason}}.",
+    "upload.failed": "Nem sikerült feltöltenünk a(z) {{fileName}} fájlt. {{reason}}",
+    "upload.tryAgain": "Próbáld újra."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "Új téma",
+    "heading.reply": "Válasz {{handle}} felhasználónak",
+    "heading.edit": "A(z) #{{number}}. hozzászólás szerkesztése",
+    "submit.saving": "Mentés…",
+    "submit.posting": "Küldés…",
+    "submit.createThread": "Téma létrehozása",
+    "submit.postReply": "Válasz küldése",
+    "submit.saveChanges": "Módosítások mentése",
+    "problems.titleTooShort": "A téma címe legalább 5 karakter legyen.",
+    "problems.noCategory": "Válassz kategóriát a témádhoz.",
+    "problems.emptyPost": "Írj valamit, mielőtt elküldöd.",
+    "problems.emptyEdit": "Írj valamit, mielőtt mented.",
+    "problems.tooLong": "A hozzászólásod túl hosszú. A korlát {{max}} karakter.",
+    "problems.stillUploading": "Várd meg, amíg a képek feltöltődnek.",
+    "problems.loggedOut": "Kijelentkeztél. Másold ki a hozzászólásod, jelentkezz be, és próbáld újra.",
+    "problems.publishFailed": "Nem sikerült közzétennünk a hozzászólásod. Még mindig itt van, ezért próbáld újra.",
+    "problems.saveFailed": "Nem sikerült elmentenünk a módosításaid. Még mindig itt vannak, ezért próbáld újra."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "Mégse",
+    "placeholder": "Markdownban írj. Illeszd be vagy húzd ide a képeket a feltöltéshez, és gépelj @-ot, ha meg akarsz említeni valakit.",
+    "markdownHint": "A formázás Markdownt használ. <guide>Nézd meg az útmutatót</guide>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "Hozzászólások áthelyezése",
+    "stopChoosingPosts": "Hozzászólások kijelölésének befejezése",
+    "deleteThread": "Téma törlése",
+    "saveFailed": "Nem sikerült elmenteni. Próbáld újra.",
+    "title": "Moderátori vezérlők",
+    "postsToCheck_one": "{{formattedCount}} bejegyzést jelentettek",
+    "postsToCheck_other": "{{formattedCount}} bejegyzést jelentettek",
+    "category": "Kategória",
+    "track": "Kurzus",
+    "noTrack": "Nincs kurzus",
+    "exercise": "Feladat",
+    "language": "Nyelv",
+    "noLanguage": "Nincs megadott nyelv",
+    "thread": "Téma",
+    "locked": "Zárolva",
+    "lockedHint": "Senki nem válaszolhat",
+    "pinned": "Kitűzve",
+    "pinnedHint": "A kategóriája elején",
+    "posts": "Bejegyzések"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "Hozzászólások áthelyezése",
+    "choosePosts": "Válaszd ki az áthelyezendő hozzászólásokat",
+    "chosen_one": "{{formattedCount}} hozzászólás kijelölve",
+    "chosen_other": "{{formattedCount}} hozzászólás kijelölve",
+    "cancel": "Mégse",
+    "move": "Áthelyezés…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "Nem sikerült áthelyezni a hozzászólásokat. Próbáld újra.",
+    "from": "Innen: „{{title}}”",
+    "movePosts_one": "{{formattedCount}} hozzászólás áthelyezése",
+    "movePosts_other": "{{formattedCount}} hozzászólás áthelyezése",
+    "postsToMove": "Az áthelyezendő hozzászólások",
+    "moveThemTo": "Helyezd át őket ide:",
+    "newThread": "Új téma",
+    "newThreadHint": "Az első kijelölt hozzászólással kezdődik.",
+    "existingThread": "Meglévő téma",
+    "existingThreadHint": "A téma végére kerülnek, dátum szerint.",
+    "title": "Cím",
+    "titlePlaceholder": "Adj meg egy beszédes címet, hogy legyen kontextus",
+    "category": "Kategória",
+    "cancel": "Mégse",
+    "moving": "Áthelyezés…",
+    "thread": "Téma",
+    "searchPlaceholder": "Keress témát a címe alapján",
+    "noMatches": "Nincs találat",
+    "threads": "Témák",
+    "movingTo": "Áthelyezés ide: <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "Kijelölt szöveg",
+    "quote": "Idézet",
+    "copyQuote": "Idézet másolása",
+    "share": "Megosztás",
+    "quoteCopied": "Az idézet másolva.",
+    "linkCopied": "A hozzászólásra mutató hivatkozás másolva."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "A téma egy pillantásra",
+    "locked": "Ez a téma zárolva van",
+    "track": "Kurzus:",
+    "language": "Nyelv:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "hozzászólás",
+    "posts_other": "hozzászólás",
+    "views_one": "megtekintés",
+    "views_other": "megtekintés",
+    "likes_one": "kedvelés",
+    "likes_other": "kedvelés",
+    "watching_one": "figyelő",
+    "watching_other": "figyelő"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "Bezárás",
+    "label": "Keresés",
+    "placeholder": "Keresés témákban és bejegyzésekben",
+    "title": "Keresés a fórumon"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "Keresés témákban és bejegyzésekben",
+    "start.text": "Írj be néhány szót, vagy válassz néhány szűrőt.",
+    "failed": "Nem sikerült betölteni az eredményeket.",
+    "tryAgain": "Próbáld újra",
+    "results_one": "{{formattedCount}} találat",
+    "results_other": "{{formattedCount}} találat",
+    "noMatches.title": "Nincs találat",
+    "noMatches.text": "Próbálkozz kevesebb szóval vagy kevesebb szűrővel.",
+    "searching": "Keresés folyamatban",
+    "showMore": "Továbbiak megjelenítése"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "Keresés a fórumon",
+    "intro": "Írj be valamit, hogy témákban és bejegyzésekben keress, vagy használd a részletes keresést a szűrésükhöz.",
+    "noMatches.title": "Nincs találat",
+    "noMatches.text": "Próbálkozz kevesebb szóval vagy kevesebb szűrővel.",
+    "results_one": "{{formattedCount}} találat",
+    "results_other": "{{formattedCount}} találat"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "Törlöd ezt a témát?",
+    "description": "A teljes téma törlődik. Ez nem vonható vissza.",
+    "descriptionWithReplies": "A teljes téma törlődik. A válaszai is törlődnek. Ez nem vonható vissza.",
+    "confirm": "Téma törlése",
+    "confirmWithReplies": "Téma és válaszok törlése",
+    "deleted": "A téma törlődött.",
+    "deleteFailed": "Nem sikerült törölni. Próbáld újra."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}} feladat",
+    "open": "Megnyitás <arrow>→</arrow>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "Dátum beszúrása",
+    "date": "Dátum",
+    "timeOptional": "Időpont (nem kötelező)",
+    "timeZoneHint": "A te időzónádban ({{timeZone}}). Az olvasók a sajátjukban látják.",
+    "cancel": "Mégse",
+    "insert": "Beszúrás"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "Piszkozat mentése…",
+    "saved": "A piszkozat elmentve",
+    "error": "A piszkozatot nem sikerült elmenteni"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "Előnézet",
+    "layout": "Elrendezés",
+    "layouts.split": "Egymás mellett",
+    "layouts.tabs": "Markdown és Előnézet fülek"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "Az előnézet átméretezése"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "Formázás",
+    "formats.bold": "Félkövér",
+    "formats.italic": "Dőlt",
+    "formats.code": "Kód",
+    "formats.link": "Hivatkozás",
+    "formats.quote": "Idézet",
+    "formats.list": "Lista",
+    "formats.codeBlock": "Kódblokk",
+    "formats.details": "Részletek",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "Kép",
+    "uploadImage": "Kép feltöltése",
+    "date": "Dátum",
+    "insertDate": "Dátum beszúrása, ami minden olvasónál a saját időzónájában jelenik meg"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "Emodzsi beszúrása"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "A szerkesztő nem töltődött be.",
+    "tryAgain": "Próbáld újra"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "Az előnézet nem érhető el",
+    "placeholder": "Ahogy írod, itt jelenik meg a bejegyzésed."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "Felhasználó megemlítése"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "Cím",
+    "titlePlaceholder": "Adj egy leíró címet, ami megadja a kontextust",
+    "category": "Kategória",
+    "track": "Kurzus (nem kötelező)",
+    "noTrack": "Nincs kurzus",
+    "exercise": "Feladat (nem kötelező)",
+    "language": "Nyelv (nem kötelező)",
+    "noLanguage": "Nincs konkrét nyelv"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "Felhasználó",
+    "recentActions.reason": "Ok",
+    "disableForm.heading": "Felhasználó letiltása",
+    "disableForm.handle": "Felhasználónév",
+    "disableForm.handlePlaceholder": "Az Exercism-felhasználónevük",
+    "disableForm.reason": "Ok (nem kötelező)",
+    "disableForm.submit": "Letiltás",
+    "disableForm.confirmTitle": "Letiltod {{handle}} felhasználót?",
+    "disableForm.confirmDescription": "Nem tud majd bejelentkezni, és minden rejtve lesz, amit írt.",
+    "table.handle": "Felhasználónév",
+    "table.name": "Név",
+    "table.lastAction": "Utolsó művelet",
+    "enable.label": "Engedélyezés",
+    "enable.title": "Engedélyezed {{handle}} felhasználót?",
+    "enable.description": "Újra be tud majd jelentkezni, és újra látszani fog, amit írt.",
+    "pagination.label": "Letiltott felhasználók oldalai",
+    "pagination.previous": "Előző",
+    "pagination.next": "Következő",
+    "pagination.pageOf": "Oldal: {{current}} / {{total}}",
+    "heading": "Rosszcsont felhasználók",
+    "intro": "A letiltott felhasználók nem tudnak bejelentkezni, és minden írásuk rejtve van mások elől. A Stripe automatikusan letiltja azokat a fiókokat, amelyek <cardTesting>kártyatesztelést</cardTesting> kísérelnek meg.",
+    "disabledUsers.heading": "Letiltott felhasználók",
+    "disabledUsers.empty": "Nincs letiltott felhasználó.",
+    "recentActions.heading": "Legutóbbi műveletek",
+    "recentActions.empty": "Még nincs művelet.",
+    "recentActions.when": "Mikor",
+    "recentActions.by": "Ki",
+    "recentActions.action": "Művelet"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "Túl gyorsan haladtál. Várj egy kicsit, és próbáld újra."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "Kód másolása",
+    "copied": "Másolva!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "Kijelentkeztél. Jelentkezz be, és próbáld újra."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "A matematikai kifejezés legfeljebb {{max}} karakter hosszú lehet.",
+    "definesMacro": "A matematikai kifejezés nem definiálhat makrókat.",
+    "cantDraw": "Ezt a matematikai kifejezést nem lehet kirajzolni: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "Ugrás {{handle}} bejegyzésére",
+    "resolution": "✓ Megoldás"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "Spoiler"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "törölt felhasználó"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "Nem sikerült jóváhagyni {{handle}} felhasználót. Próbáld újra.",
+    "deleteFailed": "Nem sikerült törölni ezt a bejegyzést. Próbáld újra.",
+    "postDeleted": "A bejegyzés törlődött.",
+    "threadDeleted": "A téma törlődött.",
+    "decideFailed": "Nem sikerült elmenteni a döntést. Próbáld újra.",
+    "disableFailed": "Nem sikerült letiltani {{handle}} felhasználót. Próbáld újra.",
+    "forAuthor.awaiting_check": "Ezt a bejegyzést csak te és a moderátorok láthatjátok, amíg ellenőrzésre nem kerül.",
+    "forAuthor.author_disabled": "Mások számára ez a bejegyzés töröltnek látszik.",
+    "forAuthor.reported": "Ezt a bejegyzést ellenőrizni kell",
+    "flaggedForAuthor.title": "Ezt a bejegyzést megjelölték",
+    "flaggedForAuthor.body": ". Moderátoraink hamarosan megnézik. Addig rejtve van.",
+    "forModerators.awaiting_check": "Ezt a bejegyzést csak a szerzője és a moderátorok láthatják, amíg ellenőrzésre nem kerül.",
+    "forModerators.flagged": "Ezt a bejegyzést ellenőrizni kell",
+    "forModerators.author_in_purgatory": "Ezt a bejegyzést ellenőrizni kell",
+    "forModerators.author_disabled": "A szerzője le van tiltva, ezért mások töröltnek látják ezt a bejegyzést.",
+    "forModerators.reported": "Ezt a bejegyzést ellenőrizni kell",
+    "approve": "Jóváhagyás",
+    "delete": "Törlés",
+    "disableUser": "Felhasználó letiltása",
+    "approveUserDialog.title": "Jóváhagyod {{handle}} felhasználót?",
+    "approveUserDialog.description": "A felhasználót többé nem ellenőrzik, és mindenki látni fogja, amit írt.",
+    "approveUserDialog.button": "Felhasználó jóváhagyása",
+    "deletePost.title": "Törlöd ezt a bejegyzést?",
+    "deletePost.description": "Eltávolítjuk a témából. Ezt nem lehet visszavonni.",
+    "deletePost.button": "Bejegyzés törlése",
+    "deleteOpeningPost.title": "Törlöd ezt a bejegyzést?",
+    "deleteOpeningPost.description": "Ez a bejegyzés indítja a témát. A téma és a válaszok megmaradnak, a bejegyzés helyén pedig az áll majd, hogy „Ezt a bejegyzést törölték”. Ezt nem lehet visszavonni.",
+    "deleteOpeningPost.button": "Bejegyzés törlése",
+    "deleteOpeningPostAndThread.title": "Törlöd ezt a bejegyzést?",
+    "deleteOpeningPostAndThread.description": "Ez a bejegyzés indítja a témát, és másnak nincs olyan válasza, amit mások láthatnának, ezért a téma is törlődik vele együtt. Ezt nem lehet visszavonni.",
+    "deleteOpeningPostAndThread.button": "Bejegyzés törlése",
+    "disableUserDialog.title": "Letiltod {{handle}} felhasználót?",
+    "disableUserDialog.description": "A felhasználó nem tud majd bejelentkezni, és mindent elrejtünk, amit írt.",
+    "disableUserDialog.button": "Felhasználó letiltása"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "A #{{number}} bejegyzés szerkesztési előzményei",
+    "loadFailed": "Nem sikerült betölteni a szerkesztési előzményeket.",
+    "tryAgain": "Próbáld újra",
+    "loading": "Verziók betöltése",
+    "empty": "Nincsenek megjeleníthető korábbi verziók.",
+    "close": "Bezárás",
+    "explainer": "Nézd meg, mi változott az egyes szerkesztésekben. A törölt szöveg piros, a hozzáadott zöld."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "Kategória",
+    "allCategories": "Minden kategória",
+    "track": "Kurzus",
+    "anyTrack": "Bármely kurzus",
+    "exercise": "Feladat",
+    "anyExercise": "Bármely feladat",
+    "postedBy": "Közzétette",
+    "handle": "Felhasználónév",
+    "status": "Állapot",
+    "statuses.any": "Bármilyen állapot",
+    "statuses.open": "Nyitott",
+    "statuses.locked": "Zárolva",
+    "statuses.resolved": "Megoldva",
+    "statuses.unresolved": "Nincs megoldva",
+    "statuses.noreplies": "Nincs válasz",
+    "sortBy": "Rendezés",
+    "orders.relevance": "Legrelevánsabb",
+    "orders.latest": "Legutóbbi aktivitás",
+    "orders.oldest": "Legrégebbi elöl",
+    "orders.likes": "Legkedveltebb",
+    "orders.views": "Legnézettebb",
+    "postedAfter": "Közzétéve ez után",
+    "postedBefore": "Közzétéve ez előtt",
+    "minPosts": "Legalább ennyi bejegyzés",
+    "yourThreads.label": "A témáid",
+    "yourThreads.posted": "Témák, amelyekbe írtam",
+    "yourThreads.started": "Témák, amelyeket indítottam",
+    "yourThreads.watching": "Az általam figyelt témák"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "Új téma",
+    "loading": "Az üzenetíró betöltése"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "Hozzászólás szerkesztése",
+    "replyLabel": "Válaszíró",
+    "resize": "Az üzenetíró átméretezése",
+    "loadingDraft": "Piszkozat betöltése",
+    "discardEdit.title": "Elveted a hozzászólás módosításait?",
+    "discardEdit.description": "A hozzászóláshoz tett módosításaid elvesznek.",
+    "discardEdit.button": "Módosítások elvetése"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "Morzsamenü"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "Közösségi fórum"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "Új téma indítása"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "<strong>{{handle}}</strong> oldotta meg",
+    "resolved": "Megoldva",
+    "markedAsResolvedBy": "{{handle}} jelölte megoldásként",
+    "goToTheResolution": "Ugrás a megoldáshoz"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "Megoldásként megjelölve",
+    "unmarkLabel": "Megoldásként megjelölve. Megjelölés visszavonása megoldásként",
+    "unmarkAsResolution": "Megjelölés visszavonása",
+    "noLongerTheResolution": "Már nem ez a megoldás"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "Hivatkozás másolása",
+    "copyLinkToPost": "Hivatkozás másolása erre a hozzászólásra",
+    "linkCopied": "Hivatkozás másolva!"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "Törlés",
+    "deleteFailed": "Nem sikerült törölni. Próbáld újra.",
+    "postDeleted": "A hozzászólás törlődött.",
+    "threadDeleted": "A téma törlődött.",
+    "reply.title": "Törlöd ezt a hozzászólást?",
+    "reply.description": "Ezzel eltávolítod a hozzászólást a témából. Nem lehet visszavonni.",
+    "reply.button": "Hozzászólás törlése",
+    "openingPost.title": "Törlöd ezt a hozzászólást?",
+    "openingPost.description": "A téma és a válaszok megmaradnak, a hozzászólásodban pedig ez áll majd: „Ez a hozzászólás törölve lett”. Ez nem vonható vissza.",
+    "openingPost.button": "Hozzászólás törlése",
+    "thread.title": "Törlöd ezt a témát?",
+    "thread.description": "A nyitó bejegyzés törlésével az egész témaszál törlődik. Ez nem vonható vissza.",
+    "thread.button": "Témaszál törlése",
+    "threadWithReplies.title": "Törlöd ezt a témaszálat?",
+    "threadWithReplies.description": "A nyitó bejegyzés törlésével az egész témaszál törlődik, és vele együtt minden válasz is. Ez nem vonható vissza.",
+    "threadWithReplies.button": "Témaszál és válaszai törlése",
+    "othersOpeningPost.title": "Törlöd ezt a bejegyzést?",
+    "othersOpeningPost.description": "A témaszál és a válaszai megmaradnak, a bejegyzés helyén pedig ez áll majd: „A bejegyzés törlődött”. Ez nem vonható vissza.",
+    "othersOpeningPost.button": "Bejegyzés törlése",
+    "othersOpeningPostDeletesThread.title": "Törlöd ezt a bejegyzést?",
+    "othersOpeningPostDeletesThread.description": "Másnak nincs olyan válasza, amit mások is látnának, ezért a témaszál is vele együtt törlődik. Ez nem vonható vissza.",
+    "othersOpeningPostDeletesThread.button": "Bejegyzés törlése"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "A szűrők betöltése",
+    "failed": "Nem sikerült betölteni a szűrőket.",
+    "tryAgain": "Próbáld újra"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "Keresés a fórumon",
+    "placeholder": "Keresés az összes témában",
+    "filters": "Szűrők",
+    "clear": "Törlés",
+    "search": "Keresés"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "Keresés",
+    "clear": "A keresés törlése",
+    "filters": "Szűrők"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "Szűrők",
+    "thisCategory": "Ez a kategória",
+    "remove": "{{label}} eltávolítása"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "Keresett kifejezés",
+    "placeholder": "Keresés témákban és bejegyzésekben",
+    "search": "Keresés",
+    "showAdvanced": "Részletes keresés",
+    "hideAdvanced": "Részletes keresés elrejtése"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "Keresési tippek",
+    "intro": "Írd be ezeket a keresőmezőbe, szavakkal vagy azok nélkül. Használj „idézőjeleket” egy kifejezéshez, <code>{{or}}</code> jelet bármelyik szó helyett, és <code>-word</code> alakot egy szó kizárásához.",
+    "examples.or2": "{{a}} vagy {{b}}",
+    "examples.or3": "{{a}}, {{b}} vagy {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} vagy {{e}}",
+    "meanings.user": "Egy felhasználó bejegyzései",
+    "meanings.started": "Azok a témák, amelyeket egy felhasználó indított",
+    "meanings.category": "Egy kategória vagy egy alkategória a szülőkategóriája alatt",
+    "meanings.track": "Egy kurzus, vagy azok a témák, amelyek egyetlen kurzushoz sem tartoznak",
+    "meanings.exercise": "Egy feladat",
+    "meanings.locale": "Egy nyelv, a fordítási témákhoz",
+    "meanings.status": "A téma állapota",
+    "meanings.pinned": "Kitűzött témák",
+    "meanings.where": "Csak a címekre, a nyitó bejegyzésekre vagy a válaszokra",
+    "meanings.images": "Képeket tartalmazó bejegyzések",
+    "meanings.counts": "Darabszámok",
+    "meanings.dates": "Egy év, egy hónap, egy nap vagy egy megadott számú nap. A(z) {{after}} az adott időszak elejétől keres, a(z) {{before}} pedig ott áll meg.",
+    "meanings.yours": "A saját bejegyzéseid és témáid (bejelentkezve)",
+    "meanings.order": "A találatok sorrendje"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "Aktivitás",
+    "threads": "Témák",
+    "thread": "Téma",
+    "people": "Résztvevők",
+    "replies": "Válaszok",
+    "views": "Megtekintések"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "Témák rendezése",
+    "latest": "Legújabb",
+    "top": "Legnépszerűbb",
+    "unread": "Olvasatlan",
+    "new": "Új"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "Rögzített",
+    "locked": "Lezárva",
+    "startedBy": "{{handle}} indította",
+    "replies_one": "<value>{{formattedCount}}</value><label> válasz</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> válasz</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> megtekintés</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> megtekintés</label>",
+    "lastPostBy": "Utolsó hozzászólás: {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "Új",
+    "unreadPosts_one": "{{count}} olvasatlan hozzászólás",
+    "unreadPosts_other": "{{count}} olvasatlan hozzászólás"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "Mégse"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "Megtekintés a beszélgetésben"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "Közzétéve <posted/>, megjelölve <flagged/>",
+    "whyItWasFlagged": "Miért lett megjelölve",
+    "approve": "Hozzászólás jóváhagyása",
+    "reject": "Hozzászólás elutasítása",
+    "rejectTitle": "Elutasítod ezt a hozzászólást?",
+    "cancel": "Mégse",
+    "disable.label": "Felhasználó letiltása",
+    "disable.title": "Letiltod {{handle}} felhasználót?",
+    "disable.description": "Nem tud majd bejelentkezni, és minden, amit írt, többé nem lesz látható.",
+    "rejectConsequence.hidden": "Csak a csapat látja.",
+    "rejectConsequence.deleted": "Törlődik. Ezt nem lehet visszavonni.",
+    "rejectConsequence.openingPostCleared": "Ez a nyitóbejegyzés. A válaszok megmaradnak, és a helyén ez áll majd: „Ezt a bejegyzést törölték”. Ezt nem lehet visszavonni.",
+    "rejectConsequence.threadDeleted": "Erre a nyitóbejegyzésre még senki nem válaszolt, ezért a teljes téma törlődik. Ezt nem lehet visszavonni."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "Nincs ellenőrzésre váró hozzászólás.",
+    "empty.user": "Nincs ellenőrzésre váró felhasználó.",
+    "stepThrough.post": "Lépkedj végig a hozzászólásokon",
+    "stepThrough.user": "Lépkedj végig a felhasználókon",
+    "previous.post": "Előző hozzászólás",
+    "previous.user": "Előző felhasználó",
+    "next.post": "Következő hozzászólás",
+    "next.user": "Következő felhasználó",
+    "position": "{{current}} / {{total}}"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "Jelentés",
+    "source.classifier": "Osztályozó",
+    "source.system": "Rendszer",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}} bejelentés",
+    "reports_other": "{{formattedCount}} bejelentés",
+    "dismissed": "{{formattedCount}} elutasítva",
+    "noneDismissed": "egy sem elutasítva",
+    "verdicts.spam": "Spam",
+    "verdicts.abuse": "Visszaélés",
+    "verdicts.inappropriate": "Nem megfelelő",
+    "verdicts.offtopic": "Témán kívüli",
+    "verdicts.flagged": "Megjelölve",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "Figyelt kategória",
+    "category.tipWatching": "Figyeled ezt a kategóriát. Kattints a figyelés kikapcsolásához.",
+    "category.tipNotWatching": "Nem figyeled ezt a kategóriát. Kattints a figyelés bekapcsolásához.",
+    "area.label": "Terület figyelése",
+    "area.watching": "Figyelt terület",
+    "area.tipWatching": "Figyeled ezt a területet. Kattints a figyelés kikapcsolásához.",
+    "area.tipNotWatching": "Nem figyeled ezt a területet. Kattints a figyelés bekapcsolásához.",
+    "area.tipWatchingParent": "{{category}} minden területét figyeled.",
+    "category.label": "Figyeld ezt a kategóriát"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "Bejelentkezés",
+    "signUp": "Regisztráció",
+    "signedOut.unread.title": "Jelentkezz be, hogy lásd az olvasatlan témáidat",
+    "signedOut.unread.text": "Nyilvántartjuk, mit olvastál el, és megmutatjuk az új válaszokat.",
+    "signedOut.new.title": "Jelentkezz be, hogy lásd az újdonságokat",
+    "signedOut.new.text": "Ez a lista az utolsó látogatásod óta indult témákat mutatja.",
+    "signedOut.mine.title": "Jelentkezz be, hogy lásd a témáidat",
+    "signedOut.mine.text": "Az általad indított, megválaszolt vagy figyelt témák itt jelennek meg, így könnyen újra megtalálod őket.",
+    "empty.mine.title": "Nincs itt egyetlen témád sem",
+    "empty.mine.text": "Próbálj más beállítást a Szűrőben, vagy válassz másik lapot vagy kategóriát.",
+    "empty.resolved.title": "Itt nincsenek megoldott témák",
+    "empty.resolved.text": "Próbálj más beállítást a Szűrőben, vagy válassz másik lapot vagy kategóriát.",
+    "empty.unresolved.title": "Itt nincsenek megoldatlan témák",
+    "empty.unresolved.text": "Próbálj más beállítást a Szűrőben, vagy válassz másik lapot vagy kategóriát.",
+    "empty.unread.title": "Minden olvasatlanodat elolvastad",
+    "empty.unread.text": "Nincs olvasatlan hozzászólás az általad olvasott témákban.",
+    "empty.new.title": "Még nincs semmi új",
+    "empty.new.text": "Az utolsó látogatásod óta nem indult új téma.",
+    "empty.none.title": "Itt még nincsenek témák",
+    "empty.none.text": "Indítsd te az elsőt."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "Szűrő",
+    "filterOn": "Szűrő, {{count}} bekapcsolva",
+    "startedByMe": "Általam indított",
+    "involved": "Részt veszek benne",
+    "watching": "Figyelem",
+    "unresolved": "Megoldatlan",
+    "resolved": "Megoldott",
+    "clear": "Törlés"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likeThisPost": "Bejegyzés kedvelése",
+    "unlikeThisPost": "Kedvelés visszavonása",
+    "saveFailed": "Nem sikerült elmenteni a kedvelésedet. Próbáld újra.",
+    "likes_one": "{{count}} kedvelés",
+    "likes_other": "{{count}} kedvelés"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "{{name}} felhasználónak válaszol",
+    "markedAsTheResolution": "Megoldásként megjelölve",
+    "noLongerTheResolution": "Már nem ez a megoldás",
+    "moveThisPost": "Bejegyzés áthelyezése",
+    "openingPostStays": "A nyitó bejegyzés a témájánál marad, ezért nem helyezhető át"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "Megjelölés megoldásként",
+    "edit": "Szerkesztés",
+    "reply": "Válasz"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "Szerkesztve <when />"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "Reputáció"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "Nem sikerült frissíteni a megoldást. Próbáld újra."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "Közösségi fórum",
+    "general": "Általános"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "Nem sikerült ezt módosítani. Próbáld újra."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "Nem sikerült ezt módosítani. Próbáld újra."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "A bejegyzésszerkesztő betöltése"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "Minden téma",
+    "general": "Általános"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "A bejegyzésszerkesztő betöltése"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "Tiltott domainek",
+    "intro": "Azok a felhasználók, akiknek az e-mail-címe ezen domainek valamelyikére szól, nem tudnak bejelentkezni és adományozni.",
+    "empty": "Nincs tiltott domain.",
+    "blockForm.heading": "Domain tiltása",
+    "blockForm.domain": "Domain",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "Tiltás",
+    "table.domain": "Domain",
+    "table.blockedOn": "Tiltás dátuma",
+    "table.remove": "Eltávolítás",
+    "unblock.title": "Feloldod a(z) {{domain}} tiltását?",
+    "unblock.description": "Az ezen a domainen regisztrált e-mail-címmel rendelkező felhasználók újra be tudnak majd jelentkezni és adományozhatnak.",
+    "unblock.confirm": "Tiltás feloldása"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "Ellenőrzésre váró bejegyzések",
+    "intro": "Ezeket a bejegyzéseket az osztályozónk jelölte meg, vagy valaki jelentette őket. Ha egy bejegyzés rendben van, hagyd jóvá: látható marad, a rá vonatkozó jelentéseket pedig figyelmen kívül hagyjuk. Ha szabályt sért, utasítsd el. Egy elutasított fórumbejegyzés törlődik, egy téma nyitóbejegyzésének elutasítása pedig az egész témát törli. A többi elutasított bejegyzést csak a munkatársak látják."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "Ellenőrzésre váró felhasználók",
+    "intro": "Ezeket a felhasználókat az osztályozónk jelölte meg, vagy valaki jelentette őket. A várakozó állapotban lévő felhasználó írásai függőben lévőként jelennek meg másoknak, amíg nem döntesz. Ha valódi, hagyd jóvá; ha spamet küld vagy sértő, tiltsd le."
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "Ellenőrzés alatt",
+    "flagged": "Megjelölve",
+    "inPurgatorySince": "Ellenőrzés alatt, <since/>",
+    "flaggedSince": "Megjelölve, <since/>",
+    "stats.joined": "Csatlakozott",
+    "stats.trust": "Megbízhatóság",
+    "stats.reputation": "Reputáció",
+    "stats.posts": "Bejegyzések",
+    "trustLevels.untrusted": "Nem megbízható",
+    "trustLevels.maturing": "Fejlődő",
+    "trustLevels.trusted": "Megbízható",
+    "otherRecentPosts_one": "{{formattedCount}} másik friss bejegyzés",
+    "otherRecentPosts_other": "{{formattedCount}} másik friss bejegyzés",
+    "moderationHistory": "Moderálási előzmények",
+    "historyEntry": "<date/>: {{description}}, elvégezte: {{actor}}",
+    "approve.label": "Felhasználó végleges jóváhagyása",
+    "approve.title": "Jóváhagyod {{handle}} fiókját?",
+    "approve.description": "Többé nem ellenőrizzük.",
+    "disable.label": "Felhasználó letiltása",
+    "disable.title": "Letiltod {{handle}} fiókját?",
+    "disable.description": "Nem tud majd bejelentkezni, és minden, amit írt, rejtve lesz.",
+    "dismiss": "Megjelölés elutasítása",
+    "whatTriggeredTheReview": "Mi váltotta ki az ellenőrzést",
+    "somethingTheyWrote": "Valami, amit írt",
+    "posted": "Bejegyzés: <date/>",
+    "blockedByClassifier": "Az osztályozónk blokkolta a küldést."
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "Szerkesztette: <strong>{{handle}}</strong> <when />",
+    "edits": "Szerkesztések",
+    "older": "Korábbi szerkesztés",
+    "newer": "Újabb szerkesztés",
+    "position": "{{number}}. szerkesztés (összesen {{total}})",
+    "version": "{{number}}. verzió",
+    "currentVersion": "{{number}}. verzió (jelenlegi)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "Jelented ezt a bejegyzést",
+    "flagForAModerator": "Jelentés moderátornak",
+    "thanksTitle": "Bejegyzés jelentve",
+    "thanks": ". Köszönjük, moderátoraink megnézik."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "Jelented ezt a bejegyzést?",
+    "description": "Addig rejtve lesz, amíg egy moderátor meg nem nézi. Ezt nem vonhatod vissza.",
+    "sending": "Küldés…",
+    "flagPost": "Bejegyzés jelentése",
+    "whatsWrong": "Mi a probléma ezzel?",
+    "reasons.spam": "Spam vagy reklám",
+    "reasons.rude": "Durva vagy tiszteletlen",
+    "reasons.offTopic": "Témán kívüli vagy rossz helyen lévő",
+    "reasons.other": "Valami más",
+    "moreInfo": "További információ",
+    "moreInfoOptional": "További információ (nem kötelező)",
+    "detailsPlaceholder": "Bármi, ami segíthet a moderátornak",
+    "sendFailed": "Nem sikerült elküldeni a jelentésedet. Próbáld újra."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "Bejegyzés elrejtve",
+    "beingChecked": ". A bejegyzést elrejtettük, amíg a moderátorok meg nem nézik.",
+    "deleted": "A bejegyzés törlődött",
+    "deleteThread": "Témaszál törlése"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> indította el a témát",
+    "replied": "<strong>{{handle}}</strong> válaszolt",
+    "repliesFromPeople": "{{replies}} {{people}} részéről",
+    "replies_one": "{{formattedCount}} válasz",
+    "replies_other": "{{formattedCount}} válasz",
+    "people_one": "{{formattedCount}} ember",
+    "people_other": "{{formattedCount}} ember",
+    "moreReplies_one": "{{formattedCount}} további válasz",
+    "moreReplies_other": "{{formattedCount}} további válasz"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "ellenőrzés alatt álló bejegyzés",
+    "deletedPost": "törölt bejegyzés",
+    "posts": "Bejegyzések",
+    "replyToThisThread": "Válasz ebben a témában",
+    "locked": "Ez a téma zárolva van",
+    "lockedForModerators": "Ez a téma zárolva van. Csak a moderátorok válaszolhatnak rá."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "Figyeld ezt a témát",
+    "watchingThread": "Téma figyelése",
+    "tipWatching": "Figyeled ezt a témát. Kattints, ha nem akarod tovább figyelni.",
+    "tipNotWatching": "Nem figyeled ezt a témát. Kattints a figyeléshez."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "Leállítod az e-mailes értesítéseket erről a témáról?",
+    "thread.description": "Nem küldünk több e-mailt a téma új bejegyzéseiről.",
+    "thread.unwatched": "Nem kapsz több e-mailt erről a témáról.",
+    "category.title": "Leállítod az e-mailes értesítéseket a(z) „{{categoryName}}” kategória új témáiról?",
+    "category.description": "Nem küldünk e-mailt, ha valaki új témát nyit a(z) „{{categoryName}}” kategóriában.",
+    "category.unwatched": "Nem kapsz több e-mailt a(z) „{{categoryName}}” kategória új témáiról.",
+    "unwatch": "Nem figyelem tovább",
+    "keepWatching": "Tovább figyelem",
+    "invalidLink": "Ez a figyelés leállítására szolgáló link lejárt vagy érvénytelen.",
+    "failed": "Nem sikerült leállítani az e-maileket. Próbáld újra."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} olvasatlan vagy új"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "Kategóriák",
+    "allThreads": "Minden téma",
+    "showingAllThreads": "Minden téma megjelenítve",
+    "allThreadsDescription": "Minden, a legfrissebb aktivitással kezdve.",
+    "areaOf": "{{category}} területe",
+    "allAreas": "Minden terület",
+    "track": "Kurzus",
+    "anyTrack": "Bármelyik kurzus",
+    "language": "Nyelv",
+    "anyLanguage": "Bármelyik nyelv"
   }
 }

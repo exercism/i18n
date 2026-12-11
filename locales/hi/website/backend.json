@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "आपके पास पहले से अधिकतम संख्या में मेंटर अनुरोध लॉक हैं। नया अनुरोध शुरू करने से पहले उनमें से एक पूरा कीजिए या छोड़ दीजिए।",
       "mentor_request_comment_blank": "कृपया अपने मेंटर को बताइए कि आपको किस चीज़ में मदद चाहिए।",
       "password_not_set": "आपके खाते में अभी कोई पासवर्ड नहीं है। पासवर्ड सेट करने के लिए साइन आउट कीजिए और साइन-इन पेज पर \"पासवर्ड भूल गए?\" का इस्तेमाल कीजिए।",
-      "invalid_flair": "आप केवल वही फ्लेयर दिखा सकते हैं जो आपके पास है"
+      "invalid_flair": "आप केवल वही फ्लेयर दिखा सकते हैं जो आपके पास है",
+      "forum_category_moderators_only": "सिर्फ मॉडरेटर ही इस कैटेगरी में थ्रेड शुरू कर सकते हैं।",
+      "forum_category_not_found": "अपने थ्रेड के लिए एक कैटेगरी चुनिए।",
+      "forum_invalid_date": "तारीखें YYYY-MM-DD के रूप में लिखी जानी चाहिए।",
+      "forum_invalid_draft_key": "ड्राफ्ट कुंजी new-thread या reply-<thread id> होनी चाहिए",
+      "forum_invalid_flag": "locked और pinned की वैल्यू true या false होनी चाहिए।",
+      "forum_invalid_locale": "यह उन भाषाओं में से एक नहीं है जिनमें Exercism का अनुवाद उपलब्ध है।",
+      "forum_invalid_time": "edited_since का समय ISO 8601 में होना चाहिए।",
+      "forum_list_not_found": "थ्रेड की वह सूची मौजूद नहीं है।",
+      "forum_own_post_not_likeable": "आप अपनी ही पोस्ट को लाइक नहीं कर सकते",
+      "forum_post_deleted": "वह पोस्ट हटा दी गई है।",
+      "forum_post_pending_moderation": "वह पोस्ट मॉडरेशन के लिए लंबित है।",
+      "forum_post_not_deletable": "आप सिर्फ अपनी खुद की पोस्ट ही हटा सकते हैं।",
+      "forum_post_not_editable": "आप सिर्फ अपनी खुद की पोस्ट ही संपादित कर सकते हैं।",
+      "forum_post_not_found": "यह पोस्ट नहीं मिल सकी",
+      "forum_post_not_in_thread": "वह पोस्ट इस थ्रेड में एक जवाब नहीं है।",
+      "forum_post_not_reportable": "आप इस पोस्ट को रिपोर्ट नहीं कर सकते।",
+      "forum_report_limit_reached": "आप आज की रिपोर्ट सीमा तक पहुँच चुके हैं।",
+      "forum_moderator_required": "सिर्फ मॉडरेटर ही ऐसा कर सकते हैं।",
+      "forum_move_to_same_thread": "पोस्ट ले जाने के लिए कोई दूसरा थ्रेड चुनिए।",
+      "forum_opening_post_not_movable": "शुरुआती पोस्ट अपने थ्रेड के साथ ही रहती है, इसलिए उसे दूसरे थ्रेड में नहीं ले जाया जा सकता।",
+      "forum_preview_too_long": "यह पोस्ट प्रीव्यू करने के लिए बहुत लंबी है।",
+      "forum_resolution_not_markable": "सिर्फ थ्रेड के लेखक या मॉडरेटर ही समाधान चिह्नित कर सकते हैं।",
+      "forum_thread_locked": "यह थ्रेड लॉक है, इसलिए इसमें नए जवाब नहीं आ सकते।",
+      "forum_thread_has_replies": "आप इस थ्रेड को हटा नहीं सकते, क्योंकि दूसरे लोगों ने इस पर जवाब दिए हैं।",
+      "forum_thread_not_deletable": "आप सिर्फ अपने खुद के थ्रेड ही हटा सकते हैं।",
+      "forum_thread_not_found": "यह थ्रेड नहीं मिला",
+      "uploaded_image_missing": "अपलोड करने के लिए कृपया एक फाइल अटैच कीजिए",
+      "uploaded_image_invalid": "अपलोड की गई चीज़ एक फाइल होनी चाहिए",
+      "conversation_not_allowed": "आप इन लोगों के साथ बातचीत शुरू नहीं कर सकते।",
+      "conversation_not_found": "यह बातचीत नहीं मिली",
+      "conversation_invalid_time": "समय ISO 8601 में लिखा जाना चाहिए, जैसे 2026-12-11T09:00:00Z।",
+      "conversation_recipients_not_found": "आपने जिन लोगों को चुना, हम उन सभी को नहीं ढूँढ पाए। कृपया उनके हैंडल जाँचिए।",
+      "conversation_message_not_found": "यह संदेश नहीं मिला",
+      "conversation_message_not_own": "आप सिर्फ अपने खुद के संदेश बदल सकते हैं।",
+      "conversation_preview_too_long": "यह संदेश प्रीव्यू करने के लिए बहुत लंबा है।",
+      "forum_unwatch_token_invalid": "यह अनवॉच लिंक मान्य नहीं है।",
+      "invalid_renderer": "यह मार्कडाउन रेंडरर पहचाना नहीं गया"
     }
   },
   "devise": {
@@ -1945,8 +1982,10 @@
         "your_journey": "आपका सफर",
         "settings": "सेटिंग",
         "maintaining": "मेंटेन करना",
-        "sign_out": "साइन आउट"
-      }
+        "sign_out": "साइन आउट",
+        "messages": "संदेश"
+      },
+      "unread_conversations": "बिना पढ़ी बातचीत"
     },
     "advert": {
       "tag_text": "पर्क",
@@ -2133,7 +2172,11 @@
     "email_on_mentor_timed_out_discussion_notification": "मेंटर के जवाब न देने के कारण किसी चर्चा का समय समाप्त हो गया",
     "email_on_student_replied_to_discussion_notification": "कोई छात्र उस चर्चा का जवाब देता है जिसमें मैं मेंटर हूँ",
     "email_on_student_finished_discussion_notification": "किसी छात्र ने वह चर्चा पूरी की जिसमें मैं मेंटर हूँ",
-    "email_on_student_added_iteration_notification": "कोई छात्र उस हल में नया इटरेशन जोड़ता है जिसका मैं मेंटर हूँ"
+    "email_on_student_added_iteration_notification": "कोई छात्र उस हल में नया इटरेशन जोड़ता है जिसका मैं मेंटर हूँ",
+    "email_on_forum_thread_notification": "जिन फोरम कैटेगरी पर मेरी नज़र रहती है, उनमें नए थ्रेड के बारे में मुझे ईमेल भेजें",
+    "email_on_forum_post_notification": "जिन फोरम थ्रेड पर मेरी नज़र रहती है, उनमें नई पोस्ट के बारे में मुझे ईमेल भेजें",
+    "email_on_forum_mention_notification": "जब कोई फोरम पर मेरा उल्लेख करे तो मुझे ईमेल भेजें",
+    "email_on_conversation_message_notification": "जब कोई मुझे निजी संदेश भेजे तो मुझे ईमेल करें"
   },
   "settings": {
     "donations": {
@@ -2386,11 +2429,11 @@
       "profile_link_title": "%{handle} की प्रोफाइल का लिंक",
       "flair": {
         "alt": "%{title} का फ्लेयर",
-        "insider": "एक Exercism Insider",
+        "insider": "Insider",
         "lifetime_insider": "आजीवन Insider",
-        "founder": "संस्थापक",
-        "staff": "स्टाफ",
-        "top_oss_contributor": "शीर्ष OSS योगदानकर्ता",
+        "founder": "Exercism के संस्थापक",
+        "staff": "Exercism के स्टाफ",
+        "top_oss_contributor": "शीर्ष योगदानकर्ता",
         "moderator": "मॉडरेटर",
         "supermentor": "सुपरमेंटर"
       }
@@ -2876,6 +2919,18 @@
     },
     "expired_premium": {
       "1": "आपकी Exercism Premium सदस्यता समाप्त हो गई है।\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong> ने आपको एक संदेश भेजा\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong> ने <strong>%{category_name}</strong> में “<strong>%{thread_title}</strong>” शीर्षक वाला नया थ्रेड शुरू किया\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong> ने “<strong>%{thread_title}</strong>” में पोस्ट किया\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong> ने “<strong>%{thread_title}</strong>” में आपका ज़िक्र किया\n"
     }
   },
   "about": {
@@ -3771,6 +3826,9 @@
       "doorkeeper/application": {
         "name": "नाम",
         "redirect_uri": "रीडायरेक्ट URI"
+      },
+      "forum/post": {
+        "content_markdown": "आपकी पोस्ट"
       }
     },
     "errors": {
@@ -3787,6 +3845,24 @@
             },
             "scopes": {
               "not_match_configured": "सर्वर पर कॉन्फ़िगर किए गए स्कोप से मेल नहीं खाता।"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "थ्रेड के ट्रैक से जुड़ा होना चाहिए"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "अटैच होना चाहिए",
+              "not_an_image": "PNG, JPEG, GIF, WebP या SVG इमेज होनी चाहिए",
+              "too_big": "5MB से छोटी होनी चाहिए",
+              "invalid_svg": "मान्य SVG इमेज होनी चाहिए",
+              "svg_too_complex": "ऐसी SVG इमेज है जिसे बदलना हमारे लिए बहुत जटिल है"
             }
           }
         }
@@ -3935,6 +4011,9 @@
     },
     "automation_feedback_editor": {
       "1": "आपने <strong>%{exercise_title}</strong> के लिए ऑटोमेशन फीडबैक संपादित किया\n"
+    },
+    "forum_help": {
+      "1": "आपने किसी को <strong>फोरम पर</strong> अटकाव से निकलने में मदद की\n"
     }
   },
   "blog_posts": {
@@ -4407,6 +4486,35 @@
       "title": "आपके छात्र को %{num_days_waiting} दिनों से आपके जवाब का इंतज़ार है",
       "subject": "%{student_handle} आपके जवाब का इंतज़ार कर रहा है (%{num_days_waiting} दिन का रिमाइंडर)",
       "body_markdown": "नमस्ते %{user_handle},\n\nयह एक दोस्ताना याद दिलाने वाला संदेश है। %{track_title} ट्रैक पर %{exercise_title} अभ्यास पर अपने हल को लेकर [चर्चा](%{discussion_url}) में आपका छात्र (%{student_handle}) %{num_days_waiting} दिनों से आपके जवाब के इंतज़ार में है।\n\nअगर आपकी बारी नहीं है और आप छात्र के जवाब का इंतज़ार कर रहे हैं, तो कृपया मेंटरिंग UI में \"छात्र की बारी…\" बटन इस्तेमाल कीजिए।\n\nअगर आप जवाब नहीं देते, तो यह चर्चा %{num_days_to_time_out} दिनों में समाप्त हो जाएगी।\n\n[चर्चा पर जाइए](%{discussion_url})"
+    },
+    "forum_post": {
+      "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप इस थ्रेड को फॉलो करते हैं।",
+      "batching": "अगर और लोग जवाब देते हैं, तो हम आपको इस बारे में फिर ईमेल करने से पहले तब तक रुकेंगे जब तक आप थ्रेड पढ़ न लें।",
+      "title": "नई पोस्ट",
+      "subject": "“%{thread_title}” में नई पोस्ट",
+      "intro": "%{author_handle} ने “%{thread_title}” में पोस्ट किया"
+    },
+    "forum_mention": {
+      "title": "आपका उल्लेख किया गया",
+      "subject": "%{author_handle} ने “%{thread_title}” में आपका उल्लेख किया",
+      "intro": "%{author_handle} ने “%{thread_title}” में आपका उल्लेख किया",
+      "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि %{author_handle} ने फोरम पर आपका उल्लेख किया।"
+    },
+    "forum_email": {
+      "view_thread": "थ्रेड देखें",
+      "unwatch": "फॉलो करना बंद करें"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} ने आपको एक संदेश भेजा",
+      "subject": "%{sender_handle} ने Exercism पर आपको एक संदेश भेजा",
+      "intro_markdown": "नमस्ते %{user_handle}, %{sender_handle} ने आपको एक संदेश भेजा:",
+      "reply_markdown": "[Exercism पर पढ़ें और जवाब दें](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "नया थ्रेड",
+      "subject": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
+      "intro": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
+      "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप फोरम पर “%{category_name}” को देखते हैं। इसमें आने वाले हर नए थ्रेड के बारे में हम आपको एक बार ईमेल भेजते हैं।"
     }
   },
   "premium_mailer": {
@@ -4584,6 +4692,185 @@
         "one": "…और %{count} अतिरिक्त चेतावनी।",
         "other": "…और %{count} अतिरिक्त चेतावनियाँ।"
       }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "घोषणाएँ और पर्दे के पीछे की बातें",
+        "programming": "प्रोग्रामिंग",
+        "support": "बग, समस्याएँ और सवाल",
+        "support_questions": "सवाल",
+        "support_translation": "अनुवाद",
+        "support_accessibility": "सुगम्यता",
+        "support_content": "अभ्यास और सामग्री",
+        "support_account": "खाता",
+        "support_other": "अन्य",
+        "building": "Exercism बनाना",
+        "building_maintainer_admins": "मेंटेनर एडमिन",
+        "building_moderators": "मॉडरेटर",
+        "off_topic": "विषय से हटकर",
+        "bootcamp": "बूटकैंप"
+      },
+      "descriptions": {
+        "announcements": "Exercism टीम की खबरें और अपडेट।",
+        "programming": "किसी अभ्यास में अटके हैं, किसी हल पर चर्चा करनी है, या कोई भाषा सीख रहे हैं।",
+        "support": "Exercism पर कुछ टूटा हुआ है, या इसके इस्तेमाल के बारे में आपका कोई सवाल है।",
+        "support_questions": "Exercism का इस्तेमाल कैसे करें, जैसे कि कोई डार्क मोड है या नहीं।",
+        "support_translation": "Exercism का अनुवाद, और अनुवादों से जुड़ी समस्याएँ।",
+        "support_accessibility": "कुछ देखना, पढ़ना या इस्तेमाल करना मुश्किल है।",
+        "support_content": "अभ्यासों, कॉन्सेप्ट और डॉक्स में गलतियाँ।",
+        "support_account": "लॉग इन करना, सेटिंग्स और आपकी प्रोफाइल।",
+        "support_other": "कोई भी अन्य समस्या।",
+        "building": "ट्रैक, अभ्यास, टूल, अनुवाद और वेबसाइट।",
+        "building_maintainer_admins": "Exercism के मेंटेनर एडमिन के लिए।",
+        "building_moderators": "Exercism के मॉडरेटरों के लिए।",
+        "off_topic": "बाकी सब कुछ।",
+        "bootcamp": "उन लोगों के लिए जिन्होंने Exercism बूटकैंप में हिस्सा लिया था।"
+      }
+    },
+    "name": "फोरम",
+    "title": "%{heading} | Exercism",
+    "general_track": "सामान्य",
+    "threads": {
+      "index": {
+        "meta_description": "सवाल पूछिए, जो सीख रहे हैं उसे साझा कीजिए, और Exercism समुदाय से बात कीजिए।",
+        "all_threads": "सभी थ्रेड",
+        "track_description": "%{about}, %{categories} श्रेणियों में, Exercism के समुदाय फोरम पर। %{category_description}",
+        "about_exercise": "%{track} ट्रैक पर %{exercise} अभ्यास से जुड़े थ्रेड",
+        "about_track": "%{track} से जुड़े थ्रेड",
+        "about_no_track": "किसी खास ट्रैक से न जुड़े थ्रेड",
+        "locale_description": "%{language} से जुड़े थ्रेड, Exercism के कम्युनिटी फोरम पर। %{category_description}"
+      },
+      "new": {
+        "heading": "नया थ्रेड"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "जवाब"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "फोरम में खोजें"
+      }
+    }
+  },
+  "conversations": {
+    "copy": {
+      "delete_message": {
+        "title": "क्या यह संदेश हटाना है?",
+        "description": "यह बातचीत में सभी के लिए हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।",
+        "button": "संदेश हटाएँ"
+      },
+      "reply_label": "आपका जवाब",
+      "reply_placeholder": "जवाब लिखिए। आप Markdown इस्तेमाल कर सकते हैं।",
+      "send": "भेजें",
+      "send_hint": "भेजने के लिए Ctrl+Enter या ⌘+Enter दबाइए।",
+      "save_hint": "सेव करने के लिए Ctrl+Enter या ⌘+Enter दबाइए।",
+      "discard_reply": {
+        "title": "क्या अपना जवाब रद्द करना है?",
+        "description": "आपने जो लिखा है, वह चला जाएगा।",
+        "keep": "लिखना जारी रखें",
+        "discard": "रद्द करें"
+      },
+      "error": "यह काम नहीं किया। कृपया फिर से कोशिश कीजिए।",
+      "new_conversation": {
+        "button": "नई बातचीत शुरू करें",
+        "button_short": "नई शुरू करें",
+        "cannot_start": "सभी की सुरक्षा के लिए, सिर्फ भरोसेमंद उपयोगकर्ता ही बातचीत शुरू कर सकते हैं।",
+        "title": "नई बातचीत",
+        "who_admin": "आप Exercism खाते वाले किसी भी व्यक्ति को संदेश भेज सकते हैं। संदेश आप दोनों के बीच निजी रहेंगे।",
+        "who_super_trusted": "आप Exercism खाते वाले किसी भी व्यक्ति को संदेश भेज सकते हैं। संदेश आप दोनों के बीच निजी रहेंगे।",
+        "search_label": "आप किसे संदेश भेजना चाहते हैं?",
+        "search_placeholder": "हैंडल से खोजें",
+        "no_matches": "जिन लोगों को आप संदेश भेज सकते हैं, उनमें से किसी का भी हैंडल उससे शुरू नहीं होता।",
+        "remove_person": "%{handle} को हटाएँ",
+        "message_label": "संदेश",
+        "message_placeholder": "अपना संदेश लिखिए। आप Markdown इस्तेमाल कर सकते हैं।",
+        "start": "बातचीत शुरू करें",
+        "existing_conversation": "आपकी %{handles} के साथ पहले से एक बातचीत है। आपका संदेश उसी बातचीत में जोड़ दिया जाएगा। उस बातचीत पर जाने के लिए %{link}।",
+        "existing_conversation_link": "यहाँ क्लिक करें"
+      },
+      "title": "आपके निजी संदेश",
+      "back_to_list": "सभी बातचीत",
+      "search_label": "बातचीत खोजें",
+      "search_no_matches": "कोई परिणाम नहीं मिला",
+      "clear_search": "खोज साफ़ करें",
+      "load_earlier": "पुराने संदेश लोड करें",
+      "loading_earlier": "पुराने संदेश लोड हो रहे हैं…",
+      "jump_to_latest": "नए संदेशों पर जाएँ",
+      "jump_to_top": "सबसे ऊपर जाएँ",
+      "message_count": "%{count} संदेश",
+      "message_count_one": "%{count} संदेश",
+      "empty": "अभी कोई संदेश नहीं",
+      "empty_text": "जब कोई आपको संदेश भेजता है, तो उसके साथ आपकी बातचीत यहाँ दिखाई देती है।",
+      "empty_text_can_start": "नई बातचीत से बातचीत शुरू करें, या किसी के आपको संदेश भेजने का इंतज़ार करें।",
+      "unread": "बिना पढ़े संदेश",
+      "muted": "म्यूट",
+      "mute": "म्यूट करें",
+      "unmute": "अनम्यूट करें",
+      "muted_explanation": "इस बातचीत के बारे में आपको ईमेल नहीं मिलेंगे, और यह बिना पढ़ी हुई नहीं दिखेगी।",
+      "unmuted_explanation": "इस बातचीत में नए संदेश आने पर आपको ईमेल मिलेंगे।",
+      "started_by": "%{handle} ने शुरू किया",
+      "conversation_with": "इनके बीच बातचीत",
+      "you_in_list": "आप",
+      "and": "और",
+      "and_others": "और %{count} अन्य लोग",
+      "you": "आप",
+      "new_messages": "नए संदेश",
+      "new_count": "%{count} नए",
+      "no_messages": "इस बातचीत में कोई संदेश नहीं है।",
+      "edited": "संपादित",
+      "edit": "संपादित करें",
+      "delete": "हटाएँ",
+      "save": "सहेजें",
+      "cancel": "रद्द करें"
+    },
+    "index": {
+      "meta_title": "संदेश | Exercism",
+      "meta_description": "Exercism पर आपकी निजी बातचीत।"
+    },
+    "show": {
+      "meta_title": "%{handles} के साथ संदेश | Exercism",
+      "meta_description": "Exercism पर एक निजी बातचीत।"
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "पोस्ट",
+      "mentoring_request": "मेंटरशिप अनुरोध",
+      "mentoring_post": "मेंटरशिप पोस्ट",
+      "solution_comment": "हल पर टिप्पणी",
+      "forum_post": "फोरम पोस्ट"
+    },
+    "contexts": {
+      "mentoring_request": "%{track} पर मेंटरशिप अनुरोध: %{exercise}",
+      "first_reply": "%{track} पर %{student} के मेंटरशिप अनुरोध का पहला जवाब: %{exercise}",
+      "mentoring_post": "%{recipient} को %{track} पर मेंटरशिप पोस्ट: %{exercise}",
+      "solution_comment": "%{track}: %{exercise} में %{owner} के हल पर टिप्पणी",
+      "forum_post": "“%{title}” में फोरम पोस्ट"
+    },
+    "actions": {
+      "none": "प्रतिबंध हटाए",
+      "purgatory": "पर्गेटरी में डाला",
+      "approved": "स्वीकृत किया",
+      "disabled": "अक्षम किया",
+      "content_flagged": "एक पोस्ट फ्लैग की",
+      "content_approved": "एक पोस्ट स्वीकृत की",
+      "content_rejected": "एक पोस्ट अस्वीकृत की",
+      "dismissed": "एक रिपोर्ट खारिज की"
+    },
+    "messages": {
+      "domain_blocked": "%{domain} अब ब्लॉक है।",
+      "domain_unblocked": "%{domain} अब ब्लॉक नहीं है।",
+      "post_approved": "उस पोस्ट को स्वीकृत किया।",
+      "post_rejected": "उस पोस्ट को अस्वीकृत किया।",
+      "item_dismissed": "उस आइटम को खारिज किया।",
+      "user_approved": "%{handle} स्वीकृत है।",
+      "user_disabled": "%{handle} अब अक्षम है।",
+      "user_reversed": "%{handle} फिर से सामान्य है।"
     }
   }
 }

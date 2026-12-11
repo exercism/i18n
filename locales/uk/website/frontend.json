@@ -2630,7 +2630,8 @@
     "student.title": "Наставництво (як учень)",
     "achievements.title": "Досягнення",
     "misc.title": "Інше",
-    "errorMessage": "Не вдалося зберегти налаштування. Спробуйте ще раз."
+    "errorMessage": "Не вдалося зберегти налаштування. Спробуйте ще раз.",
+    "forum.title": "Форум"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Видалити профіль?",
@@ -2888,9 +2889,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Учасник Insiders",
     "flair.lifetime_insider": "Довічний учасник Insiders",
-    "flair.founder": "Засновник",
-    "flair.staff": "Працівник",
-    "flair.top_oss_contributor": "Провідний контрибʼютор OSS",
+    "flair.founder": "Засновник Exercism",
+    "flair.staff": "Працівник Exercism",
+    "flair.top_oss_contributor": "Провідний контрибʼютор",
     "flair.moderator": "Модератор",
     "flair.supermentor": "Супернаставник",
     "flair.alt": "Відзнака користувача {{title}}."
@@ -2922,5 +2923,838 @@
     "hoverCard.title": "Репутація",
     "hoverCard.value": "Репутація: {{value}}",
     "hoverCard.description": "Репутація зростає, коли людина допомагає спільноті: наставляє, публікує рішення, які інші підтримують голосами, і робить внесок в Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "Не вибрано вправу",
+    "chooseTrackFirst": "Спочатку виберіть трек"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "Завантажуємо треки"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "Пагінація",
+    "previous": "Попередня",
+    "next": "Наступна",
+    "page": "Сторінка {{page}}",
+    "pageOf": "Сторінка {{current}} з {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "Допис {{number}} у цій темі",
+    "cancel": "Скасувати"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "Вирішено"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "Вирішено",
+    "unresolved": "Не вирішено"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "Не вибрано трек"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "Стеження вимкнено"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "Категорія",
+    "chooseCategory": "Виберіть категорію"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "Вміст допису (markdown)",
+    "upload.rejected": "Не вдалося завантажити {{fileName}}. {{reason}}.",
+    "upload.failed": "Не вдалося завантажити {{fileName}}. {{reason}}",
+    "upload.tryAgain": "Спробуйте ще раз."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "Нова тема",
+    "heading.reply": "Відповідь для {{handle}}",
+    "heading.edit": "Редагувати допис #{{number}}",
+    "submit.saving": "Зберігаємо…",
+    "submit.posting": "Публікуємо…",
+    "submit.createThread": "Створити тему",
+    "submit.postReply": "Опублікувати відповідь",
+    "submit.saveChanges": "Зберегти зміни",
+    "problems.titleTooShort": "Дайте темі заголовок щонайменше з 5 символів.",
+    "problems.noCategory": "Виберіть категорію для своєї теми.",
+    "problems.emptyPost": "Напишіть щось перед публікацією.",
+    "problems.emptyEdit": "Напишіть щось перед збереженням.",
+    "problems.tooLong": "Ваш допис надто довгий. Обмеження - {{max}} символів.",
+    "problems.stillUploading": "Зачекайте, доки зображення завантажаться.",
+    "problems.loggedOut": "Вас виведено з облікового запису. Скопіюйте свій допис, потім увійдіть і спробуйте ще раз.",
+    "problems.publishFailed": "Не вдалося опублікувати ваш допис. Він усе ще тут, тож спробуйте ще раз.",
+    "problems.saveFailed": "Не вдалося зберегти зміни. Вони все ще тут, тож спробуйте ще раз."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "Скасувати",
+    "placeholder": "Пишіть у markdown. Вставте або перетягніть зображення, щоб їх завантажити, а щоб згадати когось, наберіть @.",
+    "markdownHint": "Форматування використовує Markdown. <guide>Перегляньте посібник</guide>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "Вставити дату",
+    "date": "Дата",
+    "timeOptional": "Час (необовʼязково)",
+    "timeZoneHint": "У часовому поясі автора ({{timeZone}}). Читачі бачать час у своєму.",
+    "cancel": "Скасувати",
+    "insert": "Вставити"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "Зберігаємо чернетку…",
+    "saved": "Чернетку збережено",
+    "error": "Чернетку не збережено"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "Попередній перегляд",
+    "layout": "Макет",
+    "layouts.split": "Поруч",
+    "layouts.tabs": "Вкладки «Markdown» і «Попередній перегляд»"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "Змінити розмір перегляду"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "Форматування",
+    "formats.bold": "Жирний",
+    "formats.italic": "Курсив",
+    "formats.code": "Код",
+    "formats.link": "Посилання",
+    "formats.quote": "Цитата",
+    "formats.list": "Список",
+    "formats.codeBlock": "Блок коду",
+    "formats.details": "Подробиці",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "Зображення",
+    "uploadImage": "Завантажити зображення",
+    "date": "Дата",
+    "insertDate": "Вставити дату, яку кожен читач побачить у своєму часовому поясі"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "Вставити емодзі"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "Редактор не завантажився.",
+    "tryAgain": "Спробувати ще раз"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "Попередній перегляд недоступний",
+    "placeholder": "Тут відображатиметься допис у міру написання."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "Згадати користувача"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "Заголовок",
+    "titlePlaceholder": "Додайте описовий заголовок, щоб дати контекст",
+    "category": "Категорія",
+    "track": "Трек (необовʼязково)",
+    "noTrack": "Без треку",
+    "exercise": "Вправа (необовʼязково)",
+    "language": "Мова (необовʼязково)",
+    "noLanguage": "Без конкретної мови"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "Користувач",
+    "recentActions.reason": "Причина",
+    "disableForm.heading": "Вимкнути користувача",
+    "disableForm.handle": "Нікнейм",
+    "disableForm.handlePlaceholder": "Їхній нікнейм в Exercism",
+    "disableForm.reason": "Причина (необовʼязково)",
+    "disableForm.submit": "Вимкнути",
+    "disableForm.confirmTitle": "Вимкнути {{handle}}?",
+    "disableForm.confirmDescription": "Вони не зможуть увійти, і все, що вони написали, буде приховано.",
+    "table.handle": "Нікнейм",
+    "table.name": "Імʼя",
+    "table.lastAction": "Остання дія",
+    "enable.label": "Увімкнути",
+    "enable.title": "Увімкнути {{handle}}?",
+    "enable.description": "Вони знову зможуть увійти, і все, що вони написали, знову буде видно.",
+    "pagination.label": "Сторінки вимкнених користувачів",
+    "pagination.previous": "Попередня",
+    "pagination.next": "Наступна",
+    "pagination.pageOf": "Сторінка {{current}} з {{total}}",
+    "heading": "Непослушні користувачі",
+    "intro": "Вимкнені користувачі не можуть увійти, а все, що вони написали, приховано від інших. Stripe автоматично вимикає облікові записи, які намагаються займатися <cardTesting>тестуванням карток</cardTesting>.",
+    "disabledUsers.heading": "Вимкнені користувачі",
+    "disabledUsers.empty": "Нікого не вимкнено.",
+    "recentActions.heading": "Останні дії",
+    "recentActions.empty": "Дій ще немає.",
+    "recentActions.when": "Коли",
+    "recentActions.by": "Хто",
+    "recentActions.action": "Дія"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "Занадто швидко. Будь ласка, трохи зачекайте і спробуйте ще раз."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "Копіювати код",
+    "copied": "Скопійовано!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "Сеанс завершено. Увійдіть знову і спробуйте ще раз."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "Формула може містити до {{max}} символів.",
+    "definesMacro": "Формула не може визначати макроси.",
+    "cantDraw": "Цю формулу не вдалося намалювати: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "Перейти до допису користувача {{handle}}",
+    "resolution": "✓ Вирішено"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "Спойлер"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "видалений користувач"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "Закрити",
+    "label": "Пошук",
+    "placeholder": "Шукати теми й дописи",
+    "title": "Пошук на форумі"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "Пошук тем і дописів",
+    "start.text": "Введіть кілька слів або виберіть фільтри.",
+    "failed": "Не вдалося завантажити результати.",
+    "tryAgain": "Спробувати ще раз",
+    "results_one": "{{formattedCount}} результат",
+    "results_few": "{{formattedCount}} результати",
+    "results_many": "{{formattedCount}} результатів",
+    "results_other": "{{formattedCount}} результату",
+    "noMatches.title": "Нічого не знайдено",
+    "noMatches.text": "Спробуйте менше слів або менше фільтрів.",
+    "searching": "Триває пошук",
+    "showMore": "Показати більше"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "Пошук на форумі",
+    "intro": "Введіть щось, щоб шукати теми й дописи, або скористайтеся розширеним пошуком, щоб їх відфільтрувати.",
+    "noMatches.title": "Нічого не знайдено",
+    "noMatches.text": "Спробуйте менше слів або менше фільтрів.",
+    "results_one": "{{formattedCount}} результат",
+    "results_few": "{{formattedCount}} результати",
+    "results_many": "{{formattedCount}} результатів",
+    "results_other": "{{formattedCount}} результату"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "Видалити цю тему?",
+    "description": "Усю тему буде видалено. Цю дію не можна скасувати.",
+    "descriptionWithReplies": "Усю тему буде видалено. Усі її відповіді також буде видалено. Цю дію не можна скасувати.",
+    "confirm": "Видалити тему",
+    "confirmWithReplies": "Видалити тему та відповіді",
+    "deleted": "Тему видалено.",
+    "deleteFailed": "Не вдалося видалити. Спробуйте ще раз."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "Вправа в треку {{track}}",
+    "open": "Відкрити <arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "Інструменти модератора",
+    "postsToCheck_one": "{{formattedCount}} допис позначено",
+    "postsToCheck_few": "{{formattedCount}} дописи позначено",
+    "postsToCheck_many": "{{formattedCount}} дописів позначено",
+    "postsToCheck_other": "{{formattedCount}} допису позначено",
+    "category": "Категорія",
+    "track": "Трек",
+    "noTrack": "Без треку",
+    "exercise": "Вправа",
+    "language": "Мова",
+    "noLanguage": "Без конкретної мови",
+    "thread": "Тема",
+    "locked": "Закрито",
+    "lockedHint": "Ніхто не може відповісти",
+    "pinned": "Закріплено",
+    "pinnedHint": "Угорі своєї категорії",
+    "posts": "Дописи",
+    "movePosts": "Перемістити дописи",
+    "stopChoosingPosts": "Припинити вибір дописів",
+    "deleteThread": "Видалити тему",
+    "saveFailed": "Не вдалося зберегти. Спробуйте ще раз."
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "Активність",
+    "threads": "Теми",
+    "thread": "Тема",
+    "people": "Учасники",
+    "replies": "Відповіді",
+    "views": "Перегляди"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "Сортувати теми",
+    "latest": "Останні",
+    "top": "Найкращі",
+    "unread": "Непрочитані",
+    "new": "Нові"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "Закріплено",
+    "locked": "Зачинено",
+    "startedBy": "Автор теми: {{handle}}",
+    "replies_one": "<value>{{formattedCount}}</value><label> відповідь</label>",
+    "replies_few": "<value>{{formattedCount}}</value><label> відповіді</label>",
+    "replies_many": "<value>{{formattedCount}}</value><label> відповідей</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> відповіді</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> перегляд</label>",
+    "views_few": "<value>{{formattedCount}}</value><label> перегляди</label>",
+    "views_many": "<value>{{formattedCount}}</value><label> переглядів</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> перегляду</label>",
+    "lastPostBy": "Останнє повідомлення від {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "Нове",
+    "unreadPosts_one": "{{count}} непрочитане повідомлення",
+    "unreadPosts_few": "{{count}} непрочитані повідомлення",
+    "unreadPosts_many": "{{count}} непрочитаних повідомлень",
+    "unreadPosts_other": "{{count}} непрочитаного повідомлення"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "Скасувати"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "Переглянути в контексті"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "Опубліковано <posted/>, позначено <flagged/>",
+    "whyItWasFlagged": "Чому надійшла скарга",
+    "approve": "Схвалити повідомлення",
+    "reject": "Відхилити повідомлення",
+    "rejectTitle": "Відхилити це повідомлення?",
+    "cancel": "Скасувати",
+    "disable.label": "Заблокувати користувача",
+    "disable.title": "Заблокувати {{handle}}?",
+    "disable.description": "Увійти буде неможливо, а все написане стане прихованим.",
+    "rejectConsequence.hidden": "Його бачитимуть лише співробітники.",
+    "rejectConsequence.deleted": "Його буде видалено. Скасувати цю дію неможливо.",
+    "rejectConsequence.openingPostCleared": "Це перше повідомлення теми. Відповіді залишаться, а на його місці буде напис «Це повідомлення видалено». Скасувати цю дію неможливо.",
+    "rejectConsequence.threadDeleted": "На це перше повідомлення ніхто не відповів, тож усю тему буде видалено. Скасувати цю дію неможливо."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "Немає повідомлень, які потребують перевірки.",
+    "empty.user": "Немає користувачів, які потребують перевірки.",
+    "stepThrough.post": "Гортати повідомлення",
+    "stepThrough.user": "Гортати користувачів",
+    "previous.post": "Попереднє повідомлення",
+    "previous.user": "Попередній користувач",
+    "next.post": "Наступне повідомлення",
+    "next.user": "Наступний користувач",
+    "position": "{{current}} з {{total}}"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.report": "Скарга",
+    "source.classifier": "Класифікатор",
+    "source.system": "Система",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}} скарга",
+    "reports_few": "{{formattedCount}} скарги",
+    "reports_many": "{{formattedCount}} скарг",
+    "reports_other": "{{formattedCount}} скарги",
+    "dismissed": "{{formattedCount}} відхилено",
+    "noneDismissed": "жодної не відхилено",
+    "verdicts.spam": "Спам",
+    "verdicts.abuse": "Образа",
+    "verdicts.inappropriate": "Недоречне",
+    "verdicts.offtopic": "Не за темою",
+    "verdicts.flagged": "Позначено",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "Перемістити дописи",
+    "choosePosts": "Виберіть дописи для переміщення",
+    "chosen_one": "Обрано {{formattedCount}} допис",
+    "chosen_few": "Обрано {{formattedCount}} дописи",
+    "chosen_many": "Обрано {{formattedCount}} дописів",
+    "chosen_other": "Обрано {{formattedCount}} допису",
+    "cancel": "Скасувати",
+    "move": "Перемістити…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "Не вдалося перемістити дописи. Спробуйте ще раз.",
+    "from": "З «{{title}}»",
+    "movePosts_one": "Перемістити {{formattedCount}} допис",
+    "movePosts_few": "Перемістити {{formattedCount}} дописи",
+    "movePosts_many": "Перемістити {{formattedCount}} дописів",
+    "movePosts_other": "Перемістити {{formattedCount}} допису",
+    "postsToMove": "Дописи для переміщення",
+    "moveThemTo": "Куди перемістити",
+    "newThread": "Нова тема",
+    "newThreadHint": "Починається з першого обраного допису.",
+    "existingThread": "Наявна тема",
+    "existingThreadHint": "Вони додаються в кінець теми за датою.",
+    "title": "Заголовок",
+    "titlePlaceholder": "Додайте описовий заголовок, щоб дати контекст",
+    "category": "Категорія",
+    "cancel": "Скасувати",
+    "moving": "Переміщення…",
+    "thread": "Тема",
+    "searchPlaceholder": "Пошук теми за заголовком",
+    "noMatches": "Нічого не знайдено",
+    "threads": "Теми",
+    "movingTo": "Переміщення до <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "Виділений текст",
+    "quote": "Цитувати",
+    "copyQuote": "Копіювати цитату",
+    "share": "Поділитися",
+    "quoteCopied": "Цитату скопійовано.",
+    "linkCopied": "Посилання на цей допис скопійовано."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "Тема стисло",
+    "locked": "Цю тему закрито",
+    "track": "Трек:",
+    "language": "Мова:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "допис",
+    "posts_few": "дописи",
+    "posts_many": "дописів",
+    "posts_other": "допису",
+    "views_one": "перегляд",
+    "views_few": "перегляди",
+    "views_many": "переглядів",
+    "views_other": "перегляду",
+    "likes_one": "вподобайка",
+    "likes_few": "вподобайки",
+    "likes_many": "вподобайок",
+    "likes_other": "вподобайки",
+    "watching_one": "стеження",
+    "watching_few": "стеження",
+    "watching_many": "стеження",
+    "watching_other": "стеження"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "Репутація"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "Не вдалося оновити рішення. Спробуйте ще раз."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "Форум спільноти",
+    "general": "Загальне"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "Не вдалося це змінити. Спробуйте ще раз."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "Не вдалося це змінити. Спробуйте ще раз."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "Завантаження редактора допису"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "Усі теми",
+    "general": "Загальне"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "Завантаження редактора допису"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "Заблоковані домени",
+    "intro": "Користувачі з електронною адресою на одному з цих доменів не можуть увійти або зробити пожертву.",
+    "empty": "Жоден домен не заблоковано.",
+    "blockForm.heading": "Заблокувати домен",
+    "blockForm.domain": "Домен",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "Заблокувати",
+    "table.domain": "Домен",
+    "table.blockedOn": "Заблоковано",
+    "table.remove": "Видалити",
+    "unblock.title": "Припинити блокування {{domain}}?",
+    "unblock.description": "Користувачі з електронною адресою на цьому домені знову зможуть увійти та зробити пожертву.",
+    "unblock.confirm": "Припинити блокування"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "Дописи на перевірку",
+    "intro": "Ці дописи позначив наш класифікатор або на них надіслали скарги. Схваліть допис, якщо з ним усе гаразд: він залишиться видимим, а скарги на нього буде відхилено. Відхиліть його, якщо він порушує правила. Відхилений допис на форумі видаляється, а відхилення першого допису теми видаляє всю тему. Інші відхилені дописи бачать лише працівники."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "Користувачі на перевірку",
+    "intro": "Цих користувачів позначив наш класифікатор або на них надіслали скарги. Усе, що написав користувач у «чистилищі», інші бачать як таке, що очікує рішення, доки це рішення не ухвалено. Схваліть користувача, якщо він справжній, або вимкніть його, якщо він спамить чи ображає інших."
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "Нова тема",
+    "loading": "Завантаження редактора"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "Редагувати допис",
+    "replyLabel": "Редактор відповіді",
+    "resize": "Змінити розмір редактора",
+    "loadingDraft": "Завантаження чернетки",
+    "discardEdit.title": "Відхилити зміни в цьому дописі?",
+    "discardEdit.description": "Зміни в цьому дописі буде втрачено.",
+    "discardEdit.button": "Відхилити зміни"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "Навігаційний шлях"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "Форум спільноти"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "Почати нову тему"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "Вирішено: <strong>{{handle}}</strong>",
+    "resolved": "Вирішено",
+    "markedAsResolvedBy": "Позначено як вирішення: {{handle}}",
+    "goToTheResolution": "Перейти до вирішення"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "Позначено як вирішення",
+    "unmarkLabel": "Позначено як вирішення. Зняти позначку вирішення",
+    "unmarkAsResolution": "Зняти позначку вирішення",
+    "noLongerTheResolution": "Більше не вирішення"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "Копіювати посилання",
+    "copyLinkToPost": "Скопіювати посилання на цей допис",
+    "linkCopied": "Посилання скопійовано!"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "Видалити",
+    "deleteFailed": "Не вдалося видалити. Спробуйте ще раз.",
+    "postDeleted": "Допис видалено.",
+    "threadDeleted": "Тему видалено.",
+    "reply.title": "Видалити цей допис?",
+    "reply.description": "Допис буде видалено з теми. Скасувати цю дію неможливо.",
+    "reply.button": "Видалити допис",
+    "openingPost.title": "Видалити цей допис?",
+    "openingPost.description": "Тема та її відповіді залишаться, а в дописі буде написано «Цей допис видалено». Скасувати цю дію неможливо.",
+    "openingPost.button": "Видалити допис",
+    "thread.title": "Видалити цю тему?",
+    "thread.description": "Видалення першого допису видаляє всю тему. Цю дію не можна скасувати.",
+    "thread.button": "Видалити тему",
+    "threadWithReplies.title": "Видалити цю тему?",
+    "threadWithReplies.description": "Видалення першого допису видаляє всю тему. Усі відповіді в ній також буде видалено. Цю дію не можна скасувати.",
+    "threadWithReplies.button": "Видалити тему та відповіді",
+    "othersOpeningPost.title": "Видалити цей допис?",
+    "othersOpeningPost.description": "Тема та її відповіді залишаться, а допис матиме позначку «Цей допис видалено». Цю дію не можна скасувати.",
+    "othersOpeningPost.button": "Видалити допис",
+    "othersOpeningPostDeletesThread.title": "Видалити цей допис?",
+    "othersOpeningPostDeletesThread.description": "Більше ніхто не має відповіді, яку бачать інші, тож тему буде видалено разом із дописом. Цю дію не можна скасувати.",
+    "othersOpeningPostDeletesThread.button": "Видалити допис"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "Відредаговано <strong>{{handle}}</strong> <when />",
+    "edits": "Редагування",
+    "older": "Попереднє редагування",
+    "newer": "Наступне редагування",
+    "position": "Редагування {{number}} з {{total}}",
+    "version": "Версія {{number}}",
+    "currentVersion": "Версія {{number}} (поточна)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "Скаргу на цей допис надіслано",
+    "flagForAModerator": "Поскаржитися модераторові",
+    "thanksTitle": "Скаргу надіслано",
+    "thanks": ". Дякуємо, наші модератори її перевірять."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "Поскаржитися на цей допис?",
+    "description": "Його буде приховано, поки модератор його перевіряє. Цю дію не можна скасувати.",
+    "sending": "Надсилаємо…",
+    "flagPost": "Поскаржитися на допис",
+    "whatsWrong": "Що з ним не так?",
+    "reasons.spam": "Спам або реклама",
+    "reasons.rude": "Грубість або неповага",
+    "reasons.offTopic": "Не за темою або не в тому місці",
+    "reasons.other": "Інше",
+    "moreInfo": "Додаткова інформація",
+    "moreInfoOptional": "Додаткова інформація (необовʼязково)",
+    "detailsPlaceholder": "Будь-що, що допоможе модераторові",
+    "sendFailed": "Не вдалося надіслати скаргу. Спробуйте ще раз."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "Допис приховано",
+    "beingChecked": ". Цей допис приховано, поки його перевіряють модератори.",
+    "deleted": "Цей допис видалено",
+    "deleteThread": "Видалити тему"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_one": "{{count}} вподобайка",
+    "likes_few": "{{count}} вподобайки",
+    "likes_many": "{{count}} вподобайок",
+    "likes_other": "{{count}} вподобайки",
+    "likeThisPost": "Вподобати цей допис",
+    "unlikeThisPost": "Прибрати вподобайку з цього допису",
+    "saveFailed": "Нам не вдалося зберегти вподобайку. Спробуйте ще раз."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "yourThreads.watching": "Теми, за якими я стежу",
+    "category": "Категорія",
+    "allCategories": "Усі категорії",
+    "track": "Трек",
+    "anyTrack": "Будь-який трек",
+    "exercise": "Вправа",
+    "anyExercise": "Будь-яка вправа",
+    "postedBy": "Автор",
+    "handle": "Імʼя користувача",
+    "status": "Статус",
+    "statuses.any": "Будь-який статус",
+    "statuses.open": "Відкрито",
+    "statuses.locked": "Заблоковано",
+    "statuses.resolved": "Вирішено",
+    "statuses.unresolved": "Не вирішено",
+    "statuses.noreplies": "Без відповідей",
+    "sortBy": "Сортувати за",
+    "orders.relevance": "Найрелевантніші",
+    "orders.latest": "Остання активність",
+    "orders.oldest": "Спочатку найстаріші",
+    "orders.likes": "Найбільше вподобань",
+    "orders.views": "Найбільше переглядів",
+    "postedAfter": "Опубліковано після",
+    "postedBefore": "Опубліковано до",
+    "minPosts": "Щонайменше стільки дописів",
+    "yourThreads.label": "Ваші теми",
+    "yourThreads.posted": "Теми з моїми дописами",
+    "yourThreads.started": "Створені мною теми"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "Завантажуємо фільтри",
+    "failed": "Не вдалося завантажити фільтри.",
+    "tryAgain": "Спробувати ще раз"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "Пошук на форумі",
+    "placeholder": "Пошук у всіх темах",
+    "filters": "Фільтри",
+    "clear": "Очистити",
+    "search": "Пошук"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "Пошук",
+    "clear": "Очистити пошук",
+    "filters": "Фільтри"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "Фільтри",
+    "thisCategory": "Ця категорія",
+    "remove": "Прибрати {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "Що шукаємо",
+    "placeholder": "Пошук у темах і дописах",
+    "search": "Пошук",
+    "showAdvanced": "Розширений пошук",
+    "hideAdvanced": "Згорнути розширений пошук"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "Поради з пошуку",
+    "intro": "Усе це можна вписати в поле пошуку, зі словами або без них. Для фрази використовуймо «лапки», для будь-якого з двох слів можна написати <code>{{or}}</code>, а щоб виключити слово, додаймо перед ним мінус: <code>-word</code>.",
+    "examples.or2": "{{a}} або {{b}}",
+    "examples.or3": "{{a}}, {{b}} або {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} або {{e}}",
+    "meanings.user": "Дописи користувача",
+    "meanings.started": "Теми, започатковані користувачем",
+    "meanings.category": "Категорія або підкатегорія в межах батьківської",
+    "meanings.track": "Трек або теми без треку",
+    "meanings.exercise": "Вправа",
+    "meanings.locale": "Мова, для тем про переклад",
+    "meanings.status": "Статус теми",
+    "meanings.pinned": "Закріплені теми",
+    "meanings.where": "Лише заголовки, перші дописи або відповіді",
+    "meanings.images": "Дописи із зображеннями",
+    "meanings.counts": "Кількість",
+    "meanings.dates": "Рік, місяць, день або кількість днів тому. {{after}} починається на початку цього періоду, а {{before}} завершується там.",
+    "meanings.yours": "Власні дописи і теми (після входу)",
+    "meanings.order": "Порядок результатів"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "відповідає {{name}}",
+    "markedAsTheResolution": "Позначено як рішення",
+    "noLongerTheResolution": "Більше не позначено як рішення",
+    "moveThisPost": "Перемістити цей допис",
+    "openingPostStays": "Початковий допис залишається у своїй темі, тому його не можна перемістити"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "Позначити як рішення",
+    "edit": "Редагувати",
+    "reply": "Відповісти"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "Відредаговано <when />"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "forAuthor.awaiting_check": "Допис бачать лише його автор і модератори, доки його не перевірять.",
+    "forAuthor.author_disabled": "Інші бачать цей допис як видалений.",
+    "forAuthor.reported": "Цей допис потребує перевірки",
+    "flaggedForAuthor.title": "На цей допис надійшла скарга",
+    "flaggedForAuthor.body": ". Наші модератори незабаром його перевірять. До того часу його приховано.",
+    "forModerators.awaiting_check": "Допис бачать лише його автор і модератори, доки його не перевірять.",
+    "forModerators.flagged": "Цей допис потребує перевірки",
+    "forModerators.author_in_purgatory": "Цей допис потребує перевірки",
+    "forModerators.author_disabled": "Автора цього допису заблоковано, тому інші бачать допис як видалений.",
+    "forModerators.reported": "Цей допис потребує перевірки",
+    "approve": "Схвалити",
+    "delete": "Видалити",
+    "disableUser": "Заблокувати користувача",
+    "approveUserDialog.title": "Схвалити {{handle}}?",
+    "approveUserDialog.description": "Більше їх не перевірятимуть, і всі побачать те, що вони написали.",
+    "approveUserDialog.button": "Схвалити користувача",
+    "deletePost.title": "Видалити цей допис?",
+    "deletePost.description": "Його буде вилучено з теми. Цю дію не можна скасувати.",
+    "deletePost.button": "Видалити допис",
+    "deleteOpeningPost.title": "Видалити цей допис?",
+    "deleteOpeningPost.description": "Цей допис починає тему. Тема та її відповіді залишаться, а в дописі буде написано «Цей допис видалено». Цю дію не можна скасувати.",
+    "deleteOpeningPost.button": "Видалити допис",
+    "deleteOpeningPostAndThread.title": "Видалити цей допис?",
+    "deleteOpeningPostAndThread.description": "Цей допис починає тему, і ніхто інший не має відповіді, видимої для інших, тому тему буде видалено разом із ним. Цю дію не можна скасувати.",
+    "deleteOpeningPostAndThread.button": "Видалити допис",
+    "disableUserDialog.title": "Заблокувати {{handle}}?",
+    "disableUserDialog.description": "Вони не зможуть увійти, а все, що вони написали, буде приховано.",
+    "disableUserDialog.button": "Заблокувати користувача",
+    "approveFailed": "Не вдалося схвалити {{handle}}. Спробуйте ще раз.",
+    "deleteFailed": "Не вдалося видалити цей допис. Спробуйте ще раз.",
+    "postDeleted": "Допис видалено.",
+    "threadDeleted": "Тему видалено.",
+    "decideFailed": "Не вдалося зберегти це рішення. Спробуйте ще раз.",
+    "disableFailed": "Не вдалося вимкнути {{handle}}. Спробуйте ще раз."
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "Історія редагування допису #{{number}}",
+    "loadFailed": "Не вдалося завантажити історію редагування.",
+    "tryAgain": "Спробувати ще раз",
+    "loading": "Завантаження версій",
+    "empty": "Немає попередніх версій, які можна показати.",
+    "close": "Закрити",
+    "explainer": "Подивіться, що змінилося в кожному редагуванні. Видалений текст - червоний, а доданий - зелений."
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "У чистилищі",
+    "flagged": "Позначено",
+    "inPurgatorySince": "У чистилищі, <since/>",
+    "flaggedSince": "Позначено, <since/>",
+    "stats.joined": "Приєднався",
+    "stats.trust": "Довіра",
+    "stats.reputation": "Репутація",
+    "stats.posts": "Дописи",
+    "trustLevels.untrusted": "Без довіри",
+    "trustLevels.maturing": "Дозріває",
+    "trustLevels.trusted": "З довірою",
+    "otherRecentPosts_one": "{{formattedCount}} інший недавній допис",
+    "otherRecentPosts_few": "{{formattedCount}} інші недавні дописи",
+    "otherRecentPosts_many": "{{formattedCount}} інших недавніх дописів",
+    "otherRecentPosts_other": "{{formattedCount}} інших недавніх дописів",
+    "moderationHistory": "Історія модерації",
+    "historyEntry": "<date/>: {{description}} ({{actor}})",
+    "approve.label": "Схвалити користувача назавжди",
+    "approve.title": "Схвалити {{handle}}?",
+    "approve.description": "Цього користувача більше не перевірятимуть.",
+    "disable.label": "Вимкнути користувача",
+    "disable.title": "Вимкнути {{handle}}?",
+    "disable.description": "Користувач не зможе увійти, а все, що він написав, буде приховано.",
+    "dismiss": "Відхилити позначку",
+    "whatTriggeredTheReview": "Що спричинило перевірку",
+    "somethingTheyWrote": "Щось із написаного ним",
+    "posted": "Опубліковано <date/>",
+    "blockedByClassifier": "Наш класифікатор заблокував надсилання."
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "Це розпочато <strong>{{handle}}</strong>",
+    "replied": "Відповідь від <strong>{{handle}}</strong>",
+    "repliesFromPeople": "{{replies}} від {{people}}",
+    "replies_one": "{{formattedCount}} відповідь",
+    "replies_few": "{{formattedCount}} відповіді",
+    "replies_many": "{{formattedCount}} відповідей",
+    "replies_other": "{{formattedCount}} відповіді",
+    "people_one": "{{formattedCount}} особа",
+    "people_few": "{{formattedCount}} особи",
+    "people_many": "{{formattedCount}} осіб",
+    "people_other": "{{formattedCount}} особи",
+    "moreReplies_one": "Ще {{formattedCount}} відповідь",
+    "moreReplies_few": "Ще {{formattedCount}} відповіді",
+    "moreReplies_many": "Ще {{formattedCount}} відповідей",
+    "moreReplies_other": "Ще {{formattedCount}} відповіді"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "допис, який перевіряють",
+    "deletedPost": "видалений допис",
+    "posts": "Дописи",
+    "replyToThisThread": "Відповісти в цій темі",
+    "locked": "Цю тему заблоковано",
+    "lockedForModerators": "Цю тему заблоковано. Відповідати можуть лише модератори."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "Стежити за цією темою",
+    "watchingThread": "Стеження за темою",
+    "tipWatching": "Стеження за цією темою ввімкнено. Натисніть, щоб припинити.",
+    "tipNotWatching": "Стеження за цією темою вимкнено. Натисніть, щоб стежити."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "Припинити отримувати листи про цю тему?",
+    "thread.description": "Ми більше не будемо надсилати листів про нові дописи в цій темі.",
+    "thread.unwatched": "Більше не надходитимуть листи про цю тему.",
+    "category.title": "Припинити отримувати листи про нові теми в «{{categoryName}}»?",
+    "category.description": "Ми більше не будемо надсилати листів, коли хтось створює тему в «{{categoryName}}».",
+    "category.unwatched": "Більше не надходитимуть листи про нові теми в «{{categoryName}}».",
+    "unwatch": "Припинити стеження",
+    "keepWatching": "Продовжити стеження",
+    "invalidLink": "Це посилання для припинення стеження прострочене або недійсне.",
+    "failed": "Не вдалося припинити надсилання листів. Спробуйте ще раз."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "Непрочитані або нові: {{count}}"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "Категорії",
+    "allThreads": "Усі теми",
+    "showingAllThreads": "Показано всі теми",
+    "allThreadsDescription": "Усе, спочатку найновіша активність.",
+    "areaOf": "Розділ {{category}}",
+    "allAreas": "Усі розділи",
+    "track": "Трек",
+    "anyTrack": "Будь-який трек",
+    "language": "Мова",
+    "anyLanguage": "Будь-яка мова"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.label": "Стежити за цією категорією",
+    "category.watching": "Стеження за категорією",
+    "category.tipWatching": "Цю категорію додано до стеження. Натиснути, щоб припинити стеження.",
+    "category.tipNotWatching": "Цю категорію не додано до стеження. Натиснути, щоб стежити.",
+    "area.label": "Стежити за цим розділом",
+    "area.watching": "Стеження за розділом",
+    "area.tipWatching": "Цей розділ додано до стеження. Натиснути, щоб припинити стеження.",
+    "area.tipNotWatching": "Цей розділ не додано до стеження. Натиснути, щоб стежити.",
+    "area.tipWatchingParent": "Усі розділи категорії {{category}} додано до стеження"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "Увійти",
+    "signUp": "Зареєструватися",
+    "signedOut.unread.title": "Увійти, щоб побачити свої непрочитані теми",
+    "signedOut.unread.text": "Ми запамʼятаємо, що ми прочитали, і покажемо нові відповіді.",
+    "signedOut.new.title": "Увійти, щоб побачити нове",
+    "signedOut.new.text": "Тут показано теми, створені від часу останнього візиту.",
+    "signedOut.mine.title": "Увійти, щоб побачити свої теми",
+    "signedOut.mine.text": "Теми, які ми створюємо, у яких відповідаємо чи за якими стежимо, будуть показані тут, щоб їх було легко знайти знову.",
+    "empty.mine.title": "Тут немає наших тем",
+    "empty.mine.text": "Спробуймо інший варіант у фільтрі або іншу вкладку чи категорію.",
+    "empty.resolved.title": "Тут немає вирішених тем",
+    "empty.resolved.text": "Спробуймо інший варіант у фільтрі або іншу вкладку чи категорію.",
+    "empty.unresolved.title": "Тут немає невирішених тем",
+    "empty.unresolved.text": "Спробуймо інший варіант у фільтрі або іншу вкладку чи категорію.",
+    "empty.unread.title": "Усе прочитано",
+    "empty.unread.text": "У прочитаних темах немає непрочитаних повідомлень.",
+    "empty.new.title": "Поки що нічого нового",
+    "empty.new.text": "Від часу останнього візиту нових тем немає.",
+    "empty.none.title": "Тут ще немає тем",
+    "empty.none.text": "Створіть першу тему."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "Фільтр",
+    "filterOn": "Фільтр, увімкнено {{count}}",
+    "startedByMe": "Створені мною",
+    "involved": "За моєю участю",
+    "watching": "За якими стежу",
+    "unresolved": "Невирішені",
+    "resolved": "Вирішені",
+    "clear": "Очистити"
   }
 }

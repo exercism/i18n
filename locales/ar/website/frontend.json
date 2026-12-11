@@ -168,7 +168,8 @@
     "student.title": "الإرشاد (بصفتك طالبًا)",
     "achievements.title": "الإنجازات",
     "misc.title": "متفرقات",
-    "errorMessage": "تعذّر حفظ تفضيلك. يُرجى المحاولة مرة أخرى."
+    "errorMessage": "تعذّر حفظ تفضيلك. يُرجى المحاولة مرة أخرى.",
+    "forum.title": "المنتدى"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "حذف الملف الشخصي؟",
@@ -3018,9 +3019,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "عضو Insiders",
     "flair.lifetime_insider": "عضو Insiders مدى الحياة",
-    "flair.founder": "مؤسس",
-    "flair.staff": "موظف",
-    "flair.top_oss_contributor": "مساهم بارز في البرمجيات مفتوحة المصدر",
+    "flair.founder": "مؤسس Exercism",
+    "flair.staff": "موظف Exercism",
+    "flair.top_oss_contributor": "مساهم بارز",
     "flair.moderator": "مشرف",
     "flair.supermentor": "مرشد فائق",
     "flair.alt": "شارة {{title}}."
@@ -3052,5 +3053,874 @@
     "hoverCard.title": "السمعة",
     "hoverCard.value": "{{value}} سمعة",
     "hoverCard.description": "تنمو السمعة كلما ساعد المرء المجتمع: من خلال الإرشاد، ونشر حلول يصوّت لها الآخرون، والمساهمة في Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "لا يوجد تمرين",
+    "chooseTrackFirst": "اختر مسارًا أولًا"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "جارٍ تحميل المسارات"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "ترقيم الصفحات",
+    "previous": "السابق",
+    "next": "التالي",
+    "page": "الصفحة {{page}}",
+    "pageOf": "الصفحة {{current}} من {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "المنشور {{number}} في هذا الموضوع",
+    "cancel": "إلغاء"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "محلول"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "محلول",
+    "unresolved": "غير محلول"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "لا يوجد مسار"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "لم تعد تتابع"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "التصنيف",
+    "chooseCategory": "اختر تصنيفًا"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "محتوى المنشور (markdown)",
+    "upload.rejected": "تعذّر رفع الملف {{fileName}}. {{reason}}.",
+    "upload.failed": "تعذّر رفع الملف {{fileName}}. {{reason}}",
+    "upload.tryAgain": "يُرجى المحاولة مرة أخرى."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "موضوع جديد",
+    "heading.reply": "ردّ على {{handle}}",
+    "heading.edit": "تعديل المنشور #{{number}}",
+    "submit.saving": "جارٍ الحفظ…",
+    "submit.posting": "جارٍ النشر…",
+    "submit.createThread": "أنشئ موضوعًا",
+    "submit.postReply": "انشر الرد",
+    "submit.saveChanges": "احفظ التغييرات",
+    "problems.titleTooShort": "أعطِ موضوعك عنوانًا من 5 أحرف على الأقل.",
+    "problems.noCategory": "اختر تصنيفًا لموضوعك.",
+    "problems.emptyPost": "اكتب شيئًا قبل النشر.",
+    "problems.emptyEdit": "اكتب شيئًا قبل الحفظ.",
+    "problems.tooLong": "منشورك طويل جدًا. الحد الأقصى هو {{max}} من الأحرف.",
+    "problems.stillUploading": "انتظر حتى يكتمل رفع صورك.",
+    "problems.loggedOut": "تم تسجيل خروجك. انسخ منشورك، ثم سجّل الدخول وحاول مرة أخرى.",
+    "problems.publishFailed": "لم نتمكن من نشر منشورك. ما زال هنا، لذا يُرجى المحاولة مرة أخرى.",
+    "problems.saveFailed": "لم نتمكن من حفظ تغييراتك. ما زالت هنا، لذا يُرجى المحاولة مرة أخرى."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "إلغاء",
+    "placeholder": "اكتب باستخدام markdown. الصق الصور أو أفلتها لرفعها، واكتب @ للإشارة إلى شخص ما.",
+    "markdownHint": "يستخدم التنسيق لغة Markdown. <guide>اطّلع على الدليل</guide>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "أدرج تاريخًا",
+    "date": "التاريخ",
+    "timeOptional": "الوقت (اختياري)",
+    "timeZoneHint": "في منطقتك الزمنية ({{timeZone}}). يراها القرّاء في منطقتهم الزمنية.",
+    "cancel": "إلغاء",
+    "insert": "إدراج"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "جارٍ حفظ المسودة…",
+    "saved": "حُفظت المسودة",
+    "error": "لم تُحفظ المسودة"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "معاينة",
+    "layout": "التخطيط",
+    "layouts.split": "جنبًا إلى جنب",
+    "layouts.tabs": "تبويبا Markdown والمعاينة"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "غيّر حجم المعاينة"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "التنسيق",
+    "formats.bold": "عريض",
+    "formats.italic": "مائل",
+    "formats.code": "كود",
+    "formats.link": "رابط",
+    "formats.quote": "اقتباس",
+    "formats.list": "قائمة",
+    "formats.codeBlock": "كتلة كود",
+    "formats.details": "تفاصيل",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "صورة",
+    "uploadImage": "ارفع صورة",
+    "date": "التاريخ",
+    "insertDate": "أدرج تاريخًا يظهر في المنطقة الزمنية لكل قارئ"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "أدرج إيموجي"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "لم يُحمّل المحرر.",
+    "tryAgain": "أعد المحاولة"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "المعاينة غير متاحة",
+    "placeholder": "ستظهر مشاركتك هنا أثناء كتابتها."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "أشِر إلى مستخدم"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "العنوان",
+    "titlePlaceholder": "أضف عنوانًا وصفيًا يوضّح السياق",
+    "category": "التصنيف",
+    "track": "المسار (اختياري)",
+    "noTrack": "بدون مسار",
+    "exercise": "التمرين (اختياري)",
+    "language": "اللغة (اختيارية)",
+    "noLanguage": "لا لغة محددة"
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "yourThreads.watching": "المواضيع التي أراقبها",
+    "category": "التصنيف",
+    "allCategories": "كل التصنيفات",
+    "track": "المسار",
+    "anyTrack": "أي مسار",
+    "exercise": "التمرين",
+    "anyExercise": "أي تمرين",
+    "postedBy": "نُشر بواسطة",
+    "handle": "اسم المستخدم",
+    "status": "الحالة",
+    "statuses.any": "أي حالة",
+    "statuses.open": "مفتوح",
+    "statuses.locked": "مغلق",
+    "statuses.resolved": "محلول",
+    "statuses.unresolved": "غير محلول",
+    "statuses.noreplies": "بدون ردود",
+    "sortBy": "ترتيب حسب",
+    "orders.relevance": "الأكثر صلة",
+    "orders.latest": "أحدث نشاط",
+    "orders.oldest": "الأقدم أولًا",
+    "orders.likes": "الأكثر إعجابًا",
+    "orders.views": "الأكثر مشاهدة",
+    "postedAfter": "نُشر بعد",
+    "postedBefore": "نُشر قبل",
+    "minPosts": "على الأقل هذا العدد من المشاركات",
+    "yourThreads.label": "مواضيعك",
+    "yourThreads.posted": "المواضيع التي شاركت فيها",
+    "yourThreads.started": "المواضيع التي بدأتها"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "جارٍ تحميل عوامل التصفية",
+    "failed": "تعذّر علينا تحميل عوامل التصفية.",
+    "tryAgain": "جرّب مرة أخرى"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "ابحث في المنتدى",
+    "placeholder": "ابحث في كل المواضيع",
+    "filters": "عوامل التصفية",
+    "clear": "مسح",
+    "search": "بحث"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "بحث",
+    "clear": "امسح البحث",
+    "filters": "عوامل التصفية"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "عوامل التصفية",
+    "thisCategory": "هذا التصنيف",
+    "remove": "إزالة {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "ابحث عن",
+    "placeholder": "ابحث في المواضيع والمنشورات",
+    "search": "بحث",
+    "showAdvanced": "بحث متقدم",
+    "hideAdvanced": "إخفاء البحث المتقدم"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "نصائح البحث",
+    "intro": "ضع هذه في مربع البحث، مع كلمات أو بدونها. استخدم «علامات الاقتباس» للبحث عن عبارة، و<code>{{or}}</code> للبحث عن أي من الكلمتين، و<code>-word</code> لاستبعاد كلمة.",
+    "examples.or2": "{{a}} أو {{b}}",
+    "examples.or3": "{{a}}، {{b}} أو {{c}}",
+    "examples.or5": "{{a}}، {{b}}، {{c}}، {{d}} أو {{e}}",
+    "meanings.user": "منشورات مستخدم ما",
+    "meanings.started": "المواضيع التي بدأها مستخدم",
+    "meanings.category": "تصنيف، أو تصنيف فرعي تحت التصنيف الأصلي",
+    "meanings.track": "مسار، أو مواضيع لا تتعلق بأي مسار",
+    "meanings.exercise": "تمرين",
+    "meanings.locale": "لغة، لمواضيع الترجمة",
+    "meanings.status": "حالة الموضوع",
+    "meanings.pinned": "المواضيع المثبتة",
+    "meanings.where": "العناوين فقط، أو المنشورات الافتتاحية أو الردود",
+    "meanings.images": "منشورات تحتوي على صور",
+    "meanings.counts": "الأعداد",
+    "meanings.dates": "سنة أو شهر أو يوم أو عدد من الأيام مضت. يبدأ {{after}} من بداية تلك الفترة، ويتوقف {{before}} عندها.",
+    "meanings.yours": "منشوراتك ومواضيعك (بعد تسجيل الدخول)",
+    "meanings.order": "ترتيب النتائج"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "title": "ابحث في المنتدى",
+    "close": "إغلاق",
+    "label": "البحث عن",
+    "placeholder": "ابحث في المواضيع والمنشورات"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "المستخدم",
+    "recentActions.reason": "السبب",
+    "disableForm.heading": "تعطيل مستخدم",
+    "disableForm.handle": "اسم المستخدم",
+    "disableForm.handlePlaceholder": "اسم المستخدم في Exercism",
+    "disableForm.reason": "السبب (اختياري)",
+    "disableForm.submit": "تعطيل",
+    "disableForm.confirmTitle": "هل تريد تعطيل {{handle}}؟",
+    "disableForm.confirmDescription": "لن يتمكنوا من تسجيل الدخول، وسيُخفى كل ما كتبوه.",
+    "table.handle": "اسم المستخدم",
+    "table.name": "الاسم",
+    "table.lastAction": "آخر إجراء",
+    "enable.label": "تفعيل",
+    "enable.title": "هل تريد تفعيل {{handle}}؟",
+    "enable.description": "سيتمكنون من تسجيل الدخول مرة أخرى، وسيظهر ما كتبوه مرة أخرى.",
+    "pagination.label": "صفحات المستخدمين المعطّلين",
+    "pagination.previous": "السابق",
+    "pagination.next": "التالي",
+    "pagination.pageOf": "الصفحة {{current}} من {{total}}",
+    "heading": "مستخدمون مشاغبون",
+    "intro": "لا يستطيع المستخدمون المعطّلون تسجيل الدخول، وكل ما كتبوه مخفي عن الآخرين. ويعطّل Stripe تلقائيًا الحسابات التي تحاول <cardTesting>اختبار البطاقات</cardTesting>.",
+    "disabledUsers.heading": "المستخدمون المعطّلون",
+    "disabledUsers.empty": "لا يوجد أحد معطّل.",
+    "recentActions.heading": "الإجراءات الأخيرة",
+    "recentActions.empty": "لا توجد إجراءات بعد.",
+    "recentActions.when": "الوقت",
+    "recentActions.by": "بواسطة",
+    "recentActions.action": "الإجراء"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "لقد أسرعتَ كثيرًا. انتظر قليلًا ثم حاول مرة أخرى."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "نسخ الكود",
+    "copied": "تم النسخ!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "تم تسجيل خروجك. سجّل الدخول ثم حاول مرة أخرى."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "يمكن أن يصل طول الرياضيات إلى {{max}} حرفًا.",
+    "definesMacro": "لا يمكن للرياضيات تعريف وحدات الماكرو.",
+    "cantDraw": "لا يمكن رسم هذه الرياضيات: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "انتقل إلى منشور {{handle}}",
+    "resolution": "✓ تم الحل"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "محتوى مخفي"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "مستخدم محذوف"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "السمعة"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "لم نتمكن من تحديث الحل المحدد. يُرجى المحاولة مرة أخرى."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "منتدى المجتمع",
+    "general": "عام"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "تعذّر علينا إجراء هذا التغيير. يُرجى المحاولة مرة أخرى."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "تعذّر علينا إجراء هذا التغيير. يُرجى المحاولة مرة أخرى."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "جارٍ تحميل محرر المشاركة"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "جميع المواضيع",
+    "general": "عام"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "جارٍ تحميل محرر المشاركة"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "النطاقات المحظورة",
+    "intro": "لا يستطيع المستخدمون الذين لديهم بريد إلكتروني على أحد هذه النطاقات تسجيل الدخول أو التبرع.",
+    "empty": "لا توجد نطاقات محظورة.",
+    "blockForm.heading": "حظر نطاق",
+    "blockForm.domain": "النطاق",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "حظر",
+    "table.domain": "النطاق",
+    "table.blockedOn": "تاريخ الحظر",
+    "table.remove": "إزالة",
+    "unblock.title": "هل تريد إيقاف حظر {{domain}}؟",
+    "unblock.description": "سيتمكن المستخدمون الذين لديهم بريد إلكتروني على هذا النطاق من تسجيل الدخول والتبرع مرة أخرى.",
+    "unblock.confirm": "إيقاف الحظر"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "مشاركات بحاجة إلى مراجعة",
+    "intro": "هذه المشاركات أشار إليها المصنّف الآلي لدينا أو وردت عنها بلاغات. وافق على المشاركة إن كانت سليمة، فتبقى ظاهرة وتُرفض البلاغات عنها. وارفضها إن كانت تخالف القواعد. تُحذف مشاركة المنتدى المرفوضة، كما أن رفض المشاركة الافتتاحية لأحد المواضيع يحذف الموضوع بأكمله. أما بقية المشاركات المرفوضة فلا يراها سوى موظفي Exercism."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "مستخدمون بحاجة إلى مراجعة",
+    "intro": "هؤلاء المستخدمون أشار إليهم المصنّف الآلي لدينا أو وردت عنهم بلاغات. المستخدم في حالة الانتظار يظهر كل ما كتبه للآخرين على أنه معلّق إلى أن تتخذ قرارك. وافق عليه إن كان صادقًا، أو عطّل حسابه إن كان ينشر رسائل مزعجة أو يسئ."
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "موضوع جديد",
+    "loading": "جارٍ تحميل المحرر"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "تعديل المنشور",
+    "replyLabel": "محرر الرد",
+    "resize": "تغيير حجم المحرر",
+    "loadingDraft": "جارٍ تحميل المسودة",
+    "discardEdit.title": "هل تريد تجاهل تغييراتك على هذا المنشور؟",
+    "discardEdit.description": "ستفقد تغييراتك على هذا المنشور.",
+    "discardEdit.button": "تجاهل التغييرات"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "مسار التنقل"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "منتدى المجتمع"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "بدء موضوع جديد"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "حُلّ بواسطة <strong>{{handle}}</strong>",
+    "resolved": "تم الحل",
+    "markedAsResolvedBy": "تم تعليم الحل بواسطة {{handle}}",
+    "goToTheResolution": "الانتقال إلى الحل"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "معلّم كالحل",
+    "unmarkLabel": "معلّم كالحل. إلغاء التعليم كحل",
+    "unmarkAsResolution": "إلغاء التعليم كحل",
+    "noLongerTheResolution": "لم يعد الحل"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "نسخ الرابط",
+    "copyLinkToPost": "نسخ رابط لهذا المنشور",
+    "linkCopied": "تم نسخ الرابط!"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "delete": "حذف",
+    "deleteFailed": "تعذّر علينا حذف ذلك. يُرجى المحاولة مرة أخرى.",
+    "postDeleted": "تم حذف المنشور.",
+    "threadDeleted": "تم حذف الموضوع.",
+    "reply.title": "حذف هذا المنشور؟",
+    "reply.description": "سيؤدي هذا إلى إزالة المنشور من الموضوع. لا يمكن التراجع عن ذلك.",
+    "reply.button": "حذف المنشور",
+    "openingPost.title": "حذف هذا المنشور؟",
+    "openingPost.description": "سيبقى الموضوع وردوده، وسيقول منشورك «تم حذف هذا المنشور». لا يمكن التراجع عن ذلك.",
+    "openingPost.button": "حذف المنشور",
+    "thread.title": "حذف هذا الموضوع؟",
+    "thread.description": "حذف المنشور الافتتاحي يحذف الموضوع بأكمله. لا يمكن التراجع عن هذا.",
+    "thread.button": "احذف الموضوع",
+    "threadWithReplies.title": "هل تريد حذف هذا الموضوع؟",
+    "threadWithReplies.description": "حذف المنشور الافتتاحي يحذف الموضوع بأكمله، وستُحذف كل ردوده أيضًا. لا يمكن التراجع عن هذا.",
+    "threadWithReplies.button": "احذف الموضوع والردود",
+    "othersOpeningPost.title": "هل تريد حذف هذا المنشور؟",
+    "othersOpeningPost.description": "سيبقى الموضوع وردوده، وسيقول المنشور “حُذف هذا المنشور”. لا يمكن التراجع عن هذا.",
+    "othersOpeningPost.button": "احذف المنشور",
+    "othersOpeningPostDeletesThread.title": "هل تريد حذف هذا المنشور؟",
+    "othersOpeningPostDeletesThread.description": "لا يوجد رد آخر يمكن للآخرين رؤيته، لذا سيُحذف الموضوع معه. لا يمكن التراجع عن هذا.",
+    "othersOpeningPostDeletesThread.button": "احذف المنشور"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "متابعة الفئة",
+    "category.tipWatching": "أنت تتابع هذه الفئة. انقر لإلغاء المتابعة.",
+    "category.tipNotWatching": "أنت لا تتابع هذه الفئة. انقر للمتابعة.",
+    "area.label": "تابع هذا القسم",
+    "area.watching": "متابعة القسم",
+    "area.tipWatching": "أنت تتابع هذا القسم. انقر لإلغاء المتابعة.",
+    "area.tipNotWatching": "أنت لا تتابع هذا القسم. انقر للمتابعة.",
+    "area.tipWatchingParent": "أنت تتابع كل الأقسام في {{category}}",
+    "category.label": "تابع هذه الفئة"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "signedOut.unread.title": "سجّل الدخول لرؤية مواضيعك غير المقروءة",
+    "signedOut.unread.text": "سنتابع ما قرأته ونعرض لك الردود الجديدة.",
+    "signedOut.new.title": "سجّل الدخول لرؤية الجديد",
+    "signedOut.new.text": "يعرض هذا المواضيع التي بدأت منذ زيارتك الأخيرة.",
+    "signedOut.mine.title": "سجّل الدخول لرؤية مواضيعك",
+    "signedOut.mine.text": "ستظهر هنا المواضيع التي تبدأها أو تردّ عليها أو تتابعها، حتى يسهل العثور عليها مجددًا.",
+    "empty.mine.title": "لا يوجد أي من مواضيعك هنا",
+    "empty.mine.text": "جرّب خيارًا آخر في التصفية، أو تبويبًا آخر أو فئة أخرى.",
+    "empty.resolved.title": "لا توجد مواضيع محلولة هنا",
+    "empty.resolved.text": "جرّب خيارًا آخر في التصفية، أو تبويبًا آخر أو فئة أخرى.",
+    "empty.unresolved.title": "لا توجد مواضيع غير محلولة هنا",
+    "empty.unresolved.text": "جرّب خيارًا آخر في التصفية، أو تبويبًا آخر أو فئة أخرى.",
+    "empty.unread.title": "لقد اطّلعت على كل الجديد",
+    "empty.unread.text": "لا توجد مشاركات غير مقروءة في المواضيع التي قرأتها.",
+    "empty.new.title": "لا جديد بعد",
+    "empty.new.text": "لا توجد مواضيع جديدة منذ زيارتك الأخيرة.",
+    "empty.none.title": "لا توجد مواضيع هنا بعد",
+    "empty.none.text": "كن أول من يبدأ موضوعًا."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "التصفية",
+    "filterOn": "التصفية، المُفعَّل منها: {{count}}",
+    "startedByMe": "بدأتها أنا",
+    "involved": "أشارك فيها",
+    "watching": "أتابعها",
+    "unresolved": "غير محلولة",
+    "resolved": "محلولة",
+    "clear": "مسح"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "thread": "الموضوع",
+    "people": "المشاركون",
+    "replies": "الردود",
+    "views": "المشاهدات",
+    "activity": "النشاط",
+    "threads": "المواضيع"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "لم نتمكن من اعتماد {{handle}}. يُرجى المحاولة مرة أخرى.",
+    "deleteFailed": "لم نتمكن من حذف هذه المشاركة. يُرجى المحاولة مرة أخرى.",
+    "postDeleted": "تم حذف المشاركة.",
+    "threadDeleted": "تم حذف الموضوع.",
+    "decideFailed": "لم نتمكن من حفظ ذلك القرار. يُرجى المحاولة مرة أخرى.",
+    "disableFailed": "لم نتمكن من تعطيل {{handle}}. يُرجى المحاولة مرة أخرى.",
+    "forAuthor.awaiting_check": "لا يراه إلا أنت والمشرفون حتى يتم فحصه.",
+    "forAuthor.author_disabled": "يرى الآخرون هذا المنشور كمحذوف.",
+    "forAuthor.reported": "هذا المنشور يحتاج إلى فحص",
+    "flaggedForAuthor.title": "تم الإبلاغ عن هذا المنشور",
+    "flaggedForAuthor.body": ". سيفحصه مشرفونا قريبًا. وسيبقى مخفيًا حتى ذلك الحين.",
+    "forModerators.awaiting_check": "لا يراه إلا كاتبه والمشرفون حتى يتم فحصه.",
+    "forModerators.flagged": "هذا المنشور يحتاج إلى فحص",
+    "forModerators.author_in_purgatory": "هذا المنشور يحتاج إلى فحص",
+    "forModerators.author_disabled": "كاتبه معطّل، لذا يرى الآخرون هذا المنشور كمحذوف.",
+    "forModerators.reported": "هذا المنشور يحتاج إلى فحص",
+    "approve": "اعتماد",
+    "delete": "حذف",
+    "disableUser": "تعطيل المستخدم",
+    "approveUserDialog.title": "هل تريد اعتماد {{handle}}؟",
+    "approveUserDialog.description": "لن يُفحص مرة أخرى، وسيرى الجميع ما كتبه.",
+    "approveUserDialog.button": "اعتماد المستخدم",
+    "deletePost.title": "هل تريد حذف هذا المنشور؟",
+    "deletePost.description": "ستتم إزالته من الموضوع. لا يمكن التراجع عن هذا.",
+    "deletePost.button": "حذف المنشور",
+    "deleteOpeningPost.title": "هل تريد حذف هذا المنشور؟",
+    "deleteOpeningPost.description": "هذا المنشور يبدأ الموضوع. سيبقى الموضوع وردوده، وسيقول المنشور «تم حذف هذا المنشور». لا يمكن التراجع عن هذا.",
+    "deleteOpeningPost.button": "حذف المنشور",
+    "deleteOpeningPostAndThread.title": "هل تريد حذف هذا المنشور؟",
+    "deleteOpeningPostAndThread.description": "هذا المنشور يبدأ الموضوع، ولا يوجد لدى أي شخص آخر رد يمكن للآخرين رؤيته، لذا سيُحذف الموضوع معه. لا يمكن التراجع عن هذا.",
+    "deleteOpeningPostAndThread.button": "حذف المنشور",
+    "disableUserDialog.title": "هل تريد تعطيل {{handle}}؟",
+    "disableUserDialog.description": "لن يتمكن من تسجيل الدخول، وسيُخفى كل ما كتبه.",
+    "disableUserDialog.button": "تعطيل المستخدم"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "سجل تعديلات المشاركة رقم {{number}}",
+    "loadFailed": "لم نتمكن من تحميل سجل التعديلات.",
+    "tryAgain": "أعد المحاولة",
+    "loading": "جارٍ تحميل الإصدارات",
+    "empty": "لا توجد إصدارات سابقة لعرضها.",
+    "close": "إغلاق",
+    "explainer": "اطّلع على ما تغيّر في كل تعديل. النص المحذوف باللون الأحمر، والنص المضاف باللون الأخضر."
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "عدّله <strong>{{handle}}</strong> <when />",
+    "edits": "التعديلات",
+    "older": "تعديل أقدم",
+    "newer": "تعديل أحدث",
+    "position": "التعديل {{number}} من {{total}}",
+    "version": "الإصدار {{number}}",
+    "currentVersion": "الإصدار {{number}} (الحالي)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "لقد أبلغت عن هذا المنشور",
+    "flagForAModerator": "أبلغ مشرفًا",
+    "thanksTitle": "تم الإبلاغ عن المنشور",
+    "thanks": ". شكرًا، سيتحقق منه مشرفونا."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "هل تريد الإبلاغ عن هذا المنشور؟",
+    "description": "سيُخفى المنشور حتى يتحقق منه أحد المشرفين. لا يمكنك التراجع عن هذا.",
+    "sending": "جارٍ الإرسال…",
+    "flagPost": "أبلغ عن المنشور",
+    "whatsWrong": "ما المشكلة فيه؟",
+    "reasons.spam": "بريد مزعج أو إعلانات",
+    "reasons.rude": "وقح أو غير محترم",
+    "reasons.offTopic": "خارج الموضوع أو في المكان الخطأ",
+    "reasons.other": "شيء آخر",
+    "moreInfo": "مزيد من المعلومات",
+    "moreInfoOptional": "مزيد من المعلومات (اختياري)",
+    "detailsPlaceholder": "أي شيء قد يساعد المشرف",
+    "sendFailed": "لم نتمكن من إرسال إبلاغك. يرجى المحاولة مرة أخرى."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "تم إخفاء المنشور",
+    "beingChecked": ". أُخفي هذا المنشور ريثما يتحقق منه المشرفون.",
+    "deleted": "حُذف هذا المنشور",
+    "deleteThread": "احذف الموضوع"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_zero": "لا إعجابات",
+    "likes_one": "إعجاب واحد",
+    "likes_two": "إعجابان",
+    "likes_few": "{{count}} إعجابات",
+    "likes_many": "{{count}} إعجابًا",
+    "likes_other": "{{count}} إعجاب",
+    "likeThisPost": "أعجبني هذا المنشور",
+    "unlikeThisPost": "إلغاء الإعجاب بهذا المنشور",
+    "saveFailed": "تعذّر حفظ إعجابك. يُرجى المحاولة مرة أخرى."
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "نقل المشاركات",
+    "stopChoosingPosts": "إيقاف اختيار المشاركات",
+    "deleteThread": "حذف الموضوع",
+    "saveFailed": "لم نتمكن من حفظ ذلك. يُرجى المحاولة مرة أخرى.",
+    "title": "أدوات المشرف",
+    "postsToCheck_zero": "لم يتم الإبلاغ عن أي منشور",
+    "postsToCheck_one": "تم الإبلاغ عن منشور واحد",
+    "postsToCheck_two": "تم الإبلاغ عن منشورين",
+    "postsToCheck_few": "تم الإبلاغ عن {{formattedCount}} منشورات",
+    "postsToCheck_many": "تم الإبلاغ عن {{formattedCount}} منشورًا",
+    "postsToCheck_other": "تم الإبلاغ عن {{formattedCount}} منشور",
+    "category": "التصنيف",
+    "track": "المسار",
+    "noTrack": "لا يوجد مسار",
+    "exercise": "التمرين",
+    "language": "اللغة",
+    "noLanguage": "لا لغة محددة",
+    "thread": "الموضوع",
+    "locked": "مقفل",
+    "lockedHint": "لا يمكن لأحد الرد",
+    "pinned": "مثبّت",
+    "pinnedHint": "في أعلى تصنيفه",
+    "posts": "المنشورات"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "نقل المشاركات",
+    "choosePosts": "اختر المشاركات التي تريد نقلها",
+    "chosen_zero": "لم تُختَر أي مشاركة",
+    "chosen_one": "تم اختيار مشاركة واحدة",
+    "chosen_two": "تم اختيار مشاركتين",
+    "chosen_few": "تم اختيار {{formattedCount}} مشاركات",
+    "chosen_many": "تم اختيار {{formattedCount}} مشاركة",
+    "chosen_other": "تم اختيار {{formattedCount}} مشاركة",
+    "cancel": "إلغاء",
+    "move": "نقل…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "لم نتمكن من نقل المشاركات. يُرجى المحاولة مرة أخرى.",
+    "from": "من «{{title}}»",
+    "movePosts_zero": "نقل أي مشاركة",
+    "movePosts_one": "نقل مشاركة واحدة",
+    "movePosts_two": "نقل مشاركتين",
+    "movePosts_few": "نقل {{formattedCount}} مشاركات",
+    "movePosts_many": "نقل {{formattedCount}} مشاركة",
+    "movePosts_other": "نقل {{formattedCount}} مشاركة",
+    "postsToMove": "المشاركات المراد نقلها",
+    "moveThemTo": "انقلها إلى",
+    "newThread": "موضوع جديد",
+    "newThreadHint": "يبدأ بأول مشاركة اخترتها.",
+    "existingThread": "موضوع موجود",
+    "existingThreadHint": "تُضاف في نهايته، حسب التاريخ.",
+    "title": "العنوان",
+    "titlePlaceholder": "أضف عنوانًا وصفيًا لتوضيح السياق",
+    "category": "التصنيف",
+    "cancel": "إلغاء",
+    "moving": "جارٍ النقل…",
+    "thread": "الموضوع",
+    "searchPlaceholder": "ابحث عن موضوع بعنوانه",
+    "noMatches": "لا توجد نتائج مطابقة",
+    "threads": "المواضيع",
+    "movingTo": "النقل إلى <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "النص المحدد",
+    "quote": "اقتباس",
+    "copyQuote": "نسخ الاقتباس",
+    "share": "مشاركة",
+    "quoteCopied": "تم نسخ الاقتباس.",
+    "linkCopied": "تم نسخ رابط هذه المشاركة."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "الموضوع في لمحة",
+    "locked": "هذا الموضوع مغلق",
+    "track": "المسار:",
+    "language": "اللغة:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_zero": "مشاركة",
+    "posts_one": "مشاركة",
+    "posts_two": "مشاركتان",
+    "posts_few": "مشاركات",
+    "posts_many": "مشاركة",
+    "posts_other": "مشاركة",
+    "views_zero": "مشاهدة",
+    "views_one": "مشاهدة",
+    "views_two": "مشاهدتان",
+    "views_few": "مشاهدات",
+    "views_many": "مشاهدة",
+    "views_other": "مشاهدة",
+    "likes_zero": "لا إعجابات",
+    "likes_one": "إعجاب",
+    "likes_two": "إعجابان",
+    "likes_few": "إعجابات",
+    "likes_many": "إعجابًا",
+    "likes_other": "إعجاب",
+    "watching_zero": "لا متابعين",
+    "watching_one": "متابع",
+    "watching_two": "متابعان",
+    "watching_few": "متابعون",
+    "watching_many": "متابعًا",
+    "watching_other": "متابع"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "المصنّف",
+    "source.system": "النظام",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}، {{dismissed}}",
+    "reports_zero": "{{formattedCount}} تقرير",
+    "reports_one": "{{formattedCount}} تقرير",
+    "reports_two": "{{formattedCount}} تقريران",
+    "reports_few": "{{formattedCount}} تقارير",
+    "reports_many": "{{formattedCount}} تقريرًا",
+    "reports_other": "{{formattedCount}} تقرير",
+    "dismissed": "تم تجاهل {{formattedCount}}",
+    "noneDismissed": "لم يُتجاهل أي منها",
+    "verdicts.spam": "محتوى مزعج",
+    "verdicts.abuse": "إساءة",
+    "verdicts.inappropriate": "محتوى غير لائق",
+    "verdicts.offtopic": "خارج الموضوع",
+    "verdicts.flagged": "مُبلَّغ عنه",
+    "verdictWithScore": "{{verdict}}، {{percentage}}%",
+    "source.report": "إبلاغ"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "قيد المراجعة",
+    "flagged": "مُبلَّغ عنه",
+    "inPurgatorySince": "قيد المراجعة، <since/>",
+    "flaggedSince": "مُبلَّغ عنه، <since/>",
+    "stats.joined": "الانضمام",
+    "stats.trust": "الثقة",
+    "stats.reputation": "السمعة",
+    "stats.posts": "المشاركات",
+    "trustLevels.untrusted": "غير موثوق",
+    "trustLevels.maturing": "موثوق جزئيًا",
+    "trustLevels.trusted": "موثوق",
+    "otherRecentPosts_zero": "{{formattedCount}} مشاركة حديثة أخرى",
+    "otherRecentPosts_one": "{{formattedCount}} مشاركة حديثة أخرى",
+    "otherRecentPosts_two": "{{formattedCount}} مشاركتان أخريان",
+    "otherRecentPosts_few": "{{formattedCount}} مشاركات حديثة أخرى",
+    "otherRecentPosts_many": "{{formattedCount}} مشاركة حديثة أخرى",
+    "otherRecentPosts_other": "{{formattedCount}} مشاركة حديثة أخرى",
+    "moderationHistory": "سجل الإشراف",
+    "historyEntry": "<date/>: {{description}} بواسطة {{actor}}",
+    "approve.label": "الموافقة على المستخدم نهائيًا",
+    "approve.title": "هل توافق على {{handle}}؟",
+    "approve.description": "لن يخضع للمراجعة مرة أخرى.",
+    "disable.label": "تعطيل المستخدم",
+    "disable.title": "هل تعطّل {{handle}}؟",
+    "disable.description": "لن يتمكن من تسجيل الدخول، وسيُخفى كل ما كتبه.",
+    "dismiss": "تجاهل الإبلاغ",
+    "whatTriggeredTheReview": "ما الذي أطلق المراجعة",
+    "somethingTheyWrote": "شيء مما كتبه",
+    "posted": "نُشر <date/>",
+    "blockedByClassifier": "منع المصنّف الخاص بنا إرساله."
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "ترتيب المواضيع",
+    "latest": "الأحدث",
+    "top": "الأعلى",
+    "unread": "غير مقروء",
+    "new": "جديد"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "مثبّت",
+    "locked": "مغلق",
+    "startedBy": "بدأه {{handle}}",
+    "replies_zero": "<value>{{formattedCount}}</value><label> ردود</label>",
+    "replies_one": "<value>{{formattedCount}}</value><label> رد</label>",
+    "replies_two": "<value>{{formattedCount}}</value><label> ردان</label>",
+    "replies_few": "<value>{{formattedCount}}</value><label> ردود</label>",
+    "replies_many": "<value>{{formattedCount}}</value><label> ردًا</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> رد</label>",
+    "views_zero": "<value>{{formattedCount}}</value><label> مشاهدات</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> مشاهدة</label>",
+    "views_two": "<value>{{formattedCount}}</value><label> مشاهدتان</label>",
+    "views_few": "<value>{{formattedCount}}</value><label> مشاهدات</label>",
+    "views_many": "<value>{{formattedCount}}</value><label> مشاهدة</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> مشاهدة</label>",
+    "lastPostBy": "آخر مشاركة من {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "جديد",
+    "unreadPosts_zero": "{{count}} مشاركة غير مقروءة",
+    "unreadPosts_one": "{{count}} مشاركة غير مقروءة",
+    "unreadPosts_two": "{{count}} مشاركتان غير مقروءتين",
+    "unreadPosts_few": "{{count}} مشاركات غير مقروءة",
+    "unreadPosts_many": "{{count}} مشاركة غير مقروءة",
+    "unreadPosts_other": "{{count}} مشاركة غير مقروءة"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "إلغاء"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "عرض في السياق"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "نُشرت <posted/>، وأُبلغ عنها <flagged/>",
+    "whyItWasFlagged": "لماذا أُبلغ عنه",
+    "approve": "اعتماد المشاركة",
+    "reject": "رفض المشاركة",
+    "rejectTitle": "هل تريد رفض هذه المشاركة؟",
+    "cancel": "إلغاء",
+    "disable.label": "تعطيل المستخدم",
+    "disable.title": "هل تريد تعطيل {{handle}}؟",
+    "disable.description": "لن يتمكن من تسجيل الدخول، وكل ما كتبه سيُخفى.",
+    "rejectConsequence.hidden": "لن يراها إلا فريق العمل.",
+    "rejectConsequence.deleted": "ستُحذف المشاركة. لا يمكن التراجع عن ذلك.",
+    "rejectConsequence.openingPostCleared": "هذه هي المشاركة الافتتاحية. ستبقى الردود، وستظهر عبارة “حُذفت هذه المشاركة”. لا يمكن التراجع عن ذلك.",
+    "rejectConsequence.threadDeleted": "لم يردّ أحد على هذه المشاركة الافتتاحية، لذا سيُحذف الموضوع بأكمله. لا يمكن التراجع عن ذلك."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "لا توجد مشاركات تحتاج إلى مراجعة.",
+    "empty.user": "لا يوجد أحد يحتاج إلى مراجعة.",
+    "stepThrough.post": "استعرض المشاركات واحدة تلو الأخرى",
+    "stepThrough.user": "استعرض المستخدمين واحدًا تلو الآخر",
+    "previous.post": "المشاركة السابقة",
+    "previous.user": "المستخدم السابق",
+    "next.post": "المشاركة التالية",
+    "next.user": "المستخدم التالي",
+    "position": "{{current}} من {{total}}"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> بدأ هذا الموضوع",
+    "replied": "<strong>{{handle}}</strong> ردّ",
+    "repliesFromPeople": "{{replies}} من {{people}}",
+    "replies_zero": "{{formattedCount}} ردود",
+    "replies_one": "{{formattedCount}} رد",
+    "replies_two": "{{formattedCount}} ردّان",
+    "replies_few": "{{formattedCount}} ردود",
+    "replies_many": "{{formattedCount}} ردًا",
+    "replies_other": "{{formattedCount}} رد",
+    "people_zero": "{{formattedCount}} أشخاص",
+    "people_one": "{{formattedCount}} شخص",
+    "people_two": "{{formattedCount}} شخصان",
+    "people_few": "{{formattedCount}} أشخاص",
+    "people_many": "{{formattedCount}} شخصًا",
+    "people_other": "{{formattedCount}} شخص",
+    "moreReplies_zero": "{{formattedCount}} ردود أخرى",
+    "moreReplies_one": "{{formattedCount}} رد آخر",
+    "moreReplies_two": "{{formattedCount}} ردّان آخران",
+    "moreReplies_few": "{{formattedCount}} ردود أخرى",
+    "moreReplies_many": "{{formattedCount}} ردًا آخر",
+    "moreReplies_other": "{{formattedCount}} رد آخر"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "منشور قيد المراجعة",
+    "deletedPost": "منشور محذوف",
+    "posts": "المنشورات",
+    "replyToThisThread": "الرد على هذا الموضوع",
+    "locked": "هذا الموضوع مغلق",
+    "lockedForModerators": "هذا الموضوع مغلق. يمكن للمشرفين فقط الرد عليه."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "تابع هذا الموضوع",
+    "watchingThread": "متابعة الموضوع",
+    "tipWatching": "أنت تتابع هذا الموضوع. اضغط لإلغاء المتابعة.",
+    "tipNotWatching": "أنت لا تتابع هذا الموضوع. اضغط للمتابعة."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "إيقاف رسائل البريد الإلكتروني عن هذا الموضوع؟",
+    "thread.description": "لن نرسل إليك رسائل بريد إلكتروني عن المنشورات الجديدة في هذا الموضوع بعد الآن.",
+    "thread.unwatched": "لن تتلقى المزيد من رسائل البريد الإلكتروني عن هذا الموضوع.",
+    "category.title": "إيقاف رسائل البريد الإلكتروني عن المواضيع الجديدة في “{{categoryName}}”؟",
+    "category.description": "لن نرسل إليك رسائل بريد إلكتروني عندما يبدأ شخص موضوعًا في “{{categoryName}}” بعد الآن.",
+    "category.unwatched": "لن تتلقى المزيد من رسائل البريد الإلكتروني عن المواضيع الجديدة في “{{categoryName}}”.",
+    "unwatch": "إلغاء المتابعة",
+    "keepWatching": "الاستمرار في المتابعة",
+    "invalidLink": "انتهت صلاحية رابط إلغاء المتابعة هذا أو أنه غير صالح.",
+    "failed": "لم نتمكن من إيقاف رسائل البريد الإلكتروني. يرجى المحاولة مرة أخرى."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} غير مقروء أو جديد"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "الفئات",
+    "allThreads": "كل المواضيع",
+    "showingAllThreads": "عرض كل المواضيع",
+    "allThreadsDescription": "كل شيء، مع عرض أحدث نشاط أولًا.",
+    "areaOf": "مجال {{category}}",
+    "allAreas": "كل المجالات",
+    "track": "المسار",
+    "anyTrack": "أي مسار",
+    "language": "اللغة",
+    "anyLanguage": "أي لغة"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "ردًا على {{name}}",
+    "markedAsTheResolution": "تم تعيينه كحل",
+    "noLongerTheResolution": "لم يعد الحل",
+    "moveThisPost": "نقل هذا المنشور",
+    "openingPostStays": "يبقى المنشور الافتتاحي مع موضوعه، لذا لا يمكن نقله"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "تعيين كحل",
+    "edit": "تعديل",
+    "reply": "رد"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "عُدّل <when />"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "ابحث في المواضيع والمنشورات",
+    "start.text": "اكتب بعض الكلمات، أو اختر بعض عوامل التصفية.",
+    "failed": "لم نتمكن من تحميل النتائج.",
+    "tryAgain": "أعد المحاولة",
+    "results_zero": "لا نتائج",
+    "results_one": "نتيجة واحدة",
+    "results_two": "نتيجتان",
+    "results_few": "{{formattedCount}} نتائج",
+    "results_many": "{{formattedCount}} نتيجة",
+    "results_other": "{{formattedCount}} نتيجة",
+    "noMatches.title": "لا توجد نتائج مطابقة",
+    "noMatches.text": "جرّب كلمات أقل أو عوامل تصفية أقل.",
+    "searching": "جارٍ البحث",
+    "showMore": "عرض المزيد"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "ابحث في المنتدى",
+    "intro": "اكتب شيئًا للبحث في المواضيع والمنشورات، أو استخدم البحث المتقدم لتصفيتها.",
+    "noMatches.title": "لا توجد نتائج مطابقة",
+    "noMatches.text": "جرّب كلمات أقل أو عوامل تصفية أقل.",
+    "results_zero": "لا نتائج",
+    "results_one": "نتيجة واحدة",
+    "results_two": "نتيجتان",
+    "results_few": "{{formattedCount}} نتائج",
+    "results_many": "{{formattedCount}} نتيجة",
+    "results_other": "{{formattedCount}} نتيجة"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "حذف هذا الموضوع؟",
+    "description": "سيُحذف الموضوع بالكامل. لا يمكن التراجع عن هذا.",
+    "descriptionWithReplies": "سيُحذف الموضوع بالكامل. وستُحذف كل ردوده أيضًا. لا يمكن التراجع عن هذا.",
+    "confirm": "حذف الموضوع",
+    "confirmWithReplies": "حذف الموضوع والردود",
+    "deleted": "تم حذف الموضوع.",
+    "deleteFailed": "لم نتمكن من حذف ذلك. حاول مرة أخرى."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "تمرين {{track}}",
+    "open": "افتح <arrow>→</arrow>"
   }
 }

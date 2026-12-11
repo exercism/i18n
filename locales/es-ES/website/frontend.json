@@ -2298,7 +2298,8 @@
     "student.title": "Mentoría (como estudiante)",
     "achievements.title": "Logros",
     "misc.title": "Varios",
-    "errorMessage": "No se ha podido guardar tu preferencia. Vuelve a intentarlo."
+    "errorMessage": "No se ha podido guardar tu preferencia. Vuelve a intentarlo.",
+    "forum.title": "Foro"
   },
   "components/modals/TaskHintsModal.tsx": {
     "taskHintsModal.hintsAndTips": "Pistas y consejos"
@@ -2808,9 +2809,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insider",
     "flair.lifetime_insider": "Insider de por vida",
-    "flair.founder": "Fundador",
-    "flair.staff": "Personal",
-    "flair.top_oss_contributor": "Colaborador destacado de OSS",
+    "flair.founder": "Fundador de Exercism",
+    "flair.staff": "Personal de Exercism",
+    "flair.top_oss_contributor": "Colaborador destacado",
     "flair.moderator": "Moderador",
     "flair.supermentor": "Supermentor",
     "flair.alt": "Distintivo de {{title}}."
@@ -2842,5 +2843,820 @@
     "hoverCard.title": "Reputación",
     "hoverCard.value": "{{value}} de reputación",
     "hoverCard.description": "La reputación crece a medida que alguien ayuda a la comunidad: ejerciendo de mentor, publicando soluciones que otros votan positivamente y contribuyendo a Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "Ningún ejercicio",
+    "chooseTrackFirst": "Elige un track primero"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "Cargando los tracks"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "Paginación",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {{page}}",
+    "pageOf": "Página {{current}} de {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "Publicación {{number}} en este hilo",
+    "cancel": "Cancelar"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "Resuelto"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "Resuelto",
+    "unresolved": "Sin resolver"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "Ningún track"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "Has dejado de seguir"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "Categoría",
+    "chooseCategory": "Elige una categoría"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "Contenido de la publicación (markdown)",
+    "upload.rejected": "No hemos podido subir {{fileName}}. Motivo: {{reason}}.",
+    "upload.failed": "No hemos podido subir {{fileName}}. Motivo: {{reason}}",
+    "upload.tryAgain": "Inténtalo de nuevo."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "Nuevo hilo",
+    "heading.reply": "Responder a {{handle}}",
+    "heading.edit": "Editar la publicación #{{number}}",
+    "submit.saving": "Guardando…",
+    "submit.posting": "Publicando…",
+    "submit.createThread": "Crear hilo",
+    "submit.postReply": "Publicar respuesta",
+    "submit.saveChanges": "Guardar cambios",
+    "problems.titleTooShort": "Pon a tu hilo un título de al menos 5 caracteres.",
+    "problems.noCategory": "Elige una categoría para tu hilo.",
+    "problems.emptyPost": "Escribe algo antes de publicar.",
+    "problems.emptyEdit": "Escribe algo antes de guardar.",
+    "problems.tooLong": "Tu publicación es demasiado larga. El límite es de {{max}} caracteres.",
+    "problems.stillUploading": "Espera a que terminen de subirse tus imágenes.",
+    "problems.loggedOut": "Se ha cerrado tu sesión. Copia tu publicación, inicia sesión y vuelve a intentarlo.",
+    "problems.publishFailed": "No hemos podido publicar tu publicación. Sigue aquí, así que inténtalo de nuevo.",
+    "problems.saveFailed": "No hemos podido guardar los cambios. Siguen aquí, así que inténtalo de nuevo."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "Cancelar",
+    "placeholder": "Escribe en markdown. Pega o suelta imágenes para subirlas y escribe @ para mencionar a alguien.",
+    "markdownHint": "El formato usa Markdown. <guide>Consulta la guía</guide>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "Insertar una fecha",
+    "date": "Fecha",
+    "timeOptional": "Hora (opcional)",
+    "timeZoneHint": "En tu zona horaria ({{timeZone}}). Quien lo lea lo verá en la suya.",
+    "cancel": "Cancelar",
+    "insert": "Insertar"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "Guardando borrador…",
+    "saved": "Borrador guardado",
+    "error": "Borrador no guardado"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "Vista previa",
+    "layout": "Disposición",
+    "layouts.split": "Lado a lado",
+    "layouts.tabs": "Pestañas Markdown y Vista previa"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "Cambiar el tamaño de la vista previa"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "Formato",
+    "formats.bold": "Negrita",
+    "formats.italic": "Cursiva",
+    "formats.code": "Código",
+    "formats.link": "Enlace",
+    "formats.quote": "Cita",
+    "formats.list": "Lista",
+    "formats.codeBlock": "Bloque de código",
+    "formats.details": "Detalles",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "Imagen",
+    "uploadImage": "Subir una imagen",
+    "date": "Fecha",
+    "insertDate": "Insertar una fecha, que se muestra en la zona horaria de cada lector"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "Insertar un emoji"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "El editor no se ha cargado.",
+    "tryAgain": "Inténtalo de nuevo"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "Vista previa no disponible",
+    "placeholder": "Tu publicación aparecerá aquí a medida que la escribas."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "Mencionar a un usuario"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "Título",
+    "titlePlaceholder": "Añade un título descriptivo para dar contexto",
+    "category": "Categoría",
+    "track": "Track (opcional)",
+    "noTrack": "Sin track",
+    "exercise": "Ejercicio (opcional)",
+    "language": "Lenguaje (opcional)",
+    "noLanguage": "Ningún lenguaje en particular"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "Usuario",
+    "recentActions.reason": "Motivo",
+    "disableForm.heading": "Deshabilitar a un usuario",
+    "disableForm.handle": "Nombre de usuario",
+    "disableForm.handlePlaceholder": "Su nombre de usuario de Exercism",
+    "disableForm.reason": "Motivo (opcional)",
+    "disableForm.submit": "Deshabilitar",
+    "disableForm.confirmTitle": "¿Deshabilitar a {{handle}}?",
+    "disableForm.confirmDescription": "No podrá iniciar sesión y todo lo que ha escrito quedará oculto.",
+    "table.handle": "Nombre de usuario",
+    "table.name": "Nombre",
+    "table.lastAction": "Última acción",
+    "enable.label": "Habilitar",
+    "enable.title": "¿Habilitar a {{handle}}?",
+    "enable.description": "Podrá volver a iniciar sesión y lo que escribió volverá a mostrarse.",
+    "pagination.label": "Páginas de usuarios deshabilitados",
+    "pagination.previous": "Anterior",
+    "pagination.next": "Siguiente",
+    "pagination.pageOf": "Página {{current}} de {{total}}",
+    "heading": "Usuarios traviesos",
+    "intro": "Los usuarios desactivados no pueden iniciar sesión, y todo lo que han escrito queda oculto para los demás. Stripe desactiva automáticamente las cuentas que intentan hacer <cardTesting>pruebas de tarjetas</cardTesting>.",
+    "disabledUsers.heading": "Usuarios desactivados",
+    "disabledUsers.empty": "No hay ningún usuario desactivado.",
+    "recentActions.heading": "Acciones recientes",
+    "recentActions.empty": "Todavía no hay acciones.",
+    "recentActions.when": "Cuándo",
+    "recentActions.by": "Por",
+    "recentActions.action": "Acción"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "Has ido demasiado rápido. Espera un poco e inténtalo de nuevo."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "Copiar código",
+    "copied": "¡Copiado!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "Se ha cerrado tu sesión. Inicia sesión y vuelve a intentarlo."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "Las fórmulas pueden tener hasta {{max}} caracteres.",
+    "definesMacro": "Las fórmulas no pueden definir macros.",
+    "cantDraw": "Esta fórmula no se puede dibujar: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "Ir a la publicación de {{handle}}",
+    "resolution": "✓ Resolución"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "Spoiler"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "usuario eliminado"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "close": "Cerrar",
+    "label": "Buscar",
+    "placeholder": "Buscar en hilos y publicaciones",
+    "title": "Buscar en el foro"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "Buscar en hilos y publicaciones",
+    "start.text": "Escribe algunas palabras o elige algunos filtros.",
+    "failed": "No hemos podido cargar los resultados.",
+    "tryAgain": "Vuelve a intentarlo",
+    "noMatches.title": "No se han encontrado coincidencias",
+    "noMatches.text": "Prueba con menos palabras o menos filtros.",
+    "searching": "Buscando",
+    "showMore": "Mostrar más",
+    "results_one": "{{formattedCount}} resultado",
+    "results_many": "{{formattedCount}} de resultados",
+    "results_other": "{{formattedCount}} resultados"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "Buscar en el foro",
+    "intro": "Escribe algo para buscar en hilos y publicaciones, o usa la búsqueda avanzada para filtrarlas.",
+    "noMatches.title": "No se han encontrado coincidencias",
+    "noMatches.text": "Prueba con menos palabras o menos filtros.",
+    "results_one": "{{formattedCount}} resultado",
+    "results_many": "{{formattedCount}} de resultados",
+    "results_other": "{{formattedCount}} resultados"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "¿Eliminar este hilo?",
+    "description": "Se eliminará todo el hilo. Esta acción no se puede deshacer.",
+    "descriptionWithReplies": "Se eliminará todo el hilo. También se eliminarán todas sus respuestas. Esta acción no se puede deshacer.",
+    "confirm": "Eliminar hilo",
+    "confirmWithReplies": "Eliminar hilo y respuestas",
+    "deleted": "Hilo eliminado.",
+    "deleteFailed": "No hemos podido eliminarlo. Vuelve a intentarlo."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "Ejercicio de {{track}}",
+    "open": "Abrir <arrow>→</arrow>"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "title": "Controles de moderación",
+    "category": "Categoría",
+    "track": "Track",
+    "noTrack": "Sin track",
+    "exercise": "Ejercicio",
+    "language": "Lenguaje",
+    "noLanguage": "Ningún lenguaje en particular",
+    "thread": "Hilo",
+    "locked": "Bloqueado",
+    "lockedHint": "Nadie puede responder",
+    "pinned": "Fijado",
+    "pinnedHint": "En la parte superior de su categoría",
+    "posts": "Publicaciones",
+    "movePosts": "Mover publicaciones",
+    "stopChoosingPosts": "Deja de elegir publicaciones",
+    "deleteThread": "Eliminar hilo",
+    "saveFailed": "No hemos podido guardar eso. Inténtalo de nuevo.",
+    "postsToCheck_one": "{{formattedCount}} publicación ha sido marcada",
+    "postsToCheck_many": "{{formattedCount}} de publicaciones han sido marcadas",
+    "postsToCheck_other": "{{formattedCount}} publicaciones han sido marcadas"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "Al eliminar el mensaje inicial se elimina todo el hilo. Esta acción no se puede deshacer.",
+    "thread.button": "Eliminar hilo",
+    "threadWithReplies.title": "¿Eliminar este hilo?",
+    "threadWithReplies.description": "Al eliminar el mensaje inicial se elimina todo el hilo. También se eliminarán todas sus respuestas. Esta acción no se puede deshacer.",
+    "threadWithReplies.button": "Eliminar hilo y respuestas",
+    "othersOpeningPost.title": "¿Eliminar este mensaje?",
+    "othersOpeningPost.description": "El hilo y sus respuestas se mantendrán, y el mensaje mostrará «Este mensaje se ha eliminado». Esta acción no se puede deshacer.",
+    "othersOpeningPost.button": "Eliminar mensaje",
+    "othersOpeningPostDeletesThread.title": "¿Eliminar este mensaje?",
+    "othersOpeningPostDeletesThread.description": "Nadie más tiene una respuesta que otros puedan ver, así que el hilo se eliminará junto con el mensaje. Esta acción no se puede deshacer.",
+    "othersOpeningPostDeletesThread.button": "Eliminar mensaje",
+    "delete": "Eliminar",
+    "deleteFailed": "No hemos podido eliminarlo. Vuelve a intentarlo.",
+    "postDeleted": "Publicación eliminada.",
+    "threadDeleted": "Hilo eliminado.",
+    "reply.title": "¿Eliminar esta publicación?",
+    "reply.description": "Esto quitará la publicación del hilo. No se puede deshacer.",
+    "reply.button": "Eliminar publicación",
+    "openingPost.title": "¿Eliminar esta publicación?",
+    "openingPost.description": "El hilo y sus respuestas se mantendrán, y tu publicación dirá «Esta publicación se ha eliminado». No se puede deshacer.",
+    "openingPost.button": "Eliminar publicación",
+    "thread.title": "¿Eliminar este hilo?"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "Editado por <strong>{{handle}}</strong> <when />",
+    "edits": "Ediciones",
+    "older": "Edición anterior",
+    "newer": "Edición más reciente",
+    "position": "Edición {{number}} de {{total}}",
+    "version": "Versión {{number}}",
+    "currentVersion": "Versión {{number}} (actual)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "Has marcado este mensaje",
+    "flagForAModerator": "Marcar para un moderador",
+    "thanksTitle": "Mensaje marcado",
+    "thanks": ". Gracias, nuestros moderadores lo revisarán."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "¿Marcar este mensaje?",
+    "description": "Se ocultará mientras un moderador lo revisa. No puedes deshacer esta acción.",
+    "sending": "Enviando…",
+    "flagPost": "Marcar mensaje",
+    "whatsWrong": "¿Qué tiene de malo?",
+    "reasons.spam": "Spam o publicidad",
+    "reasons.rude": "Grosero o irrespetuoso",
+    "reasons.offTopic": "Fuera de tema o en el lugar equivocado",
+    "reasons.other": "Otra cosa",
+    "moreInfo": "Más información",
+    "moreInfoOptional": "Más información (opcional)",
+    "detailsPlaceholder": "Cualquier cosa que pueda ayudar a un moderador",
+    "sendFailed": "No hemos podido enviar tu aviso. Inténtalo de nuevo."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "Mensaje oculto",
+    "beingChecked": ". Este mensaje se ha ocultado mientras los moderadores lo revisan.",
+    "deleted": "Este mensaje se ha eliminado",
+    "deleteThread": "Eliminar hilo"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_one": "{{count}} me gusta",
+    "likes_many": "{{count}} me gusta",
+    "likes_other": "{{count}} me gusta",
+    "likeThisPost": "Me gusta esta publicación",
+    "unlikeThisPost": "Quitar el me gusta a esta publicación",
+    "saveFailed": "No hemos podido guardar tu me gusta. Inténtalo de nuevo."
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "Reputación"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "No hemos podido actualizar la resolución. Inténtalo de nuevo."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "Foro de la comunidad",
+    "general": "General"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "No hemos podido cambiarlo. Inténtalo de nuevo."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "No hemos podido cambiarlo. Inténtalo de nuevo."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "Cargando el editor"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "Todos los hilos",
+    "general": "General"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "Cargando el editor"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "Dominios bloqueados",
+    "intro": "Los usuarios con un correo electrónico en uno de estos dominios no pueden iniciar sesión ni donar.",
+    "empty": "No hay ningún dominio bloqueado.",
+    "blockForm.heading": "Bloquear un dominio",
+    "blockForm.domain": "Dominio",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "Bloquear",
+    "table.domain": "Dominio",
+    "table.blockedOn": "Bloqueado el",
+    "table.remove": "Quitar",
+    "unblock.title": "¿Dejar de bloquear {{domain}}?",
+    "unblock.description": "Los usuarios con un correo electrónico en este dominio podrán volver a iniciar sesión y donar.",
+    "unblock.confirm": "Dejar de bloquear"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "Publicaciones por revisar",
+    "intro": "Nuestro clasificador ha marcado estas publicaciones o han sido denunciadas. Aprueba una publicación si está bien: seguirá visible y se descartarán las denuncias. Recházala si incumple las normas. Una publicación del foro rechazada se elimina, y rechazar el primer mensaje de un hilo elimina el hilo entero. El resto de publicaciones rechazadas solo las ve el personal."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "Usuarios por revisar",
+    "intro": "Nuestro clasificador ha marcado a estos usuarios o han sido denunciados. A un usuario en el purgatorio se le muestra a los demás todo lo que escribe como pendiente hasta que tú decidas. Apruébalo si es auténtico o desactívalo si está haciendo spam o es abusivo."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "yourThreads.watching": "Hilos que estoy siguiendo",
+    "category": "Categoría",
+    "allCategories": "Todas las categorías",
+    "track": "Itinerario",
+    "anyTrack": "Cualquier itinerario",
+    "exercise": "Ejercicio",
+    "anyExercise": "Cualquier ejercicio",
+    "postedBy": "Publicado por",
+    "handle": "Nombre de usuario",
+    "status": "Estado",
+    "statuses.any": "Cualquier estado",
+    "statuses.open": "Abierto",
+    "statuses.locked": "Bloqueado",
+    "statuses.resolved": "Resuelto",
+    "statuses.unresolved": "Sin resolver",
+    "statuses.noreplies": "Sin respuestas",
+    "sortBy": "Ordenar por",
+    "orders.relevance": "Más relevantes",
+    "orders.latest": "Actividad más reciente",
+    "orders.oldest": "Más antiguos primero",
+    "orders.likes": "Con más me gusta",
+    "orders.views": "Más vistos",
+    "postedAfter": "Publicados después de",
+    "postedBefore": "Publicados antes de",
+    "minPosts": "Al menos esta cantidad de publicaciones",
+    "yourThreads.label": "Tus hilos",
+    "yourThreads.posted": "Hilos en los que he publicado",
+    "yourThreads.started": "Hilos que he iniciado"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "Cargando los filtros",
+    "failed": "No hemos podido cargar los filtros.",
+    "tryAgain": "Inténtalo de nuevo"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "Buscar en el foro",
+    "placeholder": "Buscar en todos los hilos",
+    "filters": "Filtros",
+    "clear": "Limpiar",
+    "search": "Buscar"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "Buscar",
+    "clear": "Limpiar la búsqueda",
+    "filters": "Filtros"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "Filtros",
+    "thisCategory": "Esta categoría",
+    "remove": "Quitar {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "Buscar",
+    "placeholder": "Buscar en hilos y publicaciones",
+    "search": "Buscar",
+    "showAdvanced": "Búsqueda avanzada",
+    "hideAdvanced": "Ocultar la búsqueda avanzada"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "Consejos de búsqueda",
+    "intro": "Escribe esto en el cuadro de búsqueda, con o sin palabras. Usa «comillas» para una frase, <code>{{or}}</code> para cualquiera de las dos palabras y <code>-word</code> para excluir una.",
+    "examples.or2": "{{a}} o {{b}}",
+    "examples.or3": "{{a}}, {{b}} o {{c}}",
+    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} o {{e}}",
+    "meanings.user": "Publicaciones de un usuario",
+    "meanings.started": "Hilos que ha iniciado un usuario",
+    "meanings.category": "Una categoría, o una subcategoría dentro de su categoría principal",
+    "meanings.track": "Un track, o hilos que no tratan de ningún track",
+    "meanings.exercise": "Un ejercicio",
+    "meanings.locale": "Un lenguaje, para los hilos de traducción",
+    "meanings.status": "El estado del hilo",
+    "meanings.pinned": "Hilos fijados",
+    "meanings.where": "Solo títulos, publicación inicial o respuestas",
+    "meanings.images": "Publicaciones con imágenes",
+    "meanings.counts": "Recuentos",
+    "meanings.dates": "Hace un año, un mes, un día o un número de días. {{after}} empieza al principio de ese periodo y {{before}} termina ahí.",
+    "meanings.yours": "Tus propias publicaciones e hilos (con la sesión iniciada)",
+    "meanings.order": "El orden de los resultados"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "Siguiendo la categoría",
+    "category.tipWatching": "Estás siguiendo esta categoría. Haz clic para dejar de seguirla.",
+    "category.tipNotWatching": "No estás siguiendo esta categoría. Haz clic para seguirla.",
+    "area.label": "Seguir esta área",
+    "area.watching": "Siguiendo el área",
+    "area.tipWatching": "Estás siguiendo esta área. Haz clic para dejar de seguirla.",
+    "area.tipNotWatching": "No estás siguiendo esta área. Haz clic para seguirla.",
+    "area.tipWatchingParent": "Estás siguiendo todas las áreas de {{category}}",
+    "category.label": "Seguir esta categoría"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "Inicia sesión",
+    "signUp": "Regístrate",
+    "signedOut.unread.title": "Inicia sesión para ver tus hilos sin leer",
+    "signedOut.unread.text": "Llevaremos un registro de lo que has leído y te mostraremos las respuestas nuevas.",
+    "signedOut.new.title": "Inicia sesión para ver las novedades",
+    "signedOut.new.text": "Aquí se muestran los hilos iniciados desde tu última visita.",
+    "signedOut.mine.title": "Inicia sesión para ver tus hilos",
+    "signedOut.mine.text": "Los hilos que inicies, en los que respondas o que sigas aparecerán aquí, para que puedas encontrarlos fácilmente de nuevo.",
+    "empty.mine.title": "Aquí no hay ninguno de tus hilos",
+    "empty.mine.text": "Prueba otra opción en el filtro, u otra pestaña o categoría.",
+    "empty.resolved.title": "Aquí no hay hilos resueltos",
+    "empty.resolved.text": "Prueba otra opción en el filtro, u otra pestaña o categoría.",
+    "empty.unresolved.title": "Aquí no hay hilos sin resolver",
+    "empty.unresolved.text": "Prueba otra opción en el filtro, u otra pestaña o categoría.",
+    "empty.unread.title": "Estás al día",
+    "empty.unread.text": "No hay publicaciones sin leer en los hilos que has leído.",
+    "empty.new.title": "Aún no hay nada nuevo",
+    "empty.new.text": "No hay hilos nuevos desde tu última visita.",
+    "empty.none.title": "Aún no hay hilos aquí",
+    "empty.none.text": "Sé el primero en iniciar uno."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "Filtro",
+    "filterOn": "Filtro, {{count}} en uso",
+    "startedByMe": "Iniciados por mí",
+    "involved": "En los que participo",
+    "watching": "Que sigo",
+    "unresolved": "Sin resolver",
+    "resolved": "Resueltos",
+    "clear": "Limpiar"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "thread": "Hilo",
+    "people": "Personas",
+    "replies": "Respuestas",
+    "views": "Vistas",
+    "activity": "Actividad",
+    "threads": "Hilos"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "respondiendo a {{name}}",
+    "markedAsTheResolution": "Marcada como la solución",
+    "noLongerTheResolution": "Ya no es la solución",
+    "moveThisPost": "Mover esta publicación",
+    "openingPostStays": "La publicación inicial se queda con su hilo, así que no se puede mover"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "Marcar como la solución",
+    "edit": "Editar",
+    "reply": "Responder"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "Editada <when />"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "forAuthor.awaiting_check": "Solo tú y los moderadores podéis ver esta publicación hasta que se revise.",
+    "forAuthor.author_disabled": "Los demás ven esta publicación como eliminada.",
+    "forAuthor.reported": "Esta publicación debe revisarse",
+    "flaggedForAuthor.title": "Esta publicación ha sido marcada",
+    "flaggedForAuthor.body": ". Nuestros moderadores la revisarán en breve. Hasta entonces, permanecerá oculta.",
+    "forModerators.awaiting_check": "Solo su autor y los moderadores pueden ver esta publicación hasta que se revise.",
+    "forModerators.flagged": "Esta publicación debe revisarse",
+    "forModerators.author_in_purgatory": "Esta publicación debe revisarse",
+    "forModerators.author_disabled": "Su autor está deshabilitado, así que los demás ven esta publicación como eliminada.",
+    "forModerators.reported": "Esta publicación debe revisarse",
+    "approve": "Aprobar",
+    "delete": "Eliminar",
+    "disableUser": "Deshabilitar usuario",
+    "approveUserDialog.title": "¿Aprobar a {{handle}}?",
+    "approveUserDialog.description": "No volverá a pasar por revisión y todo el mundo verá lo que escribió.",
+    "approveUserDialog.button": "Aprobar usuario",
+    "deletePost.title": "¿Eliminar esta publicación?",
+    "deletePost.description": "Se quitará del hilo. Esta acción no se puede deshacer.",
+    "deletePost.button": "Eliminar publicación",
+    "deleteOpeningPost.title": "¿Eliminar esta publicación?",
+    "deleteOpeningPost.description": "Esta publicación inicia el hilo. El hilo y sus respuestas se quedarán, y la publicación dirá «Esta publicación se ha eliminado». Esta acción no se puede deshacer.",
+    "deleteOpeningPost.button": "Eliminar publicación",
+    "deleteOpeningPostAndThread.title": "¿Eliminar esta publicación?",
+    "deleteOpeningPostAndThread.description": "Esta publicación inicia el hilo y nadie más tiene una respuesta que los demás puedan ver, así que el hilo se eliminará con ella. Esta acción no se puede deshacer.",
+    "deleteOpeningPostAndThread.button": "Eliminar publicación",
+    "disableUserDialog.title": "¿Deshabilitar a {{handle}}?",
+    "disableUserDialog.description": "No podrá iniciar sesión y todo lo que escribió quedará oculto.",
+    "disableUserDialog.button": "Deshabilitar usuario",
+    "approveFailed": "No hemos podido aprobar a {{handle}}. Inténtalo de nuevo.",
+    "deleteFailed": "No hemos podido eliminar esta publicación. Inténtalo de nuevo.",
+    "postDeleted": "Publicación eliminada.",
+    "threadDeleted": "Hilo eliminado.",
+    "decideFailed": "No hemos podido guardar esa decisión. Inténtalo de nuevo.",
+    "disableFailed": "No hemos podido desactivar la cuenta de {{handle}}. Inténtalo de nuevo."
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "Clasificador",
+    "source.system": "Sistema",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}, {{dismissed}}",
+    "reports_one": "{{formattedCount}} denuncia",
+    "reports_many": "{{formattedCount}} denuncias",
+    "reports_other": "{{formattedCount}} denuncias",
+    "dismissed": "{{formattedCount}} desestimadas",
+    "noneDismissed": "ninguna desestimada",
+    "verdicts.spam": "Spam",
+    "verdicts.abuse": "Abuso",
+    "verdicts.inappropriate": "Inapropiado",
+    "verdicts.offtopic": "Fuera de tema",
+    "verdicts.flagged": "Marcado",
+    "verdictWithScore": "{{verdict}}, {{percentage}}%",
+    "source.report": "Denuncia"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "En el purgatorio",
+    "flagged": "Marcado",
+    "inPurgatorySince": "En el purgatorio, <since/>",
+    "flaggedSince": "Marcado, <since/>",
+    "stats.joined": "Se unió",
+    "stats.trust": "Confianza",
+    "stats.reputation": "Reputación",
+    "stats.posts": "Publicaciones",
+    "trustLevels.untrusted": "Sin confianza",
+    "trustLevels.maturing": "Madurando",
+    "trustLevels.trusted": "De confianza",
+    "otherRecentPosts_one": "{{formattedCount}} publicación reciente más",
+    "otherRecentPosts_many": "{{formattedCount}} publicaciones recientes más",
+    "otherRecentPosts_other": "{{formattedCount}} publicaciones recientes más",
+    "moderationHistory": "Historial de moderación",
+    "historyEntry": "<date/>: {{description}} por {{actor}}",
+    "approve.label": "Aprobar al usuario de forma permanente",
+    "approve.title": "¿Aprobar a {{handle}}?",
+    "approve.description": "No se le volverá a comprobar.",
+    "disable.label": "Deshabilitar al usuario",
+    "disable.title": "¿Deshabilitar a {{handle}}?",
+    "disable.description": "No podrá iniciar sesión y todo lo que haya escrito quedará oculto.",
+    "dismiss": "Desestimar la marca",
+    "whatTriggeredTheReview": "Qué ha provocado la revisión",
+    "somethingTheyWrote": "Algo que escribió",
+    "posted": "Publicado <date/>",
+    "blockedByClassifier": "Nuestro clasificador ha bloqueado el envío."
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "Historial de ediciones de la publicación #{{number}}",
+    "loadFailed": "No hemos podido cargar el historial de ediciones.",
+    "tryAgain": "Inténtalo de nuevo",
+    "loading": "Cargando versiones",
+    "empty": "No hay versiones anteriores que mostrar.",
+    "close": "Cerrar",
+    "explainer": "Consulta qué ha cambiado en cada edición. El texto eliminado aparece en rojo y el texto añadido, en verde."
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "Mover publicaciones",
+    "choosePosts": "Elige las publicaciones que quieres mover",
+    "chosen_one": "{{formattedCount}} publicación elegida",
+    "chosen_many": "{{formattedCount}} publicaciones elegidas",
+    "chosen_other": "{{formattedCount}} publicaciones elegidas",
+    "cancel": "Cancelar",
+    "move": "Mover…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "No hemos podido mover las publicaciones. Inténtalo de nuevo.",
+    "from": "De «{{title}}»",
+    "movePosts_one": "Mover {{formattedCount}} publicación",
+    "movePosts_many": "Mover {{formattedCount}} publicaciones",
+    "movePosts_other": "Mover {{formattedCount}} publicaciones",
+    "postsToMove": "Las publicaciones que se van a mover",
+    "moveThemTo": "Muévelas a",
+    "newThread": "Un hilo nuevo",
+    "newThreadHint": "Empieza con la primera publicación que elegiste.",
+    "existingThread": "Un hilo existente",
+    "existingThreadHint": "Se añaden al final, por fecha.",
+    "title": "Título",
+    "titlePlaceholder": "Añade un título descriptivo para dar contexto",
+    "category": "Categoría",
+    "cancel": "Cancelar",
+    "moving": "Moviendo…",
+    "thread": "Hilo",
+    "searchPlaceholder": "Buscar un hilo por su título",
+    "noMatches": "No se han encontrado coincidencias",
+    "threads": "Hilos",
+    "movingTo": "Moviendo a <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "Texto seleccionado",
+    "quote": "Citar",
+    "copyQuote": "Copiar cita",
+    "share": "Compartir",
+    "quoteCopied": "Cita copiada.",
+    "linkCopied": "Enlace a esta publicación copiado."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "El hilo de un vistazo",
+    "locked": "Este hilo está bloqueado",
+    "track": "Ruta:",
+    "language": "Lenguaje:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "publicación",
+    "posts_many": "publicaciones",
+    "posts_other": "publicaciones",
+    "views_one": "visualización",
+    "views_many": "visualizaciones",
+    "views_other": "visualizaciones",
+    "likes_one": "me gusta",
+    "likes_many": "me gusta",
+    "likes_other": "me gusta",
+    "watching_one": "siguiendo",
+    "watching_many": "siguiendo",
+    "watching_other": "siguiendo"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "Hilo nuevo",
+    "loading": "Cargando el editor"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "Editar publicación",
+    "replyLabel": "Editor de respuesta",
+    "resize": "Cambiar el tamaño del editor",
+    "loadingDraft": "Cargando borrador",
+    "discardEdit.title": "¿Descartar los cambios en esta publicación?",
+    "discardEdit.description": "Se perderán los cambios en esta publicación.",
+    "discardEdit.button": "Descartar cambios"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "Ruta de navegación"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "Foro de la comunidad"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "Crear un hilo nuevo"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "Resuelto por <strong>{{handle}}</strong>",
+    "resolved": "Resuelto",
+    "markedAsResolvedBy": "Resolución marcada por {{handle}}",
+    "goToTheResolution": "Ir a la resolución"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "Marcada como la resolución",
+    "unmarkLabel": "Marcada como la resolución. Desmarcar como la resolución",
+    "unmarkAsResolution": "Desmarcar como resolución",
+    "noLongerTheResolution": "Ya no es la resolución"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "Copiar enlace",
+    "copyLinkToPost": "Copiar un enlace a esta publicación",
+    "linkCopied": "¡Enlace copiado!"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "Ordenar hilos",
+    "latest": "Recientes",
+    "top": "Populares",
+    "unread": "No leídos",
+    "new": "Nuevos"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "Fijado",
+    "locked": "Bloqueado",
+    "startedBy": "Iniciado por {{handle}}",
+    "replies_one": "<value>{{formattedCount}}</value><label> respuesta</label>",
+    "replies_many": "<value>{{formattedCount}}</value><label> respuestas</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> respuestas</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> vista</label>",
+    "views_many": "<value>{{formattedCount}}</value><label> vistas</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> vistas</label>",
+    "lastPostBy": "Último mensaje de {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "Nuevo",
+    "unreadPosts_one": "{{count}} mensaje sin leer",
+    "unreadPosts_many": "{{count}} mensajes sin leer",
+    "unreadPosts_other": "{{count}} mensajes sin leer"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "Cancelar"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "Ver en contexto"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "Publicado <posted/>, marcado <flagged/>",
+    "whyItWasFlagged": "Por qué se marcó",
+    "approve": "Aprobar mensaje",
+    "reject": "Rechazar mensaje",
+    "rejectTitle": "¿Rechazar este mensaje?",
+    "cancel": "Cancelar",
+    "disable.label": "Desactivar usuario",
+    "disable.title": "¿Desactivar a {{handle}}?",
+    "disable.description": "No podrá iniciar sesión y todo lo que ha escrito quedará oculto.",
+    "rejectConsequence.hidden": "Solo lo verá el personal.",
+    "rejectConsequence.deleted": "Se eliminará. Esta acción no se puede deshacer.",
+    "rejectConsequence.openingPostCleared": "Este es el mensaje inicial. Las respuestas se mantendrán y aparecerá «Este mensaje se ha eliminado». Esta acción no se puede deshacer.",
+    "rejectConsequence.threadDeleted": "Nadie más ha respondido a este mensaje inicial, así que se eliminará todo el hilo. Esta acción no se puede deshacer."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "No hay mensajes que revisar.",
+    "empty.user": "No hay ningún usuario que revisar.",
+    "stepThrough.post": "Recorrer los mensajes",
+    "stepThrough.user": "Recorrer los usuarios",
+    "previous.post": "Mensaje anterior",
+    "previous.user": "Usuario anterior",
+    "next.post": "Mensaje siguiente",
+    "next.user": "Usuario siguiente",
+    "position": "{{current}} de {{total}}"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> lo inició",
+    "replied": "<strong>{{handle}}</strong> respondió",
+    "repliesFromPeople": "{{replies}} de {{people}}",
+    "replies_one": "{{formattedCount}} respuesta",
+    "replies_many": "{{formattedCount}} respuestas",
+    "replies_other": "{{formattedCount}} respuestas",
+    "people_one": "{{formattedCount}} persona",
+    "people_many": "{{formattedCount}} personas",
+    "people_other": "{{formattedCount}} personas",
+    "moreReplies_one": "{{formattedCount}} respuesta más",
+    "moreReplies_many": "{{formattedCount}} respuestas más",
+    "moreReplies_other": "{{formattedCount}} respuestas más"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "una publicación en revisión",
+    "deletedPost": "una publicación eliminada",
+    "posts": "Publicaciones",
+    "replyToThisThread": "Responder a este hilo",
+    "locked": "Este hilo está bloqueado",
+    "lockedForModerators": "Este hilo está bloqueado. Solo los moderadores pueden responder en él."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "Seguir este hilo",
+    "watchingThread": "Siguiendo el hilo",
+    "tipWatching": "Estás siguiendo este hilo. Haz clic para dejar de seguirlo.",
+    "tipNotWatching": "No estás siguiendo este hilo. Haz clic para seguirlo."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "¿Dejar de recibir correos sobre este hilo?",
+    "thread.description": "No volveremos a enviarte correos sobre las nuevas publicaciones de este hilo.",
+    "thread.unwatched": "No recibirás más correos sobre este hilo.",
+    "category.title": "¿Dejar de recibir correos sobre los nuevos hilos en «{{categoryName}}»?",
+    "category.description": "No volveremos a enviarte correos cuando alguien inicie un hilo en «{{categoryName}}».",
+    "category.unwatched": "No recibirás más correos sobre los nuevos hilos en «{{categoryName}}».",
+    "unwatch": "Dejar de seguir",
+    "keepWatching": "Seguir el hilo",
+    "invalidLink": "Este enlace para dejar de seguir ha caducado o no es válido.",
+    "failed": "No hemos podido detener los correos. Inténtalo de nuevo."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} sin leer o nuevos"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "Categorías",
+    "allThreads": "Todos los hilos",
+    "showingAllThreads": "Mostrando todos los hilos",
+    "allThreadsDescription": "Todo, con la actividad más reciente primero.",
+    "areaOf": "Área de {{category}}",
+    "allAreas": "Todas las áreas",
+    "track": "Itinerario",
+    "anyTrack": "Cualquier itinerario",
+    "language": "Lenguaje",
+    "anyLanguage": "Cualquier lenguaje"
   }
 }

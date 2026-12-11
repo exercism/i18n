@@ -527,7 +527,8 @@
     "student.title": "引導（以學生身分）",
     "achievements.title": "成就",
     "misc.title": "其他",
-    "errorMessage": "無法儲存你的偏好設定，請再試一次。"
+    "errorMessage": "無法儲存你的偏好設定，請再試一次。",
+    "forum.title": "論壇"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "刪除個人檔案？",
@@ -2668,9 +2669,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "Insider 會員",
     "flair.lifetime_insider": "終身 Insider 會員",
-    "flair.founder": "創辦人",
-    "flair.staff": "工作人員",
-    "flair.top_oss_contributor": "頂尖開源貢獻者",
+    "flair.founder": "Exercism 創辦人",
+    "flair.staff": "Exercism 工作人員",
+    "flair.top_oss_contributor": "頂尖貢獻者",
     "flair.moderator": "版主",
     "flair.supermentor": "超級導師",
     "flair.alt": "{{title}} 的專屬標記。"
@@ -2702,5 +2703,784 @@
     "hoverCard.title": "聲譽",
     "hoverCard.value": "{{value}} 聲譽",
     "hoverCard.description": "當一個人幫助社群時，聲譽就會成長：引導學生、發表獲得他人贊同的解法，以及為 Exercism 做出貢獻。"
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "沒有練習",
+    "chooseTrackFirst": "請先選擇學習軌道"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "正在載入學習軌道"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "分頁",
+    "previous": "上一頁",
+    "next": "下一頁",
+    "page": "第 {{page}} 頁",
+    "pageOf": "第 {{current}} 頁，共 {{total}} 頁"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "這則討論串中的第 {{number}} 篇貼文",
+    "cancel": "取消"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "已解決"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "已解決",
+    "unresolved": "未解決"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "沒有學習軌道"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "已取消關注"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "分類",
+    "chooseCategory": "選擇分類"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "貼文內容（markdown）",
+    "upload.rejected": "我們無法上傳 {{fileName}}。原因：{{reason}}。",
+    "upload.failed": "我們無法上傳 {{fileName}}。{{reason}}",
+    "upload.tryAgain": "請再試一次。"
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "新討論串",
+    "heading.reply": "回覆 {{handle}}",
+    "heading.edit": "編輯貼文 #{{number}}",
+    "submit.saving": "儲存中…",
+    "submit.posting": "發佈中…",
+    "submit.createThread": "建立討論串",
+    "submit.postReply": "發佈回覆",
+    "submit.saveChanges": "儲存變更",
+    "problems.titleTooShort": "請為你的討論串取一個至少 5 個字元的標題。",
+    "problems.noCategory": "請為你的討論串選擇分類。",
+    "problems.emptyPost": "發佈前請先寫點內容。",
+    "problems.emptyEdit": "儲存前請先寫點內容。",
+    "problems.tooLong": "你的貼文太長了。上限是 {{max}} 個字元。",
+    "problems.stillUploading": "請等圖片上傳完成。",
+    "problems.loggedOut": "你已被登出。請複製你的貼文，然後登入並再試一次。",
+    "problems.publishFailed": "我們無法發佈你的貼文。內容還在這裡，請再試一次。",
+    "problems.saveFailed": "我們無法儲存你的變更。內容還在這裡，請再試一次。"
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "取消",
+    "placeholder": "使用 markdown 撰寫。貼上或拖放圖片即可上傳，輸入 @ 就能標註某人。",
+    "markdownHint": "格式使用 Markdown。<guide>查看指南</guide>"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.watching": "關注分類",
+    "category.tipWatching": "你正在關注這個分類。點擊即可取消關注。",
+    "category.tipNotWatching": "你還沒有關注這個分類。點擊即可關注。",
+    "area.label": "關注這個區域",
+    "area.watching": "關注區域",
+    "area.tipWatching": "你正在關注這個區域。點擊即可取消關注。",
+    "area.tipNotWatching": "你還沒有關注這個區域。點擊即可關注。",
+    "area.tipWatchingParent": "你正在關注 {{category}} 的所有區域",
+    "category.label": "關注這個分類"
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "登入",
+    "signUp": "註冊",
+    "signedOut.unread.title": "登入即可查看你尚未讀取的討論串",
+    "signedOut.unread.text": "我們會記錄你讀過哪些內容，並把新的回覆顯示給你。",
+    "signedOut.new.title": "登入即可查看最新動態",
+    "signedOut.new.text": "這裡會顯示你上次造訪後新開的討論串。",
+    "signedOut.mine.title": "登入即可查看你的討論串",
+    "signedOut.mine.text": "你發起、回覆或關注的討論串都會顯示在這裡，方便你再次找到。",
+    "empty.mine.title": "這裡沒有你的討論串",
+    "empty.mine.text": "試試篩選中的其他選項，或其他分頁、分類。",
+    "empty.resolved.title": "這裡沒有已解決的討論串",
+    "empty.resolved.text": "試試篩選中的其他選項，或其他分頁、分類。",
+    "empty.unresolved.title": "這裡沒有未解決的討論串",
+    "empty.unresolved.text": "試試篩選中的其他選項，或其他分頁、分類。",
+    "empty.unread.title": "你都看完了",
+    "empty.unread.text": "你讀過的討論串裡沒有未讀的貼文。",
+    "empty.new.title": "目前還沒有新內容",
+    "empty.new.text": "你上次造訪後沒有新的討論串。",
+    "empty.none.title": "這裡還沒有討論串",
+    "empty.none.text": "成為第一個發起討論的人吧。"
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "篩選",
+    "filterOn": "篩選，已啟用 {{count}} 項",
+    "startedByMe": "我發起的",
+    "involved": "我參與的",
+    "watching": "我關注的",
+    "unresolved": "未解決",
+    "resolved": "已解決",
+    "clear": "清除"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "thread": "討論串",
+    "people": "參與者",
+    "replies": "回覆",
+    "views": "瀏覽",
+    "activity": "動態",
+    "threads": "討論串"
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "recentActions.user": "使用者",
+    "recentActions.reason": "原因",
+    "disableForm.heading": "停用使用者",
+    "disableForm.handle": "帳號",
+    "disableForm.handlePlaceholder": "對方的 Exercism 帳號",
+    "disableForm.reason": "原因（選填）",
+    "disableForm.submit": "停用",
+    "disableForm.confirmTitle": "要停用 {{handle}} 嗎？",
+    "disableForm.confirmDescription": "對方將無法登入，所寫的內容也會全部隱藏。",
+    "table.handle": "帳號",
+    "table.name": "姓名",
+    "table.lastAction": "最近動作",
+    "enable.label": "啟用",
+    "enable.title": "要啟用 {{handle}} 嗎？",
+    "enable.description": "對方將可以再次登入，所寫的內容也會重新顯示。",
+    "pagination.label": "已停用使用者的分頁",
+    "pagination.previous": "上一頁",
+    "pagination.next": "下一頁",
+    "pagination.pageOf": "第 {{current}} 頁，共 {{total}} 頁",
+    "heading": "不守規矩的使用者",
+    "intro": "被停用的使用者無法登入，他寫的所有內容也會對其他人隱藏。Stripe 會自動停用嘗試<cardTesting>信用卡測試</cardTesting>的帳號。",
+    "disabledUsers.heading": "已停用的使用者",
+    "disabledUsers.empty": "目前沒有人被停用。",
+    "recentActions.heading": "最近的操作",
+    "recentActions.empty": "尚無任何操作。",
+    "recentActions.when": "時間",
+    "recentActions.by": "操作者",
+    "recentActions.action": "操作"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "你動作太快了。請稍等一下再試一次。"
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "複製程式碼",
+    "copied": "已複製！"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "你已經登出。請重新登入再試一次。"
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "數學式最多可以有 {{max}} 個字元。",
+    "definesMacro": "數學式不能定義巨集。",
+    "cantDraw": "無法繪製這個數學式：{{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}：",
+    "goToPost": "前往 {{handle}} 的貼文",
+    "resolution": "✓ 已解決"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "劇透"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "已刪除的使用者"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "approveFailed": "我們無法核准 {{handle}}，請再試一次。",
+    "deleteFailed": "我們無法刪除這則貼文，請再試一次。",
+    "postDeleted": "貼文已刪除。",
+    "threadDeleted": "討論串已刪除。",
+    "decideFailed": "我們無法儲存這個決定，請再試一次。",
+    "disableFailed": "我們無法停用 {{handle}}，請再試一次。",
+    "forAuthor.awaiting_check": "在審核完成前，只有你和版主能看到這篇貼文。",
+    "forAuthor.author_disabled": "其他人會將這篇貼文視為已刪除。",
+    "forAuthor.reported": "這篇貼文需要審核",
+    "flaggedForAuthor.title": "這篇貼文已被檢舉",
+    "flaggedForAuthor.body": "。我們的版主會盡快審核，在那之前它會保持隱藏。",
+    "forModerators.awaiting_check": "在審核完成前，只有作者和版主能看到這篇貼文。",
+    "forModerators.flagged": "這篇貼文需要審核",
+    "forModerators.author_in_purgatory": "這篇貼文需要審核",
+    "forModerators.author_disabled": "這篇貼文的作者已遭停用，因此其他人會將其視為已刪除。",
+    "forModerators.reported": "這篇貼文需要審核",
+    "approve": "核准",
+    "delete": "刪除",
+    "disableUser": "停用使用者",
+    "approveUserDialog.title": "要核准 {{handle}} 嗎？",
+    "approveUserDialog.description": "他們不會再被審核，所有人都會看到他們寫的內容。",
+    "approveUserDialog.button": "核准使用者",
+    "deletePost.title": "要刪除這篇貼文嗎？",
+    "deletePost.description": "它會從討論串中移除，而且無法復原。",
+    "deletePost.button": "刪除貼文",
+    "deleteOpeningPost.title": "要刪除這篇貼文嗎？",
+    "deleteOpeningPost.description": "這篇貼文是討論串的開頭。討論串和回覆會保留下來，而這篇貼文會顯示「這篇貼文已被刪除」。此操作無法復原。",
+    "deleteOpeningPost.button": "刪除貼文",
+    "deleteOpeningPostAndThread.title": "要刪除這篇貼文嗎？",
+    "deleteOpeningPostAndThread.description": "這篇貼文是討論串的開頭，而且沒有其他人看得見的回覆，因此討論串會連同它一起刪除。此操作無法復原。",
+    "deleteOpeningPostAndThread.button": "刪除貼文",
+    "disableUserDialog.title": "要停用 {{handle}} 嗎？",
+    "disableUserDialog.description": "他們將無法登入，而且他們寫的所有內容都會被隱藏。",
+    "disableUserDialog.button": "停用使用者"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "貼文 #{{number}} 的編輯紀錄",
+    "loadFailed": "我們無法載入編輯紀錄。",
+    "tryAgain": "再試一次",
+    "loading": "版本載入中",
+    "empty": "目前沒有較早的版本可以顯示。",
+    "close": "關閉",
+    "explainer": "看看每次編輯改了什麼。移除的文字是紅色，新增的文字是綠色。"
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "category": "分類",
+    "allCategories": "所有分類",
+    "track": "軌道",
+    "anyTrack": "任何軌道",
+    "exercise": "練習",
+    "anyExercise": "任何練習",
+    "postedBy": "發文者",
+    "handle": "使用者名稱",
+    "status": "狀態",
+    "statuses.any": "任何狀態",
+    "statuses.open": "開放",
+    "statuses.locked": "已鎖定",
+    "statuses.resolved": "已解決",
+    "statuses.unresolved": "未解決",
+    "statuses.noreplies": "沒有回覆",
+    "sortBy": "排序方式",
+    "orders.relevance": "最相關",
+    "orders.latest": "最新活動",
+    "orders.oldest": "最舊優先",
+    "orders.likes": "最多讚",
+    "orders.views": "最多瀏覽",
+    "postedAfter": "發文時間晚於",
+    "postedBefore": "發文時間早於",
+    "minPosts": "至少這麼多則貼文",
+    "yourThreads.label": "你的討論串",
+    "yourThreads.posted": "我參與的討論串",
+    "yourThreads.started": "我發起的討論串",
+    "yourThreads.watching": "我追蹤的討論串"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "插入日期",
+    "date": "日期",
+    "timeOptional": "時間（選填）",
+    "timeZoneHint": "會以你的時區（{{timeZone}}）顯示。讀者看到的會是他們自己的時區。",
+    "cancel": "取消",
+    "insert": "插入"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "正在儲存草稿…",
+    "saved": "草稿已儲存",
+    "error": "草稿未儲存"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "預覽",
+    "layout": "版面配置",
+    "layouts.split": "並排",
+    "layouts.tabs": "Markdown 與預覽分頁"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "調整預覽大小"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "格式",
+    "formats.bold": "粗體",
+    "formats.italic": "斜體",
+    "formats.code": "程式碼",
+    "formats.link": "連結",
+    "formats.quote": "引用",
+    "formats.list": "清單",
+    "formats.codeBlock": "程式區塊",
+    "formats.details": "詳細內容",
+    "withShortcut": "{{label}}（{{shortcut}}）",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "圖片",
+    "uploadImage": "上傳圖片",
+    "date": "日期",
+    "insertDate": "插入日期，會以每位讀者的時區顯示"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "插入表情符號"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "編輯器沒有載入成功。",
+    "tryAgain": "再試一次"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "無法預覽",
+    "placeholder": "你撰寫的內容會顯示在這裡。"
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "提及使用者"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "標題",
+    "titlePlaceholder": "加上說明性的標題，讓大家了解背景",
+    "category": "分類",
+    "track": "學習軌道（選填）",
+    "noTrack": "不限軌道",
+    "exercise": "練習（選填）",
+    "language": "語言（選填）",
+    "noLanguage": "不限語言"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "分類器",
+    "source.system": "系統",
+    "reporterWithReason": "<profile>{{handle}}</profile>：{{reason}}",
+    "history": "{{reports}}，{{dismissed}}",
+    "reports_other": "{{formattedCount}} 則檢舉",
+    "dismissed": "已忽略 {{formattedCount}} 則",
+    "noneDismissed": "沒有忽略任何檢舉",
+    "verdicts.spam": "垃圾訊息",
+    "verdicts.abuse": "濫用",
+    "verdicts.inappropriate": "不當內容",
+    "verdicts.offtopic": "離題",
+    "verdicts.flagged": "已標記",
+    "verdictWithScore": "{{verdict}}，{{percentage}}%",
+    "source.report": "檢舉"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "待審核中",
+    "flagged": "已標記",
+    "inPurgatorySince": "待審核中，<since/>",
+    "flaggedSince": "已標記，<since/>",
+    "stats.joined": "加入時間",
+    "stats.trust": "信任",
+    "stats.reputation": "聲望",
+    "stats.posts": "貼文",
+    "trustLevels.untrusted": "未受信任",
+    "trustLevels.maturing": "成熟中",
+    "trustLevels.trusted": "受信任",
+    "otherRecentPosts_other": "{{formattedCount}} 則其他近期貼文",
+    "moderationHistory": "審核紀錄",
+    "historyEntry": "<date/>：{{description}}，由 {{actor}}",
+    "approve.label": "永久核准使用者",
+    "approve.title": "核准 {{handle}}？",
+    "approve.description": "之後不會再檢查這個使用者。",
+    "disable.label": "停用使用者",
+    "disable.title": "停用 {{handle}}？",
+    "disable.description": "他們將無法登入，而且他們寫過的所有內容都會被隱藏。",
+    "dismiss": "忽略標記",
+    "whatTriggeredTheReview": "觸發審查的原因",
+    "somethingTheyWrote": "他們寫的某段內容",
+    "posted": "發佈於 <date/>",
+    "blockedByClassifier": "我們的內容分類器阻擋了這次傳送。"
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "刪除開頭貼文會刪除整個討論串，且無法復原。",
+    "thread.button": "刪除討論串",
+    "threadWithReplies.title": "要刪除這個討論串嗎？",
+    "threadWithReplies.description": "刪除開頭貼文會刪除整個討論串，所有回覆也會一併刪除。此操作無法復原。",
+    "threadWithReplies.button": "刪除討論串和回覆",
+    "othersOpeningPost.title": "要刪除這則貼文嗎？",
+    "othersOpeningPost.description": "討論串和它的回覆會保留，貼文則會顯示『這則貼文已被刪除』。此操作無法復原。",
+    "othersOpeningPost.button": "刪除貼文",
+    "othersOpeningPostDeletesThread.title": "要刪除這則貼文嗎？",
+    "othersOpeningPostDeletesThread.description": "其他人都沒有可公開看到的回覆，所以討論串會連同這則貼文一起刪除。此操作無法復原。",
+    "othersOpeningPostDeletesThread.button": "刪除貼文",
+    "delete": "刪除",
+    "deleteFailed": "無法刪除該內容，請再試一次。",
+    "postDeleted": "貼文已刪除。",
+    "threadDeleted": "討論串已刪除。",
+    "reply.title": "要刪除這篇貼文嗎？",
+    "reply.description": "這會從討論串中移除這篇貼文，且無法復原。",
+    "reply.button": "刪除貼文",
+    "openingPost.title": "要刪除這篇貼文嗎？",
+    "openingPost.description": "討論串和其中的回覆會保留，而你的貼文會顯示「這篇貼文已被刪除」。此操作無法復原。",
+    "openingPost.button": "刪除貼文",
+    "thread.title": "要刪除這個討論串嗎？"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "由 <strong>{{handle}}</strong> 編輯 <when />",
+    "edits": "編輯紀錄",
+    "older": "較舊的編輯",
+    "newer": "較新的編輯",
+    "position": "第 {{number}} 次編輯，共 {{total}} 次",
+    "version": "版本 {{number}}",
+    "currentVersion": "版本 {{number}}（目前）"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "你已檢舉這則貼文",
+    "flagForAModerator": "向版主檢舉",
+    "thanksTitle": "已檢舉貼文",
+    "thanks": "。謝謝，我們的版主會檢查。"
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "要檢舉這則貼文嗎？",
+    "description": "在版主審核期間，這則貼文會被隱藏。此操作無法復原。",
+    "sending": "傳送中…",
+    "flagPost": "檢舉貼文",
+    "whatsWrong": "哪裡有問題？",
+    "reasons.spam": "垃圾訊息或廣告",
+    "reasons.rude": "無禮或不尊重",
+    "reasons.offTopic": "離題或發錯地方",
+    "reasons.other": "其他",
+    "moreInfo": "更多資訊",
+    "moreInfoOptional": "更多資訊（選填）",
+    "detailsPlaceholder": "任何能幫助版主了解的說明",
+    "sendFailed": "檢舉送出失敗，請再試一次。"
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "貼文已隱藏",
+    "beingChecked": "。這則貼文已被隱藏，等待版主審核。",
+    "deleted": "這則貼文已被刪除",
+    "deleteThread": "刪除討論串"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likes_other": "{{count}} 個讚",
+    "likeThisPost": "喜歡這篇貼文",
+    "unlikeThisPost": "取消喜歡這篇貼文",
+    "saveFailed": "我們無法儲存你的讚，請再試一次。"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "正在回覆 {{name}}",
+    "markedAsTheResolution": "已標記為解決方案",
+    "noLongerTheResolution": "不再是解決方案",
+    "moveThisPost": "移動這篇貼文",
+    "openingPostStays": "首篇貼文會留在所屬的討論串中，因此無法移動"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "標記為解決方案",
+    "edit": "編輯",
+    "reply": "回覆"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "已編輯 <when />"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "likes_other": "讚",
+    "watching_other": "關注中",
+    "posts_other": "貼文",
+    "views_other": "瀏覽"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> 發起了這個討論",
+    "replied": "<strong>{{handle}}</strong> 回覆了",
+    "repliesFromPeople": "{{replies}}，來自 {{people}}",
+    "replies_other": "{{formattedCount}} 則回覆",
+    "people_other": "{{formattedCount}} 個人",
+    "moreReplies_other": "還有 {{formattedCount}} 則回覆"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "一則正在檢查中的貼文",
+    "deletedPost": "一則已刪除的貼文",
+    "posts": "貼文",
+    "replyToThisThread": "回覆這個討論串",
+    "locked": "這個討論串已鎖定",
+    "lockedForModerators": "這個討論串已鎖定，只有版主可以回覆。"
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "關注這個討論串",
+    "watchingThread": "已關注討論串",
+    "tipWatching": "你正在關注這個討論串。點擊即可取消關注。",
+    "tipNotWatching": "你還沒有關注這個討論串。點擊即可關注吧。"
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "要停止接收這個討論串的電子郵件嗎？",
+    "thread.description": "我們不會再針對這個討論串的新貼文寄信給你。",
+    "thread.unwatched": "你不會再收到這個討論串的任何電子郵件。",
+    "category.title": "要停止接收「{{categoryName}}」新討論串的電子郵件嗎？",
+    "category.description": "當有人在「{{categoryName}}」發起討論串時，我們不會再寄信通知你。",
+    "category.unwatched": "你不會再收到「{{categoryName}}」新討論串的任何電子郵件。",
+    "unwatch": "取消關注",
+    "keepWatching": "繼續關注",
+    "invalidLink": "這個取消關注的連結已過期或失效。",
+    "failed": "我們沒辦法停止寄送郵件，請再試一次。"
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} 則未讀或新貼文"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "分類",
+    "allThreads": "所有討論串",
+    "showingAllThreads": "顯示所有討論串",
+    "allThreadsDescription": "全部內容都在這裡，最新的活動排在最前面。",
+    "areaOf": "{{category}} 的領域",
+    "allAreas": "所有領域",
+    "track": "學習軌道",
+    "anyTrack": "任何學習軌道",
+    "language": "語言",
+    "anyLanguage": "任何語言"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "聲譽"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "我們無法更新解決狀態，請再試一次。"
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "社群論壇",
+    "general": "綜合"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "我們無法變更，請再試一次。"
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "我們無法變更，請再試一次。"
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "正在載入編輯器"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "所有討論串",
+    "general": "綜合"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "正在載入編輯器"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "已封鎖的網域",
+    "intro": "若使用者的電子郵件屬於這些網域之一，就無法登入或捐款。",
+    "empty": "目前沒有封鎖任何網域。",
+    "blockForm.heading": "封鎖網域",
+    "blockForm.domain": "網域",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "封鎖",
+    "table.domain": "網域",
+    "table.blockedOn": "封鎖日期",
+    "table.remove": "移除",
+    "unblock.title": "要停止封鎖 {{domain}} 嗎？",
+    "unblock.description": "電子郵件使用這個網域的使用者將可以再次登入和捐款。",
+    "unblock.confirm": "停止封鎖"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "待審核的貼文",
+    "intro": "這些貼文被我們的分類器標記，或遭到檢舉。如果貼文沒問題，就核准它：它會保持公開，相關檢舉也會被撤銷。如果它違反規則，就拒絕它。被拒絕的論壇貼文會被刪除，而拒絕討論串的首篇貼文會刪除整個討論串。其他被拒絕的貼文只有工作人員看得到。"
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "待審核的使用者",
+    "intro": "這些使用者被我們的分類器標記，或遭到檢舉。處於待審狀態的使用者，在你做出決定之前，他寫的所有內容都會以待處理的形式顯示給其他人。如果他們是真實使用者，就核准他們；如果他們在發送垃圾訊息或有辱罵行為，就停用他們。"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "移動貼文",
+    "stopChoosingPosts": "停止選擇貼文",
+    "deleteThread": "刪除討論串",
+    "saveFailed": "無法儲存，請再試一次。",
+    "title": "版主控制項",
+    "postsToCheck_other": "{{formattedCount}} 篇貼文已被標記",
+    "category": "分類",
+    "track": "軌道",
+    "noTrack": "未指定軌道",
+    "exercise": "練習",
+    "language": "語言",
+    "noLanguage": "未指定語言",
+    "thread": "討論串",
+    "locked": "已鎖定",
+    "lockedHint": "沒有人可以回覆",
+    "pinned": "已置頂",
+    "pinnedHint": "位於分類的頂端",
+    "posts": "貼文"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "移動貼文",
+    "choosePosts": "選擇要移動的貼文",
+    "chosen_other": "已選擇 {{formattedCount}} 則貼文",
+    "cancel": "取消",
+    "move": "移動…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "無法移動貼文，請再試一次。",
+    "from": "來自「{{title}}」",
+    "movePosts_other": "移動 {{formattedCount}} 則貼文",
+    "postsToMove": "要移動的貼文",
+    "moveThemTo": "將它們移至",
+    "newThread": "新的討論串",
+    "newThreadHint": "會從你選擇的第一則貼文開始。",
+    "existingThread": "現有的討論串",
+    "existingThreadHint": "貼文會依日期排在該討論串的最後。",
+    "title": "標題",
+    "titlePlaceholder": "新增具描述性的標題，提供一些背景脈絡",
+    "category": "分類",
+    "cancel": "取消",
+    "moving": "移動中…",
+    "thread": "討論串",
+    "searchPlaceholder": "依標題搜尋討論串",
+    "noMatches": "找不到符合的結果",
+    "threads": "討論串",
+    "movingTo": "正在移至<strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "選取的文字",
+    "quote": "引用",
+    "copyQuote": "複製引用",
+    "share": "分享",
+    "quoteCopied": "已複製引用。",
+    "linkCopied": "已複製此貼文的連結。"
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "討論串概覽",
+    "locked": "此討論串已鎖定",
+    "track": "學習軌道：",
+    "language": "語言："
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "正在載入篩選條件",
+    "failed": "無法載入篩選條件。",
+    "tryAgain": "再試一次"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "搜尋論壇",
+    "placeholder": "搜尋所有討論串",
+    "filters": "篩選條件",
+    "clear": "清除",
+    "search": "搜尋"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "搜尋",
+    "clear": "清除搜尋",
+    "filters": "篩選條件"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "篩選條件",
+    "thisCategory": "這個分類",
+    "remove": "移除 {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "搜尋字詞",
+    "placeholder": "搜尋討論串和貼文",
+    "search": "搜尋",
+    "showAdvanced": "進階搜尋",
+    "hideAdvanced": "隱藏進階搜尋"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "搜尋技巧",
+    "intro": "把這些放進搜尋框，可以搭配文字，也可以單獨使用。用引號把詞組包起來，用<code>{{or}}</code>表示任一個字詞，用<code>-word</code>排除某個字詞。",
+    "examples.or2": "{{a}} 或 {{b}}",
+    "examples.or3": "{{a}}、{{b}} 或 {{c}}",
+    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}} 或 {{e}}",
+    "meanings.user": "某個使用者發表的貼文",
+    "meanings.started": "某個使用者發起的討論串",
+    "meanings.category": "某個分類，或上層分類下的子分類",
+    "meanings.track": "某個軌道，或是不屬於任何軌道的討論串",
+    "meanings.exercise": "某個練習",
+    "meanings.locale": "某個語言，用於翻譯討論串",
+    "meanings.status": "討論串狀態",
+    "meanings.pinned": "置頂討論串",
+    "meanings.where": "只搜尋標題、首篇貼文或回覆",
+    "meanings.images": "含有圖片的貼文",
+    "meanings.counts": "數量",
+    "meanings.dates": "一年前、一個月前、一天前或幾天前。{{after}} 從該期間的開始算起，{{before}} 則在該期間結束。",
+    "meanings.yours": "你自己的貼文和討論串（需登入）",
+    "meanings.order": "結果的排序"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "title": "搜尋論壇",
+    "close": "關閉",
+    "label": "搜尋",
+    "placeholder": "搜尋討論串和貼文"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "搜尋討論串和貼文",
+    "start.text": "輸入一些關鍵字，或選擇一些篩選條件。",
+    "failed": "無法載入結果。",
+    "tryAgain": "再試一次",
+    "results_other": "{{formattedCount}} 個結果",
+    "noMatches.title": "找不到符合的結果",
+    "noMatches.text": "試著減少關鍵字或篩選條件。",
+    "searching": "搜尋中",
+    "showMore": "顯示更多"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "搜尋論壇",
+    "intro": "輸入內容即可搜尋討論串和貼文，或使用進階搜尋來篩選。",
+    "noMatches.title": "找不到符合的結果",
+    "noMatches.text": "試著減少關鍵字或篩選條件。",
+    "results_other": "{{formattedCount}} 個結果"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "要刪除這則討論串嗎？",
+    "description": "整則討論串都會被刪除，而且無法復原。",
+    "descriptionWithReplies": "整則討論串都會被刪除，所有回覆也會一併刪除，而且無法復原。",
+    "confirm": "刪除討論串",
+    "confirmWithReplies": "刪除討論串和回覆",
+    "deleted": "討論串已刪除。",
+    "deleteFailed": "無法刪除，請再試一次。"
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "{{track}} 練習",
+    "open": "開啟 <arrow>→</arrow>"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "新增討論串",
+    "loading": "正在載入發文編輯器"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "編輯貼文",
+    "replyLabel": "回覆編輯器",
+    "resize": "調整編輯器大小",
+    "loadingDraft": "正在載入草稿",
+    "discardEdit.title": "要捨棄你對這篇貼文所做的變更嗎？",
+    "discardEdit.description": "你對這篇貼文所做的變更將會遺失。",
+    "discardEdit.button": "捨棄變更"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "麵包屑"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "社群論壇"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "發起新討論串"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "由 <strong>{{handle}}</strong> 標記為已解決",
+    "resolved": "已解決",
+    "markedAsResolvedBy": "由 {{handle}} 標記為解答",
+    "goToTheResolution": "前往解答"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "已標記為解答",
+    "unmarkLabel": "已標記為解答。取消標記為解答",
+    "unmarkAsResolution": "取消標記為解答",
+    "noLongerTheResolution": "已不再是解答"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "複製連結",
+    "copyLinkToPost": "複製這篇貼文的連結",
+    "linkCopied": "已複製連結！"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "排序討論串",
+    "latest": "最新",
+    "top": "熱門",
+    "unread": "未讀",
+    "new": "新"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "置頂",
+    "locked": "已鎖定",
+    "startedBy": "由 {{handle}} 發起",
+    "replies_other": "<value>{{formattedCount}}</value><label> 則回覆</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> 次瀏覽</label>",
+    "lastPostBy": "最後由 {{handle}} 發表"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "新",
+    "unreadPosts_other": "{{count}} 則未讀貼文"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "取消"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "檢視上下文"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "發表於 <posted/>，被檢舉 <flagged/>",
+    "whyItWasFlagged": "為什麼被檢舉",
+    "approve": "核准貼文",
+    "reject": "拒絕貼文",
+    "rejectTitle": "拒絕這則貼文？",
+    "cancel": "取消",
+    "disable.label": "停用使用者",
+    "disable.title": "停用 {{handle}}？",
+    "disable.description": "對方將無法登入，其所有發言都會被隱藏。",
+    "rejectConsequence.hidden": "只有工作人員看得到。",
+    "rejectConsequence.deleted": "這則貼文將被刪除，且無法復原。",
+    "rejectConsequence.openingPostCleared": "這是首篇貼文。回覆會保留，並顯示「這則貼文已被刪除」。此操作無法復原。",
+    "rejectConsequence.threadDeleted": "沒有其他人回覆這篇首篇貼文，因此整個討論串將被刪除。此操作無法復原。"
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "沒有需要檢查的貼文。",
+    "empty.user": "沒有人需要檢查。",
+    "stepThrough.post": "逐一檢視貼文",
+    "stepThrough.user": "逐一檢視使用者",
+    "previous.post": "上一則貼文",
+    "previous.user": "上一位使用者",
+    "next.post": "下一則貼文",
+    "next.user": "下一位使用者",
+    "position": "{{current}}／{{total}}"
   }
 }

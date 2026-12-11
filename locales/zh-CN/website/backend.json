@@ -75,7 +75,44 @@
       "mentor_request_lock_limit_reached": "你锁定的导师请求数量已达上限。请先完成或释放其中一个，再发起新的请求。",
       "mentor_request_comment_blank": "请告诉导师你希望获得哪些方面的帮助。",
       "password_not_set": "你的账户还没有设置密码。要设置密码，请退出登录，然后在登录页面使用“忘记密码？”。",
-      "invalid_flair": "你只能展示自己拥有的标记"
+      "invalid_flair": "你只能展示自己拥有的标记",
+      "forum_category_moderators_only": "只有版主才能在此分类中发起主题。",
+      "forum_category_not_found": "请为你的主题选择一个分类。",
+      "forum_invalid_date": "日期必须写成 YYYY-MM-DD。",
+      "forum_invalid_draft_key": "草稿键必须是 new-thread 或 reply-<thread id>",
+      "forum_invalid_flag": "locked 和 pinned 必须是 true 或 false。",
+      "forum_invalid_locale": "这不是 Exercism 翻译支持的语言之一。",
+      "forum_invalid_time": "edited_since 必须是 ISO 8601 格式的时间。",
+      "forum_list_not_found": "那个主题列表不存在。",
+      "forum_own_post_not_likeable": "你不能给自己的帖子点赞",
+      "forum_post_deleted": "那个帖子已被删除。",
+      "forum_post_pending_moderation": "那个帖子正在等待审核。",
+      "forum_post_not_deletable": "你只能删除自己的帖子。",
+      "forum_post_not_editable": "你只能编辑自己的帖子。",
+      "forum_post_not_found": "找不到这个帖子",
+      "forum_post_not_in_thread": "那个帖子不是此主题中的回复。",
+      "forum_post_not_reportable": "你不能举报这个帖子。",
+      "forum_report_limit_reached": "你已达到今天的举报上限。",
+      "forum_moderator_required": "只有版主才能执行此操作。",
+      "forum_move_to_same_thread": "请选择另一个主题来移动这些帖子。",
+      "forum_opening_post_not_movable": "楼主帖会留在原主题中，因此无法移动。",
+      "forum_preview_too_long": "这个帖子太长，无法预览。",
+      "forum_resolution_not_markable": "只有主题作者或版主才能标记解决方案。",
+      "forum_thread_locked": "此主题已锁定，无法接收新回复。",
+      "forum_thread_has_replies": "你不能删除此主题，因为其他人已经回复了它。",
+      "forum_thread_not_deletable": "你只能删除自己的主题。",
+      "forum_thread_not_found": "找不到这个主题",
+      "uploaded_image_missing": "请附上一个要上传的文件",
+      "uploaded_image_invalid": "上传的内容必须是一个文件",
+      "conversation_not_allowed": "你不能和这些人发起对话。",
+      "conversation_not_found": "找不到这个对话",
+      "conversation_invalid_time": "时间必须使用 ISO 8601 格式，例如 2026-12-11T09:00:00Z。",
+      "conversation_recipients_not_found": "我们找不到你选择的某些人。请检查他们的用户名。",
+      "conversation_message_not_found": "找不到这条消息",
+      "conversation_message_not_own": "你只能修改自己的消息。",
+      "conversation_preview_too_long": "这条消息太长，无法预览。",
+      "forum_unwatch_token_invalid": "这个取消关注链接无效。",
+      "invalid_renderer": "无法识别这个 markdown 渲染器"
     }
   },
   "devise": {
@@ -349,6 +386,9 @@
       "doorkeeper/application": {
         "name": "名称",
         "redirect_uri": "重定向 URI"
+      },
+      "forum/post": {
+        "content_markdown": "你的帖子"
       }
     },
     "errors": {
@@ -365,6 +405,24 @@
             },
             "scopes": {
               "not_match_configured": "与服务器上配置的不匹配。"
+            }
+          }
+        },
+        "forum/thread": {
+          "attributes": {
+            "exercise": {
+              "not_in_track": "必须属于该主题所属的轨道"
+            }
+          }
+        },
+        "uploaded_image": {
+          "attributes": {
+            "file": {
+              "not_attached": "必须附加",
+              "not_an_image": "必须是 PNG、JPEG、GIF、WebP 或 SVG 图像",
+              "too_big": "必须小于 5MB",
+              "invalid_svg": "必须是有效的 SVG 图像",
+              "svg_too_complex": "是过于复杂的 SVG 图像，我们无法转换"
             }
           }
         }
@@ -557,7 +615,11 @@
     "email_about_insiders": "给我发邮件，介绍我的 Exercism Insiders 会员资格",
     "email_on_general_update_notification": "我账户的其他非必要更新",
     "email_on_acquired_badge_notification": "我解锁新徽章",
-    "email_on_acquired_trophy_notification": "我解锁新奖杯"
+    "email_on_acquired_trophy_notification": "我解锁新奖杯",
+    "email_on_forum_thread_notification": "当我关注的论坛分类有新主题时发邮件通知我",
+    "email_on_forum_post_notification": "当我关注的论坛主题有新帖子时发邮件通知我",
+    "email_on_forum_mention_notification": "当有人在论坛中提到我时发邮件通知我",
+    "email_on_conversation_message_notification": "有人给我发私信时用邮件通知我"
   },
   "layouts": {
     "mailer": {
@@ -2010,8 +2072,10 @@
         "your_journey": "你的旅程",
         "settings": "设置",
         "maintaining": "维护",
-        "sign_out": "退出登录"
-      }
+        "sign_out": "退出登录",
+        "messages": "消息"
+      },
+      "unread_conversations": "未读会话"
     },
     "settings_nav": {
       "account_settings": "账号设置",
@@ -3845,6 +3909,9 @@
     },
     "arbitrary": {
       "1": "%{reason}\n"
+    },
+    "forum_help": {
+      "1": "你<strong>在论坛上</strong>帮助别人摆脱了困境\n"
     }
   },
   "mentoring": {
@@ -4115,6 +4182,18 @@
     },
     "nudge_to_request_mentoring": {
       "1": "<strong>是时候接受导师指导了！</strong>和我们的导师一起学习是提升知识水平的绝佳方式，而且完全免费。选一份你提交的解答开始吧。\n"
+    },
+    "conversation_message": {
+      "1": "<strong>%{sender_handle}</strong>给你发了一条消息\n"
+    },
+    "forum_thread": {
+      "1": "<strong>%{author_handle}</strong>在<strong>%{category_name}</strong>中发布了一个新主题：“<strong>%{thread_title}</strong>”\n"
+    },
+    "forum_post": {
+      "1": "<strong>%{author_handle}</strong>在“<strong>%{thread_title}</strong>”中发帖\n"
+    },
+    "forum_mention": {
+      "1": "<strong>%{author_handle}</strong>在“<strong>%{thread_title}</strong>”中提到了你\n"
     }
   },
   "favorites": {
@@ -4187,11 +4266,11 @@
       "profile_link_title": "链接到 %{handle} 的个人资料",
       "flair": {
         "alt": "%{title} 的装饰",
-        "insider": "Exercism Insiders 会员",
+        "insider": "Insiders 会员",
         "lifetime_insider": "终身 Insiders 会员",
         "founder": "创始人",
         "staff": "员工",
-        "top_oss_contributor": "顶级开源贡献者",
+        "top_oss_contributor": "顶级贡献者",
         "moderator": "版主",
         "supermentor": "超级导师"
       }
@@ -4322,6 +4401,35 @@
       "title": "你的学生已经等了 %{num_days_waiting} 天，还在等你的回复",
       "subject": "%{student_handle} 正在等你回复（%{num_days_waiting} 天提醒）",
       "body_markdown": "你好 %{user_handle}，\n\n友情提醒：在 %{track_title} 赛道上，你的学生（%{student_handle}）已经在关于 %{exercise_title} 的[讨论](%{discussion_url})中等了你 %{num_days_waiting} 天，盼你回复。\n\n如果现在不该你回复，而是在等学生，请使用指导界面中的“轮到学生了……”按钮。\n\n如果你不回复，讨论将在 %{num_days_to_time_out} 天后超时。\n\n[前往讨论](%{discussion_url})"
+    },
+    "forum_post": {
+      "why": "你收到这封邮件，是因为你关注了这个帖子。",
+      "batching": "如果回复的人多了，我们会等你读过这个帖子之后，再发邮件通知你。",
+      "title": "新帖子",
+      "subject": "“%{thread_title}”中有新帖子",
+      "intro": "%{author_handle} 在“%{thread_title}”中发表了帖子"
+    },
+    "forum_mention": {
+      "title": "有人提到了你",
+      "subject": "%{author_handle} 在“%{thread_title}”中提到了你",
+      "intro": "%{author_handle} 在“%{thread_title}”中提到了你",
+      "why": "你收到这封邮件，是因为 %{author_handle} 在论坛上提到了你。"
+    },
+    "forum_email": {
+      "view_thread": "查看帖子",
+      "unwatch": "取消关注"
+    },
+    "conversation_message": {
+      "title": "%{sender_handle} 给你发了一条消息",
+      "subject": "%{sender_handle} 在 Exercism 上给你发了一条消息",
+      "intro_markdown": "你好 %{user_handle}，%{sender_handle} 给你发了一条消息：",
+      "reply_markdown": "[在 Exercism 上阅读并回复](%{conversation_url})"
+    },
+    "forum_thread": {
+      "title": "新主题",
+      "subject": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
+      "intro": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
+      "why": "你收到这封邮件，是因为你在论坛上关注了“%{category_name}”。该分类里每出现一个新主题，我们只会给你发一封邮件。"
     }
   },
   "premium_mailer": {
@@ -4508,6 +4616,185 @@
       "more_warnings": {
         "other": "……以及另外 %{count} 条警告。"
       }
+    }
+  },
+  "conversations": {
+    "index": {
+      "meta_title": "消息 | Exercism",
+      "meta_description": "你在 Exercism 上的私密会话。"
+    },
+    "show": {
+      "meta_title": "与 %{handles} 的消息 | Exercism",
+      "meta_description": "Exercism 上的一段私密会话。"
+    },
+    "copy": {
+      "title": "你的私信",
+      "back_to_list": "全部会话",
+      "search_label": "搜索会话",
+      "search_no_matches": "没有找到匹配结果",
+      "clear_search": "清除搜索",
+      "load_earlier": "加载更早的消息",
+      "loading_earlier": "正在加载更早的消息…",
+      "jump_to_latest": "跳到最新",
+      "jump_to_top": "跳到顶部",
+      "message_count": "%{count} 条消息",
+      "message_count_one": "%{count} 条消息",
+      "empty": "还没有消息",
+      "empty_text": "有人给你发消息后，你和对方的会话就会显示在这里。",
+      "empty_text_can_start": "用“新会话”发起一段会话，或者等别人给你发消息。",
+      "unread": "未读消息",
+      "muted": "已静音",
+      "mute": "静音",
+      "unmute": "取消静音",
+      "muted_explanation": "你不会收到关于这段会话的邮件，它也不会显示为未读。",
+      "unmuted_explanation": "这段会话有新消息时，你会收到邮件。",
+      "started_by": "由 %{handle} 发起",
+      "conversation_with": "会话参与者",
+      "you_in_list": "你",
+      "and": "和",
+      "and_others": "和另外 %{count} 人",
+      "you": "你",
+      "new_messages": "新消息",
+      "new_count": "%{count} 条新消息",
+      "no_messages": "这段会话中没有任何消息。",
+      "edited": "已编辑",
+      "edit": "编辑",
+      "delete": "删除",
+      "save": "保存",
+      "cancel": "取消",
+      "delete_message": {
+        "title": "删除这条消息？",
+        "description": "对话中的所有人都会看到它被删除。此操作无法撤销。",
+        "button": "删除消息"
+      },
+      "reply_label": "你的回复",
+      "reply_placeholder": "写一条回复。你可以使用 Markdown。",
+      "send": "发送",
+      "send_hint": "按 Ctrl+Enter 或 ⌘+Enter 发送。",
+      "save_hint": "按 Ctrl+Enter 或 ⌘+Enter 保存。",
+      "discard_reply": {
+        "title": "放弃你的回复？",
+        "description": "你写的内容将会丢失。",
+        "keep": "继续写",
+        "discard": "放弃"
+      },
+      "error": "出了点问题，请再试一次。",
+      "new_conversation": {
+        "button": "发起新对话",
+        "button_short": "新建对话",
+        "cannot_start": "为了大家的安全，只有高信任度用户才能发起对话。",
+        "title": "新对话",
+        "who_admin": "你可以给任何拥有 Exercism 账号的人发消息。消息只有你们双方可见。",
+        "who_super_trusted": "你可以给任何拥有 Exercism 账号的人发消息。消息只有你们双方可见。",
+        "search_label": "你想给谁发消息？",
+        "search_placeholder": "按用户名搜索",
+        "no_matches": "你可以发消息的人里，没有用户名以这些字符开头。",
+        "remove_person": "移除 %{handle}",
+        "message_label": "消息",
+        "message_placeholder": "写下你的消息。你可以使用 Markdown。",
+        "start": "发起对话",
+        "existing_conversation": "你已经和 %{handles} 有一个对话了。你的消息会被添加到那个对话中。要前往那个对话，请%{link}。",
+        "existing_conversation_link": "点击这里"
+      }
+    }
+  },
+  "forum": {
+    "categories": {
+      "names": {
+        "announcements": "公告与幕后",
+        "programming": "编程",
+        "support": "bug、故障与疑问",
+        "support_questions": "问题",
+        "support_translation": "翻译",
+        "support_accessibility": "无障碍",
+        "support_content": "练习与内容",
+        "support_account": "账户",
+        "support_other": "其他",
+        "building": "建设 Exercism",
+        "building_maintainer_admins": "维护者管理员",
+        "building_moderators": "版主",
+        "off_topic": "无关话题",
+        "bootcamp": "Bootcamp"
+      },
+      "descriptions": {
+        "announcements": "来自 Exercism 团队的消息和更新。",
+        "programming": "卡在某道练习上、讨论解答、学习一门语言。",
+        "support": "Exercism 上的某个功能坏了，或者你对如何使用它有疑问。",
+        "support_questions": "如何使用 Exercism，比如有没有深色模式。",
+        "support_translation": "翻译 Exercism，以及翻译相关的问题。",
+        "support_accessibility": "有些内容难以看清、阅读或使用。",
+        "support_content": "练习、概念和文档中的错误。",
+        "support_account": "登录、设置和个人资料。",
+        "support_other": "其他任何问题。",
+        "building": "轨道、练习、工具、翻译和网站。",
+        "building_maintainer_admins": "面向 Exercism 的维护者管理员。",
+        "building_moderators": "面向 Exercism 的版主。",
+        "off_topic": "其他一切话题。",
+        "bootcamp": "面向参加过 Exercism Bootcamp 的人。"
+      }
+    },
+    "name": "论坛",
+    "title": "%{heading} | Exercism",
+    "general_track": "通用",
+    "threads": {
+      "index": {
+        "meta_description": "提出问题、分享你正在学的内容，并与 Exercism 社区交流。",
+        "all_threads": "所有主题",
+        "track_description": "%{about}，属于 %{categories}，发布在 Exercism 社区论坛。%{category_description}",
+        "about_exercise": "关于 %{track} 轨道上 %{exercise} 练习的主题",
+        "about_track": "关于 %{track} 的主题",
+        "about_no_track": "关于不特定轨道的主题",
+        "locale_description": "关于 %{language} 的主题，来自 Exercism 社区论坛。%{category_description}"
+      },
+      "new": {
+        "heading": "新主题"
+      }
+    },
+    "posts": {
+      "new": {
+        "heading": "回复"
+      }
+    },
+    "search": {
+      "index": {
+        "heading": "搜索论坛"
+      }
+    }
+  },
+  "moderation": {
+    "labels": {
+      "post": "帖子",
+      "mentoring_request": "指导请求",
+      "mentoring_post": "指导帖子",
+      "solution_comment": "解答评论",
+      "forum_post": "论坛帖子"
+    },
+    "contexts": {
+      "mentoring_request": "关于 %{track} 的指导请求：%{exercise}",
+      "first_reply": "对 %{student} 在 %{track} 上的指导请求的第一条回复：%{exercise}",
+      "mentoring_post": "在 %{track} 上发给 %{recipient} 的指导帖子：%{exercise}",
+      "solution_comment": "对 %{owner} 在 %{track} 上提交的 %{exercise} 解答的评论",
+      "forum_post": "“%{title}”中的论坛帖子"
+    },
+    "actions": {
+      "none": "已解除限制",
+      "purgatory": "已放入待审核",
+      "approved": "已批准",
+      "disabled": "已禁用",
+      "content_flagged": "已标记一个帖子",
+      "content_approved": "已通过一个帖子",
+      "content_rejected": "已拒绝一个帖子",
+      "dismissed": "已忽略一个举报"
+    },
+    "messages": {
+      "domain_blocked": "%{domain} 现已被屏蔽。",
+      "domain_unblocked": "%{domain} 已不再被屏蔽。",
+      "post_approved": "已通过该帖子。",
+      "post_rejected": "已拒绝该帖子。",
+      "item_dismissed": "已忽略该项目。",
+      "user_approved": "%{handle} 已通过审核。",
+      "user_disabled": "%{handle} 现已被禁用。",
+      "user_reversed": "%{handle} 已恢复正常。"
     }
   }
 }

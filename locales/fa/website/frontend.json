@@ -156,7 +156,8 @@
     "student.title": "منتورینگ (به‌عنوان دانش‌آموز)",
     "achievements.title": "دستاوردها",
     "misc.title": "موارد متفرقه",
-    "errorMessage": "ترجیح شما ذخیره نشد. لطفاً دوباره تلاش کنید."
+    "errorMessage": "ترجیح شما ذخیره نشد. لطفاً دوباره تلاش کنید.",
+    "forum.title": "انجمن"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "پروفایل حذف شود؟",
@@ -2738,9 +2739,9 @@
   "components/user-identity/UserAvatar.tsx": {
     "flair.insider": "عضو Insiders",
     "flair.lifetime_insider": "عضو مادام‌العمر Insiders",
-    "flair.founder": "بنیان‌گذار",
-    "flair.staff": "عضو تیم",
-    "flair.top_oss_contributor": "مشارکت‌کننده‌ی برتر متن‌باز",
+    "flair.founder": "بنیان‌گذار Exercism",
+    "flair.staff": "عضو تیم Exercism",
+    "flair.top_oss_contributor": "مشارکت‌کننده‌ی برتر",
     "flair.moderator": "ناظر",
     "flair.supermentor": "مربی برتر",
     "flair.alt": "نشان {{title}}."
@@ -2772,5 +2773,802 @@
     "hoverCard.title": "اعتبار",
     "hoverCard.value": "{{value}} اعتبار",
     "hoverCard.description": "اعتبار وقتی رشد می‌کند که فردی به جامعه کمک کند: با منتورینگ، انتشار راه‌حل‌هایی که دیگران به آن‌ها رأی مثبت می‌دهند و مشارکت در Exercism."
+  },
+  "components/forum/common/ExerciseSelect.tsx": {
+    "noExercise": "بدون تمرین",
+    "chooseTrackFirst": "اول یک مسیر را انتخاب کنید"
+  },
+  "components/forum/common/ForumTracks.tsx": {
+    "loading": "در حال بارگذاری مسیرها"
+  },
+  "components/forum/common/Pagination.tsx": {
+    "pagination": "صفحه‌بندی",
+    "previous": "قبلی",
+    "next": "بعدی",
+    "page": "صفحه {{page}}",
+    "pageOf": "صفحه {{current}} از {{total}}"
+  },
+  "components/forum/common/PostDialog.tsx": {
+    "postInThread": "پست {{number}} در این موضوع",
+    "cancel": "لغو"
+  },
+  "components/forum/common/SolvedMark.tsx": {
+    "resolved": "حل‌شده"
+  },
+  "components/forum/common/StatusTag.tsx": {
+    "resolved": "حل‌شده",
+    "unresolved": "حل‌نشده"
+  },
+  "components/forum/common/TrackPicker.tsx": {
+    "noTrack": "بدون مسیر"
+  },
+  "components/forum/common/WatchButton.tsx": {
+    "noLongerWatching": "دیگر پیگیری نمی‌کنید"
+  },
+  "components/forum/composer/CategorySelect.tsx": {
+    "category": "دسته‌بندی",
+    "chooseCategory": "یک دسته‌بندی انتخاب کنید"
+  },
+  "components/forum/composer/CodeMirrorEditor.tsx": {
+    "contentLabel": "محتوای پست (markdown)",
+    "upload.rejected": "بارگذاری {{fileName}} ممکن نشد. {{reason}}",
+    "upload.failed": "بارگذاری {{fileName}} ممکن نشد. {{reason}}",
+    "upload.tryAgain": "لطفاً دوباره تلاش کنید."
+  },
+  "components/forum/composer/composer-target.ts": {
+    "heading.newThread": "موضوع جدید",
+    "heading.reply": "پاسخ به {{handle}}",
+    "heading.edit": "ویرایش پست #{{number}}",
+    "submit.saving": "در حال ذخیره…",
+    "submit.posting": "در حال ارسال…",
+    "submit.createThread": "ایجاد موضوع",
+    "submit.postReply": "ارسال پاسخ",
+    "submit.saveChanges": "ذخیره‌ی تغییرات",
+    "problems.titleTooShort": "عنوان موضوع شما باید دست‌کم ۵ نویسه باشد.",
+    "problems.noCategory": "برای موضوع خود یک دسته‌بندی انتخاب کنید.",
+    "problems.emptyPost": "پیش از ارسال، مطلبی بنویسید.",
+    "problems.emptyEdit": "پیش از ذخیره، مطلبی بنویسید.",
+    "problems.tooLong": "پست شما بیش از حد طولانی است. محدودیت {{max}} نویسه است.",
+    "problems.stillUploading": "صبر کنید تا بارگذاری تصاویرتان تمام شود.",
+    "problems.loggedOut": "از حساب کاربری خود خارج شده‌اید. پست خود را کپی کنید، سپس وارد شوید و دوباره تلاش کنید.",
+    "problems.publishFailed": "نتوانستیم پست شما را منتشر کنیم. پست شما هنوز اینجاست، پس لطفاً دوباره تلاش کنید.",
+    "problems.saveFailed": "نتوانستیم تغییرات شما را ذخیره کنیم. تغییرات شما هنوز باقی است، پس لطفاً دوباره تلاش کنید."
+  },
+  "components/forum/composer/Composer.tsx": {
+    "cancel": "لغو",
+    "placeholder": "با markdown بنویسید. برای بارگذاری، تصاویر را جای‌گذاری یا رها کنید و برای اشاره به کسی @ را تایپ کنید.",
+    "markdownHint": "قالب‌بندی با Markdown انجام می‌شود. <guide>راهنما را ببینید</guide>"
+  },
+  "components/forum/composer/DatePicker.tsx": {
+    "insertDate": "درج تاریخ",
+    "date": "تاریخ",
+    "timeOptional": "زمان (اختیاری)",
+    "timeZoneHint": "در منطقه‌ی زمانی شما ({{timeZone}}). خوانندگان آن را در منطقه‌ی زمانی خودشان می‌بینند.",
+    "cancel": "لغو",
+    "insert": "درج"
+  },
+  "components/forum/composer/DraftIndicator.tsx": {
+    "saving": "در حال ذخیره‌ی پیش‌نویس…",
+    "saved": "پیش‌نویس ذخیره شد",
+    "error": "پیش‌نویس ذخیره نشد"
+  },
+  "components/forum/composer/EditorBox.tsx": {
+    "markdownTab": "Markdown",
+    "previewTab": "پیش‌نمایش",
+    "layout": "چیدمان",
+    "layouts.split": "کنار هم",
+    "layouts.tabs": "زبانه‌های Markdown و پیش‌نمایش"
+  },
+  "components/forum/composer/EditorHalves.tsx": {
+    "resize": "تغییر اندازه‌ی پیش‌نمایش"
+  },
+  "components/forum/composer/EditorToolbar.tsx": {
+    "formatting": "قالب‌بندی",
+    "formats.bold": "پررنگ",
+    "formats.italic": "مورب",
+    "formats.code": "کد",
+    "formats.link": "پیوند",
+    "formats.quote": "نقل‌قول",
+    "formats.list": "فهرست",
+    "formats.codeBlock": "بلوک کد",
+    "formats.details": "جزئیات",
+    "withShortcut": "{{label}} ({{shortcut}})",
+    "shortcuts.mac": "⌘{{key}}",
+    "shortcuts.other": "Ctrl+{{key}}",
+    "image": "تصویر",
+    "uploadImage": "بارگذاری تصویر",
+    "date": "تاریخ",
+    "insertDate": "درج تاریخ، به‌گونه‌ای که برای هر خواننده در منطقه‌ی زمانی خودش نمایش داده شود"
+  },
+  "components/forum/composer/EmojiMenu.tsx": {
+    "label": "درج ایموجی"
+  },
+  "components/forum/composer/MarkdownEditor.tsx": {
+    "loadFailed": "ویرایشگر بارگذاری نشد.",
+    "tryAgain": "دوباره امتحان کنید"
+  },
+  "components/forum/composer/MarkdownPreview.tsx": {
+    "unavailable": "پیش‌نمایش در دسترس نیست",
+    "placeholder": "نوشته‌ی شما همان‌طور که می‌نویسید اینجا نمایش داده می‌شود."
+  },
+  "components/forum/composer/MentionMenu.tsx": {
+    "label": "اشاره به یک کاربر"
+  },
+  "components/forum/composer/NewThreadFields.tsx": {
+    "title": "عنوان",
+    "titlePlaceholder": "عنوانی گویا اضافه کنید تا زمینه روشن شود",
+    "category": "دسته‌بندی",
+    "track": "مسیر (اختیاری)",
+    "noTrack": "بدون مسیر",
+    "exercise": "تمرین (اختیاری)",
+    "language": "زبان (اختیاری)",
+    "noLanguage": "بدون زبان مشخص"
+  },
+  "components/user-identity/UserCredentials.tsx": {
+    "reputation": "اعتبار"
+  },
+  "hooks/forum/use-answer-toggle.ts": {
+    "saveFailed": "وضعیت حل شدن به‌روزرسانی نشد. لطفاً دوباره تلاش کنید."
+  },
+  "hooks/forum/use-forum-crumbs.ts": {
+    "forum": "انجمن کاربران",
+    "general": "عمومی"
+  },
+  "hooks/forum/use-watch-category.ts": {
+    "saveFailed": "این تغییر اعمال نشد. لطفاً دوباره تلاش کنید."
+  },
+  "hooks/forum/use-watch-thread.ts": {
+    "saveFailed": "این تغییر اعمال نشد. لطفاً دوباره تلاش کنید."
+  },
+  "pages/Forum/Posts/New.tsx": {
+    "loading": "در حال بارگذاری ویرایشگر نوشته"
+  },
+  "pages/Forum/Threads/Index.tsx": {
+    "allThreads": "همه‌ی موضوع‌ها",
+    "general": "عمومی"
+  },
+  "pages/Forum/Threads/New.tsx": {
+    "loading": "در حال بارگذاری ویرایشگر نوشته"
+  },
+  "pages/Moderation/BlockedDomains/Index.tsx": {
+    "heading": "دامنه‌های مسدود",
+    "intro": "کاربرانی که ایمیلشان روی یکی از این دامنه‌هاست نمی‌توانند وارد شوند یا کمک مالی کنند.",
+    "empty": "هیچ دامنه‌ای مسدود نیست.",
+    "blockForm.heading": "مسدود کردن دامنه",
+    "blockForm.domain": "دامنه",
+    "blockForm.placeholder": "example.com",
+    "blockForm.submit": "مسدود کنید",
+    "table.domain": "دامنه",
+    "table.blockedOn": "زمان مسدودسازی",
+    "table.remove": "حذف",
+    "unblock.title": "مسدودسازی {{domain}} متوقف شود؟",
+    "unblock.description": "کاربرانی که ایمیلشان روی این دامنه است دوباره می‌توانند وارد شوند و کمک مالی کنند.",
+    "unblock.confirm": "توقف مسدودسازی"
+  },
+  "pages/Moderation/ReviewPosts/Index.tsx": {
+    "heading": "نوشته‌های در انتظار بررسی",
+    "intro": "این نوشته‌ها توسط طبقه‌بند ما علامت‌گذاری یا گزارش شده‌اند. اگر نوشته‌ای مشکلی ندارد، تأییدش کنید؛ نمایان می‌ماند و گزارش‌هایش رد می‌شوند. اگر خلاف قوانین است، ردش کنید. نوشته‌ی ردشده‌ی انجمن حذف می‌شود و رد کردن اولین نوشته‌ی یک موضوع، کل موضوع را حذف می‌کند. سایر نوشته‌های ردشده فقط به دست اعضای تیم دیده می‌شوند."
+  },
+  "pages/Moderation/ReviewUsers/Index.tsx": {
+    "heading": "کاربران در انتظار بررسی",
+    "intro": "این کاربران توسط طبقه‌بند ما علامت‌گذاری یا گزارش شده‌اند. کاربری که در حالت انتظار است، تا وقتی شما تصمیم بگیرید، همه‌ی نوشته‌هایش به دیگران به‌صورت در انتظار نشان داده می‌شود. اگر واقعی است تأییدش کنید و اگر هرزنامه می‌فرستد یا توهین می‌کند غیرفعالش کنید."
+  },
+  "pages/Moderation/Users/Index.tsx": {
+    "heading": "کاربران متخلف",
+    "intro": "کاربران غیرفعال نمی‌توانند وارد شوند و همه‌ی نوشته‌هایشان از دید دیگران پنهان است. Stripe حساب‌هایی را که <cardTesting>آزمایش کارت</cardTesting> انجام می‌دهند به‌طور خودکار غیرفعال می‌کند.",
+    "disabledUsers.heading": "کاربران غیرفعال",
+    "disabledUsers.empty": "هیچ کاربری غیرفعال نیست.",
+    "recentActions.heading": "اقدام‌های اخیر",
+    "recentActions.empty": "هنوز اقدامی انجام نشده است.",
+    "recentActions.when": "زمان",
+    "recentActions.by": "توسط",
+    "recentActions.action": "اقدام",
+    "recentActions.user": "کاربر",
+    "recentActions.reason": "دلیل",
+    "disableForm.heading": "غیرفعال کردن کاربر",
+    "disableForm.handle": "شناسه",
+    "disableForm.handlePlaceholder": "شناسه‌ی Exercism آن‌ها",
+    "disableForm.reason": "دلیل (اختیاری)",
+    "disableForm.submit": "غیرفعال کردن",
+    "disableForm.confirmTitle": "{{handle}} غیرفعال شود؟",
+    "disableForm.confirmDescription": "نمی‌توانند وارد شوند و هرچه نوشته‌اند پنهان می‌شود.",
+    "table.handle": "شناسه",
+    "table.name": "اسم",
+    "table.lastAction": "آخرین اقدام",
+    "enable.label": "فعال کردن",
+    "enable.title": "{{handle}} فعال شود؟",
+    "enable.description": "می‌توانند دوباره وارد شوند و آنچه نوشته‌اند دوباره نمایش داده می‌شود.",
+    "pagination.label": "صفحه‌های کاربران غیرفعال",
+    "pagination.previous": "قبلی",
+    "pagination.next": "بعدی",
+    "pagination.pageOf": "صفحه‌ی {{current}} از {{total}}"
+  },
+  "utils/forum/api.ts": {
+    "tooFast": "بسیار سریع پیش رفتید. کمی صبر کنید و دوباره امتحان کنید."
+  },
+  "utils/forum/code-blocks.ts": {
+    "copyCode": "کپی کد",
+    "copied": "کپی شد!"
+  },
+  "utils/forum/errors.ts": {
+    "loggedOut": "از حساب کاربری‌تان خارج شده‌اید. لطفاً دوباره وارد شوید و امتحان کنید."
+  },
+  "utils/forum/math.ts": {
+    "tooLong": "عبارت ریاضی می‌تواند حداکثر {{max}} نویسه باشد.",
+    "definesMacro": "عبارت ریاضی نمی‌تواند ماکرو تعریف کند.",
+    "cantDraw": "این عبارت ریاضی قابل رسم نیست: {{error}}"
+  },
+  "utils/forum/post-quotes.ts": {
+    "quoteHead": "{{handle}}:",
+    "goToPost": "رفتن به پست {{handle}}",
+    "resolution": "✓ راه‌حل"
+  },
+  "utils/forum/spoilers.ts": {
+    "spoiler": "اسپویلر"
+  },
+  "utils/forum/users.ts": {
+    "deletedUser": "کاربر حذف‌شده"
+  },
+  "components/forum/post/LikeButton.tsx": {
+    "likeThisPost": "پسندیدن این پست",
+    "unlikeThisPost": "لغو پسندیدن این پست",
+    "saveFailed": "پسندیدن شما ذخیره نشد. لطفاً دوباره تلاش کنید.",
+    "likes_one": "{{count}} پسند",
+    "likes_other": "{{count}} پسند"
+  },
+  "components/forum/post/Post.tsx": {
+    "replyingTo": "در پاسخ به {{name}}",
+    "markedAsTheResolution": "به عنوان راه‌حل علامت‌گذاری شد",
+    "noLongerTheResolution": "دیگر راه‌حل نیست",
+    "moveThisPost": "جابه‌جایی این پست",
+    "openingPostStays": "پست آغازین همراه با رشته‌اش می‌ماند، بنابراین نمی‌تواند جابه‌جا شود"
+  },
+  "components/forum/post/PostActions.tsx": {
+    "markAsTheResolution": "علامت‌گذاری به عنوان راه‌حل",
+    "edit": "ویرایش",
+    "reply": "پاسخ"
+  },
+  "components/forum/post/PostEditedNote.tsx": {
+    "edited": "ویرایش شده <when />"
+  },
+  "components/forum/post/PostModerationNote.tsx": {
+    "forAuthor.awaiting_check": "تا زمانی که این پست بررسی نشود، فقط شما و ناظران می‌توانید آن را ببینید.",
+    "forAuthor.author_disabled": "دیگران این پست را حذف‌شده می‌بینند.",
+    "forAuthor.reported": "این پست نیاز به بررسی دارد",
+    "flaggedForAuthor.title": "این پست علامت‌گذاری شده است",
+    "flaggedForAuthor.body": ". ناظران ما به‌زودی آن را بررسی می‌کنند. تا آن زمان پنهان است.",
+    "forModerators.awaiting_check": "تا زمانی که این پست بررسی نشود، فقط نویسنده‌ی آن و ناظران می‌توانند آن را ببینند.",
+    "forModerators.flagged": "این پست نیاز به بررسی دارد",
+    "forModerators.author_in_purgatory": "این پست نیاز به بررسی دارد",
+    "forModerators.author_disabled": "نویسنده‌ی آن غیرفعال شده است، بنابراین دیگران این پست را حذف‌شده می‌بینند.",
+    "forModerators.reported": "این پست نیاز به بررسی دارد",
+    "approve": "تأیید",
+    "delete": "حذف",
+    "disableUser": "غیرفعال کردن کاربر",
+    "approveUserDialog.title": "{{handle}} تأیید شود؟",
+    "approveUserDialog.description": "این کاربر دیگر بررسی نخواهد شد و همه آنچه نوشته است را خواهند دید.",
+    "approveUserDialog.button": "تأیید کاربر",
+    "deletePost.title": "این پست حذف شود؟",
+    "deletePost.description": "این پست از رشته حذف می‌شود. این کار قابل بازگشت نیست.",
+    "deletePost.button": "حذف پست",
+    "deleteOpeningPost.title": "این پست حذف شود؟",
+    "deleteOpeningPost.description": "این پست آغازگر رشته است. رشته و پاسخ‌هایش باقی می‌مانند و این پست نشان می‌دهد «این پست حذف شده است». این کار قابل بازگشت نیست.",
+    "deleteOpeningPost.button": "حذف پست",
+    "deleteOpeningPostAndThread.title": "این پست حذف شود؟",
+    "deleteOpeningPostAndThread.description": "این پست آغازگر رشته است و پاسخ دیگری در آن نیست که دیگران ببینند، بنابراین رشته هم همراه با آن حذف می‌شود. این کار قابل بازگشت نیست.",
+    "deleteOpeningPostAndThread.button": "حذف پست",
+    "disableUserDialog.title": "{{handle}} غیرفعال شود؟",
+    "disableUserDialog.description": "این کاربر دیگر نمی‌تواند وارد شود و همه‌ی آنچه نوشته است پنهان می‌شود.",
+    "disableUserDialog.button": "غیرفعال کردن کاربر",
+    "approveFailed": "نتوانستیم {{handle}} را تأیید کنیم. لطفاً دوباره تلاش کنید.",
+    "deleteFailed": "نتوانستیم این پست را حذف کنیم. لطفاً دوباره تلاش کنید.",
+    "postDeleted": "پست حذف شد.",
+    "threadDeleted": "موضوع حذف شد.",
+    "decideFailed": "نتوانستیم آن تصمیم را ذخیره کنیم. لطفاً دوباره تلاش کنید.",
+    "disableFailed": "نتوانستیم {{handle}} را غیرفعال کنیم. لطفاً دوباره تلاش کنید."
+  },
+  "components/forum/search/AdvancedSearch.tsx": {
+    "yourThreads.watching": "موضوع‌هایی که دنبال می‌کنم",
+    "category": "دسته‌بندی",
+    "allCategories": "همه‌ی دسته‌بندی‌ها",
+    "track": "مسیر",
+    "anyTrack": "هر مسیر",
+    "exercise": "تمرین",
+    "anyExercise": "هر تمرین",
+    "postedBy": "ارسال‌شده توسط",
+    "handle": "نام کاربری",
+    "status": "وضعیت",
+    "statuses.any": "هر وضعیت",
+    "statuses.open": "باز",
+    "statuses.locked": "قفل‌شده",
+    "statuses.resolved": "حل‌شده",
+    "statuses.unresolved": "حل‌نشده",
+    "statuses.noreplies": "بدون پاسخ",
+    "sortBy": "مرتب‌سازی بر اساس",
+    "orders.relevance": "مرتبط‌ترین",
+    "orders.latest": "آخرین فعالیت",
+    "orders.oldest": "قدیمی‌ترین ابتدا",
+    "orders.likes": "محبوب‌ترین",
+    "orders.views": "پربازدیدترین",
+    "postedAfter": "ارسال‌شده پس از",
+    "postedBefore": "ارسال‌شده پیش از",
+    "minPosts": "حداقل این تعداد پست",
+    "yourThreads.label": "موضوع‌های شما",
+    "yourThreads.posted": "موضوع‌هایی که در آن‌ها پست داده‌ام",
+    "yourThreads.started": "موضوع‌هایی که شروع کرده‌ام"
+  },
+  "components/forum/search/FilterFields.tsx": {
+    "loadingFilters": "در حال بارگذاری فیلترها",
+    "failed": "نتوانستیم فیلترها را بارگذاری کنیم.",
+    "tryAgain": "دوباره امتحان کنید"
+  },
+  "components/forum/search/QuickSearch.tsx": {
+    "label": "جستجو در انجمن",
+    "placeholder": "جستجو در همه‌ی موضوع‌ها",
+    "filters": "فیلترها",
+    "clear": "پاک کردن",
+    "search": "جستجو"
+  },
+  "components/forum/search/SearchBox.tsx": {
+    "search": "جستجو",
+    "clear": "پاک کردن جستجو",
+    "filters": "فیلترها"
+  },
+  "components/forum/search/SearchBubbles.tsx": {
+    "filters": "فیلترها",
+    "thisCategory": "این دسته",
+    "remove": "حذف {{label}}"
+  },
+  "components/forum/search/SearchForm.tsx": {
+    "label": "جستجو برای",
+    "placeholder": "جستجو در موضوع‌ها و پست‌ها",
+    "search": "جستجو",
+    "showAdvanced": "جستجوی پیشرفته",
+    "hideAdvanced": "پنهان کردن جستجوی پیشرفته"
+  },
+  "components/forum/search/SearchHelp.tsx": {
+    "title": "نکات جستجو",
+    "intro": "این‌ها را با کلمه یا بدون کلمه در کادر جستجو بنویسید. برای یک عبارت آن را داخل گیومه بگذارید، برای هر یک از دو کلمه از <code>{{or}}</code> و برای کنار گذاشتن یک کلمه از <code>-word</code> استفاده کنید.",
+    "examples.or2": "{{a}} یا {{b}}",
+    "examples.or3": "{{a}}، {{b}} یا {{c}}",
+    "examples.or5": "{{a}}، {{b}}، {{c}}، {{d}} یا {{e}}",
+    "meanings.user": "پست‌های یک کاربر",
+    "meanings.started": "موضوع‌هایی که یک کاربر شروع کرده است",
+    "meanings.category": "یک دسته، یا یک زیردسته زیر دسته‌ی والدش",
+    "meanings.track": "یک مسیر، یا موضوع‌هایی بدون مسیر",
+    "meanings.exercise": "یک تمرین",
+    "meanings.locale": "یک زبان، برای موضوع‌های ترجمه",
+    "meanings.status": "وضعیت موضوع",
+    "meanings.pinned": "موضوع‌های سنجاق‌شده",
+    "meanings.where": "فقط عنوان‌ها، پست‌های آغازین یا پاسخ‌ها",
+    "meanings.images": "پست‌های دارای تصویر",
+    "meanings.counts": "تعدادها",
+    "meanings.dates": "یک سال، یک ماه، یک روز یا چند روز پیش. {{after}} از ابتدای آن بازه شروع می‌کند و {{before}} همان‌جا متوقف می‌شود.",
+    "meanings.yours": "پست‌ها و موضوع‌های خودتان (در حالت وارد‌شده)",
+    "meanings.order": "ترتیب نتایج"
+  },
+  "components/forum/search/SearchModal.tsx": {
+    "title": "جستجو در انجمن",
+    "close": "بستن",
+    "label": "جستجو برای",
+    "placeholder": "جستجو در موضوع‌ها و پست‌ها"
+  },
+  "components/moderation/Reason.tsx": {
+    "source.classifier": "طبقه‌بند",
+    "source.system": "سیستم",
+    "reporterWithReason": "<profile>{{handle}}</profile>: {{reason}}",
+    "history": "{{reports}}، {{dismissed}}",
+    "reports_one": "{{formattedCount}} گزارش",
+    "reports_other": "{{formattedCount}} گزارش",
+    "dismissed": "{{formattedCount}} رد شده",
+    "noneDismissed": "هیچ‌کدام رد نشده",
+    "verdicts.spam": "اسپم",
+    "verdicts.abuse": "آزار و اذیت",
+    "verdicts.inappropriate": "نامناسب",
+    "verdicts.offtopic": "خارج از موضوع",
+    "verdicts.flagged": "علامت‌خورده",
+    "verdictWithScore": "{{verdict}}، {{percentage}}%",
+    "source.report": "گزارش"
+  },
+  "components/moderation/UserCard.tsx": {
+    "inPurgatory": "در برزخ",
+    "flagged": "علامت‌خورده",
+    "inPurgatorySince": "در برزخ، <since/>",
+    "flaggedSince": "علامت‌خورده، <since/>",
+    "stats.joined": "عضویت",
+    "stats.trust": "اعتماد",
+    "stats.reputation": "اعتبار",
+    "stats.posts": "پست",
+    "trustLevels.untrusted": "غیرقابل‌اعتماد",
+    "trustLevels.maturing": "در حال بلوغ",
+    "trustLevels.trusted": "قابل‌اعتماد",
+    "otherRecentPosts_one": "{{formattedCount}} پست اخیر دیگر",
+    "otherRecentPosts_other": "{{formattedCount}} پست اخیر دیگر",
+    "moderationHistory": "تاریخچه‌ی نظارت",
+    "historyEntry": "<date/>: {{description}} توسط {{actor}}",
+    "approve.label": "تأیید دائمی کاربر",
+    "approve.title": "{{handle}} تأیید شود؟",
+    "approve.description": "دیگر بررسی نخواهند شد.",
+    "disable.label": "غیرفعال کردن کاربر",
+    "disable.title": "{{handle}} غیرفعال شود؟",
+    "disable.description": "نمی‌توانند وارد شوند و همه‌ی نوشته‌هایشان پنهان خواهد شد.",
+    "dismiss": "رد کردن علامت",
+    "whatTriggeredTheReview": "چه چیزی باعث این بررسی شد",
+    "somethingTheyWrote": "یکی از نوشته‌هایشان",
+    "posted": "ارسال‌شده در <date/>",
+    "blockedByClassifier": "ارسال توسط طبقه‌بند ما مسدود شد."
+  },
+  "components/forum/post/DeletePostButton.tsx": {
+    "thread.description": "حذف پست آغازین، کل موضوع را حذف می‌کند. این کار قابل بازگشت نیست.",
+    "thread.button": "حذف موضوع",
+    "threadWithReplies.title": "این موضوع حذف شود؟",
+    "threadWithReplies.description": "حذف پست آغازین، کل موضوع را حذف می‌کند. همه‌ی پاسخ‌های آن نیز حذف می‌شوند. این کار قابل بازگشت نیست.",
+    "threadWithReplies.button": "حذف موضوع و پاسخ‌ها",
+    "othersOpeningPost.title": "این پست حذف شود؟",
+    "othersOpeningPost.description": "موضوع و پاسخ‌هایش باقی می‌مانند و روی پست نوشته می‌شود «این پست حذف شده است». این کار قابل بازگشت نیست.",
+    "othersOpeningPost.button": "حذف پست",
+    "othersOpeningPostDeletesThread.title": "این پست حذف شود؟",
+    "othersOpeningPostDeletesThread.description": "هیچ‌کس دیگری پاسخ قابل مشاهده‌ای ندارد، بنابراین موضوع هم همراه آن حذف می‌شود. این کار قابل بازگشت نیست.",
+    "othersOpeningPostDeletesThread.button": "حذف پست",
+    "delete": "حذف",
+    "deleteFailed": "حذف آن ممکن نشد. لطفاً دوباره تلاش کنید.",
+    "postDeleted": "پست حذف شد.",
+    "threadDeleted": "گفتگو حذف شد.",
+    "reply.title": "این پست حذف شود؟",
+    "reply.description": "این کار پست را از گفتگو حذف می‌کند و قابل بازگشت نیست.",
+    "reply.button": "حذف پست",
+    "openingPost.title": "این پست حذف شود؟",
+    "openingPost.description": "گفتگو و پاسخ‌هایش باقی می‌مانند و در جای پست شما نوشته می‌شود «این پست حذف شده است». این کار قابل بازگشت نیست.",
+    "openingPost.button": "حذف پست",
+    "thread.title": "این گفتگو حذف شود؟"
+  },
+  "components/forum/post/EditView.tsx": {
+    "editedBy": "ویرایش‌شده به دست <strong>{{handle}}</strong> <when />",
+    "edits": "ویرایش‌ها",
+    "older": "ویرایش قدیمی‌تر",
+    "newer": "ویرایش جدیدتر",
+    "position": "ویرایش {{number}} از {{total}}",
+    "version": "نسخه‌ی {{number}}",
+    "currentVersion": "نسخه‌ی {{number}} (فعلی)"
+  },
+  "components/forum/post/FlagButton.tsx": {
+    "youFlaggedThisPost": "شما این پست را گزارش کردید",
+    "flagForAModerator": "گزارش برای ناظر",
+    "thanksTitle": "پست گزارش شد",
+    "thanks": ". ممنون، ناظران ما آن را بررسی می‌کنند."
+  },
+  "components/forum/post/FlagModal.tsx": {
+    "title": "این پست گزارش شود؟",
+    "description": "تا وقتی ناظر آن را بررسی کند، پنهان می‌شود. نمی‌توانید این کار را بازگردانید.",
+    "sending": "در حال ارسال…",
+    "flagPost": "گزارش پست",
+    "whatsWrong": "چه ایرادی دارد؟",
+    "reasons.spam": "هرزنامه یا تبلیغات",
+    "reasons.rude": "بی‌ادبانه یا توهین‌آمیز",
+    "reasons.offTopic": "خارج از موضوع یا در جای نامناسب",
+    "reasons.other": "موردی دیگر",
+    "moreInfo": "اطلاعات بیشتر",
+    "moreInfoOptional": "اطلاعات بیشتر (اختیاری)",
+    "detailsPlaceholder": "هر نکته‌ای که به ناظر کمک کند",
+    "sendFailed": "نتوانستیم گزارش شما را ارسال کنیم. لطفاً دوباره امتحان کنید."
+  },
+  "components/forum/post/HiddenPostPlaceholder.tsx": {
+    "beingCheckedTitle": "پست پنهان شد",
+    "beingChecked": ". این پست تا زمانی که ناظران بررسی‌اش کنند پنهان شده است.",
+    "deleted": "این پست حذف شده است",
+    "deleteThread": "حذف موضوع"
+  },
+  "components/forum/thread/ModeratorControls.tsx": {
+    "movePosts": "انتقال پست‌ها",
+    "stopChoosingPosts": "پایان انتخاب پست‌ها",
+    "deleteThread": "حذف موضوع",
+    "saveFailed": "نتوانستیم آن را ذخیره کنیم. لطفاً دوباره تلاش کنید.",
+    "title": "کنترل‌های ناظر",
+    "postsToCheck_one": "{{formattedCount}} پست علامت‌گذاری شده است",
+    "postsToCheck_other": "{{formattedCount}} پست علامت‌گذاری شده‌اند",
+    "category": "دسته‌بندی",
+    "track": "مسیر",
+    "noTrack": "بدون مسیر",
+    "exercise": "تمرین",
+    "language": "زبان",
+    "noLanguage": "بدون زبان مشخص",
+    "thread": "موضوع",
+    "locked": "قفل‌شده",
+    "lockedHint": "هیچ‌کس نمی‌تواند پاسخ دهد",
+    "pinned": "سنجاق‌شده",
+    "pinnedHint": "در بالای دسته‌بندی خود",
+    "posts": "پست‌ها"
+  },
+  "components/forum/thread/MovePostsBar.tsx": {
+    "region": "انتقال پست‌ها",
+    "choosePosts": "پست‌هایی را که می‌خواهید منتقل کنید انتخاب کنید",
+    "chosen_one": "{{formattedCount}} پست انتخاب شد",
+    "chosen_other": "{{formattedCount}} پست انتخاب شد",
+    "cancel": "لغو",
+    "move": "انتقال…"
+  },
+  "components/forum/thread/MovePostsModal.tsx": {
+    "moveFailed": "نتوانستیم پست‌ها را منتقل کنیم. لطفاً دوباره تلاش کنید.",
+    "from": "از «{{title}}»",
+    "movePosts_one": "انتقال {{formattedCount}} پست",
+    "movePosts_other": "انتقال {{formattedCount}} پست",
+    "postsToMove": "پست‌هایی که باید منتقل شوند",
+    "moveThemTo": "انتقال آن‌ها به",
+    "newThread": "یک موضوع تازه",
+    "newThreadHint": "با اولین پستی که انتخاب کردید شروع می‌شود.",
+    "existingThread": "یک موضوع موجود",
+    "existingThreadHint": "بر اساس تاریخ، در انتهای آن قرار می‌گیرند.",
+    "title": "عنوان",
+    "titlePlaceholder": "یک عنوان گویا اضافه کنید تا زمینه روشن شود",
+    "category": "دسته‌بندی",
+    "cancel": "لغو",
+    "moving": "در حال انتقال…",
+    "thread": "موضوع",
+    "searchPlaceholder": "جست‌وجوی موضوع با عنوانش",
+    "noMatches": "موردی یافت نشد",
+    "threads": "موضوع‌ها",
+    "movingTo": "انتقال به <strong>{{title}}</strong>"
+  },
+  "components/forum/thread/QuoteSelection.tsx": {
+    "selectedText": "متن انتخاب‌شده",
+    "quote": "نقل‌قول",
+    "copyQuote": "کپی نقل‌قول",
+    "share": "اشتراک‌گذاری",
+    "quoteCopied": "نقل‌قول کپی شد.",
+    "linkCopied": "پیوند این پست کپی شد."
+  },
+  "components/forum/thread/ThreadGlance.tsx": {
+    "title": "نگاهی گذرا به موضوع",
+    "locked": "این موضوع قفل شده است",
+    "track": "مسیر:",
+    "language": "زبان:"
+  },
+  "components/forum/thread/ThreadNumbers.tsx": {
+    "posts_one": "پست",
+    "posts_other": "پست",
+    "views_one": "بازدید",
+    "views_other": "بازدید",
+    "likes_one": "پسند",
+    "likes_other": "پسند",
+    "watching_one": "دنبال‌کننده",
+    "watching_other": "دنبال‌کننده"
+  },
+  "components/forum/composer/NewThreadModal.tsx": {
+    "label": "گفتگوی جدید",
+    "loading": "در حال بارگذاری کادر نوشتن"
+  },
+  "components/forum/composer/ReplyDock.tsx": {
+    "editLabel": "ویرایش پست",
+    "replyLabel": "کادر نوشتن پاسخ",
+    "resize": "تغییر اندازه‌ی کادر نوشتن",
+    "loadingDraft": "در حال بارگذاری پیش‌نویس",
+    "discardEdit.title": "تغییراتتان در این پست دور ریخته شود؟",
+    "discardEdit.description": "تغییراتتان در این پست از دست می‌رود.",
+    "discardEdit.button": "دور ریختن تغییرات"
+  },
+  "components/forum/layout/Breadcrumbs.tsx": {
+    "breadcrumb": "مسیر راهبری"
+  },
+  "components/forum/layout/ForumLayout.tsx": {
+    "communityForum": "انجمن کاربران"
+  },
+  "components/forum/layout/NewThreadLink.tsx": {
+    "startNewThread": "شروع گفتگوی جدید"
+  },
+  "components/forum/post/AnswerBox.tsx": {
+    "resolvedBy": "حل‌شده توسط <strong>{{handle}}</strong>",
+    "resolved": "حل‌شده",
+    "markedAsResolvedBy": "راه‌حل توسط {{handle}} علامت زده شد",
+    "goToTheResolution": "رفتن به راه‌حل"
+  },
+  "components/forum/post/AnswerTag.tsx": {
+    "markedAsTheResolution": "به‌عنوان راه‌حل علامت خورده است",
+    "unmarkLabel": "به‌عنوان راه‌حل علامت خورده است. علامت راه‌حل بودن را بردارید",
+    "unmarkAsResolution": "برداشتن علامت راه‌حل",
+    "noLongerTheResolution": "دیگر راه‌حل نیست"
+  },
+  "components/forum/post/CopyLinkButton.tsx": {
+    "copyLink": "کپی لینک",
+    "copyLinkToPost": "کپی لینک این پست",
+    "linkCopied": "لینک کپی شد!"
+  },
+  "components/forum/thread/ThreadTimeline.tsx": {
+    "startedIt": "<strong>{{handle}}</strong> آن را آغاز کرد",
+    "replied": "<strong>{{handle}}</strong> پاسخ داد",
+    "repliesFromPeople": "{{replies}} از {{people}}",
+    "replies_one": "{{formattedCount}} پاسخ",
+    "replies_other": "{{formattedCount}} پاسخ",
+    "people_one": "{{formattedCount}} نفر",
+    "people_other": "{{formattedCount}} نفر",
+    "moreReplies_one": "{{formattedCount}} پاسخ دیگر",
+    "moreReplies_other": "{{formattedCount}} پاسخ دیگر"
+  },
+  "components/forum/thread/ThreadView.tsx": {
+    "postBeingChecked": "نوشته‌ای در حال بررسی",
+    "deletedPost": "نوشته‌ی حذف‌شده",
+    "posts": "نوشته‌ها",
+    "replyToThisThread": "به این موضوع پاسخ دهید",
+    "locked": "این موضوع قفل شده است",
+    "lockedForModerators": "این موضوع قفل شده است. فقط ناظم‌ها می‌توانند به آن پاسخ دهند."
+  },
+  "components/forum/thread/ThreadWatchToggle.tsx": {
+    "watchThisThread": "دنبال کردن این موضوع",
+    "watchingThread": "در حال دنبال کردن موضوع",
+    "tipWatching": "شما این موضوع را دنبال می‌کنید. برای توقف دنبال کردن کلیک کنید.",
+    "tipNotWatching": "شما این موضوع را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید."
+  },
+  "components/forum/thread/UnwatchModal.tsx": {
+    "thread.title": "ایمیل‌های مربوط به این موضوع متوقف شود؟",
+    "thread.description": "دیگر درباره‌ی نوشته‌های تازه در این موضوع برایتان ایمیل نمی‌فرستیم.",
+    "thread.unwatched": "دیگر هیچ ایمیلی درباره‌ی این موضوع دریافت نخواهید کرد.",
+    "category.title": "ایمیل‌های مربوط به موضوع‌های تازه در «{{categoryName}}» متوقف شود؟",
+    "category.description": "دیگر وقتی کسی موضوعی در «{{categoryName}}» شروع می‌کند برایتان ایمیل نمی‌فرستیم.",
+    "category.unwatched": "دیگر هیچ ایمیلی درباره‌ی موضوع‌های تازه در «{{categoryName}}» دریافت نخواهید کرد.",
+    "unwatch": "توقف دنبال کردن",
+    "keepWatching": "ادامه‌ی دنبال کردن",
+    "invalidLink": "این پیوند توقف دنبال کردن منقضی شده یا معتبر نیست.",
+    "failed": "نتوانستیم ایمیل‌ها را متوقف کنیم. لطفاً دوباره تلاش کنید."
+  },
+  "components/forum/threads/CategoryCard.tsx": {
+    "unreadOrNew": "{{count}} خوانده‌نشده یا تازه"
+  },
+  "components/forum/threads/CategoryCards.tsx": {
+    "categories": "دسته‌ها",
+    "allThreads": "همه‌ی موضوع‌ها",
+    "showingAllThreads": "نمایش همه‌ی موضوع‌ها",
+    "allThreadsDescription": "همه‌چیز، ابتدا تازه‌ترین فعالیت.",
+    "areaOf": "حوزه‌ی {{category}}",
+    "allAreas": "همه‌ی حوزه‌ها",
+    "track": "مسیر",
+    "anyTrack": "هر مسیری",
+    "language": "زبان",
+    "anyLanguage": "هر زبانی"
+  },
+  "components/forum/threads/CategoryWatchToggle.tsx": {
+    "category.label": "دنبال کردن این دسته",
+    "category.watching": "در حال دنبال کردن دسته",
+    "category.tipWatching": "شما این دسته را دنبال می‌کنید. برای توقف دنبال کردن کلیک کنید.",
+    "category.tipNotWatching": "شما این دسته را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید.",
+    "area.label": "دنبال کردن این بخش",
+    "area.watching": "در حال دنبال کردن بخش",
+    "area.tipWatching": "شما این بخش را دنبال می‌کنید. برای توقف دنبال کردن کلیک کنید.",
+    "area.tipNotWatching": "شما این بخش را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید.",
+    "area.tipWatchingParent": "شما همه‌ی بخش‌های {{category}} را دنبال می‌کنید"
+  },
+  "components/forum/threads/ThreadList.tsx": {
+    "activity": "فعالیت",
+    "threads": "موضوع‌ها",
+    "thread": "موضوع",
+    "people": "افراد",
+    "replies": "پاسخ‌ها",
+    "views": "بازدیدها"
+  },
+  "components/forum/threads/ThreadListTabs.tsx": {
+    "sortThreads": "مرتب‌سازی موضوع‌ها",
+    "latest": "جدیدترین",
+    "top": "برترین",
+    "unread": "خوانده‌نشده",
+    "new": "جدید"
+  },
+  "components/forum/threads/ThreadRow.tsx": {
+    "pinned": "سنجاق‌شده",
+    "locked": "قفل‌شده",
+    "startedBy": "شروع‌شده توسط {{handle}}",
+    "replies_one": "<value>{{formattedCount}}</value><label> پاسخ</label>",
+    "replies_other": "<value>{{formattedCount}}</value><label> پاسخ</label>",
+    "views_one": "<value>{{formattedCount}}</value><label> بازدید</label>",
+    "views_other": "<value>{{formattedCount}}</value><label> بازدید</label>",
+    "lastPostBy": "آخرین پست توسط {{handle}}"
+  },
+  "components/forum/threads/ThreadStateMarker.tsx": {
+    "new": "جدید",
+    "unreadPosts_one": "{{count}} پست خوانده‌نشده",
+    "unreadPosts_other": "{{count}} پست خوانده‌نشده"
+  },
+  "components/moderation/ConfirmDialog.tsx": {
+    "cancel": "لغو"
+  },
+  "components/moderation/ContextLink.tsx": {
+    "viewInContext": "مشاهده در زمینه"
+  },
+  "components/moderation/PostCard.tsx": {
+    "postedAndFlagged": "ارسال‌شده <posted/>، علامت‌گذاری‌شده <flagged/>",
+    "whyItWasFlagged": "دلیل علامت‌گذاری",
+    "approve": "تأیید پست",
+    "reject": "رد پست",
+    "rejectTitle": "این پست رد شود؟",
+    "cancel": "لغو",
+    "disable.label": "غیرفعال کردن کاربر",
+    "disable.title": "{{handle}} غیرفعال شود؟",
+    "disable.description": "این کاربر نمی‌تواند وارد شود و همه‌ی نوشته‌هایش پنهان می‌شود.",
+    "rejectConsequence.hidden": "فقط کارکنان آن را می‌بینند.",
+    "rejectConsequence.deleted": "حذف می‌شود. این کار قابل بازگشت نیست.",
+    "rejectConsequence.openingPostCleared": "این پست آغازین است. پاسخ‌ها باقی می‌مانند و نوشته می‌شود: «این پست حذف شده است». این کار قابل بازگشت نیست.",
+    "rejectConsequence.threadDeleted": "هیچ‌کس دیگری به این پست آغازین پاسخ نداده است، بنابراین کل موضوع حذف می‌شود. این کار قابل بازگشت نیست."
+  },
+  "components/moderation/Queue.tsx": {
+    "empty.post": "هیچ پستی نیاز به بررسی ندارد.",
+    "empty.user": "هیچ کاربری نیاز به بررسی ندارد.",
+    "stepThrough.post": "پست‌ها را یکی‌یکی مرور کنید",
+    "stepThrough.user": "کاربران را یکی‌یکی مرور کنید",
+    "previous.post": "پست قبلی",
+    "previous.user": "کاربر قبلی",
+    "next.post": "پست بعدی",
+    "next.user": "کاربر بعدی",
+    "position": "{{current}} از {{total}}"
+  },
+  "components/forum/search/SearchModalResults.tsx": {
+    "start.title": "جستجو در موضوع‌ها و پست‌ها",
+    "start.text": "چند کلمه بنویسید یا چند فیلتر انتخاب کنید.",
+    "failed": "بارگذاری نتایج ممکن نشد.",
+    "tryAgain": "دوباره تلاش کنید",
+    "results_one": "{{formattedCount}} نتیجه",
+    "results_other": "{{formattedCount}} نتیجه",
+    "noMatches.title": "هیچ نتیجه‌ای پیدا نشد",
+    "noMatches.text": "کلمات یا فیلترهای کمتری را امتحان کنید.",
+    "searching": "در حال جستجو",
+    "showMore": "نمایش بیشتر"
+  },
+  "components/forum/search/SearchView.tsx": {
+    "title": "جستجو در انجمن",
+    "intro": "چیزی بنویسید تا موضوع‌ها و پست‌ها را جستجو کنید، یا از جستجوی پیشرفته برای فیلتر کردن آن‌ها استفاده کنید.",
+    "noMatches.title": "هیچ نتیجه‌ای پیدا نشد",
+    "noMatches.text": "کلمات یا فیلترهای کمتری را امتحان کنید.",
+    "results_one": "{{formattedCount}} نتیجه",
+    "results_other": "{{formattedCount}} نتیجه"
+  },
+  "components/forum/thread/DeleteThreadButton.tsx": {
+    "title": "این موضوع حذف شود؟",
+    "description": "کل موضوع حذف خواهد شد. این کار قابل بازگشت نیست.",
+    "descriptionWithReplies": "کل موضوع حذف خواهد شد. همه‌ی پاسخ‌های آن هم حذف خواهند شد. این کار قابل بازگشت نیست.",
+    "confirm": "حذف موضوع",
+    "confirmWithReplies": "حذف موضوع و پاسخ‌ها",
+    "deleted": "موضوع حذف شد.",
+    "deleteFailed": "حذف آن ممکن نشد. لطفاً دوباره تلاش کنید."
+  },
+  "components/forum/thread/ExerciseLink.tsx": {
+    "trackExercise": "تمرین {{track}}",
+    "open": "باز کردن <arrow>→</arrow>"
+  },
+  "components/forum/post/PostRevisionsModal.tsx": {
+    "title": "تاریخچه‌ی ویرایش پست #{{number}}",
+    "loadFailed": "نتوانستیم تاریخچه‌ی ویرایش را بارگذاری کنیم.",
+    "tryAgain": "دوباره تلاش کنید",
+    "loading": "در حال بارگذاری نسخه‌ها",
+    "empty": "هیچ نسخه‌ی قبلی برای نمایش وجود ندارد.",
+    "close": "بستن",
+    "explainer": "ببینید در هر ویرایش چه چیزی تغییر کرده است. متن حذف‌شده قرمز است و متن افزوده‌شده سبز است."
+  },
+  "components/forum/threads/EmptyThreads.tsx": {
+    "logIn": "ورود",
+    "signUp": "ثبت‌نام",
+    "signedOut.unread.title": "برای دیدن موضوع‌های خوانده‌نشده وارد شوید",
+    "signedOut.unread.text": "خوانده‌های شما را پیگیری می‌کنیم و پاسخ‌های تازه را نشان می‌دهیم.",
+    "signedOut.new.title": "برای دیدن موارد جدید وارد شوید",
+    "signedOut.new.text": "اینجا موضوع‌هایی را نشان می‌دهد که از آخرین بازدید شما شروع شده‌اند.",
+    "signedOut.mine.title": "برای دیدن موضوع‌های خود وارد شوید",
+    "signedOut.mine.text": "موضوع‌هایی که شروع می‌کنید، به آن‌ها پاسخ می‌دهید یا دنبال می‌کنید اینجا نمایش داده می‌شوند تا یافتن دوباره‌شان آسان باشد.",
+    "empty.mine.title": "هیچ‌یک از موضوع‌های شما اینجا نیست",
+    "empty.mine.text": "در فیلتر گزینه‌ی دیگری را امتحان کنید، یا زبانه یا دسته‌ی دیگری را انتخاب کنید.",
+    "empty.resolved.title": "هیچ موضوع حل‌شده‌ای اینجا نیست",
+    "empty.resolved.text": "در فیلتر گزینه‌ی دیگری را امتحان کنید، یا زبانه یا دسته‌ی دیگری را انتخاب کنید.",
+    "empty.unresolved.title": "هیچ موضوع حل‌نشده‌ای اینجا نیست",
+    "empty.unresolved.text": "در فیلتر گزینه‌ی دیگری را امتحان کنید، یا زبانه یا دسته‌ی دیگری را انتخاب کنید.",
+    "empty.unread.title": "همه‌چیز را خوانده‌اید",
+    "empty.unread.text": "هیچ نوشته‌ی خوانده‌نشده‌ای در موضوع‌هایی که خوانده‌اید وجود ندارد.",
+    "empty.new.title": "هنوز چیز جدیدی نیست",
+    "empty.new.text": "از آخرین بازدید شما هیچ موضوع جدیدی وجود ندارد.",
+    "empty.none.title": "هنوز هیچ موضوعی اینجا نیست",
+    "empty.none.text": "اولین نفری باشید که موضوعی را شروع می‌کند."
+  },
+  "components/forum/threads/ThreadFilterMenu.tsx": {
+    "filter": "فیلتر",
+    "filterOn": "فیلتر، {{count}} فعال",
+    "startedByMe": "شروع‌شده توسط من",
+    "involved": "مشارکت داشته‌ام",
+    "watching": "دنبال می‌کنم",
+    "unresolved": "حل‌نشده",
+    "resolved": "حل‌شده",
+    "clear": "پاک کردن"
   }
 }
