@@ -2231,7 +2231,12 @@
     "successMessage.updatedPreferences": "你的偏好设置已更新",
     "successMessage.alt": "成功",
     "mentoring.title": "指导",
-    "product.title": "产品"
+    "product.title": "产品",
+    "mentor.title": "指导（作为导师）",
+    "student.title": "指导（作为学员）",
+    "achievements.title": "成就",
+    "misc.title": "其他",
+    "errorMessage": "无法保存你的偏好设置，请重试。"
   },
   "components/modals/Modal.tsx": {
     "modal.closeModal": "关闭弹窗"

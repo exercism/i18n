@@ -163,7 +163,12 @@
     "successMessage.alt": "نجاح",
     "mentoring.title": "الإرشاد",
     "product.title": "المنتج",
-    "formButton.changePreferences": "تغيير التفضيلات"
+    "formButton.changePreferences": "تغيير التفضيلات",
+    "mentor.title": "الإرشاد (بصفتك مرشدًا)",
+    "student.title": "الإرشاد (بصفتك طالبًا)",
+    "achievements.title": "الإنجازات",
+    "misc.title": "متفرقات",
+    "errorMessage": "تعذّر حفظ تفضيلك. يُرجى المحاولة مرة أخرى."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "حذف الملف الشخصي؟",

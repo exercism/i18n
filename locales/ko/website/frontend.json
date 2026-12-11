@@ -1760,7 +1760,12 @@
     "successMessage.alt": "성공",
     "mentoring.title": "멘토링",
     "product.title": "제품",
-    "formButton.changePreferences": "설정 변경"
+    "formButton.changePreferences": "설정 변경",
+    "mentor.title": "멘토링 (멘토로서)",
+    "student.title": "멘토링 (멘티로서)",
+    "achievements.title": "업적",
+    "misc.title": "기타",
+    "errorMessage": "설정을 저장하지 못했어요. 다시 시도해 주세요."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "프로필을 삭제할까요?",

@@ -148,7 +148,12 @@
     "successMessage.alt": "成功",
     "mentoring.title": "メンタリング",
     "product.title": "プロダクト",
-    "formButton.changePreferences": "設定を変更"
+    "formButton.changePreferences": "設定を変更",
+    "mentor.title": "メンタリング（メンターとして）",
+    "student.title": "メンタリング（学習者として）",
+    "achievements.title": "実績",
+    "misc.title": "その他",
+    "errorMessage": "設定を保存できませんでした。もう一度お試しください。"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "プロフィールを削除しますか？",

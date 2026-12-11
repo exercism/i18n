@@ -2477,7 +2477,12 @@
     "product.title": "Προϊόν",
     "formButton.changePreferences": "Άλλαξε τις προτιμήσεις",
     "successMessage.updatedPreferences": "Οι προτιμήσεις σου ενημερώθηκαν",
-    "successMessage.alt": "Επιτυχία"
+    "successMessage.alt": "Επιτυχία",
+    "mentor.title": "Καθοδήγηση (ως μέντορας)",
+    "student.title": "Καθοδήγηση (ως μαθητής)",
+    "achievements.title": "Επιτεύγματα",
+    "misc.title": "Διάφορα",
+    "errorMessage": "Δεν ήταν δυνατή η αποθήκευση της προτίμησής σου. Δοκίμασε ξανά."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Διαγραφή προφίλ;",

@@ -2625,7 +2625,12 @@
     "product.title": "Продукт",
     "formButton.changePreferences": "Змінити налаштування",
     "successMessage.updatedPreferences": "Ваші налаштування оновлено",
-    "successMessage.alt": "Успіх"
+    "successMessage.alt": "Успіх",
+    "mentor.title": "Наставництво (як наставник)",
+    "student.title": "Наставництво (як учень)",
+    "achievements.title": "Досягнення",
+    "misc.title": "Інше",
+    "errorMessage": "Не вдалося зберегти налаштування. Спробуйте ще раз."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Видалити профіль?",

@@ -2293,7 +2293,12 @@
     "product.title": "Producto",
     "formButton.changePreferences": "Cambiar preferencias",
     "successMessage.updatedPreferences": "Tus preferencias se han actualizado",
-    "successMessage.alt": "Correcto"
+    "successMessage.alt": "Correcto",
+    "mentor.title": "Mentoría (como mentor)",
+    "student.title": "Mentoría (como estudiante)",
+    "achievements.title": "Logros",
+    "misc.title": "Varios",
+    "errorMessage": "No se ha podido guardar tu preferencia. Vuelve a intentarlo."
   },
   "components/modals/TaskHintsModal.tsx": {
     "taskHintsModal.hintsAndTips": "Pistas y consejos"

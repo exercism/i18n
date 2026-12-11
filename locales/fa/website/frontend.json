@@ -151,7 +151,12 @@
     "successMessage.alt": "موفقیت",
     "mentoring.title": "منتورینگ",
     "product.title": "محصول",
-    "formButton.changePreferences": "تغییر ترجیحات"
+    "formButton.changePreferences": "تغییر ترجیحات",
+    "mentor.title": "منتورینگ (به‌عنوان منتور)",
+    "student.title": "منتورینگ (به‌عنوان دانش‌آموز)",
+    "achievements.title": "دستاوردها",
+    "misc.title": "موارد متفرقه",
+    "errorMessage": "ترجیح شما ذخیره نشد. لطفاً دوباره تلاش کنید."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "پروفایل حذف شود؟",

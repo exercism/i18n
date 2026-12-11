@@ -311,7 +311,12 @@
     "successMessage.alt": "সফল হয়েছে",
     "mentoring.title": "মেন্টরিং",
     "product.title": "প্রোডাক্ট",
-    "formButton.changePreferences": "পছন্দ পরিবর্তন করুন"
+    "formButton.changePreferences": "পছন্দ পরিবর্তন করুন",
+    "mentor.title": "মেন্টরিং (একজন মেন্টর হিসেবে)",
+    "student.title": "মেন্টরিং (একজন শিক্ষার্থী হিসেবে)",
+    "achievements.title": "অর্জনসমূহ",
+    "misc.title": "বিবিধ",
+    "errorMessage": "আপনার পছন্দ সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "প্রোফাইল মুছে ফেলবেন?",

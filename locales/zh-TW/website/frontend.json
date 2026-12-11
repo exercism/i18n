@@ -522,7 +522,12 @@
     "successMessage.alt": "成功",
     "mentoring.title": "引導",
     "product.title": "產品",
-    "formButton.changePreferences": "變更偏好設定"
+    "formButton.changePreferences": "變更偏好設定",
+    "mentor.title": "引導（以導師身分）",
+    "student.title": "引導（以學生身分）",
+    "achievements.title": "成就",
+    "misc.title": "其他",
+    "errorMessage": "無法儲存你的偏好設定，請再試一次。"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "刪除個人檔案？",

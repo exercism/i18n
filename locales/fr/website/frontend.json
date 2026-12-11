@@ -2512,7 +2512,12 @@
     "product.title": "Produit",
     "formButton.changePreferences": "Change les préférences",
     "successMessage.updatedPreferences": "Tes préférences ont été mises à jour",
-    "successMessage.alt": "Succès"
+    "successMessage.alt": "Succès",
+    "mentor.title": "Mentorat (en tant que mentor)",
+    "student.title": "Mentorat (en tant qu'apprenant)",
+    "achievements.title": "Réalisations",
+    "misc.title": "Divers",
+    "errorMessage": "Ta préférence n'a pas pu être enregistrée. Merci de réessayer."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Supprimer le profil ?",

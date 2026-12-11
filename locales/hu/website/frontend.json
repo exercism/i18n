@@ -1788,7 +1788,12 @@
     "product.title": "Termék",
     "formButton.changePreferences": "Beállítások módosítása",
     "successMessage.updatedPreferences": "A beállításaid frissültek",
-    "successMessage.alt": "Sikeres"
+    "successMessage.alt": "Sikeres",
+    "mentor.title": "Mentorálás (mentorként)",
+    "student.title": "Mentorálás (tanulóként)",
+    "achievements.title": "Eredmények",
+    "misc.title": "Egyéb",
+    "errorMessage": "A beállításodat nem sikerült elmenteni. Próbáld újra."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Törlöd a profilodat?",

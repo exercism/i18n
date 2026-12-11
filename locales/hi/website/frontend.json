@@ -151,7 +151,12 @@
     "successMessage.alt": "सफल",
     "mentoring.title": "मेंटरिंग",
     "product.title": "प्रोडक्ट",
-    "formButton.changePreferences": "प्राथमिकताएँ बदलें"
+    "formButton.changePreferences": "प्राथमिकताएँ बदलें",
+    "mentor.title": "मेंटरिंग (मेंटर के रूप में)",
+    "student.title": "मेंटरिंग (छात्र के रूप में)",
+    "achievements.title": "उपलब्धियाँ",
+    "misc.title": "अन्य",
+    "errorMessage": "आपकी पसंद सहेजी नहीं जा सकी। कृपया फिर से कोशिश करें।"
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "प्रोफाइल हटाएँ?",

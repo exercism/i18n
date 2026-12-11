@@ -2415,7 +2415,12 @@
     "product.title": "Prodotto",
     "formButton.changePreferences": "Modifica le preferenze",
     "successMessage.updatedPreferences": "Le tue preferenze sono state aggiornate",
-    "successMessage.alt": "Operazione riuscita"
+    "successMessage.alt": "Operazione riuscita",
+    "mentor.title": "Mentoring (come mentore)",
+    "student.title": "Mentoring (come studente)",
+    "achievements.title": "Traguardi",
+    "misc.title": "Varie",
+    "errorMessage": "Non è stato possibile salvare la tua preferenza. Riprova."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Eliminare il profilo?",

@@ -2188,7 +2188,12 @@
     "successMessage.alt": "Erfolg",
     "mentoring.title": "Mentoring",
     "product.title": "Produkt",
-    "formButton.changePreferences": "Einstellungen ändern"
+    "formButton.changePreferences": "Einstellungen ändern",
+    "mentor.title": "Mentoring (als Mentor)",
+    "student.title": "Mentoring (als Lernender)",
+    "achievements.title": "Erfolge",
+    "misc.title": "Sonstiges",
+    "errorMessage": "Deine Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Profil löschen?",

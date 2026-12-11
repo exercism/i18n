@@ -2318,7 +2318,12 @@
     "successMessage.alt": "Sucesso",
     "formButton.changePreferences": "Alterar preferências",
     "mentoring.title": "Mentoria",
-    "product.title": "Produto"
+    "product.title": "Produto",
+    "mentor.title": "Mentoria (como mentor)",
+    "student.title": "Mentoria (como estudante)",
+    "achievements.title": "Conquistas",
+    "misc.title": "Diversos",
+    "errorMessage": "Não foi possível guardar a tua preferência. Tenta novamente."
   },
   "components/settings/delete-profile-form": {
     "deleteProfileModal.deleteProfile": "Eliminar o perfil?",
