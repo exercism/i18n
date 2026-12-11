@@ -425,5 +425,7 @@
   "concept:coroutines:name": "Corrotinas",
   "concept:coroutines:blurb": "Aprenda a pausar e retomar funções com corrotinas, passar valores para dentro e para fora delas e criar geradores lazy.",
   "concept:inheritance:name": "Herança",
-  "concept:inheritance:blurb": "Aprenda a estender classes, chamar o comportamento da classe pai com super e reagir a novas subclasses com __inherited."
+  "concept:inheritance:blurb": "Aprenda a estender classes, chamar o comportamento da classe pai com super e reagir a novas subclasses com __inherited.",
+  "concept:class-metamethods:name": "Metamétodos de classe",
+  "concept:class-metamethods:blurb": "Aprenda a definir metamétodos em uma classe para que as instâncias funcionem com print, operadores, comparações e chamadas."
 }

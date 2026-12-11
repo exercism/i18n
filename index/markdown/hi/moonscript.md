@@ -617,6 +617,11 @@ This page is generated from [the index](../../json/hi/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hi/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/hi/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
 
+### Class Metamethods (क्लास मेटामेथड)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/class-metamethods/introduction.md)): [Latest](../../../locales/hi/content/46/19/07719e84787c3ceb7837c2edc70967500d66.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/class-metamethods/about.md)): [Latest](../../../locales/hi/content/27/4e/4d151a28c5e7a63e7530f1ecef6cdad5e3e1.md)
+
 ### Classes (क्लास)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/introduction.md)): [Latest](../../../locales/hi/content/33/66/d1923e534d43dbd45bba3a7147d402bd5c8c.md)

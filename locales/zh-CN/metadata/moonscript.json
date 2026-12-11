@@ -425,5 +425,7 @@
   "concept:coroutines:name": "协程",
   "concept:coroutines:blurb": "学习用协程暂停和恢复函数，传入传出值，并构建惰性生成器。",
   "concept:inheritance:name": "继承",
-  "concept:inheritance:blurb": "学习扩展类、用 super 调用父类的行为，并通过 __inherited 对新子类作出反应。"
+  "concept:inheritance:blurb": "学习扩展类、用 super 调用父类的行为，并通过 __inherited 对新子类作出反应。",
+  "concept:class-metamethods:name": "类元方法",
+  "concept:class-metamethods:blurb": "学习在类中定义元方法，使实例能够支持 print、运算符、比较和调用。"
 }

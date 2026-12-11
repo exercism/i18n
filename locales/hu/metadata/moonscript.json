@@ -425,5 +425,7 @@
   "concept:coroutines:name": "Korutinok",
   "concept:coroutines:blurb": "Tanuld meg korutinokkal szüneteltetni és folytatni a függvényeket, értékeket átadni be- és kifelé, valamint lusta generátorokat építeni.",
   "concept:inheritance:name": "Öröklés",
-  "concept:inheritance:blurb": "Ismerd meg, hogyan bővítheted az osztályokat, hogyan hívhatod meg a szülő viselkedését a super kulcsszóval, és hogyan reagálhatsz az új alosztályokra a __inherited segítségével."
+  "concept:inheritance:blurb": "Ismerd meg, hogyan bővítheted az osztályokat, hogyan hívhatod meg a szülő viselkedését a super kulcsszóval, és hogyan reagálhatsz az új alosztályokra a __inherited segítségével.",
+  "concept:class-metamethods:name": "Osztály-metametódusok",
+  "concept:class-metamethods:blurb": "Tanuld meg, hogyan definiálhatsz metametódusokat egy osztályban, hogy a példányok működjenek a print függvénnyel, az operátorokkal, az összehasonlításokkal és a hívásokkal."
 }

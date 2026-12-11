@@ -425,5 +425,7 @@
   "concept:coroutines:name": "কোরুটিন",
   "concept:coroutines:blurb": "করুটিন দিয়ে ফাংশন থামানো ও আবার চালু করা, মান ভেতরে ও বাইরে পাঠানো এবং লেজি জেনারেটর তৈরি করা শিখুন।",
   "concept:inheritance:name": "ইনহেরিটেন্স",
-  "concept:inheritance:blurb": "ক্লাস এক্সটেন্ড করা, super দিয়ে প্যারেন্টের আচরণ কল করা এবং নতুন সাবক্লাসের ক্ষেত্রে __inherited দিয়ে সাড়া দেওয়া শিখুন।"
+  "concept:inheritance:blurb": "ক্লাস এক্সটেন্ড করা, super দিয়ে প্যারেন্টের আচরণ কল করা এবং নতুন সাবক্লাসের ক্ষেত্রে __inherited দিয়ে সাড়া দেওয়া শিখুন।",
+  "concept:class-metamethods:name": "ক্লাস মেটামেথড",
+  "concept:class-metamethods:blurb": "এমনভাবে ক্লাসে মেটামেথড ডিফাইন করা শিখুন, যাতে ইনস্ট্যান্সগুলো print, অপারেটর, তুলনা ও কলের সঙ্গে কাজ করে।"
 }

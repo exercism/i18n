@@ -425,5 +425,7 @@
   "concept:coroutines:name": "協程",
   "concept:coroutines:blurb": "學習如何用協程暫停與恢復函式、傳入和傳出值，並建立惰性生成器。",
   "concept:inheritance:name": "繼承",
-  "concept:inheritance:blurb": "學習如何擴充類別、用`super`呼叫父類別的行為，並透過`__inherited`對新的子類別做出反應。"
+  "concept:inheritance:blurb": "學習如何擴充類別、用`super`呼叫父類別的行為，並透過`__inherited`對新的子類別做出反應。",
+  "concept:class-metamethods:name": "類別元方法",
+  "concept:class-metamethods:blurb": "學習在類別中定義元方法，讓實例能搭配 print、運算子、比較和呼叫運作。"
 }

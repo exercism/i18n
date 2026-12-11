@@ -425,5 +425,7 @@
   "concept:coroutines:name": "コルーチン",
   "concept:coroutines:blurb": "コルーチンを使って関数を一時停止したり再開したりする方法を学び、値の受け渡しや遅延ジェネレーターの作り方に取り組みます。",
   "concept:inheritance:name": "継承",
-  "concept:inheritance:blurb": "クラスを拡張する方法、`super`で親の振る舞いを呼び出す方法、`__inherited`で新しいサブクラスに反応する方法を学びます。"
+  "concept:inheritance:blurb": "クラスを拡張する方法、`super`で親の振る舞いを呼び出す方法、`__inherited`で新しいサブクラスに反応する方法を学びます。",
+  "concept:class-metamethods:name": "クラスのメタメソッド",
+  "concept:class-metamethods:blurb": "クラスにメタメソッドを定義して、インスタンスが`print`、演算子、比較、呼び出しに対応できるようにしましょう。"
 }

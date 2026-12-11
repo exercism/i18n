@@ -425,5 +425,7 @@
   "concept:coroutines:name": "Coroutines",
   "concept:coroutines:blurb": "Apprends à mettre en pause et à reprendre des fonctions grâce aux coroutines, à faire passer des valeurs dans les deux sens et à construire des générateurs paresseux.",
   "concept:inheritance:name": "Héritage",
-  "concept:inheritance:blurb": "Apprends à étendre des classes, à appeler le comportement du parent avec `super` et à réagir à de nouvelles sous-classes avec `__inherited`."
+  "concept:inheritance:blurb": "Apprends à étendre des classes, à appeler le comportement du parent avec `super` et à réagir à de nouvelles sous-classes avec `__inherited`.",
+  "concept:class-metamethods:name": "Métaméthodes de classe",
+  "concept:class-metamethods:blurb": "Apprends à définir des métaméthodes dans une classe pour que ses instances fonctionnent avec `print`, les opérateurs, les comparaisons et les appels."
 }

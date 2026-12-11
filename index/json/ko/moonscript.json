@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","ko":"기초"},
     "concepts/booleans": {"en":"Booleans","ko":"불리언"},
+    "concepts/class-metamethods": {"en":"Class Metamethods","ko":"클래스 메타메서드"},
     "concepts/classes": {"en":"Classes","ko":"클래스"},
     "concepts/closures": {"en":"Closures","ko":"클로저"},
     "concepts/conditionals": {"en":"Conditionals","ko":"조건문"},
@@ -162,6 +163,8 @@
     "concepts/basics/introduction.md": ["b718aa2bb77b9b7a09b5ee39553c67b2fba510a9","8d6f10a656a1066630ec80c437d70dff07247d8b"],
     "concepts/booleans/about.md": ["5c600ae198be02794c777ff6fe952ddc098f6fa9"],
     "concepts/booleans/introduction.md": ["858db9fb18301c6358d0b8087e01f2a5ae0c8c7e"],
+    "concepts/class-metamethods/about.md": ["274e4d151a28c5e7a63e7530f1ecef6cdad5e3e1"],
+    "concepts/class-metamethods/introduction.md": ["461907719e84787c3ceb7837c2edc70967500d66"],
     "concepts/classes/about.md": ["d94df76548d3c222193663935d4013316fe8d126"],
     "concepts/classes/introduction.md": ["3366d1923e534d43dbd45bba3a7147d402bd5c8c"],
     "concepts/closures/about.md": ["1c560e5fe6936af0f109086200bfc70e90c1cb32"],

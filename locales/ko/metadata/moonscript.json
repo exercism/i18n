@@ -425,5 +425,7 @@
   "concept:coroutines:name": "코루틴",
   "concept:coroutines:blurb": "코루틴으로 함수를 잠시 멈추고 다시 이어서 실행하는 법을 배우고, 값을 주고받으며, 지연 제너레이터를 만들어 봐요.",
   "concept:inheritance:name": "상속",
-  "concept:inheritance:blurb": "클래스를 확장하고, super로 부모의 동작을 호출하며, __inherited으로 새로운 하위 클래스에 반응하는 방법을 배워요."
+  "concept:inheritance:blurb": "클래스를 확장하고, super로 부모의 동작을 호출하며, __inherited으로 새로운 하위 클래스에 반응하는 방법을 배워요.",
+  "concept:class-metamethods:name": "클래스 메타메서드",
+  "concept:class-metamethods:blurb": "클래스에서 메타메서드를 정의해 인스턴스가 print, 연산자, 비교, 호출과 함께 동작하도록 만드는 법을 배워요."
 }

@@ -425,5 +425,7 @@
   "concept:coroutines:name": "Koroutinen",
   "concept:coroutines:blurb": "Lerne, Funktionen mit Koroutinen anzuhalten und wieder fortzusetzen, Werte hineinzugeben und herauszuholen und Lazy-Generatoren zu erstellen.",
   "concept:inheritance:name": "Vererbung",
-  "concept:inheritance:blurb": "Lerne, Klassen zu erweitern, das Verhalten der Elternklasse mit super aufzurufen und mit __inherited auf neue Unterklassen zu reagieren."
+  "concept:inheritance:blurb": "Lerne, Klassen zu erweitern, das Verhalten der Elternklasse mit super aufzurufen und mit __inherited auf neue Unterklassen zu reagieren.",
+  "concept:class-metamethods:name": "Klassen-Metamethoden",
+  "concept:class-metamethods:blurb": "Lerne, Metamethoden in einer Klasse zu definieren, damit Instanzen mit print, Operatoren, Vergleichen und Aufrufen funktionieren."
 }
