@@ -286,5 +286,7 @@
   "concept:sorting:name": "Rendezés",
   "concept:sorting:blurb": "Rendezd a listákat és a vektorokat a list-sort, vector-sort és vector-sort! eljárással, saját összehasonlító eljárásokkal, a holtversenyeket pedig egy második kulccsal oldd fel.",
   "concept:bitwise-operations:name": "Bitenkénti műveletek",
-  "concept:bitwise-operations:blurb": "Végezz műveleteket egész számok bitjeivel a bitwise-and, bitwise-ior, bitwise-xor és bitwise-not eljárással, tologasd a biteket balra és jobbra, és vizsgálj meg egyes biteket."
+  "concept:bitwise-operations:blurb": "Végezz műveleteket egész számok bitjeivel a bitwise-and, bitwise-ior, bitwise-xor és bitwise-not eljárással, tologasd a biteket balra és jobbra, és vizsgálj meg egyes biteket.",
+  "concept:multiple-values:name": "Több érték",
+  "concept:multiple-values:blurb": "A values segítségével több értéket is visszaadhatsz egy eljárásból, ezeket pedig a let-values, a let*-values vagy a call-with-values használatával veheted át."
 }

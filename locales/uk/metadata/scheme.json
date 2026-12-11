@@ -286,5 +286,7 @@
   "concept:sorting:name": "Сортування",
   "concept:sorting:blurb": "Сортуйте списки та вектори за допомогою list-sort, vector-sort і vector-sort!, використовуючи власні процедури порівняння, а нічиї розвʼязуйте за допомогою другого ключа.",
   "concept:bitwise-operations:name": "Побітові операції",
-  "concept:bitwise-operations:blurb": "Працюймо з бітами цілих чисел за допомогою bitwise-and, bitwise-ior, bitwise-xor і bitwise-not, зсуваймо їх ліворуч і праворуч та перевіряймо окремі біти."
+  "concept:bitwise-operations:blurb": "Працюймо з бітами цілих чисел за допомогою bitwise-and, bitwise-ior, bitwise-xor і bitwise-not, зсуваймо їх ліворуч і праворуч та перевіряймо окремі біти.",
+  "concept:multiple-values:name": "Множинні значення",
+  "concept:multiple-values:blurb": "Повертайте кілька значень із процедури за допомогою values, а приймайте їх за допомогою let-values, let*-values або call-with-values."
 }

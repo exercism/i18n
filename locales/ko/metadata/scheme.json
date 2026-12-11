@@ -286,5 +286,7 @@
   "concept:sorting:name": "정렬",
   "concept:sorting:blurb": "list-sort, vector-sort, vector-sort!을 사용해 배열과 벡터를 정렬하고, 직접 만든 비교 프로시저로 동점은 두 번째 키로 가려요.",
   "concept:bitwise-operations:name": "비트 연산",
-  "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor, bitwise-not으로 정수의 비트를 다루고, 비트를 왼쪽과 오른쪽으로 시프트하며, 개별 비트를 검사해요."
+  "concept:bitwise-operations:blurb": "bitwise-and, bitwise-ior, bitwise-xor, bitwise-not으로 정수의 비트를 다루고, 비트를 왼쪽과 오른쪽으로 시프트하며, 개별 비트를 검사해요.",
+  "concept:multiple-values:name": "다중 값",
+  "concept:multiple-values:blurb": "values를 사용해 프로시저에서 여러 값을 반환하고, let-values, let*-values 또는 call-with-values로 그 값들을 받아요."
 }

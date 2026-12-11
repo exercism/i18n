@@ -286,5 +286,7 @@
   "concept:sorting:name": "Ταξινόμηση",
   "concept:sorting:blurb": "Ταξινόμησε λίστες και διανύσματα με τις list-sort, vector-sort και vector-sort!, χρησιμοποιώντας δικές σου διαδικασίες σύγκρισης, και λύσε τις ισοπαλίες με ένα δεύτερο κλειδί.",
   "concept:bitwise-operations:name": "Πράξεις σε επίπεδο bit",
-  "concept:bitwise-operations:blurb": "Δούλεψε με τα bits των ακεραίων χρησιμοποιώντας τις bitwise-and, bitwise-ior, bitwise-xor και bitwise-not, μετακίνησέ τα αριστερά και δεξιά και έλεγξε μεμονωμένα bits."
+  "concept:bitwise-operations:blurb": "Δούλεψε με τα bits των ακεραίων χρησιμοποιώντας τις bitwise-and, bitwise-ior, bitwise-xor και bitwise-not, μετακίνησέ τα αριστερά και δεξιά και έλεγξε μεμονωμένα bits.",
+  "concept:multiple-values:name": "Πολλαπλές τιμές",
+  "concept:multiple-values:blurb": "Επίστρεψε πολλές τιμές από μια διαδικασία χρησιμοποιώντας τη values και λάβε τες με let-values, let*-values ή call-with-values."
 }

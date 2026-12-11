@@ -286,5 +286,7 @@
   "concept:sorting:name": "Ordenação",
   "concept:sorting:blurb": "Ordene listas e vetores com list-sort, vector-sort e vector-sort!, usando procedimentos de comparação próprios, e desempate com uma segunda chave.",
   "concept:bitwise-operations:name": "Operações bit a bit",
-  "concept:bitwise-operations:blurb": "Trabalhe com os bits de números inteiros usando bitwise-and, bitwise-ior, bitwise-xor e bitwise-not, desloque-os para a esquerda e para a direita e teste bits individuais."
+  "concept:bitwise-operations:blurb": "Trabalhe com os bits de números inteiros usando bitwise-and, bitwise-ior, bitwise-xor e bitwise-not, desloque-os para a esquerda e para a direita e teste bits individuais.",
+  "concept:multiple-values:name": "Múltiplos valores",
+  "concept:multiple-values:blurb": "Retorne vários valores de um procedimento com values e receba-os com let-values, let*-values ou call-with-values."
 }

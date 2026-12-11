@@ -286,5 +286,7 @@
   "concept:sorting:name": "الترتيب",
   "concept:sorting:blurb": "رتّب المصفوفات والمتجهات باستخدام list-sort وvector-sort وvector-sort!، مع إجراءات مقارنة خاصة بك، واحسم التعادلات بمفتاح ثانٍ.",
   "concept:bitwise-operations:name": "العمليات البتية",
-  "concept:bitwise-operations:blurb": "اعمل على بتات الأعداد الصحيحة باستخدام `bitwise-and` و`bitwise-ior` و`bitwise-xor` و`bitwise-not`، وأزحها يسارًا ويمينًا، واختبر البتات المفردة."
+  "concept:bitwise-operations:blurb": "اعمل على بتات الأعداد الصحيحة باستخدام `bitwise-and` و`bitwise-ior` و`bitwise-xor` و`bitwise-not`، وأزحها يسارًا ويمينًا، واختبر البتات المفردة.",
+  "concept:multiple-values:name": "القيم المتعددة",
+  "concept:multiple-values:blurb": "أرجِع عدة قيم من إجراء باستخدام `values`، واستقبلها بواسطة `let-values` أو `let*-values` أو `call-with-values`."
 }

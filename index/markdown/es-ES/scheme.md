@@ -451,6 +451,11 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-ES/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-ES/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
 
+### Multiple Values (Valores múltiples)
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/multiple-values/introduction.md)): [Latest](../../../locales/es-ES/content/d7/57/a58c128ab23e563f4e71105c6bc9dcbc7731.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/multiple-values/about.md)): [Latest](../../../locales/es-ES/content/66/e9/05be5b44b3bce4aebd5c64a1dbba5a96b00d.md)
+
 ### Numbers (Números)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-ES/content/4d/37/0cb048feeeb58f3f07a01ea1eb615b72716d.md)

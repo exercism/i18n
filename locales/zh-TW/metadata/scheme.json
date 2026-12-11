@@ -286,5 +286,7 @@
   "concept:sorting:name": "排序",
   "concept:sorting:blurb": "使用 list-sort、vector-sort 和 vector-sort! 排序陣列與向量，搭配自訂的比較程序，並以第二個鍵打破平手。",
   "concept:bitwise-operations:name": "位元運算",
-  "concept:bitwise-operations:blurb": "使用 bitwise-and、bitwise-ior、bitwise-xor 和 bitwise-not 處理整數的位元，將位元左移和右移，並測試單一位元。"
+  "concept:bitwise-operations:blurb": "使用 bitwise-and、bitwise-ior、bitwise-xor 和 bitwise-not 處理整數的位元，將位元左移和右移，並測試單一位元。",
+  "concept:multiple-values:name": "多重值",
+  "concept:multiple-values:blurb": "使用 values 從一個程序回傳多個值，並用 let-values、let*-values 或 call-with-values 接收這些值。"
 }
