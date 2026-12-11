@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "Klassen-Metamethoden",
   "concept:class-metamethods:blurb": "Lerne, Metamethoden in einer Klasse zu definieren, damit Instanzen mit print, Operatoren, Vergleichen und Aufrufen funktionieren.",
   "concept:date-and-time:name": "Datum und Uhrzeit",
-  "concept:date-and-time:blurb": "Lerne, mit Zeitstempeln zu arbeiten, Daten mit os.date zu formatieren und zu zerlegen und Zeitzonen mithilfe der tz-Bibliothek zu behandeln."
+  "concept:date-and-time:blurb": "Lerne, mit Zeitstempeln zu arbeiten, Daten mit os.date zu formatieren und zu zerlegen und Zeitzonen mithilfe der tz-Bibliothek zu behandeln.",
+  "concept:metatables:name": "Metatabellen",
+  "concept:metatables:blurb": "Lerne, Metatabellen direkt zu nutzen: Ersatzwerte mit __index, abgefangene Schreibzugriffe mit __newindex, die Raw-Funktionen und schreibgeschützte Proxy-Tabellen."
 }

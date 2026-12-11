@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "Metamétodos de classe",
   "concept:class-metamethods:blurb": "Aprende a definir metamétodos numa classe para que as instâncias funcionem com print, operadores, comparações e chamadas.",
   "concept:date-and-time:name": "Data e hora",
-  "concept:date-and-time:blurb": "Aprende a trabalhar com timestamps, a formatar e a decompor datas com os.date e a lidar com fusos horários com a biblioteca tz."
+  "concept:date-and-time:blurb": "Aprende a trabalhar com timestamps, a formatar e a decompor datas com os.date e a lidar com fusos horários com a biblioteca tz.",
+  "concept:metatables:name": "Metatabelas",
+  "concept:metatables:blurb": "Aprende a usar metatabelas diretamente: valores de recurso com __index, escritas intercetadas com __newindex, as funções raw e tabelas proxy só de leitura."
 }

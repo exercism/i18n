@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "Métaméthodes de classe",
   "concept:class-metamethods:blurb": "Apprends à définir des métaméthodes dans une classe pour que ses instances fonctionnent avec `print`, les opérateurs, les comparaisons et les appels.",
   "concept:date-and-time:name": "Date et heure",
-  "concept:date-and-time:blurb": "Apprends à manipuler les horodatages, à formater et à décomposer les dates avec `os.date`, et à gérer les fuseaux horaires avec la bibliothèque `tz`."
+  "concept:date-and-time:blurb": "Apprends à manipuler les horodatages, à formater et à décomposer les dates avec `os.date`, et à gérer les fuseaux horaires avec la bibliothèque `tz`.",
+  "concept:metatables:name": "Métatables",
+  "concept:metatables:blurb": "Apprends à utiliser directement les métatables : les valeurs de repli avec `__index`, les écritures interceptées avec `__newindex`, les fonctions brutes et les tables proxy en lecture seule."
 }

@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "类元方法",
   "concept:class-metamethods:blurb": "学习在类中定义元方法，使实例能够支持 print、运算符、比较和调用。",
   "concept:date-and-time:name": "日期与时间",
-  "concept:date-and-time:blurb": "学习处理时间戳，用`os.date`格式化和拆解日期，并用`tz`库处理时区。"
+  "concept:date-and-time:blurb": "学习处理时间戳，用`os.date`格式化和拆解日期，并用`tz`库处理时区。",
+  "concept:metatables:name": "元表",
+  "concept:metatables:blurb": "学习直接使用元表：用 __index 提供回退值，用 __newindex 拦截写入，使用原始函数，以及只读代理表。"
 }

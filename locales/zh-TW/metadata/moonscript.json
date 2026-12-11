@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "類別元方法",
   "concept:class-metamethods:blurb": "學習在類別中定義元方法，讓實例能搭配 print、運算子、比較和呼叫運作。",
   "concept:date-and-time:name": "日期與時間",
-  "concept:date-and-time:blurb": "學習處理時間戳，用`os.date`格式化與拆解日期，並用`tz`函式庫處理時區。"
+  "concept:date-and-time:blurb": "學習處理時間戳，用`os.date`格式化與拆解日期，並用`tz`函式庫處理時區。",
+  "concept:metatables:name": "元表",
+  "concept:metatables:blurb": "學習直接使用元表：以 __index 提供備用值、以 __newindex 攔截寫入、使用 raw 函式，以及建立唯讀的代理表。"
 }

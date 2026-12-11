@@ -429,5 +429,7 @@
   "concept:class-metamethods:name": "Osztály-metametódusok",
   "concept:class-metamethods:blurb": "Tanuld meg, hogyan definiálhatsz metametódusokat egy osztályban, hogy a példányok működjenek a print függvénnyel, az operátorokkal, az összehasonlításokkal és a hívásokkal.",
   "concept:date-and-time:name": "Dátum és idő",
-  "concept:date-and-time:blurb": "Tanulj meg időbélyegekkel dolgozni, dátumokat formázni és részekre bontani az os.date segítségével, valamint időzónákat kezelni a tz könyvtárral."
+  "concept:date-and-time:blurb": "Tanulj meg időbélyegekkel dolgozni, dátumokat formázni és részekre bontani az os.date segítségével, valamint időzónákat kezelni a tz könyvtárral.",
+  "concept:metatables:name": "Metatáblák",
+  "concept:metatables:blurb": "Tanuld meg közvetlenül használni a metatáblákat: tartalék értékek a __index révén, elfogott írásműveletek a __newindex révén, a raw függvények, valamint a csak olvasható proxytáblák."
 }

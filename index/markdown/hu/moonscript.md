@@ -697,6 +697,11 @@ This page is generated from [the index](../../json/hu/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lua-patterns/introduction.md)): [Latest](../../../locales/hu/content/1c/50/3ef86ef56796b54eca53367449710e0b76b4.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/lua-patterns/about.md)): [Latest](../../../locales/hu/content/35/8b/3945924fa187b5eae20abd7dfc915c690de1.md)
 
+### Metatables (Metatáblák)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/metatables/introduction.md)): [Latest](../../../locales/hu/content/22/e8/a7975318471c68db2b2af57bf7e2803de684.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/metatables/about.md)): [Latest](../../../locales/hu/content/2d/34/8d7ab07acf28bf1adcf1c77304b697021fe3.md)
+
 ### Modules and Imports (Modulok és importok)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/introduction.md)): [Latest](../../../locales/hu/content/97/ff/758d69387bca126678c76f99dcede3a68d21.md)
