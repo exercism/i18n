@@ -11,24 +11,34 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Accumulate (累加)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/accumulate/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/c2/5a/03fab188a59dda0ae9d9d30d1add28585ea0.md)
+  - [`435e0b3246`](../../../locales/zh-CN/content/43/5e/0b3246950084d4940bdf4bd741259dce3165.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/accumulate/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/07/cd/640c098256b210f379e60a5ebfdbb053fb67.md)
 
 ### Acronym (首字母缩写)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/acronym/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/13/3b/d2cbb78d186c92e5d2b8ca41cf13f77d6bea.md)
+  - [`c62fc3e85f`](../../../locales/zh-CN/content/c6/2f/c3e85f20b3f7051be5a6c6e791d4d5cbfb06.md)
+  - [`e0515b4d1d`](../../../locales/zh-CN/content/e0/51/5b4d1d8a82e331ca4a3439ce1494b58fee1e.md)
 
 ### Affine Cipher (仿射密码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+  - [`f6329db936`](../../../locales/zh-CN/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
+  - [`4eff918de7`](../../../locales/zh-CN/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
+  - [`26ce153426`](../../../locales/zh-CN/content/26/ce/153426251557744f0889d195f08819fb3de0.md)
 
 ### All Your Base
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
+  - [`d5a2cde652`](../../../locales/zh-CN/content/d5/a2/cde652ec4ab8412a4c8840fd4bf06ded9c74.md)
+  - [`c39686f289`](../../../locales/zh-CN/content/c3/96/86f289b4ae515aa7ce99a580a9ce5d7e2691.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/all-your-base/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/68/aa/ffbed953c276623458752955558a09819203.md)
 
 ### Allergies (过敏)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/allergies/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/da/f8/cfde214667c949800c801fafecaa053efa0e.md)
+  - [`a139492096`](../../../locales/zh-CN/content/a1/39/4920968015ed9b99cd1280a31365802a30fb.md)
+  - [`b8bbd5a3f5`](../../../locales/zh-CN/content/b8/bb/d5a3f5a4a0cbef4c8e44f2403512e0635537.md)
 
 ### Alphametics (字母算术)
 
@@ -37,16 +47,23 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Anagram (变位词)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
+  - [`a7298485b3`](../../../locales/zh-CN/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+  - [`7d1c8283ef`](../../../locales/zh-CN/content/7d/1c/8283ef9284e827fabb92d8ae88f0cc8428b1.md)
+  - [`2675b5836c`](../../../locales/zh-CN/content/26/75/b5836c3c348ac0abeb112ad3407ba3d9c42a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/0f/5c/35b6aedbba133c851ccfb31cfecccaa3e298.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
 ### Armstrong Numbers (阿姆斯特朗数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/armstrong-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/5e/56/bbe4656fc837237e9d778b2d0d614554330b.md)
+  - [`744cfbe7fa`](../../../locales/zh-CN/content/74/4c/fbe7fa6e8d7db86d4cce2225b270254314b4.md)
+  - [`452a996fb1`](../../../locales/zh-CN/content/45/2a/996fb189ac771da322205d53f532bb238d3e.md)
 
 ### Atbash Cipher (埃特巴什密码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
+  - [`21ca2ce0aa`](../../../locales/zh-CN/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
+  - [`2f712b1592`](../../../locales/zh-CN/content/2f/71/2b15926ce38b30169ef840510b3aa4a42741.md)
 
 ### Baffling Birthdays (令人困惑的生日)
 
@@ -56,30 +73,41 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Bank Account (银行账户)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bank-account/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/73/98/fbea1882dcf62be8957af20bc28779a93cbd.md)
+  - [`0955520bbf`](../../../locales/zh-CN/content/09/55/520bbff199efc461649b5a0a3761b0e760e2.md)
+  - [`f536fdbb73`](../../../locales/zh-CN/content/f5/36/fdbb73566f208bc0135d99155a35bf200e8f.md)
+  - [`1265ac8b34`](../../../locales/zh-CN/content/12/65/ac8b343b559dcd036a660768cbc7a0b4155b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bank-account/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/e9/b6/d612adb249e53e7f857dc49a2f4855e9deb9.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bank-account/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/65/0b/5d9c46f00d99296ce5cb86ae7df14e3c1302.md)
 
 ### Beer Song (啤酒歌)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/beer-song/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e9/09/cfe3178483e343999cbb3bb192e397598735.md)
+  - [`57429d8ab0`](../../../locales/zh-CN/content/57/42/9d8ab010982b43b82d087cd34737ee1aab5e.md)
 
 ### Binary Search (二分查找)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/binary-search/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/12/f4/358ebcd8c63ffc623eca661c55da4419e410.md)
+  - [`aa1946cfb0`](../../../locales/zh-CN/content/aa/19/46cfb00d1e3e13a2aabdab66bab1f60ee9a2.md)
+  - [`d7f1c89922`](../../../locales/zh-CN/content/d7/f1/c89922934088e418948ab11d3339769909e5.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/binary-search/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/03/49/6599e75d565905a3ce892520576b7db35990.md)
 
 ### Binary Search Tree (二叉搜索树)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/binary-search-tree/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/76/25/220e9a0fb2412ea4c5432e87b1309d425ff1.md)
+  - [`c9bbba5b96`](../../../locales/zh-CN/content/c9/bb/ba5b96df34462caa9482f3d6a810c6686524.md)
+  - [`ba3c42eb67`](../../../locales/zh-CN/content/ba/3c/42eb6732c1c7322204945b766178b6894c35.md)
 
 ### Bob
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bob/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/bb/70/2f7bbe91ee7c4f8a095bff0bc6b9c090051b.md)
+  - [`7888c9b76f`](../../../locales/zh-CN/content/78/88/c9b76f43067ed26c9a38771cd8de1993c0f3.md)
+  - [`edddb1413d`](../../../locales/zh-CN/content/ed/dd/b1413dc631ad121f28584b30f6c0c8356552.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bob/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ea/4a/80776b77fc8b547460b80cb4cdca084c0fa3.md)
 
 ### Book Store (书店)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+  - [`8ec0a7ba20`](../../../locales/zh-CN/content/8e/c0/a7ba2047a1aa18316d20bf7164b160db7cb2.md)
 
 ### Bottle Song (瓶子歌)
 
@@ -88,6 +116,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Bowling (保龄球)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/bowling/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/60/cc/ad1b612b070ce573c890c8945b3e20f7eeaf.md)
+  - [`be9b27faf0`](../../../locales/zh-CN/content/be/9b/27faf006042ade8cec6a577ebcec3d950302.md)
 
 ### Camicia
 
@@ -97,11 +126,15 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Change (找零)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/change/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/58/87/f4cb6937d20d8dfc81f7fe369959cb0dd129.md)
+  - [`30fa567750`](../../../locales/zh-CN/content/30/fa/567750ef2666736095f166c3572ba2f331d0.md)
+  - [`59f4f4f90d`](../../../locales/zh-CN/content/59/f4/f4f90d9c8979add70bff19e13a721a5bdbaf.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/change/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/b4/f8/308a1b104c20cf45936c59c7b9deb2b67535.md)
 
 ### Circular Buffer (环形缓冲区)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/circular-buffer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/2b/a1/fda2aa73e920e1ae0b25441be2f00fd3dd12.md)
+  - [`3487a0f614`](../../../locales/zh-CN/content/34/87/a0f61419d5a3a445d201d33e1b1b552e1b88.md)
+  - [`e9b00b91dc`](../../../locales/zh-CN/content/e9/b0/0b91dc9b21305c68a83f74563a6f93fd23eb.md)
 
 ### Clock (时钟)
 
@@ -110,11 +143,15 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Collatz Conjecture (考拉兹猜想)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/zh-CN/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+  - [`f8c76e7f11`](../../../locales/zh-CN/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (复数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
+  - [`50b19aedff`](../../../locales/zh-CN/content/50/b1/9aedff6171cfffa9400416645af344ea019a.md)
+  - [`267ff61514`](../../../locales/zh-CN/content/26/7f/f615148e49683a6114f03fc1c26a333d2144.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/5d/b5/6448b757e6fdf679aacae8b9b16d6fa9c174.md)
 
 ### Connect (连线)
@@ -129,6 +166,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Crypto Square (密码方阵)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+  - [`41615f8190`](../../../locales/zh-CN/content/41/61/5f8190a887cf5283bff00688c0b2b0b4ba08.md)
 
 ### Custom Set (自定义集合)
 
@@ -137,27 +175,35 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### D&D Character (D&D 角色)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+  - [`53d9f98517`](../../../locales/zh-CN/content/53/d9/f98517aa02758420eb9a0db12a78b0cdc39f.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (飞镖)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/darts/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/65/18/201c77f96397a5b3e5e572de5a6778136ee0.md)
+  - [`7af7428a06`](../../../locales/zh-CN/content/7a/f7/428a06cca6212c95041c25f586b34397ecce.md)
+  - [`701777865e`](../../../locales/zh-CN/content/70/17/77865e7a610f3ad15a6dbf44fd186fcec00f.md)
 
 ### Diamond (菱形)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/diamond/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/30/34/802feb201a5773f49c2fd798d81013934fcf.md)
+  - [`1de7016f09`](../../../locales/zh-CN/content/1d/e7/016f0959195e53d91d061caef34fb8d83c10.md)
 
 ### Difference of Squares (平方差)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/difference-of-squares/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/39/c3/8b5094a948fd87e8349a64d545ca847b3e89.md)
+  - [`c3999e86ab`](../../../locales/zh-CN/content/c3/99/9e86ab7c64a85c9e048f7b93e31aafe789e4.md)
 
 ### Diffie-Hellman
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/diffie-hellman/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/9f/1c/85e3125ae209e235fd85526a4384a180a0ff.md)
+  - [`589cbd19f3`](../../../locales/zh-CN/content/58/9c/bd19f3fd887b1f1ef165c7a4a2a99519616f.md)
 
 ### Dominoes (多米诺骨牌)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dominoes/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/75/05/5b9e8925dea56b07c073de34212358dc78fc.md)
+  - [`1ced9f6448`](../../../locales/zh-CN/content/1c/ed/9f6448fe01d161c198f319d659406de08d2c.md)
+  - [`47f05a60df`](../../../locales/zh-CN/content/47/f0/5a60df4edffff413c11309cfa8928a9ca3b0.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dominoes/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/df/24/8c2116efac6352f52bd2a18b665ceba16433.md)
 
 ### DOT DSL
@@ -169,6 +215,8 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+  - [`8198974809`](../../../locales/zh-CN/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
+  - [`49eaffd8bc`](../../../locales/zh-CN/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
 ### Error Handling (错误处理)
 
@@ -185,6 +233,9 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Flatten Array (扁平化数组)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/flatten-array/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b5/b8/2713d928a59e350e468d35c4ee92d49316cf.md)
+  - [`89dacfa327`](../../../locales/zh-CN/content/89/da/cfa327af81651d91fd769d2a723244848985.md)
+  - [`51bea67909`](../../../locales/zh-CN/content/51/be/a67909f879fe54d8ec2ee70c146ee6ba8f61.md)
+  - [`02b68cdfeb`](../../../locales/zh-CN/content/02/b6/8cdfeb778f1ce233de0701f433b03e6e78a1.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/flatten-array/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/07/4b/c687b3185e2a71419ef119c0d046029dee5e.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/flatten-array/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/a3/14/857465e75cc95c88b634ddd355f7393888ad.md)
 
@@ -196,6 +247,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Food Chain (食物链)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/food-chain/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/12/58/20e321bd07292c3a17dc8b57a7a2cff09245.md)
+  - [`4d9c10b599`](../../../locales/zh-CN/content/4d/9c/10b599a49325bfb3d0baba2b35ed5cab8e41.md)
 
 ### Forth
 
@@ -204,20 +256,29 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Gigasecond (十亿秒)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/gigasecond/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1e/20/f0022e47d16c84030db24f4c83f00b60652d.md)
+  - [`41a057c44a`](../../../locales/zh-CN/content/41/a0/57c44a262e0e68c7f440ad8e154b519c7ab2.md)
+  - [`680870f3a8`](../../../locales/zh-CN/content/68/08/70f3a819b42543f8de62b1d8023bcd7e3db5.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/fe/a4/0735483086f128bcdd73f06b3247458c3d83.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/gigasecond/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/18/a3/dc2005835723646b6cd216c36ae4dfc7550f.md)
+  - [`74afaa994f`](../../../locales/zh-CN/content/74/af/aa994f34afe704b29f75e5f4fe617e86f422.md)
 
 ### Go Counting (围棋计数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/go-counting/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e4/b1/43f2dac93dfcc564c5a17f1cbfa29dbdead2.md)
+  - [`15fdab20ba`](../../../locales/zh-CN/content/15/fd/ab20ba07449c9d80b6c1dbccd43d86980557.md)
+  - [`858b95f7d6`](../../../locales/zh-CN/content/85/8b/95f7d67acf1cf07b072c438cb7736db28057.md)
 
 ### Grade School (小学)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/3c/b1/b5d5f90032e59b5992fb588aff1758812973.md)
+  - [`9a63e398d8`](../../../locales/zh-CN/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
+  - [`8bbbf64469`](../../../locales/zh-CN/content/8b/bb/f64469d3a4b313c14ae7d9020ed2b126ab91.md)
 
 ### Grains (麦粒)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
+  - [`df479fc0a1`](../../../locales/zh-CN/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
+  - [`05ee99760c`](../../../locales/zh-CN/content/05/ee/99760ce62aebf11d0659049f1f3fafa1631e.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 
 ### Grep
@@ -228,6 +289,9 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Hamming (汉明)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`b9ae6efc51`](../../../locales/zh-CN/content/b9/ae/6efc516eb335d6f456561f89a8b6acc4c850.md)
+  - [`020fdd02d4`](../../../locales/zh-CN/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+  - [`56c5696de1`](../../../locales/zh-CN/content/56/c5/696de15a9846b0717c8ca54479fe15aa8672.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hangman (猜词游戏)
@@ -238,10 +302,13 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Hello World (你好，世界)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
+  - [`0342bf0a4c`](../../../locales/zh-CN/content/03/42/bf0a4c5043afa739c8c5a61c1b98fb7ee529.md)
+  - [`6e08ebba53`](../../../locales/zh-CN/content/6e/08/ebba535b4523f69eaf89d50d387ff926daf0.md)
 
 ### High Scores (高分榜)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/high-scores/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/55/80/2488c7445ae5d2470884c62771105b998b19.md)
+  - [`1f8154d5f5`](../../../locales/zh-CN/content/1f/81/54d5f5234de4cc512b07d60318be513464ca.md)
 
 ### House (房子)
 
@@ -255,33 +322,45 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### ISBN Verifier (ISBN 校验器)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/isbn-verifier/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/4a/02/44e5523ff60ecfaa72771545a75a25190617.md)
+  - [`7d6635edc1`](../../../locales/zh-CN/content/7d/66/35edc1fc206ef6fe6f68f489e5d33f2c864c.md)
 
 ### Isogram (无重复字母词)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/isogram/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/2e/8d/f851a99beccd161344d687e5b90ec194f954.md)
+  - [`5e48844762`](../../../locales/zh-CN/content/5e/48/8447629a9739b28d4f1c84eac60f5b14ab21.md)
+  - [`9cc5350b67`](../../../locales/zh-CN/content/9c/c5/350b673a32b76a817baa5f5a06512e083500.md)
 
 ### Killer Sudoku Helper (杀手数独助手)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+  - [`fdafdca8fb`](../../../locales/zh-CN/content/fd/af/dca8fbe9d5dce2af6d9d19936eb02abd2906.md)
 
 ### Kindergarten Garden (幼儿园花园)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/kindergarten-garden/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/6f/e1/1a58cec2888895b2a6ba323fc36010645b3e.md)
+  - [`472ee26f6c`](../../../locales/zh-CN/content/47/2e/e26f6c4e5faa69cc509105825a60bda494f5.md)
+  - [`ba89ff9b05`](../../../locales/zh-CN/content/ba/89/ff9b05f8644cdd33dd433cac3cf509191b96.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/kindergarten-garden/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/5a/d9/7d23eccdf15809e63df8ccf48471126095d0.md)
 
 ### Knapsack (背包问题)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0e/bf/7914c5505c5fe376d5466c5c12dcff37f14c.md)
+  - [`3411db9886`](../../../locales/zh-CN/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
+  - [`fadcee1b18`](../../../locales/zh-CN/content/fa/dc/ee1b18253288260e8501eb6e7119ea19682f.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/9a/c9/df596b629552e1f89f828a734f99ebc769c7.md)
+  - [`9b2bed8b4e`](../../../locales/zh-CN/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
 
 ### Largest Series Product (最大连续乘积)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/largest-series-product/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f2/97/b57f7c48aed917ec935f39efc1cf15e62c1e.md)
+  - [`8ddbc6024a`](../../../locales/zh-CN/content/8d/db/c6024a83377d018c1e26a51fcdca8d1fcde5.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/largest-series-product/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/59/7b/b5fa15d6b877bfb4f31cc6aec2b3eb53ec8d.md)
 
 ### Leap (闰年)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/leap/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b1/4f/8565d61694d7c20d78e10f966bd3deaaf748.md)
+  - [`a83826b2e0`](../../../locales/zh-CN/content/a8/38/26b2e0e4310b3fab617e84c14fc4216f66ad.md)
+  - [`dc7b4e8164`](../../../locales/zh-CN/content/dc/7b/4e816417831a86db2f07c87bb2c33a5510b3.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/leap/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/4f/fd/2da594a51072cb08a32004b217c1c988cfdc.md)
 
 ### Line Up (排队)
@@ -292,36 +371,53 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Linked List (链表)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/linked-list/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ed/f4/055b38ca35950a3600fa268e267763b69a17.md)
+  - [`3d949d3935`](../../../locales/zh-CN/content/3d/94/9d393574ccfec1adb4416c580dfbe88d2f65.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/linked-list/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/72/2f/3ae84404bf231e2e765bb5ad25148d083f25.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/linked-list/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/6e/83/ae7b6e530aec64acc119d995eec9a678f228.md)
 
 ### List Ops (数组操作)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+  - [`d34533387a`](../../../locales/zh-CN/content/d3/45/33387ae1a822191db4199a37da27f6def5ed.md)
+  - [`b5b20ff20a`](../../../locales/zh-CN/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/89/2c/23146094f8f3590f3bbe904a17cf1dc562b9.md)
 
 ### Luhn
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`df2e304a39`](../../../locales/zh-CN/content/df/2e/304a39b4b4be81dbfc5ae8127f004f9143fa.md)
+  - [`5bbf007b07`](../../../locales/zh-CN/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
+  - [`49934c1064`](../../../locales/zh-CN/content/49/93/4c10646b3753256c6a6290f2ad11a8ae11a4.md)
+  - [`8cbe791fc2`](../../../locales/zh-CN/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
+  - [`c7c7d3e0f1`](../../../locales/zh-CN/content/c7/c7/d3e0f1c36177c4e93db61f99a96e39932fe4.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+  - [`ec2bd709d2`](../../../locales/zh-CN/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
 ### Markdown
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/markdown/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b3/f3/044c66f1d886af7f5fb180da8b81bee9ad87.md)
+  - [`9b756d9917`](../../../locales/zh-CN/content/9b/75/6d9917b3e6a9b71cd7feed40b553809b06bb.md)
+  - [`4819b6c2ff`](../../../locales/zh-CN/content/48/19/b6c2ff4bc0b652a517d9c7d3997bf58f1648.md)
 
 ### Matching Brackets (匹配括号)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+  - [`544daa968d`](../../../locales/zh-CN/content/54/4d/aa968da3579efcfdacd96b50218df6a34a79.md)
+  - [`364ecad213`](../../../locales/zh-CN/content/36/4e/cad2139d04809c743efb6284441aa12705f0.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/matching-brackets/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/e0/54/8205925bfc271f04ba144af64c42944ba763.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
 
 ### Matrix (矩阵)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/matrix/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/da/de/a8acb59fba30ed9676608619dd52a12c6826.md)
+  - [`1b2d0f84b0`](../../../locales/zh-CN/content/1b/2d/0f84b082e143ba3a8a0fb7d50ccc650224de.md)
 
 ### Meetup (聚会)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+  - [`000de2fd12`](../../../locales/zh-CN/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
+  - [`0694ef583c`](../../../locales/zh-CN/content/06/94/ef583c25a6e902487b87600a129537eaa417.md)
+  - [`fe1a9c2a65`](../../../locales/zh-CN/content/fe/1a/9c2a65b2120b18b20148743fb02fc763ceef.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Micro Blog (微博)
@@ -332,19 +428,25 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Minesweeper (扫雷)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/minesweeper/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/7c/1d/f2e4ba5bf4da9be9353ed1b6cbc11c10a372.md)
+  - [`f5f918bdff`](../../../locales/zh-CN/content/f5/f9/18bdff927db889843ab2ed417055e489767b.md)
+  - [`1114cc95de`](../../../locales/zh-CN/content/11/14/cc95de33b2b25848c84ba9886f91ea82e84f.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/minesweeper/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/5f/74/a742b02b9fed629634e5717bf4755e650840.md)
 
 ### Nth Prime (第 N 个质数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/nth-prime/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/06/5e/323ab2ca1bcfdd97c52d8051605b4872f94a.md)
+  - [`30a75216fd`](../../../locales/zh-CN/content/30/a7/5216fd5395e4b31a69b3bf00c2e4d4acb189.md)
 
 ### Nucleotide Count (核苷酸计数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/nucleotide-count/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/54/8d/9ba5a5ee79a79fc4ff3e1d942c6c7f7c68af.md)
+  - [`cd08758943`](../../../locales/zh-CN/content/cd/08/7589436f87eb6352dc6a86b5bed2f0e3b804.md)
 
 ### OCR Numbers (OCR 数字)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+  - [`7beb257795`](../../../locales/zh-CN/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
+  - [`4086329bd8`](../../../locales/zh-CN/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### PaaS I/O
@@ -355,52 +457,75 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Palindrome Products (回文乘积)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
+  - [`fd9a441247`](../../../locales/zh-CN/content/fd/9a/441247b65a9a8604f6ef581df4b1054a1fad.md)
 
 ### Pangram (全字母句)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
+  - [`d5698bc2a2`](../../../locales/zh-CN/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
+  - [`de83d54eb6`](../../../locales/zh-CN/content/de/83/d54eb61c3d5590a303f56eb2ebd0c7a654bf.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
+  - [`d38fa341df`](../../../locales/zh-CN/content/d3/8f/a341dfabb9408653c7914552fbd5554c06c1.md)
 
 ### Parallel Letter Frequency (并行字母频率)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/parallel-letter-frequency/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/61/47/b90af7ffabb5b826dc5a6d0a6439859335c7.md)
+  - [`85abcf86a4`](../../../locales/zh-CN/content/85/ab/cf86a42efcaa40f3f66d7e482d8902758a99.md)
+  - [`a5b936c5e2`](../../../locales/zh-CN/content/a5/b9/36c5e2a5ad5f8a9d4dffe68da2f1188a679c.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/parallel-letter-frequency/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/74/3b/05a856aff5b243f1e7e37b13c0786dd68637.md)
 
 ### Pascal's Triangle (帕斯卡三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+  - [`f556785931`](../../../locales/zh-CN/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
+  - [`7109334fbd`](../../../locales/zh-CN/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+  - [`60b8ec30dc`](../../../locales/zh-CN/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (完全数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)
+  - [`0dae8867ff`](../../../locales/zh-CN/content/0d/ae/8867ffd75755ec146cc21e722a8f85876fbf.md)
+  - [`144c9133e4`](../../../locales/zh-CN/content/14/4c/9133e45de7c49a649b8efef1f64c7d2d8c9c.md)
 
 ### Phone Number (电话号码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+  - [`62ba48e96f`](../../../locales/zh-CN/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
+  - [`6d3275cdf2`](../../../locales/zh-CN/content/6d/32/75cdf2b627b24897bc1ac32b3f26a6572016.md)
+  - [`6e36daefe7`](../../../locales/zh-CN/content/6e/36/daefe7c70ec2893761f126bbe7ba38cf6dd5.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
 ### Piecing It Together (拼凑起来)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/piecing-it-together/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/8a/27/81d9940a88c49e714173b7e930e687650b90.md)
+  - [`c0c966592e`](../../../locales/zh-CN/content/c0/c9/66592ec03ee04b434c87307fe8f0db4e0a22.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/piecing-it-together/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/2f/a2/0f6c5c0ac43ce432b6f518b599d7d4c473f6.md)
 
 ### Pig Latin (猪拉丁)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+  - [`6c843080d4`](../../../locales/zh-CN/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
+  - [`571708814c`](../../../locales/zh-CN/content/57/17/08814cdbb326b6cd36d08ed6dcc785e64038.md)
+  - [`c9de5ca186`](../../../locales/zh-CN/content/c9/de/5ca186500645c6ea0dacca87d2b69105d909.md)
+  - [`bcb1251176`](../../../locales/zh-CN/content/bc/b1/251176ccdadb7d13bda7dbd31d1ba73ed174.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker (扑克)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/poker/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/10/7c/d49d66b4b7af782f61584c8b5cd91f5d8737.md)
+  - [`492fc4c9e0`](../../../locales/zh-CN/content/49/2f/c4c9e002ac596695fcfa96c13f5c5d901695.md)
+  - [`6a38cf4bc7`](../../../locales/zh-CN/content/6a/38/cf4bc74b43a2e9a8975d0eaa1c30eb9275c0.md)
 
 ### POV
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+  - [`25820172a1`](../../../locales/zh-CN/content/25/82/0172a15ae36eb48fa8e6f82482c82dc4795d.md)
 
 ### Prime Factors (质因数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/prime-factors/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/25/2c/c8ee1853f4d7f7721273eee09e988a2f7421.md)
+  - [`b5cb1657e4`](../../../locales/zh-CN/content/b5/cb/1657e45734caef56ada170482865850ca6ff.md)
 
 ### Prism (棱镜)
 
@@ -410,19 +535,27 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Protein Translation (蛋白质翻译)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`44880802c5`](../../../locales/zh-CN/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
+  - [`7dc34d2edf`](../../../locales/zh-CN/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
+  - [`d9b9054cf5`](../../../locales/zh-CN/content/d9/b9/054cf5ecfefeefea164587e4976dc875aa5c.md)
+  - [`c211345ed9`](../../../locales/zh-CN/content/c2/11/345ed984d09974f68e37fa0bec90b5e33371.md)
 
 ### Proverb (谚语)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/proverb/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f6/fb/859325f92dec6336d03d5e1f3bc3026b249f.md)
+  - [`cf3b4c8b28`](../../../locales/zh-CN/content/cf/3b/4c8b28385c9c840b0afd48dcbcba2e235dc4.md)
 
 ### Pythagorean Triplet (毕达哥拉斯三元组)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pythagorean-triplet/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ce/d8/33d7a5b09a55ae68cc498c1997700bbcb45c.md)
+  - [`1c1a8aea61`](../../../locales/zh-CN/content/1c/1a/8aea61c3a2cdb8eb36a0f915a9e4fe5f49cd.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pythagorean-triplet/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/34/53/c6ed48f511c52467f009f5483cd0664caea2.md)
 
 ### Queen Attack (皇后攻击)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/queen-attack/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/97/f2/2a0aee13f74801df153121aeb04104f68dbd.md)
+  - [`dce0fc2985`](../../../locales/zh-CN/content/dc/e0/fc29850a9eb4abaf00fb38360afd4051b583.md)
+  - [`1f8e61a684`](../../../locales/zh-CN/content/1f/8e/61a6846ba510b02797720b721ce56dbb16be.md)
 
 ### Rail Fence Cipher (栅栏密码)
 
@@ -431,15 +564,19 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Raindrops (雨滴)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
+  - [`fc61d36e99`](../../../locales/zh-CN/content/fc/61/d36e99be48d2d41ea1616c32e5938be9b46e.md)
+  - [`a78585df2e`](../../../locales/zh-CN/content/a7/85/85df2ee2ae3bc695a819846bd679eb4a1da2.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/raindrops/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ba/12/100f3b87d51b814910614974e4923fbe5a6e.md)
 
 ### Rational Numbers (有理数)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+  - [`1a7d3f3bd1`](../../../locales/zh-CN/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### React
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/react/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1b/9a/175d0bccd4c17985a5b3a4cd81bb19fd0735.md)
+  - [`5cad8825f0`](../../../locales/zh-CN/content/5c/ad/8825f051503bbd8e1d090a3bfc2e2f1f88a9.md)
 
 ### Rectangles (矩形)
 
@@ -469,39 +606,53 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Reverse String (反转字符串)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)
+  - [`039ee33ae5`](../../../locales/zh-CN/content/03/9e/e33ae5810838b279d60679d8f995ca286fb7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/reverse-string/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/1f/b5/6506cd9b71a58a4501931b02bd674172fe41.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/reverse-string/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/02/23/3e0755e8aa76ba1fa8d6f7f05ae17ff9cc70.md)
 
 ### RNA Transcription (RNA 转录)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/4d/bf/d3a2719c7dc9a1096d8879e916cc1d55305a.md)
+  - [`36da381f5a`](../../../locales/zh-CN/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
+  - [`851bdb49db`](../../../locales/zh-CN/content/85/1b/db49db7c0f111e9da7d9557fd62222323403.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rna-transcription/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/6b/3f/44b532d66665ff9c257ca28793f7e4bd1961.md)
 
 ### Robot Name (机器人名字)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/robot-name/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fc/a3/a41aeccc9ce1e2839ec947ffcf8e6ef8e2bb.md)
+  - [`a0079a341e`](../../../locales/zh-CN/content/a0/07/9a341e851558be3406d8914849a68280f062.md)
 
 ### Robot Simulator (机器人模拟器)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/robot-simulator/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0a/c9/6ce0bdfd660ca416dd86b21f64517fa33eb9.md)
+  - [`83be50ccc5`](../../../locales/zh-CN/content/83/be/50ccc5b6774fdd06ee04f1f5857d0a0fa3e2.md)
 
 ### Roman Numerals (罗马数字)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+  - [`247ea0892e`](../../../locales/zh-CN/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
+  - [`bb7e909dbf`](../../../locales/zh-CN/content/bb/7e/909dbf2219e43649946f4e90b04fe7366972.md)
+  - [`ce25f205e9`](../../../locales/zh-CN/content/ce/25/f205e9bc94ea1f7ba4ed23b251e4c55503ae.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (旋转密码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rotational-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/4b/f6/4ca1d358d2d07e3c8c06c3b686e06170d73d.md)
+  - [`4dee51b355`](../../../locales/zh-CN/content/4d/ee/51b35555c8c6cfce5c83c8f4104e6938615b.md)
+  - [`dbf6276f37`](../../../locales/zh-CN/content/db/f6/276f379a116ae87268f3cbb1e8554aae2bfe.md)
 
 ### Run-Length Encoding (游程编码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/run-length-encoding/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fc/8c/e0569424400fd47414d998ffd7278103431f.md)
+  - [`95f7a9d69c`](../../../locales/zh-CN/content/95/f7/a9d69cf2a39fd35160e0fe8f709e137dabf1.md)
 
 ### Saddle Points (鞍点)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/saddle-points/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f6/9c/dab9584a340834264ecee97cfd6df709cd21.md)
+  - [`c585568b46`](../../../locales/zh-CN/content/c5/85/568b4623765c3f860779d107521d27e35d34.md)
+  - [`d861388e43`](../../../locales/zh-CN/content/d8/61/388e437835d110767651287a6573a0a51952.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/saddle-points/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/34/b2/c77e0cfd255425411a905ec311019c2d7375.md)
+  - [`b582efbd21`](../../../locales/zh-CN/content/b5/82/efbd21d43f424bb7b186d884732e88e9aa29.md)
 
 ### Satellite (卫星)
 
@@ -510,25 +661,35 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Say (说出来)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/say/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/32/51/c519acefd3c98f5ecf6edf4cb11db4290468.md)
+  - [`ad3d347782`](../../../locales/zh-CN/content/ad/3d/347782e2cbdd3e40cdabde2b31c5bc18fc41.md)
+  - [`fb4a6dfb98`](../../../locales/zh-CN/content/fb/4a/6dfb9885d9bd844f1afda81cdd2f52734f76.md)
+  - [`727b0186db`](../../../locales/zh-CN/content/72/7b/0186db47215c97477a750fbeb6c39184b4d1.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/say/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ab/d2/2851ef7557171c636e876d5c7d19495f8421.md)
 
 ### Scale Generator (音阶生成器)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/scale-generator/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/eb/b7/debc7636b1656892b7cd9783e4fd91775c26.md)
+  - [`23e06e1ab2`](../../../locales/zh-CN/content/23/e0/6e1ab2f67fd26c696b352071a5e551f2f78b.md)
+  - [`8a952e29c6`](../../../locales/zh-CN/content/8a/95/2e29c6619e84002bdf8b9b82d4f3e3f4b3f4.md)
+  - [`543057ccd7`](../../../locales/zh-CN/content/54/30/57ccd74f1d2d6dd38b8a59a3da28c9258e67.md)
 
 ### Scrabble Score (Scrabble 得分)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/scrabble-score/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/73/8f/928c5b64a1453fe44d29b22efbf90479500b.md)
+  - [`3f986c947b`](../../../locales/zh-CN/content/3f/98/6c947be8f1bfe35755abf23a285f421b2505.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/scrabble-score/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/88/21/f240ba979311248c51b5cad4ab93c6ac5df1.md)
 
 ### Secret Handshake (秘密握手)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+  - [`77136cf0f7`](../../../locales/zh-CN/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (数列)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/series/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fd/97/a6706a66b377147ae91d1495db35a1b291e8.md)
+  - [`e32cc38c67`](../../../locales/zh-CN/content/e3/2c/c38c6764ad49533961b6d6da67243b53b08d.md)
+  - [`3f9d371fa2`](../../../locales/zh-CN/content/3f/9d/371fa25f8bc3ae8210d5a4eaf2db2becc997.md)
 
 ### SGF Parsing (SGF 解析)
 
@@ -537,11 +698,17 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Sieve (筛法)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+  - [`085c0a57d9`](../../../locales/zh-CN/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+  - [`3adf1d551b`](../../../locales/zh-CN/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
+  - [`c3c0abeb84`](../../../locales/zh-CN/content/c3/c0/abeb84024491c5b8aef17c5db4f6804932b8.md)
+  - [`7228737a24`](../../../locales/zh-CN/content/72/28/737a2439b2a6a230d70e284a81411628d01d.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (简单密码)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+  - [`337857442a`](../../../locales/zh-CN/content/33/78/57442a34b3eaf503f48807ecf0af973a583e.md)
+  - [`475af61828`](../../../locales/zh-CN/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 
 ### Simple Linked List (简单链表)
 
@@ -551,11 +718,15 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Space Age (太空时代)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
+  - [`fe938cc09e`](../../../locales/zh-CN/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
+  - [`19cca8bf98`](../../../locales/zh-CN/content/19/cc/a8bf9823969b3a52cf1ea7af8539aa22371d.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
 ### Spiral Matrix (螺旋矩阵)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/spiral-matrix/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/01/e8/a77f808ebf669389df96d5a86ae06cc23f69.md)
+  - [`ba99e12c73`](../../../locales/zh-CN/content/ba/99/e12c731bf4221eef18777ed67a6d134cd2b9.md)
+  - [`af412dd835`](../../../locales/zh-CN/content/af/41/2dd8351763e85e1aa5a22be6482f35e3647e.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/spiral-matrix/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/25/c7/eb595aa020e15f2317920415f225d0ba476f.md)
 
 ### Split-Second Stopwatch (分段计时秒表)
@@ -566,24 +737,30 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Square Root (平方根)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/square-root/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/d2/58/b86876e35a1553677ed6a7cb068f27cf1aba.md)
+  - [`e9905e9d41`](../../../locales/zh-CN/content/e9/90/5e9d416b2698b2edf9b48ed466c615327ea0.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/square-root/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/1d/69/2934f280a866528bcb54cd3044d7e8a5eeeb.md)
 
 ### State of Tic-Tac-Toe (井字棋的状态)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+  - [`f525d3585b`](../../../locales/zh-CN/content/f5/25/d3585be35ad822164b9c57a37b8979169976.md)
 
 ### Strain (筛选)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/strain/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/34/69/ae6579d482e30ce3deac8cf0baf2a6a83cb2.md)
+  - [`370eb2216f`](../../../locales/zh-CN/content/37/0e/b2216fd184428cad16d6aeedf3ede99fc3b7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/strain/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/ad/b2/f065a665305d3c81f506807deb56252ec842.md)
 
 ### Sublist (子数组)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sublist/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/82/28/edc6ce2f1aa9fd7171fa9d482b1fb5a50a62.md)
+  - [`7535931afa`](../../../locales/zh-CN/content/75/35/931afa8b796876e734263f4fe75dee811b09.md)
+  - [`45c3b96486`](../../../locales/zh-CN/content/45/c3/b9648631f06eca33050f351cdd14f7a7f45f.md)
 
 ### Sum of Multiples (倍数之和)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sum-of-multiples/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/d6/9f/890e9d6a7e8ef9fa58d43d76032f689b8ff0.md)
+  - [`7b7ec006e2`](../../../locales/zh-CN/content/7b/7e/c006e2cff2feb8f047f1e1b3651e61f34c55.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sum-of-multiples/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/69/ca/beed5abccbe7441644c24d20e0c23af51a79.md)
 
 ### Swift Scheduling (Swift 调度)
@@ -594,18 +771,23 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Tournament (锦标赛)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/tournament/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e5/ca/237385f14c43e5e706eb234dc2b46b193797.md)
+  - [`8831dd195e`](../../../locales/zh-CN/content/88/31/dd195eb5d5380a14dbfa56ca9f3ddca78f38.md)
 
 ### Transpose (转置)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/transpose/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/60/33/af745f45f5dcedcd87af4c3a6d692c2a0640.md)
+  - [`c0e1d14a54`](../../../locales/zh-CN/content/c0/e1/d14a54136b55d5b5cb38812c95a4ab510b96.md)
 
 ### Triangle (三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+  - [`ac39008726`](../../../locales/zh-CN/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
+  - [`0a9c68e3b0`](../../../locales/zh-CN/content/0a/9c/68e3b09a420ce304a9dbe387bb2a04b73f48.md)
 
 ### Twelve Days (十二天)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/twelve-days/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/83/bb/6e1926b68a987d8c4d600996261f49281067.md)
+  - [`c54cd95fcf`](../../../locales/zh-CN/content/c5/4c/d95fcf83d44fb18a5c6c3cb95d84cd4913f6.md)
 
 ### Two Bucket (两个水桶)
 
@@ -614,7 +796,11 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Two Fer
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
+  - [`37aa75297e`](../../../locales/zh-CN/content/37/aa/75297ea593a8ba8215ab2fa075cb87fb6dc9.md)
+  - [`a9bb4a3cd3`](../../../locales/zh-CN/content/a9/bb/4a3cd3c7a813a1ece4e6d9fbeba9f43b1e61.md)
+  - [`bdd72bde11`](../../../locales/zh-CN/content/bd/d7/2bde111ad97d06e7b5f1d23f20cc3fc2990c.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
+  - [`8c124394aa`](../../../locales/zh-CN/content/8c/12/4394aacf423f3aba704a131aadeec3a98d12.md)
 
 ### Variable Length Quantity (可变长度数量)
 
@@ -632,45 +818,274 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 ### Wordy (文字题)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/wordy/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/aa/fb/9ee54bf49aa33e99af41ba55cbe6f4e1a784.md)
+  - [`0b9e67b6ca`](../../../locales/zh-CN/content/0b/9e/67b6ca8742da9dd0170882319a1daeac1d8d.md)
+  - [`f65b05acf5`](../../../locales/zh-CN/content/f6/5b/05acf509cbda2cd7ff1728fe8b3ed86be7a6.md)
 
 ### Yacht (快艇)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)
+  - [`163ba3792c`](../../../locales/zh-CN/content/16/3b/a3792c49228a00c86c979cab9d63e64c201c.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
 
 ### Zebra Puzzle (斑马谜题)
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zebra-puzzle/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ae/dc/e9b25e7ed65c8f05d32cdae4cbd12adbb245.md)
+  - [`c666e33cb3`](../../../locales/zh-CN/content/c6/66/e33cb3f096af6a0e307501da8da591499a8d.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zebra-puzzle/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/3d/6b/95984d19c4d5fd277f18e002f5f7379e6a59.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zebra-puzzle/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/bb/ca/a6fd203b1287d74439822b072473408e4799.md)
+  - [`33d688fd51`](../../../locales/zh-CN/content/33/d6/88fd51bb908204d0d51e3ca7e918a30c1088.md)
 
 ### Zipper
 
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zipper/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/54/45/db0035780cdedeb3348d1441df7c4158586b.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/zipper/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/a1/e6/c4bdde1e6889469d3b16b8915a40f2834f5a.md)
 
+## Concept exercises
+
+### Annalyn's Infiltration (Annalyn 的潜入)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/annalyns-infiltration/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/59/00/9bb36d2cc713dc7b42f644b589cd1943c09b.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/b0/06/6cfcc97f5fe7ef052276b18351da718bca29.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/a3/3b/c27c4caf200664a6ae46f80fad50b6db1bef.md)
+
+### Bird Watcher (观鸟者)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/80/1f/881cac0b03c3c7521c028f9e2b1d017dca63.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f2/23/f0fa71dc0de9560ba7cbbd13b0c5a1449919.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/a8/d5/560cc2c5afe67e71efed015cde15a52fe8fa.md)
+
+### Bonus Board (奖励榜)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bonus-board/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b1/d1/0dd01d3b93d58ef209edd0cc8964ed2dabf4.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bonus-board/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/c2/f5/4b34b91a53ab7e50e3375803e7ce9a552094.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/bonus-board/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/c0/c0/f5faf1004696277b826da667c797e913eff4.md)
+
+### Booking Up for Beauty (预约美容)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/booking-up-for-beauty/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/79/bd/a6f4cdf4053cd3e85df65ee4c5cad4a70a25.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/1a/ec/2ab1cd7efb117e61665e0bf227ac63b7be18.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/9f/9f/189e29482476348e5118fd47176004d5d34c.md)
+
+### Calculator Conundrum (计算器难题)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/calculator-conundrum/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f8/a6/2a646874952d707b28b85682d324c382cce5.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/calculator-conundrum/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/d7/f1/132eeaa0d8e9a4caf05ee0ef314211fb2aba.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/calculator-conundrum/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/54/db/434dddd840c04ceab9a9af5c176896851dc5.md)
+
+### Cars, Assemble! (汽车，组装！)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/80/65/a0b1f3b47a394188246ac1236f0ddfc438c5.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/d4/8e/d84fadcd40d7b8b6c53e397d48e0f310680a.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/b0/4e/4148f4b2af285b5326d9cb132ce0e94ebe38.md)
+
+### Command Dispatcher (命令调度器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/command-dispatcher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0b/dc/67d37c194ecc718d2505958fdf9d49cc9f2a.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/command-dispatcher/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/4d/b7/b0cd3e69e5440524574cf2d7d48e8bde0cf0.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/command-dispatcher/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/46/65/9d934ec548b6c2d88e51be362fc2f519b6bd.md)
+
+### CSV Streamer (CSV 流处理器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/csv-streamer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/51/87/b1d0a7a06b01e73e48453d754b3949bde61b.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/csv-streamer/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ef/34/f4cc7ca601c6f164f0c33dd133f1c87139ad.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/csv-streamer/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/c5/8b/f3ef23dd441f37248ae024e78c183683c1b2.md)
+
+### Custom Control Flow (自定义控制流)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/custom-control-flow/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/79/35/50ac44ad18d5e7b8d3d67e5a92475b830e58.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/custom-control-flow/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/2b/c5/48f4c372333a487276da5caea64fca0b1391.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/custom-control-flow/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/ab/95/44d4ea930d43eed13eba043d680a5deccf85.md)
+
+### Debounced Timer (防抖定时器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/debounced-timer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/ab/c3/ee29c39f587817aa4d5aa7539c398630157b.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/debounced-timer/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/05/0e/5a7ebb74e1779ed33bc39b7c8ca8cc8d7f85.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/debounced-timer/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/da/06/9bfaf759c9387bc381472a805cb424273c58.md)
+
+### Directory Indexer (目录索引器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/directory-indexer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fb/20/a4410d725e3f03fe65e6ec79822722ea0144.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/directory-indexer/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ba/c3/b777edbeac3b834f84158bc1032cfa0002ff.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/directory-indexer/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/fb/ec/9d69d7496add61aa99a8b7d3d86f753d29c2.md)
+
+### Elon's Toys (埃隆的玩具)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/elons-toys/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/02/ca/27847fadaa07eb268b9d07ac5aa865acac44.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/elons-toys/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/3c/80/2517c88606a053c0f2ed9e690f9ac58308d6.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/elons-toys/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/11/3c/7f28ae0874bebd8404ecec0f2d8fdfb7e98d.md)
+
+### Freelancer Rates (自由职业者费率)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/freelancer-rates/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fb/52/cf4f0d13d68f1a45c58d958ef34c85804655.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/freelancer-rates/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/86/7d/32f614c553865455d7988f0b24d8797ea01e.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/freelancer-rates/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/c4/69/9220d0b4ea2b3c6e0d4177f7e8fa94e47c98.md)
+
+### High Score Board (高分榜)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/high-score-board/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b0/af/210584c5041266a72f971f8c64661969512e.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/high-score-board/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/dd/c2/66d96cfc3e3e22e1f902fdfa62d2ec1a86f7.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/high-score-board/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/45/28/c5cba2d48e38bb56fb4a3c1324455e09fa8a.md)
+
+### Identifier Validator (标识符校验器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/identifier-validator/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e5/cd/006821b7c6e2e2ff71361338d70c099b2247.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/identifier-validator/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/a0/31/b1101daf00a45bf3f5e349bdd2f28989d6ec.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/identifier-validator/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/07/ef/b30a24393008f1b13e45788906cd12d63c21.md)
+
+### In-Place Mutator (原地修改器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/in-place-mutator/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b7/43/3090322f5f61cbf214cd10850e82e8c79ca4.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/in-place-mutator/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/bc/27/ad7d7996f422d09b552ea2511819f4837981.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/in-place-mutator/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/c3/da/51d75c14153e2282450532643b3cceefc526.md)
+
+### Inventory Management (库存管理)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/44/84/0e2b20f557c2579243e86a6783f6015dd146.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/1f/bb/9040eb892162107f423a540560fd7d117a26.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/4f/12/8fe21e20b7768aacc89a48ce4493fd82827f.md)
+
+### Kitchen Calculator (厨房计算器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kitchen-calculator/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/7c/eb/eda6652b112f9a1bcaacda57720e77a942ea.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kitchen-calculator/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/76/5a/37b4ef8db24ececef03a7ce8c6de59c8c089.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kitchen-calculator/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/5b/41/d4276cae46be800a0102e4cc992d65a57646.md)
+
+### KV Store Server (KV 存储服务器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kv-store-server/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/36/c4/1d848c9fb7137314bda465afe536d171a000.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kv-store-server/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/3f/9c/333bb9cb3faec68bcd37d18f8ba3afdc5bf0.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/kv-store-server/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/ef/22/5b336c0d8e2199d4cf81421cf837ad4437cd.md)
+
+### Language List (语言列表)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/language-list/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/9a/f0/3c463579b7aa1b04553a7c674d3733e91b96.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/language-list/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/0c/b0/cf69aa6dfdba1543f62d53f6491cf12c27bb.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/language-list/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/46/cb/cebb7ff746c1b5546bc18bb17e30f9d73e45.md)
+
+### Lasagna Master (千层面大师)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna-master/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/65/9c/8229ff48cf3fbbe38fb07d7638111e4e62cb.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/e2/3b/baa903d807d36e097e5cfb509666fb0b7f3b.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna-master/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/e9/9b/9cfbf32502edd8786fe817188f5484bbba07.md)
+
+### Log Line Sanitizer (日志行清理器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/log-line-sanitizer/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/42/8f/1f50acab646f2262387d148158640a3c8cf5.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/log-line-sanitizer/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/48/20/1fd1a0b2b9c58fff5e677cd886c47eda75d3.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/log-line-sanitizer/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/a6/40/b06ae4d7404b3caab07f52b7b185cff2d63b.md)
+
+### Logs, Logs, Logs! (日志，日志，日志！)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/logs-logs-logs/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/42/a3/4bc2595a0e81802d249b93da8786fa02ec1c.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/logs-logs-logs/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/51/12/853761bb84e7a67900ab290c114022f8dec9.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/logs-logs-logs/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/d8/f5/5e5afef7ba56423ceb4d6b3dc38c46031b54.md)
+
+### Lucian's Luscious Lasagna (Lucian 的美味千层面)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/2e/3a/2a5ab46d87f313af8c9b4c0b42d27c8370bb.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/a0/69/b9de2541258a2516651f77d646c92255fd41.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/9b/c9/74e707426a73696670f97bd02748c47b0106.md)
+
+### Middleware Chain (中间件链)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/middleware-chain/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0c/61/51a5cd02a22fdec829420b6e92b23905a734.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/middleware-chain/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/fa/d9/228f46d1a8296bf79e9695ba1cdea61f9183.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/middleware-chain/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/55/09/c4f16a01cc1f65248d4ec1ea14d1d77e5d2a.md)
+
+### Need for Speed
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/need-for-speed/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e2/8a/151107d59cc7c2f2637c0093e3e13bcf5e51.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/need-for-speed/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/b2/e4/ded180c63020661868495634343b0fbf49e2.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/need-for-speed/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/2b/b0/8370aaa14edea926b726aba0523740e32f76.md)
+
+### Parsing Log Files (解析日志文件)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/parsing-log-files/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0d/fc/d355afebc5fb155eeb7338abf31cb2b7dccf.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/parsing-log-files/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/fe/28/e8baae76189f78d9559f17fbb67dab2be8a1.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/parsing-log-files/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/55/81/eec103aa8125ac9ebf2b24656022777f4754.md)
+
+### Pipeline Filter (管道过滤器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-filter/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/62/d0/5c8283bd7b624f9da0b2d20b75d4c962df66.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-filter/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/2c/a6/5ee336bf6b9fb57276986e494c0b0a37be4f.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-filter/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/7d/de/06b8cc4ea599bd1d158bd5f0fe09dce84a0d.md)
+
+### Pipeline Runner (管道运行器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-runner/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1d/39/7f55fc8d2f5fe206ed41b2d34bdb0e613d46.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-runner/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/fc/0e/b2b83644a0b1c84096d9535d3836058b93bf.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/pipeline-runner/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/23/dc/a4e693f64200d58d2993348677b8a1fe5997.md)
+
+### Poetry Club Door Policy (诗歌俱乐部门禁规则)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/poetry-club-door-policy/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/33/77/ea5ffd17fcc0dba8bb8019abfd3565ce2965.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/poetry-club-door-policy/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/0b/b4/56b74dc03638de1d04e0bd9a8c69d2422017.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/poetry-club-door-policy/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/5a/17/ff8bfea20e45f262085fc35eb62061224f19.md)
+
+### Route Matcher (路由匹配器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/route-matcher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e0/d0/d945d9f9dfd5fd1bd58c39cb2d7e15fc6c04.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/route-matcher/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/0f/5a/fc1d7c9c5b698ee4bbb814a800e08ea7b6b6.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/route-matcher/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/4d/9f/7b8995af6ad51feea695c0af60d6fce07cec.md)
+
+### Safe Macro Expander (安全宏展开器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/safe-macro-expander/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/18/e9/c1a68459a8a39d16cf3c86feb64f96f8abf2.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/safe-macro-expander/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/b5/5f/e851de65ef700374b52bd95363469916c0c5.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/safe-macro-expander/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/77/9f/c98e37639a2d493155dd6fdd43cea5d917e2.md)
+
+### Scratchpad (草稿本)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/scratchpad/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/f4/4e/acb4dd728e7844eea502f6b193786c0e20ce.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/scratchpad/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f8/ab/ba0dc42f2f626e745ef3129af4a21175cc49.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/scratchpad/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/30/a2/87e5e840f22c66b262adddd7f90b6c5ab6d7.md)
+
+### Take-a-Number (取号)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/take-a-number/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/77/44/9d04e53743a44571a22c7d3066a7b833e738.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/take-a-number/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/45/ad/0e81f5ffe1b984a50d5f632725c8535b4abb.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/take-a-number/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/19/a9/510f533b8cfb51c8b294130003e6a7616f27.md)
+
+### Template Escaper (模板转义器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/template-escaper/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/b3/2e/8cae54756b978bceee50b53a3c49103abd66.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/template-escaper/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ce/0d/c22186cc2ad46ce6155b80370da7d446be13.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/template-escaper/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/69/1a/34398d5c60fa88955a984b1d906c781f9a00.md)
+
+### Tracks on Tracks on Tracks
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e8/65/ec7d6e29ca2dce50a0c65b8cfa1f56c6c956.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/82/57/2ee42ffcc5a7051f272426541b58a0714c79.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/51/5e/d53fc6ccdb0003679f421337440d97016b17.md)
+
+### URI Inspector (URI 检查器)
+
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/uri-inspector/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/50/40/17e981c877bc91e9f3449f0fae7a3a29096c.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/uri-inspector/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f3/4e/c155bc61702f43dba750772c6e425a1047fa.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/uri-inspector/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/22/8a/03c56c9e8f8d2c7cbed73db326c4e67e005e.md)
+
 ## Concepts
 
-### Argument Expansion (实参展开)
+### Argument Expansion
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/introduction.md)): [Latest](../../../locales/zh-CN/content/a8/97/4d9e9dc18c9887f315895fbe634178d6b4cf.md)
   - [`9e2e2f51fa`](../../../locales/zh-CN/content/9e/2e/2f51faed95b015262a2d30f61ba8a18764c2.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/about.md)): [Latest](../../../locales/zh-CN/content/b9/63/a052a674750c92c2093b8c1ff9bd4aaea769.md)
   - [`9808599db0`](../../../locales/zh-CN/content/98/08/599db066e140477b42829a48e1a56f1a662c.md)
 
-### Arrays (数组)
+### Arrays
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/zh-CN/content/de/20/c2a7262c6c2a43176e3f3ad5def19f889377.md)
   - [`aaf7e472d6`](../../../locales/zh-CN/content/aa/f7/e472d68d398527490adfb4205ebdf51a7433.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/zh-CN/content/e0/cf/4eb21086a5e1d4dda55d31b51f4e6f98d82f.md)
   - [`4044eaa73c`](../../../locales/zh-CN/content/40/44/eaa73cb53b3ba82df3eb5ccf3e0fd11ce89e.md)
 
-### Async Coroutines (异步协程)
+### Async Coroutines
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/introduction.md)): [Latest](../../../locales/zh-CN/content/de/2a/27d6dd43a295eadc552852943bfffe37433b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/about.md)): [Latest](../../../locales/zh-CN/content/f5/f7/4a090d31bd614e8fdb59cc580a46465a072d.md)
 
-### Basics (基础)
+### Basics
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/zh-CN/content/12/3d/6d4a8045a694787fc84d1b96f92afcb8ddbb.md)
   - [`2844ca81c8`](../../../locales/zh-CN/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
@@ -679,7 +1094,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`99e259c909`](../../../locales/zh-CN/content/99/e2/59c90911e6c439aa5b4bc63a2e264ed127bf.md)
   - [`5b4d1fc345`](../../../locales/zh-CN/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
-### Booleans (布尔值)
+### Booleans
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/zh-CN/content/55/d5/9d82ee1e2cde4ad1a609ff7d70883078ed97.md)
   - [`60c1c06464`](../../../locales/zh-CN/content/60/c1/c064645c8b7e47660da158ad01cc2faf4f8a.md)
@@ -688,12 +1103,12 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`fb4ed0ca30`](../../../locales/zh-CN/content/fb/4e/d0ca309a607448bcadd15bef22f787eafafd.md)
   - [`b8671bed26`](../../../locales/zh-CN/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
-### Child Interpreters (子解释器)
+### Child Interpreters
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/introduction.md)): [Latest](../../../locales/zh-CN/content/4c/6b/a4a1d48477de71f8eaa74ada3ad683bd7b4a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/about.md)): [Latest](../../../locales/zh-CN/content/98/d3/b7166b9067b3fc655df471a255a968ef336d.md)
 
-### Conditionals (分支语句)
+### Conditionals
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/zh-CN/content/8a/1a/dd902cc73ece524c07402e9cf9e66598e3ae.md)
   - [`0193c9caa3`](../../../locales/zh-CN/content/01/93/c9caa3b406a99b06712ffe43489a63f386c9.md)
@@ -702,14 +1117,14 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`c82d44a244`](../../../locales/zh-CN/content/c8/2d/44a244fb23bf200ec119e4a55cf08c532865.md)
   - [`b95432cfa3`](../../../locales/zh-CN/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
-### Coroutines (协程)
+### Coroutines
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/zh-CN/content/94/f6/bcc28750c8722b53c98a543cab4789c4c182.md)
   - [`c4de976a9c`](../../../locales/zh-CN/content/c4/de/976a9c8b5f218b45b0469e8b20b0324209d9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/zh-CN/content/60/72/1d1fc08bf9d133355492f18d9fc8eca61912.md)
   - [`7a11656020`](../../../locales/zh-CN/content/7a/11/656020843ae42be9eaa0ae45aadb31806dc4.md)
 
-### Dictionaries (字典)
+### Dictionaries
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/zh-CN/content/3c/7e/fe04f814cd48a3bb47a85bcdf37d163e938a.md)
   - [`baf56de979`](../../../locales/zh-CN/content/ba/f5/6de97919057f0c7e50505d2524d8d831de2a.md)
@@ -717,20 +1132,20 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/zh-CN/content/63/dc/901e21c5ea22093398f06c67aee230493174.md)
   - [`35799bc440`](../../../locales/zh-CN/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
 
-### Dictionary Iteration (字典迭代)
+### Dictionary Iteration
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/introduction.md)): [Latest](../../../locales/zh-CN/content/79/82/6d4511873ff58789d232290dd73c49b79003.md)
   - [`731754b152`](../../../locales/zh-CN/content/73/17/54b15271eae8e7c5aae36faff4871d7cb85a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/about.md)): [Latest](../../../locales/zh-CN/content/25/37/1aefc3f7d168b826424105f71f6c6ffcd98b.md)
 
-### Dynamic Evaluation (动态求值)
+### Dynamic Evaluation
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/introduction.md)): [Latest](../../../locales/zh-CN/content/5a/09/e78174ff9d7081a2e7ce0b050c9d1a59dfb5.md)
   - [`f736bd97b2`](../../../locales/zh-CN/content/f7/36/bd97b2497c1e6b391eacaf225663d915a53f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/about.md)): [Latest](../../../locales/zh-CN/content/56/b7/5d84d745afa6e316cc261df3a2abc940014b.md)
   - [`9e65863c41`](../../../locales/zh-CN/content/9e/65/863c41f5882aed0b8a118165b2ba2098b793.md)
 
-### Error Handling (错误处理)
+### Error Handling
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/zh-CN/content/2e/69/b9fe47af6bb8e36d8da61ca870db2dd67247.md)
   - [`3125121ec9`](../../../locales/zh-CN/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
@@ -738,51 +1153,51 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`9d3510ccd0`](../../../locales/zh-CN/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/zh-CN/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
-### Event Loop (事件循环)
+### Event Loop
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/zh-CN/content/67/38/4c2b014135f8a099f02b6cf1faf6b2c8527f.md)
   - [`dfbeb19311`](../../../locales/zh-CN/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/about.md)): [Latest](../../../locales/zh-CN/content/5e/37/e764cf0d56deb4223c1901db0c47ac9a22e7.md)
 
-### External Processes (外部进程)
+### External Processes
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/zh-CN/content/8d/6b/cb065fceae2e90e83cf65d5a77cfd5320534.md)
   - [`1466df81ab`](../../../locales/zh-CN/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/zh-CN/content/8f/40/fdeb7079813cf79c9d4d1d9087b378fd49c4.md)
   - [`3e5cb206fc`](../../../locales/zh-CN/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
 
-### File I/O (文件 I/O)
+### File I/O
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/zh-CN/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/zh-CN/content/08/22/4983b09dedfad65ac266d0c0b05073225191.md)
   - [`a0b1f90a67`](../../../locales/zh-CN/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
 
-### Files and Paths (文件和路径)
+### Files and Paths
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/zh-CN/content/11/25/3a889a3187c446514b8775f75f13d727ce98.md)
   - [`f43e3621a4`](../../../locales/zh-CN/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/about.md)): [Latest](../../../locales/zh-CN/content/ed/64/a18ed645dae8158a20a9e363492d78677592.md)
 
-### Glob Matching (Glob 匹配)
+### Glob Matching
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/zh-CN/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/zh-CN/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
 
-### Lambdas and Apply (Lambda 与 apply)
+### Lambdas and Apply
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/introduction.md)): [Latest](../../../locales/zh-CN/content/c3/6d/c2d8edbd03c46c22cedcbbdea04225b59f88.md)
   - [`56e6c6286f`](../../../locales/zh-CN/content/56/e6/c6286fbac83997ed1c969b250f7e8abbac1a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/about.md)): [Latest](../../../locales/zh-CN/content/2d/ed/7758cd125b9fbbdccad55acb548ed9e32667.md)
   - [`8884b43088`](../../../locales/zh-CN/content/88/84/b43088f67135d1575a407d7f1b55013f5455.md)
 
-### List Iteration (数组迭代)
+### List Iteration
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/zh-CN/content/2b/a5/8049ae36a59bf4512fc71adf7af2bd1d0728.md)
   - [`501bea0974`](../../../locales/zh-CN/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
   - [`75a7c8ec61`](../../../locales/zh-CN/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/about.md)): [Latest](../../../locales/zh-CN/content/5c/37/cdb81de55eafa5aebf29cbadd3ae1dd4c3ba.md)
 
-### Lists (数组)
+### Lists
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/zh-CN/content/a0/f1/394e64a72de56f45636abe51e895feb3477c.md)
   - [`97d84f4253`](../../../locales/zh-CN/content/97/d8/4f425361bd5ca9db19e17863f5d066cdf476.md)
@@ -791,23 +1206,23 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`e18e1b2063`](../../../locales/zh-CN/content/e1/8e/1b206322da6cdacc286e4869158e5d92a96e.md)
   - [`4784f377b6`](../../../locales/zh-CN/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
 
-### Loops (循环)
+### Loops
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/zh-CN/content/df/30/14ef8aaf6ab643280e19f81582cf43947dc3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/zh-CN/content/5b/94/b72531174fa28b51809422871d2bb0a8f5a9.md)
   - [`c552c62875`](../../../locales/zh-CN/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
 
-### Namespaces (命名空间)
+### Namespaces
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/introduction.md)): [Latest](../../../locales/zh-CN/content/11/e1/cfb77aabe5801ceaa965bd493e6928b14e1d.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/about.md)): [Latest](../../../locales/zh-CN/content/e3/52/b4609da70f1b6f605dffa8ec05c5b79be9e3.md)
 
-### Network I/O (网络 I/O)
+### Network I/O
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/introduction.md)): [Latest](../../../locales/zh-CN/content/62/f6/da4fe5fb2b709e45ffc1c84721995cbc959c.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/about.md)): [Latest](../../../locales/zh-CN/content/d6/6e/0847be61439523a696b806f21a660356223d.md)
 
-### Numbers (数字)
+### Numbers
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-CN/content/bd/b6/bf73561f5e985d43bc573740ccfd77ae85fd.md)
   - [`2e55454743`](../../../locales/zh-CN/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
@@ -815,7 +1230,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`9e6f385e63`](../../../locales/zh-CN/content/9e/6f/385e63fbdb9a3f538a9ab42f11163ad5469f.md)
   - [`931dc2c5e2`](../../../locales/zh-CN/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
 
-### Procedures (过程)
+### Procedures
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/zh-CN/content/5e/b2/c66a1debd51b87df995bf6dfd08a2b37b535.md)
   - [`6319b46e90`](../../../locales/zh-CN/content/63/19/b46e90c21434552598d3b70745fab9ebc86c.md)
@@ -825,7 +1240,7 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`ffbe7db41e`](../../../locales/zh-CN/content/ff/be/7db41e9217ddb8c85d1bd04cbd5ca9a96d5e.md)
   - [`19364b22d7`](../../../locales/zh-CN/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
 
-### Quoting and Substitution (引用与替换)
+### Quoting and Substitution
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/zh-CN/content/33/27/3a46c672c1a43f8d8e6c4ba5e1fde9a8282b.md)
   - [`e970a033f2`](../../../locales/zh-CN/content/e9/70/a033f21f88a3a52efbe09a7c2a1e4c50b7e6.md)
@@ -834,90 +1249,90 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
   - [`469d7665a1`](../../../locales/zh-CN/content/46/9d/7665a1bcdd8147a43e4aa031fc6f09e3450b.md)
   - [`b213e7f9b5`](../../../locales/zh-CN/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
-### Regular Expressions (正则表达式)
+### Regular Expressions
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/introduction.md)): [Latest](../../../locales/zh-CN/content/7a/96/4656bff439adc7ccc681d5a307b31a61ff18.md)
   - [`f4164f7eae`](../../../locales/zh-CN/content/f4/16/4f7eaefc247a611c4723f258e4a0407d94f0.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/about.md)): [Latest](../../../locales/zh-CN/content/00/89/e4fb7d9db440512e649e177777e47784f505.md)
   - [`8dd1fdc026`](../../../locales/zh-CN/content/8d/d1/fdc026cc355780f2a0ff809751dacec81c03.md)
 
-### String Comparison (字符串比较)
+### String Comparison
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/zh-CN/content/a3/4c/4fe8145515d07fe4e33cee9b4d008cc4d69c.md)
   - [`dc7194dc53`](../../../locales/zh-CN/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/about.md)): [Latest](../../../locales/zh-CN/content/12/21/b6ccee15412d1985940d20b62486271f5dff.md)
   - [`232c3c1e2a`](../../../locales/zh-CN/content/23/2c/3c1e2a6302b07c39c61865dfe4ede7e12d60.md)
 
-### String Formatting (字符串格式化)
+### String Formatting
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/zh-CN/content/1f/3d/f93265efec3d9847aa4309150089ea59ba03.md)
   - [`1caa7872d9`](../../../locales/zh-CN/content/1c/aa/7872d95691ccd68e97ab33fcc89b7f80037e.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/zh-CN/content/91/cc/22b53c83193d9c6fc4307843fc824285b87b.md)
   - [`869cc51248`](../../../locales/zh-CN/content/86/9c/c51248b17596632f481940ca334ca7b5c996.md)
 
-### Strings (字符串)
+### Strings
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/zh-CN/content/ee/50/cad8480894663a9bfec8afb3141fcdb9ddd8.md)
   - [`a682245f44`](../../../locales/zh-CN/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/zh-CN/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
-### Strings and Lists (字符串与数组)
+### Strings and Lists
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/introduction.md)): [Latest](../../../locales/zh-CN/content/2c/28/09fbdbe9d31092e9a03a73313bd0e3b602af.md)
   - [`bc58c6499f`](../../../locales/zh-CN/content/bc/58/c6499ffb7bd407d5f806371ed3899d463db3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/about.md)): [Latest](../../../locales/zh-CN/content/f3/b4/a37699ace99415e6981d937f71d852522e4c.md)
   - [`691a0b0bb8`](../../../locales/zh-CN/content/69/1a/0b0bb81100d6271cf7638912a0c95ad3bea7.md)
 
-### Substrings (子字符串)
+### Substrings
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/zh-CN/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/zh-CN/content/2a/59/9119dd4b27a727d7f21a49179b42f347b2f4.md)
   - [`3719525aea`](../../../locales/zh-CN/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
-### TclOO Basics (TclOO 基础)
+### TclOO Basics
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/zh-CN/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/zh-CN/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
-### TclOO Inheritance and Mixins (TclOO 继承与混入)
+### TclOO Inheritance and Mixins
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/zh-CN/content/ea/70/0c43d64827d1b41a75a1eae9d757e589b113.md)
   - [`ab4010cd75`](../../../locales/zh-CN/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/zh-CN/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
 
-### TclOO State and Encapsulation (TclOO 状态与封装)
+### TclOO State and Encapsulation
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/zh-CN/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)
   - [`dfa8599eb5`](../../../locales/zh-CN/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/zh-CN/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
 
-### Time and Dates (时间和日期)
+### Time and Dates
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/zh-CN/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/about.md)): [Latest](../../../locales/zh-CN/content/43/41/5e4fc8760d327b98aa972287bde8b77386e6.md)
 
-### Uplevel and Control Structures (uplevel 与控制结构)
+### Uplevel and Control Structures
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/introduction.md)): [Latest](../../../locales/zh-CN/content/16/60/ab636d7463ff11cbd2b6ec261cf7174406c8.md)
   - [`8b75575959`](../../../locales/zh-CN/content/8b/75/575959a9f58289d6571c97639e7949087271.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/about.md)): [Latest](../../../locales/zh-CN/content/18/7c/305f9d46acaa1a1873f6e5f396eb0aacded4.md)
   - [`fc79db81fc`](../../../locales/zh-CN/content/fc/79/db81fc5641f8677edcf1d66f78fa74a1c375.md)
 
-### Variable Scope (变量作用域)
+### Variable Scope
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/zh-CN/content/76/e2/838d054530e8e1c15570507ff4267c77fd08.md)
   - [`b7aca6ec62`](../../../locales/zh-CN/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/zh-CN/content/e5/6f/024b5ebba301edd48ec643964a872ac0165a.md)
   - [`88c9f54993`](../../../locales/zh-CN/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
 
-### Variables (变量)
+### Variables
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/zh-CN/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)
   - [`712d9ae01a`](../../../locales/zh-CN/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/zh-CN/content/54/11/2a4085aab961db4c224e50ef76fdf2a647ee.md)
   - [`03da5faf4b`](../../../locales/zh-CN/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
 
-### Virtual Channels (虚拟通道)
+### Virtual Channels
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/introduction.md)): [Latest](../../../locales/zh-CN/content/e3/9f/a2f5cac98187ca261aa4fe319d33a861b975.md)
   - [`f9ea043593`](../../../locales/zh-CN/content/f9/ea/043593b1bb44ef893ee0f38ef1f5dc772193.md)
@@ -929,8 +1344,9 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 
 - `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/zh-CN/content/3f/8e/84a3aa8811f2bca2b8c911b31c0cb4ebbeeb.md)
   - [`6baa819b0d`](../../../locales/zh-CN/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
+  - [`e69de29bb2`](../../../locales/zh-CN/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
-### History of Tcl and 'Everything Is a String' (Tcl 的历史与“Everything Is a String”)
+### History of Tcl and 'Everything Is a String'
 
 - `HISTORY.md` ([English](https://github.com/exercism/tcl/blob/main/docs/HISTORY.md)): [Latest](../../../locales/zh-CN/content/74/37/3430e71afb6524a9714b4537dfc475a6083b.md)
   - [`b5152a43c8`](../../../locales/zh-CN/content/b5/15/2a43c86337ec78c332ad030d2ba6f98f896d.md)
@@ -940,21 +1356,25 @@ This page is generated from [the index](../../json/zh-CN/tcl.json) by `scripts/b
 - `LEARNING.md` ([English](https://github.com/exercism/tcl/blob/main/docs/LEARNING.md)): [Latest](../../../locales/zh-CN/content/68/a9/dfa5cc5b24a509f2a2add4eaa8977d107bdc.md)
   - [`7823f78775`](../../../locales/zh-CN/content/78/23/f78775cfd323faf174e4192e63c8cd1bf676.md)
   - [`5dc998be9e`](../../../locales/zh-CN/content/5d/c9/98be9ede0eff5f3f63da530d5d6f9e9cca0a.md)
+  - [`e69de29bb2`](../../../locales/zh-CN/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Installing Tcl locally (在本地安装 Tcl)
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/tcl/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-CN/content/e0/a6/3b6c89c7960132effb43ae5827080bd6e152.md)
   - [`c2378416de`](../../../locales/zh-CN/content/c2/37/8416defacd72a54ab5114435783ef362a980.md)
   - [`2fe967060a`](../../../locales/zh-CN/content/2f/e9/67060a2f25c59017b0096a5f87f8fe717314.md)
+  - [`e69de29bb2`](../../../locales/zh-CN/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Testing on the Tcl track (在 Tcl 轨道上测试)
 
 - `TESTS.md` ([English](https://github.com/exercism/tcl/blob/main/docs/TESTS.md)): [Latest](../../../locales/zh-CN/content/7c/70/fb6228f73e7c2ae2f6a12baf5f465f36d4aa.md)
   - [`726a680e18`](../../../locales/zh-CN/content/72/6a/680e188f29f62c2d9340a96d11cda9fe8d5c.md)
+  - [`e69de29bb2`](../../../locales/zh-CN/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Useful Tcl resources (实用的 Tcl 资源)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/tcl/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/zh-CN/content/59/a9/e1b37e0da4f6f5c62d74f7b56367824fb8d4.md)
+  - [`e69de29bb2`](../../../locales/zh-CN/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ## Shared exercise docs
 
