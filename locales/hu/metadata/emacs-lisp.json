@@ -311,7 +311,7 @@
   "exercise:piecing-it-together:name": "Kirakjuk a képet",
   "exercise:palindrome-products:blurb": "Keresd meg a palindrom szorzatokat egy adott tartományban.",
   "exercise:palindrome-products:source": "A Project Euler 4. feladata",
-  "exercise:piecing-it-together:blurb": "Pótold a hiányzó kirakósrészleteket részleges adatok alapján",
+  "exercise:piecing-it-together:blurb": "Pótold a hiányzó kirakósrészleteket részleges adatok alapján.",
   "exercise:piecing-it-together:source": "atk épp elkezdett egy újabb 1000 darabos kirakóst, amikor eszébe jutott ez az ötlet",
   "exercise:book-store:name": "Könyvesbolt",
   "exercise:book-store:blurb": "Hogy egy népszerű, öt részből álló könyvsorozat különböző köteteinek eladásait növelje, egy könyvesbolt úgy döntött, hogy kedvezményt ad a több könyv együttes vásárlására.",
