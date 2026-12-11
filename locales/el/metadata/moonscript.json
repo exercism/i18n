@@ -411,5 +411,7 @@
   "concept:iterators:name": "Επαναλήπτες",
   "concept:iterators:blurb": "Μάθε το πρωτόκολλο επαναλήπτη του generic for της Lua, το next, το pairs έναντι του ipairs, τους επαναλήπτες χωρίς κατάσταση και τις συναρτήσεις γεννήτριες με κατάσταση στη MoonScript.",
   "concept:closures:name": "Κλεισίματα",
-  "concept:closures:blurb": "Μάθε συναρτήσεις πρώτης κλάσης, λεξικά κλεισίματα πάνω σε μεταβλητές upvalues, κατασκευαστές συναρτήσεων, συγκριτές για τη table.sort και ενσωματωμένα callbacks στη MoonScript."
+  "concept:closures:blurb": "Μάθε συναρτήσεις πρώτης κλάσης, λεξικά κλεισίματα πάνω σε μεταβλητές upvalues, κατασκευαστές συναρτήσεων, συγκριτές για τη table.sort και ενσωματωμένα callbacks στη MoonScript.",
+  "concept:destructuring:name": "Αποδόμηση",
+  "concept:destructuring:blurb": "Μάθε να αποδομείς πίνακες σε μεταβλητές με αποδόμηση κλειδιών, ακολουθιών και εμφωλευμένη αποδόμηση, τόσο σε αναθέσεις όσο και σε παραμέτρους συνάρτησης."
 }

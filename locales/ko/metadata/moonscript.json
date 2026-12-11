@@ -411,5 +411,7 @@
   "concept:iterators:name": "이터레이터",
   "concept:iterators:blurb": "MoonScript에서 Lua의 제네릭 for 이터레이터 프로토콜, next, pairs와 ipairs의 차이, 상태가 없는 이터레이터, 상태를 가진 제너레이터 함수를 배워요.",
   "concept:closures:name": "클로저",
-  "concept:closures:blurb": "일급 함수, 변경 가능한 업밸류를 캡처하는 어휘적 클로저, 함수 팩토리, table.sort에 쓸 비교자, MoonScript의 인라인 콜백을 배워요."
+  "concept:closures:blurb": "일급 함수, 변경 가능한 업밸류를 캡처하는 어휘적 클로저, 함수 팩토리, table.sort에 쓸 비교자, MoonScript의 인라인 콜백을 배워요.",
+  "concept:destructuring:name": "구조 분해",
+  "concept:destructuring:blurb": "할당과 함수 매개변수에서 키, 시퀀스, 중첩 구조 분해를 사용해 테이블을 변수로 풀어내는 방법을 배워요."
 }

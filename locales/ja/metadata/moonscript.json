@@ -411,5 +411,7 @@
   "concept:iterators:name": "イテレーター",
   "concept:iterators:blurb": "MoonScriptで、Luaのジェネリック`for`イテレータープロトコル、`next`、`pairs`と`ipairs`の違い、ステートレスなイテレーター、状態を持つジェネレーター関数について学びます。",
   "concept:closures:name": "クロージャー",
-  "concept:closures:blurb": "MoonScriptで、第一級関数、変更可能なアップバリューを捕捉するレキシカルクロージャ、関数ファクトリー、`table.sort`用の比較関数、インラインコールバックを学びます。"
+  "concept:closures:blurb": "MoonScriptで、第一級関数、変更可能なアップバリューを捕捉するレキシカルクロージャ、関数ファクトリー、`table.sort`用の比較関数、インラインコールバックを学びます。",
+  "concept:destructuring:name": "分割代入",
+  "concept:destructuring:blurb": "代入や関数の仮引数で、キー・シーケンス・入れ子の分割代入を使ってテーブルを変数に展開する方法を学びます。"
 }

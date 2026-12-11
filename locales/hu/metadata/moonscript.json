@@ -411,5 +411,7 @@
   "concept:iterators:name": "Iterátorok",
   "concept:iterators:blurb": "Ismerd meg a Lua általános for iterátorprotokollját, a next függvényt, a pairs és az ipairs közti különbséget, az állapot nélküli iterátorokat és az állapotot tároló generátorfüggvényeket a MoonScriptben.",
   "concept:closures:name": "Lezárások",
-  "concept:closures:blurb": "Ismerd meg az első osztályú függvényeket, a módosítható upvalue-okra épülő lexikális closure-öket, a függvénygyárakat, a table.sort összehasonlítóit és az inline callbackeket a MoonScriptben."
+  "concept:closures:blurb": "Ismerd meg az első osztályú függvényeket, a módosítható upvalue-okra épülő lexikális closure-öket, a függvénygyárakat, a table.sort összehasonlítóit és az inline callbackeket a MoonScriptben.",
+  "concept:destructuring:name": "Destrukturálás",
+  "concept:destructuring:blurb": "Tanuld meg szétbontani a táblákat változókra kulcs szerinti, sorrend szerinti és egymásba ágyazott destrukturálással, értékadásokban és függvényparaméterekben."
 }

@@ -411,5 +411,7 @@
   "concept:iterators:name": "ইটারেটর",
   "concept:iterators:blurb": "Lua-এর generic for ইটারেটর প্রোটোকল, next, pairs বনাম ipairs, স্টেটলেস ইটারেটর এবং MoonScript-এ স্টেটফুল জেনারেটর ফাংশন সম্পর্কে শিখুন।",
   "concept:closures:name": "ক্লোজার",
-  "concept:closures:blurb": "MoonScript-এ ফার্স্ট-ক্লাস ফাংশন, মিউটেবল আপভ্যালুর ওপর লেক্সিক্যাল ক্লোজার, ফাংশন ফ্যাক্টরি, table.sort-এর জন্য কম্পারেটর এবং ইনলাইন কলব্যাক শিখুন।"
+  "concept:closures:blurb": "MoonScript-এ ফার্স্ট-ক্লাস ফাংশন, মিউটেবল আপভ্যালুর ওপর লেক্সিক্যাল ক্লোজার, ফাংশন ফ্যাক্টরি, table.sort-এর জন্য কম্পারেটর এবং ইনলাইন কলব্যাক শিখুন।",
+  "concept:destructuring:name": "ডিস্ট্রাকচারিং",
+  "concept:destructuring:blurb": "অ্যাসাইনমেন্ট ও ফাংশন প্যারামিটারে কী (key), সিকোয়েন্স ও নেস্টেড ডিস্ট্রাকচারিং দিয়ে টেবিলকে ভ্যারিয়েবলে আনপ্যাক করা শিখুন।"
 }

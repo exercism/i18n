@@ -411,5 +411,7 @@
   "concept:iterators:name": "疊代器",
   "concept:iterators:blurb": "學習 Lua 的泛用 `for` 疊代器協定、`next`、`pairs` 與 `ipairs` 的比較、無狀態疊代器，以及有狀態的產生器函式。",
   "concept:closures:name": "閉包",
-  "concept:closures:blurb": "在 MoonScript 中學習一級函式、對可變上值的詞法閉包、函式工廠、table.sort 的比較函式，以及行內回呼。"
+  "concept:closures:blurb": "在 MoonScript 中學習一級函式、對可變上值的詞法閉包、函式工廠、table.sort 的比較函式，以及行內回呼。",
+  "concept:destructuring:name": "解構",
+  "concept:destructuring:blurb": "學習在賦值與函式參數中，透過鍵、序列與巢狀解構，將表拆解成變數。"
 }

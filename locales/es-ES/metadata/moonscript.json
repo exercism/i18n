@@ -411,5 +411,7 @@
   "concept:iterators:name": "Iteradores",
   "concept:iterators:blurb": "Aprende el protocolo de iteradores del for genérico de Lua, next, la diferencia entre pairs e ipairs, los iteradores sin estado y las funciones generadoras con estado en MoonScript.",
   "concept:closures:name": "Clausuras",
-  "concept:closures:blurb": "Aprende funciones de primera clase, clausuras léxicas sobre variables externas mutables, factorías de funciones, comparadores para table.sort y callbacks en línea en MoonScript."
+  "concept:closures:blurb": "Aprende funciones de primera clase, clausuras léxicas sobre variables externas mutables, factorías de funciones, comparadores para table.sort y callbacks en línea en MoonScript.",
+  "concept:destructuring:name": "Desestructuración",
+  "concept:destructuring:blurb": "Aprende a desempaquetar tablas en variables con desestructuración por clave, por secuencia y anidada en asignaciones y parámetros de función."
 }

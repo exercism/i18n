@@ -627,6 +627,11 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/it/content/28/9c/593156a981806d13050400d70d3c4a506167.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/it/content/55/4d/e48b1950cb498eced43b7eea4c6f398493af.md)
 
+### Destructuring (Destrutturazione)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/destructuring/introduction.md)): [Latest](../../../locales/it/content/e8/ee/222639000a476c3a7260a582669eb9820d68.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/destructuring/about.md)): [Latest](../../../locales/it/content/03/df/c7af7e329f82c27849c7d59fecf8187141f1.md)
+
 ### Error Handling (Gestione degli errori)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/it/content/ba/c7/7373470b2489fd8444150371a81fd611f6cc.md)

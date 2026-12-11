@@ -411,5 +411,7 @@
   "concept:iterators:name": "迭代器",
   "concept:iterators:blurb": "学习 Lua 的通用 for 迭代器协议、next、pairs 与 ipairs、无状态迭代器，以及 MoonScript 中的有状态生成器函数。",
   "concept:closures:name": "闭包",
-  "concept:closures:blurb": "学习一等函数、捕获可变上值的词法闭包、函数工厂、用于 table.sort 的比较器，以及 MoonScript 中的内联回调。"
+  "concept:closures:blurb": "学习一等函数、捕获可变上值的词法闭包、函数工厂、用于 table.sort 的比较器，以及 MoonScript 中的内联回调。",
+  "concept:destructuring:name": "解构",
+  "concept:destructuring:blurb": "学习在赋值和函数形参中使用键解构、序列解构和嵌套解构，把表解包成变量。"
 }

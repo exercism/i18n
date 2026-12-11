@@ -411,5 +411,7 @@
   "concept:iterators:name": "इटरेटर",
   "concept:iterators:blurb": "MoonScript में Lua का जेनेरिक `for` इटरेटर प्रोटोकॉल, `next`, `pairs` बनाम `ipairs`, स्टेटलेस इटरेटर और स्टेटफुल जेनरेटर फंक्शन सीखिए।",
   "concept:closures:name": "क्लोज़र",
-  "concept:closures:blurb": "MoonScript में फर्स्ट-क्लास फंक्शन, परिवर्तनीय अपवैल्यू पर लेक्सिकल क्लोज़र, फंक्शन फैक्ट्री, table.sort के लिए कंपैरेटर और इनलाइन कॉलबैक सीखिए।"
+  "concept:closures:blurb": "MoonScript में फर्स्ट-क्लास फंक्शन, परिवर्तनीय अपवैल्यू पर लेक्सिकल क्लोज़र, फंक्शन फैक्ट्री, table.sort के लिए कंपैरेटर और इनलाइन कॉलबैक सीखिए।",
+  "concept:destructuring:name": "डीस्ट्रक्चरिंग",
+  "concept:destructuring:blurb": "की, सीक्वेंस और नेस्टेड डिस्ट्रक्चरिंग से असाइनमेंट और फंक्शन पैरामीटर में टेबल को खोलकर वेरिएबलो में रखना सीखिए।"
 }
