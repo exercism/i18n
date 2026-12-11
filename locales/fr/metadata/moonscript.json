@@ -413,5 +413,7 @@
   "concept:closures:name": "Fermetures",
   "concept:closures:blurb": "Découvre les fonctions de première classe, les fermetures lexicales sur des _upvalues_ mutables, les fabriques de fonctions, les comparateurs pour table.sort et les fonctions de rappel en ligne en MoonScript.",
   "concept:destructuring:name": "Déstructuration",
-  "concept:destructuring:blurb": "Apprends à extraire des valeurs de tables dans des variables avec la déstructuration par clé, par séquence et la déstructuration imbriquée, dans les affectations et les paramètres de fonction."
+  "concept:destructuring:blurb": "Apprends à extraire des valeurs de tables dans des variables avec la déstructuration par clé, par séquence et la déstructuration imbriquée, dans les affectations et les paramètres de fonction.",
+  "concept:modules-and-imports:name": "Modules et imports",
+  "concept:modules-and-imports:blurb": "Apprends à organiser le code en modules, à les charger une seule fois avec require, et à récupérer des noms et des méthodes liées avec import."
 }

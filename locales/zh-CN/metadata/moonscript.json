@@ -413,5 +413,7 @@
   "concept:closures:name": "闭包",
   "concept:closures:blurb": "学习一等函数、捕获可变上值的词法闭包、函数工厂、用于 table.sort 的比较器，以及 MoonScript 中的内联回调。",
   "concept:destructuring:name": "解构",
-  "concept:destructuring:blurb": "学习在赋值和函数形参中使用键解构、序列解构和嵌套解构，把表解包成变量。"
+  "concept:destructuring:blurb": "学习在赋值和函数形参中使用键解构、序列解构和嵌套解构，把表解包成变量。",
+  "concept:modules-and-imports:name": "模块与导入",
+  "concept:modules-and-imports:blurb": "学习如何把代码组织成模块，用 require 一次性加载它们，再用 import 引入名称和绑定方法。"
 }

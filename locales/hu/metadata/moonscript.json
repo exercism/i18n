@@ -413,5 +413,7 @@
   "concept:closures:name": "Lezárások",
   "concept:closures:blurb": "Ismerd meg az első osztályú függvényeket, a módosítható upvalue-okra épülő lexikális closure-öket, a függvénygyárakat, a table.sort összehasonlítóit és az inline callbackeket a MoonScriptben.",
   "concept:destructuring:name": "Destrukturálás",
-  "concept:destructuring:blurb": "Tanuld meg szétbontani a táblákat változókra kulcs szerinti, sorrend szerinti és egymásba ágyazott destrukturálással, értékadásokban és függvényparaméterekben."
+  "concept:destructuring:blurb": "Tanuld meg szétbontani a táblákat változókra kulcs szerinti, sorrend szerinti és egymásba ágyazott destrukturálással, értékadásokban és függvényparaméterekben.",
+  "concept:modules-and-imports:name": "Modulok és importok",
+  "concept:modules-and-imports:blurb": "Tanuld meg modulokba szervezni a kódot, a require-rel egyszer betölteni őket, majd az importtal neveket és kötött metódusokat behúzni."
 }

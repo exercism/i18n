@@ -413,5 +413,7 @@
   "concept:closures:name": "Closures",
   "concept:closures:blurb": "Aprenda funções de primeira classe, closures lexicais sobre upvalues mutáveis, fábricas de funções, comparadores para table.sort e callbacks inline em MoonScript.",
   "concept:destructuring:name": "Desestruturação",
-  "concept:destructuring:blurb": "Aprenda a desempacotar tabelas em variáveis com desestruturação por chave, por sequência e aninhada em atribuições e parâmetros de função."
+  "concept:destructuring:blurb": "Aprenda a desempacotar tabelas em variáveis com desestruturação por chave, por sequência e aninhada em atribuições e parâmetros de função.",
+  "concept:modules-and-imports:name": "Módulos e importações",
+  "concept:modules-and-imports:blurb": "Aprenda a organizar o código em módulos, carregá-los uma vez com require e trazer nomes e métodos vinculados com import."
 }

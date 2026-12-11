@@ -413,5 +413,7 @@
   "concept:closures:name": "Closure",
   "concept:closures:blurb": "Impara le funzioni di prima classe, le chiusure lessicali su upvalue modificabili, le fabbriche di funzioni, i comparatori per table.sort e le callback inline in MoonScript.",
   "concept:destructuring:name": "Destrutturazione",
-  "concept:destructuring:blurb": "Impara a scomporre le tabelle in variabili con la destrutturazione per chiave, per sequenza e annidata, nelle assegnazioni e nei parametri delle funzioni."
+  "concept:destructuring:blurb": "Impara a scomporre le tabelle in variabili con la destrutturazione per chiave, per sequenza e annidata, nelle assegnazioni e nei parametri delle funzioni.",
+  "concept:modules-and-imports:name": "Moduli e importazioni",
+  "concept:modules-and-imports:blurb": "Impara a organizzare il codice in moduli, a caricarli una sola volta con require e a importare nomi e metodi legati con import."
 }

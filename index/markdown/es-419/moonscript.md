@@ -667,6 +667,11 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/es-419/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/about.md)): [Latest](../../../locales/es-419/content/51/2b/bc047fb5d19cdf8b790ae60dc893efc6b169.md)
 
+### Modules and Imports (Módulos e importaciones)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/introduction.md)): [Latest](../../../locales/es-419/content/97/ff/758d69387bca126678c76f99dcede3a68d21.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/modules-and-imports/about.md)): [Latest](../../../locales/es-419/content/e7/c7/f02bcf701e39ce37d71bee9aac683d785db4.md)
+
 ### Numbers (Números)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/es-419/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)

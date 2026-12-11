@@ -413,5 +413,7 @@
   "concept:closures:name": "클로저",
   "concept:closures:blurb": "일급 함수, 변경 가능한 업밸류를 캡처하는 어휘적 클로저, 함수 팩토리, table.sort에 쓸 비교자, MoonScript의 인라인 콜백을 배워요.",
   "concept:destructuring:name": "구조 분해",
-  "concept:destructuring:blurb": "할당과 함수 매개변수에서 키, 시퀀스, 중첩 구조 분해를 사용해 테이블을 변수로 풀어내는 방법을 배워요."
+  "concept:destructuring:blurb": "할당과 함수 매개변수에서 키, 시퀀스, 중첩 구조 분해를 사용해 테이블을 변수로 풀어내는 방법을 배워요.",
+  "concept:modules-and-imports:name": "모듈과 임포트",
+  "concept:modules-and-imports:blurb": "코드를 모듈로 나누어 정리하고, `require`로 한 번만 불러오며, `import`로 이름과 바인딩된 메서드를 가져오는 법을 배워요."
 }
