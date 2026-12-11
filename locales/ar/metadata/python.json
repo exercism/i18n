@@ -501,7 +501,7 @@
   "doc:learning:blurb": "نظرة عامة على كيفية البدء مع Python من الصفر.",
   "doc:tests:title": "الاختبار في مسار Python",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين Python الخاصة بك على Exercism.",
-  "doc:test-driven-development:title": "التطوير القائم على الاختبار",
+  "doc:test-driven-development:title": "التطوير القائم على الاختبار (TDD)",
   "doc:test-driven-development:blurb": "نظرة عامة على التطوير القائم على الاختبار.",
   "doc:problem-solving:title": "مصادر حلّ المشكلات",
   "doc:problem-solving:blurb": "تعرّف على بعض تقنيات حلّ المشكلات العامة التي تساعدك في البرمجة.",

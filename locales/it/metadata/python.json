@@ -541,7 +541,7 @@
   "doc:learning:blurb": "Una panoramica su come iniziare da zero con Python.",
   "doc:tests:title": "I test nella traccia Python",
   "doc:tests:blurb": "Scopri come testare i tuoi esercizi Python su Exercism.",
-  "doc:test-driven-development:title": "Sviluppo guidato dai test",
+  "doc:test-driven-development:title": "Sviluppo guidato dai test (TDD)",
   "doc:test-driven-development:blurb": "Una panoramica sullo sviluppo guidato dai test.",
   "doc:problem-solving:title": "Risorse per la risoluzione di problemi",
   "doc:problem-solving:blurb": "Scopri alcune tecniche generali di risoluzione dei problemi che ti aiuteranno a programmare.",

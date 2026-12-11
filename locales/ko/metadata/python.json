@@ -541,7 +541,7 @@
   "doc:learning:blurb": "Python을 처음부터 시작하는 방법을 개괄적으로 설명해요.",
   "doc:tests:title": "Python 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Python 연습 문제를 테스트하는 방법을 배워요.",
-  "doc:test-driven-development:title": "테스트 주도 개발",
+  "doc:test-driven-development:title": "테스트 주도 개발(TDD)",
   "doc:test-driven-development:blurb": "테스트 주도 개발을 개괄적으로 설명해요.",
   "doc:problem-solving:title": "문제 해결 리소스",
   "doc:problem-solving:blurb": "프로그래밍에 도움이 되는 일반적인 문제 해결 기법을 배워요.",

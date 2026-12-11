@@ -541,7 +541,7 @@
   "doc:learning:blurb": "مروری بر اینکه چطور از صفر با Python شروع کنید.",
   "doc:tests:title": "آزمون‌نویسی در مسیر Python",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های Python خود را در Exercism آزمون کنید.",
-  "doc:test-driven-development:title": "توسعه‌ی آزمون‌محور",
+  "doc:test-driven-development:title": "توسعه‌ی آزمون‌محور (TDD)",
   "doc:test-driven-development:blurb": "مروری بر توسعه‌ی آزمون‌محور.",
   "doc:problem-solving:title": "منابع حل مسئله",
   "doc:problem-solving:blurb": "چند تکنیک کلی حل مسئله را بیاموزید که در برنامه‌نویسی به کارتان می‌آید.",

@@ -581,7 +581,7 @@
   "doc:learning:blurb": "從零開始學習 Python 的入門概覽。",
   "doc:tests:title": "Python 軌道上的測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 Python 練習。",
-  "doc:test-driven-development:title": "測試驅動開發",
+  "doc:test-driven-development:title": "測試驅動開發（TDD）",
   "doc:test-driven-development:blurb": "測試驅動開發的概覽。",
   "doc:problem-solving:title": "問題解決資源",
   "doc:problem-solving:blurb": "學習一些通用的問題解決技巧，幫助你寫程式。",

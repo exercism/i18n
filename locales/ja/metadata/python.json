@@ -541,7 +541,7 @@
   "doc:learning:blurb": "Pythonをゼロから始める方法の概要です。",
   "doc:tests:title": "Pythonトラックでのテスト",
   "doc:tests:blurb": "ExercismでPythonの演習をテストする方法を学びます。",
-  "doc:test-driven-development:title": "テスト駆動開発",
+  "doc:test-driven-development:title": "テスト駆動開発（TDD）",
   "doc:test-driven-development:blurb": "テスト駆動開発の概要です。",
   "doc:problem-solving:title": "問題解決のリソース",
   "doc:problem-solving:blurb": "プログラミングに役立つ、一般的な問題解決のテクニックを学びます。",

@@ -587,7 +587,7 @@
   "doc:learning:blurb": "Огляд того, як почати освоювати Python з нуля.",
   "doc:tests:title": "Тестування на треку Python",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з Python на Exercism.",
-  "doc:test-driven-development:title": "Розробка через тестування",
+  "doc:test-driven-development:title": "Розробка через тестування (TDD)",
   "doc:test-driven-development:blurb": "Огляд розробки через тестування.",
   "doc:problem-solving:title": "Ресурси для розвʼязування задач",
   "doc:problem-solving:blurb": "Дізнайтеся про загальні техніки розвʼязування задач, які допоможуть у програмуванні.",

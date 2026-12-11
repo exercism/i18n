@@ -581,7 +581,7 @@
   "doc:learning:blurb": "Ein Überblick, wie du mit Python von Grund auf loslegst.",
   "doc:tests:title": "Testen im Python-Track",
   "doc:tests:blurb": "Lerne, wie du deine Python-Übungen auf Exercism testest.",
-  "doc:test-driven-development:title": "Testgetriebene Entwicklung",
+  "doc:test-driven-development:title": "Testgetriebene Entwicklung (TDD)",
   "doc:test-driven-development:blurb": "Ein Überblick über testgetriebene Entwicklung.",
   "doc:problem-solving:title": "Ressourcen zur Problemlösung",
   "doc:problem-solving:blurb": "Lerne einige allgemeine Problemlösungstechniken, die dir beim Programmieren helfen.",

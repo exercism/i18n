@@ -547,7 +547,7 @@
   "doc:learning:blurb": "Μια επισκόπηση του πώς να ξεκινήσεις από το μηδέν με την Python.",
   "doc:tests:title": "Δοκιμές στη διαδρομή Python",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε Python στο Exercism.",
-  "doc:test-driven-development:title": "Ανάπτυξη καθοδηγούμενη από δοκιμές",
+  "doc:test-driven-development:title": "Ανάπτυξη καθοδηγούμενη από δοκιμές (TDD)",
   "doc:test-driven-development:blurb": "Μια επισκόπηση της ανάπτυξης καθοδηγούμενης από δοκιμές.",
   "doc:problem-solving:title": "Πόροι επίλυσης προβλημάτων",
   "doc:problem-solving:blurb": "Μάθε μερικές γενικές τεχνικές επίλυσης προβλημάτων που θα σε βοηθήσουν στον προγραμματισμό.",

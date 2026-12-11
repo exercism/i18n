@@ -581,7 +581,7 @@
   "doc:learning:blurb": "একেবারে শূন্য থেকে Python শুরু করার একটি সংক্ষিপ্ত ধারণা।",
   "doc:tests:title": "Python ট্র্যাকের টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Python অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা শিখুন।",
-  "doc:test-driven-development:title": "টেস্ট ড্রাইভেন ডেভেলপমেন্ট",
+  "doc:test-driven-development:title": "টেস্ট ড্রাইভেন ডেভেলপমেন্ট (TDD)",
   "doc:test-driven-development:blurb": "টেস্ট ড্রাইভেন ডেভেলপমেন্টের একটি সংক্ষিপ্ত ধারণা।",
   "doc:problem-solving:title": "সমস্যা সমাধানের রিসোর্স",
   "doc:problem-solving:blurb": "প্রোগ্রামিংয়ে সাহায্য করার জন্য সমস্যা সমাধানের কিছু সাধারণ কৌশল শিখুন।",
