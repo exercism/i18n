@@ -2777,13 +2777,13 @@
     "disableForm.handlePlaceholder": "他们的 Exercism 用户名",
     "disableForm.reason": "原因（可选）",
     "disableForm.submit": "禁用",
-    "disableForm.confirmTitle": "要禁用 {{handle}} 吗？",
+    "disableForm.confirmTitle": "要禁用该用户吗？",
     "disableForm.confirmDescription": "该用户将无法登录，其写过的所有内容都会被隐藏。",
     "table.handle": "用户名",
     "table.name": "姓名",
     "table.lastAction": "最近的操作",
     "enable.label": "启用",
-    "enable.title": "要启用 {{handle}} 吗？",
+    "enable.title": "要启用该用户吗？",
     "enable.description": "该用户将可以重新登录，其写过的内容也会重新显示。",
     "pagination.label": "已禁用用户的分页",
     "pagination.previous": "上一页",
@@ -3041,7 +3041,7 @@
     "intro": "输入内容即可搜索主题和帖子，也可以使用高级搜索来筛选。",
     "noMatches.title": "没有找到匹配结果",
     "noMatches.text": "试试减少关键词或筛选条件。",
-    "results_other": "{{formattedCount}} 个结果"
+    "results_other": "显示 {{formattedCount}} 个结果"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "删除这个主题？",
@@ -3066,7 +3066,8 @@
     "placeholder": "搜索所有主题",
     "filters": "筛选",
     "clear": "清除",
-    "search": "搜索"
+    "search": "搜索",
+    "closeFilters": "关闭筛选器"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "搜索",
@@ -3088,9 +3089,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "搜索技巧",
     "intro": "把这些放进搜索框，后面可以跟关键词，也可以不跟。用“引号”表示一个短语，<code>{{or}}</code> 表示其中任意一个词，<code>-word</code> 表示排除某个词。",
-    "examples.or2": "{{a}} 或 {{b}}",
-    "examples.or3": "{{a}}、{{b}} 或 {{c}}",
-    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}} 或 {{e}}",
+    "examples.or2": "<code>{{a}}</code>或<code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>、<code>{{b}}</code>或<code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>、<code>{{b}}</code>、<code>{{c}}</code>、<code>{{d}}</code>或<code>{{e}}</code>",
     "meanings.user": "某位用户发的帖子",
     "meanings.started": "某位用户发起的主题",
     "meanings.category": "一个分类，或某个分类下的子分类",
@@ -3102,7 +3103,7 @@
     "meanings.where": "仅限标题、首帖或回复",
     "meanings.images": "带图片的帖子",
     "meanings.counts": "计数",
-    "meanings.dates": "一年前、一个月前、一天前或若干天前。{{after}} 从该时段的起点开始，{{before}} 则到该时段为止。",
+    "meanings.dates": "一年前、一个月前、一天前或若干天前。<code>{{after}}</code>从该时段的起点开始，<code>{{before}}</code>则到该时段为止。",
     "meanings.yours": "你自己的帖子和主题（需登录）",
     "meanings.order": "结果的排序"
   },
@@ -3208,7 +3209,7 @@
     "table.domain": "域名",
     "table.blockedOn": "屏蔽时间",
     "table.remove": "移除",
-    "unblock.title": "停止屏蔽 {{domain}}？",
+    "unblock.title": "要停止屏蔽该域名吗？",
     "unblock.description": "使用此域名邮箱的用户将可以重新登录和捐赠。",
     "unblock.confirm": "停止屏蔽"
   },
@@ -3226,7 +3227,8 @@
     "repliesFromPeople": "来自 {{people}} 的 {{replies}}",
     "replies_other": "{{formattedCount}} 条回复",
     "people_other": "{{formattedCount}} 个人",
-    "moreReplies_other": "还有 {{formattedCount}} 条回复"
+    "moreReplies_other": "还有 {{formattedCount}} 条回复",
+    "threadStarted": "主题已创建"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "正在检查的帖子",
@@ -3342,7 +3344,9 @@
     "moreInfo": "更多信息",
     "moreInfoOptional": "更多信息（可选）",
     "detailsPlaceholder": "任何能帮到版主的信息",
-    "sendFailed": "举报发送失败，请重试。"
+    "sendFailed": "举报发送失败，请重试。",
+    "chooseReason": "请从上面的列表中选择一项，告诉我们这个帖子出了什么问题。",
+    "describeIt": "告诉版主它出了什么问题。"
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "帖子已隐藏",
@@ -3422,7 +3426,7 @@
     "rejectTitle": "拒绝这个帖子？",
     "cancel": "取消",
     "disable.label": "禁用用户",
-    "disable.title": "禁用 {{handle}}？",
+    "disable.title": "要禁用该用户吗？",
     "disable.description": "他们将无法登录，他们写过的所有内容都会被隐藏。",
     "rejectConsequence.hidden": "只有工作人员能看到。",
     "rejectConsequence.deleted": "它将被删除，且无法撤销。",
@@ -3472,10 +3476,10 @@
     "moderationHistory": "审核历史",
     "historyEntry": "<date/>：{{description}}，由 {{actor}}",
     "approve.label": "永久批准用户",
-    "approve.title": "批准 {{handle}}？",
+    "approve.title": "要批准该用户吗？",
     "approve.description": "该用户不会再被审核。",
     "disable.label": "禁用用户",
-    "disable.title": "禁用 {{handle}}？",
+    "disable.title": "要禁用该用户吗？",
     "disable.description": "该用户将无法登录，其写过的所有内容都会被隐藏。",
     "dismiss": "忽略标记",
     "whatTriggeredTheReview": "触发审核的原因",

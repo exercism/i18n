@@ -2828,13 +2828,13 @@
     "disableForm.handlePlaceholder": "對方的 Exercism 帳號",
     "disableForm.reason": "原因（選填）",
     "disableForm.submit": "停用",
-    "disableForm.confirmTitle": "要停用 {{handle}} 嗎？",
+    "disableForm.confirmTitle": "要停用這位使用者嗎？",
     "disableForm.confirmDescription": "對方將無法登入，所寫的內容也會全部隱藏。",
     "table.handle": "帳號",
     "table.name": "姓名",
     "table.lastAction": "最近動作",
     "enable.label": "啟用",
-    "enable.title": "要啟用 {{handle}} 嗎？",
+    "enable.title": "要啟用這位使用者嗎？",
     "enable.description": "對方將可以再次登入，所寫的內容也會重新顯示。",
     "pagination.label": "已停用使用者的分頁",
     "pagination.previous": "上一頁",
@@ -3048,10 +3048,10 @@
     "moderationHistory": "審核紀錄",
     "historyEntry": "<date/>：{{description}}，由 {{actor}}",
     "approve.label": "永久核准使用者",
-    "approve.title": "核准 {{handle}}？",
+    "approve.title": "要核准這位使用者嗎？",
     "approve.description": "之後不會再檢查這個使用者。",
     "disable.label": "停用使用者",
-    "disable.title": "停用 {{handle}}？",
+    "disable.title": "要停用這位使用者嗎？",
     "disable.description": "他們將無法登入，而且他們寫過的所有內容都會被隱藏。",
     "dismiss": "忽略標記",
     "whatTriggeredTheReview": "觸發審查的原因",
@@ -3111,7 +3111,9 @@
     "moreInfo": "更多資訊",
     "moreInfoOptional": "更多資訊（選填）",
     "detailsPlaceholder": "任何能幫助版主了解的說明",
-    "sendFailed": "檢舉送出失敗，請再試一次。"
+    "sendFailed": "檢舉送出失敗，請再試一次。",
+    "chooseReason": "請從上方列表中選擇一個選項，告訴我們這篇貼文有什麼問題。",
+    "describeIt": "告訴版主這篇貼文有什麼問題。"
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "貼文已隱藏",
@@ -3152,7 +3154,8 @@
     "repliesFromPeople": "{{replies}}，來自 {{people}}",
     "replies_other": "{{formattedCount}} 則回覆",
     "people_other": "{{formattedCount}} 個人",
-    "moreReplies_other": "還有 {{formattedCount}} 則回覆"
+    "moreReplies_other": "還有 {{formattedCount}} 則回覆",
+    "threadStarted": "討論串已開始"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "一則正在檢查中的貼文",
@@ -3232,7 +3235,7 @@
     "table.domain": "網域",
     "table.blockedOn": "封鎖日期",
     "table.remove": "移除",
-    "unblock.title": "要停止封鎖 {{domain}} 嗎？",
+    "unblock.title": "要停止封鎖這個網域嗎？",
     "unblock.description": "電子郵件使用這個網域的使用者將可以再次登入和捐款。",
     "unblock.confirm": "停止封鎖"
   },
@@ -3316,7 +3319,8 @@
     "placeholder": "搜尋所有討論串",
     "filters": "篩選條件",
     "clear": "清除",
-    "search": "搜尋"
+    "search": "搜尋",
+    "closeFilters": "關閉篩選器"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "搜尋",
@@ -3338,9 +3342,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "搜尋技巧",
     "intro": "把這些放進搜尋框，可以搭配文字，也可以單獨使用。用引號把詞組包起來，用<code>{{or}}</code>表示任一個字詞，用<code>-word</code>排除某個字詞。",
-    "examples.or2": "{{a}} 或 {{b}}",
-    "examples.or3": "{{a}}、{{b}} 或 {{c}}",
-    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}} 或 {{e}}",
+    "examples.or2": "<code>{{a}}</code>或<code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>、<code>{{b}}</code>或<code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>、<code>{{b}}</code>、<code>{{c}}</code>、<code>{{d}}</code>或<code>{{e}}</code>",
     "meanings.user": "某個使用者發表的貼文",
     "meanings.started": "某個使用者發起的討論串",
     "meanings.category": "某個分類，或上層分類下的子分類",
@@ -3352,7 +3356,7 @@
     "meanings.where": "只搜尋標題、首篇貼文或回覆",
     "meanings.images": "含有圖片的貼文",
     "meanings.counts": "數量",
-    "meanings.dates": "一年前、一個月前、一天前或幾天前。{{after}} 從該期間的開始算起，{{before}} 則在該期間結束。",
+    "meanings.dates": "一年前、一個月前、一天前或幾天前。<code>{{after}}</code> 從該期間的開始算起，<code>{{before}}</code> 則在該期間結束。",
     "meanings.yours": "你自己的貼文和討論串（需登入）",
     "meanings.order": "結果的排序"
   },
@@ -3378,7 +3382,7 @@
     "intro": "輸入內容即可搜尋討論串和貼文，或使用進階搜尋來篩選。",
     "noMatches.title": "找不到符合的結果",
     "noMatches.text": "試著減少關鍵字或篩選條件。",
-    "results_other": "{{formattedCount}} 個結果"
+    "results_other": "顯示 {{formattedCount}} 個結果"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "要刪除這則討論串嗎？",
@@ -3465,7 +3469,7 @@
     "rejectTitle": "拒絕這則貼文？",
     "cancel": "取消",
     "disable.label": "停用使用者",
-    "disable.title": "停用 {{handle}}？",
+    "disable.title": "要停用這位使用者嗎？",
     "disable.description": "對方將無法登入，其所有發言都會被隱藏。",
     "rejectConsequence.hidden": "只有工作人員看得到。",
     "rejectConsequence.deleted": "這則貼文將被刪除，且無法復原。",

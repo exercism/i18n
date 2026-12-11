@@ -2989,7 +2989,8 @@
     "placeholder": "সব থ্রেডে খুঁজুন",
     "filters": "ফিল্টার",
     "clear": "মুছুন",
-    "search": "খুঁজুন"
+    "search": "খুঁজুন",
+    "closeFilters": "ফিল্টার বন্ধ করুন"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "খুঁজুন",
@@ -3011,9 +3012,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "সার্চের টিপস",
     "intro": "এগুলো শব্দসহ বা শব্দ ছাড়াই সার্চ বক্সে লিখুন। একটি ফ্রেজের জন্য “কোটেশন” ব্যবহার করুন, যেকোনো একটি শব্দের জন্য <code>{{or}}</code> এবং একটি শব্দ বাদ দিতে <code>-word</code> ব্যবহার করুন।",
-    "examples.or2": "{{a}} বা {{b}}",
-    "examples.or3": "{{a}}, {{b}} বা {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} বা {{e}}",
+    "examples.or2": "<code>{{a}}</code> বা <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> বা <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> বা <code>{{e}}</code>",
     "meanings.user": "একজন ব্যবহারকারীর পোস্ট",
     "meanings.started": "একজন ব্যবহারকারী যে থ্রেডগুলো শুরু করেছেন",
     "meanings.category": "একটি ক্যাটাগরি, বা তার প্যারেন্টের অধীন একটি সাবক্যাটাগরি",
@@ -3025,7 +3026,7 @@
     "meanings.where": "শুধু শিরোনাম, প্রথম পোস্ট বা উত্তর",
     "meanings.images": "ছবিসহ পোস্ট",
     "meanings.counts": "গণনা",
-    "meanings.dates": "এক বছর, এক মাস, এক দিন বা কয়েক দিন আগে। {{after}} ওই সময়ের শুরু থেকে ধরে, আর {{before}} সেখানেই থামে।",
+    "meanings.dates": "এক বছর, এক মাস, এক দিন বা কয়েক দিন আগে। <code>{{after}}</code> ওই সময়ের শুরু থেকে ধরে, আর <code>{{before}}</code> সেখানেই থামে।",
     "meanings.yours": "আপনার নিজের পোস্ট ও থ্রেড (সাইন ইন করা অবস্থায়)",
     "meanings.order": "ফলাফলের ক্রম"
   },
@@ -3052,8 +3053,8 @@
     "intro": "থ্রেড ও পোস্ট খুঁজতে কিছু লিখুন, অথবা সেগুলো ফিল্টার করতে অ্যাডভান্সড সার্চ ব্যবহার করুন।",
     "noMatches.title": "কোনো মিল পাওয়া যায়নি",
     "noMatches.text": "কম শব্দ বা কম ফিল্টার দিয়ে চেষ্টা করুন।",
-    "results_one": "{{formattedCount}}টি ফলাফল",
-    "results_other": "{{formattedCount}}টি ফলাফল"
+    "results_one": "{{formattedCount}}টি ফলাফল দেখানো হচ্ছে",
+    "results_other": "{{formattedCount}}টি ফলাফল দেখানো হচ্ছে"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "এই থ্রেডটি মুছে ফেলবেন?",
@@ -3133,7 +3134,7 @@
     "rejectTitle": "এই পোস্টটি প্রত্যাখ্যান করবেন?",
     "cancel": "বাতিল করুন",
     "disable.label": "ইউজার নিষ্ক্রিয় করুন",
-    "disable.title": "ইউজার {{handle}} নিষ্ক্রিয় করবেন?",
+    "disable.title": "এই ইউজারকে নিষ্ক্রিয় করবেন?",
     "disable.description": "তিনি আর সাইন ইন করতে পারবেন না, এবং তিনি যা কিছু লিখেছেন তা সব লুকানো থাকবে।",
     "rejectConsequence.hidden": "শুধু স্টাফরাই এটি দেখতে পাবেন।",
     "rejectConsequence.deleted": "এটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।",
@@ -3205,7 +3206,7 @@
     "table.domain": "ডোমেইন",
     "table.blockedOn": "ব্লক করার তারিখ",
     "table.remove": "সরান",
-    "unblock.title": "{{domain}} ব্লক করা বন্ধ করবেন?",
+    "unblock.title": "এই ডোমেইন ব্লক করা বন্ধ করবেন?",
     "unblock.description": "এই ডোমেইনে ইমেইল থাকা ব্যবহারকারীরা আবার সাইন ইন করতে ও ডোনেট করতে পারবেন।",
     "unblock.confirm": "ব্লক করা বন্ধ করুন"
   },
@@ -3234,13 +3235,13 @@
     "disableForm.handlePlaceholder": "তাদের Exercism হ্যান্ডেল",
     "disableForm.reason": "কারণ (ঐচ্ছিক)",
     "disableForm.submit": "নিষ্ক্রিয় করুন",
-    "disableForm.confirmTitle": "{{handle}} ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
+    "disableForm.confirmTitle": "এই ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
     "disableForm.confirmDescription": "তারা সাইন ইন করতে পারবেন না, এবং তারা যা লিখেছেন তা লুকানো থাকবে।",
     "table.handle": "হ্যান্ডেল",
     "table.name": "নাম",
     "table.lastAction": "সর্বশেষ অ্যাকশন",
     "enable.label": "সক্রিয় করুন",
-    "enable.title": "{{handle}} ব্যবহারকারীকে সক্রিয় করবেন?",
+    "enable.title": "এই ব্যবহারকারীকে সক্রিয় করবেন?",
     "enable.description": "তারা আবার সাইন ইন করতে পারবেন, এবং তারা যা লিখেছেন তা আবার দেখা যাবে।",
     "pagination.label": "নিষ্ক্রিয় ব্যবহারকারীদের তালিকার পৃষ্ঠাগুলো",
     "pagination.previous": "পূর্ববর্তী",
@@ -3264,10 +3265,10 @@
     "moderationHistory": "মডারেশন হিস্ট্রি",
     "historyEntry": "<date/>: {{actor}} কর্তৃক {{description}}",
     "approve.label": "ব্যবহারকারীকে স্থায়ীভাবে অনুমোদন করুন",
-    "approve.title": "{{handle}} ব্যবহারকারীকে অনুমোদন করবেন?",
+    "approve.title": "এই ব্যবহারকারীকে অনুমোদন করবেন?",
     "approve.description": "এই ব্যবহারকারীকে আর যাচাই করা হবে না।",
     "disable.label": "ব্যবহারকারী নিষ্ক্রিয় করুন",
-    "disable.title": "{{handle}} ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
+    "disable.title": "এই ব্যবহারকারীকে নিষ্ক্রিয় করবেন?",
     "disable.description": "তিনি আর সাইন ইন করতে পারবেন না, এবং তিনি যা কিছু লিখেছেন সব লুকিয়ে ফেলা হবে।",
     "dismiss": "ফ্ল্যাগ বাতিল করুন",
     "whatTriggeredTheReview": "রিভিউটি কী কারণে শুরু হয়েছিল",
@@ -3446,7 +3447,9 @@
     "moreInfo": "আরও তথ্য",
     "moreInfoOptional": "আরও তথ্য (ঐচ্ছিক)",
     "detailsPlaceholder": "মডারেটরের কাজে লাগতে পারে এমন কিছু",
-    "sendFailed": "আপনার ফ্ল্যাগ পাঠানো যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+    "sendFailed": "আপনার ফ্ল্যাগ পাঠানো যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "chooseReason": "উপরের তালিকা থেকে একটি অপশন বেছে নিয়ে এই পোস্টে কী সমস্যা, আমাদের জানান।",
+    "describeIt": "এতে কী সমস্যা, মডারেটরদের জানান।"
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "পোস্ট লুকানো হয়েছে",
@@ -3485,7 +3488,8 @@
     "people_one": "{{formattedCount}} জন",
     "people_other": "{{formattedCount}} জন",
     "moreReplies_one": "আরও {{formattedCount}}টি উত্তর",
-    "moreReplies_other": "আরও {{formattedCount}}টি উত্তর"
+    "moreReplies_other": "আরও {{formattedCount}}টি উত্তর",
+    "threadStarted": "থ্রেড শুরু হয়েছে"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "যাচাই করা হচ্ছে এমন একটি পোস্ট",

@@ -2941,7 +2941,7 @@
     "table.domain": "دامنه",
     "table.blockedOn": "زمان مسدودسازی",
     "table.remove": "حذف",
-    "unblock.title": "مسدودسازی {{domain}} متوقف شود؟",
+    "unblock.title": "مسدودسازی این دامنه متوقف شود؟",
     "unblock.description": "کاربرانی که ایمیلشان روی این دامنه است دوباره می‌توانند وارد شوند و کمک مالی کنند.",
     "unblock.confirm": "توقف مسدودسازی"
   },
@@ -2970,13 +2970,13 @@
     "disableForm.handlePlaceholder": "شناسه‌ی Exercism آن‌ها",
     "disableForm.reason": "دلیل (اختیاری)",
     "disableForm.submit": "غیرفعال کردن",
-    "disableForm.confirmTitle": "{{handle}} غیرفعال شود؟",
+    "disableForm.confirmTitle": "این کاربر غیرفعال شود؟",
     "disableForm.confirmDescription": "نمی‌توانند وارد شوند و هرچه نوشته‌اند پنهان می‌شود.",
     "table.handle": "شناسه",
     "table.name": "اسم",
     "table.lastAction": "آخرین اقدام",
     "enable.label": "فعال کردن",
-    "enable.title": "{{handle}} فعال شود؟",
+    "enable.title": "این کاربر فعال شود؟",
     "enable.description": "می‌توانند دوباره وارد شوند و آنچه نوشته‌اند دوباره نمایش داده می‌شود.",
     "pagination.label": "صفحه‌های کاربران غیرفعال",
     "pagination.previous": "قبلی",
@@ -3107,7 +3107,8 @@
     "placeholder": "جستجو در همه‌ی موضوع‌ها",
     "filters": "فیلترها",
     "clear": "پاک کردن",
-    "search": "جستجو"
+    "search": "جستجو",
+    "closeFilters": "بستن فیلترها"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "جستجو",
@@ -3129,9 +3130,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "نکات جستجو",
     "intro": "این‌ها را با کلمه یا بدون کلمه در کادر جستجو بنویسید. برای یک عبارت آن را داخل گیومه بگذارید، برای هر یک از دو کلمه از <code>{{or}}</code> و برای کنار گذاشتن یک کلمه از <code>-word</code> استفاده کنید.",
-    "examples.or2": "{{a}} یا {{b}}",
-    "examples.or3": "{{a}}، {{b}} یا {{c}}",
-    "examples.or5": "{{a}}، {{b}}، {{c}}، {{d}} یا {{e}}",
+    "examples.or2": "<code>{{a}}</code> یا <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>، <code>{{b}}</code> یا <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>، <code>{{b}}</code>، <code>{{c}}</code>، <code>{{d}}</code> یا <code>{{e}}</code>",
     "meanings.user": "پست‌های یک کاربر",
     "meanings.started": "موضوع‌هایی که یک کاربر شروع کرده است",
     "meanings.category": "یک دسته، یا یک زیردسته زیر دسته‌ی والدش",
@@ -3143,7 +3144,7 @@
     "meanings.where": "فقط عنوان‌ها، پست‌های آغازین یا پاسخ‌ها",
     "meanings.images": "پست‌های دارای تصویر",
     "meanings.counts": "تعدادها",
-    "meanings.dates": "یک سال، یک ماه، یک روز یا چند روز پیش. {{after}} از ابتدای آن بازه شروع می‌کند و {{before}} همان‌جا متوقف می‌شود.",
+    "meanings.dates": "یک سال، یک ماه، یک روز یا چند روز پیش. <code>{{after}}</code> از ابتدای آن بازه شروع می‌کند و <code>{{before}}</code> همان‌جا متوقف می‌شود.",
     "meanings.yours": "پست‌ها و موضوع‌های خودتان (در حالت وارد‌شده)",
     "meanings.order": "ترتیب نتایج"
   },
@@ -3187,10 +3188,10 @@
     "moderationHistory": "تاریخچه‌ی نظارت",
     "historyEntry": "<date/>: {{description}} توسط {{actor}}",
     "approve.label": "تأیید دائمی کاربر",
-    "approve.title": "{{handle}} تأیید شود؟",
+    "approve.title": "این کاربر تأیید شود؟",
     "approve.description": "دیگر بررسی نخواهند شد.",
     "disable.label": "غیرفعال کردن کاربر",
-    "disable.title": "{{handle}} غیرفعال شود؟",
+    "disable.title": "این کاربر غیرفعال شود؟",
     "disable.description": "نمی‌توانند وارد شوند و همه‌ی نوشته‌هایشان پنهان خواهد شد.",
     "dismiss": "رد کردن علامت",
     "whatTriggeredTheReview": "چه چیزی باعث این بررسی شد",
@@ -3250,7 +3251,9 @@
     "moreInfo": "اطلاعات بیشتر",
     "moreInfoOptional": "اطلاعات بیشتر (اختیاری)",
     "detailsPlaceholder": "هر نکته‌ای که به ناظر کمک کند",
-    "sendFailed": "نتوانستیم گزارش شما را ارسال کنیم. لطفاً دوباره امتحان کنید."
+    "sendFailed": "نتوانستیم گزارش شما را ارسال کنیم. لطفاً دوباره امتحان کنید.",
+    "chooseReason": "با انتخاب یکی از گزینه‌های فهرست بالا به ما بگویید این پست چه اشکالی دارد.",
+    "describeIt": "به ناظران بگویید چه اشکالی دارد."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "پست پنهان شد",
@@ -3381,7 +3384,8 @@
     "people_one": "{{formattedCount}} نفر",
     "people_other": "{{formattedCount}} نفر",
     "moreReplies_one": "{{formattedCount}} پاسخ دیگر",
-    "moreReplies_other": "{{formattedCount}} پاسخ دیگر"
+    "moreReplies_other": "{{formattedCount}} پاسخ دیگر",
+    "threadStarted": "آغاز موضوع"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "نوشته‌ای در حال بررسی",
@@ -3479,7 +3483,7 @@
     "rejectTitle": "این پست رد شود؟",
     "cancel": "لغو",
     "disable.label": "غیرفعال کردن کاربر",
-    "disable.title": "{{handle}} غیرفعال شود؟",
+    "disable.title": "این کاربر غیرفعال شود؟",
     "disable.description": "این کاربر نمی‌تواند وارد شود و همه‌ی نوشته‌هایش پنهان می‌شود.",
     "rejectConsequence.hidden": "فقط کارکنان آن را می‌بینند.",
     "rejectConsequence.deleted": "حذف می‌شود. این کار قابل بازگشت نیست.",
@@ -3514,8 +3518,8 @@
     "intro": "چیزی بنویسید تا موضوع‌ها و پست‌ها را جستجو کنید، یا از جستجوی پیشرفته برای فیلتر کردن آن‌ها استفاده کنید.",
     "noMatches.title": "هیچ نتیجه‌ای پیدا نشد",
     "noMatches.text": "کلمات یا فیلترهای کمتری را امتحان کنید.",
-    "results_one": "{{formattedCount}} نتیجه",
-    "results_other": "{{formattedCount}} نتیجه"
+    "results_one": "نمایش {{formattedCount}} نتیجه",
+    "results_other": "نمایش {{formattedCount}} نتیجه"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "این موضوع حذف شود؟",

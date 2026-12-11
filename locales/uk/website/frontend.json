@@ -3062,13 +3062,13 @@
     "disableForm.handlePlaceholder": "Їхній нікнейм в Exercism",
     "disableForm.reason": "Причина (необовʼязково)",
     "disableForm.submit": "Вимкнути",
-    "disableForm.confirmTitle": "Вимкнути {{handle}}?",
+    "disableForm.confirmTitle": "Вимкнути цього користувача?",
     "disableForm.confirmDescription": "Вони не зможуть увійти, і все, що вони написали, буде приховано.",
     "table.handle": "Нікнейм",
     "table.name": "Імʼя",
     "table.lastAction": "Остання дія",
     "enable.label": "Увімкнути",
-    "enable.title": "Увімкнути {{handle}}?",
+    "enable.title": "Увімкнути цього користувача?",
     "enable.description": "Вони знову зможуть увійти, і все, що вони написали, знову буде видно.",
     "pagination.label": "Сторінки вимкнених користувачів",
     "pagination.previous": "Попередня",
@@ -3135,10 +3135,10 @@
     "intro": "Введіть щось, щоб шукати теми й дописи, або скористайтеся розширеним пошуком, щоб їх відфільтрувати.",
     "noMatches.title": "Нічого не знайдено",
     "noMatches.text": "Спробуйте менше слів або менше фільтрів.",
-    "results_one": "{{formattedCount}} результат",
-    "results_few": "{{formattedCount}} результати",
-    "results_many": "{{formattedCount}} результатів",
-    "results_other": "{{formattedCount}} результату"
+    "results_one": "Показано {{formattedCount}} результат",
+    "results_few": "Показано {{formattedCount}} результати",
+    "results_many": "Показано {{formattedCount}} результатів",
+    "results_other": "Показано {{formattedCount}} результату"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Видалити цю тему?",
@@ -3226,7 +3226,7 @@
     "rejectTitle": "Відхилити це повідомлення?",
     "cancel": "Скасувати",
     "disable.label": "Заблокувати користувача",
-    "disable.title": "Заблокувати {{handle}}?",
+    "disable.title": "Заблокувати цього користувача?",
     "disable.description": "Увійти буде неможливо, а все написане стане прихованим.",
     "rejectConsequence.hidden": "Його бачитимуть лише співробітники.",
     "rejectConsequence.deleted": "Його буде видалено. Скасувати цю дію неможливо.",
@@ -3366,7 +3366,7 @@
     "table.domain": "Домен",
     "table.blockedOn": "Заблоковано",
     "table.remove": "Видалити",
-    "unblock.title": "Припинити блокування {{domain}}?",
+    "unblock.title": "Припинити блокування цього домену?",
     "unblock.description": "Користувачі з електронною адресою на цьому домені знову зможуть увійти та зробити пожертву.",
     "unblock.confirm": "Припинити блокування"
   },
@@ -3469,7 +3469,9 @@
     "moreInfo": "Додаткова інформація",
     "moreInfoOptional": "Додаткова інформація (необовʼязково)",
     "detailsPlaceholder": "Будь-що, що допоможе модераторові",
-    "sendFailed": "Не вдалося надіслати скаргу. Спробуйте ще раз."
+    "sendFailed": "Не вдалося надіслати скаргу. Спробуйте ще раз.",
+    "chooseReason": "Розкажіть нам, що не так із цим повідомленням, вибравши варіант зі списку вище.",
+    "describeIt": "Розкажіть модераторам, що з ним не так."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Допис приховано",
@@ -3526,7 +3528,8 @@
     "placeholder": "Пошук у всіх темах",
     "filters": "Фільтри",
     "clear": "Очистити",
-    "search": "Пошук"
+    "search": "Пошук",
+    "closeFilters": "Закрити фільтри"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Пошук",
@@ -3548,9 +3551,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Поради з пошуку",
     "intro": "Усе це можна вписати в поле пошуку, зі словами або без них. Для фрази використовуймо «лапки», для будь-якого з двох слів можна написати <code>{{or}}</code>, а щоб виключити слово, додаймо перед ним мінус: <code>-word</code>.",
-    "examples.or2": "{{a}} або {{b}}",
-    "examples.or3": "{{a}}, {{b}} або {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} або {{e}}",
+    "examples.or2": "<code>{{a}}</code> або <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> або <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> або <code>{{e}}</code>",
     "meanings.user": "Дописи користувача",
     "meanings.started": "Теми, започатковані користувачем",
     "meanings.category": "Категорія або підкатегорія в межах батьківської",
@@ -3562,7 +3565,7 @@
     "meanings.where": "Лише заголовки, перші дописи або відповіді",
     "meanings.images": "Дописи із зображеннями",
     "meanings.counts": "Кількість",
-    "meanings.dates": "Рік, місяць, день або кількість днів тому. {{after}} починається на початку цього періоду, а {{before}} завершується там.",
+    "meanings.dates": "Рік, місяць, день або кількість днів тому. <code>{{after}}</code> починається на початку цього періоду, а <code>{{before}}</code> завершується там.",
     "meanings.yours": "Власні дописи і теми (після входу)",
     "meanings.order": "Порядок результатів"
   },
@@ -3645,10 +3648,10 @@
     "moderationHistory": "Історія модерації",
     "historyEntry": "<date/>: {{description}} ({{actor}})",
     "approve.label": "Схвалити користувача назавжди",
-    "approve.title": "Схвалити {{handle}}?",
+    "approve.title": "Схвалити цього користувача?",
     "approve.description": "Цього користувача більше не перевірятимуть.",
     "disable.label": "Вимкнути користувача",
-    "disable.title": "Вимкнути {{handle}}?",
+    "disable.title": "Вимкнути цього користувача?",
     "disable.description": "Користувач не зможе увійти, а все, що він написав, буде приховано.",
     "dismiss": "Відхилити позначку",
     "whatTriggeredTheReview": "Що спричинило перевірку",
@@ -3671,7 +3674,8 @@
     "moreReplies_one": "Ще {{formattedCount}} відповідь",
     "moreReplies_few": "Ще {{formattedCount}} відповіді",
     "moreReplies_many": "Ще {{formattedCount}} відповідей",
-    "moreReplies_other": "Ще {{formattedCount}} відповіді"
+    "moreReplies_other": "Ще {{formattedCount}} відповіді",
+    "threadStarted": "Тему розпочато"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "допис, який перевіряють",

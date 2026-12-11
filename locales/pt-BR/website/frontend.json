@@ -3008,9 +3008,9 @@
     "intro": "Digite algo para buscar tópicos e posts, ou use a busca avançada para filtrá-los.",
     "noMatches.title": "Nenhum resultado encontrado",
     "noMatches.text": "Tente menos palavras ou menos filtros.",
-    "results_one": "{{formattedCount}} resultado",
-    "results_many": "{{formattedCount}} resultados",
-    "results_other": "{{formattedCount}} resultados"
+    "results_one": "Mostrando {{formattedCount}} resultado",
+    "results_many": "Mostrando {{formattedCount}} resultados",
+    "results_other": "Mostrando {{formattedCount}} resultados"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Excluir este tópico?",
@@ -3055,13 +3055,13 @@
     "disableForm.handlePlaceholder": "O nome de usuário no Exercism",
     "disableForm.reason": "Motivo (opcional)",
     "disableForm.submit": "Desativar",
-    "disableForm.confirmTitle": "Desativar {{handle}}?",
+    "disableForm.confirmTitle": "Desativar este usuário?",
     "disableForm.confirmDescription": "Não será possível entrar na conta, e tudo o que essa pessoa escreveu ficará oculto.",
     "table.handle": "Nome de usuário",
     "table.name": "Nome",
     "table.lastAction": "Última ação",
     "enable.label": "Ativar",
-    "enable.title": "Ativar {{handle}}?",
+    "enable.title": "Ativar este usuário?",
     "enable.description": "A pessoa vai poder entrar na conta de novo, e o que ela escreveu vai aparecer outra vez.",
     "pagination.label": "Páginas de usuários desativados",
     "pagination.previous": "Anterior",
@@ -3338,7 +3338,7 @@
     "table.domain": "Domínio",
     "table.blockedOn": "Bloqueado em",
     "table.remove": "Remover",
-    "unblock.title": "Parar de bloquear {{domain}}?",
+    "unblock.title": "Parar de bloquear este domínio?",
     "unblock.description": "Usuários com um e-mail neste domínio poderão entrar e doar novamente.",
     "unblock.confirm": "Parar de bloquear"
   },
@@ -3378,7 +3378,9 @@
     "moreInfo": "Mais informações",
     "moreInfoOptional": "Mais informações (opcional)",
     "detailsPlaceholder": "Qualquer coisa que ajude um moderador",
-    "sendFailed": "Não conseguimos enviar sua denúncia. Tente de novo."
+    "sendFailed": "Não conseguimos enviar sua denúncia. Tente de novo.",
+    "chooseReason": "Conte para a gente o que há de errado com este post selecionando uma opção da lista acima.",
+    "describeIt": "Conte aos moderadores o que há de errado com ele."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Post oculto",
@@ -3406,7 +3408,8 @@
     "people_other": "{{formattedCount}} pessoas",
     "moreReplies_one": "{{formattedCount}} resposta a mais",
     "moreReplies_many": "{{formattedCount}} respostas a mais",
-    "moreReplies_other": "{{formattedCount}} respostas a mais"
+    "moreReplies_other": "{{formattedCount}} respostas a mais",
+    "threadStarted": "Tópico iniciado"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "uma postagem sendo verificada",
@@ -3470,7 +3473,8 @@
     "placeholder": "Pesquisar em todos os tópicos",
     "filters": "Filtros",
     "clear": "Limpar",
-    "search": "Pesquisar"
+    "search": "Pesquisar",
+    "closeFilters": "Fechar filtros"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Pesquisar",
@@ -3492,9 +3496,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Dicas de pesquisa",
     "intro": "Coloque estes itens na caixa de pesquisa, com ou sem palavras. Use “aspas” para uma frase, <code>{{or}}</code> para qualquer uma das palavras e <code>-palavra</code> para deixar uma de fora.",
-    "examples.or2": "{{a}} ou {{b}}",
-    "examples.or3": "{{a}}, {{b}} ou {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} ou {{e}}",
+    "examples.or2": "<code>{{a}}</code> ou <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> ou <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> ou <code>{{e}}</code>",
     "meanings.user": "Posts de um usuário",
     "meanings.started": "Tópicos iniciados por um usuário",
     "meanings.category": "Uma categoria, ou uma subcategoria dentro da categoria pai",
@@ -3506,7 +3510,7 @@
     "meanings.where": "Apenas títulos, posts iniciais ou respostas",
     "meanings.images": "Posts com imagens",
     "meanings.counts": "Contagens",
-    "meanings.dates": "Um ano, um mês, um dia ou um número de dias atrás. {{after}} começa no início desse período, e {{before}} termina nele.",
+    "meanings.dates": "Um ano, um mês, um dia ou um número de dias atrás. <code>{{after}}</code> começa no início desse período, e <code>{{before}}</code> termina nele.",
     "meanings.yours": "Seus próprios posts e tópicos (após fazer login)",
     "meanings.order": "A ordem dos resultados"
   },
@@ -3601,10 +3605,10 @@
     "moderationHistory": "Histórico de moderação",
     "historyEntry": "<date/>: {{description}} por {{actor}}",
     "approve.label": "Aprovar usuário permanentemente",
-    "approve.title": "Aprovar {{handle}}?",
+    "approve.title": "Aprovar este usuário?",
     "approve.description": "Essa pessoa não será verificada novamente.",
     "disable.label": "Desativar usuário",
-    "disable.title": "Desativar {{handle}}?",
+    "disable.title": "Desativar este usuário?",
     "disable.description": "Essa pessoa não poderá entrar, e tudo o que escreveu ficará oculto.",
     "dismiss": "Descartar sinalização",
     "whatTriggeredTheReview": "O que acionou a revisão",
@@ -3651,7 +3655,7 @@
     "rejectTitle": "Rejeitar este post?",
     "cancel": "Cancelar",
     "disable.label": "Desativar usuário",
-    "disable.title": "Desativar {{handle}}?",
+    "disable.title": "Desativar este usuário?",
     "disable.description": "A pessoa não vai conseguir entrar, e tudo o que escreveu ficará oculto.",
     "rejectConsequence.hidden": "Só a equipe vai ver.",
     "rejectConsequence.deleted": "Será excluído. Não dá para desfazer.",

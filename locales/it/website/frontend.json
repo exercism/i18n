@@ -2982,13 +2982,13 @@
     "disableForm.handlePlaceholder": "Il nome utente di Exercism",
     "disableForm.reason": "Motivo (facoltativo)",
     "disableForm.submit": "Disabilita",
-    "disableForm.confirmTitle": "Disabilitare {{handle}}?",
+    "disableForm.confirmTitle": "Disabilitare questo utente?",
     "disableForm.confirmDescription": "Non potrà accedere e tutto ciò che ha scritto verrà nascosto.",
     "table.handle": "Nome utente",
     "table.name": "Nome",
     "table.lastAction": "Ultima azione",
     "enable.label": "Abilita",
-    "enable.title": "Abilitare {{handle}}?",
+    "enable.title": "Abilitare questo utente?",
     "enable.description": "Potrà accedere di nuovo e ciò che ha scritto tornerà visibile.",
     "pagination.label": "Pagine degli utenti disabilitati",
     "pagination.previous": "Precedente",
@@ -3157,7 +3157,9 @@
     "moreInfo": "Più informazioni",
     "moreInfoOptional": "Più informazioni (facoltative)",
     "detailsPlaceholder": "Qualcosa che possa aiutare un moderatore",
-    "sendFailed": "Non siamo riusciti a inviare la segnalazione. Riprova."
+    "sendFailed": "Non siamo riusciti a inviare la segnalazione. Riprova.",
+    "chooseReason": "Dicci cosa non va in questo post selezionando un'opzione dall'elenco qui sopra.",
+    "describeIt": "Spiega ai moderatori cosa non va."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Post nascosto",
@@ -3209,10 +3211,10 @@
     "moderationHistory": "Cronologia di moderazione",
     "historyEntry": "<date/>: {{description}} da {{actor}}",
     "approve.label": "Approva definitivamente l'utente",
-    "approve.title": "Approvare {{handle}}?",
+    "approve.title": "Approvare questo utente?",
     "approve.description": "Non verrà più controllato.",
     "disable.label": "Disabilita utente",
-    "disable.title": "Disabilitare {{handle}}?",
+    "disable.title": "Disabilitare questo utente?",
     "disable.description": "Non potrà più accedere e tutto ciò che ha scritto verrà nascosto.",
     "dismiss": "Archivia segnalazione",
     "whatTriggeredTheReview": "Che cosa ha attivato la revisione",
@@ -3230,7 +3232,8 @@
     "placeholder": "Cerca in tutte le discussioni",
     "filters": "Filtri",
     "clear": "Cancella",
-    "search": "Cerca"
+    "search": "Cerca",
+    "closeFilters": "Chiudi i filtri"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Cerca",
@@ -3252,9 +3255,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Suggerimenti per la ricerca",
     "intro": "Inserisci questi elementi nella casella di ricerca, con o senza parole. Usa le virgolette per una frase, <code>{{or}}</code> per una delle due parole e <code>-word</code> per escluderne una.",
-    "examples.or2": "{{a}} o {{b}}",
-    "examples.or3": "{{a}}, {{b}} o {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} o {{e}}",
+    "examples.or2": "<code>{{a}}</code> o <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> o <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> o <code>{{e}}</code>",
     "meanings.user": "I post di un utente",
     "meanings.started": "Le discussioni aperte da un utente",
     "meanings.category": "Una categoria, o una sottocategoria sotto la sua categoria principale",
@@ -3266,7 +3269,7 @@
     "meanings.where": "Solo titoli, post di apertura o risposte",
     "meanings.images": "I post con immagini",
     "meanings.counts": "Conteggi",
-    "meanings.dates": "Un anno, un mese, un giorno o un certo numero di giorni fa. {{after}} parte dall'inizio di quel periodo, mentre {{before}} si ferma lì.",
+    "meanings.dates": "Un anno, un mese, un giorno o un certo numero di giorni fa. <code>{{after}}</code> parte dall'inizio di quel periodo, mentre <code>{{before}}</code> si ferma lì.",
     "meanings.yours": "I tuoi post e le tue discussioni (se hai effettuato l'accesso)",
     "meanings.order": "L'ordine dei risultati"
   },
@@ -3405,7 +3408,7 @@
     "rejectTitle": "Rifiutare questo post?",
     "cancel": "Annulla",
     "disable.label": "Disabilita utente",
-    "disable.title": "Disabilitare {{handle}}?",
+    "disable.title": "Disabilitare questo utente?",
     "disable.description": "Non potrà accedere e tutto ciò che ha scritto sarà nascosto.",
     "rejectConsequence.hidden": "Lo vedrà solo lo staff.",
     "rejectConsequence.deleted": "Sarà eliminato. L'operazione non può essere annullata.",
@@ -3460,7 +3463,7 @@
     "table.domain": "Dominio",
     "table.blockedOn": "Bloccato il",
     "table.remove": "Rimuovi",
-    "unblock.title": "Smetti di bloccare {{domain}}?",
+    "unblock.title": "Smetti di bloccare questo dominio?",
     "unblock.description": "Gli utenti con un'email su questo dominio potranno di nuovo accedere e donare.",
     "unblock.confirm": "Smetti di bloccare"
   },
@@ -3572,9 +3575,9 @@
     "intro": "Scrivi qualcosa per cercare nelle discussioni e nei post, oppure usa la ricerca avanzata per filtrarli.",
     "noMatches.title": "Nessun risultato trovato",
     "noMatches.text": "Prova con meno parole o meno filtri.",
-    "results_one": "{{formattedCount}} risultato",
-    "results_many": "{{formattedCount}} risultati",
-    "results_other": "{{formattedCount}} risultati"
+    "results_one": "Mostrando {{formattedCount}} risultato",
+    "results_many": "Mostrando {{formattedCount}} risultati",
+    "results_other": "Mostrando {{formattedCount}} risultati"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Eliminare questa discussione?",
@@ -3601,7 +3604,8 @@
     "people_other": "{{formattedCount}} persone",
     "moreReplies_one": "{{formattedCount}} altra risposta",
     "moreReplies_many": "{{formattedCount}} altre risposte",
-    "moreReplies_other": "{{formattedCount}} altre risposte"
+    "moreReplies_other": "{{formattedCount}} altre risposte",
+    "threadStarted": "Discussione iniziata"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "un post in fase di controllo",

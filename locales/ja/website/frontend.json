@@ -2777,13 +2777,13 @@
     "disableForm.handlePlaceholder": "その人のExercismのハンドル",
     "disableForm.reason": "理由（任意）",
     "disableForm.submit": "無効にする",
-    "disableForm.confirmTitle": "{{handle}}を無効にしますか？",
+    "disableForm.confirmTitle": "このユーザーを無効にしますか？",
     "disableForm.confirmDescription": "サインインできなくなり、これまでに書いたものはすべて非表示になります。",
     "table.handle": "ハンドル",
     "table.name": "名前",
     "table.lastAction": "最後のアクション",
     "enable.label": "有効にする",
-    "enable.title": "{{handle}}を有効にしますか？",
+    "enable.title": "このユーザーを有効にしますか？",
     "enable.description": "再びサインインできるようになり、書いたものがまた表示されるようになります。",
     "pagination.label": "無効にしたユーザーのページ",
     "pagination.previous": "前へ",
@@ -2847,7 +2847,7 @@
     "intro": "スレッドや投稿を検索するには、言葉を入力してください。詳細検索を使えば、絞り込むこともできます。",
     "noMatches.title": "一致するものが見つかりません",
     "noMatches.text": "言葉やフィルターを減らしてみてください。",
-    "results_other": "{{formattedCount}}件の結果"
+    "results_other": "{{formattedCount}}件の結果を表示しています"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "このスレッドを削除しますか？",
@@ -3101,7 +3101,8 @@
     "placeholder": "すべてのスレッドを検索",
     "filters": "フィルター",
     "clear": "クリア",
-    "search": "検索"
+    "search": "検索",
+    "closeFilters": "フィルターを閉じる"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "検索",
@@ -3123,9 +3124,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "検索のヒント",
     "intro": "これらを単語と一緒に、または単語なしで検索ボックスに入れてみましょう。“引用符”で囲むとフレーズとして検索でき、<code>{{or}}</code>はどちらかの単語、<code>-word</code>はその単語を除外します。",
-    "examples.or2": "{{a}}または{{b}}",
-    "examples.or3": "{{a}}、{{b}}、または{{c}}",
-    "examples.or5": "{{a}}、{{b}}、{{c}}、{{d}}、または{{e}}",
+    "examples.or2": "<code>{{a}}</code>または<code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>、<code>{{b}}</code>、または<code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>、<code>{{b}}</code>、<code>{{c}}</code>、<code>{{d}}</code>、または<code>{{e}}</code>",
     "meanings.user": "特定のユーザーによる投稿",
     "meanings.started": "特定のユーザーが始めたスレッド",
     "meanings.category": "カテゴリー、または親カテゴリーの下のサブカテゴリー",
@@ -3137,7 +3138,7 @@
     "meanings.where": "タイトル、最初の投稿、返信のいずれかのみ",
     "meanings.images": "画像付きの投稿",
     "meanings.counts": "件数",
-    "meanings.dates": "1年前、1か月前、1日前、または指定した日数前。{{after}}はその期間の始まりから、{{before}}はその期間の終わりまでを対象にします。",
+    "meanings.dates": "1年前、1か月前、1日前、または指定した日数前。<code>{{after}}</code>はその期間の始まりから、<code>{{before}}</code>はその期間の終わりまでを対象にします。",
     "meanings.yours": "自分の投稿とスレッド（ログイン時）",
     "meanings.order": "検索結果の並び順"
   },
@@ -3169,7 +3170,9 @@
     "moreInfo": "詳細情報",
     "moreInfoOptional": "詳細情報（任意）",
     "detailsPlaceholder": "モデレーターの参考になることがあればお書きください",
-    "sendFailed": "通報を送信できませんでした。もう一度お試しください。"
+    "sendFailed": "通報を送信できませんでした。もう一度お試しください。",
+    "chooseReason": "上のリストから選択して、この投稿のどこが問題なのかを教えてください。",
+    "describeIt": "どこが問題なのかをモデレーターに伝えてください。"
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "投稿は非表示です",
@@ -3319,7 +3322,7 @@
     "table.domain": "ドメイン",
     "table.blockedOn": "ブロック日時",
     "table.remove": "解除",
-    "unblock.title": "{{domain}}のブロックを解除しますか？",
+    "unblock.title": "このドメインのブロックを解除しますか？",
     "unblock.description": "このドメインのメールアドレスを持つユーザーは、再びサインインして寄付できるようになります。",
     "unblock.confirm": "ブロックを解除"
   },
@@ -3363,10 +3366,10 @@
     "moderationHistory": "モデレーション履歴",
     "historyEntry": "<date/>：{{actor}}による{{description}}",
     "approve.label": "ユーザーを恒久的に承認",
-    "approve.title": "{{handle}}を承認しますか？",
+    "approve.title": "このユーザーを承認しますか？",
     "approve.description": "今後、審査されることはありません。",
     "disable.label": "ユーザーを無効化",
-    "disable.title": "{{handle}}を無効化しますか？",
+    "disable.title": "このユーザーを無効化しますか？",
     "disable.description": "サインインできなくなり、書き込んだ内容はすべて非表示になります。",
     "dismiss": "フラグを却下",
     "whatTriggeredTheReview": "審査のきっかけ",
@@ -3380,7 +3383,8 @@
     "repliesFromPeople": "{{people}}による{{replies}}",
     "replies_other": "{{formattedCount}}件の返信",
     "people_other": "{{formattedCount}}人",
-    "moreReplies_other": "さらに{{formattedCount}}件の返信"
+    "moreReplies_other": "さらに{{formattedCount}}件の返信",
+    "threadStarted": "スレッド開始"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "確認中の投稿",
@@ -3465,7 +3469,7 @@
     "rejectTitle": "この投稿を却下しますか？",
     "cancel": "キャンセル",
     "disable.label": "ユーザーを無効化",
-    "disable.title": "{{handle}}を無効化しますか？",
+    "disable.title": "このユーザーを無効化しますか？",
     "disable.description": "サインインできなくなり、これまでの投稿はすべて非表示になります。",
     "rejectConsequence.hidden": "スタッフだけが見ることができます。",
     "rejectConsequence.deleted": "削除されます。元に戻すことはできません。",

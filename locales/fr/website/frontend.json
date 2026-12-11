@@ -3128,13 +3128,13 @@
     "disableForm.handlePlaceholder": "Leur nom d'utilisateur Exercism",
     "disableForm.reason": "Motif (facultatif)",
     "disableForm.submit": "Désactiver",
-    "disableForm.confirmTitle": "Désactiver {{handle}} ?",
+    "disableForm.confirmTitle": "Désactiver cet utilisateur ?",
     "disableForm.confirmDescription": "Cette personne ne pourra plus se connecter, et tout ce qu'elle a écrit sera masqué.",
     "table.handle": "Nom d'utilisateur",
     "table.name": "Nom",
     "table.lastAction": "Dernière action",
     "enable.label": "Réactiver",
-    "enable.title": "Réactiver {{handle}} ?",
+    "enable.title": "Réactiver cet utilisateur ?",
     "enable.description": "Cette personne pourra à nouveau se connecter, et ce qu'elle a écrit réapparaîtra.",
     "pagination.label": "Pages des utilisateurs désactivés",
     "pagination.previous": "Précédent",
@@ -3213,7 +3213,7 @@
     "table.domain": "Domaine",
     "table.blockedOn": "Bloqué le",
     "table.remove": "Supprimer",
-    "unblock.title": "Arrêter de bloquer {{domain}} ?",
+    "unblock.title": "Arrêter de bloquer ce domaine ?",
     "unblock.description": "Les utilisateurs dont l'adresse e-mail dépend de ce domaine pourront de nouveau se connecter et faire un don.",
     "unblock.confirm": "Arrêter le blocage"
   },
@@ -3249,9 +3249,9 @@
     "intro": "Saisis quelque chose pour rechercher dans les fils et les messages, ou utilise la recherche avancée pour les filtrer.",
     "noMatches.title": "Aucun résultat",
     "noMatches.text": "Essaie avec moins de mots ou moins de filtres.",
-    "results_one": "{{formattedCount}} résultat",
-    "results_many": "{{formattedCount}} de résultats",
-    "results_other": "{{formattedCount}} résultats"
+    "results_one": "{{formattedCount}} résultat affiché",
+    "results_many": "{{formattedCount}} de résultats affichés",
+    "results_other": "{{formattedCount}} résultats affichés"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Supprimer ce fil ?",
@@ -3358,7 +3358,8 @@
     "placeholder": "Rechercher dans tous les sujets",
     "filters": "Filtres",
     "clear": "Effacer",
-    "search": "Rechercher"
+    "search": "Rechercher",
+    "closeFilters": "Fermer les filtres"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Rechercher",
@@ -3380,9 +3381,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Astuces de recherche",
     "intro": "Place ces éléments dans la barre de recherche, avec ou sans mots. Utilise des « guillemets » pour une expression, <code>{{or}}</code> pour l'un ou l'autre mot et <code>-mot</code> pour en exclure un.",
-    "examples.or2": "{{a}} ou {{b}}",
-    "examples.or3": "{{a}}, {{b}} ou {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} ou {{e}}",
+    "examples.or2": "<code>{{a}}</code> ou <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> ou <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> ou <code>{{e}}</code>",
     "meanings.user": "Messages d'un utilisateur",
     "meanings.started": "Sujets créés par un utilisateur",
     "meanings.category": "Une catégorie, ou une sous-catégorie sous sa catégorie parente",
@@ -3394,7 +3395,7 @@
     "meanings.where": "Uniquement les titres, les messages d'ouverture ou les réponses",
     "meanings.images": "Messages contenant des images",
     "meanings.counts": "Nombres",
-    "meanings.dates": "Une année, un mois, un jour ou un nombre de jours. {{after}} commence au début de cette période et {{before}} s'arrête à la fin.",
+    "meanings.dates": "Une année, un mois, un jour ou un nombre de jours auparavant. <code>{{after}}</code> commence au début de cette période et <code>{{before}}</code> s'arrête à la fin.",
     "meanings.yours": "Tes propres messages et sujets (si tu es connecté)",
     "meanings.order": "L'ordre des résultats"
   },
@@ -3511,7 +3512,7 @@
     "rejectTitle": "Rejeter ce message ?",
     "cancel": "Annuler",
     "disable.label": "Désactiver l'utilisateur",
-    "disable.title": "Désactiver {{handle}} ?",
+    "disable.title": "Désactiver cet utilisateur ?",
     "disable.description": "Cette personne ne pourra plus se connecter, et tout ce qu'elle a écrit sera masqué.",
     "rejectConsequence.hidden": "Seule l'équipe le verra.",
     "rejectConsequence.deleted": "Il sera supprimé. Cette action est irréversible.",
@@ -3575,7 +3576,9 @@
     "moreInfo": "Plus d'infos",
     "moreInfoOptional": "Plus d'infos (facultatif)",
     "detailsPlaceholder": "Tout ce qui pourrait aider un modérateur",
-    "sendFailed": "On n'a pas pu envoyer ton signalement. Réessaie."
+    "sendFailed": "On n'a pas pu envoyer ton signalement. Réessaie.",
+    "chooseReason": "Dis-nous ce qui ne va pas avec ce message en sélectionnant une option dans la liste ci-dessus.",
+    "describeIt": "Explique aux modérateurs ce qui ne va pas avec ce message."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Message masqué",
@@ -3601,10 +3604,10 @@
     "moderationHistory": "Historique de modération",
     "historyEntry": "<date/> : {{description}} par {{actor}}",
     "approve.label": "Approuver définitivement l'utilisateur",
-    "approve.title": "Approuver {{handle}} ?",
+    "approve.title": "Approuver cet utilisateur ?",
     "approve.description": "Cette personne ne sera plus contrôlée.",
     "disable.label": "Désactiver l'utilisateur",
-    "disable.title": "Désactiver {{handle}} ?",
+    "disable.title": "Désactiver cet utilisateur ?",
     "disable.description": "Cette personne ne pourra plus se connecter, et tout ce qu'elle a écrit sera masqué.",
     "dismiss": "Rejeter le signalement",
     "whatTriggeredTheReview": "Ce qui a déclenché la vérification",
@@ -3624,7 +3627,8 @@
     "people_other": "{{formattedCount}} personnes",
     "moreReplies_one": "{{formattedCount}} réponse de plus",
     "moreReplies_many": "{{formattedCount}} réponses de plus",
-    "moreReplies_other": "{{formattedCount}} réponses de plus"
+    "moreReplies_other": "{{formattedCount}} réponses de plus",
+    "threadStarted": "Fil de discussion lancé"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "un message en cours de vérification",

@@ -3224,7 +3224,8 @@
     "placeholder": "ابحث في كل المواضيع",
     "filters": "عوامل التصفية",
     "clear": "مسح",
-    "search": "بحث"
+    "search": "بحث",
+    "closeFilters": "إغلاق عوامل التصفية"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "بحث",
@@ -3246,9 +3247,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "نصائح البحث",
     "intro": "ضع هذه في مربع البحث، مع كلمات أو بدونها. استخدم «علامات الاقتباس» للبحث عن عبارة، و<code>{{or}}</code> للبحث عن أي من الكلمتين، و<code>-word</code> لاستبعاد كلمة.",
-    "examples.or2": "{{a}} أو {{b}}",
-    "examples.or3": "{{a}}، {{b}} أو {{c}}",
-    "examples.or5": "{{a}}، {{b}}، {{c}}، {{d}} أو {{e}}",
+    "examples.or2": "<code>{{a}}</code> أو <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>، <code>{{b}}</code> أو <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>، <code>{{b}}</code>، <code>{{c}}</code>، <code>{{d}}</code> أو <code>{{e}}</code>",
     "meanings.user": "منشورات مستخدم ما",
     "meanings.started": "المواضيع التي بدأها مستخدم",
     "meanings.category": "تصنيف، أو تصنيف فرعي تحت التصنيف الأصلي",
@@ -3260,7 +3261,7 @@
     "meanings.where": "العناوين فقط، أو المنشورات الافتتاحية أو الردود",
     "meanings.images": "منشورات تحتوي على صور",
     "meanings.counts": "الأعداد",
-    "meanings.dates": "سنة أو شهر أو يوم أو عدد من الأيام مضت. يبدأ {{after}} من بداية تلك الفترة، ويتوقف {{before}} عندها.",
+    "meanings.dates": "سنة أو شهر أو يوم أو عدد من الأيام مضت. يبدأ <code>{{after}}</code> من بداية تلك الفترة، ويتوقف <code>{{before}}</code> عندها.",
     "meanings.yours": "منشوراتك ومواضيعك (بعد تسجيل الدخول)",
     "meanings.order": "ترتيب النتائج"
   },
@@ -3278,13 +3279,13 @@
     "disableForm.handlePlaceholder": "اسم المستخدم في Exercism",
     "disableForm.reason": "السبب (اختياري)",
     "disableForm.submit": "تعطيل",
-    "disableForm.confirmTitle": "هل تريد تعطيل {{handle}}؟",
+    "disableForm.confirmTitle": "هل تريد تعطيل هذا المستخدم؟",
     "disableForm.confirmDescription": "لن يتمكنوا من تسجيل الدخول، وسيُخفى كل ما كتبوه.",
     "table.handle": "اسم المستخدم",
     "table.name": "الاسم",
     "table.lastAction": "آخر إجراء",
     "enable.label": "تفعيل",
-    "enable.title": "هل تريد تفعيل {{handle}}؟",
+    "enable.title": "هل تريد تفعيل هذا المستخدم؟",
     "enable.description": "سيتمكنون من تسجيل الدخول مرة أخرى، وسيظهر ما كتبوه مرة أخرى.",
     "pagination.label": "صفحات المستخدمين المعطّلين",
     "pagination.previous": "السابق",
@@ -3363,7 +3364,7 @@
     "table.domain": "النطاق",
     "table.blockedOn": "تاريخ الحظر",
     "table.remove": "إزالة",
-    "unblock.title": "هل تريد إيقاف حظر {{domain}}؟",
+    "unblock.title": "هل تريد إيقاف حظر هذا النطاق؟",
     "unblock.description": "سيتمكن المستخدمون الذين لديهم بريد إلكتروني على هذا النطاق من تسجيل الدخول والتبرع مرة أخرى.",
     "unblock.confirm": "إيقاف الحظر"
   },
@@ -3562,7 +3563,9 @@
     "moreInfo": "مزيد من المعلومات",
     "moreInfoOptional": "مزيد من المعلومات (اختياري)",
     "detailsPlaceholder": "أي شيء قد يساعد المشرف",
-    "sendFailed": "لم نتمكن من إرسال إبلاغك. يرجى المحاولة مرة أخرى."
+    "sendFailed": "لم نتمكن من إرسال إبلاغك. يرجى المحاولة مرة أخرى.",
+    "chooseReason": "أخبرنا بما يعيب هذه المشاركة باختيار أحد الخيارات من القائمة أعلاه.",
+    "describeIt": "أخبر المشرفين بما يعيبها."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "تم إخفاء المنشور",
@@ -3726,10 +3729,10 @@
     "moderationHistory": "سجل الإشراف",
     "historyEntry": "<date/>: {{description}} بواسطة {{actor}}",
     "approve.label": "الموافقة على المستخدم نهائيًا",
-    "approve.title": "هل توافق على {{handle}}؟",
+    "approve.title": "هل توافق على هذا المستخدم؟",
     "approve.description": "لن يخضع للمراجعة مرة أخرى.",
     "disable.label": "تعطيل المستخدم",
-    "disable.title": "هل تعطّل {{handle}}؟",
+    "disable.title": "هل تريد تعطيل هذا المستخدم؟",
     "disable.description": "لن يتمكن من تسجيل الدخول، وسيُخفى كل ما كتبه.",
     "dismiss": "تجاهل الإبلاغ",
     "whatTriggeredTheReview": "ما الذي أطلق المراجعة",
@@ -3785,7 +3788,7 @@
     "rejectTitle": "هل تريد رفض هذه المشاركة؟",
     "cancel": "إلغاء",
     "disable.label": "تعطيل المستخدم",
-    "disable.title": "هل تريد تعطيل {{handle}}؟",
+    "disable.title": "هل تريد تعطيل هذا المستخدم؟",
     "disable.description": "لن يتمكن من تسجيل الدخول، وكل ما كتبه سيُخفى.",
     "rejectConsequence.hidden": "لن يراها إلا فريق العمل.",
     "rejectConsequence.deleted": "ستُحذف المشاركة. لا يمكن التراجع عن ذلك.",
@@ -3824,7 +3827,8 @@
     "moreReplies_two": "{{formattedCount}} ردّان آخران",
     "moreReplies_few": "{{formattedCount}} ردود أخرى",
     "moreReplies_many": "{{formattedCount}} ردًا آخر",
-    "moreReplies_other": "{{formattedCount}} رد آخر"
+    "moreReplies_other": "{{formattedCount}} رد آخر",
+    "threadStarted": "بدأ الموضوع"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "منشور قيد المراجعة",
@@ -3904,11 +3908,11 @@
     "noMatches.title": "لا توجد نتائج مطابقة",
     "noMatches.text": "جرّب كلمات أقل أو عوامل تصفية أقل.",
     "results_zero": "لا نتائج",
-    "results_one": "نتيجة واحدة",
-    "results_two": "نتيجتان",
-    "results_few": "{{formattedCount}} نتائج",
-    "results_many": "{{formattedCount}} نتيجة",
-    "results_other": "{{formattedCount}} نتيجة"
+    "results_one": "عرض نتيجة واحدة",
+    "results_two": "عرض نتيجتين",
+    "results_few": "عرض {{formattedCount}} نتائج",
+    "results_many": "عرض {{formattedCount}} نتيجة",
+    "results_other": "عرض {{formattedCount}} نتيجة"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "حذف هذا الموضوع؟",

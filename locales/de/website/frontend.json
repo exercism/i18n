@@ -2883,7 +2883,7 @@
     "rejectTitle": "Diesen Beitrag ablehnen?",
     "cancel": "Abbrechen",
     "disable.label": "Benutzer deaktivieren",
-    "disable.title": "{{handle}} deaktivieren?",
+    "disable.title": "Diesen Benutzer deaktivieren?",
     "disable.description": "Die Person kann sich dann nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
     "rejectConsequence.hidden": "Nur das Team kann den Beitrag sehen.",
     "rejectConsequence.deleted": "Der Beitrag wird gelöscht. Das lässt sich nicht rückgängig machen.",
@@ -3077,7 +3077,8 @@
     "people_one": "{{formattedCount}} Person",
     "people_other": "{{formattedCount}} Personen",
     "moreReplies_one": "{{formattedCount}} weitere Antwort",
-    "moreReplies_other": "{{formattedCount}} weitere Antworten"
+    "moreReplies_other": "{{formattedCount}} weitere Antworten",
+    "threadStarted": "Thread gestartet"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "ein Beitrag, der gerade geprüft wird",
@@ -3154,8 +3155,8 @@
     "intro": "Gib etwas ein, um Threads und Beiträge zu durchsuchen, oder nutze die erweiterte Suche, um sie zu filtern.",
     "noMatches.title": "Keine Treffer gefunden",
     "noMatches.text": "Versuche es mit weniger Wörtern oder weniger Filtern.",
-    "results_one": "{{formattedCount}} Ergebnis",
-    "results_other": "{{formattedCount}} Ergebnisse"
+    "results_one": "{{formattedCount}} Ergebnis wird angezeigt",
+    "results_other": "{{formattedCount}} Ergebnisse werden angezeigt"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Diesen Thread löschen?",
@@ -3243,7 +3244,9 @@
     "moreInfo": "Weitere Infos",
     "moreInfoOptional": "Weitere Infos (optional)",
     "detailsPlaceholder": "Alles, was einem Moderator helfen könnte",
-    "sendFailed": "Wir konnten deine Meldung nicht senden. Bitte versuch es noch einmal."
+    "sendFailed": "Wir konnten deine Meldung nicht senden. Bitte versuch es noch einmal.",
+    "chooseReason": "Sag uns, was mit diesem Beitrag nicht stimmt, indem du oben aus der Liste eine Option auswählst.",
+    "describeIt": "Sag den Moderator:innen, was damit nicht stimmt."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Beitrag verborgen",
@@ -3337,13 +3340,13 @@
     "disableForm.handlePlaceholder": "Der Handle der Person bei Exercism",
     "disableForm.reason": "Grund (optional)",
     "disableForm.submit": "Deaktivieren",
-    "disableForm.confirmTitle": "{{handle}} deaktivieren?",
+    "disableForm.confirmTitle": "Diesen Benutzer deaktivieren?",
     "disableForm.confirmDescription": "Die Person kann sich dann nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
     "table.handle": "Handle",
     "table.name": "Name",
     "table.lastAction": "Letzte Aktion",
     "enable.label": "Aktivieren",
-    "enable.title": "{{handle}} aktivieren?",
+    "enable.title": "Diesen Benutzer aktivieren?",
     "enable.description": "Die Person kann sich wieder anmelden, und ihre Beiträge werden wieder angezeigt.",
     "pagination.label": "Seiten mit deaktivierten Benutzern",
     "pagination.previous": "Zurück",
@@ -3395,7 +3398,8 @@
     "placeholder": "Alle Threads durchsuchen",
     "filters": "Filter",
     "clear": "Zurücksetzen",
-    "search": "Suchen"
+    "search": "Suchen",
+    "closeFilters": "Filter schließen"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Suchen",
@@ -3417,9 +3421,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Suchtipps",
     "intro": "Gib diese Zeichen mit oder ohne Wörter in das Suchfeld ein. Nutze „Anführungszeichen“ für eine Wortgruppe, <code>{{or}}</code> für eines von zwei Wörtern und <code>-Wort</code>, um ein Wort auszuschließen.",
-    "examples.or2": "{{a}} oder {{b}}",
-    "examples.or3": "{{a}}, {{b}} oder {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} oder {{e}}",
+    "examples.or2": "<code>{{a}}</code> oder <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> oder <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> oder <code>{{e}}</code>",
     "meanings.user": "Beiträge eines Nutzers",
     "meanings.started": "Threads, die ein Nutzer gestartet hat",
     "meanings.category": "Eine Kategorie oder eine Unterkategorie unter ihrer übergeordneten Kategorie",
@@ -3431,7 +3435,7 @@
     "meanings.where": "Nur Titel, Eröffnungsbeiträge oder Antworten",
     "meanings.images": "Beiträge mit Bildern",
     "meanings.counts": "Anzahl",
-    "meanings.dates": "Ein Jahr, ein Monat, ein Tag oder eine Anzahl Tage zurück. {{after}} beginnt am Anfang dieses Zeitraums, und {{before}} endet dort.",
+    "meanings.dates": "Ein Jahr, ein Monat, ein Tag oder eine Anzahl Tage zurück. <code>{{after}}</code> beginnt am Anfang dieses Zeitraums, und <code>{{before}}</code> endet dort.",
     "meanings.yours": "Deine eigenen Beiträge und Threads (angemeldet)",
     "meanings.order": "Die Reihenfolge der Ergebnisse"
   },
@@ -3451,11 +3455,11 @@
     "otherRecentPosts_other": "{{formattedCount}} weitere neue Beiträge",
     "moderationHistory": "Moderationsverlauf",
     "historyEntry": "<date/>: {{description}} von {{actor}}",
-    "approve.label": "Nutzer dauerhaft freigeben",
-    "approve.title": "{{handle}} freigeben?",
+    "approve.label": "Benutzer dauerhaft freigeben",
+    "approve.title": "Diesen Benutzer freigeben?",
     "approve.description": "Dieser Account wird nicht mehr geprüft.",
-    "disable.label": "Nutzer deaktivieren",
-    "disable.title": "{{handle}} deaktivieren?",
+    "disable.label": "Benutzer deaktivieren",
+    "disable.title": "Diesen Benutzer deaktivieren?",
     "disable.description": "Die Person kann sich nicht mehr anmelden, und alles, was sie geschrieben hat, wird ausgeblendet.",
     "dismiss": "Markierung verwerfen",
     "whatTriggeredTheReview": "Was die Prüfung ausgelöst hat",
@@ -3500,7 +3504,7 @@
     "table.domain": "Domain",
     "table.blockedOn": "Blockiert am",
     "table.remove": "Entfernen",
-    "unblock.title": "Blockierung für {{domain}} aufheben?",
+    "unblock.title": "Blockierung für diese Domain aufheben?",
     "unblock.description": "Nutzer, deren E-Mail-Adresse zu dieser Domain gehört, können sich wieder anmelden und spenden.",
     "unblock.confirm": "Blockierung aufheben"
   },

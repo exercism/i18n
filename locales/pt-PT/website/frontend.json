@@ -2917,13 +2917,13 @@
     "disableForm.handlePlaceholder": "O nome de utilizador do Exercism dessa pessoa",
     "disableForm.reason": "Motivo (opcional)",
     "disableForm.submit": "Desativar",
-    "disableForm.confirmTitle": "Desativar {{handle}}?",
+    "disableForm.confirmTitle": "Desativar este utilizador?",
     "disableForm.confirmDescription": "Não vai conseguir iniciar sessão e tudo o que escreveu ficará oculto.",
     "table.handle": "Nome de utilizador",
     "table.name": "Nome",
     "table.lastAction": "Última ação",
     "enable.label": "Ativar",
-    "enable.title": "Ativar {{handle}}?",
+    "enable.title": "Ativar este utilizador?",
     "enable.description": "Vai poder iniciar sessão novamente e o que escreveu voltará a aparecer.",
     "pagination.label": "Páginas de utilizadores desativados",
     "pagination.previous": "Anterior",
@@ -3149,7 +3149,7 @@
     "table.domain": "Domínio",
     "table.blockedOn": "Bloqueado em",
     "table.remove": "Remover",
-    "unblock.title": "Deixar de bloquear {{domain}}?",
+    "unblock.title": "Deixar de bloquear este domínio?",
     "unblock.description": "Os utilizadores com um email neste domínio poderão voltar a iniciar sessão e a fazer donativos.",
     "unblock.confirm": "Deixar de bloquear"
   },
@@ -3185,9 +3185,9 @@
     "intro": "Escreve algo para pesquisar tópicos e publicações ou usa a pesquisa avançada para os filtrar.",
     "noMatches.title": "Nenhum resultado encontrado",
     "noMatches.text": "Tenta usar menos palavras ou menos filtros.",
-    "results_one": "{{formattedCount}} resultado",
-    "results_many": "{{formattedCount}} de resultados",
-    "results_other": "{{formattedCount}} resultados"
+    "results_one": "A mostrar {{formattedCount}} resultado",
+    "results_many": "A mostrar {{formattedCount}} de resultados",
+    "results_other": "A mostrar {{formattedCount}} resultados"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Eliminar este tópico?",
@@ -3289,10 +3289,10 @@
     "moderationHistory": "Histórico de moderação",
     "historyEntry": "<date/>: {{description}} por {{actor}}",
     "approve.label": "Aprovar utilizador permanentemente",
-    "approve.title": "Aprovar {{handle}}?",
+    "approve.title": "Aprovar este utilizador?",
     "approve.description": "Não voltará a ser verificado.",
     "disable.label": "Desativar utilizador",
-    "disable.title": "Desativar {{handle}}?",
+    "disable.title": "Desativar este utilizador?",
     "disable.description": "Não poderá iniciar sessão e tudo o que escreveu ficará oculto.",
     "dismiss": "Rejeitar sinalização",
     "whatTriggeredTheReview": "O que desencadeou a revisão",
@@ -3340,7 +3340,8 @@
     "placeholder": "Pesquisar em todos os tópicos",
     "filters": "Filtros",
     "clear": "Limpar",
-    "search": "Pesquisar"
+    "search": "Pesquisar",
+    "closeFilters": "Fechar filtros"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Pesquisar",
@@ -3362,9 +3363,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Sugestões de pesquisa",
     "intro": "Coloca estes operadores na caixa de pesquisa, com ou sem palavras. Usa «aspas» para uma frase, <code>{{or}}</code> para qualquer das palavras e <code>-palavra</code> para deixar uma de fora.",
-    "examples.or2": "{{a}} ou {{b}}",
-    "examples.or3": "{{a}}, {{b}} ou {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} ou {{e}}",
+    "examples.or2": "<code>{{a}}</code> ou <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> ou <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> ou <code>{{e}}</code>",
     "meanings.user": "Publicações de um utilizador",
     "meanings.started": "Tópicos iniciados por um utilizador",
     "meanings.category": "Uma categoria, ou uma subcategoria dentro da categoria principal",
@@ -3376,7 +3377,7 @@
     "meanings.where": "Apenas títulos, publicações iniciais ou respostas",
     "meanings.images": "Publicações com imagens",
     "meanings.counts": "Contagens",
-    "meanings.dates": "Um ano, um mês, um dia ou um número de dias atrás. {{after}} começa no início desse período e {{before}} termina nesse ponto.",
+    "meanings.dates": "Um ano, um mês, um dia ou um número de dias atrás. <code>{{after}}</code> começa no início desse período e <code>{{before}}</code> termina nesse ponto.",
     "meanings.yours": "As tuas próprias publicações e tópicos (com sessão iniciada)",
     "meanings.order": "A ordem dos resultados"
   },
@@ -3455,7 +3456,8 @@
     "people_other": "{{formattedCount}} pessoas",
     "moreReplies_one": "mais {{formattedCount}} resposta",
     "moreReplies_many": "mais {{formattedCount}} respostas",
-    "moreReplies_other": "mais {{formattedCount}} respostas"
+    "moreReplies_other": "mais {{formattedCount}} respostas",
+    "threadStarted": "Tópico iniciado"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "uma publicação a ser verificada",
@@ -3596,7 +3598,7 @@
     "rejectTitle": "Rejeitar esta publicação?",
     "cancel": "Cancelar",
     "disable.label": "Desativar utilizador",
-    "disable.title": "Desativar {{handle}}?",
+    "disable.title": "Desativar este utilizador?",
     "disable.description": "Não vai poder iniciar sessão, e tudo o que escreveu vai ficar oculto.",
     "rejectConsequence.hidden": "Só a equipa a vai ver.",
     "rejectConsequence.deleted": "Vai ser eliminada. Não há como voltar atrás.",
@@ -3642,7 +3644,9 @@
     "moreInfo": "Mais informações",
     "moreInfoOptional": "Mais informações (opcional)",
     "detailsPlaceholder": "Tudo o que possa ajudar um moderador",
-    "sendFailed": "Não conseguimos enviar a tua sinalização. Tenta novamente."
+    "sendFailed": "Não conseguimos enviar a tua sinalização. Tenta novamente.",
+    "chooseReason": "Diz-nos o que está mal nesta publicação escolhendo uma opção da lista acima.",
+    "describeIt": "Diz aos moderadores o que está mal."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Mensagem ocultada",

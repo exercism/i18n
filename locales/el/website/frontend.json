@@ -3068,13 +3068,13 @@
     "disableForm.handlePlaceholder": "Το όνομα χρήστη τους στο Exercism",
     "disableForm.reason": "Αιτία (προαιρετικά)",
     "disableForm.submit": "Απενεργοποίησε",
-    "disableForm.confirmTitle": "Να απενεργοποιηθεί ο χρήστης {{handle}};",
+    "disableForm.confirmTitle": "Να απενεργοποιηθεί αυτός ο χρήστης;",
     "disableForm.confirmDescription": "Δεν θα μπορεί να συνδεθεί και όλα όσα έγραψε θα κρυφτούν.",
     "table.handle": "Όνομα χρήστη",
     "table.name": "Όνομα",
     "table.lastAction": "Τελευταία ενέργεια",
     "enable.label": "Ενεργοποίησε",
-    "enable.title": "Να ενεργοποιηθεί ο χρήστης {{handle}};",
+    "enable.title": "Να ενεργοποιηθεί αυτός ο χρήστης;",
     "enable.description": "Θα μπορεί να συνδεθεί ξανά και όσα έγραψε θα εμφανιστούν ξανά.",
     "pagination.label": "Σελίδες ανενεργών χρηστών",
     "pagination.previous": "Προηγούμενη",
@@ -3139,8 +3139,8 @@
     "intro": "Πληκτρολόγησε κάτι για να αναζητήσεις νήματα και δημοσιεύσεις ή χρησιμοποίησε τη σύνθετη αναζήτηση για να τα φιλτράρεις.",
     "noMatches.title": "Δεν βρέθηκαν αποτελέσματα",
     "noMatches.text": "Δοκίμασε με λιγότερες λέξεις ή λιγότερα φίλτρα.",
-    "results_one": "{{formattedCount}} αποτέλεσμα",
-    "results_other": "{{formattedCount}} αποτελέσματα"
+    "results_one": "Εμφάνιση {{formattedCount}} αποτελέσματος",
+    "results_other": "Εμφάνιση {{formattedCount}} αποτελεσμάτων"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "Να διαγραφεί αυτό το νήμα;",
@@ -3199,7 +3199,7 @@
     "rejectTitle": "Απόρριψη αυτής της δημοσίευσης;",
     "cancel": "Άκυρο",
     "disable.label": "Απενεργοποίηση χρήστη",
-    "disable.title": "Απενεργοποίηση χρήστη {{handle}};",
+    "disable.title": "Απενεργοποίηση αυτού του χρήστη;",
     "disable.description": "Δεν θα μπορεί να συνδεθεί και όλα όσα έγραψε θα κρυφτούν.",
     "rejectConsequence.hidden": "Μόνο το προσωπικό θα το βλέπει.",
     "rejectConsequence.deleted": "Θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί.",
@@ -3244,7 +3244,8 @@
     "placeholder": "Αναζήτηση σε όλα τα νήματα",
     "filters": "Φίλτρα",
     "clear": "Καθαρισμός",
-    "search": "Αναζήτηση"
+    "search": "Αναζήτηση",
+    "closeFilters": "Κλείσιμο φίλτρων"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Αναζήτηση",
@@ -3266,9 +3267,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Συμβουλές αναζήτησης",
     "intro": "Βάλε τα παρακάτω στο πεδίο αναζήτησης, με ή χωρίς λέξεις. Χρησιμοποίησε εισαγωγικά για μια φράση, <code>{{or}}</code> για οποιαδήποτε από τις δύο λέξεις και <code>-word</code> για να αφήσεις μια λέξη έξω.",
-    "examples.or2": "{{a}} ή {{b}}",
-    "examples.or3": "{{a}}, {{b}} ή {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} ή {{e}}",
+    "examples.or2": "<code>{{a}}</code> ή <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> ή <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> ή <code>{{e}}</code>",
     "meanings.user": "Αναρτήσεις από έναν χρήστη",
     "meanings.started": "Νήματα που ξεκίνησε ένας χρήστης",
     "meanings.category": "Μια κατηγορία ή μια υποκατηγορία κάτω από τη γονική της",
@@ -3280,7 +3281,7 @@
     "meanings.where": "Μόνο τίτλους, αρχικές αναρτήσεις ή απαντήσεις",
     "meanings.images": "Αναρτήσεις με εικόνες",
     "meanings.counts": "Αριθμοί",
-    "meanings.dates": "Ένα έτος, ένας μήνας, μια ημέρα ή ένας αριθμός ημερών πριν. {{after}} ξεκινά από την αρχή αυτής της περιόδου και {{before}} σταματά εκεί.",
+    "meanings.dates": "Ένα έτος, ένας μήνας, μια ημέρα ή ένας αριθμός ημερών πριν. <code>{{after}}</code> ξεκινά από την αρχή αυτής της περιόδου και <code>{{before}}</code> σταματά εκεί.",
     "meanings.yours": "Οι δικές σου αναρτήσεις και τα νήματά σου (αφού συνδεθείς)",
     "meanings.order": "Η σειρά των αποτελεσμάτων"
   },
@@ -3301,10 +3302,10 @@
     "moderationHistory": "Ιστορικό συντονισμού",
     "historyEntry": "<date/>: {{description}} από {{actor}}",
     "approve.label": "Μόνιμη έγκριση χρήστη",
-    "approve.title": "Έγκριση χρήστη {{handle}};",
+    "approve.title": "Έγκριση αυτού του χρήστη;",
     "approve.description": "Δε θα ελεγχθεί ξανά.",
     "disable.label": "Απενεργοποίηση χρήστη",
-    "disable.title": "Απενεργοποίηση χρήστη {{handle}};",
+    "disable.title": "Απενεργοποίηση αυτού του χρήστη;",
     "disable.description": "Δε θα μπορεί να συνδεθεί και ό,τι έχει γράψει θα κρυφτεί.",
     "dismiss": "Απόρριψη σήμανσης",
     "whatTriggeredTheReview": "Τι προκάλεσε τον έλεγχο",
@@ -3349,7 +3350,7 @@
     "table.domain": "Τομέας",
     "table.blockedOn": "Αποκλείστηκε",
     "table.remove": "Αφαίρεση",
-    "unblock.title": "Να σταματήσεις τον αποκλεισμό του τομέα {{domain}};",
+    "unblock.title": "Να σταματήσεις τον αποκλεισμό αυτού του τομέα;",
     "unblock.description": "Οι χρήστες με διεύθυνση email σε αυτόν τον τομέα θα μπορούν να συνδεθούν ξανά και να κάνουν δωρεά.",
     "unblock.confirm": "Διακοπή αποκλεισμού"
   },
@@ -3456,7 +3457,9 @@
     "moreInfo": "Περισσότερες πληροφορίες",
     "moreInfoOptional": "Περισσότερες πληροφορίες (προαιρετικά)",
     "detailsPlaceholder": "Οτιδήποτε θα βοηθούσε έναν συντονιστή",
-    "sendFailed": "Δε μπορέσαμε να στείλουμε την αναφορά σου. Δοκίμασε ξανά."
+    "sendFailed": "Δε μπορέσαμε να στείλουμε την αναφορά σου. Δοκίμασε ξανά.",
+    "chooseReason": "Πες μας τι πάει στραβά με αυτή τη δημοσίευση επιλέγοντας μια επιλογή από τη λίστα παραπάνω.",
+    "describeIt": "Πες στους συντονιστές τι πάει στραβά με αυτή."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Η δημοσίευση κρύφτηκε",
@@ -3480,7 +3483,8 @@
     "people_one": "{{formattedCount}} άτομο",
     "people_other": "{{formattedCount}} άτομα",
     "moreReplies_one": "{{formattedCount}} ακόμη απάντηση",
-    "moreReplies_other": "{{formattedCount}} ακόμη απαντήσεις"
+    "moreReplies_other": "{{formattedCount}} ακόμη απαντήσεις",
+    "threadStarted": "Το νήμα ξεκίνησε"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "μια ανάρτηση που ελέγχεται",

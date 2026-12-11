@@ -2847,13 +2847,13 @@
     "disableForm.handlePlaceholder": "उनका Exercism हैंडल",
     "disableForm.reason": "कारण (वैकल्पिक)",
     "disableForm.submit": "अक्षम करें",
-    "disableForm.confirmTitle": "{{handle}} को अक्षम करें?",
+    "disableForm.confirmTitle": "क्या इस उपयोगकर्ता को अक्षम करना है?",
     "disableForm.confirmDescription": "वे साइन इन नहीं कर पाएँगे, और उन्होंने जो कुछ लिखा है वह छिप जाएगा।",
     "table.handle": "हैंडल",
     "table.name": "नाम",
     "table.lastAction": "पिछली कार्रवाई",
     "enable.label": "सक्षम करें",
-    "enable.title": "{{handle}} को सक्षम करें?",
+    "enable.title": "क्या इस उपयोगकर्ता को सक्षम करना है?",
     "enable.description": "वे फिर से साइन इन कर पाएँगे, और उन्होंने जो लिखा है वह फिर दिखने लगेगा।",
     "pagination.label": "अक्षम उपयोगकर्ताओं के पेज",
     "pagination.previous": "पिछला",
@@ -2935,7 +2935,8 @@
     "placeholder": "सभी थ्रेड में खोजें",
     "filters": "फिल्टर",
     "clear": "साफ करें",
-    "search": "खोजें"
+    "search": "खोजें",
+    "closeFilters": "फिल्टर बंद करें"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "खोजें",
@@ -2957,9 +2958,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "खोज के सुझाव",
     "intro": "इन्हें खोज बॉक्स में डालिए, शब्दों के साथ या बिना। किसी वाक्यांश के लिए “उद्धरण चिह्न” इस्तेमाल कीजिए, दोनों में से किसी भी शब्द के लिए <code>{{or}}</code> और किसी शब्द को छोड़ने के लिए <code>-word</code>।",
-    "examples.or2": "{{a}} या {{b}}",
-    "examples.or3": "{{a}}, {{b}} या {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} या {{e}}",
+    "examples.or2": "<code>{{a}}</code> या <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> या <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> या <code>{{e}}</code>",
     "meanings.user": "किसी उपयोगकर्ता की पोस्ट",
     "meanings.started": "किसी उपयोगकर्ता के शुरू किए थ्रेड",
     "meanings.category": "कोई श्रेणी, या उसके मूल के अंतर्गत आने वाली उपश्रेणी",
@@ -2971,7 +2972,7 @@
     "meanings.where": "केवल शीर्षक, शुरुआती पोस्ट या जवाब",
     "meanings.images": "तस्वीरों वाली पोस्ट",
     "meanings.counts": "गिनती",
-    "meanings.dates": "एक साल, एक महीना, एक दिन या कुछ दिन पहले। {{after}} उस अवधि की शुरुआत से लेता है, और {{before}} वहीं पर रुक जाता है।",
+    "meanings.dates": "एक साल, एक महीना, एक दिन या कुछ दिन पहले। <code>{{after}}</code> उस अवधि की शुरुआत से लेता है, और <code>{{before}}</code> वहीं पर रुक जाता है।",
     "meanings.yours": "आपकी अपनी पोस्ट और थ्रेड (साइन इन होने पर)",
     "meanings.order": "परिणामों का क्रम"
   },
@@ -3015,10 +3016,10 @@
     "moderationHistory": "मॉडरेशन इतिहास",
     "historyEntry": "<date/>: {{actor}} द्वारा {{description}}",
     "approve.label": "उपयोगकर्ता को स्थायी रूप से स्वीकृत करें",
-    "approve.title": "{{handle}} को स्वीकृत करें?",
+    "approve.title": "क्या इस उपयोगकर्ता को स्वीकृत करना है?",
     "approve.description": "इनकी दोबारा जाँच नहीं की जाएगी।",
     "disable.label": "उपयोगकर्ता को अक्षम करें",
-    "disable.title": "{{handle}} को अक्षम करें?",
+    "disable.title": "क्या इस उपयोगकर्ता को अक्षम करना है?",
     "disable.description": "वे साइन इन नहीं कर पाएँगे, और उनका लिखा सब कुछ छिपा दिया जाएगा।",
     "dismiss": "फ्लैग खारिज करें",
     "whatTriggeredTheReview": "समीक्षा का कारण",
@@ -3172,7 +3173,9 @@
     "moreInfo": "और जानकारी",
     "moreInfoOptional": "और जानकारी (वैकल्पिक)",
     "detailsPlaceholder": "कोई भी बात जो मॉडरेटर की मदद करे",
-    "sendFailed": "हम आपका फ्लैग नहीं भेज सके। कृपया फिर से कोशिश करें।"
+    "sendFailed": "हम आपका फ्लैग नहीं भेज सके। कृपया फिर से कोशिश करें।",
+    "chooseReason": "ऊपर दी गई सूची में से एक विकल्प चुनकर बताइए कि इस पोस्ट में क्या गड़बड़ है।",
+    "describeIt": "मॉडरेटरों को बताइए कि इसमें क्या गड़बड़ है।"
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "पोस्ट छिपाई गई",
@@ -3204,8 +3207,8 @@
     "intro": "थ्रेड और पोस्ट खोजने के लिए कुछ लिखें, या उन्हें फिल्टर करने के लिए एडवांस्ड खोज का उपयोग करें।",
     "noMatches.title": "कोई मेल नहीं मिला",
     "noMatches.text": "कम शब्द या कम फिल्टर आज़माइए।",
-    "results_one": "{{formattedCount}} परिणाम",
-    "results_other": "{{formattedCount}} परिणाम"
+    "results_one": "{{formattedCount}} परिणाम दिख रहा है",
+    "results_other": "{{formattedCount}} परिणाम दिख रहे हैं"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "यह थ्रेड हटाना है?",
@@ -3329,7 +3332,7 @@
     "table.domain": "डोमेन",
     "table.blockedOn": "ब्लॉक किया गया",
     "table.remove": "हटाएँ",
-    "unblock.title": "क्या {{domain}} डोमेन को ब्लॉक करना बंद करें?",
+    "unblock.title": "क्या इस डोमेन को ब्लॉक करना बंद करें?",
     "unblock.description": "जिन यूज़र्स का ईमेल इस डोमेन पर है, वे फिर से साइन इन कर पाएँगे और दान कर पाएँगे।",
     "unblock.confirm": "ब्लॉक करना बंद करें"
   },
@@ -3432,7 +3435,7 @@
     "rejectTitle": "क्या आप इस पोस्ट को अस्वीकार करना चाहते हैं?",
     "cancel": "रद्द करें",
     "disable.label": "उपयोगकर्ता को अक्षम करें",
-    "disable.title": "क्या {{handle}} को अक्षम करना है?",
+    "disable.title": "क्या इस उपयोगकर्ता को अक्षम करना है?",
     "disable.description": "वे साइन इन नहीं कर पाएँगे, और उनकी लिखी हर चीज़ छिप जाएगी।",
     "rejectConsequence.hidden": "इसे केवल स्टाफ देख पाएगा।",
     "rejectConsequence.deleted": "इसे हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।",
@@ -3528,7 +3531,8 @@
     "people_one": "{{formattedCount}} व्यक्ति",
     "people_other": "{{formattedCount}} लोग",
     "moreReplies_one": "{{formattedCount}} और जवाब",
-    "moreReplies_other": "{{formattedCount}} और जवाब"
+    "moreReplies_other": "{{formattedCount}} और जवाब",
+    "threadStarted": "थ्रेड शुरू हुआ"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "जाँच हो रही एक पोस्ट",

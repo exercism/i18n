@@ -2909,13 +2909,13 @@
     "disableForm.handlePlaceholder": "상대방의 Exercism 핸들",
     "disableForm.reason": "사유 (선택 사항)",
     "disableForm.submit": "비활성화",
-    "disableForm.confirmTitle": "{{handle}} 사용자를 비활성화할까요?",
+    "disableForm.confirmTitle": "이 사용자를 비활성화할까요?",
     "disableForm.confirmDescription": "로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
     "table.handle": "핸들",
     "table.name": "이름",
     "table.lastAction": "마지막 활동",
     "enable.label": "활성화",
-    "enable.title": "{{handle}} 사용자를 활성화할까요?",
+    "enable.title": "이 사용자를 활성화할까요?",
     "enable.description": "다시 로그인할 수 있게 되고, 작성한 내용이 다시 표시돼요.",
     "pagination.label": "비활성화된 사용자 페이지",
     "pagination.previous": "이전",
@@ -3062,10 +3062,10 @@
     "moderationHistory": "관리 이력",
     "historyEntry": "<date/>: {{description}} ({{actor}})",
     "approve.label": "사용자 영구 승인",
-    "approve.title": "{{handle}} 사용자를 승인할까요?",
+    "approve.title": "이 사용자를 승인할까요?",
     "approve.description": "다시는 검사하지 않아요.",
     "disable.label": "사용자 비활성화",
-    "disable.title": "{{handle}} 사용자를 비활성화할까요?",
+    "disable.title": "이 사용자를 비활성화할까요?",
     "disable.description": "로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
     "dismiss": "신고 기각",
     "whatTriggeredTheReview": "검토가 시작된 이유",
@@ -3083,7 +3083,8 @@
     "placeholder": "모든 스레드 검색",
     "filters": "필터",
     "clear": "지우기",
-    "search": "검색"
+    "search": "검색",
+    "closeFilters": "필터 닫기"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "검색",
@@ -3105,9 +3106,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "검색 팁",
     "intro": "검색창에 이것들을 단어와 함께 넣어도 되고, 단어 없이 넣어도 돼요. 구문을 찾을 때는 “따옴표”를, 둘 중 아무 단어나 찾을 때는 <code>{{or}}</code>를, 특정 단어를 뺄 때는 <code>-word</code>를 사용해요.",
-    "examples.or2": "{{a}} 또는 {{b}}",
-    "examples.or3": "{{a}}, {{b}} 또는 {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} 또는 {{e}}",
+    "examples.or2": "<code>{{a}}</code> 또는 <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> 또는 <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> 또는 <code>{{e}}</code>",
     "meanings.user": "사용자가 작성한 게시물",
     "meanings.started": "사용자가 시작한 스레드",
     "meanings.category": "카테고리, 또는 상위 카테고리 아래의 하위 카테고리",
@@ -3119,7 +3120,7 @@
     "meanings.where": "제목, 첫 게시물 또는 답글만",
     "meanings.images": "이미지가 있는 게시물",
     "meanings.counts": "개수",
-    "meanings.dates": "1년 전, 한 달 전, 하루 전 또는 며칠 전을 뜻해요. {{after}} 값은 그 기간의 시작을, {{before}} 값은 그 기간의 끝을 가리켜요.",
+    "meanings.dates": "1년 전, 한 달 전, 하루 전 또는 며칠 전을 뜻해요. <code>{{after}}</code> 값은 그 기간의 시작을, <code>{{before}}</code> 값은 그 기간의 끝을 가리켜요.",
     "meanings.yours": "내 게시물과 스레드 (로그인한 경우)",
     "meanings.order": "결과 정렬 순서"
   },
@@ -3172,7 +3173,9 @@
     "moreInfo": "추가 정보",
     "moreInfoOptional": "추가 정보 (선택)",
     "detailsPlaceholder": "관리자에게 도움이 될 만한 내용을 적어 주세요",
-    "sendFailed": "신고를 보내지 못했어요. 다시 시도해 주세요."
+    "sendFailed": "신고를 보내지 못했어요. 다시 시도해 주세요.",
+    "chooseReason": "위 목록에서 항목을 선택해 이 게시물에 어떤 문제가 있는지 알려주세요.",
+    "describeIt": "어떤 문제인지 운영진에게 알려주세요."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "게시물이 숨겨졌어요",
@@ -3221,7 +3224,7 @@
     "rejectTitle": "이 게시물을 거부할까요?",
     "cancel": "취소",
     "disable.label": "사용자 비활성화",
-    "disable.title": "{{handle}}님을 비활성화할까요?",
+    "disable.title": "이 사용자를 비활성화할까요?",
     "disable.description": "이 사용자는 로그인할 수 없게 되고, 작성한 모든 내용이 숨겨져요.",
     "rejectConsequence.hidden": "운영진만 볼 수 있어요.",
     "rejectConsequence.deleted": "삭제되고 되돌릴 수 없어요.",
@@ -3391,7 +3394,8 @@
     "repliesFromPeople": "답글 {{replies}}, 참여자 {{people}}",
     "replies_other": "답글 {{formattedCount}}개",
     "people_other": "{{formattedCount}}명",
-    "moreReplies_other": "답글 {{formattedCount}}개 더"
+    "moreReplies_other": "답글 {{formattedCount}}개 더",
+    "threadStarted": "스레드 시작됨"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "검토 중인 게시물",
@@ -3471,7 +3475,7 @@
     "table.domain": "도메인",
     "table.blockedOn": "차단일",
     "table.remove": "삭제",
-    "unblock.title": "{{domain}} 차단을 해제할까요?",
+    "unblock.title": "이 도메인 차단을 해제할까요?",
     "unblock.description": "이 도메인을 사용하는 이메일 주소가 있는 사용자는 다시 로그인하고 후원할 수 있게 돼요.",
     "unblock.confirm": "차단 해제하기"
   },

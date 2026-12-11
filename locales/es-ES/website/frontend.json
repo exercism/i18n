@@ -2982,13 +2982,13 @@
     "disableForm.handlePlaceholder": "Su nombre de usuario de Exercism",
     "disableForm.reason": "Motivo (opcional)",
     "disableForm.submit": "Deshabilitar",
-    "disableForm.confirmTitle": "¿Deshabilitar a {{handle}}?",
+    "disableForm.confirmTitle": "¿Deshabilitar a este usuario?",
     "disableForm.confirmDescription": "No podrá iniciar sesión y todo lo que ha escrito quedará oculto.",
     "table.handle": "Nombre de usuario",
     "table.name": "Nombre",
     "table.lastAction": "Última acción",
     "enable.label": "Habilitar",
-    "enable.title": "¿Habilitar a {{handle}}?",
+    "enable.title": "¿Habilitar a este usuario?",
     "enable.description": "Podrá volver a iniciar sesión y lo que escribió volverá a mostrarse.",
     "pagination.label": "Páginas de usuarios deshabilitados",
     "pagination.previous": "Anterior",
@@ -3054,9 +3054,9 @@
     "intro": "Escribe algo para buscar en hilos y publicaciones, o usa la búsqueda avanzada para filtrarlas.",
     "noMatches.title": "No se han encontrado coincidencias",
     "noMatches.text": "Prueba con menos palabras o menos filtros.",
-    "results_one": "{{formattedCount}} resultado",
-    "results_many": "{{formattedCount}} de resultados",
-    "results_other": "{{formattedCount}} resultados"
+    "results_one": "Mostrando {{formattedCount}} resultado",
+    "results_many": "Mostrando {{formattedCount}} de resultados",
+    "results_other": "Mostrando {{formattedCount}} resultados"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
     "title": "¿Eliminar este hilo?",
@@ -3145,7 +3145,9 @@
     "moreInfo": "Más información",
     "moreInfoOptional": "Más información (opcional)",
     "detailsPlaceholder": "Cualquier cosa que pueda ayudar a un moderador",
-    "sendFailed": "No hemos podido enviar tu aviso. Inténtalo de nuevo."
+    "sendFailed": "No hemos podido enviar tu aviso. Inténtalo de nuevo.",
+    "chooseReason": "Dinos qué le pasa a este mensaje seleccionando una opción de la lista de arriba.",
+    "describeIt": "Cuéntales a los moderadores qué le pasa."
   },
   "components/forum/post/HiddenPostPlaceholder.tsx": {
     "beingCheckedTitle": "Mensaje oculto",
@@ -3198,7 +3200,7 @@
     "table.domain": "Dominio",
     "table.blockedOn": "Bloqueado el",
     "table.remove": "Quitar",
-    "unblock.title": "¿Dejar de bloquear {{domain}}?",
+    "unblock.title": "¿Dejar de bloquear este dominio?",
     "unblock.description": "Los usuarios con un correo electrónico en este dominio podrán volver a iniciar sesión y donar.",
     "unblock.confirm": "Dejar de bloquear"
   },
@@ -3250,7 +3252,8 @@
     "placeholder": "Buscar en todos los hilos",
     "filters": "Filtros",
     "clear": "Limpiar",
-    "search": "Buscar"
+    "search": "Buscar",
+    "closeFilters": "Cerrar filtros"
   },
   "components/forum/search/SearchBox.tsx": {
     "search": "Buscar",
@@ -3272,9 +3275,9 @@
   "components/forum/search/SearchHelp.tsx": {
     "title": "Consejos de búsqueda",
     "intro": "Escribe esto en el cuadro de búsqueda, con o sin palabras. Usa «comillas» para una frase, <code>{{or}}</code> para cualquiera de las dos palabras y <code>-word</code> para excluir una.",
-    "examples.or2": "{{a}} o {{b}}",
-    "examples.or3": "{{a}}, {{b}} o {{c}}",
-    "examples.or5": "{{a}}, {{b}}, {{c}}, {{d}} o {{e}}",
+    "examples.or2": "<code>{{a}}</code> o <code>{{b}}</code>",
+    "examples.or3": "<code>{{a}}</code>, <code>{{b}}</code> o <code>{{c}}</code>",
+    "examples.or5": "<code>{{a}}</code>, <code>{{b}}</code>, <code>{{c}}</code>, <code>{{d}}</code> o <code>{{e}}</code>",
     "meanings.user": "Publicaciones de un usuario",
     "meanings.started": "Hilos que ha iniciado un usuario",
     "meanings.category": "Una categoría, o una subcategoría dentro de su categoría principal",
@@ -3286,7 +3289,7 @@
     "meanings.where": "Solo títulos, publicación inicial o respuestas",
     "meanings.images": "Publicaciones con imágenes",
     "meanings.counts": "Recuentos",
-    "meanings.dates": "Hace un año, un mes, un día o un número de días. {{after}} empieza al principio de ese periodo y {{before}} termina ahí.",
+    "meanings.dates": "Hace un año, un mes, un día o un número de días. <code>{{after}}</code> empieza al principio de ese periodo y <code>{{before}}</code> termina ahí.",
     "meanings.yours": "Tus propias publicaciones e hilos (con la sesión iniciada)",
     "meanings.order": "El orden de los resultados"
   },
@@ -3428,10 +3431,10 @@
     "moderationHistory": "Historial de moderación",
     "historyEntry": "<date/>: {{description}} por {{actor}}",
     "approve.label": "Aprobar al usuario de forma permanente",
-    "approve.title": "¿Aprobar a {{handle}}?",
+    "approve.title": "¿Aprobar a este usuario?",
     "approve.description": "No se le volverá a comprobar.",
     "disable.label": "Deshabilitar al usuario",
-    "disable.title": "¿Deshabilitar a {{handle}}?",
+    "disable.title": "¿Deshabilitar a este usuario?",
     "disable.description": "No podrá iniciar sesión y todo lo que haya escrito quedará oculto.",
     "dismiss": "Desestimar la marca",
     "whatTriggeredTheReview": "Qué ha provocado la revisión",
@@ -3586,7 +3589,7 @@
     "rejectTitle": "¿Rechazar este mensaje?",
     "cancel": "Cancelar",
     "disable.label": "Desactivar usuario",
-    "disable.title": "¿Desactivar a {{handle}}?",
+    "disable.title": "¿Desactivar a este usuario?",
     "disable.description": "No podrá iniciar sesión y todo lo que ha escrito quedará oculto.",
     "rejectConsequence.hidden": "Solo lo verá el personal.",
     "rejectConsequence.deleted": "Se eliminará. Esta acción no se puede deshacer.",
@@ -3616,7 +3619,8 @@
     "people_other": "{{formattedCount}} personas",
     "moreReplies_one": "{{formattedCount}} respuesta más",
     "moreReplies_many": "{{formattedCount}} respuestas más",
-    "moreReplies_other": "{{formattedCount}} respuestas más"
+    "moreReplies_other": "{{formattedCount}} respuestas más",
+    "threadStarted": "Hilo iniciado"
   },
   "components/forum/thread/ThreadView.tsx": {
     "postBeingChecked": "una publicación en revisión",
