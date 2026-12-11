@@ -11,15 +11,19 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Accumulate (累積)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/accumulate/.docs/instructions.md)): [Latest](../../../locales/ja/content/c2/5a/03fab188a59dda0ae9d9d30d1add28585ea0.md)
+  - [`435e0b3246`](../../../locales/ja/content/43/5e/0b3246950084d4940bdf4bd741259dce3165.md)
 
 ### Acronym (頭字語)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/acronym/.docs/instructions.md)): [Latest](../../../locales/ja/content/13/3b/d2cbb78d186c92e5d2b8ca41cf13f77d6bea.md)
+  - [`e0515b4d1d`](../../../locales/ja/content/e0/51/5b4d1d8a82e331ca4a3439ce1494b58fee1e.md)
 
 ### Affine Cipher (アフィン暗号)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/ja/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
+  - [`4eff918de7`](../../../locales/ja/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
+  - [`26ce153426`](../../../locales/ja/content/26/ce/153426251557744f0889d195f08819fb3de0.md)
 
 ### All Your Base
 
@@ -30,26 +34,33 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/ja/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
   - [`a7298485b3`](../../../locales/ja/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+  - [`7d1c8283ef`](../../../locales/ja/content/7d/1c/8283ef9284e827fabb92d8ae88f0cc8428b1.md)
+  - [`2675b5836c`](../../../locales/ja/content/26/75/b5836c3c348ac0abeb112ad3407ba3d9c42a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/b7/d2/a0bad87ca401a78c3bca91ea7d1d2b1875aa.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/ja/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
 ### Armstrong Numbers (アームストロング数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/armstrong-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/5e/56/bbe4656fc837237e9d778b2d0d614554330b.md)
+  - [`452a996fb1`](../../../locales/ja/content/45/2a/996fb189ac771da322205d53f532bb238d3e.md)
 
 ### Atbash Cipher (アトバシュ暗号)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
+  - [`21ca2ce0aa`](../../../locales/ja/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
+  - [`2f712b1592`](../../../locales/ja/content/2f/71/2b15926ce38b30169ef840510b3aa4a42741.md)
 
 ### Binary Search (二分探索)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/binary-search/.docs/instructions.md)): [Latest](../../../locales/ja/content/12/f4/358ebcd8c63ffc623eca661c55da4419e410.md)
+  - [`aa1946cfb0`](../../../locales/ja/content/aa/19/46cfb00d1e3e13a2aabdab66bab1f60ee9a2.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/binary-search/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/bc/5e/c54bd2dfbddb81693473d5be3b95dc42cf5b.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/binary-search/.docs/introduction.md)): [Latest](../../../locales/ja/content/03/49/6599e75d565905a3ce892520576b7db35990.md)
 
 ### Bob
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/bob/.docs/instructions.md)): [Latest](../../../locales/ja/content/bb/70/2f7bbe91ee7c4f8a095bff0bc6b9c090051b.md)
+  - [`edddb1413d`](../../../locales/ja/content/ed/dd/b1413dc631ad121f28584b30f6c0c8356552.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/bob/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/c6/b1/068c75979f3b5d8f4049e7848073aca13c80.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/bob/.docs/introduction.md)): [Latest](../../../locales/ja/content/ea/4a/80776b77fc8b547460b80cb4cdca084c0fa3.md)
 
@@ -60,11 +71,15 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Change (お釣り)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/change/.docs/instructions.md)): [Latest](../../../locales/ja/content/58/87/f4cb6937d20d8dfc81f7fe369959cb0dd129.md)
+  - [`30fa567750`](../../../locales/ja/content/30/fa/567750ef2666736095f166c3572ba2f331d0.md)
+  - [`59f4f4f90d`](../../../locales/ja/content/59/f4/f4f90d9c8979add70bff19e13a721a5bdbaf.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/change/.docs/introduction.md)): [Latest](../../../locales/ja/content/b4/f8/308a1b104c20cf45936c59c7b9deb2b67535.md)
 
 ### Collatz Conjecture (コラッツ予想)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/ja/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+  - [`f8c76e7f11`](../../../locales/ja/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/01/c1/a71a61e83ceb076601ad03431f447fe9ad4f.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
@@ -88,6 +103,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Difference of Squares (平方数の差)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/difference-of-squares/.docs/instructions.md)): [Latest](../../../locales/ja/content/39/c3/8b5094a948fd87e8349a64d545ca847b3e89.md)
+  - [`c3999e86ab`](../../../locales/ja/content/c3/99/9e86ab7c64a85c9e048f7b93e31aafe789e4.md)
 
 ### Dominoes (ドミノ)
 
@@ -118,18 +134,23 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/ja/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
   - [`df479fc0a1`](../../../locales/ja/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
+  - [`05ee99760c`](../../../locales/ja/content/05/ee/99760ce62aebf11d0659049f1f3fafa1631e.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/grains/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/7f/37/166617e87b930683d44029d24e9e2956d94d.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/ja/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 
 ### Hamming (ハミング)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/ja/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`b9ae6efc51`](../../../locales/ja/content/b9/ae/6efc516eb335d6f456561f89a8b6acc4c850.md)
+  - [`020fdd02d4`](../../../locales/ja/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+  - [`56c5696de1`](../../../locales/ja/content/56/c5/696de15a9846b0717c8ca54479fe15aa8672.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/71/f7/9cd86118d9d8a3ef94a331726a56ec895422.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/ja/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/ja/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
+  - [`6e08ebba53`](../../../locales/ja/content/6e/08/ebba535b4523f69eaf89d50d387ff926daf0.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/7e/53/1ed895b13aedaed407f05d5dbc50035ab225.md)
 
 ### House (家)
@@ -154,9 +175,12 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Knapsack (ナップサック)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/ja/content/0e/bf/7914c5505c5fe376d5466c5c12dcff37f14c.md)
+  - [`3411db9886`](../../../locales/ja/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
+  - [`fadcee1b18`](../../../locales/ja/content/fa/dc/ee1b18253288260e8501eb6e7119ea19682f.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/knapsack/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/44/02/48f1a0eba9567871b8792250bff13692611e.md)
   - [`b85126ea2b`](../../../locales/ja/content/b8/51/26ea2b554a246d013ac6c3b9044791a4fde2.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/ja/content/9a/c9/df596b629552e1f89f828a734f99ebc769c7.md)
+  - [`9b2bed8b4e`](../../../locales/ja/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
 
 ### Largest Series Product (最大の連続積)
 
@@ -166,6 +190,8 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Leap (うるう年)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/leap/.docs/instructions.md)): [Latest](../../../locales/ja/content/b1/4f/8565d61694d7c20d78e10f966bd3deaaf748.md)
+  - [`a83826b2e0`](../../../locales/ja/content/a8/38/26b2e0e4310b3fab617e84c14fc4216f66ad.md)
+  - [`dc7b4e8164`](../../../locales/ja/content/dc/7b/4e816417831a86db2f07c87bb2c33a5510b3.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/leap/.docs/introduction.md)): [Latest](../../../locales/ja/content/4f/fd/2da594a51072cb08a32004b217c1c988cfdc.md)
 
 ### Line Up (整列)
@@ -186,6 +212,8 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Matching Brackets (括弧の対応)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/ja/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+  - [`544daa968d`](../../../locales/ja/content/54/4d/aa968da3579efcfdacd96b50218df6a34a79.md)
+  - [`364ecad213`](../../../locales/ja/content/36/4e/cad2139d04809c743efb6284441aa12705f0.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/ja/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
 
 ### Nth Prime (N番目の素数)
@@ -195,10 +223,12 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Nucleotide Count (ヌクレオチドの数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/nucleotide-count/.docs/instructions.md)): [Latest](../../../locales/ja/content/54/8d/9ba5a5ee79a79fc4ff3e1d942c6c7f7c68af.md)
+  - [`cd08758943`](../../../locales/ja/content/cd/08/7589436f87eb6352dc6a86b5bed2f0e3b804.md)
 
 ### Octal (8進数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/octal/.docs/instructions.md)): [Latest](../../../locales/ja/content/00/74/560343bb394f941f4da6cc2b40a6c81fbf0d.md)
+  - [`81f108384b`](../../../locales/ja/content/81/f1/08384b0543da2b7993895aa8fc6a6172beab.md)
 
 ### Palindrome Products (回文の積)
 
@@ -208,23 +238,29 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Pangram (パングラム)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/ja/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
+  - [`d5698bc2a2`](../../../locales/ja/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pangram/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/07/e3/f0c53b793758aa77ccf8ead4baded53dd49a.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/ja/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
+  - [`d38fa341df`](../../../locales/ja/content/d3/8f/a341dfabb9408653c7914552fbd5554c06c1.md)
 
 ### Pascal's Triangle (パスカルの三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+  - [`f556785931`](../../../locales/ja/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
+  - [`7109334fbd`](../../../locales/ja/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ja/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/ja/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (完全数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/ja/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)
+  - [`144c9133e4`](../../../locales/ja/content/14/4c/9133e45de7c49a649b8efef1f64c7d2d8c9c.md)
 
 ### Phone Number (電話番号)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/ja/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
   - [`62ba48e96f`](../../../locales/ja/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
+  - [`6e36daefe7`](../../../locales/ja/content/6e/36/daefe7c70ec2893761f126bbe7ba38cf6dd5.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/ja/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
 ### Pig Latin (ピッグ・ラテン)
@@ -235,6 +271,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Prime Factors (素因数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/prime-factors/.docs/instructions.md)): [Latest](../../../locales/ja/content/25/2c/c8ee1853f4d7f7721273eee09e988a2f7421.md)
+  - [`b5cb1657e4`](../../../locales/ja/content/b5/cb/1657e45734caef56ada170482865850ca6ff.md)
 
 ### Protein Translation (タンパク質の翻訳)
 
@@ -253,6 +290,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Queen Attack (クイーンの攻撃)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/queen-attack/.docs/instructions.md)): [Latest](../../../locales/ja/content/97/f2/2a0aee13f74801df153121aeb04104f68dbd.md)
+  - [`1f8e61a684`](../../../locales/ja/content/1f/8e/61a6846ba510b02797720b721ce56dbb16be.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/queen-attack/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/7d/7d/4e01dfe2e675525c017bcb85337adc8278ef.md)
 
 ### Rail Fence Cipher (レールフェンス暗号)
@@ -262,6 +300,8 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Raindrops (雨粒)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/ja/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
+  - [`fc61d36e99`](../../../locales/ja/content/fc/61/d36e99be48d2d41ea1616c32e5938be9b46e.md)
+  - [`a78585df2e`](../../../locales/ja/content/a7/85/85df2ee2ae3bc695a819846bd679eb4a1da2.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/raindrops/.docs/introduction.md)): [Latest](../../../locales/ja/content/ba/12/100f3b87d51b814910614974e4923fbe5a6e.md)
 
 ### Rectangles (長方形)
@@ -271,6 +311,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### RNA Transcription (RNAの転写)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/ja/content/4d/bf/d3a2719c7dc9a1096d8879e916cc1d55305a.md)
+  - [`36da381f5a`](../../../locales/ja/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/rna-transcription/.docs/introduction.md)): [Latest](../../../locales/ja/content/6b/3f/44b532d66665ff9c257ca28793f7e4bd1961.md)
 
 ### Robot Name (ロボットの名前)
@@ -280,11 +321,14 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Roman Numerals (ローマ数字)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+  - [`247ea0892e`](../../../locales/ja/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
+  - [`ce25f205e9`](../../../locales/ja/content/ce/25/f205e9bc94ea1f7ba4ed23b251e4c55503ae.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (回転暗号)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/rotational-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/4b/f6/4ca1d358d2d07e3c8c06c3b686e06170d73d.md)
+  - [`dbf6276f37`](../../../locales/ja/content/db/f6/276f379a116ae87268f3cbb1e8554aae2bfe.md)
 
 ### Run-Length Encoding (ランレングス符号化)
 
@@ -298,6 +342,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Scrabble Score (スクラブルスコア)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/scrabble-score/.docs/instructions.md)): [Latest](../../../locales/ja/content/73/8f/928c5b64a1453fe44d29b22efbf90479500b.md)
+  - [`3f986c947b`](../../../locales/ja/content/3f/98/6c947be8f1bfe35755abf23a285f421b2505.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/scrabble-score/.docs/introduction.md)): [Latest](../../../locales/ja/content/88/21/f240ba979311248c51b5cad4ab93c6ac5df1.md)
 
 ### Secret Handshake (秘密の握手)
@@ -313,6 +358,8 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ja/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/ja/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+  - [`3adf1d551b`](../../../locales/ja/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
+  - [`7228737a24`](../../../locales/ja/content/72/28/737a2439b2a6a230d70e284a81411628d01d.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/ja/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Space Age (宇宙の年齢)
@@ -334,24 +381,29 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Strain (選別)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/strain/.docs/instructions.md)): [Latest](../../../locales/ja/content/34/69/ae6579d482e30ce3deac8cf0baf2a6a83cb2.md)
+  - [`370eb2216f`](../../../locales/ja/content/37/0e/b2216fd184428cad16d6aeedf3ede99fc3b7.md)
 
 ### Sum of Multiples (倍数の和)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sum-of-multiples/.docs/instructions.md)): [Latest](../../../locales/ja/content/d6/9f/890e9d6a7e8ef9fa58d43d76032f689b8ff0.md)
+  - [`7b7ec006e2`](../../../locales/ja/content/7b/7e/c006e2cff2feb8f047f1e1b3651e61f34c55.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sum-of-multiples/.docs/introduction.md)): [Latest](../../../locales/ja/content/69/ca/beed5abccbe7441644c24d20e0c23af51a79.md)
 
 ### Transpose (転置)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/transpose/.docs/instructions.md)): [Latest](../../../locales/ja/content/60/33/af745f45f5dcedcd87af4c3a6d692c2a0640.md)
+  - [`c0e1d14a54`](../../../locales/ja/content/c0/e1/d14a54136b55d5b5cb38812c95a4ab510b96.md)
 
 ### Triangle (三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/ja/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
   - [`ac39008726`](../../../locales/ja/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
+  - [`0a9c68e3b0`](../../../locales/ja/content/0a/9c/68e3b09a420ce304a9dbe387bb2a04b73f48.md)
 
 ### Trinary (三進数)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/trinary/.docs/instructions.md)): [Latest](../../../locales/ja/content/d3/8e/3b5bbf4f873b8103e19f43fcc3c4e7b70d6e.md)
+  - [`3638ddb74b`](../../../locales/ja/content/36/38/ddb74b1d3350fa10602a7c9c0e8ac2a31140.md)
 
 ### Twelve Days (12日間)
 
@@ -361,8 +413,11 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### Two Fer
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/ja/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
+  - [`37aa75297e`](../../../locales/ja/content/37/aa/75297ea593a8ba8215ab2fa075cb87fb6dc9.md)
+  - [`a9bb4a3cd3`](../../../locales/ja/content/a9/bb/4a3cd3c7a813a1ece4e6d9fbeba9f43b1e61.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/two-fer/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/f1/ee/a8c46566471bd2f0cd0aca3567cf570c68f5.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/ja/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
+  - [`8c124394aa`](../../../locales/ja/content/8c/12/4394aacf423f3aba704a131aadeec3a98d12.md)
 
 ### Variable Length Quantity (可変長数量)
 
@@ -394,6 +449,11 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/ja/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/ja/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
+
+### Bitwise Operations
+
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/ja/content/84/c7/54dba4b624b106cac645d6d4e51d8286c281.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/bitwise-operations/about.md)): missing
 
 ### Booleans (真偽値)
 
@@ -497,6 +557,7 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/scheme/blob/main/docs/ABOUT.md)): [Latest](../../../locales/ja/content/d1/aa/51def39e63dd7f98e42b98342255cb52ac8f.md)
+  - [`e69de29bb2`](../../../locales/ja/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### How to learn Scheme (Schemeの学び方)
 
@@ -507,15 +568,18 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/scheme/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ja/content/79/5b/fef932bb939ca816ea351628fcdc48a23516.md)
   - [`071042c678`](../../../locales/ja/content/07/10/42c67819a198e0c2a85aefe2f0cce37076bc.md)
+  - [`e69de29bb2`](../../../locales/ja/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Testing on the Scheme track (Schemeトラックでのテスト)
 
 - `TESTS.md` ([English](https://github.com/exercism/scheme/blob/main/docs/TESTS.md)): [Latest](../../../locales/ja/content/df/af/d5de694afb068d05aba4761ad2027ee0b6d6.md)
   - [`fd79c0c904`](../../../locales/ja/content/fd/79/c0c90470a018e9b9800744763322abb88136.md)
+  - [`e69de29bb2`](../../../locales/ja/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Useful Scheme resources (役立つSchemeのリソース)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/scheme/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ja/content/ad/32/6d3585de712df1348dd657eb36b7bb0e624a.md)
+  - [`e69de29bb2`](../../../locales/ja/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ## Shared exercise docs
 
