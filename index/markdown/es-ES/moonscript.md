@@ -710,8 +710,10 @@ This page is generated from [the index](../../json/es-ES/moonscript.json) by `sc
 
 ### Moon Utilities (Utilidades de Moon)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/introduction.md)): [Latest](../../../locales/es-ES/content/a2/c4/b72c24b25b75e8c677a99ddf3ce14289a41b.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/about.md)): [Latest](../../../locales/es-ES/content/17/73/00df746db7e562791d50626340421514f3ab.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/introduction.md)): [Latest](../../../locales/es-ES/content/ed/58/307f2f359c0b1f5e69118fb0c454316ca2df.md)
+  - [`a2c4b72c24`](../../../locales/es-ES/content/a2/c4/b72c24b25b75e8c677a99ddf3ce14289a41b.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/moon-utilities/about.md)): [Latest](../../../locales/es-ES/content/b6/1e/35c9273fbdbc0db375b9b469b1358837e2e6.md)
+  - [`177300df74`](../../../locales/es-ES/content/17/73/00df746db7e562791d50626340421514f3ab.md)
 
 ### Numbers (Números)
 
