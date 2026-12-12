@@ -982,6 +982,12 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 
 ### Lucian's Luscious Lasagna (Τα λαχταριστά λαζάνια του Lucian)
 
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/el/content/2e/3a/2a5ab46d87f313af8c9b4c0b42d27c8370bb.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/el/content/a0/69/b9de2541258a2516651f77d646c92255fd41.md)
+- `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/el/content/9b/c9/74e707426a73696670f97bd02748c47b0106.md)
+
+### Lucian's Luscious Lasagna (Τα λαχταριστά λαζάνια του Lucian)
+
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/instructions.md)): [Latest](../../../locales/el/content/2e/3a/2a5ab46d87f313af8c9b4c0b42d27c8370bb.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/introduction.md)): [Latest](../../../locales/el/content/a0/69/b9de2541258a2516651f77d646c92255fd41.md)
 - `hints.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/hints.md)): [Latest](../../../locales/el/content/9b/c9/74e707426a73696670f97bd02748c47b0106.md)
@@ -1066,26 +1072,26 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 
 ## Concepts
 
-### Argument Expansion
+### Argument Expansion (Επέκταση ορισμάτων)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/introduction.md)): [Latest](../../../locales/el/content/a8/97/4d9e9dc18c9887f315895fbe634178d6b4cf.md)
   - [`9e2e2f51fa`](../../../locales/el/content/9e/2e/2f51faed95b015262a2d30f61ba8a18764c2.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/argument-expansion/about.md)): [Latest](../../../locales/el/content/b9/63/a052a674750c92c2093b8c1ff9bd4aaea769.md)
   - [`9808599db0`](../../../locales/el/content/98/08/599db066e140477b42829a48e1a56f1a662c.md)
 
-### Arrays
+### Arrays (Πίνακες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/el/content/de/20/c2a7262c6c2a43176e3f3ad5def19f889377.md)
   - [`aaf7e472d6`](../../../locales/el/content/aa/f7/e472d68d398527490adfb4205ebdf51a7433.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/el/content/e0/cf/4eb21086a5e1d4dda55d31b51f4e6f98d82f.md)
   - [`4044eaa73c`](../../../locales/el/content/40/44/eaa73cb53b3ba82df3eb5ccf3e0fd11ce89e.md)
 
-### Async Coroutines
+### Async Coroutines (Ασύγχρονες Συνρουτίνες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/introduction.md)): [Latest](../../../locales/el/content/de/2a/27d6dd43a295eadc552852943bfffe37433b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/async-coroutines/about.md)): [Latest](../../../locales/el/content/f5/f7/4a090d31bd614e8fdb59cc580a46465a072d.md)
 
-### Basics
+### Basics (Τα βασικά)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/el/content/12/3d/6d4a8045a694787fc84d1b96f92afcb8ddbb.md)
   - [`2844ca81c8`](../../../locales/el/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
@@ -1103,12 +1109,12 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`fb4ed0ca30`](../../../locales/el/content/fb/4e/d0ca309a607448bcadd15bef22f787eafafd.md)
   - [`b8671bed26`](../../../locales/el/content/b8/67/1bed26f14efad32bbf629649c46238d9c73e.md)
 
-### Child Interpreters
+### Child Interpreters (Θυγατρικοί Διερμηνευτές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/introduction.md)): [Latest](../../../locales/el/content/4c/6b/a4a1d48477de71f8eaa74ada3ad683bd7b4a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/child-interpreters/about.md)): [Latest](../../../locales/el/content/98/d3/b7166b9067b3fc655df471a255a968ef336d.md)
 
-### Conditionals
+### Conditionals (Συνθήκες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/el/content/8a/1a/dd902cc73ece524c07402e9cf9e66598e3ae.md)
   - [`0193c9caa3`](../../../locales/el/content/01/93/c9caa3b406a99b06712ffe43489a63f386c9.md)
@@ -1117,14 +1123,14 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`c82d44a244`](../../../locales/el/content/c8/2d/44a244fb23bf200ec119e4a55cf08c532865.md)
   - [`b95432cfa3`](../../../locales/el/content/b9/54/32cfa3ac9397febb9e2571445c1d63e61591.md)
 
-### Coroutines
+### Coroutines (Συνρουτίνες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/el/content/94/f6/bcc28750c8722b53c98a543cab4789c4c182.md)
   - [`c4de976a9c`](../../../locales/el/content/c4/de/976a9c8b5f218b45b0469e8b20b0324209d9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/el/content/60/72/1d1fc08bf9d133355492f18d9fc8eca61912.md)
   - [`7a11656020`](../../../locales/el/content/7a/11/656020843ae42be9eaa0ae45aadb31806dc4.md)
 
-### Dictionaries
+### Dictionaries (Λεξικά)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/introduction.md)): [Latest](../../../locales/el/content/3c/7e/fe04f814cd48a3bb47a85bcdf37d163e938a.md)
   - [`baf56de979`](../../../locales/el/content/ba/f5/6de97919057f0c7e50505d2524d8d831de2a.md)
@@ -1132,20 +1138,20 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionaries/about.md)): [Latest](../../../locales/el/content/63/dc/901e21c5ea22093398f06c67aee230493174.md)
   - [`35799bc440`](../../../locales/el/content/35/79/9bc44099df457c185941f6e520d6ee9026c1.md)
 
-### Dictionary Iteration
+### Dictionary Iteration (Επανάληψη Λεξικού)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/introduction.md)): [Latest](../../../locales/el/content/79/82/6d4511873ff58789d232290dd73c49b79003.md)
   - [`731754b152`](../../../locales/el/content/73/17/54b15271eae8e7c5aae36faff4871d7cb85a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dictionary-iteration/about.md)): [Latest](../../../locales/el/content/25/37/1aefc3f7d168b826424105f71f6c6ffcd98b.md)
 
-### Dynamic Evaluation
+### Dynamic Evaluation (Δυναμική Αξιολόγηση)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/introduction.md)): [Latest](../../../locales/el/content/5a/09/e78174ff9d7081a2e7ce0b050c9d1a59dfb5.md)
   - [`f736bd97b2`](../../../locales/el/content/f7/36/bd97b2497c1e6b391eacaf225663d915a53f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/dynamic-evaluation/about.md)): [Latest](../../../locales/el/content/56/b7/5d84d745afa6e316cc261df3a2abc940014b.md)
   - [`9e65863c41`](../../../locales/el/content/9e/65/863c41f5882aed0b8a118165b2ba2098b793.md)
 
-### Error Handling
+### Error Handling (Διαχείριση Σφαλμάτων)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/el/content/2e/69/b9fe47af6bb8e36d8da61ca870db2dd67247.md)
   - [`3125121ec9`](../../../locales/el/content/31/25/121ec95a22fc74efa5bd6ae5b434db2568ec.md)
@@ -1153,51 +1159,51 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`9d3510ccd0`](../../../locales/el/content/9d/35/10ccd08ee2ac425a1a8bd50842dfbed270ec.md)
   - [`a823910840`](../../../locales/el/content/a8/23/9108404dcf0dae5557f30ddafbe87f72344a.md)
 
-### Event Loop
+### Event Loop (Βρόχος συμβάντων)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/introduction.md)): [Latest](../../../locales/el/content/67/38/4c2b014135f8a099f02b6cf1faf6b2c8527f.md)
   - [`dfbeb19311`](../../../locales/el/content/df/be/b19311dcc00a19dc45015bd5c2b9f0b95996.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/event-loop/about.md)): [Latest](../../../locales/el/content/5e/37/e764cf0d56deb4223c1901db0c47ac9a22e7.md)
 
-### External Processes
+### External Processes (Εξωτερικές Διεργασίες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/el/content/8d/6b/cb065fceae2e90e83cf65d5a77cfd5320534.md)
   - [`1466df81ab`](../../../locales/el/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/el/content/8f/40/fdeb7079813cf79c9d4d1d9087b378fd49c4.md)
   - [`3e5cb206fc`](../../../locales/el/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
 
-### File I/O
+### File I/O (Είσοδος/Έξοδος αρχείων)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/el/content/b3/ff/04dc1973216bdbe8b3984f48955a3a65e9bf.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/el/content/08/22/4983b09dedfad65ac266d0c0b05073225191.md)
   - [`a0b1f90a67`](../../../locales/el/content/a0/b1/f90a672c9735f5d1e8f183c4c1f8bf49e13e.md)
 
-### Files and Paths
+### Files and Paths (Αρχεία και Διαδρομές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/introduction.md)): [Latest](../../../locales/el/content/11/25/3a889a3187c446514b8775f75f13d727ce98.md)
   - [`f43e3621a4`](../../../locales/el/content/f4/3e/3621a4a723252f165b7b0bbe9c441eaa7a25.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/files-and-paths/about.md)): [Latest](../../../locales/el/content/ed/64/a18ed645dae8158a20a9e363492d78677592.md)
 
-### Glob Matching
+### Glob Matching (Αντιστοίχιση Glob)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/introduction.md)): [Latest](../../../locales/el/content/62/de/753a9adf7df4a5f5d00c9375b49f5b4f4b3f.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/glob-matching/about.md)): [Latest](../../../locales/el/content/6b/51/b648472f51122feb7472faa771fbaf7ba91d.md)
 
-### Lambdas and Apply
+### Lambdas and Apply (Λάμδα και apply)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/introduction.md)): [Latest](../../../locales/el/content/c3/6d/c2d8edbd03c46c22cedcbbdea04225b59f88.md)
   - [`56e6c6286f`](../../../locales/el/content/56/e6/c6286fbac83997ed1c969b250f7e8abbac1a.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lambdas-and-apply/about.md)): [Latest](../../../locales/el/content/2d/ed/7758cd125b9fbbdccad55acb548ed9e32667.md)
   - [`8884b43088`](../../../locales/el/content/88/84/b43088f67135d1575a407d7f1b55013f5455.md)
 
-### List Iteration
+### List Iteration (Επανάληψη λιστών)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/introduction.md)): [Latest](../../../locales/el/content/2b/a5/8049ae36a59bf4512fc71adf7af2bd1d0728.md)
   - [`501bea0974`](../../../locales/el/content/50/1b/ea0974df95ec7151a72889b2d9459515f509.md)
   - [`75a7c8ec61`](../../../locales/el/content/75/a7/c8ec616f53b3042657b86b0913fe5db42216.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/list-iteration/about.md)): [Latest](../../../locales/el/content/5c/37/cdb81de55eafa5aebf29cbadd3ae1dd4c3ba.md)
 
-### Lists
+### Lists (Λίστες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/el/content/a0/f1/394e64a72de56f45636abe51e895feb3477c.md)
   - [`97d84f4253`](../../../locales/el/content/97/d8/4f425361bd5ca9db19e17863f5d066cdf476.md)
@@ -1206,23 +1212,23 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`e18e1b2063`](../../../locales/el/content/e1/8e/1b206322da6cdacc286e4869158e5d92a96e.md)
   - [`4784f377b6`](../../../locales/el/content/47/84/f377b6bf129233651ae92e35a2a9724682a4.md)
 
-### Loops
+### Loops (Βρόχοι)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/el/content/df/30/14ef8aaf6ab643280e19f81582cf43947dc3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/loops/about.md)): [Latest](../../../locales/el/content/5b/94/b72531174fa28b51809422871d2bb0a8f5a9.md)
   - [`c552c62875`](../../../locales/el/content/c5/52/c628751a0d35b39df95be3d18a190ce9a4b9.md)
 
-### Namespaces
+### Namespaces (Χώροι ονομάτων)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/introduction.md)): [Latest](../../../locales/el/content/11/e1/cfb77aabe5801ceaa965bd493e6928b14e1d.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/namespaces/about.md)): [Latest](../../../locales/el/content/e3/52/b4609da70f1b6f605dffa8ec05c5b79be9e3.md)
 
-### Network I/O
+### Network I/O (Δικτυακή Είσοδος/Έξοδος)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/introduction.md)): [Latest](../../../locales/el/content/62/f6/da4fe5fb2b709e45ffc1c84721995cbc959c.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/network-io/about.md)): [Latest](../../../locales/el/content/d6/6e/0847be61439523a696b806f21a660356223d.md)
 
-### Numbers
+### Numbers (Αριθμοί)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/el/content/bd/b6/bf73561f5e985d43bc573740ccfd77ae85fd.md)
   - [`2e55454743`](../../../locales/el/content/2e/55/45474362651ab4a55e6046e66d462c11a3c3.md)
@@ -1230,7 +1236,7 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`9e6f385e63`](../../../locales/el/content/9e/6f/385e63fbdb9a3f538a9ab42f11163ad5469f.md)
   - [`931dc2c5e2`](../../../locales/el/content/93/1d/c2c5e25b27044392cedf29a8892e0a1cabed.md)
 
-### Procedures
+### Procedures (Διαδικασίες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/procedures/introduction.md)): [Latest](../../../locales/el/content/5e/b2/c66a1debd51b87df995bf6dfd08a2b37b535.md)
   - [`6319b46e90`](../../../locales/el/content/63/19/b46e90c21434552598d3b70745fab9ebc86c.md)
@@ -1240,7 +1246,7 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`ffbe7db41e`](../../../locales/el/content/ff/be/7db41e9217ddb8c85d1bd04cbd5ca9a96d5e.md)
   - [`19364b22d7`](../../../locales/el/content/19/36/4b22d7f4b63b8cd025ce29ee0f7fc3ba2b74.md)
 
-### Quoting and Substitution
+### Quoting and Substitution (Εισαγωγικά και αντικατάσταση)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/quoting-and-substitution/introduction.md)): [Latest](../../../locales/el/content/33/27/3a46c672c1a43f8d8e6c4ba5e1fde9a8282b.md)
   - [`e970a033f2`](../../../locales/el/content/e9/70/a033f21f88a3a52efbe09a7c2a1e4c50b7e6.md)
@@ -1249,90 +1255,90 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`469d7665a1`](../../../locales/el/content/46/9d/7665a1bcdd8147a43e4aa031fc6f09e3450b.md)
   - [`b213e7f9b5`](../../../locales/el/content/b2/13/e7f9b5b7b9b284f3186d434a8f05b8982358.md)
 
-### Regular Expressions
+### Regular Expressions (Κανονικές εκφράσεις)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/introduction.md)): [Latest](../../../locales/el/content/7a/96/4656bff439adc7ccc681d5a307b31a61ff18.md)
   - [`f4164f7eae`](../../../locales/el/content/f4/16/4f7eaefc247a611c4723f258e4a0407d94f0.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/regular-expressions/about.md)): [Latest](../../../locales/el/content/00/89/e4fb7d9db440512e649e177777e47784f505.md)
   - [`8dd1fdc026`](../../../locales/el/content/8d/d1/fdc026cc355780f2a0ff809751dacec81c03.md)
 
-### String Comparison
+### String Comparison (Σύγκριση συμβολοσειρών)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/introduction.md)): [Latest](../../../locales/el/content/a3/4c/4fe8145515d07fe4e33cee9b4d008cc4d69c.md)
   - [`dc7194dc53`](../../../locales/el/content/dc/71/94dc5323d9e72ead9da3268a5337a0e16f52.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-comparison/about.md)): [Latest](../../../locales/el/content/12/21/b6ccee15412d1985940d20b62486271f5dff.md)
   - [`232c3c1e2a`](../../../locales/el/content/23/2c/3c1e2a6302b07c39c61865dfe4ede7e12d60.md)
 
-### String Formatting
+### String Formatting (Μορφοποίηση συμβολοσειρών)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/el/content/1f/3d/f93265efec3d9847aa4309150089ea59ba03.md)
   - [`1caa7872d9`](../../../locales/el/content/1c/aa/7872d95691ccd68e97ab33fcc89b7f80037e.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/el/content/91/cc/22b53c83193d9c6fc4307843fc824285b87b.md)
   - [`869cc51248`](../../../locales/el/content/86/9c/c51248b17596632f481940ca334ca7b5c996.md)
 
-### Strings
+### Strings (Συμβολοσειρές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/el/content/ee/50/cad8480894663a9bfec8afb3141fcdb9ddd8.md)
   - [`a682245f44`](../../../locales/el/content/a6/82/245f44448680ee0752e2e032bf3fe54ae8f9.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings/about.md)): [Latest](../../../locales/el/content/e1/48/0ace6ac114d3ca2d90d94bf45033ff98d73e.md)
 
-### Strings and Lists
+### Strings and Lists (Συμβολοσειρές και λίστες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/introduction.md)): [Latest](../../../locales/el/content/2c/28/09fbdbe9d31092e9a03a73313bd0e3b602af.md)
   - [`bc58c6499f`](../../../locales/el/content/bc/58/c6499ffb7bd407d5f806371ed3899d463db3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/strings-and-lists/about.md)): [Latest](../../../locales/el/content/f3/b4/a37699ace99415e6981d937f71d852522e4c.md)
   - [`691a0b0bb8`](../../../locales/el/content/69/1a/0b0bb81100d6271cf7638912a0c95ad3bea7.md)
 
-### Substrings
+### Substrings (Υποσυμβολοσειρές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/introduction.md)): [Latest](../../../locales/el/content/d0/45/0a3627f4514c6d96971fdfab08d7b9c89b7b.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/substrings/about.md)): [Latest](../../../locales/el/content/2a/59/9119dd4b27a727d7f21a49179b42f347b2f4.md)
   - [`3719525aea`](../../../locales/el/content/37/19/525aeae5d114ca92a026fed31698eba5f175.md)
 
-### TclOO Basics
+### TclOO Basics (Τα βασικά του TclOO)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/el/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/el/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
-### TclOO Inheritance and Mixins
+### TclOO Inheritance and Mixins (Κληρονομικότητα και mixins στο TclOO)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/el/content/ea/70/0c43d64827d1b41a75a1eae9d757e589b113.md)
   - [`ab4010cd75`](../../../locales/el/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/el/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
 
-### TclOO State and Encapsulation
+### TclOO State and Encapsulation (Κατάσταση και ενθυλάκωση στο TclOO)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/el/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)
   - [`dfa8599eb5`](../../../locales/el/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/el/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
 
-### Time and Dates
+### Time and Dates (Χρόνος και Ημερομηνίες)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/introduction.md)): [Latest](../../../locales/el/content/70/58/ad52ffb7c921f096c10673a3d82caee1f101.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/time-and-dates/about.md)): [Latest](../../../locales/el/content/43/41/5e4fc8760d327b98aa972287bde8b77386e6.md)
 
-### Uplevel and Control Structures
+### Uplevel and Control Structures (\`uplevel\` και δομές ελέγχου)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/introduction.md)): [Latest](../../../locales/el/content/16/60/ab636d7463ff11cbd2b6ec261cf7174406c8.md)
   - [`8b75575959`](../../../locales/el/content/8b/75/575959a9f58289d6571c97639e7949087271.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/uplevel-and-control-structures/about.md)): [Latest](../../../locales/el/content/18/7c/305f9d46acaa1a1873f6e5f396eb0aacded4.md)
   - [`fc79db81fc`](../../../locales/el/content/fc/79/db81fc5641f8677edcf1d66f78fa74a1c375.md)
 
-### Variable Scope
+### Variable Scope (Εμβέλεια μεταβλητής)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/el/content/76/e2/838d054530e8e1c15570507ff4267c77fd08.md)
   - [`b7aca6ec62`](../../../locales/el/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/el/content/e5/6f/024b5ebba301edd48ec643964a872ac0165a.md)
   - [`88c9f54993`](../../../locales/el/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
 
-### Variables
+### Variables (Μεταβλητές)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/el/content/11/fc/5fe27612cea1a9cbddc90865a8b94c290e84.md)
   - [`712d9ae01a`](../../../locales/el/content/71/2d/9ae01afef54fdcc74952181423dfa12cbcb2.md)
 - `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variables/about.md)): [Latest](../../../locales/el/content/54/11/2a4085aab961db4c224e50ef76fdf2a647ee.md)
   - [`03da5faf4b`](../../../locales/el/content/03/da/5faf4bdae09128615bffdf62ab7b14cd79b4.md)
 
-### Virtual Channels
+### Virtual Channels (Εικονικά Κανάλια)
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/virtual-channels/introduction.md)): [Latest](../../../locales/el/content/e3/9f/a2f5cac98187ca261aa4fe319d33a861b975.md)
   - [`f9ea043593`](../../../locales/el/content/f9/ea/043593b1bb44ef893ee0f38ef1f5dc772193.md)
@@ -1346,7 +1352,7 @@ This page is generated from [the index](../../json/el/tcl.json) by `scripts/buil
   - [`6baa819b0d`](../../../locales/el/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
   - [`e69de29bb2`](../../../locales/el/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
-### History of Tcl and 'Everything Is a String'
+### History of Tcl and 'Everything Is a String' (Ιστορία της Tcl και "Όλα είναι συμβολοσειρές")
 
 - `HISTORY.md` ([English](https://github.com/exercism/tcl/blob/main/docs/HISTORY.md)): [Latest](../../../locales/el/content/74/37/3430e71afb6524a9714b4537dfc475a6083b.md)
   - [`b5152a43c8`](../../../locales/el/content/b5/15/2a43c86337ec78c332ad030d2ba6f98f896d.md)

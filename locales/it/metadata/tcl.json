@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "Crea coroutine con stato che distribuiscono biglietti e generatori con più argomenti usando coroutine, yield, yieldto e info coroutine.",
   "exercise:middleware-chain:blurb": "Componi servizi TclOO usando l'ereditarietà delle superclassi, la delega con next, i mixin, i filtri, oo::abstract e oo::singleton.",
   "exercise:kv-store-server:blurb": "Crea un server e un client key-value TCP in loopback guidati da eventi usando socket, chan configure, chan event e vwait.",
-  "exercise:pipeline-runner:blurb": "Esegui comandi esterni con exec, gestisci pipeline di comandi in streaming con open, ispeziona le variabili globali della CLI e gestisci i PID in background con tcl::process."
+  "exercise:pipeline-runner:blurb": "Esegui comandi esterni con exec, gestisci pipeline di comandi in streaming con open, ispeziona le variabili globali della CLI e gestisci i PID in background con tcl::process.",
+  "exercise:lasagna:name": "Le deliziose lasagne di Lucian",
+  "exercise:lasagna:blurb": "Impara le basi di Tcl seguendo una ricetta per cucinare una lasagna."
 }

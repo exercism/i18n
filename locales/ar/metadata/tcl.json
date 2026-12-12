@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "ابنِ روتينات مشتركة ذات حالة لموزّع التذاكر ومولّدات متعددة الوسائط باستخدام `coroutine` و`yield` و`yieldto` و`info coroutine`.",
   "exercise:middleware-chain:blurb": "ركّب خدمات TclOO باستخدام الوراثة من الصنف الأعلى، والتفويض عبر `next`، والخلائط، والمرشّحات، و`oo::abstract`، و`oo::singleton`.",
   "exercise:kv-store-server:blurb": "ابنِ خادمًا وعميلًا لمخزن مفتاح-قيمة عبر TCP على واجهة الاسترجاع المحلية، يعملان بالأحداث، باستخدام `socket` و`chan configure` و`chan event` و`vwait`.",
-  "exercise:pipeline-runner:blurb": "شغّل أوامر خارجية باستخدام `exec`، وبثّ خطوط أنابيب الأوامر باستخدام `open`، وافحص المتغيرات العامة لواجهة سطر الأوامر، وأدِر معرّفات العمليات الخلفية باستخدام `tcl::process`."
+  "exercise:pipeline-runner:blurb": "شغّل أوامر خارجية باستخدام `exec`، وبثّ خطوط أنابيب الأوامر باستخدام `open`، وافحص المتغيرات العامة لواجهة سطر الأوامر، وأدِر معرّفات العمليات الخلفية باستخدام `tcl::process`.",
+  "exercise:lasagna:name": "لازانيا لوسيان الشهية",
+  "exercise:lasagna:blurb": "تعلّم أساسيات Tcl باتباع وصفة لطهي اللازانيا."
 }

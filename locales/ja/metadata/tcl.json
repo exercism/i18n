@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "`coroutine`、`yield`、`yieldto`、`info coroutine`を使って、状態を持つ整理券発行のコルーチンと、複数の引数を受け取るジェネレーターを作ります。",
   "exercise:middleware-chain:blurb": "スーパークラスの継承、`next`による委譲、ミックスイン、フィルター、`oo::abstract`、`oo::singleton`を使って、TclOOのサービスを組み立てます。",
   "exercise:kv-store-server:blurb": "`socket`、`chan configure`、`chan event`、`vwait`を使って、イベント駆動のループバックTCPキー・バリューサーバーとクライアントを作ります。",
-  "exercise:pipeline-runner:blurb": "`exec`で外部コマンドを実行し、`open`でコマンドパイプラインをストリームし、CLIのグローバル変数を調べ、`tcl::process`でバックグラウンドのPIDを管理します。"
+  "exercise:pipeline-runner:blurb": "`exec`で外部コマンドを実行し、`open`でコマンドパイプラインをストリームし、CLIのグローバル変数を調べ、`tcl::process`でバックグラウンドのPIDを管理します。",
+  "exercise:lasagna:name": "ルシアンの絶品ラザニア",
+  "exercise:lasagna:blurb": "ラザニアを作るレシピに沿って、Tclの基本を学びましょう。"
 }

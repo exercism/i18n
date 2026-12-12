@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "Створюйте корутини зі станом, що видають талони, і генератори з кількома аргументами за допомогою coroutine, yield, yieldto і info coroutine.",
   "exercise:middleware-chain:blurb": "Компонуйте сервіси TclOO за допомогою наслідування від суперкласу, делегування next, міксинів, фільтрів, oo::abstract і oo::singleton.",
   "exercise:kv-store-server:blurb": "Створіть керований подіями TCP-сервер і клієнт для пар ключ-значення через loopback за допомогою socket, chan configure, chan event і vwait.",
-  "exercise:pipeline-runner:blurb": "Запускайте зовнішні команди за допомогою exec, передавайте конвеєри команд потоком через open, переглядайте глобальні змінні CLI й керуйте фоновими PID за допомогою tcl::process."
+  "exercise:pipeline-runner:blurb": "Запускайте зовнішні команди за допомогою exec, передавайте конвеєри команд потоком через open, переглядайте глобальні змінні CLI й керуйте фоновими PID за допомогою tcl::process.",
+  "exercise:lasagna:name": "Смачнюща лазанья Люсіана",
+  "exercise:lasagna:blurb": "Вивчіть основи Tcl, готуючи лазанью за рецептом."
 }

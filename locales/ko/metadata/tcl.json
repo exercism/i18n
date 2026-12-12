@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "coroutine, yield, yieldto, info coroutine을 사용해 상태를 가진 번호표 발급 코루틴과 여러 인자를 받는 생성기를 만들어요.",
   "exercise:middleware-chain:blurb": "슈퍼클래스 상속, next 위임, 믹스인, 필터, oo::abstract, oo::singleton을 사용해 TclOO 서비스를 구성해요.",
   "exercise:kv-store-server:blurb": "socket, chan configure, chan event, vwait를 사용해 이벤트 기반 루프백 TCP 키-값 서버와 클라이언트를 만들어요.",
-  "exercise:pipeline-runner:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 전역을 검사하고, tcl::process로 백그라운드 PID를 관리해요."
+  "exercise:pipeline-runner:blurb": "exec로 외부 명령을 실행하고, open으로 명령 파이프라인을 스트리밍하며, CLI 전역을 검사하고, tcl::process로 백그라운드 PID를 관리해요.",
+  "exercise:lasagna:name": "루시안의 맛있는 라자냐",
+  "exercise:lasagna:blurb": "라자냐를 만드는 레시피를 따라 하면서 Tcl의 기초를 배워요."
 }

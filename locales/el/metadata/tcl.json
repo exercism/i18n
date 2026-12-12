@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "Κατασκεύασε συνρουτίνες με κατάσταση για μηχάνημα έκδοσης εισιτηρίων και γεννήτριες πολλαπλών ορισμάτων χρησιμοποιώντας coroutine, yield, yieldto και info coroutine.",
   "exercise:middleware-chain:blurb": "Σύνθεσε υπηρεσίες TclOO χρησιμοποιώντας κληρονομικότητα από υπερκλάση, ανάθεση μέσω next, mixins, φίλτρα, oo::abstract και oo::singleton.",
   "exercise:kv-store-server:blurb": "Κατασκεύασε έναν διακομιστή και έναν πελάτη key-value με loopback TCP που καθοδηγούνται από συμβάντα, χρησιμοποιώντας socket, chan configure, chan event και vwait.",
-  "exercise:pipeline-runner:blurb": "Εκτέλεσε εξωτερικές εντολές με exec, μετέφερε σε ροή σωληνώσεις εντολών με open, εξέτασε καθολικές μεταβλητές CLI και διαχειρίσου PIDs στο παρασκήνιο με tcl::process."
+  "exercise:pipeline-runner:blurb": "Εκτέλεσε εξωτερικές εντολές με exec, μετέφερε σε ροή σωληνώσεις εντολών με open, εξέτασε καθολικές μεταβλητές CLI και διαχειρίσου PIDs στο παρασκήνιο με tcl::process.",
+  "exercise:lasagna:name": "Τα λαχταριστά λαζάνια του Lucian",
+  "exercise:lasagna:blurb": "Μάθε τα βασικά της Tcl ακολουθώντας μια συνταγή για να μαγειρέψεις λαζάνια."
 }

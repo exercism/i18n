@@ -568,5 +568,7 @@
   "exercise:uri-inspector:blurb": "Keresd meg az URI-határolókat a string first és a string last paranccsal, cseréld le a szegmenseket a string replace, és szúrj be szöveget a string insert parancs segítségével.",
   "exercise:log-line-sanitizer:blurb": "Bontsd fel a tagolt naplósorokat listákra, tisztítsd meg a tokeneket a string map paranccsal, és fűzd össze a normalizált kimenetet.",
   "exercise:logs-logs-logs:blurb": "Tanuld meg formázni és feldolgozni a strukturált szöveget a format és a scan paranccsal, valamint csomagolni és kicsomagolni a kompakt bináris fejléceket a binary format és a binary scan segítségével.",
-  "exercise:booking-up-for-beauty:blurb": "Tanuld meg feldolgozni, formázni és eltolni az időpontok időbélyegeit és időzónáit a Tcl clock parancsával."
+  "exercise:booking-up-for-beauty:blurb": "Tanuld meg feldolgozni, formázni és eltolni az időpontok időbélyegeit és időzónáit a Tcl clock parancsával.",
+  "exercise:lasagna:name": "Lucian ínycsiklandó lasagnéja",
+  "exercise:lasagna:blurb": "Ismerd meg a Tcl alapjait, miközben egy recept alapján lasagne-t készítesz."
 }

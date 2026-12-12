@@ -568,5 +568,7 @@
   "exercise:uri-inspector:blurb": "Localiza delimitadores de URI com string first e string last, junta segmentos com string replace e insere texto com string insert.",
   "exercise:log-line-sanitizer:blurb": "Divide linhas de registo delimitadas em listas, sanitiza os tokens com string map e junta a saída normalizada.",
   "exercise:logs-logs-logs:blurb": "Aprende a formatar e a analisar texto estruturado com format e scan, e a empacotar ou desempacotar cabeçalhos binários compactos com binary format e binary scan.",
-  "exercise:booking-up-for-beauty:blurb": "Aprende a analisar, formatar e deslocar as datas e horas das marcações e os fusos horários usando o comando clock do Tcl."
+  "exercise:booking-up-for-beauty:blurb": "Aprende a analisar, formatar e deslocar as datas e horas das marcações e os fusos horários usando o comando clock do Tcl.",
+  "exercise:lasagna:name": "A lasanha deliciosa do Lucian",
+  "exercise:lasagna:blurb": "Aprende o básico de Tcl seguindo uma receita para cozinhar uma lasanha."
 }

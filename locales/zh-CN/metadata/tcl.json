@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "使用 coroutine、yield、yieldto 和 info coroutine 构建有状态的取号机协程和多参数生成器。",
   "exercise:middleware-chain:blurb": "使用超类继承、next 委托、mixin、过滤器、oo::abstract 和 oo::singleton 组合 TclOO 服务。",
   "exercise:kv-store-server:blurb": "使用 socket、chan configure、chan event 和 vwait 构建事件驱动的回环 TCP 键值服务器和客户端。",
-  "exercise:pipeline-runner:blurb": "用 exec 运行外部命令，用 open 以流式方式处理命令管道，检查 CLI 全局变量，并用 tcl::process 管理后台 PID。"
+  "exercise:pipeline-runner:blurb": "用 exec 运行外部命令，用 open 以流式方式处理命令管道，检查 CLI 全局变量，并用 tcl::process 管理后台 PID。",
+  "exercise:lasagna:name": "Lucian 的美味千层面",
+  "exercise:lasagna:blurb": "跟着做千层面的食谱，学习 Tcl 的基础知识。"
 }

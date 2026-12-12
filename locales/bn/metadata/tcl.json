@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "coroutine, yield, yieldto আর info coroutine ব্যবহার করে স্টেটফুল টিকিট-ডিসপেনসার কোরুটিন ও মাল্টি-আর্গুমেন্ট জেনারেটর তৈরি করুন।",
   "exercise:middleware-chain:blurb": "সুপারক্লাস ইনহেরিট্যান্স, next ডেলিগেশন, মিক্সিন, ফিল্টার, oo::abstract আর oo::singleton ব্যবহার করে TclOO সার্ভিস কম্পোজ করুন।",
   "exercise:kv-store-server:blurb": "socket, chan configure, chan event আর vwait ব্যবহার করে একটি ইভেন্ট-ড্রিভেন লুপব্যাক TCP কী (key)-ভ্যালু সার্ভার ও ক্লায়েন্ট তৈরি করুন।",
-  "exercise:pipeline-runner:blurb": "exec দিয়ে এক্সটার্নাল কমান্ড রান করুন, open দিয়ে কমান্ড পাইপলাইন স্ট্রিম করুন, CLI গ্লোবালগুলো পরীক্ষা করুন আর tcl::process দিয়ে ব্যাকগ্রাউন্ড PID ম্যানেজ করুন।"
+  "exercise:pipeline-runner:blurb": "exec দিয়ে এক্সটার্নাল কমান্ড রান করুন, open দিয়ে কমান্ড পাইপলাইন স্ট্রিম করুন, CLI গ্লোবালগুলো পরীক্ষা করুন আর tcl::process দিয়ে ব্যাকগ্রাউন্ড PID ম্যানেজ করুন।",
+  "exercise:lasagna:name": "লুসিয়ানের সুস্বাদু লাসাগনা",
+  "exercise:lasagna:blurb": "লাসাগনা রান্নার একটি রেসিপি অনুসরণ করে Tcl-এর মৌলিক বিষয়গুলো শিখুন।"
 }

@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "使用`coroutine`、`yield`、`yieldto`和`info coroutine`建立帶有狀態的號碼牌發放器協程與多引數產生器。",
   "exercise:middleware-chain:blurb": "使用父類別繼承、`next`委派、mixin、filter、`oo::abstract`和`oo::singleton`組合出 TclOO 服務。",
   "exercise:kv-store-server:blurb": "使用`socket`、`chan configure`、`chan event`和`vwait`，建立事件驅動的迴路 TCP 鍵值伺服器與用戶端。",
-  "exercise:pipeline-runner:blurb": "用`exec`執行外部指令、用`open`串流指令管線、檢視 CLI 的全域變數，並以`tcl::process`管理背景 PID。"
+  "exercise:pipeline-runner:blurb": "用`exec`執行外部指令、用`open`串流指令管線、檢視 CLI 的全域變數，並以`tcl::process`管理背景 PID。",
+  "exercise:lasagna:name": "Lucian 的美味千層麵",
+  "exercise:lasagna:blurb": "跟著食譜做千層麵，學習 Tcl 的基礎。"
 }

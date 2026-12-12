@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "coroutine, yield, yieldto और info coroutine का उपयोग करके स्थिति बनाए रखने वाले टिकट-डिस्पेंसर कोरूटीन और कई आर्गुमेंट वाले जनरेटर बनाइए।",
   "exercise:middleware-chain:blurb": "superclass इनहेरिटेंस, next डेलिगेशन, mixins, filters, oo::abstract और oo::singleton का उपयोग करके TclOO सर्विस बनाइए।",
   "exercise:kv-store-server:blurb": "socket, chan configure, chan event और vwait का उपयोग करके इवेंट-ड्रिवन लूपबैक TCP की-वैल्यू सर्वर और क्लाइंट बनाइए।",
-  "exercise:pipeline-runner:blurb": "exec से बाहरी कमांड चलाइए, open से कमांड पाइपलाइन स्ट्रीम कीजिए, CLI ग्लोबल देखिए, और tcl::process से बैकग्राउंड PID संभालिए।"
+  "exercise:pipeline-runner:blurb": "exec से बाहरी कमांड चलाइए, open से कमांड पाइपलाइन स्ट्रीम कीजिए, CLI ग्लोबल देखिए, और tcl::process से बैकग्राउंड PID संभालिए।",
+  "exercise:lasagna:name": "लूशियन की स्वादिष्ट लसानिया",
+  "exercise:lasagna:blurb": "लज़ान्या पकाने की रेसिपी का पालन करते हुए Tcl की बुनियादी बातें सीखिए।"
 }

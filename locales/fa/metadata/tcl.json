@@ -568,5 +568,7 @@
   "exercise:take-a-number:blurb": "کوروتین‌های حالت‌مندِ توزیع‌کننده‌ی بلیت و مولدهای چندآرگومانی را با `coroutine`، `yield`، `yieldto` و `info coroutine` بسازید.",
   "exercise:middleware-chain:blurb": "سرویس‌های TclOO را با وراثت ابرکلاس، واگذاری `next`، میکسین‌ها، فیلترها، `oo::abstract` و `oo::singleton` ترکیب کنید.",
   "exercise:kv-store-server:blurb": "یک سرور و کلاینت کلید-مقدار TCP لوپ‌بکِ رویدادمحور با `socket`، `chan configure`، `chan event` و `vwait` بسازید.",
-  "exercise:pipeline-runner:blurb": "دستورهای خارجی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، متغیرهای سراسری CLI را بررسی کنید و PIDهای پس‌زمینه را با `tcl::process` مدیریت کنید."
+  "exercise:pipeline-runner:blurb": "دستورهای خارجی را با `exec` اجرا کنید، خط لوله‌های دستور را با `open` جریان دهید، متغیرهای سراسری CLI را بررسی کنید و PIDهای پس‌زمینه را با `tcl::process` مدیریت کنید.",
+  "exercise:lasagna:name": "لازانیای لذیذ لوسیان",
+  "exercise:lasagna:blurb": "با دنبال کردن دستور پخت یک لازانیا، اصول اولیه‌ی Tcl را یاد بگیرید."
 }
