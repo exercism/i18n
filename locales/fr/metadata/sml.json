@@ -255,7 +255,7 @@
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:palindrome-products:blurb": "Détecte les produits palindromes dans un intervalle donné.",
   "exercise:palindrome-products:source": "Problème 4 de Project Euler",
-  "exercise:piecing-it-together:blurb": "Complète les détails manquants d'un puzzle à partir de données partielles",
+  "exercise:piecing-it-together:blurb": "Complète les détails manquants d'un puzzle à partir de données partielles.",
   "exercise:piecing-it-together:source": "atk venait de commencer un nouveau puzzle de 1000 pièces quand cette idée lui est venue",
   "exercise:rail-fence-cipher:blurb": "Implémente l'encodage et le décodage du chiffre des rails.",
   "exercise:rail-fence-cipher:source": "Wikipedia",

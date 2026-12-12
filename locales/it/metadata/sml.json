@@ -231,7 +231,7 @@
   "exercise:food-chain:source": "Wikipedia",
   "exercise:game-of-life:blurb": "Implementa il gioco della vita di Conway.",
   "exercise:game-of-life:source": "Wikipedia",
-  "exercise:killer-sudoku-helper:blurb": "Scrivi uno strumento che semplifica la risoluzione dei Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Scrivi uno strumento che semplifica la risoluzione dei Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Creato da Sascha Mann, Jeremy Walker e BethanyG per la traccia Julia su Exercism.",
   "exercise:knapsack:blurb": "Dato uno zaino che può portare solo un certo peso, determina quali oggetti mettere nello zaino per massimizzare il loro valore complessivo.",
   "exercise:knapsack:source": "Wikipedia",

@@ -255,7 +255,7 @@
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:palindrome-products:blurb": "Знайдіть паліндромні добутки в заданому діапазоні.",
   "exercise:palindrome-products:source": "Задача 4 з Project Euler",
-  "exercise:piecing-it-together:blurb": "Доповніть відсутні деталі пазла за частковими даними",
+  "exercise:piecing-it-together:blurb": "Доповніть відсутні деталі пазла за частковими даними.",
   "exercise:piecing-it-together:source": "atk саме взявся за черговий пазл на 1000 деталей, коли його осяяла ця ідея",
   "exercise:rail-fence-cipher:blurb": "Реалізувати кодування та декодування для шифру паркану.",
   "exercise:rail-fence-cipher:source": "Wikipedia",

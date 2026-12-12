@@ -259,7 +259,7 @@
   "exercise:piecing-it-together:source": "atkが新たに1000ピースのジグソーパズルを始めたとき、このアイデアが浮かびました。",
   "exercise:rail-fence-cipher:blurb": "レールフェンス暗号のエンコードとデコードを実装します。",
   "exercise:rail-fence-cipher:source": "Wikipedia",
-  "exercise:book-store:blurb": "人気の5冊シリーズの本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
+  "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:dominoes:blurb": "ドミノの連鎖を作ります。",
   "exercise:grade-school:blurb": "生徒の名前とその生徒がいる学年をもとに、学校の名簿を作成します。",
