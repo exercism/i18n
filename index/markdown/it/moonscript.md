@@ -102,7 +102,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 ### Complex Numbers (Numeri complessi)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/it/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
-- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/it/content/22/e8/a2fff1c3e9b917201533a5b1adfed3dbb855.md)
+- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/it/content/9e/c6/a27806d6eec37db6e70c318ef6a095189ae7.md)
+  - [`22e8a2fff1`](../../../locales/it/content/22/e8/a2fff1c3e9b917201533a5b1adfed3dbb855.md)
 
 ### Connect (Collega)
 
@@ -286,7 +287,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 ### Meetup (Incontri)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/it/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
-- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/meetup/.docs/instructions.append.md)): [Latest](../../../locales/it/content/f6/55/0e09822da37e2e0f91bf4537afec112b4998.md)
+- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/meetup/.docs/instructions.append.md)): [Latest](../../../locales/it/content/b9/87/443c680ebd2ec34b71853192947d0331a1d4.md)
+  - [`f6550e0982`](../../../locales/it/content/f6/55/0e09822da37e2e0f91bf4537afec112b4998.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/it/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Micro Blog (Micro blog)
@@ -416,7 +418,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/it/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/reverse-string/.docs/introduction.md)): [Latest](../../../locales/it/content/02/23/3e0755e8aa76ba1fa8d6f7f05ae17ff9cc70.md)
-- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/reverse-string/.docs/hints.md)): [Latest](../../../locales/it/content/be/17/022309ddbd876175486028f3d4d595f354c6.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/reverse-string/.docs/hints.md)): [Latest](../../../locales/it/content/5e/d3/b6fe88d2a3ec3fbbd5358318bb99581e9762.md)
+  - [`be17022309`](../../../locales/it/content/be/17/022309ddbd876175486028f3d4d595f354c6.md)
 
 ### RNA Transcription (Trascrizione dell'RNA)
 
@@ -485,7 +488,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 ### Series (Serie)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/series/.docs/instructions.md)): [Latest](../../../locales/it/content/fd/97/a6706a66b377147ae91d1495db35a1b291e8.md)
-- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/series/.docs/instructions.append.md)): [Latest](../../../locales/it/content/e9/e5/c7bf305b55e2c1de03431ab5464698a1a8a9.md)
+- `instructions.append.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/series/.docs/instructions.append.md)): [Latest](../../../locales/it/content/20/d5/277882d78a015d9a19a92418f543df6c977d.md)
+  - [`e9e5c7bf30`](../../../locales/it/content/e9/e5/c7bf305b55e2c1de03431ab5464698a1a8a9.md)
 
 ### SGF Parsing (Parsing di SGF)
 
