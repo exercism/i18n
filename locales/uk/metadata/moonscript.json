@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon Utilities",
   "concept:moon-utilities:blurb": "Ознайоммося з допоміжними функціями модуля moon у MoonScript: перевірки типу й екземпляра, fold, copy, defaultbl і міксини.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Вивчімо допоміжні засоби List, Set і tablex бібліотеки Penlight для роботи з послідовностями, наборами значень і таблицями."
+  "concept:penlight:blurb": "Вивчімо допоміжні засоби List, Set і tablex бібліотеки Penlight для роботи з послідовностями, наборами значень і таблицями.",
+  "concept:re-parsing:name": "Синтаксичний аналіз за допомогою re",
+  "concept:re-parsing:blurb": "Навчімося аналізувати текст за допомогою модуля re: граматики, записані як текст, упорядкований вибір, предикати, рекурсивні правила й захоплення."
 }

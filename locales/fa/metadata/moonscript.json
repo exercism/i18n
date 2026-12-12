@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "ابزارهای Moon",
   "concept:moon-utilities:blurb": "توابع کمکی ماژول `moon` در MoonScript را یاد بگیرید: بررسی نوع و نمونه، `fold`، `copy`، `defaultbl` و میکسین‌ها.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "با ابزارهای کمکی List، Set و tablex در Penlight برای کار با دنباله‌ها، مجموعه‌های مقادیر و جدول‌ها آشنا شوید."
+  "concept:penlight:blurb": "با ابزارهای کمکی List، Set و tablex در Penlight برای کار با دنباله‌ها، مجموعه‌های مقادیر و جدول‌ها آشنا شوید.",
+  "concept:re-parsing:name": "تجزیه با re",
+  "concept:re-parsing:blurb": "تجزیه‌ی متن را با ماژول re یاد بگیرید: گرامرهایی که به‌صورت متن نوشته می‌شوند، انتخاب ترتیبی، گزاره‌ها، قواعد بازگشتی و گروه‌های ثبت‌شده."
 }

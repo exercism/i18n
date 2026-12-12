@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon 유틸리티",
   "concept:moon-utilities:blurb": "MoonScript의 moon 모듈에 있는 도우미 함수인 타입 검사, 인스턴스 검사, fold, copy, defaultbl, 믹스인을 배워봐요.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Penlight의 List, Set, tablex 도우미로 시퀀스, 값의 모음, 테이블을 다루는 방법을 배워요."
+  "concept:penlight:blurb": "Penlight의 List, Set, tablex 도우미로 시퀀스, 값의 모음, 테이블을 다루는 방법을 배워요.",
+  "concept:re-parsing:name": "re로 파싱하기",
+  "concept:re-parsing:blurb": "re 모듈로 텍스트를 파싱하는 방법을 배워요: 문법을 텍스트로 작성하고, 순서 있는 선택, 술어, 재귀 규칙, 캡처를 다뤄요."
 }

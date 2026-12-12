@@ -718,6 +718,11 @@ This page is generated from [the index](../../json/ko/moonscript.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ko/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/ko/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
 
+### Parsing with re (re로 파싱하기)
+
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/re-parsing/introduction.md)): [Latest](../../../locales/ko/content/db/45/102c04be70dd79e3ef6a27ac20c94ebbf800.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/re-parsing/about.md)): [Latest](../../../locales/ko/content/c6/9b/779d45fba844f1c0c7fab0b3869debed6fbb.md)
+
 ### Penlight
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/introduction.md)): [Latest](../../../locales/ko/content/00/f9/5950326d54f90a3b56ed644b97c77d4dcd58.md)

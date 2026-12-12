@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "أدوات Moon",
   "concept:moon-utilities:blurb": "تعرّف على الدوال المساعدة في وحدة `moon` من MoonScript: فحوصات النوع والمثيل، و`fold`، و`copy`، و`defaultbl`، والمزيجات.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "تعلّم أدوات List وSet وtablex في Penlight للتعامل مع المتتاليات ومجموعات القيم والجداول."
+  "concept:penlight:blurb": "تعلّم أدوات List وSet وtablex في Penlight للتعامل مع المتتاليات ومجموعات القيم والجداول.",
+  "concept:re-parsing:name": "التحليل باستخدام re",
+  "concept:re-parsing:blurb": "تعلّم تحليل النصوص باستخدام وحدة re: قواعد مكتوبة كنص، واختيار مرتّب، ومسندات، وقواعد عودية، وعمليات التقاط."
 }

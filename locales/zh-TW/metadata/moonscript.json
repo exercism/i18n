@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon 工具",
   "concept:moon-utilities:blurb": "認識 MoonScript 的 moon 模組中的輔助工具：型別與實例檢查、fold、copy、defaultbl 和 mixins。",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "學習 Penlight 的 List、Set 與 tablex 輔助工具，用來處理序列、值的集合和表格。"
+  "concept:penlight:blurb": "學習 Penlight 的 List、Set 與 tablex 輔助工具，用來處理序列、值的集合和表格。",
+  "concept:re-parsing:name": "使用 re 進行解析",
+  "concept:re-parsing:blurb": "學習使用 re 模組解析文字：以文字撰寫的文法、有序選擇、謂詞、遞迴規則與擷取。"
 }

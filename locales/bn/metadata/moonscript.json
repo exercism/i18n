@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon ইউটিলিটি",
   "concept:moon-utilities:blurb": "MoonScript-এর moon মডিউলের হেল্পারগুলো শিখুন: টাইপ ও ইনস্ট্যান্স চেক, fold, copy, defaultbl এবং মিক্সিন।",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "সিকোয়েন্স, মানের কালেকশন এবং টেবিল নিয়ে কাজ করার জন্য Penlight-এর List, Set ও tablex হেল্পারগুলি শিখুন।"
+  "concept:penlight:blurb": "সিকোয়েন্স, মানের কালেকশন এবং টেবিল নিয়ে কাজ করার জন্য Penlight-এর List, Set ও tablex হেল্পারগুলি শিখুন।",
+  "concept:re-parsing:name": "re দিয়ে পার্সিং",
+  "concept:re-parsing:blurb": "re মডিউল দিয়ে টেক্সট পার্স করা শিখুন: টেক্সট হিসেবে লেখা গ্রামার, অর্ডারড চয়েস, প্রেডিকেট, রিকার্সিভ রুল আর ক্যাপচার।"
 }

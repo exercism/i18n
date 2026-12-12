@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moonユーティリティ",
   "concept:moon-utilities:blurb": "MoonScriptの`moon`モジュールにあるヘルパー（型チェックとインスタンスチェック、`fold`、`copy`、`defaultbl`、ミックスイン）を学びます。",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Penlightの`List`、`Set`、`tablex`ヘルパーを使って、シーケンスや値の集まり、テーブルを扱う方法を学びます。"
+  "concept:penlight:blurb": "Penlightの`List`、`Set`、`tablex`ヘルパーを使って、シーケンスや値の集まり、テーブルを扱う方法を学びます。",
+  "concept:re-parsing:name": "`re`を使ったパース",
+  "concept:re-parsing:blurb": "テキストとして書く文法、順序付き選択、述語、再帰的な規則、キャプチャを通して、`re`モジュールでテキストをパースする方法を学びます。"
 }

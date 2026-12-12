@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon-Hilfsfunktionen",
   "concept:moon-utilities:blurb": "Lerne die Hilfsfunktionen im moon-Modul von MoonScript kennen: Typ- und Instanzprüfungen, fold, copy, defaultbl und Mixins.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Lerne die Helfer List, Set und tablex aus Penlight kennen, mit denen du mit Sequenzen, Sammlungen von Werten und Tabellen arbeitest."
+  "concept:penlight:blurb": "Lerne die Helfer List, Set und tablex aus Penlight kennen, mit denen du mit Sequenzen, Sammlungen von Werten und Tabellen arbeitest.",
+  "concept:re-parsing:name": "Parsen mit re",
+  "concept:re-parsing:blurb": "Lerne, Text mit dem re-Modul zu parsen: Grammatiken als Text, geordnete Auswahl, Prädikate, rekursive Regeln und erfasste Gruppen."
 }

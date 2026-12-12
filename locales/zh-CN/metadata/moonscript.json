@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon 工具",
   "concept:moon-utilities:blurb": "了解 MoonScript 的 moon 模块里提供的辅助函数：类型检查和实例检查、fold、copy、defaultbl 以及混入。",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "学习 Penlight 的 List、Set 和 tablex 辅助函数，用它们处理序列、值集合和表。"
+  "concept:penlight:blurb": "学习 Penlight 的 List、Set 和 tablex 辅助函数，用它们处理序列、值集合和表。",
+  "concept:re-parsing:name": "用 re 进行解析",
+  "concept:re-parsing:blurb": "学习用 re 模块解析文本：以文本形式写成的文法、有序选择、谓词、递归规则以及捕获。"
 }

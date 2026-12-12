@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Moon-segédeszközök",
   "concept:moon-utilities:blurb": "Ismerd meg a MoonScript moon moduljának segédfüggvényeit: típus- és példányellenőrzéseket, a fold, copy és defaultbl függvényt, valamint a mixineket.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Ismerd meg a Penlight List, Set és tablex segédmoduljait, amelyek segítenek a sorozatokkal, értékgyűjteményekkel és táblákkal való munkában."
+  "concept:penlight:blurb": "Ismerd meg a Penlight List, Set és tablex segédmoduljait, amelyek segítenek a sorozatokkal, értékgyűjteményekkel és táblákkal való munkában.",
+  "concept:re-parsing:name": "Elemzés re-rel",
+  "concept:re-parsing:blurb": "Tanuld meg, hogyan elemezz szöveget a re modullal: szövegként megírt nyelvtanok, sorrendezett választás, predikátumok, rekurzív szabályok és elfogások."
 }

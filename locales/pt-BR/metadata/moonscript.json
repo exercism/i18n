@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "Utilitários do Moon",
   "concept:moon-utilities:blurb": "Aprenda as funções auxiliares do módulo moon do MoonScript: verificações de tipo e de instância, fold, copy, defaultbl e mixins.",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Aprenda os utilitários List, Set e tablex do Penlight para trabalhar com sequências, coleções de valores e tabelas."
+  "concept:penlight:blurb": "Aprenda os utilitários List, Set e tablex do Penlight para trabalhar com sequências, coleções de valores e tabelas.",
+  "concept:re-parsing:name": "Análise de texto com re",
+  "concept:re-parsing:blurb": "Aprenda a analisar texto com o módulo re: gramáticas escritas como texto, escolha ordenada, predicados, regras recursivas e capturas."
 }

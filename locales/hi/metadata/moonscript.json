@@ -437,5 +437,7 @@
   "concept:moon-utilities:name": "मून यूटिलिटीज़",
   "concept:moon-utilities:blurb": "MoonScript के moon मॉड्यूल में मौजूद सहायक फंक्शन सीखिए: टाइप और इंस्टेंस की जाँच, fold, copy, defaultbl और मिक्सिन।",
   "concept:penlight:name": "Penlight",
-  "concept:penlight:blurb": "Penlight के List, Set और tablex हेल्पर से सीक्वेंस, वैल्यू के संग्रह और टेबल के साथ काम करना सीखिए।"
+  "concept:penlight:blurb": "Penlight के List, Set और tablex हेल्पर से सीक्वेंस, वैल्यू के संग्रह और टेबल के साथ काम करना सीखिए।",
+  "concept:re-parsing:name": "re से पार्सिंग",
+  "concept:re-parsing:blurb": "re मॉड्यूल की मदद से टेक्स्ट पार्स करना सीखिए: टेक्स्ट के रूप में लिखे गए व्याकरण, क्रमबद्ध विकल्प, प्रेडिकेट, रिकर्सिव नियम और कैप्चर।"
 }
