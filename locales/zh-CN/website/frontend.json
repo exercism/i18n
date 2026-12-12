@@ -3238,7 +3238,8 @@
     "posts": "帖子",
     "replyToThisThread": "回复这个话题",
     "locked": "这个话题已锁定",
-    "lockedForModerators": "这个话题已锁定，只有版主可以回复。"
+    "lockedForModerators": "这个话题已锁定，只有版主可以回复。",
+    "gone": "这个帖子已不存在"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "关注这个话题",

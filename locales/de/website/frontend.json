@@ -3087,7 +3087,8 @@
     "posts": "Beiträge",
     "replyToThisThread": "Auf diesen Thread antworten",
     "locked": "Dieser Thread ist gesperrt",
-    "lockedForModerators": "Dieser Thread ist gesperrt. Nur Moderierende können darauf antworten."
+    "lockedForModerators": "Dieser Thread ist gesperrt. Nur Moderierende können darauf antworten.",
+    "gone": "Dieser Thread ist nicht mehr verfügbar"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Diesen Thread beobachten",

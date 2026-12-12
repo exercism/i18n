@@ -3631,7 +3631,8 @@
     "posts": "Publicaciones",
     "replyToThisThread": "Responder a este hilo",
     "locked": "Este hilo está bloqueado",
-    "lockedForModerators": "Este hilo está bloqueado. Solo los moderadores pueden responder en él."
+    "lockedForModerators": "Este hilo está bloqueado. Solo los moderadores pueden responder en él.",
+    "gone": "Este hilo ya no está disponible"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Seguir este hilo",

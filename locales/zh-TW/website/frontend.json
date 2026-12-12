@@ -3165,7 +3165,8 @@
     "posts": "貼文",
     "replyToThisThread": "回覆這個討論串",
     "locked": "這個討論串已鎖定",
-    "lockedForModerators": "這個討論串已鎖定，只有版主可以回覆。"
+    "lockedForModerators": "這個討論串已鎖定，只有版主可以回覆。",
+    "gone": "這個討論串已不存在"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "關注這個討論串",

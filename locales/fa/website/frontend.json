@@ -3396,7 +3396,8 @@
     "posts": "نوشته‌ها",
     "replyToThisThread": "به این موضوع پاسخ دهید",
     "locked": "این موضوع قفل شده است",
-    "lockedForModerators": "این موضوع قفل شده است. فقط ناظم‌ها می‌توانند به آن پاسخ دهند."
+    "lockedForModerators": "این موضوع قفل شده است. فقط ناظم‌ها می‌توانند به آن پاسخ دهند.",
+    "gone": "این بحث دیگر در دسترس نیست"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "دنبال کردن این موضوع",

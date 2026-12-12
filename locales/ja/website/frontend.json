@@ -3395,7 +3395,8 @@
     "posts": "投稿",
     "replyToThisThread": "このスレッドに返信",
     "locked": "このスレッドはロックされています",
-    "lockedForModerators": "このスレッドはロックされています。返信できるのはモデレーターだけです。"
+    "lockedForModerators": "このスレッドはロックされています。返信できるのはモデレーターだけです。",
+    "gone": "このスレッドはもう利用できません"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "このスレッドをウォッチ",

@@ -3543,7 +3543,8 @@
     "posts": "पोस्ट",
     "replyToThisThread": "इस थ्रेड में जवाब दीजिए",
     "locked": "यह थ्रेड लॉक है",
-    "lockedForModerators": "यह थ्रेड लॉक है। इसका जवाब सिर्फ मॉडरेटर ही दे सकते हैं।"
+    "lockedForModerators": "यह थ्रेड लॉक है। इसका जवाब सिर्फ मॉडरेटर ही दे सकते हैं।",
+    "gone": "यह थ्रेड अब उपलब्ध नहीं है।"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "इस थ्रेड पर नज़र रखें",

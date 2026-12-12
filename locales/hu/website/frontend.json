@@ -3562,7 +3562,8 @@
     "posts": "Bejegyzések",
     "replyToThisThread": "Válasz ebben a témában",
     "locked": "Ez a téma zárolva van",
-    "lockedForModerators": "Ez a téma zárolva van. Csak a moderátorok válaszolhatnak rá."
+    "lockedForModerators": "Ez a téma zárolva van. Csak a moderátorok válaszolhatnak rá.",
+    "gone": "Ez a téma már nem érhető el"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Figyeld ezt a témát",

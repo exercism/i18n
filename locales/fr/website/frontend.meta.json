@@ -965,6 +965,7 @@
     "components/forum/thread/ThreadTimeline.tsx:startedIt": "ef75a976c5fc842eb6fee26744e5ae3d829d4018",
     "components/forum/thread/ThreadTimeline.tsx:threadStarted": "52f08698f08bd0c7ce1e89d16e704df829e18216",
     "components/forum/thread/ThreadView.tsx:deletedPost": "fcefbc8c6c140d6b39a0f9cc881119536bb142a7",
+    "components/forum/thread/ThreadView.tsx:gone": "a742a1cb9bfd9589ba4db6d133e3e23cd7380779",
     "components/forum/thread/ThreadView.tsx:locked": "740472bac49e2f111d29c3658fbb1b4dfecca1da",
     "components/forum/thread/ThreadView.tsx:lockedForModerators": "f24508a6a66cbc8253b6f456c301c8c86b69c4a4",
     "components/forum/thread/ThreadView.tsx:postBeingChecked": "ac7f98745bd5da5589e5ca29bc102d9bffecd920",

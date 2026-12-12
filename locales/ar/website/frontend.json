@@ -3839,7 +3839,8 @@
     "posts": "المنشورات",
     "replyToThisThread": "الرد على هذا الموضوع",
     "locked": "هذا الموضوع مغلق",
-    "lockedForModerators": "هذا الموضوع مغلق. يمكن للمشرفين فقط الرد عليه."
+    "lockedForModerators": "هذا الموضوع مغلق. يمكن للمشرفين فقط الرد عليه.",
+    "gone": "لم يعد هذا الموضوع متاحًا"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "تابع هذا الموضوع",

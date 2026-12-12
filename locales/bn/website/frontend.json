@@ -3500,7 +3500,8 @@
     "posts": "পোস্ট",
     "replyToThisThread": "এই থ্রেডে উত্তর দিন",
     "locked": "এই থ্রেডটি লক করা আছে",
-    "lockedForModerators": "এই থ্রেডটি লক করা আছে। শুধু মডারেটররা এতে উত্তর দিতে পারেন।"
+    "lockedForModerators": "এই থ্রেডটি লক করা আছে। শুধু মডারেটররা এতে উত্তর দিতে পারেন।",
+    "gone": "এই থ্রেডটি আর পাওয়া যাচ্ছে না"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "এই থ্রেডটি ফলো করুন",

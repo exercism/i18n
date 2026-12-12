@@ -3616,7 +3616,8 @@
     "posts": "Post",
     "replyToThisThread": "Rispondi a questa discussione",
     "locked": "Questa discussione è bloccata",
-    "lockedForModerators": "Questa discussione è bloccata. Solo i moderatori possono rispondere."
+    "lockedForModerators": "Questa discussione è bloccata. Solo i moderatori possono rispondere.",
+    "gone": "Questa discussione non è più disponibile"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Segui questa discussione",

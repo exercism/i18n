@@ -3686,7 +3686,8 @@
     "posts": "Дописи",
     "replyToThisThread": "Відповісти в цій темі",
     "locked": "Цю тему заблоковано",
-    "lockedForModerators": "Цю тему заблоковано. Відповідати можуть лише модератори."
+    "lockedForModerators": "Цю тему заблоковано. Відповідати можуть лише модератори.",
+    "gone": "Ця тема обговорення більше недоступна"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Стежити за цією темою",

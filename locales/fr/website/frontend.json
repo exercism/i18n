@@ -3639,7 +3639,8 @@
     "posts": "Messages",
     "replyToThisThread": "Répondre à ce sujet",
     "locked": "Ce sujet est verrouillé",
-    "lockedForModerators": "Ce sujet est verrouillé. Seuls les modérateurs peuvent y répondre."
+    "lockedForModerators": "Ce sujet est verrouillé. Seuls les modérateurs peuvent y répondre.",
+    "gone": "Cette discussion n'est plus disponible"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Suivre ce sujet",

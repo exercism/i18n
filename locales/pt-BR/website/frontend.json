@@ -3420,7 +3420,8 @@
     "posts": "Postagens",
     "replyToThisThread": "Responder a este tópico",
     "locked": "Este tópico está bloqueado",
-    "lockedForModerators": "Este tópico está bloqueado. Apenas moderadores podem responder a ele."
+    "lockedForModerators": "Este tópico está bloqueado. Apenas moderadores podem responder a ele.",
+    "gone": "Este tópico não está mais disponível"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Acompanhar este tópico",

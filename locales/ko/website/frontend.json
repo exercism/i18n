@@ -3406,7 +3406,8 @@
     "posts": "게시물",
     "replyToThisThread": "이 스레드에 답글 달기",
     "locked": "이 스레드는 잠겨 있어요",
-    "lockedForModerators": "이 스레드는 잠겨 있어요. 모더레이터만 답글을 달 수 있어요."
+    "lockedForModerators": "이 스레드는 잠겨 있어요. 모더레이터만 답글을 달 수 있어요.",
+    "gone": "이 스레드는 더 이상 사용할 수 없어요"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "이 스레드 지켜보기",
