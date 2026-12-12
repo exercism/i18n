@@ -2167,7 +2167,7 @@
     "email_on_mentor_finished_discussion_notification": "किसी मेंटर ने मेरे हल पर चर्चा पूरी की",
     "email_on_mentor_replied_to_discussion_notification": "कोई मेंटर मेरे हल पर हुई चर्चा का जवाब देता है",
     "email_on_nudge_student_to_reply_in_discussion_notification": "कोई मेंटर मेरे हल पर हुई चर्चा के मेरे जवाब का इंतज़ार कर रहा है",
-    "email_on_nudge_mentor_to_reply_in_discussion_notification": "कोई छात्र मेरे हल पर हुई चर्चा में मेरे जवाब का इंतज़ार कर रहा है",
+    "email_on_nudge_mentor_to_reply_in_discussion_notification": "कोई छात्र मेरे हल पर हुई चर्चा के मेरे जवाब का इंतज़ार कर रहा है",
     "email_on_student_timed_out_discussion_notification": "छात्र के जवाब न देने के कारण किसी चर्चा का समय समाप्त हो गया",
     "email_on_mentor_timed_out_discussion_notification": "मेंटर के जवाब न देने के कारण किसी चर्चा का समय समाप्त हो गया",
     "email_on_student_replied_to_discussion_notification": "कोई छात्र उस चर्चा का जवाब देता है जिसमें मैं मेंटर हूँ",

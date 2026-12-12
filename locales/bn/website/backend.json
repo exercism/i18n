@@ -284,7 +284,7 @@
     "email_on_general_update_notification": "আমার অ্যাকাউন্টের অন্যান্য অজরুরি আপডেট",
     "email_on_acquired_badge_notification": "আমি নতুন ব্যাজ আনলক করলে",
     "email_on_acquired_trophy_notification": "আমি নতুন ট্রফি আনলক করলে",
-    "receive_product_updates": "Exercism-এর বড় আপডেট (ফ্রিকোয়েন্সি: বছরে ৪ - ১২ বার)",
+    "receive_product_updates": "Exercism-এর বড় আপডেট সম্পর্কে আমাকে ইমেইল করুন (ফ্রিকোয়েন্সি: বছরে ৪ - ১২ বার)",
     "email_on_new_discussion_post": "কোনো মেন্টর আমার সলিউশনে মন্তব্য করলে আমাকে ইমেইল করুন",
     "email_on_solution_approved": "কোনো মেন্টর আমার সলিউশন অনুমোদন করলে আমাকে ইমেইল করুন",
     "email_on_new_solution_comment_for_solution_user": "কেউ আমার প্রকাশিত সলিউশনে মন্তব্য করলে আমাকে ইমেইল করুন",
