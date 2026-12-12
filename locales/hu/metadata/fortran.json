@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Két vödör",
   "exercise:two-bucket:blurb": "Adott két különböző méretű vödör, mutasd meg, hogyan mérhetsz ki pontosan egy adott számú litert.",
-  "exercise:two-bucket:source": "Water Pouring Problem"
+  "exercise:two-bucket:source": "Water Pouring Problem",
+  "concept:basics:name": "Alapok",
+  "concept:basics:blurb": "Bevezetés a Fortran moduljaiba, függvényeibe, az egész számokkal végzett műveletekbe és a konstansokba."
 }

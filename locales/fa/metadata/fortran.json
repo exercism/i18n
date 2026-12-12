@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "دو سطل",
   "exercise:two-bucket:blurb": "با داشتن دو سطل با اندازه‌های متفاوت، نشان دهید چگونه می‌توان مقدار دقیقی بر حسب لیتر اندازه گرفت.",
-  "exercise:two-bucket:source": "مسئله‌ی ریختن آب"
+  "exercise:two-bucket:source": "مسئله‌ی ریختن آب",
+  "concept:basics:name": "مبانی",
+  "concept:basics:blurb": "آشنایی با ماژول‌ها، توابع، محاسبات عدد صحیح و ثابت‌های Fortran."
 }

@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "bn",
   "names": {
+    "concepts/basics": {"bn":"মৌলিক বিষয়","en":"Basics"},
     "docs/INSTALLATION.md": {"bn":"স্থানীয়ভাবে Fortran ইনস্টল করা","en":"Installing Fortran locally"},
     "docs/RESOURCES.md": {"bn":"দরকারি Fortran রিসোর্স","en":"Useful Fortran resources"},
     "docs/TESTS.md": {"bn":"Fortran ট্র্যাকে পরীক্ষা করা","en":"Testing on the Fortran track"},
@@ -52,6 +53,8 @@
     "exercises/practice/yacht": {"bn":"ইয়ট","en":"Yacht"}
   },
   "paths": {
+    "concepts/basics/about.md": ["82d469a7c4638a13f0c99741891ce8311ea6d20b"],
+    "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "docs/ABOUT.md": ["9a8e49626f77deedc83ca6c59e2d6ca2bec7652a"],
     "docs/INSTALLATION.md": ["b83523dc35e5bc07da68b2c8aca93e58464ad027","701d478b5a952b1b462a12da8237790f37e421f9","fa4c85a0d341b4669226b45987d0b331831d3b78","efd8fa7fd241bebef7db3f8dd2ea384ac9e1f8ec"],
     "docs/LEARNING.md": ["1d2c4d1ccf7d55ad26ea115fe44491551be46d01"],

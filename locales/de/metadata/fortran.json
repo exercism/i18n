@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Zwei Eimer",
   "exercise:two-bucket:blurb": "Zeige mit zwei unterschiedlich großen Eimern, wie man eine exakte Anzahl Liter abmisst.",
-  "exercise:two-bucket:source": "Water Pouring Problem"
+  "exercise:two-bucket:source": "Water Pouring Problem",
+  "concept:basics:name": "Grundlagen",
+  "concept:basics:blurb": "Eine Einführung in Fortran-Module, Funktionen, Ganzzahlarithmetik und Konstanten."
 }

@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "zh-CN",
   "names": {
+    "concepts/basics": {"en":"Basics","zh-CN":"基础"},
     "docs/INSTALLATION.md": {"en":"Installing Fortran locally","zh-CN":"在本地安装 Fortran"},
     "docs/RESOURCES.md": {"en":"Useful Fortran resources","zh-CN":"有用的 Fortran 资源"},
     "docs/TESTS.md": {"en":"Testing on the Fortran track","zh-CN":"在 Fortran 赛道上测试"},
@@ -52,6 +53,8 @@
     "exercises/practice/yacht": {"en":"Yacht","zh-CN":"快艇"}
   },
   "paths": {
+    "concepts/basics/about.md": ["82d469a7c4638a13f0c99741891ce8311ea6d20b"],
+    "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "docs/ABOUT.md": ["9a8e49626f77deedc83ca6c59e2d6ca2bec7652a"],
     "docs/INSTALLATION.md": ["b83523dc35e5bc07da68b2c8aca93e58464ad027","701d478b5a952b1b462a12da8237790f37e421f9","fa4c85a0d341b4669226b45987d0b331831d3b78","efd8fa7fd241bebef7db3f8dd2ea384ac9e1f8ec"],
     "docs/LEARNING.md": ["1d2c4d1ccf7d55ad26ea115fe44491551be46d01"],

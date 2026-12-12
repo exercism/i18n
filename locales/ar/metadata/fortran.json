@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "ويكيبيديا",
   "exercise:two-bucket:name": "الدلوان",
   "exercise:two-bucket:blurb": "إذا كان لديك دلوان مختلفان في الحجم، فأوضح كيفية قياس عدد دقيق من اللترات.",
-  "exercise:two-bucket:source": "مسألة صب الماء"
+  "exercise:two-bucket:source": "مسألة صب الماء",
+  "concept:basics:name": "الأساسيات",
+  "concept:basics:blurb": "مقدمة إلى وحدات Fortran ودوالها والعمليات الحسابية على الأعداد الصحيحة والثوابت."
 }

@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "দুই বালতি",
   "exercise:two-bucket:blurb": "ভিন্ন আকারের দুটি বালতি দিয়ে নির্দিষ্ট পরিমাণ লিটার কীভাবে মাপা যায় তা দেখান।",
-  "exercise:two-bucket:source": "Water Pouring Problem"
+  "exercise:two-bucket:source": "Water Pouring Problem",
+  "concept:basics:name": "মৌলিক বিষয়",
+  "concept:basics:blurb": "Fortran মডিউল, ফাংশন, ইন্টিজার পাটিগণিত ও কনস্ট্যান্টের একটি পরিচিতি।"
 }

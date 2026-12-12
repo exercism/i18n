@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Dos cubos",
   "exercise:two-bucket:blurb": "Dados dos cubos de distinto tamaño, demuestra cómo medir una cantidad exacta de litros.",
-  "exercise:two-bucket:source": "Problema del vertido de agua"
+  "exercise:two-bucket:source": "Problema del vertido de agua",
+  "concept:basics:name": "Fundamentos",
+  "concept:basics:blurb": "Una introducción a los módulos, las funciones, la aritmética entera y las constantes de Fortran."
 }

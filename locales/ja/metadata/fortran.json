@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "2つのバケツ",
   "exercise:two-bucket:blurb": "大きさの異なる2つのバケツを使い、決まった量の水を正確に量る方法を示します。",
-  "exercise:two-bucket:source": "水差し問題"
+  "exercise:two-bucket:source": "水差し問題",
+  "concept:basics:name": "基本",
+  "concept:basics:blurb": "Fortranのモジュール、関数、整数演算、定数について紹介します。"
 }

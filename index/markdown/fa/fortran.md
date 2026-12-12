@@ -219,6 +219,13 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/fa/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/fa/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
 
+## Concepts
+
+### Basics (مبانی)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/fa/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/fa/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
+
 ## Track docs
 
 ### ABOUT.md

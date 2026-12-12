@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "两个水桶",
   "exercise:two-bucket:blurb": "给定两个容量不同的水桶，演示如何量出精确的升数。",
-  "exercise:two-bucket:source": "倒水问题"
+  "exercise:two-bucket:source": "倒水问题",
+  "concept:basics:name": "基础",
+  "concept:basics:blurb": "介绍 Fortran 的模块、函数、整数运算和常量。"
 }

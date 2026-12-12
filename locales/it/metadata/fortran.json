@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Due secchi",
   "exercise:two-bucket:blurb": "Dati due secchi di dimensioni diverse, dimostra come misurare un numero esatto di litri.",
-  "exercise:two-bucket:source": "Il problema del travaso dell'acqua"
+  "exercise:two-bucket:source": "Il problema del travaso dell'acqua",
+  "concept:basics:name": "Le basi",
+  "concept:basics:blurb": "Un'introduzione ai moduli, alle funzioni, all'aritmetica con numeri interi e alle costanti di Fortran."
 }

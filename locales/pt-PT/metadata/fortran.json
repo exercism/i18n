@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Dois Baldes",
   "exercise:two-bucket:blurb": "Dados dois baldes de tamanhos diferentes, demonstra como medir uma quantidade exata de litros.",
-  "exercise:two-bucket:source": "Problema de Verter Água"
+  "exercise:two-bucket:source": "Problema de Verter Água",
+  "concept:basics:name": "Noções Básicas",
+  "concept:basics:blurb": "Uma introdução aos módulos, funções, aritmética de números inteiros e constantes de Fortran."
 }

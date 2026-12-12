@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "兩個水桶",
   "exercise:two-bucket:blurb": "給定兩個大小不同的水桶，示範如何量出確切公升數的水。",
-  "exercise:two-bucket:source": "倒水問題"
+  "exercise:two-bucket:source": "倒水問題",
+  "concept:basics:name": "基礎",
+  "concept:basics:blurb": "Fortran 的模組、函式、整數運算與常數入門。"
 }

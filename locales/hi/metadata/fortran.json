@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "दो बाल्टियाँ",
   "exercise:two-bucket:blurb": "अलग-अलग आकार की दो बाल्टियाँ दी गई हैं। दिखाइए कि लीटर की एक ठीक संख्या कैसे मापी जाए।",
-  "exercise:two-bucket:source": "पानी डालने की समस्या"
+  "exercise:two-bucket:source": "पानी डालने की समस्या",
+  "concept:basics:name": "मूल बातें",
+  "concept:basics:blurb": "Fortran के मॉड्यूल, फंक्शन, पूर्णांक अंकगणित और स्थिरांकों का परिचय।"
 }

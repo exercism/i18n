@@ -149,5 +149,7 @@
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:two-bucket:name": "Два відра",
   "exercise:two-bucket:blurb": "Маючи два відра різного розміру, покажіть, як відміряти точну кількість літрів.",
-  "exercise:two-bucket:source": "Задача про переливання води"
+  "exercise:two-bucket:source": "Задача про переливання води",
+  "concept:basics:name": "Основи",
+  "concept:basics:blurb": "Вступ до модулів, функцій, цілочисельної арифметики та констант у Fortran."
 }
