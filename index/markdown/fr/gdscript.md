@@ -385,12 +385,12 @@ This page is generated from [the index](../../json/fr/gdscript.json) by `scripts
 
 ### Installing GDScript locally (Installer GDScript en local)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/gdscript/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fr/content/79/86/e4d227a47082a0ade5c587a32bb46b99dabd.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/gdscript/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fr/content/26/c3/9ddb1cef15c8b536c40eaf163f0da53107c4.md)
+  - [`7986e4d227`](../../../locales/fr/content/79/86/e4d227a47082a0ade5c587a32bb46b99dabd.md)
   - [`af68336c04`](../../../locales/fr/content/af/68/336c0416e18d12015c9c8b154ace48b89b47.md)
   - [`a92cec1dd3`](../../../locales/fr/content/a9/2c/ec1dd35597abd59eeb4a43e313bc4a0c3fbe.md)
   - [`435c67e3c0`](../../../locales/fr/content/43/5c/67e3c0809614be9bfc28abaa223f1c9ad166.md)
   - [`cd6ce8521d`](../../../locales/fr/content/cd/6c/e8521d1baba7dc72cdaf56a8a9eb3cb23882.md)
-  - [`bc2f38a184`](../../../locales/fr/content/bc/2f/38a184cd5edd21df356dfd78764a7a232520.md)
 
 ### Testing on the GDScript track (Tester sur le parcours GDScript)
 
