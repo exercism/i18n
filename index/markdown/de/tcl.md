@@ -1093,10 +1093,12 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Basics (Grundlagen)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/de/content/12/3d/6d4a8045a694787fc84d1b96f92afcb8ddbb.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/de/content/be/e9/bc25c892ff6cae8790ad04bc64cadb17e277.md)
+  - [`123d6d4a80`](../../../locales/de/content/12/3d/6d4a8045a694787fc84d1b96f92afcb8ddbb.md)
   - [`2844ca81c8`](../../../locales/de/content/28/44/ca81c8a0decc295f8ccf32843e1e40aeb3f9.md)
   - [`b59f2d3e08`](../../../locales/de/content/b5/9f/2d3e0822cd1e0fdf73d64d412db6d50aa9e0.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/de/content/7a/ea/425eba08b03cdf5c8089d3d717e63da8d7d0.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/basics/about.md)): [Latest](../../../locales/de/content/5e/6b/34c3f7a001e50a01d18d08ce7949f17801e4.md)
+  - [`7aea425eba`](../../../locales/de/content/7a/ea/425eba08b03cdf5c8089d3d717e63da8d7d0.md)
   - [`99e259c909`](../../../locales/de/content/99/e2/59c90911e6c439aa5b4bc63a2e264ed127bf.md)
   - [`5b4d1fc345`](../../../locales/de/content/5b/4d/1fc345e4d1b590f365f96d9e516fdee402b0.md)
 
@@ -1167,9 +1169,11 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### External Processes (Externe Prozesse)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/de/content/8d/6b/cb065fceae2e90e83cf65d5a77cfd5320534.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/introduction.md)): [Latest](../../../locales/de/content/9f/9f/8c0e8b21f281a4647d4b04dea57f6ea066ee.md)
+  - [`8d6bcb065f`](../../../locales/de/content/8d/6b/cb065fceae2e90e83cf65d5a77cfd5320534.md)
   - [`1466df81ab`](../../../locales/de/content/14/66/df81ab05697b57c63316c150b9b1eb8259c8.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/de/content/8f/40/fdeb7079813cf79c9d4d1d9087b378fd49c4.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/external-processes/about.md)): [Latest](../../../locales/de/content/2f/29/ea40ddb931ff9d0fac11c5909e6ebe18f2a8.md)
+  - [`8f40fdeb70`](../../../locales/de/content/8f/40/fdeb7079813cf79c9d4d1d9087b378fd49c4.md)
   - [`3e5cb206fc`](../../../locales/de/content/3e/5c/b206fc4bcad92d801221fa4a0e85621ebf26.md)
 
 ### File I/O (Datei-Ein-/Ausgabe)
@@ -1297,20 +1301,26 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### TclOO Basics (TclOO-Grundlagen)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/de/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/de/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/introduction.md)): [Latest](../../../locales/de/content/6e/4a/0177df07c8b7b61cf8012980f73522c09492.md)
+  - [`b45b178bc4`](../../../locales/de/content/b4/5b/178bc46712b6bc9ea69bdb5b7721d2319edc.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-basics/about.md)): [Latest](../../../locales/de/content/78/44/65db156370ec2b2855207639221be4083b2f.md)
+  - [`0be3df59bd`](../../../locales/de/content/0b/e3/df59bd2255c6b3072cdf1ffdc2db21673dec.md)
 
 ### TclOO Inheritance and Mixins (TclOO-Vererbung und Mixins)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/de/content/ea/70/0c43d64827d1b41a75a1eae9d757e589b113.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/introduction.md)): [Latest](../../../locales/de/content/27/0d/ebda6be003c6f411f2c1f4b9730242953bce.md)
+  - [`ea700c43d6`](../../../locales/de/content/ea/70/0c43d64827d1b41a75a1eae9d757e589b113.md)
   - [`ab4010cd75`](../../../locales/de/content/ab/40/10cd7544fe35a192ef7124f24b229daec707.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/de/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-inheritance-and-mixins/about.md)): [Latest](../../../locales/de/content/36/b4/0c92aaad03cdb19295ea9483869b0f867e79.md)
+  - [`9d8b417c36`](../../../locales/de/content/9d/8b/417c362dc7f5f0496f2d99c0af071a5fa749.md)
 
 ### TclOO State and Encapsulation (Zustand und Kapselung in TclOO)
 
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/de/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/introduction.md)): [Latest](../../../locales/de/content/4e/f3/78256ccb5a2ab5e5f095c7d6fc881cb9f14f.md)
+  - [`55d80bb364`](../../../locales/de/content/55/d8/0bb3641a01b67e7267d3fa1ebce17ba7be9e.md)
   - [`dfa8599eb5`](../../../locales/de/content/df/a8/599eb57c09bd1dda60d748d264f4838e0c58.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/de/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/tcloo-state-and-encapsulation/about.md)): [Latest](../../../locales/de/content/ec/81/aee4d9d88f026640eff55c31707bdeb04eb7.md)
+  - [`f159b9c0a4`](../../../locales/de/content/f1/59/b9c0a4aec0d575e763ac4cb599a79ca2edc7.md)
 
 ### Time and Dates (Zeit und Datum)
 
@@ -1328,7 +1338,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/introduction.md)): [Latest](../../../locales/de/content/76/e2/838d054530e8e1c15570507ff4267c77fd08.md)
   - [`b7aca6ec62`](../../../locales/de/content/b7/ac/a6ec62797c517f11b22a5183f1dce0980cc3.md)
-- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/de/content/e5/6f/024b5ebba301edd48ec643964a872ac0165a.md)
+- `about.md` ([English](https://github.com/exercism/tcl/blob/main/concepts/variable-scope/about.md)): [Latest](../../../locales/de/content/bd/fe/1edc0b65f9ef7355dbc57dbfa825b6304eaf.md)
+  - [`e56f024b5e`](../../../locales/de/content/e5/6f/024b5ebba301edd48ec643964a872ac0165a.md)
   - [`88c9f54993`](../../../locales/de/content/88/c9/f5499340c6dc459d0e4f08a5e956134ace5c.md)
 
 ### Variables (Variablen)
@@ -1348,7 +1359,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/de/content/3f/8e/84a3aa8811f2bca2b8c911b31c0cb4ebbeeb.md)
+- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/de/content/ae/68/9b19be2a62f4f833c848c5d49121e2c2e3ba.md)
+  - [`3f8e84a3aa`](../../../locales/de/content/3f/8e/84a3aa8811f2bca2b8c911b31c0cb4ebbeeb.md)
   - [`6baa819b0d`](../../../locales/de/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
   - [`e69de29bb2`](../../../locales/de/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
