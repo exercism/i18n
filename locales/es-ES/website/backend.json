@@ -4530,7 +4530,8 @@
       "subject": "%{author_handle} ha iniciado un hilo nuevo titulado «%{thread_title}» en %{category_name}",
       "intro": "@%{author_handle} ha iniciado un hilo nuevo titulado «%{thread_title}» en la categoría «%{category_name}».",
       "why": "Recibes este correo porque sigues «%{category_name}» en el foro. Te escribimos una sola vez por cada hilo nuevo que se abre en él."
-    }
+    },
+    "spoiler_hidden": "(spoiler oculto, míralo en Exercism)"
   },
   "images": {
     "solution": {

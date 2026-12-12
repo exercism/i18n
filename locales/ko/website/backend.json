@@ -4216,7 +4216,8 @@
       "subject": "%{author_handle} 님이 %{category_name}에 “%{thread_title}”이라는 새 스레드를 시작했어요",
       "intro": "@%{author_handle} 님이 “%{category_name}” 카테고리에 “%{thread_title}”이라는 새 스레드를 시작했어요.",
       "why": "포럼의 “%{category_name}” 카테고리를 지켜보고 있어서 이 이메일을 보내드려요. 이 카테고리에 새 스레드가 올라올 때마다 한 번씩만 보내드려요."
-    }
+    },
+    "spoiler_hidden": "(스포일러가 숨겨져 있어요. Exercism에서 확인해요)"
   },
   "serializers": {
     "track_for_select": {

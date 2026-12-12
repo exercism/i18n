@@ -4371,7 +4371,8 @@
       "subject": "%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» in %{category_name}",
       "intro": "@%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» nella categoria «%{category_name}».",
       "why": "Ricevi questa email perché segui «%{category_name}» sul forum. Ti scriviamo una sola volta per ogni nuovo thread che vi compare."
-    }
+    },
+    "spoiler_hidden": "(spoiler nascosto, guardalo su Exercism)"
   },
   "blog_posts": {
     "index": {

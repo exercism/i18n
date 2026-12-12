@@ -2820,7 +2820,8 @@
     "resolution": "✓ 解決策"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "ネタバレ"
+    "spoiler": "ネタバレ",
+    "revealSpoiler": "ネタバレを表示"
   },
   "utils/forum/users.ts": {
     "deletedUser": "削除されたユーザー"
@@ -2995,7 +2996,8 @@
     "image": "画像",
     "uploadImage": "画像をアップロード",
     "date": "日付",
-    "insertDate": "日付を挿入（読者ごとのタイムゾーンで表示されます）"
+    "insertDate": "日付を挿入（読者ごとのタイムゾーンで表示されます）",
+    "formats.spoiler": "ネタバレ"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "絵文字を挿入"

@@ -2890,7 +2890,8 @@
     "resolution": "✓ समाधान"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "स्पॉइलर"
+    "spoiler": "स्पॉइलर",
+    "revealSpoiler": "स्पॉइलर दिखाएँ"
   },
   "utils/forum/users.ts": {
     "deletedUser": "हटाया गया उपयोगकर्ता"
@@ -3384,7 +3385,8 @@
     "image": "इमेज",
     "uploadImage": "इमेज अपलोड करें",
     "date": "तारीख",
-    "insertDate": "तारीख डालें, जो हर पाठक को उसके टाइम ज़ोन में दिखेगी"
+    "insertDate": "तारीख डालें, जो हर पाठक को उसके टाइम ज़ोन में दिखेगी",
+    "formats.spoiler": "स्पॉइलर"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "इमोजी डालें"

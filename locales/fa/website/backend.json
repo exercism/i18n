@@ -4223,7 +4223,8 @@
       "subject": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
       "intro": "@%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در دسته‌ی «%{category_name}» شروع کرد.",
       "why": "این ایمیل را دریافت می‌کنید چون «%{category_name}» را در انجمن دنبال می‌کنید. برای هر تاپیک جدید در آن، یک ایمیل برایتان می‌فرستیم."
-    }
+    },
+    "spoiler_hidden": "(اسپویلر پنهان شده است، آن را در Exercism ببینید)"
   },
   "community": {
     "interviews": {

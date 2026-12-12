@@ -4136,7 +4136,8 @@
       "subject": "%{author_handle} ξεκίνησε ένα νέο νήμα με τίτλο \"%{thread_title}\" στην κατηγορία %{category_name}",
       "intro": "@%{author_handle} ξεκίνησε ένα νέο νήμα με τίτλο \"%{thread_title}\" στην κατηγορία \"%{category_name}\".",
       "why": "Λαμβάνεις αυτό το email επειδή παρακολουθείς την κατηγορία \"%{category_name}\" στο φόρουμ. Σου στέλνουμε ένα email για κάθε νέο νήμα σε αυτή."
-    }
+    },
+    "spoiler_hidden": "(το spoiler είναι κρυφό, δες το στο Exercism)"
   },
   "premium_mailer": {
     "payment_created": {

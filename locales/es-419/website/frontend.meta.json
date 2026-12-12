@@ -638,6 +638,7 @@
     "components/forum/composer/EditorToolbar.tsx:formats.link": "75dba258b59db3c5282a91dc462c76e586f21ca5",
     "components/forum/composer/EditorToolbar.tsx:formats.list": "5485a2cc2c80b1dedca100d4960aa77db9c39ee5",
     "components/forum/composer/EditorToolbar.tsx:formats.quote": "0695855272a2d4c82848e6f0a11297f303ccb4b2",
+    "components/forum/composer/EditorToolbar.tsx:formats.spoiler": "3d2f2fd47fe624b2f57b3edb1e7864508cd329d6",
     "components/forum/composer/EditorToolbar.tsx:formatting": "d095150987d637abb64e4aaf3143a569892f8141",
     "components/forum/composer/EditorToolbar.tsx:image": "65b277bc264f9eddf5649f202d797eac6e2c705f",
     "components/forum/composer/EditorToolbar.tsx:insertDate": "b212cfcdf129f6153e1ad237dd85056268e26209",
@@ -2799,6 +2800,7 @@
     "utils/forum/post-quotes.ts:goToPost": "cf8ad1b9c4ae24a1a8640620d7e2f55a03e3ee66",
     "utils/forum/post-quotes.ts:quoteHead": "65f5e708efac647b580c320d1d3d83788a917956",
     "utils/forum/post-quotes.ts:resolution": "9cd8283676320aebb4bed2b8c973f492a16a6522",
+    "utils/forum/spoilers.ts:revealSpoiler": "0f3462face7f664cf9a7b009d0617f1fb9b13ef1",
     "utils/forum/spoilers.ts:spoiler": "3d2f2fd47fe624b2f57b3edb1e7864508cd329d6",
     "utils/forum/users.ts:deletedUser": "ecf88b9e262e0710b10cb65772f34576c9345fb5"
   }

@@ -4322,7 +4322,8 @@
       "subject": "%{author_handle} %{category_name} বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন",
       "intro": "@%{author_handle} “%{category_name}” বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন।",
       "why": "আপনি ফোরামে “%{category_name}” দেখেন বলে এই ইমেইলটি পাচ্ছেন। এর মধ্যে নতুন প্রতিটি থ্রেড সম্পর্কে আমরা আপনাকে একবার ইমেইল করি।"
-    }
+    },
+    "spoiler_hidden": "(স্পয়লার লুকানো, Exercism-এ এটি দেখুন)"
   },
   "localization": {
     "translators": {

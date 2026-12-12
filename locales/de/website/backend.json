@@ -4460,7 +4460,8 @@
       "subject": "%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in %{category_name} gestartet",
       "intro": "@%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in der Kategorie „%{category_name}“ gestartet.",
       "why": "Du bekommst diese E-Mail, weil du „%{category_name}“ im Forum beobachtest. Wir schreiben dir einmal zu jedem neuen Thread darin."
-    }
+    },
+    "spoiler_hidden": "(Spoiler ausgeblendet, auf Exercism ansehen)"
   },
   "premium_mailer": {
     "payment_created": {

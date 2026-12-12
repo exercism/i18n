@@ -2952,7 +2952,8 @@
     "resolution": "✓ 해결"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "스포일러"
+    "spoiler": "스포일러",
+    "revealSpoiler": "스포일러 보기"
   },
   "utils/forum/users.ts": {
     "deletedUser": "삭제된 사용자"
@@ -3325,7 +3326,8 @@
     "image": "이미지",
     "uploadImage": "이미지 업로드",
     "date": "날짜",
-    "insertDate": "날짜를 삽입하면 읽는 사람의 시간대로 표시돼요"
+    "insertDate": "날짜를 삽입하면 읽는 사람의 시간대로 표시돼요",
+    "formats.spoiler": "스포일러"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "이모지 삽입"

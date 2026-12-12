@@ -3158,7 +3158,8 @@
     "image": "صورة",
     "uploadImage": "ارفع صورة",
     "date": "التاريخ",
-    "insertDate": "أدرج تاريخًا يظهر في المنطقة الزمنية لكل قارئ"
+    "insertDate": "أدرج تاريخًا يظهر في المنطقة الزمنية لكل قارئ",
+    "formats.spoiler": "محتوى مخفي"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "أدرج إيموجي"
@@ -3322,7 +3323,8 @@
     "resolution": "✓ تم الحل"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "محتوى مخفي"
+    "spoiler": "محتوى مخفي",
+    "revealSpoiler": "اكشف المحتوى المخفي"
   },
   "utils/forum/users.ts": {
     "deletedUser": "مستخدم محذوف"

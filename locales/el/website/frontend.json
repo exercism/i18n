@@ -2959,7 +2959,8 @@
     "image": "Εικόνα",
     "uploadImage": "Ανέβασε μια εικόνα",
     "date": "Ημερομηνία",
-    "insertDate": "Εισαγωγή ημερομηνίας, που εμφανίζεται στη ζώνη ώρας κάθε αναγνώστη"
+    "insertDate": "Εισαγωγή ημερομηνίας, που εμφανίζεται στη ζώνη ώρας κάθε αναγνώστη",
+    "formats.spoiler": "Spoiler"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "Εισαγωγή emoji"
@@ -3111,7 +3112,8 @@
     "resolution": "✓ Επίλυση"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "revealSpoiler": "Αποκάλυψε το spoiler"
   },
   "utils/forum/users.ts": {
     "deletedUser": "διαγραμμένος χρήστης"

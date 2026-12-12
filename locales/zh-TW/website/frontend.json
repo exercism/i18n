@@ -2871,7 +2871,8 @@
     "resolution": "✓ 已解決"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "劇透"
+    "spoiler": "劇透",
+    "revealSpoiler": "顯示劇透內容"
   },
   "utils/forum/users.ts": {
     "deletedUser": "已刪除的使用者"
@@ -2990,7 +2991,8 @@
     "image": "圖片",
     "uploadImage": "上傳圖片",
     "date": "日期",
-    "insertDate": "插入日期，會以每位讀者的時區顯示"
+    "insertDate": "插入日期，會以每位讀者的時區顯示",
+    "formats.spoiler": "劇透"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "插入表情符號"

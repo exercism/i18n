@@ -2960,7 +2960,8 @@
     "resolution": "✓ Resolução"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "revealSpoiler": "Revelar spoiler"
   },
   "utils/forum/users.ts": {
     "deletedUser": "utilizador eliminado"
@@ -3004,7 +3005,8 @@
     "image": "Imagem",
     "uploadImage": "Carregar uma imagem",
     "date": "Data",
-    "insertDate": "Inserir uma data, mostrada no fuso horário de cada leitor"
+    "insertDate": "Inserir uma data, mostrada no fuso horário de cada leitor",
+    "formats.spoiler": "Spoiler"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "Inserir um emoji"

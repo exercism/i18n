@@ -4473,7 +4473,8 @@
       "subject": "%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans %{category_name}",
       "intro": "@%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans la catégorie « %{category_name} ».",
       "why": "Tu reçois cet e-mail parce que tu suis « %{category_name} » sur le forum. On t'envoie un e-mail pour chaque nouveau fil qui y est publié."
-    }
+    },
+    "spoiler_hidden": "(spoiler masqué, consulte-le sur Exercism)"
   },
   "premium_mailer": {
     "payment_created": {

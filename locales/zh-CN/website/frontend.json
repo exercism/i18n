@@ -2820,7 +2820,8 @@
     "resolution": "✓ 已解决"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "剧透"
+    "spoiler": "剧透",
+    "revealSpoiler": "显示剧透内容"
   },
   "utils/forum/users.ts": {
     "deletedUser": "已注销用户"
@@ -3146,7 +3147,8 @@
     "image": "图片",
     "uploadImage": "上传图片",
     "date": "日期",
-    "insertDate": "插入日期，按每位读者的时区显示"
+    "insertDate": "插入日期，按每位读者的时区显示",
+    "formats.spoiler": "剧透"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "插入表情符号"

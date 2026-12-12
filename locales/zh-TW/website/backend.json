@@ -4395,7 +4395,8 @@
       "subject": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
       "intro": "@%{author_handle} 在「%{category_name}」分類發起了一個新討論串：「%{thread_title}」。",
       "why": "你會收到這封電子郵件，是因為你在論壇上關注了「%{category_name}」。每個新討論串我們只會寄一次通知給你。"
-    }
+    },
+    "spoiler_hidden": "（劇透已隱藏，請到 Exercism 上查看）"
   },
   "premium_mailer": {
     "payment_created": {

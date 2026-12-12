@@ -2957,7 +2957,8 @@
     "image": "Bild",
     "uploadImage": "Bild hochladen",
     "date": "Datum",
-    "insertDate": "Ein Datum einfügen, das jedem Leser in seiner eigenen Zeitzone angezeigt wird"
+    "insertDate": "Ein Datum einfügen, das jedem Leser in seiner eigenen Zeitzone angezeigt wird",
+    "formats.spoiler": "Spoiler"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "Emoji einfügen"
@@ -3384,7 +3385,8 @@
     "resolution": "✓ Lösung"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "revealSpoiler": "Spoiler anzeigen"
   },
   "utils/forum/users.ts": {
     "deletedUser": "gelöschter Benutzer"

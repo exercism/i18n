@@ -4513,7 +4513,8 @@
       "subject": "%{author_handle} criou um novo tópico com o título “%{thread_title}” em %{category_name}",
       "intro": "@%{author_handle} criou um novo tópico com o título “%{thread_title}” na categoria “%{category_name}”.",
       "why": "Você está recebendo este e-mail porque acompanha “%{category_name}” no fórum. Enviamos um e-mail sobre cada novo tópico nele."
-    }
+    },
+    "spoiler_hidden": "(spoiler oculto, veja no Exercism)"
   },
   "premium_mailer": {
     "payment_created": {

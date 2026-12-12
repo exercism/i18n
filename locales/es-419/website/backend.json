@@ -4499,7 +4499,8 @@
       "subject": "%{author_handle} inició un nuevo hilo titulado «%{thread_title}» en %{category_name}",
       "intro": "@%{author_handle} inició un nuevo hilo titulado «%{thread_title}» en la categoría «%{category_name}».",
       "why": "Recibes este correo porque sigues «%{category_name}» en el foro. Te enviamos un solo correo por cada hilo nuevo que aparece en esa categoría."
-    }
+    },
+    "spoiler_hidden": "(spoiler oculto, velo en Exercism)"
   },
   "localization": {
     "translators": {

@@ -4087,7 +4087,8 @@
       "subject": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
       "intro": "@%{author_handle} új témaszálat indított „%{thread_title}” címmel a(z) „%{category_name}” kategóriában.",
       "why": "Azért kapod ezt az e-mailt, mert figyeled a(z) „%{category_name}” kategóriát a fórumon. Minden új témaszálról egyszer küldünk e-mailt."
-    }
+    },
+    "spoiler_hidden": "(a spoiler elrejtve, az Exercism-ön tekintheted meg)"
   },
   "premium_mailer": {
     "payment_created": {

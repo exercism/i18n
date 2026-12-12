@@ -4430,7 +4430,8 @@
       "subject": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
       "intro": "@%{author_handle} 在“%{category_name}”分类中发布了一个新主题“%{thread_title}”。",
       "why": "你收到这封邮件，是因为你在论坛上关注了“%{category_name}”。该分类里每出现一个新主题，我们只会给你发一封邮件。"
-    }
+    },
+    "spoiler_hidden": "（剧透已隐藏，请在 Exercism 上查看）"
   },
   "premium_mailer": {
     "payment_created": {

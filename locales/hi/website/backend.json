@@ -4515,7 +4515,8 @@
       "subject": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
       "intro": "@%{author_handle} ने “%{category_name}” श्रेणी में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया।",
       "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप फोरम पर “%{category_name}” को देखते हैं। इसमें आने वाले हर नए थ्रेड के बारे में हम आपको एक बार ईमेल भेजते हैं।"
-    }
+    },
+    "spoiler_hidden": "(स्पॉइलर छिपा हुआ है, इसे Exercism पर देखिए)"
   },
   "premium_mailer": {
     "payment_created": {

@@ -2878,7 +2878,8 @@
     "image": "ছবি",
     "uploadImage": "একটি ছবি আপলোড করুন",
     "date": "তারিখ",
-    "insertDate": "একটি তারিখ যোগ করুন, যা প্রত্যেক পাঠক নিজের টাইম জোনে দেখবেন"
+    "insertDate": "একটি তারিখ যোগ করুন, যা প্রত্যেক পাঠক নিজের টাইম জোনে দেখবেন",
+    "formats.spoiler": "স্পয়লার"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "একটি ইমোজি যোগ করুন"
@@ -3351,7 +3352,8 @@
     "resolution": "✓ সমাধান"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "স্পয়লার"
+    "spoiler": "স্পয়লার",
+    "revealSpoiler": "স্পয়লার প্রকাশ করুন"
   },
   "utils/forum/users.ts": {
     "deletedUser": "মুছে ফেলা ব্যবহারকারী"

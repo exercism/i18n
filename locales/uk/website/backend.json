@@ -4283,7 +4283,8 @@
       "intro": "У категорії «%{category_name}» зʼявилася нова тема «%{thread_title}» від @%{author_handle}.",
       "why": "Цей лист надійшов, бо ми стежимо за розділом «%{category_name}» на форумі. Про кожну нову тему в ньому ми надсилаємо один лист.",
       "subject": "У %{category_name} зʼявилася нова тема від %{author_handle} з назвою «%{thread_title}»"
-    }
+    },
+    "spoiler_hidden": "(спойлер приховано, перегляньте його на Exercism)"
   },
   "premium_mailer": {
     "payment_created": {

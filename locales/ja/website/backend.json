@@ -4409,7 +4409,8 @@
       "subject": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
       "intro": "@%{author_handle}さんが「%{category_name}」カテゴリで「%{thread_title}」という新しいスレッドを立てました",
       "why": "このメールが届くのは、フォーラムで「%{category_name}」をウォッチしているためです。新しいスレッドができるたびに、1回だけメールをお送りします。"
-    }
+    },
+    "spoiler_hidden": "（ネタバレは非表示です。Exercismで見られます）"
   },
   "favorites": {
     "index": {

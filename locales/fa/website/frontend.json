@@ -2878,7 +2878,8 @@
     "image": "تصویر",
     "uploadImage": "بارگذاری تصویر",
     "date": "تاریخ",
-    "insertDate": "درج تاریخ، به‌گونه‌ای که برای هر خواننده در منطقه‌ی زمانی خودش نمایش داده شود"
+    "insertDate": "درج تاریخ، به‌گونه‌ای که برای هر خواننده در منطقه‌ی زمانی خودش نمایش داده شود",
+    "formats.spoiler": "اسپویلر"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "درج ایموجی"
@@ -3004,7 +3005,8 @@
     "resolution": "✓ راه‌حل"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "اسپویلر"
+    "spoiler": "اسپویلر",
+    "revealSpoiler": "نمایش اسپویلر"
   },
   "utils/forum/users.ts": {
     "deletedUser": "کاربر حذف‌شده"

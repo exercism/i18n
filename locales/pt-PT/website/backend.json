@@ -4413,7 +4413,8 @@
       "subject": "%{author_handle} iniciou um novo tópico com o título “%{thread_title}” em %{category_name}",
       "intro": "@%{author_handle} iniciou um novo tópico com o título “%{thread_title}” na categoria “%{category_name}”.",
       "why": "Recebes este email porque segues “%{category_name}” no fórum. Enviamos-te um email por cada novo tópico publicado aí."
-    }
+    },
+    "spoiler_hidden": "(spoiler oculto, vê-o no Exercism)"
   },
   "serializers": {
     "track_for_select": {

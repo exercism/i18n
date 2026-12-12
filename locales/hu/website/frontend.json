@@ -3011,7 +3011,8 @@
     "image": "Kép",
     "uploadImage": "Kép feltöltése",
     "date": "Dátum",
-    "insertDate": "Dátum beszúrása, ami minden olvasónál a saját időzónájában jelenik meg"
+    "insertDate": "Dátum beszúrása, ami minden olvasónál a saját időzónájában jelenik meg",
+    "formats.spoiler": "Spoiler"
   },
   "components/forum/composer/EmojiMenu.tsx": {
     "label": "Emodzsi beszúrása"
@@ -3088,7 +3089,8 @@
     "resolution": "✓ Megoldás"
   },
   "utils/forum/spoilers.ts": {
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "revealSpoiler": "Spoiler felfedése"
   },
   "utils/forum/users.ts": {
     "deletedUser": "törölt felhasználó"

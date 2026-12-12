@@ -1797,6 +1797,7 @@
     "notifications_mailer.onboarding_insiders.subject": "80c2d760da293f5bc08dcf4220d0e17eac814987",
     "notifications_mailer.onboarding_product.body_markdown": "e5a5f2ae5ee470cf908b2f5fbecc0d932934f54a",
     "notifications_mailer.onboarding_product.subject": "60cec005641b9510f952ea3604b11ae671433c91",
+    "notifications_mailer.spoiler_hidden": "0044c62468ebd8477be86ece22028922df3d9631",
     "notifications_mailer.student_added_iteration.body_markdown": "d43bff5ebcad36a2f241a172ad0918619c4ad9a5",
     "notifications_mailer.student_added_iteration.subject": "0b97645e7ca8dd7345a252349fcaf134a88c2648",
     "notifications_mailer.student_added_iteration.title": "f58e70e1bb59f7a8a6d15e349e6b2990f79e8c3b",
