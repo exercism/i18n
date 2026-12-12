@@ -613,13 +613,15 @@ This page is generated from [the index](../../json/hu/moonscript.json) by `scrip
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/b7/18/aa2bb77b9b7a09b5ee39553c67b2fba510a9.md)
   - [`8d6f10a656`](../../../locales/hu/content/8d/6f/10a656a1066630ec80c437d70dff07247d8b.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/bb/8f/d4dd30b2fa25c8ec02e6876e8b6fe6f1f1d6.md)
+  - [`72a2a21272`](../../../locales/hu/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
   - [`5af352db8d`](../../../locales/hu/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
 
 ### Booleans (Booleanok)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hu/content/85/8d/b9fb18301c6358d0b8087e01f2a5ae0c8c7e.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/hu/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/hu/content/e7/6f/ef70715913ed11c0d2c6be3855e20b57e651.md)
+  - [`5c600ae198`](../../../locales/hu/content/5c/60/0ae198be02794c777ff6fe952ddc098f6fa9.md)
 
 ### Class Metamethods (Osztály-metametódusok)
 
@@ -664,7 +666,8 @@ This page is generated from [the index](../../json/hu/moonscript.json) by `scrip
 ### Functions (Függvények)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/introduction.md)): [Latest](../../../locales/hu/content/5b/e4/39cfba38f00e4bda52a240ae9266dc48b6df.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/about.md)): [Latest](../../../locales/hu/content/33/fd/73af479b98d551834a2a867ed3fe1bca9623.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/functions/about.md)): [Latest](../../../locales/hu/content/c8/21/bcd3c88faf04007b68b9c3f990ef369d2b92.md)
+  - [`33fd73af47`](../../../locales/hu/content/33/fd/73af479b98d551834a2a867ed3fe1bca9623.md)
 
 ### Inheritance (Öröklés)
 
@@ -690,12 +693,14 @@ This page is generated from [the index](../../json/hu/moonscript.json) by `scrip
 ### List Comprehensions (Listakomprehenziók)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/introduction.md)): [Latest](../../../locales/hu/content/75/fc/c02578567e8c7c8fcc4ff1117620281b6298.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/about.md)): [Latest](../../../locales/hu/content/83/00/66338450da02ee75f778a327693db9421912.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/about.md)): [Latest](../../../locales/hu/content/43/f6/6457a58de1d2e4ce8d64562beabbbef5ee7d.md)
+  - [`8300663384`](../../../locales/hu/content/83/00/66338450da02ee75f778a327693db9421912.md)
 
 ### Loops (Ciklusok)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/hu/content/36/e7/3089bf0b08d3020b19020af1c7adc0a2c99f.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/about.md)): [Latest](../../../locales/hu/content/51/2b/bc047fb5d19cdf8b790ae60dc893efc6b169.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/loops/about.md)): [Latest](../../../locales/hu/content/0c/d8/f41842e42a97a30da241a0bfd199184adfdb.md)
+  - [`512bbc047f`](../../../locales/hu/content/51/2b/bc047fb5d19cdf8b790ae60dc893efc6b169.md)
 
 ### Lua Patterns (Lua-minták)
 
@@ -722,7 +727,8 @@ This page is generated from [the index](../../json/hu/moonscript.json) by `scrip
 ### Numbers (Számok)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hu/content/8f/07/791760e1cc2d290ab81d89fd27681f99476a.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hu/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hu/content/40/d9/13ecb5811bbe41ea95bd1b980c2808b9777d.md)
+  - [`cf736f1b02`](../../../locales/hu/content/cf/73/6f1b028911a6db944b86f76586f394d44393.md)
 
 ### Parsing with re (Elemzés re-rel)
 
