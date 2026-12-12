@@ -181,7 +181,7 @@
   "exercise:meetup:source": "Jeremy Hinegardnerが、毎月Wednesteenthに開かれるBoulderのミートアップについて言及したのがきっかけです。",
   "exercise:luhn:blurb": "与えられた数値がLuhnの公式に従って有効かどうかを判定します。",
   "exercise:luhn:source": "WikipediaのLuhnアルゴリズム",
-  "exercise:book-store:blurb": "人気の5冊シリーズの本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
+  "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:isbn-verifier:blurb": "与えられた文字列が有効なISBN-10かどうかを判定します。",
   "exercise:isbn-verifier:source": "文字列を数値に変換することと、身近な実例を使った基本的な処理を題材にしています。",
