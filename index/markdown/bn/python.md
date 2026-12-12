@@ -1205,16 +1205,17 @@ This page is generated from [the index](../../json/bn/python.json) by `scripts/b
 
 - `GENERATOR.md` ([English](https://github.com/exercism/python/blob/main/docs/GENERATOR.md)): [Latest](../../../locales/bn/content/27/1c/03d71f18693084f797b8da622971ab91d67d.md)
 
-### How to Learn Python (কীভাবে Python শিখবেন)
+### How to learn Python (কীভাবে Python শিখবেন)
 
 - `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/bn/content/dd/24/af8377e23557ffcf265838fd03169b64a696.md)
   - [`4a85339a93`](../../../locales/bn/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
 
-### How to Read Tracebacks (ট্রেসব্যাক পড়ার উপায়)
+### How to read tracebacks (ট্রেসব্যাক পড়ার উপায়)
 
-- `TRACEBACKS.md` ([English](https://github.com/exercism/python/blob/main/docs/TRACEBACKS.md)): [Latest](../../../locales/bn/content/b7/a4/b010b9177d2854f02cab3e48fb846090dd55.md)
+- `TRACEBACKS.md` ([English](https://github.com/exercism/python/blob/main/docs/TRACEBACKS.md)): [Latest](../../../locales/bn/content/43/39/46d3fd67b4b1b7ce0da503fc2e0d277d543b.md)
+  - [`b7a4b010b9`](../../../locales/bn/content/b7/a4/b010b9177d2854f02cab3e48fb846090dd55.md)
 
-### Installing Python Locally (স্থানীয়ভাবে Python ইনস্টল করা)
+### Installing Python locally (স্থানীয়ভাবে Python ইনস্টল করা)
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/d7/26/cfa8d450b946a4a3c77d7ad9b3df74890b20.md)
   - [`d70d15153f`](../../../locales/bn/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
@@ -1223,22 +1224,22 @@ This page is generated from [the index](../../json/bn/python.json) by `scripts/b
 
 - `PROBLEM-SOLVING.md` ([English](https://github.com/exercism/python/blob/main/docs/PROBLEM-SOLVING.md)): [Latest](../../../locales/bn/content/4a/5c/dd728867d3e638b6ad93e701ea3dbad5b4be.md)
 
-### Test Driven Development (TDD) (টেস্ট ড্রাইভেন ডেভেলপমেন্ট (TDD))
+### Test Driven Development (টেস্ট ড্রাইভেন ডেভেলপমেন্ট (TDD))
 
 - `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/bn/content/72/ba/8f1df4fc6ae7ff121401d44e4e3e53f85911.md)
   - [`02bb98308c`](../../../locales/bn/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
 
-### Testing on the Python Track (Python ট্র্যাকের টেস্টিং)
+### Testing on the Python track (Python ট্র্যাকের টেস্টিং)
 
 - `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/bn/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
   - [`8c01c52481`](../../../locales/bn/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
 
-### Useful Python Resources (উপযোগী Python রিসোর্স)
+### Useful Python resources (উপযোগী Python রিসোর্স)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/bn/content/f8/61/73de9dd4f301c5d5411735f6e46dba2d1f06.md)
   - [`f04fcf601d`](../../../locales/bn/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
 
-### Useful Tools for Local Development (স্থানীয় ডেভেলপমেন্টের জন্য উপযোগী টুল)
+### Useful tools for local development (স্থানীয় ডেভেলপমেন্টের জন্য উপযোগী টুল)
 
 - `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/bn/content/38/e3/7a0afa8def8b1a61002f2fe51e56dbacc58a.md)
   - [`11713826c1`](../../../locales/bn/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
@@ -1247,15 +1248,15 @@ This page is generated from [the index](../../json/bn/python.json) by `scripts/b
 
 ### help.md
 
-- `help.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/bn/content/36/89/284c64073dd9d7f259b5c0eeb0620a73f9d2.md)
-  - [`f4114f8b2c`](../../../locales/bn/content/f4/11/4f8b2cb8a4ac11cb669e5a4e5512977fd89a.md)
+- `help.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/bn/content/f4/11/4f8b2cb8a4ac11cb669e5a4e5512977fd89a.md)
+  - [`3689284c64`](../../../locales/bn/content/36/89/284c64073dd9d7f259b5c0eeb0620a73f9d2.md)
 
 ### representations.md
 
-- `representations.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/representations.md)): [Latest](../../../locales/bn/content/da/2b/9367048bda10e6516f529af7ebffa5854142.md)
-  - [`ec803d01dc`](../../../locales/bn/content/ec/80/3d01dc8aedff7b5e312b702c9e1aba95c01e.md)
+- `representations.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/representations.md)): [Latest](../../../locales/bn/content/ec/80/3d01dc8aedff7b5e312b702c9e1aba95c01e.md)
+  - [`da2b936704`](../../../locales/bn/content/da/2b/9367048bda10e6516f529af7ebffa5854142.md)
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/bn/content/e6/3d/c31115a79f01f76dabc7a8fe82416c92fffb.md)
-  - [`8b6d608a48`](../../../locales/bn/content/8b/6d/608a486355a91c8bf738796a270d3a27e869.md)
+- `tests.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/bn/content/8b/6d/608a486355a91c8bf738796a270d3a27e869.md)
+  - [`e63dc31115`](../../../locales/bn/content/e6/3d/c31115a79f01f76dabc7a8fe82416c92fffb.md)

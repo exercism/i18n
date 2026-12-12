@@ -1205,16 +1205,17 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 - `GENERATOR.md` ([English](https://github.com/exercism/python/blob/main/docs/GENERATOR.md)): [Latest](../../../locales/ko/content/27/1c/03d71f18693084f797b8da622971ab91d67d.md)
 
-### How to Learn Python (Python 배우는 방법)
+### How to learn Python (Python 배우는 방법)
 
 - `LEARNING.md` ([English](https://github.com/exercism/python/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ko/content/dd/24/af8377e23557ffcf265838fd03169b64a696.md)
   - [`4a85339a93`](../../../locales/ko/content/4a/85/339a936d65bbc31fbe83bb44d15d7dc5bd90.md)
 
-### How to Read Tracebacks (트레이스백 읽는 방법)
+### How to read tracebacks (트레이스백 읽는 방법)
 
-- `TRACEBACKS.md` ([English](https://github.com/exercism/python/blob/main/docs/TRACEBACKS.md)): [Latest](../../../locales/ko/content/b7/a4/b010b9177d2854f02cab3e48fb846090dd55.md)
+- `TRACEBACKS.md` ([English](https://github.com/exercism/python/blob/main/docs/TRACEBACKS.md)): [Latest](../../../locales/ko/content/43/39/46d3fd67b4b1b7ce0da503fc2e0d277d543b.md)
+  - [`b7a4b010b9`](../../../locales/ko/content/b7/a4/b010b9177d2854f02cab3e48fb846090dd55.md)
 
-### Installing Python Locally (Python을 로컬에 설치하기)
+### Installing Python locally (Python을 로컬에 설치하기)
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/python/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ko/content/d7/26/cfa8d450b946a4a3c77d7ad9b3df74890b20.md)
   - [`d70d15153f`](../../../locales/ko/content/d7/0d/15153f73839fb778003302a8198226c6501e.md)
@@ -1223,22 +1224,22 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 - `PROBLEM-SOLVING.md` ([English](https://github.com/exercism/python/blob/main/docs/PROBLEM-SOLVING.md)): [Latest](../../../locales/ko/content/4a/5c/dd728867d3e638b6ad93e701ea3dbad5b4be.md)
 
-### Test Driven Development (TDD) (테스트 주도 개발(TDD))
+### Test Driven Development (테스트 주도 개발(TDD))
 
 - `TDD.md` ([English](https://github.com/exercism/python/blob/main/docs/TDD.md)): [Latest](../../../locales/ko/content/72/ba/8f1df4fc6ae7ff121401d44e4e3e53f85911.md)
   - [`02bb98308c`](../../../locales/ko/content/02/bb/98308c34496b245b2e8db7e0d050a91f92ec.md)
 
-### Testing on the Python Track (Python 트랙에서 테스트하기)
+### Testing on the Python track (Python 트랙에서 테스트하기)
 
 - `TESTS.md` ([English](https://github.com/exercism/python/blob/main/docs/TESTS.md)): [Latest](../../../locales/ko/content/01/ab/99214d1d319b09665e6bab9c9dd494e763cb.md)
   - [`8c01c52481`](../../../locales/ko/content/8c/01/c524816149be600201a8998a086a6884efa3.md)
 
-### Useful Python Resources (유용한 Python 리소스)
+### Useful Python resources (유용한 Python 리소스)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/python/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ko/content/f8/61/73de9dd4f301c5d5411735f6e46dba2d1f06.md)
   - [`f04fcf601d`](../../../locales/ko/content/f0/4f/cf601d0dc558db494e34597d5462afe14e05.md)
 
-### Useful Tools for Local Development (로컬 개발에 유용한 도구)
+### Useful tools for local development (로컬 개발에 유용한 도구)
 
 - `TOOLS.md` ([English](https://github.com/exercism/python/blob/main/docs/TOOLS.md)): [Latest](../../../locales/ko/content/38/e3/7a0afa8def8b1a61002f2fe51e56dbacc58a.md)
   - [`11713826c1`](../../../locales/ko/content/11/71/3826c147db67c354a842ac13e73dd1fac548.md)
@@ -1247,15 +1248,15 @@ This page is generated from [the index](../../json/ko/python.json) by `scripts/b
 
 ### help.md
 
-- `help.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/ko/content/36/89/284c64073dd9d7f259b5c0eeb0620a73f9d2.md)
-  - [`f4114f8b2c`](../../../locales/ko/content/f4/11/4f8b2cb8a4ac11cb669e5a4e5512977fd89a.md)
+- `help.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/ko/content/f4/11/4f8b2cb8a4ac11cb669e5a4e5512977fd89a.md)
+  - [`3689284c64`](../../../locales/ko/content/36/89/284c64073dd9d7f259b5c0eeb0620a73f9d2.md)
 
 ### representations.md
 
-- `representations.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/representations.md)): [Latest](../../../locales/ko/content/da/2b/9367048bda10e6516f529af7ebffa5854142.md)
-  - [`ec803d01dc`](../../../locales/ko/content/ec/80/3d01dc8aedff7b5e312b702c9e1aba95c01e.md)
+- `representations.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/representations.md)): [Latest](../../../locales/ko/content/ec/80/3d01dc8aedff7b5e312b702c9e1aba95c01e.md)
+  - [`da2b936704`](../../../locales/ko/content/da/2b/9367048bda10e6516f529af7ebffa5854142.md)
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/ko/content/e6/3d/c31115a79f01f76dabc7a8fe82416c92fffb.md)
-  - [`8b6d608a48`](../../../locales/ko/content/8b/6d/608a486355a91c8bf738796a270d3a27e869.md)
+- `tests.md` ([English](https://github.com/exercism/python/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/ko/content/8b/6d/608a486355a91c8bf738796a270d3a27e869.md)
+  - [`e63dc31115`](../../../locales/ko/content/e6/3d/c31115a79f01f76dabc7a8fe82416c92fffb.md)
