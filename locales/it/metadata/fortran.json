@@ -155,5 +155,7 @@
   "concept:booleans:name": "Booleani",
   "concept:booleans:blurb": "Il tipo logico di Fortran, con i valori .true. e .false., e gli operatori .not., .and., .or., .eqv. e .neqv.",
   "concept:numbers:name": "Numeri",
-  "concept:numbers:blurb": "I tipi integer, real e double precision di Fortran, la loro aritmetica, la divisione intera e le funzioni integrate per convertire e arrotondare i numeri, come int, nint, floor, dble, mod e modulo."
+  "concept:numbers:blurb": "I tipi integer, real e double precision di Fortran, la loro aritmetica, la divisione intera e le funzioni integrate per convertire e arrotondare i numeri, come int, nint, floor, dble, mod e modulo.",
+  "concept:conditionals:name": "Condizionali",
+  "concept:conditionals:blurb": "Gli operatori di confronto di Fortran, come == e /=, e il costrutto if con else if ed else, che sceglie quali istruzioni eseguire."
 }

@@ -155,5 +155,7 @@
   "concept:booleans:name": "布林值",
   "concept:booleans:blurb": "Fortran 的邏輯型別，以及它的值 .true. 和 .false.，還有運算子 .not.、.and.、.or.、.eqv. 和 .neqv.",
   "concept:numbers:name": "數字",
-  "concept:numbers:blurb": "Fortran 的整數、實數與雙精度型別，它們的算術運算、整數除法，以及用來轉換與捨入數字的內建函式，例如 `int`、`nint`、`floor`、`dble`、`mod` 和 `modulo`。"
+  "concept:numbers:blurb": "Fortran 的整數、實數與雙精度型別，它們的算術運算、整數除法，以及用來轉換與捨入數字的內建函式，例如 `int`、`nint`、`floor`、`dble`、`mod` 和 `modulo`。",
+  "concept:conditionals:name": "條件式",
+  "concept:conditionals:blurb": "Fortran 的比較運算子（例如 == 和 /=），以及帶有 else if 和 else 的 if 結構，會決定要執行哪些敘述。"
 }

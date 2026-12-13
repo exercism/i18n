@@ -155,5 +155,7 @@
   "concept:booleans:name": "불리언",
   "concept:booleans:blurb": "Fortran의 논리형과 그 값인 .true., .false., 그리고 .not., .and., .or., .eqv., .neqv. 연산자를 살펴봐요.",
   "concept:numbers:name": "숫자",
-  "concept:numbers:blurb": "Fortran의 integer, real, double precision 타입과 그 연산, 정수 나누기, 그리고 숫자를 변환하고 반올림하는 내장 함수(int, nint, floor, dble, mod, modulo 등)를 다뤄요."
+  "concept:numbers:blurb": "Fortran의 integer, real, double precision 타입과 그 연산, 정수 나누기, 그리고 숫자를 변환하고 반올림하는 내장 함수(int, nint, floor, dble, mod, modulo 등)를 다뤄요.",
+  "concept:conditionals:name": "조건문",
+  "concept:conditionals:blurb": "Fortran의 비교 연산자 `==`와 `/=`, 그리고 `else if`, `else`를 함께 쓰는 `if` 구문은 어떤 문을 실행할지 결정해요."
 }

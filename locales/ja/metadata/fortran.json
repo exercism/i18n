@@ -155,5 +155,7 @@
   "concept:booleans:name": "真偽値",
   "concept:booleans:blurb": "Fortranの論理型で、値は.true.と.false.、演算子は.not.、.and.、.or.、.eqv.、.neqv.です。",
   "concept:numbers:name": "数値",
-  "concept:numbers:blurb": "Fortranの整数型、実数型、倍精度型、それらの算術演算、整数除算、および数値を変換したり丸めたりする組み込み関数（`int`、`nint`、`floor`、`dble`、`mod`、`modulo`など）を学びます。"
+  "concept:numbers:blurb": "Fortranの整数型、実数型、倍精度型、それらの算術演算、整数除算、および数値を変換したり丸めたりする組み込み関数（`int`、`nint`、`floor`、`dble`、`mod`、`modulo`など）を学びます。",
+  "concept:conditionals:name": "条件分岐",
+  "concept:conditionals:blurb": "Fortranの比較演算子（`==`や`/=`など）と、`else if`や`else`を伴い、実行する文を選ぶ`if`構文です。"
 }

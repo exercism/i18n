@@ -155,5 +155,7 @@
   "concept:booleans:name": "Booleanok",
   "concept:booleans:blurb": "A Fortran logikai típusa a .true. és .false. értékkel, valamint a .not., .and., .or., .eqv. és .neqv. operátorral.",
   "concept:numbers:name": "Számok",
-  "concept:numbers:blurb": "A Fortran egész, valós és dupla pontosságú típusai, a velük végzett aritmetika, az egészosztás, valamint a beépített függvények, amelyekkel a számokat átalakíthatod és kerekítheted, például az int, nint, floor, dble, mod és modulo."
+  "concept:numbers:blurb": "A Fortran egész, valós és dupla pontosságú típusai, a velük végzett aritmetika, az egészosztás, valamint a beépített függvények, amelyekkel a számokat átalakíthatod és kerekítheted, például az int, nint, floor, dble, mod és modulo.",
+  "concept:conditionals:name": "Elágazások",
+  "concept:conditionals:blurb": "A Fortran összehasonlító operátorai, például a == és a /=, valamint az if szerkezet else if és else ágakkal, amely eldönti, mely utasítások futnak le."
 }

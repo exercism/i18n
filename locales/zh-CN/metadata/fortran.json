@@ -155,5 +155,7 @@
   "concept:booleans:name": "布尔值",
   "concept:booleans:blurb": "Fortran 的逻辑类型，其值为 .true. 和 .false.，运算符包括 .not.、.and.、.or.、.eqv. 和 .neqv.。",
   "concept:numbers:name": "数字",
-  "concept:numbers:blurb": "Fortran 的整数、实数和双精度类型，它们的算术运算与整数除法，以及用于转换和舍入数字的内置函数，例如 int、nint、floor、dble、mod、modulo 等。"
+  "concept:numbers:blurb": "Fortran 的整数、实数和双精度类型，它们的算术运算与整数除法，以及用于转换和舍入数字的内置函数，例如 int、nint、floor、dble、mod、modulo 等。",
+  "concept:conditionals:name": "分支语句",
+  "concept:conditionals:blurb": "Fortran 的比较运算符（例如 == 和 /=），以及带 else if 和 else 的 if 结构，由它决定运行哪些语句。"
 }

@@ -155,5 +155,7 @@
   "concept:booleans:name": "Булеві значення",
   "concept:booleans:blurb": "Логічний тип Fortran зі значеннями .true. і .false. та операторами .not., .and., .or., .eqv. і .neqv.",
   "concept:numbers:name": "Числа",
-  "concept:numbers:blurb": "Цілочисельний тип, дійсний тип і тип подвійної точності у Fortran, арифметичні дії з ними, цілочисельне ділення та вбудовані функції для перетворення й округлення чисел, як-от int, nint, floor, dble, mod і modulo."
+  "concept:numbers:blurb": "Цілочисельний тип, дійсний тип і тип подвійної точності у Fortran, арифметичні дії з ними, цілочисельне ділення та вбудовані функції для перетворення й округлення чисел, як-от int, nint, floor, dble, mod і modulo.",
+  "concept:conditionals:name": "Умовні конструкції",
+  "concept:conditionals:blurb": "Оператори порівняння у Fortran, як-от == і /=, а також умовна конструкція if з else if та else, яка визначає, які інструкції виконувати."
 }

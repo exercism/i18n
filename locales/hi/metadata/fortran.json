@@ -155,5 +155,7 @@
   "concept:booleans:name": "बूलियन",
   "concept:booleans:blurb": "Fortran का लॉजिकल टाइप, जिसकी वैल्यू .true. और .false. होती हैं, और ऑपरेटर .not., .and., .or., .eqv. तथा .neqv.",
   "concept:numbers:name": "संख्याएँ",
-  "concept:numbers:blurb": "Fortran के पूर्णांक, रियल और डबल प्रिसिज़न टाइप, उनके साथ होने वाला अंकगणित, पूर्णांक विभाजन, और संख्याओं को बदलने व राउंड करने के लिए अंतर्निहित फंक्शन, जैसे int, nint, floor, dble, mod और modulo."
+  "concept:numbers:blurb": "Fortran के पूर्णांक, रियल और डबल प्रिसिज़न टाइप, उनके साथ होने वाला अंकगणित, पूर्णांक विभाजन, और संख्याओं को बदलने व राउंड करने के लिए अंतर्निहित फंक्शन, जैसे int, nint, floor, dble, mod और modulo.",
+  "concept:conditionals:name": "शर्तें",
+  "concept:conditionals:blurb": "Fortran के तुलना ऑपरेटर, जैसे `==` और `/=`, और `else if` तथा `else` सहित `if` ढाँचा, जो तय करता है कि कौन-से स्टेटमेंट चलेंगे।"
 }

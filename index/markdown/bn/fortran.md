@@ -231,6 +231,11 @@ This page is generated from [the index](../../json/bn/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/bn/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/bn/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
 
+### Conditionals (কন্ডিশনাল)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/bn/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/bn/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
+
 ### Numbers (সংখ্যা)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/bn/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)

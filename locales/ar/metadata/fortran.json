@@ -155,5 +155,7 @@
   "concept:booleans:name": "القيم المنطقية",
   "concept:booleans:blurb": "النوع المنطقي في Fortran، مع قيمتيه `.true.` و`.false.`، والعوامل `.not.` و`.and.` و`.or.` و`.eqv.` و`.neqv.`.",
   "concept:numbers:name": "الأعداد",
-  "concept:numbers:blurb": "أنواع الأعداد الصحيحة والحقيقية ومزدوجة الدقة في Fortran، وعملياتها الحسابية، والقسمة الصحيحة، والدوال المدمجة لتحويل الأعداد وتقريبها، مثل `int` و`nint` و`floor` و`dble` و`mod` و`modulo`."
+  "concept:numbers:blurb": "أنواع الأعداد الصحيحة والحقيقية ومزدوجة الدقة في Fortran، وعملياتها الحسابية، والقسمة الصحيحة، والدوال المدمجة لتحويل الأعداد وتقريبها، مثل `int` و`nint` و`floor` و`dble` و`mod` و`modulo`.",
+  "concept:conditionals:name": "الجمل الشرطية",
+  "concept:conditionals:blurb": "عوامل المقارنة في Fortran، مثل `==` و`/=`، والجملة الشرطية `if` مع `else if` و`else`، التي تحدد العبارات التي ستُنفَّذ."
 }

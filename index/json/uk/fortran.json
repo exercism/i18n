@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","uk":"Основи"},
     "concepts/booleans": {"en":"Booleans","uk":"Булеві значення"},
+    "concepts/conditionals": {"en":"Conditionals","uk":"Умовні конструкції"},
     "concepts/numbers": {"en":"Numbers","uk":"Числа"},
     "docs/INSTALLATION.md": {"en":"Installing Fortran locally","uk":"Локальне встановлення Fortran"},
     "docs/RESOURCES.md": {"en":"Useful Fortran resources","uk":"Корисні ресурси з Fortran"},
@@ -59,6 +60,8 @@
     "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "concepts/booleans/about.md": ["83819b2fbfaebdeb789762e6428fa5379702d95b"],
     "concepts/booleans/introduction.md": ["06904f3abb3f424c220c34e839825896814c068d"],
+    "concepts/conditionals/about.md": ["780608a98991e5c1871f406862e09c373903e798"],
+    "concepts/conditionals/introduction.md": ["e5f91e5c2cd15008f81c0a0c53a1003b2d34e1b5"],
     "concepts/numbers/about.md": ["4b906bed795c938d9226c05c8aaa900090b10587"],
     "concepts/numbers/introduction.md": ["5bdb3bc94d233094b8f250e75eadfca1b7bf5856"],
     "docs/ABOUT.md": ["9a8e49626f77deedc83ca6c59e2d6ca2bec7652a"],
