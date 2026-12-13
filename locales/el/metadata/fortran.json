@@ -175,5 +175,7 @@
   "concept:array-masks:name": "Μάσκες Πινάκων",
   "concept:array-masks:blurb": "Λογικές μάσκες που ξεχωρίζουν στοιχεία ενός πίνακα: το όρισμα μάσκας της sum και άλλων αναγωγών, η pack για την επιλογή στοιχείων, οι merge και where για να τα επιλέγεις και να τα αλλάζεις, και η findloc για αναζήτηση.",
   "concept:multi-dimensional-arrays:name": "Πολυδιάστατοι πίνακες",
-  "concept:multi-dimensional-arrays:blurb": "Πίνακες στη Fortran: δήλωση και πρόσβαση στις θέσεις τους, reshape και σειρά κατά στήλες, σχήμα και μέγεθος με το dim, τμήματα γραμμών και στηλών, αναγωγές κατά μήκος μιας διάστασης, transpose και spread."
+  "concept:multi-dimensional-arrays:blurb": "Πίνακες στη Fortran: δήλωση και πρόσβαση στις θέσεις τους, reshape και σειρά κατά στήλες, σχήμα και μέγεθος με το dim, τμήματα γραμμών και στηλών, αναγωγές κατά μήκος μιας διάστασης, transpose και spread.",
+  "concept:linear-algebra:name": "Γραμμική Άλγεβρα",
+  "concept:linear-algebra:blurb": "Διανύσματα και πίνακες σε Fortran: dot_product, norm2, matmul και transpose, πίνακες περιστροφής που φτιάχνονται με sin και cos, και σύγκριση αποτελεσμάτων κινητής υποδιαστολής με ανοχή."
 }

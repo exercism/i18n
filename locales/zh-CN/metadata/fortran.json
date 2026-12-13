@@ -175,5 +175,7 @@
   "concept:array-masks:name": "数组掩码",
   "concept:array-masks:blurb": "用逻辑掩码挑出数组中的元素：sum 等归约操作的 mask 参数，用 pack 选取元素，用 merge 和 where 选择并修改元素，用 findloc 进行查找。",
   "concept:multi-dimensional-arrays:name": "多维数组",
-  "concept:multi-dimensional-arrays:blurb": "Fortran 中的矩阵：声明矩阵和索引元素、reshape 与列主序、用 dim 获取形状和大小、行区段与列区段、沿某个维度做归约，以及 transpose 和 spread。"
+  "concept:multi-dimensional-arrays:blurb": "Fortran 中的矩阵：声明矩阵和索引元素、reshape 与列主序、用 dim 获取形状和大小、行区段与列区段、沿某个维度做归约，以及 transpose 和 spread。",
+  "concept:linear-algebra:name": "线性代数",
+  "concept:linear-algebra:blurb": "Fortran 中的向量和矩阵：dot_product、norm2、matmul 和 transpose，用 sin 和 cos 构建的旋转矩阵，以及带容差比较浮点数结果。"
 }

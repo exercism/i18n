@@ -175,5 +175,7 @@
   "concept:array-masks:name": "Array-Masken",
   "concept:array-masks:blurb": "Logische Masken, mit denen du Elemente eines Arrays auswählst: das Maskenargument von sum und anderen Reduktionen, pack zum Auswählen von Elementen, merge und where zum Auswählen und Ändern von Elementen sowie findloc zum Suchen.",
   "concept:multi-dimensional-arrays:name": "Mehrdimensionale Arrays",
-  "concept:multi-dimensional-arrays:blurb": "Matrizen in Fortran: deklarieren und indizieren, reshape und die spaltenweise Anordnung, Form und Größe mit dim, Zeilen- und Spaltenabschnitte, Reduktionen entlang einer Dimension, transpose und spread."
+  "concept:multi-dimensional-arrays:blurb": "Matrizen in Fortran: deklarieren und indizieren, reshape und die spaltenweise Anordnung, Form und Größe mit dim, Zeilen- und Spaltenabschnitte, Reduktionen entlang einer Dimension, transpose und spread.",
+  "concept:linear-algebra:name": "Lineare Algebra",
+  "concept:linear-algebra:blurb": "Vektoren und Matrizen in Fortran: dot_product, norm2, matmul und transpose, Rotationsmatrizen, die du mit sin und cos aufbaust, und der Vergleich von Gleitkommaergebnissen mit einer Toleranz."
 }

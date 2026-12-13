@@ -175,5 +175,7 @@
   "concept:array-masks:name": "Tömbmaszkok",
   "concept:array-masks:blurb": "Logikai maszkok, amelyek egy tömb elemeit jelölik ki: a sum és más redukciók maszkargumentuma, a pack az elemek kiválogatásához, a merge és a where az elemek kiválasztásához és módosításához, valamint a findloc a kereséshez.",
   "concept:multi-dimensional-arrays:name": "Többdimenziós tömbök",
-  "concept:multi-dimensional-arrays:blurb": "Mátrixok Fortranban: deklarálásuk és indexelésük, a reshape és az oszlopfolytonos sorrend, az alak és a méret lekérdezése a dim segítségével, sor- és oszlopszeletek, redukciók egy dimenzió mentén, valamint a transpose és a spread."
+  "concept:multi-dimensional-arrays:blurb": "Mátrixok Fortranban: deklarálásuk és indexelésük, a reshape és az oszlopfolytonos sorrend, az alak és a méret lekérdezése a dim segítségével, sor- és oszlopszeletek, redukciók egy dimenzió mentén, valamint a transpose és a spread.",
+  "concept:linear-algebra:name": "Lineáris algebra",
+  "concept:linear-algebra:blurb": "Vektorok és mátrixok Fortranban: dot_product, norm2, matmul és transpose, sin és cos segítségével felépített forgatómátrixok, valamint lebegőpontos eredmények összehasonlítása megadott toleranciával."
 }

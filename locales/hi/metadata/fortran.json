@@ -175,5 +175,7 @@
   "concept:array-masks:name": "ऐरे मास्क",
   "concept:array-masks:blurb": "तार्किक मास्क जो ऐरे के एलिमेंट चुनते हैं: sum और दूसरे रिडक्शन का मास्क आर्गुमेंट, एलिमेंट चुनने के लिए pack, उन्हें चुनने और बदलने के लिए merge और where, और खोजने के लिए findloc।",
   "concept:multi-dimensional-arrays:name": "बहुआयामी ऐरे",
-  "concept:multi-dimensional-arrays:blurb": "Fortran में मैट्रिक्स: उन्हें घोषित करना और इंडेक्स करना, reshape और कॉलम-मेजर क्रम, dim के ज़रिए shape और size, पंक्ति और स्तंभ खंड, किसी एक आयाम पर रिडक्शन, transpose और spread।"
+  "concept:multi-dimensional-arrays:blurb": "Fortran में मैट्रिक्स: उन्हें घोषित करना और इंडेक्स करना, reshape और कॉलम-मेजर क्रम, dim के ज़रिए shape और size, पंक्ति और स्तंभ खंड, किसी एक आयाम पर रिडक्शन, transpose और spread।",
+  "concept:linear-algebra:name": "रैखिक बीजगणित",
+  "concept:linear-algebra:blurb": "Fortran में सदिश और आव्यूह: dot_product, norm2, matmul और transpose, sin और cos से बनी घूर्णन आव्यूह, और सहनशीलता के साथ दशमलव संख्या वाले परिणामों की तुलना।"
 }

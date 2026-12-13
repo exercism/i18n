@@ -256,6 +256,11 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/el/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/el/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
+### Linear Algebra (Γραμμική Άλγεβρα)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/el/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/about.md)): [Latest](../../../locales/el/content/9e/78/00f06fd220e35bbcb44382c73f394ac27b43.md)
+
 ### Loops (Βρόχοι)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/el/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)

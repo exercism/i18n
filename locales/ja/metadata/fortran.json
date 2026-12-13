@@ -175,5 +175,7 @@
   "concept:array-masks:name": "配列マスク",
   "concept:array-masks:blurb": "配列の要素を選び出す論理マスクについて、`sum`などの集約処理におけるマスク引数、要素を選択する`pack`、要素の選択と変更を行う`merge`と`where`、検索を行う`findloc`を扱います。",
   "concept:multi-dimensional-arrays:name": "多次元配列",
-  "concept:multi-dimensional-arrays:blurb": "Fortranの行列：宣言とインデックス指定、`reshape`と列優先順序、`dim`を使った形状とサイズ、行と列の部分配列、次元方向の縮約、`transpose`と`spread`。"
+  "concept:multi-dimensional-arrays:blurb": "Fortranの行列：宣言とインデックス指定、`reshape`と列優先順序、`dim`を使った形状とサイズ、行と列の部分配列、次元方向の縮約、`transpose`と`spread`。",
+  "concept:linear-algebra:name": "線形代数",
+  "concept:linear-algebra:blurb": "Fortranでのベクトルと行列、`dot_product`、`norm2`、`matmul`、`transpose`、`sin`と`cos`で作る回転行列、そして浮動小数点数の結果を許容誤差の範囲で比較する方法を扱います。"
 }

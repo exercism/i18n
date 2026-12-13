@@ -175,5 +175,7 @@
   "concept:array-masks:name": "Masques de tableau",
   "concept:array-masks:blurb": "Des masques logiques qui sélectionnent des éléments d'un tableau : l'argument masque de sum et des autres réductions, pack pour sélectionner des éléments, merge et where pour les choisir et les modifier, et findloc pour effectuer une recherche.",
   "concept:multi-dimensional-arrays:name": "Tableaux multidimensionnels",
-  "concept:multi-dimensional-arrays:blurb": "Les matrices en Fortran : les déclarer et accéder à leurs éléments par indice, reshape et l'ordre de stockage en colonnes, la forme et la taille avec dim, les sections de lignes et de colonnes, les réductions selon une dimension, transpose et spread."
+  "concept:multi-dimensional-arrays:blurb": "Les matrices en Fortran : les déclarer et accéder à leurs éléments par indice, reshape et l'ordre de stockage en colonnes, la forme et la taille avec dim, les sections de lignes et de colonnes, les réductions selon une dimension, transpose et spread.",
+  "concept:linear-algebra:name": "Algèbre linéaire",
+  "concept:linear-algebra:blurb": "Vecteurs et matrices en Fortran : dot_product, norm2, matmul et transpose, des matrices de rotation que l'on construit avec sin et cos, et la comparaison de résultats à virgule flottante avec une tolérance."
 }

@@ -175,5 +175,7 @@
   "concept:array-masks:name": "ماسک آرایه",
   "concept:array-masks:blurb": "ماسک‌های منطقی که عنصرهای یک آرایه را انتخاب می‌کنند: آرگومان ماسک در `sum` و دیگر کاهش‌ها، `pack` برای انتخاب عناصر، `merge` و `where` برای انتخاب و تغییر آن‌ها، و `findloc` برای جست‌وجو.",
   "concept:multi-dimensional-arrays:name": "آرایه‌ی چندبعدی",
-  "concept:multi-dimensional-arrays:blurb": "ماتریس‌ها در Fortran: اعلان و نمایه‌گذاری آن‌ها، `reshape` و ترتیب ستون‌محور، شکل و اندازه با `dim`، بخش‌های سطر و ستون، کاهش‌ها در امتداد یک بعد و همچنین `transpose` و `spread`."
+  "concept:multi-dimensional-arrays:blurb": "ماتریس‌ها در Fortran: اعلان و نمایه‌گذاری آن‌ها، `reshape` و ترتیب ستون‌محور، شکل و اندازه با `dim`، بخش‌های سطر و ستون، کاهش‌ها در امتداد یک بعد و همچنین `transpose` و `spread`.",
+  "concept:linear-algebra:name": "جبر خطی",
+  "concept:linear-algebra:blurb": "بردارها و ماتریس‌ها در Fortran: `dot_product`، `norm2`، `matmul` و `transpose`، ماتریس‌های دوران که با `sin` و `cos` ساخته می‌شوند و مقایسه‌ی نتایج ممیز شناور با یک تلورانس."
 }

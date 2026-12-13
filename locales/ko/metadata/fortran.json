@@ -175,5 +175,7 @@
   "concept:array-masks:name": "배열 마스크",
   "concept:array-masks:blurb": "배열의 원소를 골라내는 논리 마스크, 즉 sum을 비롯한 리덕션의 마스크 인자와 원소를 선택하는 pack, 원소를 고르고 바꾸는 merge와 where, 검색에 쓰는 findloc을 살펴봐요.",
   "concept:multi-dimensional-arrays:name": "다차원 배열",
-  "concept:multi-dimensional-arrays:blurb": "Fortran에서 행렬을 다뤄요: 행렬 선언과 인덱싱, reshape와 열 우선 순서, dim을 사용한 shape와 size, 행과 열 단면, 차원에 따른 축소 연산, transpose와 spread까지요."
+  "concept:multi-dimensional-arrays:blurb": "Fortran에서 행렬을 다뤄요: 행렬 선언과 인덱싱, reshape와 열 우선 순서, dim을 사용한 shape와 size, 행과 열 단면, 차원에 따른 축소 연산, transpose와 spread까지요.",
+  "concept:linear-algebra:name": "선형대수",
+  "concept:linear-algebra:blurb": "Fortran에서 벡터와 행렬을 다뤄요: dot_product, norm2, matmul, transpose, sin과 cos으로 만드는 회전 행렬, 그리고 실수 결과를 허용 오차로 비교하는 방법까지 살펴봐요."
 }
