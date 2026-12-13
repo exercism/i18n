@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "线性代数",
   "concept:linear-algebra:blurb": "Fortran 中的向量和矩阵：dot_product、norm2、matmul 和 transpose，用 sin 和 cos 构建的旋转矩阵，以及带容差比较浮点数结果。",
   "concept:elemental-procedures:name": "逐元过程",
-  "concept:elemental-procedures:blurb": "Fortran 中的纯函数与逐元函数：没有副作用的函数，以及为标量编写、却也能作用于整个数组的函数。"
+  "concept:elemental-procedures:blurb": "Fortran 中的纯函数与逐元函数：没有副作用的函数，以及为标量编写、却也能作用于整个数组的函数。",
+  "concept:subroutines:name": "子程序",
+  "concept:subroutines:blurb": "Fortran 中的子程序：过程用`call`调用，结果通过 intent(out) 和 intent(inout) 实参传回，并且能就地修改调用方的变量。"
 }

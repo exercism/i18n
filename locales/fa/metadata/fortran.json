@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "جبر خطی",
   "concept:linear-algebra:blurb": "بردارها و ماتریس‌ها در Fortran: `dot_product`، `norm2`، `matmul` و `transpose`، ماتریس‌های دوران که با `sin` و `cos` ساخته می‌شوند و مقایسه‌ی نتایج ممیز شناور با یک تلورانس.",
   "concept:elemental-procedures:name": "رویه‌های عنصری",
-  "concept:elemental-procedures:blurb": "توابع خالص و عنصری در Fortran: توابعی بدون عوارض جانبی و توابعی که برای یک مقدار اسکالر نوشته می‌شوند و روی کل آرایه هم کار می‌کنند."
+  "concept:elemental-procedures:blurb": "توابع خالص و عنصری در Fortran: توابعی بدون عوارض جانبی و توابعی که برای یک مقدار اسکالر نوشته می‌شوند و روی کل آرایه هم کار می‌کنند.",
+  "concept:subroutines:name": "زیرروال",
+  "concept:subroutines:blurb": "زیرروال در Fortran: رویه‌هایی که با `call` اجرا می‌شوند، نتایج خود را از طریق آرگومان‌های `intent(out)` و `intent(inout)` برمی‌گردانند و می‌توانند متغیرهای فراخواننده را در همان‌جا تغییر دهند."
 }

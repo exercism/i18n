@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "Lineáris algebra",
   "concept:linear-algebra:blurb": "Vektorok és mátrixok Fortranban: dot_product, norm2, matmul és transpose, sin és cos segítségével felépített forgatómátrixok, valamint lebegőpontos eredmények összehasonlítása megadott toleranciával.",
   "concept:elemental-procedures:name": "Elemi eljárások",
-  "concept:elemental-procedures:blurb": "Tiszta és elemi függvények Fortranban: mellékhatás nélküli függvények, valamint skalárokra írt függvények, amelyek egész tömbökön is működnek."
+  "concept:elemental-procedures:blurb": "Tiszta és elemi függvények Fortranban: mellékhatás nélküli függvények, valamint skalárokra írt függvények, amelyek egész tömbökön is működnek.",
+  "concept:subroutines:name": "Szubrutinok",
+  "concept:subroutines:blurb": "Szubrutinok Fortranban: a call utasítással futtatott eljárások, amelyek az eredményeiket intent(out) és intent(inout) argumentumokon keresztül adják vissza, és a hívó változóit helyben is módosíthatják."
 }

@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "الجبر الخطي",
   "concept:linear-algebra:blurb": "المتجهات والمصفوفات في Fortran: دوال dot_product وnorm2 وmatmul وtranspose، ومصفوفات الدوران المبنية باستخدام sin وcos، ومقارنة نتائج الأعداد ذات الفاصلة العائمة بسماحية.",
   "concept:elemental-procedures:name": "الإجراءات العنصرية",
-  "concept:elemental-procedures:blurb": "الدوال النقية والعنصرية في Fortran: دوال بلا آثار جانبية، ودوال مكتوبة للقيم المفردة وتعمل أيضًا على المصفوفات بأكملها."
+  "concept:elemental-procedures:blurb": "الدوال النقية والعنصرية في Fortran: دوال بلا آثار جانبية، ودوال مكتوبة للقيم المفردة وتعمل أيضًا على المصفوفات بأكملها.",
+  "concept:subroutines:name": "الإجراءات الفرعية",
+  "concept:subroutines:blurb": "الإجراءات الفرعية في Fortran: إجراءات تُشغَّل باستخدام `call`، وتُرجع نتائجها عبر وسائط `intent(out)` و`intent(inout)`، ويمكنها تعديل متغيرات المستدعي مباشرة."
 }

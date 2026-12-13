@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "線性代數",
   "concept:linear-algebra:blurb": "在 Fortran 中操作向量與矩陣：`dot_product`、`norm2`、`matmul` 與 `transpose`，用 `sin` 和 `cos` 建構旋轉矩陣，並用容差比較浮點數結果。",
   "concept:elemental-procedures:name": "元素程序",
-  "concept:elemental-procedures:blurb": "Fortran 中的純函式與元素函式：沒有副作用的函式，以及為純量撰寫、卻也能整個陣列通用的函式。"
+  "concept:elemental-procedures:blurb": "Fortran 中的純函式與元素函式：沒有副作用的函式，以及為純量撰寫、卻也能整個陣列通用的函式。",
+  "concept:subroutines:name": "副程式",
+  "concept:subroutines:blurb": "Fortran 的副程式：以 `call` 執行的程序，會透過 `intent(out)` 與 `intent(inout)` 引數把結果傳回，並且能直接改變呼叫端的變數。"
 }

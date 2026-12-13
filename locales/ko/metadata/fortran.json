@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "선형대수",
   "concept:linear-algebra:blurb": "Fortran에서 벡터와 행렬을 다뤄요: dot_product, norm2, matmul, transpose, sin과 cos으로 만드는 회전 행렬, 그리고 실수 결과를 허용 오차로 비교하는 방법까지 살펴봐요.",
   "concept:elemental-procedures:name": "원소별 프로시저",
-  "concept:elemental-procedures:blurb": "Fortran의 순수 함수와 원소별 함수, 즉 부작용이 없는 함수와 스칼라용으로 작성해 배열 전체에도 동작하는 함수를 알아봐요."
+  "concept:elemental-procedures:blurb": "Fortran의 순수 함수와 원소별 함수, 즉 부작용이 없는 함수와 스칼라용으로 작성해 배열 전체에도 동작하는 함수를 알아봐요.",
+  "concept:subroutines:name": "서브루틴",
+  "concept:subroutines:blurb": "포트란의 서브루틴: 프로시저는 call로 실행되고, 결과는 intent(out)과 intent(inout) 인자를 통해 호출한 곳으로 돌려주며, 호출한 쪽의 변수를 그 자리에서 바꿀 수도 있어요."
 }

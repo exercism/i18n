@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "Algèbre linéaire",
   "concept:linear-algebra:blurb": "Vecteurs et matrices en Fortran : dot_product, norm2, matmul et transpose, des matrices de rotation que l'on construit avec sin et cos, et la comparaison de résultats à virgule flottante avec une tolérance.",
   "concept:elemental-procedures:name": "Procédures élémentaires",
-  "concept:elemental-procedures:blurb": "Fonctions pures et élémentaires en Fortran : des fonctions sans effets de bord, et des fonctions écrites pour des scalaires qui fonctionnent aussi sur des tableaux entiers."
+  "concept:elemental-procedures:blurb": "Fonctions pures et élémentaires en Fortran : des fonctions sans effets de bord, et des fonctions écrites pour des scalaires qui fonctionnent aussi sur des tableaux entiers.",
+  "concept:subroutines:name": "Sous-programmes",
+  "concept:subroutines:blurb": "Les sous-programmes en Fortran : des procédures que l'on exécute avec call, qui renvoient leurs résultats via les arguments intent(out) et intent(inout) et peuvent modifier sur place les variables de l'appelant."
 }

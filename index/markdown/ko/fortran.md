@@ -296,6 +296,11 @@ This page is generated from [the index](../../json/ko/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/ko/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/ko/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
 
+### Subroutines (서브루틴)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/ko/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/ko/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
+
 ## Track docs
 
 ### ABOUT.md

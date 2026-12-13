@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "Lineare Algebra",
   "concept:linear-algebra:blurb": "Vektoren und Matrizen in Fortran: dot_product, norm2, matmul und transpose, Rotationsmatrizen, die du mit sin und cos aufbaust, und der Vergleich von Gleitkommaergebnissen mit einer Toleranz.",
   "concept:elemental-procedures:name": "Elementare Prozeduren",
-  "concept:elemental-procedures:blurb": "Reine und elementare Funktionen in Fortran: Funktionen ohne Seiteneffekte und Funktionen, die für Skalare geschrieben sind und trotzdem auf ganzen Arrays funktionieren."
+  "concept:elemental-procedures:blurb": "Reine und elementare Funktionen in Fortran: Funktionen ohne Seiteneffekte und Funktionen, die für Skalare geschrieben sind und trotzdem auf ganzen Arrays funktionieren.",
+  "concept:subroutines:name": "Subroutinen",
+  "concept:subroutines:blurb": "Unterprogramme in Fortran: Prozeduren, die mit call aufgerufen werden, ihre Ergebnisse über intent(out)- und intent(inout)-Argumente zurückgeben und die Variablen des Aufrufers direkt verändern können."
 }

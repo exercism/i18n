@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "रैखिक बीजगणित",
   "concept:linear-algebra:blurb": "Fortran में सदिश और आव्यूह: dot_product, norm2, matmul और transpose, sin और cos से बनी घूर्णन आव्यूह, और सहनशीलता के साथ दशमलव संख्या वाले परिणामों की तुलना।",
   "concept:elemental-procedures:name": "एलिमेंटल प्रोसीजर",
-  "concept:elemental-procedures:blurb": "Fortran में प्योर और एलिमेंटल फंक्शन: ऐसे फंक्शन जिनका कोई साइड इफेक्ट नहीं होता, और ऐसे फंक्शन जो स्केलर के लिए लिखे जाते हैं पर पूरे ऐरे पर भी काम करते हैं।"
+  "concept:elemental-procedures:blurb": "Fortran में प्योर और एलिमेंटल फंक्शन: ऐसे फंक्शन जिनका कोई साइड इफेक्ट नहीं होता, और ऐसे फंक्शन जो स्केलर के लिए लिखे जाते हैं पर पूरे ऐरे पर भी काम करते हैं।",
+  "concept:subroutines:name": "सबरूटीन",
+  "concept:subroutines:blurb": "Fortran में सबरूटीन: यह एक प्रोसीजर है जिसे call से चलाया जाता है। यह अपने परिणाम intent(out) और intent(inout) आर्गुमेंट के ज़रिए लौटाता है और कॉल करने वाले के वेरिएबलो को सीधे बदल सकता है।"
 }

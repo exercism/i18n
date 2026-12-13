@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "線形代数",
   "concept:linear-algebra:blurb": "Fortranでのベクトルと行列、`dot_product`、`norm2`、`matmul`、`transpose`、`sin`と`cos`で作る回転行列、そして浮動小数点数の結果を許容誤差の範囲で比較する方法を扱います。",
   "concept:elemental-procedures:name": "要素別手続き",
-  "concept:elemental-procedures:blurb": "Fortranの純粋関数と要素別関数、すなわち副作用のない関数と、スカラー向けに書かれていながら配列全体にも使える関数を扱います。"
+  "concept:elemental-procedures:blurb": "Fortranの純粋関数と要素別関数、すなわち副作用のない関数と、スカラー向けに書かれていながら配列全体にも使える関数を扱います。",
+  "concept:subroutines:name": "サブルーチン",
+  "concept:subroutines:blurb": "Fortranのサブルーチン：手続きは`call`で実行し、結果を`intent(out)`と`intent(inout)`の引数を通して返し、呼び出し元の変数をその場で変更することもできます。"
 }

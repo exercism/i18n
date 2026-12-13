@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "Лінійна алгебра",
   "concept:linear-algebra:blurb": "Вектори та матриці у Fortran: dot_product, norm2, matmul і transpose, матриці обертання, побудовані з sin і cos, а також порівняння чисел з плаваючою комою з урахуванням допуску.",
   "concept:elemental-procedures:name": "Елементальні процедури",
-  "concept:elemental-procedures:blurb": "Чисті та елементальні функції у Fortran: функції без побічних ефектів і функції, написані для скалярів, які також працюють із масивами цілком."
+  "concept:elemental-procedures:blurb": "Чисті та елементальні функції у Fortran: функції без побічних ефектів і функції, написані для скалярів, які також працюють із масивами цілком.",
+  "concept:subroutines:name": "Підпрограми",
+  "concept:subroutines:blurb": "Підпрограми у Fortran: це процедури, які запускають викликом `call`, повертають результати через аргументи `intent(out)` та `intent(inout)` і можуть безпосередньо змінювати змінні того, хто їх викликав."
 }

@@ -179,5 +179,7 @@
   "concept:linear-algebra:name": "Álgebra lineal",
   "concept:linear-algebra:blurb": "Vectores y matrices en Fortran: dot_product, norm2, matmul y transpose, matrices de rotación construidas con sin y cos, y comparar resultados de punto flotante con una tolerancia.",
   "concept:elemental-procedures:name": "Procedimientos elementales",
-  "concept:elemental-procedures:blurb": "Funciones puras y elementales en Fortran: funciones sin efectos secundarios y funciones escritas para escalares que también funcionan con arrays completos."
+  "concept:elemental-procedures:blurb": "Funciones puras y elementales en Fortran: funciones sin efectos secundarios y funciones escritas para escalares que también funcionan con arrays completos.",
+  "concept:subroutines:name": "Subrutinas",
+  "concept:subroutines:blurb": "Subrutinas en Fortran: procedimientos que se ejecutan con call, que devuelven sus resultados por medio de argumentos intent(out) e intent(inout) y que pueden modificar directamente las variables de quien hace la llamada."
 }
