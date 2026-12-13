@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "Πολυδιάστατοι πίνακες",
   "concept:multi-dimensional-arrays:blurb": "Πίνακες στη Fortran: δήλωση και πρόσβαση στις θέσεις τους, reshape και σειρά κατά στήλες, σχήμα και μέγεθος με το dim, τμήματα γραμμών και στηλών, αναγωγές κατά μήκος μιας διάστασης, transpose και spread.",
   "concept:linear-algebra:name": "Γραμμική Άλγεβρα",
-  "concept:linear-algebra:blurb": "Διανύσματα και πίνακες σε Fortran: dot_product, norm2, matmul και transpose, πίνακες περιστροφής που φτιάχνονται με sin και cos, και σύγκριση αποτελεσμάτων κινητής υποδιαστολής με ανοχή."
+  "concept:linear-algebra:blurb": "Διανύσματα και πίνακες σε Fortran: dot_product, norm2, matmul και transpose, πίνακες περιστροφής που φτιάχνονται με sin και cos, και σύγκριση αποτελεσμάτων κινητής υποδιαστολής με ανοχή.",
+  "concept:elemental-procedures:name": "Στοιχειώδεις διαδικασίες",
+  "concept:elemental-procedures:blurb": "Καθαρές και στοιχειώδεις συναρτήσεις στη Fortran: συναρτήσεις χωρίς παρενέργειες, και συναρτήσεις γραμμένες για βαθμωτά μεγέθη που δουλεύουν και σε ολόκληρους πίνακες."
 }

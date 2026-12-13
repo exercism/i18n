@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "Багатовимірні масиви",
   "concept:multi-dimensional-arrays:blurb": "Матриці у Fortran: оголошення та індексування, reshape і порядок за стовпцями, форма та розмір за допомогою dim, зрізи рядків і стовпців, зведення вздовж виміру, transpose і spread.",
   "concept:linear-algebra:name": "Лінійна алгебра",
-  "concept:linear-algebra:blurb": "Вектори та матриці у Fortran: dot_product, norm2, matmul і transpose, матриці обертання, побудовані з sin і cos, а також порівняння чисел з плаваючою комою з урахуванням допуску."
+  "concept:linear-algebra:blurb": "Вектори та матриці у Fortran: dot_product, norm2, matmul і transpose, матриці обертання, побудовані з sin і cos, а також порівняння чисел з плаваючою комою з урахуванням допуску.",
+  "concept:elemental-procedures:name": "Елементальні процедури",
+  "concept:elemental-procedures:blurb": "Чисті та елементальні функції у Fortran: функції без побічних ефектів і функції, написані для скалярів, які також працюють із масивами цілком."
 }

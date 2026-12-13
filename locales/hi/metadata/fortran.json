@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "बहुआयामी ऐरे",
   "concept:multi-dimensional-arrays:blurb": "Fortran में मैट्रिक्स: उन्हें घोषित करना और इंडेक्स करना, reshape और कॉलम-मेजर क्रम, dim के ज़रिए shape और size, पंक्ति और स्तंभ खंड, किसी एक आयाम पर रिडक्शन, transpose और spread।",
   "concept:linear-algebra:name": "रैखिक बीजगणित",
-  "concept:linear-algebra:blurb": "Fortran में सदिश और आव्यूह: dot_product, norm2, matmul और transpose, sin और cos से बनी घूर्णन आव्यूह, और सहनशीलता के साथ दशमलव संख्या वाले परिणामों की तुलना।"
+  "concept:linear-algebra:blurb": "Fortran में सदिश और आव्यूह: dot_product, norm2, matmul और transpose, sin और cos से बनी घूर्णन आव्यूह, और सहनशीलता के साथ दशमलव संख्या वाले परिणामों की तुलना।",
+  "concept:elemental-procedures:name": "एलिमेंटल प्रोसीजर",
+  "concept:elemental-procedures:blurb": "Fortran में प्योर और एलिमेंटल फंक्शन: ऐसे फंक्शन जिनका कोई साइड इफेक्ट नहीं होता, और ऐसे फंक्शन जो स्केलर के लिए लिखे जाते हैं पर पूरे ऐरे पर भी काम करते हैं।"
 }

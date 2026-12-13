@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "多維陣列",
   "concept:multi-dimensional-arrays:blurb": "Fortran 中的矩陣：宣告與索引、reshape 與欄優先順序、用 dim 取得形狀與大小、列與欄的區段、沿著某個維度進行縮減，以及 transpose 和 spread。",
   "concept:linear-algebra:name": "線性代數",
-  "concept:linear-algebra:blurb": "在 Fortran 中操作向量與矩陣：`dot_product`、`norm2`、`matmul` 與 `transpose`，用 `sin` 和 `cos` 建構旋轉矩陣，並用容差比較浮點數結果。"
+  "concept:linear-algebra:blurb": "在 Fortran 中操作向量與矩陣：`dot_product`、`norm2`、`matmul` 與 `transpose`，用 `sin` 和 `cos` 建構旋轉矩陣，並用容差比較浮點數結果。",
+  "concept:elemental-procedures:name": "元素程序",
+  "concept:elemental-procedures:blurb": "Fortran 中的純函式與元素函式：沒有副作用的函式，以及為純量撰寫、卻也能整個陣列通用的函式。"
 }

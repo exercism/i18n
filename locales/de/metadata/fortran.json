@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "Mehrdimensionale Arrays",
   "concept:multi-dimensional-arrays:blurb": "Matrizen in Fortran: deklarieren und indizieren, reshape und die spaltenweise Anordnung, Form und Größe mit dim, Zeilen- und Spaltenabschnitte, Reduktionen entlang einer Dimension, transpose und spread.",
   "concept:linear-algebra:name": "Lineare Algebra",
-  "concept:linear-algebra:blurb": "Vektoren und Matrizen in Fortran: dot_product, norm2, matmul und transpose, Rotationsmatrizen, die du mit sin und cos aufbaust, und der Vergleich von Gleitkommaergebnissen mit einer Toleranz."
+  "concept:linear-algebra:blurb": "Vektoren und Matrizen in Fortran: dot_product, norm2, matmul und transpose, Rotationsmatrizen, die du mit sin und cos aufbaust, und der Vergleich von Gleitkommaergebnissen mit einer Toleranz.",
+  "concept:elemental-procedures:name": "Elementare Prozeduren",
+  "concept:elemental-procedures:blurb": "Reine und elementare Funktionen in Fortran: Funktionen ohne Seiteneffekte und Funktionen, die für Skalare geschrieben sind und trotzdem auf ganzen Arrays funktionieren."
 }

@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "Arrays multidimensionales",
   "concept:multi-dimensional-arrays:blurb": "Matrices en Fortran: cómo declararlas y acceder a sus elementos, reshape y el orden por columnas, la forma y el tamaño con dim, las secciones de filas y de columnas, las reducciones a lo largo de una dimensión, transpose y spread.",
   "concept:linear-algebra:name": "Álgebra lineal",
-  "concept:linear-algebra:blurb": "Vectores y matrices en Fortran: dot_product, norm2, matmul y transpose, matrices de rotación construidas con sin y cos, y comparar resultados de punto flotante con una tolerancia."
+  "concept:linear-algebra:blurb": "Vectores y matrices en Fortran: dot_product, norm2, matmul y transpose, matrices de rotación construidas con sin y cos, y comparar resultados de punto flotante con una tolerancia.",
+  "concept:elemental-procedures:name": "Procedimientos elementales",
+  "concept:elemental-procedures:blurb": "Funciones puras y elementales en Fortran: funciones sin efectos secundarios y funciones escritas para escalares que también funcionan con arrays completos."
 }

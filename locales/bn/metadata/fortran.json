@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "বহুমাত্রিক অ্যারে",
   "concept:multi-dimensional-arrays:blurb": "Fortran-এ ম্যাট্রিক্স: সেগুলোকে ডিক্লেয়ার ও ইনডেক্স করা, reshape ও কলাম-মেজর অর্ডার, dim দিয়ে শেপ ও সাইজ, রো ও কলাম সেকশন, একটি ডাইমেনশন বরাবর রিডাকশন, transpose ও spread।",
   "concept:linear-algebra:name": "রৈখিক বীজগণিত",
-  "concept:linear-algebra:blurb": "Fortran-এ ভেক্টর ও ম্যাট্রিক্স: dot_product, norm2, matmul ও transpose, sin ও cos দিয়ে তৈরি রোটেশন ম্যাট্রিক্স, এবং একটি টলারেন্সসহ ফ্লোটিং-পয়েন্ট ফলাফল তুলনা করা।"
+  "concept:linear-algebra:blurb": "Fortran-এ ভেক্টর ও ম্যাট্রিক্স: dot_product, norm2, matmul ও transpose, sin ও cos দিয়ে তৈরি রোটেশন ম্যাট্রিক্স, এবং একটি টলারেন্সসহ ফ্লোটিং-পয়েন্ট ফলাফল তুলনা করা।",
+  "concept:elemental-procedures:name": "এলিমেন্টাল প্রোসিডিউরস",
+  "concept:elemental-procedures:blurb": "Fortran-এ পিওর ও এলিমেন্টাল ফাংশন: সাইড ইফেক্ট নেই এমন ফাংশন, এবং স্কেলারের জন্য লেখা ফাংশন যা পুরো অ্যারেতেও কাজ করে।"
 }

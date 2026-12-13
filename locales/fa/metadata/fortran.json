@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "آرایه‌ی چندبعدی",
   "concept:multi-dimensional-arrays:blurb": "ماتریس‌ها در Fortran: اعلان و نمایه‌گذاری آن‌ها، `reshape` و ترتیب ستون‌محور، شکل و اندازه با `dim`، بخش‌های سطر و ستون، کاهش‌ها در امتداد یک بعد و همچنین `transpose` و `spread`.",
   "concept:linear-algebra:name": "جبر خطی",
-  "concept:linear-algebra:blurb": "بردارها و ماتریس‌ها در Fortran: `dot_product`، `norm2`، `matmul` و `transpose`، ماتریس‌های دوران که با `sin` و `cos` ساخته می‌شوند و مقایسه‌ی نتایج ممیز شناور با یک تلورانس."
+  "concept:linear-algebra:blurb": "بردارها و ماتریس‌ها در Fortran: `dot_product`، `norm2`، `matmul` و `transpose`، ماتریس‌های دوران که با `sin` و `cos` ساخته می‌شوند و مقایسه‌ی نتایج ممیز شناور با یک تلورانس.",
+  "concept:elemental-procedures:name": "رویه‌های عنصری",
+  "concept:elemental-procedures:blurb": "توابع خالص و عنصری در Fortran: توابعی بدون عوارض جانبی و توابعی که برای یک مقدار اسکالر نوشته می‌شوند و روی کل آرایه هم کار می‌کنند."
 }

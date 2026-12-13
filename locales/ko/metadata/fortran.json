@@ -177,5 +177,7 @@
   "concept:multi-dimensional-arrays:name": "다차원 배열",
   "concept:multi-dimensional-arrays:blurb": "Fortran에서 행렬을 다뤄요: 행렬 선언과 인덱싱, reshape와 열 우선 순서, dim을 사용한 shape와 size, 행과 열 단면, 차원에 따른 축소 연산, transpose와 spread까지요.",
   "concept:linear-algebra:name": "선형대수",
-  "concept:linear-algebra:blurb": "Fortran에서 벡터와 행렬을 다뤄요: dot_product, norm2, matmul, transpose, sin과 cos으로 만드는 회전 행렬, 그리고 실수 결과를 허용 오차로 비교하는 방법까지 살펴봐요."
+  "concept:linear-algebra:blurb": "Fortran에서 벡터와 행렬을 다뤄요: dot_product, norm2, matmul, transpose, sin과 cos으로 만드는 회전 행렬, 그리고 실수 결과를 허용 오차로 비교하는 방법까지 살펴봐요.",
+  "concept:elemental-procedures:name": "원소별 프로시저",
+  "concept:elemental-procedures:blurb": "Fortran의 순수 함수와 원소별 함수, 즉 부작용이 없는 함수와 스칼라용으로 작성해 배열 전체에도 동작하는 함수를 알아봐요."
 }

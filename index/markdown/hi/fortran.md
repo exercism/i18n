@@ -256,6 +256,11 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hi/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hi/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
+### Elemental Procedures (एलिमेंटल प्रोसीजर)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/hi/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/hi/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
+
 ### Linear Algebra (रैखिक बीजगणित)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/hi/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)

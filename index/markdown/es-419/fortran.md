@@ -256,6 +256,11 @@ This page is generated from [the index](../../json/es-419/fortran.json) by `scri
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
+### Elemental Procedures (Procedimientos elementales)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/es-419/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/es-419/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
+
 ### Linear Algebra (Álgebra lineal)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/es-419/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
