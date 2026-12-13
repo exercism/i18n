@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "Arguments optionnels",
   "concept:optional-arguments:blurb": "Les arguments optionnels en Fortran : des arguments que l'appelant peut omettre, en les vérifiant avec present, en leur donnant des valeurs par défaut, et en passant n'importe quel argument par son nom sous forme d'argument nommé.",
   "concept:allocatable-arrays:name": "Tableaux allouables",
-  "concept:allocatable-arrays:blurb": "Les tableaux allouables en Fortran : des tableaux dont la taille est définie pendant l'exécution du programme, avec allocate, deallocate et allocated, la réallocation lors de l'affectation, les arguments et les résultats allouables, ainsi que move_alloc."
+  "concept:allocatable-arrays:blurb": "Les tableaux allouables en Fortran : des tableaux dont la taille est définie pendant l'exécution du programme, avec allocate, deallocate et allocated, la réallocation lors de l'affectation, les arguments et les résultats allouables, ainsi que move_alloc.",
+  "concept:errors:name": "Erreurs",
+  "concept:errors:blurb": "Les erreurs en Fortran, un langage dépourvu d'exceptions : signaler les échecs par des arguments de statut accompagnés de codes d'erreur nommés, par les arguments stat, errmsg et iostat des instructions propres à Fortran, et par error stop."
 }

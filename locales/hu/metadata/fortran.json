@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "Választható argumentumok",
   "concept:optional-arguments:blurb": "Választható argumentumok a Fortranban: olyan argumentumok, amelyeket a hívó kihagyhat; ellenőrizheted őket a present függvénnyel, adhatsz nekik alapértelmezett értéket, és bármelyik argumentumot átadhatod név szerint, kulcsszó-argumentumként.",
   "concept:allocatable-arrays:name": "Allokálható tömbök",
-  "concept:allocatable-arrays:blurb": "Allokálható tömbök a Fortranban: olyan tömbök, amelyek méretét a program futása közben állítod be, az allocate, a deallocate és az allocated használatával, értékadáskor történő újraallokációval, allokálható argumentumokkal és eredményekkel, valamint a move_alloc eljárással."
+  "concept:allocatable-arrays:blurb": "Allokálható tömbök a Fortranban: olyan tömbök, amelyek méretét a program futása közben állítod be, az allocate, a deallocate és az allocated használatával, értékadáskor történő újraallokációval, allokálható argumentumokkal és eredményekkel, valamint a move_alloc eljárással.",
+  "concept:errors:name": "Hibák",
+  "concept:errors:blurb": "Hibák a Fortranban, amely nem ismeri a kivételeket: a hibák jelzése státuszargumentumokkal, névvel ellátott hibakódokkal, a Fortran saját utasításainak stat, errmsg és iostat argumentumaival, valamint az error stop használatával."
 }

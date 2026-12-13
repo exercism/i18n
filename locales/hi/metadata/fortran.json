@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "वैकल्पिक आर्गुमेंट",
   "concept:optional-arguments:blurb": "Fortran में वैकल्पिक आर्गुमेंट: ऐसे आर्गुमेंट जिन्हें कॉल करने वाला छोड़ सकता है, उन्हें present से जाँचना, उन्हें डिफ़ॉल्ट वैल्यू देना, और किसी भी आर्गुमेंट को नाम से कीवर्ड आर्गुमेंट के रूप में पास करना।",
   "concept:allocatable-arrays:name": "एलोकेटेबल ऐरे",
-  "concept:allocatable-arrays:blurb": "Fortran में एलोकेटेबल ऐरे: ऐसे ऐरे जिनका आकार प्रोग्राम चलने के दौरान तय होता है; इनमें allocate, deallocate और allocated, असाइनमेंट पर फिर से एलोकेशन, एलोकेटेबल आर्गुमेंट और परिणाम, तथा move_alloc शामिल हैं।"
+  "concept:allocatable-arrays:blurb": "Fortran में एलोकेटेबल ऐरे: ऐसे ऐरे जिनका आकार प्रोग्राम चलने के दौरान तय होता है; इनमें allocate, deallocate और allocated, असाइनमेंट पर फिर से एलोकेशन, एलोकेटेबल आर्गुमेंट और परिणाम, तथा move_alloc शामिल हैं।",
+  "concept:errors:name": "एरर",
+  "concept:errors:blurb": "Fortran में एरर, जिसमें एक्सेप्शन नहीं होते: नामित एरर कोडों वाले स्टेटस आर्गुमेंट के ज़रिए विफलताएँ बताना, Fortran के अपने स्टेटमेंट के stat, errmsg और iostat आर्गुमेंट, और error stop."
 }

@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "آرگومان اختیاری",
   "concept:optional-arguments:blurb": "آرگومان‌های اختیاری در Fortran: آرگومان‌هایی که فراخواننده می‌تواند آن‌ها را وارد نکند، بررسی آن‌ها با `present`، اختصاص مقدار پیش‌فرض به آن‌ها و فرستادن هر آرگومان با اسمش به‌صورت آرگومان کلیدواژه.",
   "concept:allocatable-arrays:name": "آرایه‌ی قابل تخصیص",
-  "concept:allocatable-arrays:blurb": "آرایه‌های قابل تخصیص در Fortran: آرایه‌هایی که اندازه‌شان هنگام اجرای برنامه تعیین می‌شود، همراه با `allocate`، `deallocate` و `allocated`، تخصیص دوباره هنگام انتساب، آرگومان‌ها و نتایج قابل تخصیص، و `move_alloc`."
+  "concept:allocatable-arrays:blurb": "آرایه‌های قابل تخصیص در Fortran: آرایه‌هایی که اندازه‌شان هنگام اجرای برنامه تعیین می‌شود، همراه با `allocate`، `deallocate` و `allocated`، تخصیص دوباره هنگام انتساب، آرگومان‌ها و نتایج قابل تخصیص، و `move_alloc`.",
+  "concept:errors:name": "خطا",
+  "concept:errors:blurb": "خطاها در Fortran که استثنا ندارد: گزارش شکست‌ها از طریق آرگومان‌های وضعیت با کدهای خطای نام‌گذاری‌شده، آرگومان‌های `stat`، `errmsg` و `iostat` در دستورهای خودِ Fortran، و `error stop`."
 }

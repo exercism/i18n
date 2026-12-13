@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "الوسائط الاختيارية",
   "concept:optional-arguments:blurb": "الوسائط الاختيارية في Fortran: وسائط يستطيع المستدعي تركها، والتحقق منها باستخدام `present`، وإعطاؤها قيمًا افتراضية، وتمرير أي وسيط بالاسم كوسيط مفتاحي.",
   "concept:allocatable-arrays:name": "المصفوفات القابلة للتخصيص",
-  "concept:allocatable-arrays:blurb": "المصفوفات القابلة للتخصيص في Fortran: مصفوفات يُحدَّد حجمها أثناء تشغيل البرنامج، مع `allocate` و`deallocate` و`allocated`، وإعادة التخصيص عند الإسناد، ووسائط ونتائج قابلة للتخصيص، و`move_alloc`."
+  "concept:allocatable-arrays:blurb": "المصفوفات القابلة للتخصيص في Fortran: مصفوفات يُحدَّد حجمها أثناء تشغيل البرنامج، مع `allocate` و`deallocate` و`allocated`، وإعادة التخصيص عند الإسناد، ووسائط ونتائج قابلة للتخصيص، و`move_alloc`.",
+  "concept:errors:name": "الأخطاء",
+  "concept:errors:blurb": "الأخطاء في Fortran، حيث لا توجد استثناءات: الإبلاغ عن حالات الفشل عبر وسائط الحالة ذات رموز الأخطاء المسماة، ووسائط `stat` و`errmsg` و`iostat` في عبارات Fortran نفسها، و`error stop`."
 }

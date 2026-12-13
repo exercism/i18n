@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "Необовʼязкові аргументи",
   "concept:optional-arguments:blurb": "Необовʼязкові аргументи у Fortran: аргументи, які можна не вказувати під час виклику, перевірка їх за допомогою present, надання їм типових значень і передавання будь-якого аргументу за назвою як ключового аргументу.",
   "concept:allocatable-arrays:name": "Виділювані масиви",
-  "concept:allocatable-arrays:blurb": "Виділювані масиви у Fortran: масиви, розмір яких задається під час виконання програми, з allocate, deallocate та allocated, перевиділенням під час присвоєння, виділюваними аргументами й результатами та move_alloc."
+  "concept:allocatable-arrays:blurb": "Виділювані масиви у Fortran: масиви, розмір яких задається під час виконання програми, з allocate, deallocate та allocated, перевиділенням під час присвоєння, виділюваними аргументами й результатами та move_alloc.",
+  "concept:errors:name": "Помилки",
+  "concept:errors:blurb": "Помилки у Fortran, де винятків немає: повідомлення про збої через аргументи статусу з іменованими кодами помилок, аргументи stat, errmsg та iostat власних інструкцій Fortran, а також error stop."
 }

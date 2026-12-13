@@ -266,6 +266,11 @@ This page is generated from [the index](../../json/es-ES/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/es-ES/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/es-ES/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
 
+### Errors (Errores)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/es-ES/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/es-ES/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
+
 ### Linear Algebra (Álgebra lineal)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/es-ES/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)

@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "Argomenti opzionali",
   "concept:optional-arguments:blurb": "Argomenti opzionali in Fortran: argomenti che il chiamante può omettere; è possibile controllarli con present, assegnare loro valori predefiniti e passare qualsiasi argomento per nome come argomento per parola chiave.",
   "concept:allocatable-arrays:name": "Array allocabili",
-  "concept:allocatable-arrays:blurb": "Array allocabili in Fortran: array la cui dimensione viene impostata mentre il programma è in esecuzione, con allocate, deallocate e allocated, la riallocazione in fase di assegnazione, argomenti e risultati allocabili, e move_alloc."
+  "concept:allocatable-arrays:blurb": "Array allocabili in Fortran: array la cui dimensione viene impostata mentre il programma è in esecuzione, con allocate, deallocate e allocated, la riallocazione in fase di assegnazione, argomenti e risultati allocabili, e move_alloc.",
+  "concept:errors:name": "Errori",
+  "concept:errors:blurb": "Gli errori in Fortran, un linguaggio senza eccezioni: segnalare i fallimenti tramite argomenti di stato con codici di errore denominati, gli argomenti stat, errmsg e iostat delle istruzioni di Fortran, e error stop."
 }

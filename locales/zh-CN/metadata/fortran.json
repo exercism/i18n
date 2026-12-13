@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "可选参数",
   "concept:optional-arguments:blurb": "Fortran 中的可选参数是指调用方可以省略的实参：用 present 检查它们是否存在，为它们指定默认值，以及按名字把任意实参作为关键字实参传入。",
   "concept:allocatable-arrays:name": "可分配数组",
-  "concept:allocatable-arrays:blurb": "Fortran 中的可分配数组：大小在程序运行时才确定的数组，涉及 allocate、deallocate 和 allocated，赋值时重新分配，可分配实参和结果，以及 move_alloc。"
+  "concept:allocatable-arrays:blurb": "Fortran 中的可分配数组：大小在程序运行时才确定的数组，涉及 allocate、deallocate 和 allocated，赋值时重新分配，可分配实参和结果，以及 move_alloc。",
+  "concept:errors:name": "错误",
+  "concept:errors:blurb": "Fortran 中的错误处理：Fortran 没有异常，失败要通过带具名错误码的状态参数来报告，也就是 Fortran 自身语句的 stat、errmsg 和 iostat 参数，以及 error stop。"
 }

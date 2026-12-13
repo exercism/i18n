@@ -185,5 +185,7 @@
   "concept:optional-arguments:name": "অপশনাল আর্গুমেন্ট",
   "concept:optional-arguments:blurb": "Fortran-এ অপশনাল আর্গুমেন্ট: যে আর্গুমেন্টগুলো কল করার সময় বাদ দেওয়া যায়, present দিয়ে সেগুলো যাচাই করা, সেগুলোকে ডিফল্ট মান দেওয়া, এবং নাম উল্লেখ করে যেকোনো আর্গুমেন্টকে কিওয়ার্ড আর্গুমেন্ট হিসেবে পাস করা।",
   "concept:allocatable-arrays:name": "অ্যালোকেটেবল অ্যারে",
-  "concept:allocatable-arrays:blurb": "Fortran-এ অ্যালোকেটেবল অ্যারে: এমন অ্যারে যার আকার প্রোগ্রাম চলার সময় নির্ধারিত হয়, যাতে থাকে allocate, deallocate ও allocated, অ্যাসাইনমেন্টের সময় পুনরায় অ্যালোকেশন, অ্যালোকেটেবল আর্গুমেন্ট ও ফলাফল, এবং move_alloc।"
+  "concept:allocatable-arrays:blurb": "Fortran-এ অ্যালোকেটেবল অ্যারে: এমন অ্যারে যার আকার প্রোগ্রাম চলার সময় নির্ধারিত হয়, যাতে থাকে allocate, deallocate ও allocated, অ্যাসাইনমেন্টের সময় পুনরায় অ্যালোকেশন, অ্যালোকেটেবল আর্গুমেন্ট ও ফলাফল, এবং move_alloc।",
+  "concept:errors:name": "এরর",
+  "concept:errors:blurb": "Fortran-এ এরর, যেখানে কোনো এক্সসেপশন নেই: নামযুক্ত এরর কোড দিয়ে স্ট্যাটাস আর্গুমেন্টের মাধ্যমে ব্যর্থতা রিপোর্ট করা, Fortran-এর নিজস্ব স্টেটমেন্টের stat, errmsg ও iostat আর্গুমেন্ট, এবং error stop।"
 }
