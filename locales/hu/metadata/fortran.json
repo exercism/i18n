@@ -161,5 +161,7 @@
   "concept:loops:name": "Ciklusok",
   "concept:loops:blurb": "A Fortran do-ciklusai: számlált ciklusok opcionális léptetéssel, do while, végtelen ciklusok, valamint exit és cycle a kilépéshez vagy a következő iterációra ugráshoz, nevesített ciklusokkal az egymásba ágyazáshoz.",
   "concept:strings:name": "Stringek",
-  "concept:strings:blurb": "A Fortran karakterstringjei rögzített, feltételezett és halasztott hosszúsággal, szóközökkel való kitöltéssel, a // operátorral való összefűzéssel, részstringekkel, valamint a beépített len, len_trim, trim, adjustl és index függvényekkel."
+  "concept:strings:blurb": "A Fortran karakterstringjei rögzített, feltételezett és halasztott hosszúsággal, szóközökkel való kitöltéssel, a // operátorral való összefűzéssel, részstringekkel, valamint a beépített len, len_trim, trim, adjustl és index függvényekkel.",
+  "concept:characters:name": "Karakterek",
+  "concept:characters:blurb": "A Fortran string egyes karaktereivel való munka: végigmenni rajtuk egy ciklussal, lekérdezni az ASCII-kódjukat az iachar és az achar segítségével, összehasonlítani őket, aritmetikával megváltoztatni a kis- és nagybetűt, majd keresni a scan és a verify függvénnyel."
 }

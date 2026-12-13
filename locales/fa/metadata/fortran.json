@@ -161,5 +161,7 @@
   "concept:loops:name": "حلقه",
   "concept:loops:blurb": "حلقه‌های do در Fortran: حلقه‌های شمارشی با گام اختیاری، do while و حلقه‌های بی‌پایان؛ به‌علاوه exit و cycle برای خروج یا پرش به تکرار بعد، همراه با حلقه‌های نامدار برای تودرتویی.",
   "concept:strings:name": "رشته",
-  "concept:strings:blurb": "رشته‌های نویسه‌ای Fortran، با طول‌های ثابت، فرض‌شده و معوق و پُر کردن انتها با فاصله، پیوند دادن با //، زیررشته‌ها و توابع درونی len، len_trim، trim، adjustl و index."
+  "concept:strings:blurb": "رشته‌های نویسه‌ای Fortran، با طول‌های ثابت، فرض‌شده و معوق و پُر کردن انتها با فاصله، پیوند دادن با //، زیررشته‌ها و توابع درونی len، len_trim، trim، adjustl و index.",
+  "concept:characters:name": "کاراکتر",
+  "concept:characters:blurb": "کار با کاراکترهای تک‌تک یک رشته در Fortran: حلقه زدن روی آن‌ها، کدهای ASCII آن‌ها با `iachar` و `achar`، مقایسه‌شان، تغییر بزرگی و کوچکی حروف با عملیات حسابی و جست‌وجو با `scan` و `verify`."
 }

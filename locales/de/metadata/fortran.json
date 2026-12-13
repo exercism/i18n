@@ -161,5 +161,7 @@
   "concept:loops:name": "Schleifen",
   "concept:loops:blurb": "Fortrans do-Schleifen: gezählte Schleifen mit optionaler Schrittweite, do while, Endlosschleifen sowie exit und cycle, um eine Schleife zu verlassen oder zum nächsten Durchlauf zu springen, dazu benannte Schleifen für Verschachtelungen.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Fortran-Zeichenketten: feste, angenommene und erst zur Laufzeit festgelegte Längen, Auffüllen mit Leerzeichen, Verkettung mit //, Teilzeichenketten sowie die eingebauten Funktionen len, len_trim, trim, adjustl und index."
+  "concept:strings:blurb": "Fortran-Zeichenketten: feste, angenommene und erst zur Laufzeit festgelegte Längen, Auffüllen mit Leerzeichen, Verkettung mit //, Teilzeichenketten sowie die eingebauten Funktionen len, len_trim, trim, adjustl und index.",
+  "concept:characters:name": "Zeichen",
+  "concept:characters:blurb": "Mit den einzelnen Zeichen eines Fortran-Strings arbeiten: sie durchlaufen, ihre ASCII-Codes mit iachar und achar ermitteln, sie vergleichen, die Groß- und Kleinschreibung durch Rechnen ändern und mit scan und verify suchen."
 }

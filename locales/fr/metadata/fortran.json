@@ -161,5 +161,7 @@
   "concept:loops:name": "Boucles",
   "concept:loops:blurb": "Les boucles `do` de Fortran : des boucles comptées avec un pas facultatif, `do while`, des boucles infinies, ainsi que `exit` et `cycle` pour quitter la boucle ou passer à l'itération suivante, avec des boucles nommées pour gérer l'imbrication.",
   "concept:strings:name": "Chaînes de caractères",
-  "concept:strings:blurb": "Les chaînes de caractères de Fortran, avec leurs longueurs fixe, présumée ou différée, le remplissage par des espaces, la concaténation avec //, les sous-chaînes, ainsi que les fonctions intrinsèques len, len_trim, trim, adjustl et index."
+  "concept:strings:blurb": "Les chaînes de caractères de Fortran, avec leurs longueurs fixe, présumée ou différée, le remplissage par des espaces, la concaténation avec //, les sous-chaînes, ainsi que les fonctions intrinsèques len, len_trim, trim, adjustl et index.",
+  "concept:characters:name": "Caractères",
+  "concept:characters:blurb": "Manipuler les caractères individuels d'une _string_ Fortran : les parcourir en boucle, obtenir leurs codes ASCII avec iachar et achar, les comparer, changer leur casse par arithmétique et effectuer des recherches avec scan et verify."
 }

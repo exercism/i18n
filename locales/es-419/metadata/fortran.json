@@ -161,5 +161,7 @@
   "concept:loops:name": "Bucles",
   "concept:loops:blurb": "Los bucles do de Fortran: bucles con contador y un paso opcional, do while, bucles infinitos, y exit y cycle para salir del bucle o saltar hacia adelante; además, bucles con nombre para el anidamiento.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "Los string de Fortran, con longitudes fijas, asumidas y diferidas y relleno con espacios en blanco, unión con //, subcadenas y las funciones integradas len, len_trim, trim, adjustl e index."
+  "concept:strings:blurb": "Los string de Fortran, con longitudes fijas, asumidas y diferidas y relleno con espacios en blanco, unión con //, subcadenas y las funciones integradas len, len_trim, trim, adjustl e index.",
+  "concept:characters:name": "Caracteres",
+  "concept:characters:blurb": "Trabajar con los caracteres individuales de un string de Fortran: recorrerlos en un bucle, obtener sus códigos ASCII con iachar y achar, compararlos, cambiar mayúsculas y minúsculas mediante aritmética, y buscar con scan y verify."
 }

@@ -161,5 +161,7 @@
   "concept:loops:name": "ループ",
   "concept:loops:blurb": "Fortranの`do`ループでは、省略可能なステップを指定できる回数指定ループ、`do while`、無限ループ、ループを抜ける`exit`と先へスキップする`cycle`、入れ子に使う名前付きループを扱います。",
   "concept:strings:name": "文字列",
-  "concept:strings:blurb": "Fortranの文字列では、固定長・仮定長・遅延長、空白埋め、`//`による連結、部分文字列、組み込み関数`len`、`len_trim`、`trim`、`adjustl`、`index`を扱えます。"
+  "concept:strings:blurb": "Fortranの文字列では、固定長・仮定長・遅延長、空白埋め、`//`による連結、部分文字列、組み込み関数`len`、`len_trim`、`trim`、`adjustl`、`index`を扱えます。",
+  "concept:characters:name": "文字",
+  "concept:characters:blurb": "Fortranの文字列を1文字ずつ扱い、ループでの取り出し、`iachar`と`achar`を使ったASCIIコードの取得、文字の比較、算術による大文字・小文字の変換、`scan`と`verify`での検索について学びます。"
 }

@@ -161,5 +161,7 @@
   "concept:loops:name": "迴圈",
   "concept:loops:blurb": "Fortran 的 `do` 迴圈：可指定步長的計數迴圈、`do while`、無窮迴圈，以及用來離開迴圈或略過後續程式的 `exit` 與 `cycle`，還有供巢狀使用的具名迴圈。",
   "concept:strings:name": "字串",
-  "concept:strings:blurb": "Fortran 的字元字串，具有固定、假定與延遲長度及空白填充，可用 // 串接、取子字串，並使用內建函式 len、len_trim、trim、adjustl 與 index。"
+  "concept:strings:blurb": "Fortran 的字元字串，具有固定、假定與延遲長度及空白填充，可用 // 串接、取子字串，並使用內建函式 len、len_trim、trim、adjustl 與 index。",
+  "concept:characters:name": "字元",
+  "concept:characters:blurb": "處理 Fortran 字串裡的單一字元：用迴圈逐一走訪、以 iachar 和 achar 取得字元的 ASCII 碼、比較字元、透過算術改變大小寫，以及用 scan 和 verify 搜尋。"
 }

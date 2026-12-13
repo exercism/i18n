@@ -161,5 +161,7 @@
   "concept:loops:name": "Ciclos",
   "concept:loops:blurb": "Em Fortran, os ciclos do: ciclos contados com um passo opcional, do while, ciclos infinitos, e exit e cycle para sair ou saltar à frente, com ciclos com nome para os aninhar.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "As strings de carateres do Fortran: comprimentos fixos, assumidos e diferidos, preenchimento com espaços, junção com //, substrings e as funções intrínsecas len, len_trim, trim, adjustl e index."
+  "concept:strings:blurb": "As strings de carateres do Fortran: comprimentos fixos, assumidos e diferidos, preenchimento com espaços, junção com //, substrings e as funções intrínsecas len, len_trim, trim, adjustl e index.",
+  "concept:characters:name": "Carateres",
+  "concept:characters:blurb": "Trabalhar com os carateres individuais de uma string de Fortran: percorrê-los com um ciclo, os respetivos códigos ASCII com iachar e achar, compará-los, alterar maiúsculas e minúsculas por aritmética e procurar com scan e verify."
 }

@@ -161,5 +161,7 @@
   "concept:loops:name": "Laços",
   "concept:loops:blurb": "Os laços `do` do Fortran: laços contados com passo opcional, `do while`, laços sem fim, e `exit` e `cycle` para sair ou pular adiante, com laços nomeados para o aninhamento.",
   "concept:strings:name": "Strings",
-  "concept:strings:blurb": "As strings de caracteres do Fortran, com comprimentos fixos, assumidos e diferidos e preenchimento com espaços em branco, a junção com //, as substrings e as funções intrínsecas len, len_trim, trim, adjustl e index."
+  "concept:strings:blurb": "As strings de caracteres do Fortran, com comprimentos fixos, assumidos e diferidos e preenchimento com espaços em branco, a junção com //, as substrings e as funções intrínsecas len, len_trim, trim, adjustl e index.",
+  "concept:characters:name": "Caracteres",
+  "concept:characters:blurb": "Trabalhar com os caracteres individuais de uma string em Fortran: iterar sobre eles, ver seus códigos ASCII com iachar e achar, compará-los, alterar maiúsculas e minúsculas por aritmética e buscar com scan e verify."
 }

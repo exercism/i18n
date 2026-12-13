@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"bn":"মৌলিক বিষয়","en":"Basics"},
     "concepts/booleans": {"bn":"বুলিয়ান","en":"Booleans"},
+    "concepts/characters": {"bn":"ক্যারেক্টার","en":"Characters"},
     "concepts/conditionals": {"bn":"কন্ডিশনাল","en":"Conditionals"},
     "concepts/loops": {"bn":"লুপ","en":"Loops"},
     "concepts/numbers": {"bn":"সংখ্যা","en":"Numbers"},
@@ -62,6 +63,8 @@
     "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "concepts/booleans/about.md": ["83819b2fbfaebdeb789762e6428fa5379702d95b"],
     "concepts/booleans/introduction.md": ["06904f3abb3f424c220c34e839825896814c068d"],
+    "concepts/characters/about.md": ["5d396dcba4757cb1054dba049b6d85806c7ebb62"],
+    "concepts/characters/introduction.md": ["a95f6a54533705abc7791b427993ce13b90777a8"],
     "concepts/conditionals/about.md": ["780608a98991e5c1871f406862e09c373903e798"],
     "concepts/conditionals/introduction.md": ["e5f91e5c2cd15008f81c0a0c53a1003b2d34e1b5"],
     "concepts/loops/about.md": ["41cec0bd0a56a0bc68ad4f58ce7da753d56c7341"],

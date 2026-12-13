@@ -161,5 +161,7 @@
   "concept:loops:name": "循环",
   "concept:loops:blurb": "Fortran 的 do 循环：可带步长的计数循环、do while、无限循环，以及用于跳出循环或跳到下一轮迭代的 exit 和 cycle，嵌套时还可以给循环命名。",
   "concept:strings:name": "字符串",
-  "concept:strings:blurb": "Fortran 的字符串有固定长度、假定长度和延迟长度三种，会进行空格填充，可用 // 连接，也可取子串，并提供内置函数 len、len_trim、trim、adjustl 和 index。"
+  "concept:strings:blurb": "Fortran 的字符串有固定长度、假定长度和延迟长度三种，会进行空格填充，可用 // 连接，也可取子串，并提供内置函数 len、len_trim、trim、adjustl 和 index。",
+  "concept:characters:name": "字符",
+  "concept:characters:blurb": "处理 Fortran 字符串中的单个字符：遍历它们，用 iachar 和 achar 获取它们的 ASCII 编码，比较它们，通过算术运算改变大小写，并用 scan 和 verify 进行搜索。"
 }

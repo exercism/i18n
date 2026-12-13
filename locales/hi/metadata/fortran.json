@@ -161,5 +161,7 @@
   "concept:loops:name": "लूप",
   "concept:loops:blurb": "Fortran के do लूप: वैकल्पिक स्टेप वाले गिनती के लूप, do while लूप, अंतहीन लूप, और लूप से बाहर निकलने या अगले इटरेशन पर जाने के लिए exit और cycle, साथ ही नेस्टिंग के लिए नाम वाले लूप।",
   "concept:strings:name": "स्ट्रिंग",
-  "concept:strings:blurb": "Fortran में अक्षरों की स्ट्रिंग में निश्चित, अनुमानित और स्थगित लंबाइयाँ तथा खाली स्थान भरना, // से जोड़ना, सबस्ट्रिंग, और अंतर्निहित फंक्शन len, len_trim, trim, adjustl और index शामिल हैं।"
+  "concept:strings:blurb": "Fortran में अक्षरों की स्ट्रिंग में निश्चित, अनुमानित और स्थगित लंबाइयाँ तथा खाली स्थान भरना, // से जोड़ना, सबस्ट्रिंग, और अंतर्निहित फंक्शन len, len_trim, trim, adjustl और index शामिल हैं।",
+  "concept:characters:name": "अक्षर",
+  "concept:characters:blurb": "Fortran स्ट्रिंग के एक-एक अक्षर के साथ काम करना: उन पर लूप चलाना, iachar और achar से उनके ASCII कोड निकालना, उनकी तुलना करना, गणित से उनका केस बदलना, और scan तथा verify से उन्हें खोजना।"
 }

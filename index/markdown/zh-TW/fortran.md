@@ -231,6 +231,11 @@ This page is generated from [the index](../../json/zh-TW/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/zh-TW/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/zh-TW/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
 
+### Characters (字元)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/zh-TW/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/zh-TW/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
+
 ### Conditionals (條件式)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/zh-TW/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
