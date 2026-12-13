@@ -173,5 +173,7 @@
   "concept:array-operations:name": "عمليات المصفوفات",
   "concept:array-operations:blurb": "العمل على المصفوفات بأكملها دون حلقات: عمليات حسابية ومقارنات عنصرًا بعنصر، وعمليات الاختزال `sum` و`product` و`maxval` و`minval` و`count` و`any` و`all`، مع `maxloc` و`minloc` لإيجاد المواضع.",
   "concept:array-masks:name": "أقنعة المصفوفة",
-  "concept:array-masks:blurb": "أقنعة منطقية تختار عناصر من المصفوفة: وسيط القناع في `sum` وغيرها من عمليات الاختزال، و`pack` لاختيار العناصر، و`merge` و`where` لاختيارها وتغييرها، و`findloc` للبحث."
+  "concept:array-masks:blurb": "أقنعة منطقية تختار عناصر من المصفوفة: وسيط القناع في `sum` وغيرها من عمليات الاختزال، و`pack` لاختيار العناصر، و`merge` و`where` لاختيارها وتغييرها، و`findloc` للبحث.",
+  "concept:multi-dimensional-arrays:name": "المصفوفات متعددة الأبعاد",
+  "concept:multi-dimensional-arrays:blurb": "المصفوفات في Fortran: الإعلان عنها وفهرستها، و`reshape` وترتيب الأعمدة، والشكل والحجم باستخدام `dim`، ومقاطع الصفوف والأعمدة، والاختزالات على امتداد أحد الأبعاد، و`transpose` و`spread`."
 }

@@ -173,5 +173,7 @@
   "concept:array-operations:name": "Tömbműveletek",
   "concept:array-operations:blurb": "Egész tömbökkel ciklusok nélkül dolgozhatsz: elemenkénti aritmetika és összehasonlítások, valamint a sum, product, maxval, minval, count, any és all redukciók, a maxloc és a minloc segítségével pedig a pozíciókat keresheted meg.",
   "concept:array-masks:name": "Tömbmaszkok",
-  "concept:array-masks:blurb": "Logikai maszkok, amelyek egy tömb elemeit jelölik ki: a sum és más redukciók maszkargumentuma, a pack az elemek kiválogatásához, a merge és a where az elemek kiválasztásához és módosításához, valamint a findloc a kereséshez."
+  "concept:array-masks:blurb": "Logikai maszkok, amelyek egy tömb elemeit jelölik ki: a sum és más redukciók maszkargumentuma, a pack az elemek kiválogatásához, a merge és a where az elemek kiválasztásához és módosításához, valamint a findloc a kereséshez.",
+  "concept:multi-dimensional-arrays:name": "Többdimenziós tömbök",
+  "concept:multi-dimensional-arrays:blurb": "Mátrixok Fortranban: deklarálásuk és indexelésük, a reshape és az oszlopfolytonos sorrend, az alak és a méret lekérdezése a dim segítségével, sor- és oszlopszeletek, redukciók egy dimenzió mentén, valamint a transpose és a spread."
 }

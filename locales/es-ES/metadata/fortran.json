@@ -173,5 +173,7 @@
   "concept:array-operations:name": "Operaciones con arrays",
   "concept:array-operations:blurb": "Trabajar con arrays enteros sin bucles: aritmética y comparaciones elemento a elemento, y las reducciones sum, product, maxval, minval, count, any y all, con maxloc y minloc para encontrar posiciones.",
   "concept:array-masks:name": "Máscaras de arrays",
-  "concept:array-masks:blurb": "Máscaras lógicas que seleccionan elementos de un array: el argumento de máscara de sum y otras reducciones, pack para seleccionar elementos, merge y where para elegirlos y cambiarlos, y findloc para buscar."
+  "concept:array-masks:blurb": "Máscaras lógicas que seleccionan elementos de un array: el argumento de máscara de sum y otras reducciones, pack para seleccionar elementos, merge y where para elegirlos y cambiarlos, y findloc para buscar.",
+  "concept:multi-dimensional-arrays:name": "Arrays multidimensionales",
+  "concept:multi-dimensional-arrays:blurb": "Arrays en Fortran: cómo declararlos e indexarlos, reshape y el orden por columnas, la forma y el tamaño con dim, las secciones de filas y columnas, las reducciones a lo largo de una dimensión, y transpose y spread."
 }

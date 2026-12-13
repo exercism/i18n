@@ -173,5 +173,7 @@
   "concept:array-operations:name": "陣列運算",
   "concept:array-operations:blurb": "不用迴圈就能處理整個陣列：逐元素的算術運算與比較，以及歸約函式 sum、product、maxval、minval、count、any 和 all，還有用來找出位置的 maxloc 和 minloc。",
   "concept:array-masks:name": "陣列遮罩",
-  "concept:array-masks:blurb": "用邏輯遮罩挑出陣列中的元素：sum 和其他縮減運算的遮罩引數、用 pack 選取元素、用 merge 和 where 挑選並修改元素，以及用 findloc 搜尋。"
+  "concept:array-masks:blurb": "用邏輯遮罩挑出陣列中的元素：sum 和其他縮減運算的遮罩引數、用 pack 選取元素、用 merge 和 where 挑選並修改元素，以及用 findloc 搜尋。",
+  "concept:multi-dimensional-arrays:name": "多維陣列",
+  "concept:multi-dimensional-arrays:blurb": "Fortran 中的矩陣：宣告與索引、reshape 與欄優先順序、用 dim 取得形狀與大小、列與欄的區段、沿著某個維度進行縮減，以及 transpose 和 spread。"
 }

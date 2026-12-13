@@ -173,5 +173,7 @@
   "concept:array-operations:name": "配列操作",
   "concept:array-operations:blurb": "ループを使わずに配列全体を操作し、要素ごとの計算と比較、`sum`・`product`・`maxval`・`minval`・`count`・`any`・`all`による集計、位置を求める`maxloc`と`minloc`まで扱います。",
   "concept:array-masks:name": "配列マスク",
-  "concept:array-masks:blurb": "配列の要素を選び出す論理マスクについて、`sum`などの集約処理におけるマスク引数、要素を選択する`pack`、要素の選択と変更を行う`merge`と`where`、検索を行う`findloc`を扱います。"
+  "concept:array-masks:blurb": "配列の要素を選び出す論理マスクについて、`sum`などの集約処理におけるマスク引数、要素を選択する`pack`、要素の選択と変更を行う`merge`と`where`、検索を行う`findloc`を扱います。",
+  "concept:multi-dimensional-arrays:name": "多次元配列",
+  "concept:multi-dimensional-arrays:blurb": "Fortranの行列：宣言とインデックス指定、`reshape`と列優先順序、`dim`を使った形状とサイズ、行と列の部分配列、次元方向の縮約、`transpose`と`spread`。"
 }

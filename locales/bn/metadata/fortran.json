@@ -173,5 +173,7 @@
   "concept:array-operations:name": "অ্যারে অপারেশন",
   "concept:array-operations:blurb": "লুপ ছাড়াই পুরো অ্যারেতে কাজ করা: এলিমেন্টে এলিমেন্টে পাটিগণিত ও তুলনা, আর রিডাকশন sum, product, maxval, minval, count, any ও all, সাথে অবস্থান খুঁজে বের করার জন্য maxloc ও minloc।",
   "concept:array-masks:name": "অ্যারে মাস্ক",
-  "concept:array-masks:blurb": "লজিক্যাল মাস্ক অ্যারের এলিমেন্ট বেছে নেয়: sum ও অন্যান্য রিডাকশনের মাস্ক আর্গুমেন্ট, এলিমেন্ট বাছাই করতে pack, এলিমেন্ট বেছে নিতে ও সেগুলো পরিবর্তন করতে merge ও where, আর খুঁজতে findloc।"
+  "concept:array-masks:blurb": "লজিক্যাল মাস্ক অ্যারের এলিমেন্ট বেছে নেয়: sum ও অন্যান্য রিডাকশনের মাস্ক আর্গুমেন্ট, এলিমেন্ট বাছাই করতে pack, এলিমেন্ট বেছে নিতে ও সেগুলো পরিবর্তন করতে merge ও where, আর খুঁজতে findloc।",
+  "concept:multi-dimensional-arrays:name": "বহুমাত্রিক অ্যারে",
+  "concept:multi-dimensional-arrays:blurb": "Fortran-এ ম্যাট্রিক্স: সেগুলোকে ডিক্লেয়ার ও ইনডেক্স করা, reshape ও কলাম-মেজর অর্ডার, dim দিয়ে শেপ ও সাইজ, রো ও কলাম সেকশন, একটি ডাইমেনশন বরাবর রিডাকশন, transpose ও spread।"
 }

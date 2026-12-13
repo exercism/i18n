@@ -173,5 +173,7 @@
   "concept:array-operations:name": "عملیات آرایه",
   "concept:array-operations:blurb": "کار کردن روی کل آرایه‌ها بدون حلقه: محاسبات و مقایسه‌های عنصر‌به‌عنصر، و توابع کاهشی `sum`، `product`، `maxval`، `minval`، `count`، `any` و `all`، همراه با `maxloc` و `minloc` برای یافتن موقعیت‌ها.",
   "concept:array-masks:name": "ماسک آرایه",
-  "concept:array-masks:blurb": "ماسک‌های منطقی که عنصرهای یک آرایه را انتخاب می‌کنند: آرگومان ماسک در `sum` و دیگر کاهش‌ها، `pack` برای انتخاب عناصر، `merge` و `where` برای انتخاب و تغییر آن‌ها، و `findloc` برای جست‌وجو."
+  "concept:array-masks:blurb": "ماسک‌های منطقی که عنصرهای یک آرایه را انتخاب می‌کنند: آرگومان ماسک در `sum` و دیگر کاهش‌ها، `pack` برای انتخاب عناصر، `merge` و `where` برای انتخاب و تغییر آن‌ها، و `findloc` برای جست‌وجو.",
+  "concept:multi-dimensional-arrays:name": "آرایه‌ی چندبعدی",
+  "concept:multi-dimensional-arrays:blurb": "ماتریس‌ها در Fortran: اعلان و نمایه‌گذاری آن‌ها، `reshape` و ترتیب ستون‌محور، شکل و اندازه با `dim`، بخش‌های سطر و ستون، کاهش‌ها در امتداد یک بعد و همچنین `transpose` و `spread`."
 }

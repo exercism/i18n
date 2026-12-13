@@ -173,5 +173,7 @@
   "concept:array-operations:name": "Операції з масивами",
   "concept:array-operations:blurb": "Робота з масивами як з єдиним цілим, без циклів: поелементні арифметичні дії та порівняння, редукції sum, product, maxval, minval, count, any та all, а також maxloc і minloc для пошуку позицій.",
   "concept:array-masks:name": "Маски масивів",
-  "concept:array-masks:blurb": "Логічні маски, що вибирають елементи масиву: аргумент маски в sum та інших згортках, pack для вибору елементів, merge і where для того, щоб вибирати й змінювати їх, а також findloc для пошуку."
+  "concept:array-masks:blurb": "Логічні маски, що вибирають елементи масиву: аргумент маски в sum та інших згортках, pack для вибору елементів, merge і where для того, щоб вибирати й змінювати їх, а також findloc для пошуку.",
+  "concept:multi-dimensional-arrays:name": "Багатовимірні масиви",
+  "concept:multi-dimensional-arrays:blurb": "Матриці у Fortran: оголошення та індексування, reshape і порядок за стовпцями, форма та розмір за допомогою dim, зрізи рядків і стовпців, зведення вздовж виміру, transpose і spread."
 }

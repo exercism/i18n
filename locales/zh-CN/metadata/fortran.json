@@ -173,5 +173,7 @@
   "concept:array-operations:name": "数组操作",
   "concept:array-operations:blurb": "不用循环操作整个数组：逐元素的算术运算和比较，以及归约函数 sum、product、maxval、minval、count、any 和 all，再用 maxloc 和 minloc 找出位置。",
   "concept:array-masks:name": "数组掩码",
-  "concept:array-masks:blurb": "用逻辑掩码挑出数组中的元素：sum 等归约操作的 mask 参数，用 pack 选取元素，用 merge 和 where 选择并修改元素，用 findloc 进行查找。"
+  "concept:array-masks:blurb": "用逻辑掩码挑出数组中的元素：sum 等归约操作的 mask 参数，用 pack 选取元素，用 merge 和 where 选择并修改元素，用 findloc 进行查找。",
+  "concept:multi-dimensional-arrays:name": "多维数组",
+  "concept:multi-dimensional-arrays:blurb": "Fortran 中的矩阵：声明矩阵和索引元素、reshape 与列主序、用 dim 获取形状和大小、行区段与列区段、沿某个维度做归约，以及 transpose 和 spread。"
 }

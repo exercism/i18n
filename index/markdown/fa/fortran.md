@@ -261,6 +261,11 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/fa/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/fa/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
 
+### Multi-dimensional Arrays (آرایه‌ی چندبعدی)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/introduction.md)): [Latest](../../../locales/fa/content/52/e1/f676208f733b0e384c3b6a2019cddc7671cf.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/about.md)): [Latest](../../../locales/fa/content/7d/57/c8cb27a1f2e1ee1d633c590b81a6925aad60.md)
+
 ### Numbers (اعداد)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fa/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
