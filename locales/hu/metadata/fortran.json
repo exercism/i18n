@@ -183,5 +183,7 @@
   "concept:subroutines:name": "Szubrutinok",
   "concept:subroutines:blurb": "Szubrutinok Fortranban: a call utasítással futtatott eljárások, amelyek az eredményeiket intent(out) és intent(inout) argumentumokon keresztül adják vissza, és a hívó változóit helyben is módosíthatják.",
   "concept:optional-arguments:name": "Választható argumentumok",
-  "concept:optional-arguments:blurb": "Választható argumentumok a Fortranban: olyan argumentumok, amelyeket a hívó kihagyhat; ellenőrizheted őket a present függvénnyel, adhatsz nekik alapértelmezett értéket, és bármelyik argumentumot átadhatod név szerint, kulcsszó-argumentumként."
+  "concept:optional-arguments:blurb": "Választható argumentumok a Fortranban: olyan argumentumok, amelyeket a hívó kihagyhat; ellenőrizheted őket a present függvénnyel, adhatsz nekik alapértelmezett értéket, és bármelyik argumentumot átadhatod név szerint, kulcsszó-argumentumként.",
+  "concept:allocatable-arrays:name": "Allokálható tömbök",
+  "concept:allocatable-arrays:blurb": "Allokálható tömbök a Fortranban: olyan tömbök, amelyek méretét a program futása közben állítod be, az allocate, a deallocate és az allocated használatával, értékadáskor történő újraallokációval, allokálható argumentumokkal és eredményekkel, valamint a move_alloc eljárással."
 }

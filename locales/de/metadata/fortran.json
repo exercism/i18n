@@ -183,5 +183,7 @@
   "concept:subroutines:name": "Subroutinen",
   "concept:subroutines:blurb": "Unterprogramme in Fortran: Prozeduren, die mit call aufgerufen werden, ihre Ergebnisse über intent(out)- und intent(inout)-Argumente zurückgeben und die Variablen des Aufrufers direkt verändern können.",
   "concept:optional-arguments:name": "Optionale Argumente",
-  "concept:optional-arguments:blurb": "Optionale Argumente in Fortran: Argumente, die der Aufrufer weglassen darf, wie du sie mit present prüfst, wie du ihnen Standardwerte gibst und wie du jedes Argument über seinen Namen als Schlüsselwortargument übergibst."
+  "concept:optional-arguments:blurb": "Optionale Argumente in Fortran: Argumente, die der Aufrufer weglassen darf, wie du sie mit present prüfst, wie du ihnen Standardwerte gibst und wie du jedes Argument über seinen Namen als Schlüsselwortargument übergibst.",
+  "concept:allocatable-arrays:name": "Allokierbare Arrays",
+  "concept:allocatable-arrays:blurb": "Allokierbare Arrays in Fortran: Arrays, deren Größe erst beim Lauf des Programms festgelegt wird, mit allocate, deallocate und allocated, Reallokation bei Zuweisung, allokierbaren Argumenten und Ergebnissen sowie move_alloc."
 }

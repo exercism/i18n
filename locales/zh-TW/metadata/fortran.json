@@ -183,5 +183,7 @@
   "concept:subroutines:name": "副程式",
   "concept:subroutines:blurb": "Fortran 的副程式：以 `call` 執行的程序，會透過 `intent(out)` 與 `intent(inout)` 引數把結果傳回，並且能直接改變呼叫端的變數。",
   "concept:optional-arguments:name": "選擇性引數",
-  "concept:optional-arguments:blurb": "在 Fortran 中，選擇性引數指的是呼叫端可以省略的引數：你可以用 `present` 檢查它有沒有被傳入、設定預設值，也可以用關鍵字引數的方式，依名稱傳入任何引數。"
+  "concept:optional-arguments:blurb": "在 Fortran 中，選擇性引數指的是呼叫端可以省略的引數：你可以用 `present` 檢查它有沒有被傳入、設定預設值，也可以用關鍵字引數的方式，依名稱傳入任何引數。",
+  "concept:allocatable-arrays:name": "可分配陣列",
+  "concept:allocatable-arrays:blurb": "Fortran 的可分配陣列：大小會在程式執行時才決定的陣列，包含 allocate、deallocate 和 allocated，賦值時重新分配，可分配的引數與結果，以及 move_alloc。"
 }

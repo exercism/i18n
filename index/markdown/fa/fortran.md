@@ -221,6 +221,11 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 
 ## Concepts
 
+### Allocatable Arrays (آرایه‌ی قابل تخصیص)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/introduction.md)): [Latest](../../../locales/fa/content/d5/8b/5e72a39ad05056c41806db35b4c8d6a6f2bd.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/about.md)): [Latest](../../../locales/fa/content/d8/a6/8e5eed75c5191acc9da5f31d525c776c622e.md)
+
 ### Array Masks (ماسک آرایه)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/fa/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)

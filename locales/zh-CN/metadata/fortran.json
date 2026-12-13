@@ -183,5 +183,7 @@
   "concept:subroutines:name": "子程序",
   "concept:subroutines:blurb": "Fortran 中的子程序：过程用`call`调用，结果通过 intent(out) 和 intent(inout) 实参传回，并且能就地修改调用方的变量。",
   "concept:optional-arguments:name": "可选参数",
-  "concept:optional-arguments:blurb": "Fortran 中的可选参数是指调用方可以省略的实参：用 present 检查它们是否存在，为它们指定默认值，以及按名字把任意实参作为关键字实参传入。"
+  "concept:optional-arguments:blurb": "Fortran 中的可选参数是指调用方可以省略的实参：用 present 检查它们是否存在，为它们指定默认值，以及按名字把任意实参作为关键字实参传入。",
+  "concept:allocatable-arrays:name": "可分配数组",
+  "concept:allocatable-arrays:blurb": "Fortran 中的可分配数组：大小在程序运行时才确定的数组，涉及 allocate、deallocate 和 allocated，赋值时重新分配，可分配实参和结果，以及 move_alloc。"
 }

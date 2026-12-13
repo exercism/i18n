@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "ko",
   "names": {
+    "concepts/allocatable-arrays": {"en":"Allocatable Arrays","ko":"할당 가능한 배열"},
     "concepts/array-masks": {"en":"Array Masks","ko":"배열 마스크"},
     "concepts/array-operations": {"en":"Array Operations","ko":"배열 연산"},
     "concepts/arrays": {"en":"Arrays","ko":"배열"},
@@ -69,6 +70,8 @@
     "exercises/practice/yacht": {"en":"Yacht","ko":"Yacht"}
   },
   "paths": {
+    "concepts/allocatable-arrays/about.md": ["d8a68e5eed75c5191acc9da5f31d525c776c622e"],
+    "concepts/allocatable-arrays/introduction.md": ["d58b5e72a39ad05056c41806db35b4c8d6a6f2bd"],
     "concepts/array-masks/about.md": ["53019b8f9218d775af981b3e0c727490b37274d4"],
     "concepts/array-masks/introduction.md": ["2bf3c9556e8dffc0d218113eb3e796885ce142d2"],
     "concepts/array-operations/about.md": ["68e50dcfb16885776a7c95a14abb34edd938bfb6"],

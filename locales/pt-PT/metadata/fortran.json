@@ -183,5 +183,7 @@
   "concept:subroutines:name": "Sub-rotinas",
   "concept:subroutines:blurb": "Sub-rotinas em Fortran: os procedimentos são executados com call, devolvem os seus resultados através dos argumentos intent(out) e intent(inout) e podem alterar diretamente as variáveis de quem os chama.",
   "concept:optional-arguments:name": "Argumentos opcionais",
-  "concept:optional-arguments:blurb": "Argumentos opcionais em Fortran: argumentos que quem chama pode omitir, a verificação dos mesmos com `present`, a atribuição de valores predefinidos e a passagem de qualquer argumento pelo nome, como argumento por palavra-chave."
+  "concept:optional-arguments:blurb": "Argumentos opcionais em Fortran: argumentos que quem chama pode omitir, a verificação dos mesmos com `present`, a atribuição de valores predefinidos e a passagem de qualquer argumento pelo nome, como argumento por palavra-chave.",
+  "concept:allocatable-arrays:name": "Arrays alocáveis",
+  "concept:allocatable-arrays:blurb": "Arrays alocáveis em Fortran: arrays cujo tamanho é definido durante a execução do programa, com allocate, deallocate e allocated, realocação na atribuição, argumentos e resultados alocáveis, e move_alloc."
 }

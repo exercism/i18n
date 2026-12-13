@@ -183,5 +183,7 @@
   "concept:subroutines:name": "サブルーチン",
   "concept:subroutines:blurb": "Fortranのサブルーチン：手続きは`call`で実行し、結果を`intent(out)`と`intent(inout)`の引数を通して返し、呼び出し元の変数をその場で変更することもできます。",
   "concept:optional-arguments:name": "オプション引数",
-  "concept:optional-arguments:blurb": "Fortranの省略可能な引数では、呼び出し側が省略できる引数をpresentで確認する方法、既定値を与える方法、そして任意の引数をキーワード引数として名前で渡す方法を扱います。"
+  "concept:optional-arguments:blurb": "Fortranの省略可能な引数では、呼び出し側が省略できる引数をpresentで確認する方法、既定値を与える方法、そして任意の引数をキーワード引数として名前で渡す方法を扱います。",
+  "concept:allocatable-arrays:name": "割付け可能配列",
+  "concept:allocatable-arrays:blurb": "Fortranの割付け可能配列は、プログラムの実行中にサイズが決まる配列です。`allocate`と`deallocate`、`allocated`による割付けと解放、代入時の再割付け、割付け可能な引数と結果、そして`move_alloc`を扱います。"
 }
