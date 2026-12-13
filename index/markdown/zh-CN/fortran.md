@@ -256,6 +256,11 @@ This page is generated from [the index](../../json/zh-CN/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/zh-CN/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/zh-CN/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
 
+### String Formatting (字符串格式化)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/zh-CN/content/bb/d9/61b89af8a1a65210420b222671d0edc432b5.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/zh-CN/content/33/1e/0ce3efc2a53b054e6d80b9a19b48a4275d8e.md)
+
 ### Strings (字符串)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/zh-CN/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)

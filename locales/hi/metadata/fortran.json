@@ -165,5 +165,7 @@
   "concept:characters:name": "अक्षर",
   "concept:characters:blurb": "Fortran स्ट्रिंग के एक-एक अक्षर के साथ काम करना: उन पर लूप चलाना, iachar और achar से उनके ASCII कोड निकालना, उनकी तुलना करना, गणित से उनका केस बदलना, और scan तथा verify से उन्हें खोजना।",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "Fortran का select case कंस्ट्रक्ट पूर्णांक, अक्षर या लॉजिकल वैल्यू की कॉन्स्टेंट की सूचियों और रेंजों से तुलना करके एक ब्लॉक चुनता है, और बाकी सब के लिए case default होता है।"
+  "concept:select-case:blurb": "Fortran का select case कंस्ट्रक्ट पूर्णांक, अक्षर या लॉजिकल वैल्यू की कॉन्स्टेंट की सूचियों और रेंजों से तुलना करके एक ब्लॉक चुनता है, और बाकी सब के लिए case default होता है।",
+  "concept:string-formatting:name": "स्ट्रिंग फॉर्मेटिंग",
+  "concept:string-formatting:blurb": "संख्याओं को स्ट्रिंग में लिखकर टेक्स्ट में बदलना, फॉर्मेट स्ट्रिंग और a, i, f तथा x एडिट डिस्क्रिप्टर के साथ, शुरुआती शून्य, न्यूनतम चौड़ाई, और स्ट्रिंग से संख्याएँ पढ़ना।"
 }

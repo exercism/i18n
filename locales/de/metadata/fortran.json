@@ -165,5 +165,7 @@
   "concept:characters:name": "Zeichen",
   "concept:characters:blurb": "Mit den einzelnen Zeichen eines Fortran-Strings arbeiten: sie durchlaufen, ihre ASCII-Codes mit iachar und achar ermitteln, sie vergleichen, die Groß- und Kleinschreibung durch Rechnen ändern und mit scan und verify suchen.",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "Das select case-Konstrukt in Fortran wählt einen Block aus, indem es eine Ganzzahl, einen Zeichenwert oder einen logischen Wert mit Listen und Bereichen von Konstanten vergleicht, wobei case default alles Übrige auffängt."
+  "concept:select-case:blurb": "Das select case-Konstrukt in Fortran wählt einen Block aus, indem es eine Ganzzahl, einen Zeichenwert oder einen logischen Wert mit Listen und Bereichen von Konstanten vergleicht, wobei case default alles Übrige auffängt.",
+  "concept:string-formatting:name": "String-Formatierung",
+  "concept:string-formatting:blurb": "Zahlen in Text umwandeln, indem du sie in einen String schreibst, mit Formatstrings und den Edit-Deskriptoren a, i, f und x, führenden Nullen, Mindestbreiten und dem Einlesen von Zahlen aus einem String."
 }

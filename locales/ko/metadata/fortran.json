@@ -165,5 +165,7 @@
   "concept:characters:name": "문자",
   "concept:characters:blurb": "Fortran 문자열을 이루는 개별 문자를 다뤄요. 문자를 하나씩 반복해서 살펴보고, `iachar`와 `achar`로 ASCII 코드를 구하고, 문자를 비교하고, 산술 연산으로 대소문자를 바꾸고, `scan`과 `verify`로 검색해요.",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "Fortran의 select case 구문에서는 정수, 문자, 논리 값을 상수 목록이나 범위와 비교해 실행할 블록을 고르고, 그 밖의 값은 case default로 처리해요."
+  "concept:select-case:blurb": "Fortran의 select case 구문에서는 정수, 문자, 논리 값을 상수 목록이나 범위와 비교해 실행할 블록을 고르고, 그 밖의 값은 case default로 처리해요.",
+  "concept:string-formatting:name": "문자열 서식 지정",
+  "concept:string-formatting:blurb": "형식 문자열과 a, i, f, x 편집 서술자를 사용해 숫자를 문자열에 써서 텍스트로 바꾸는 방법과 앞자리 0, 최소 너비, 그리고 문자열에서 숫자를 읽는 방법을 배워요."
 }

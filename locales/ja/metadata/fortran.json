@@ -165,5 +165,7 @@
   "concept:characters:name": "文字",
   "concept:characters:blurb": "Fortranの文字列を1文字ずつ扱い、ループでの取り出し、`iachar`と`achar`を使ったASCIIコードの取得、文字の比較、算術による大文字・小文字の変換、`scan`と`verify`での検索について学びます。",
   "concept:select-case:name": "`select case`構文",
-  "concept:select-case:blurb": "Fortranの`select case`構文は、整数・文字・論理値のいずれかを定数のリストや範囲と比較して実行するブロックを選び、それ以外のすべてには`case default`を使います。"
+  "concept:select-case:blurb": "Fortranの`select case`構文は、整数・文字・論理値のいずれかを定数のリストや範囲と比較して実行するブロックを選び、それ以外のすべてには`case default`を使います。",
+  "concept:string-formatting:name": "文字列の書式設定",
+  "concept:string-formatting:blurb": "書式文字列と編集記述子`a`、`i`、`f`、`x`を使い、先頭のゼロや最小幅を指定しながら数値を文字列に書き込んでテキストに変換する方法と、文字列から数値を読み取る方法を扱います。"
 }

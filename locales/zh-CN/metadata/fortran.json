@@ -165,5 +165,7 @@
   "concept:characters:name": "字符",
   "concept:characters:blurb": "处理 Fortran 字符串中的单个字符：遍历它们，用 iachar 和 achar 获取它们的 ASCII 编码，比较它们，通过算术运算改变大小写，并用 scan 和 verify 进行搜索。",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "Fortran 的 select case 结构：它将整数、字符或逻辑值与一系列常量列表和常量范围进行比较，从而选定要执行的代码块，其余情况则交给 case default 处理。"
+  "concept:select-case:blurb": "Fortran 的 select case 结构：它将整数、字符或逻辑值与一系列常量列表和常量范围进行比较，从而选定要执行的代码块，其余情况则交给 case default 处理。",
+  "concept:string-formatting:name": "字符串格式化",
+  "concept:string-formatting:blurb": "通过格式化字符串以及编辑描述符 a、i、f 和 x，把数字写入字符串从而转成文本，涉及前导零、最小宽度，以及从字符串中读取数字。"
 }

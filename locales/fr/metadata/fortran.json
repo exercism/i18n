@@ -165,5 +165,7 @@
   "concept:characters:name": "Caractères",
   "concept:characters:blurb": "Manipuler les caractères individuels d'une _string_ Fortran : les parcourir en boucle, obtenir leurs codes ASCII avec iachar et achar, les comparer, changer leur casse par arithmétique et effectuer des recherches avec scan et verify.",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "La construction `select case` de Fortran, qui choisit un bloc en comparant une valeur entière, de type caractère ou logique à des listes et des plages de constantes, avec `case default` pour tout le reste."
+  "concept:select-case:blurb": "La construction `select case` de Fortran, qui choisit un bloc en comparant une valeur entière, de type caractère ou logique à des listes et des plages de constantes, avec `case default` pour tout le reste.",
+  "concept:string-formatting:name": "Formatage de chaînes",
+  "concept:string-formatting:blurb": "Transformer des nombres en texte en les écrivant dans une _string_, avec des chaînes de format et les descripteurs de format a, i, f et x, les zéros initiaux, les largeurs minimales, et la lecture de nombres depuis une _string_."
 }

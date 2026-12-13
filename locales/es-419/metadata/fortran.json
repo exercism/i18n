@@ -165,5 +165,7 @@
   "concept:characters:name": "Caracteres",
   "concept:characters:blurb": "Trabajar con los caracteres individuales de un string de Fortran: recorrerlos en un bucle, obtener sus códigos ASCII con iachar y achar, compararlos, cambiar mayúsculas y minúsculas mediante aritmética, y buscar con scan y verify.",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "La construcción select case de Fortran, que elige un bloque al comparar un valor entero, de carácter o lógico con listas y rangos de constantes, y que usa case default para todo lo demás."
+  "concept:select-case:blurb": "La construcción select case de Fortran, que elige un bloque al comparar un valor entero, de carácter o lógico con listas y rangos de constantes, y que usa case default para todo lo demás.",
+  "concept:string-formatting:name": "Formato de strings",
+  "concept:string-formatting:blurb": "Convertir números en texto escribiéndolos en un string, con strings de formato y los descriptores de edición a, i, f y x, ceros iniciales, anchos mínimos y la lectura de números desde un string."
 }

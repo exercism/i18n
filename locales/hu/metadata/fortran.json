@@ -165,5 +165,7 @@
   "concept:characters:name": "Karakterek",
   "concept:characters:blurb": "A Fortran string egyes karaktereivel való munka: végigmenni rajtuk egy ciklussal, lekérdezni az ASCII-kódjukat az iachar és az achar segítségével, összehasonlítani őket, aritmetikával megváltoztatni a kis- és nagybetűt, majd keresni a scan és a verify függvénnyel.",
   "concept:select-case:name": "Select Case",
-  "concept:select-case:blurb": "A Fortran select case szerkezete, amely egy egész szám, karakter vagy logikai érték és konstansok listái, illetve tartományai összehasonlításával választ ki egy kódblokkot, minden más esetre pedig a case default ág szolgál."
+  "concept:select-case:blurb": "A Fortran select case szerkezete, amely egy egész szám, karakter vagy logikai érték és konstansok listái, illetve tartományai összehasonlításával választ ki egy kódblokkot, minden más esetre pedig a case default ág szolgál.",
+  "concept:string-formatting:name": "Stringformázás",
+  "concept:string-formatting:blurb": "Számok szöveggé alakítása úgy, hogy stringbe írjuk őket: formázó stringekkel és az a, i, f és x szerkesztési leíróval, vezető nullákkal és minimális mezőszélességgel, valamint számok beolvasása stringből."
 }
