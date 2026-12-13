@@ -167,5 +167,7 @@
   "concept:select-case:name": "Select Case",
   "concept:select-case:blurb": "Fortran 的 select case 结构：它将整数、字符或逻辑值与一系列常量列表和常量范围进行比较，从而选定要执行的代码块，其余情况则交给 case default 处理。",
   "concept:string-formatting:name": "字符串格式化",
-  "concept:string-formatting:blurb": "通过格式化字符串以及编辑描述符 a、i、f 和 x，把数字写入字符串从而转成文本，涉及前导零、最小宽度，以及从字符串中读取数字。"
+  "concept:string-formatting:blurb": "通过格式化字符串以及编辑描述符 a、i、f 和 x，把数字写入字符串从而转成文本，涉及前导零、最小宽度，以及从字符串中读取数字。",
+  "concept:arrays:name": "数组",
+  "concept:arrays:blurb": "Fortran 的一维固定大小数组：数组构造器、声明、从 1 开始的下标、大小、诸如 a(2:4) 这样的切片、遍历数组的循环、假定形状实参，以及返回数组的函数。"
 }

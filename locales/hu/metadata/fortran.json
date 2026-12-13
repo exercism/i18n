@@ -167,5 +167,7 @@
   "concept:select-case:name": "Select Case",
   "concept:select-case:blurb": "A Fortran select case szerkezete, amely egy egész szám, karakter vagy logikai érték és konstansok listái, illetve tartományai összehasonlításával választ ki egy kódblokkot, minden más esetre pedig a case default ág szolgál.",
   "concept:string-formatting:name": "Stringformázás",
-  "concept:string-formatting:blurb": "Számok szöveggé alakítása úgy, hogy stringbe írjuk őket: formázó stringekkel és az a, i, f és x szerkesztési leíróval, vezető nullákkal és minimális mezőszélességgel, valamint számok beolvasása stringből."
+  "concept:string-formatting:blurb": "Számok szöveggé alakítása úgy, hogy stringbe írjuk őket: formázó stringekkel és az a, i, f és x szerkesztési leíróval, vezető nullákkal és minimális mezőszélességgel, valamint számok beolvasása stringből.",
+  "concept:arrays:name": "Tömbök",
+  "concept:arrays:blurb": "A Fortran rögzített méretű, egydimenziós tömbjei: tömbkonstruktorok, deklarációk, az 1-től induló indexelés, a méret lekérdezése, szeletek, például a(2:4), a tömbön végigmenő ciklusok, assumed-shape argumentumok és a tömböt visszaadó függvények."
 }

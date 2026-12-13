@@ -167,5 +167,7 @@
   "concept:select-case:name": "`select case`構文",
   "concept:select-case:blurb": "Fortranの`select case`構文は、整数・文字・論理値のいずれかを定数のリストや範囲と比較して実行するブロックを選び、それ以外のすべてには`case default`を使います。",
   "concept:string-formatting:name": "文字列の書式設定",
-  "concept:string-formatting:blurb": "書式文字列と編集記述子`a`、`i`、`f`、`x`を使い、先頭のゼロや最小幅を指定しながら数値を文字列に書き込んでテキストに変換する方法と、文字列から数値を読み取る方法を扱います。"
+  "concept:string-formatting:blurb": "書式文字列と編集記述子`a`、`i`、`f`、`x`を使い、先頭のゼロや最小幅を指定しながら数値を文字列に書き込んでテキストに変換する方法と、文字列から数値を読み取る方法を扱います。",
+  "concept:arrays:name": "配列",
+  "concept:arrays:blurb": "Fortranの固定サイズの1次元配列について、配列コンストラクター、宣言、1始まりのインデックス、サイズ、`a(2:4)`のようなセクション、配列の繰り返し処理、仮定形状引数、配列を返す関数を学びます。"
 }

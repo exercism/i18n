@@ -221,6 +221,11 @@ This page is generated from [the index](../../json/fr/fortran.json) by `scripts/
 
 ## Concepts
 
+### Arrays (Tableaux)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/fr/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/fr/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
+
 ### Basics (Les bases)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/fr/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)

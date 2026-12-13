@@ -167,5 +167,7 @@
   "concept:select-case:name": "Select Case",
   "concept:select-case:blurb": "Fortran 的 select case 建構，會將整數、字元或邏輯值與常數清單及範圍進行比較，藉此選擇要執行的程式區塊，其他情況則交由 case default 處理。",
   "concept:string-formatting:name": "字串格式化",
-  "concept:string-formatting:blurb": "透過格式字串與編輯描述元 a、i、f、x，把數字寫入字串以轉成文字，並涵蓋前導零、最小寬度，以及從字串讀取數字。"
+  "concept:string-formatting:blurb": "透過格式字串與編輯描述元 a、i、f、x，把數字寫入字串以轉成文字，並涵蓋前導零、最小寬度，以及從字串讀取數字。",
+  "concept:arrays:name": "陣列",
+  "concept:arrays:blurb": "Fortran 的一維固定大小陣列：陣列建構子、宣告、從 1 開始的索引、大小、像 a(2:4) 這樣的切片、走訪陣列的迴圈、假定形狀引數，以及回傳陣列的函式。"
 }

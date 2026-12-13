@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "zh-CN",
   "names": {
+    "concepts/arrays": {"en":"Arrays","zh-CN":"数组"},
     "concepts/basics": {"en":"Basics","zh-CN":"基础"},
     "concepts/booleans": {"en":"Booleans","zh-CN":"布尔值"},
     "concepts/characters": {"en":"Characters","zh-CN":"字符"},
@@ -61,6 +62,8 @@
     "exercises/practice/yacht": {"en":"Yacht","zh-CN":"快艇"}
   },
   "paths": {
+    "concepts/arrays/about.md": ["352e5aa9f585a5101552b9ea0bac5822392bc1f2"],
+    "concepts/arrays/introduction.md": ["01ccd1f556b51eafde988837d1945b34fe25f7c7"],
     "concepts/basics/about.md": ["82d469a7c4638a13f0c99741891ce8311ea6d20b"],
     "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "concepts/booleans/about.md": ["83819b2fbfaebdeb789762e6428fa5379702d95b"],

@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "zh-TW",
   "names": {
+    "concepts/arrays": {"en":"Arrays","zh-TW":"陣列"},
     "concepts/basics": {"en":"Basics","zh-TW":"基礎"},
     "concepts/booleans": {"en":"Booleans","zh-TW":"布林值"},
     "concepts/characters": {"en":"Characters","zh-TW":"字元"},
@@ -61,6 +62,8 @@
     "exercises/practice/yacht": {"en":"Yacht","zh-TW":"快艇骰子"}
   },
   "paths": {
+    "concepts/arrays/about.md": ["352e5aa9f585a5101552b9ea0bac5822392bc1f2"],
+    "concepts/arrays/introduction.md": ["01ccd1f556b51eafde988837d1945b34fe25f7c7"],
     "concepts/basics/about.md": ["82d469a7c4638a13f0c99741891ce8311ea6d20b"],
     "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "concepts/booleans/about.md": ["83819b2fbfaebdeb789762e6428fa5379702d95b"],

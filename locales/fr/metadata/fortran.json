@@ -167,5 +167,7 @@
   "concept:select-case:name": "Select Case",
   "concept:select-case:blurb": "La construction `select case` de Fortran, qui choisit un bloc en comparant une valeur entière, de type caractère ou logique à des listes et des plages de constantes, avec `case default` pour tout le reste.",
   "concept:string-formatting:name": "Formatage de chaînes",
-  "concept:string-formatting:blurb": "Transformer des nombres en texte en les écrivant dans une _string_, avec des chaînes de format et les descripteurs de format a, i, f et x, les zéros initiaux, les largeurs minimales, et la lecture de nombres depuis une _string_."
+  "concept:string-formatting:blurb": "Transformer des nombres en texte en les écrivant dans une _string_, avec des chaînes de format et les descripteurs de format a, i, f et x, les zéros initiaux, les largeurs minimales, et la lecture de nombres depuis une _string_.",
+  "concept:arrays:name": "Tableaux",
+  "concept:arrays:blurb": "Les tableaux unidimensionnels de taille fixe en Fortran : constructeurs de tableau, déclarations, indices à partir de 1, taille, sections comme a(2:4), boucles sur un tableau, arguments de forme supposée et fonctions qui renvoient un tableau."
 }

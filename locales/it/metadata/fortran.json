@@ -167,5 +167,7 @@
   "concept:select-case:name": "Select Case",
   "concept:select-case:blurb": "Il costrutto select case di Fortran, che sceglie un blocco confrontando un valore intero, carattere o logico con liste e intervalli di costanti, con case default per tutto il resto.",
   "concept:string-formatting:name": "Formattazione di stringhe",
-  "concept:string-formatting:blurb": "Trasformare i numeri in testo scrivendoli dentro una stringa, con stringhe di formato e i descrittori di modifica a, i, f e x, gli zeri iniziali, le larghezze minime, e la lettura dei numeri da una stringa."
+  "concept:string-formatting:blurb": "Trasformare i numeri in testo scrivendoli dentro una stringa, con stringhe di formato e i descrittori di modifica a, i, f e x, gli zeri iniziali, le larghezze minime, e la lettura dei numeri da una stringa.",
+  "concept:arrays:name": "Array",
+  "concept:arrays:blurb": "Gli array monodimensionali di dimensione fissa di Fortran: costruttori di array, dichiarazioni, indicizzazione a partire da 1, dimensione, sezioni come a(2:4), cicli su un array, argomenti a forma assunta e funzioni che restituiscono un array."
 }
