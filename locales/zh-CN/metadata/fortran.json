@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "逐元过程",
   "concept:elemental-procedures:blurb": "Fortran 中的纯函数与逐元函数：没有副作用的函数，以及为标量编写、却也能作用于整个数组的函数。",
   "concept:subroutines:name": "子程序",
-  "concept:subroutines:blurb": "Fortran 中的子程序：过程用`call`调用，结果通过 intent(out) 和 intent(inout) 实参传回，并且能就地修改调用方的变量。"
+  "concept:subroutines:blurb": "Fortran 中的子程序：过程用`call`调用，结果通过 intent(out) 和 intent(inout) 实参传回，并且能就地修改调用方的变量。",
+  "concept:optional-arguments:name": "可选参数",
+  "concept:optional-arguments:blurb": "Fortran 中的可选参数是指调用方可以省略的实参：用 present 检查它们是否存在，为它们指定默认值，以及按名字把任意实参作为关键字实参传入。"
 }

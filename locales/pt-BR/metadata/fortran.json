@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "Procedimentos elementais",
   "concept:elemental-procedures:blurb": "Funções puras e elementais em Fortran: funções sem efeitos colaterais e funções escritas para escalares que também funcionam em arrays inteiros.",
   "concept:subroutines:name": "Sub-rotinas",
-  "concept:subroutines:blurb": "Sub-rotinas em Fortran: procedimentos executados com call, que retornam seus resultados por meio de argumentos intent(out) e intent(inout), e podem alterar diretamente as variáveis de quem chama."
+  "concept:subroutines:blurb": "Sub-rotinas em Fortran: procedimentos executados com call, que retornam seus resultados por meio de argumentos intent(out) e intent(inout), e podem alterar diretamente as variáveis de quem chama.",
+  "concept:optional-arguments:name": "Argumentos opcionais",
+  "concept:optional-arguments:blurb": "Argumentos opcionais em Fortran: argumentos que quem faz a chamada pode omitir, como verificá-los com present, como dar a eles valores padrão e como passar qualquer argumento pelo nome, na forma de um argumento nomeado."
 }

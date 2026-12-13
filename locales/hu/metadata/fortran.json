@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "Elemi eljárások",
   "concept:elemental-procedures:blurb": "Tiszta és elemi függvények Fortranban: mellékhatás nélküli függvények, valamint skalárokra írt függvények, amelyek egész tömbökön is működnek.",
   "concept:subroutines:name": "Szubrutinok",
-  "concept:subroutines:blurb": "Szubrutinok Fortranban: a call utasítással futtatott eljárások, amelyek az eredményeiket intent(out) és intent(inout) argumentumokon keresztül adják vissza, és a hívó változóit helyben is módosíthatják."
+  "concept:subroutines:blurb": "Szubrutinok Fortranban: a call utasítással futtatott eljárások, amelyek az eredményeiket intent(out) és intent(inout) argumentumokon keresztül adják vissza, és a hívó változóit helyben is módosíthatják.",
+  "concept:optional-arguments:name": "Választható argumentumok",
+  "concept:optional-arguments:blurb": "Választható argumentumok a Fortranban: olyan argumentumok, amelyeket a hívó kihagyhat; ellenőrizheted őket a present függvénnyel, adhatsz nekik alapértelmezett értéket, és bármelyik argumentumot átadhatod név szerint, kulcsszó-argumentumként."
 }

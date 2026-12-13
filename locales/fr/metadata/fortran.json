@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "Procédures élémentaires",
   "concept:elemental-procedures:blurb": "Fonctions pures et élémentaires en Fortran : des fonctions sans effets de bord, et des fonctions écrites pour des scalaires qui fonctionnent aussi sur des tableaux entiers.",
   "concept:subroutines:name": "Sous-programmes",
-  "concept:subroutines:blurb": "Les sous-programmes en Fortran : des procédures que l'on exécute avec call, qui renvoient leurs résultats via les arguments intent(out) et intent(inout) et peuvent modifier sur place les variables de l'appelant."
+  "concept:subroutines:blurb": "Les sous-programmes en Fortran : des procédures que l'on exécute avec call, qui renvoient leurs résultats via les arguments intent(out) et intent(inout) et peuvent modifier sur place les variables de l'appelant.",
+  "concept:optional-arguments:name": "Arguments optionnels",
+  "concept:optional-arguments:blurb": "Les arguments optionnels en Fortran : des arguments que l'appelant peut omettre, en les vérifiant avec present, en leur donnant des valeurs par défaut, et en passant n'importe quel argument par son nom sous forme d'argument nommé."
 }

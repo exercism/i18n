@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "Procedure elementali",
   "concept:elemental-procedures:blurb": "Funzioni pure ed elementali in Fortran: funzioni senza effetti collaterali e funzioni scritte per valori scalari che funzionano anche su interi array.",
   "concept:subroutines:name": "Subroutine",
-  "concept:subroutines:blurb": "Le subroutine in Fortran: procedure che si eseguono con call, restituiscono i risultati tramite gli argomenti intent(out) e intent(inout) e possono modificare direttamente le variabili del chiamante."
+  "concept:subroutines:blurb": "Le subroutine in Fortran: procedure che si eseguono con call, restituiscono i risultati tramite gli argomenti intent(out) e intent(inout) e possono modificare direttamente le variabili del chiamante.",
+  "concept:optional-arguments:name": "Argomenti opzionali",
+  "concept:optional-arguments:blurb": "Argomenti opzionali in Fortran: argomenti che il chiamante può omettere; è possibile controllarli con present, assegnare loro valori predefiniti e passare qualsiasi argomento per nome come argomento per parola chiave."
 }

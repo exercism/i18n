@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "الإجراءات العنصرية",
   "concept:elemental-procedures:blurb": "الدوال النقية والعنصرية في Fortran: دوال بلا آثار جانبية، ودوال مكتوبة للقيم المفردة وتعمل أيضًا على المصفوفات بأكملها.",
   "concept:subroutines:name": "الإجراءات الفرعية",
-  "concept:subroutines:blurb": "الإجراءات الفرعية في Fortran: إجراءات تُشغَّل باستخدام `call`، وتُرجع نتائجها عبر وسائط `intent(out)` و`intent(inout)`، ويمكنها تعديل متغيرات المستدعي مباشرة."
+  "concept:subroutines:blurb": "الإجراءات الفرعية في Fortran: إجراءات تُشغَّل باستخدام `call`، وتُرجع نتائجها عبر وسائط `intent(out)` و`intent(inout)`، ويمكنها تعديل متغيرات المستدعي مباشرة.",
+  "concept:optional-arguments:name": "الوسائط الاختيارية",
+  "concept:optional-arguments:blurb": "الوسائط الاختيارية في Fortran: وسائط يستطيع المستدعي تركها، والتحقق منها باستخدام `present`، وإعطاؤها قيمًا افتراضية، وتمرير أي وسيط بالاسم كوسيط مفتاحي."
 }

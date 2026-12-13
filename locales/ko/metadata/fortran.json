@@ -181,5 +181,7 @@
   "concept:elemental-procedures:name": "원소별 프로시저",
   "concept:elemental-procedures:blurb": "Fortran의 순수 함수와 원소별 함수, 즉 부작용이 없는 함수와 스칼라용으로 작성해 배열 전체에도 동작하는 함수를 알아봐요.",
   "concept:subroutines:name": "서브루틴",
-  "concept:subroutines:blurb": "포트란의 서브루틴: 프로시저는 call로 실행되고, 결과는 intent(out)과 intent(inout) 인자를 통해 호출한 곳으로 돌려주며, 호출한 쪽의 변수를 그 자리에서 바꿀 수도 있어요."
+  "concept:subroutines:blurb": "포트란의 서브루틴: 프로시저는 call로 실행되고, 결과는 intent(out)과 intent(inout) 인자를 통해 호출한 곳으로 돌려주며, 호출한 쪽의 변수를 그 자리에서 바꿀 수도 있어요.",
+  "concept:optional-arguments:name": "선택적 인자",
+  "concept:optional-arguments:blurb": "Fortran의 선택적 인자: 호출하는 쪽에서 생략할 수 있는 인자, present로 확인하기, 기본값 지정하기, 그리고 어떤 인자든 이름을 붙여 키워드 인자로 전달하기를 다뤄요."
 }

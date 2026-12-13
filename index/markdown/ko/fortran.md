@@ -281,6 +281,11 @@ This page is generated from [the index](../../json/ko/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ko/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/ko/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
+### Optional Arguments (선택적 인자)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/ko/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/ko/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
+
 ### Select Case
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/ko/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)
