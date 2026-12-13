@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "Formatage de chaînes",
   "concept:string-formatting:blurb": "Transformer des nombres en texte en les écrivant dans une _string_, avec des chaînes de format et les descripteurs de format a, i, f et x, les zéros initiaux, les largeurs minimales, et la lecture de nombres depuis une _string_.",
   "concept:arrays:name": "Tableaux",
-  "concept:arrays:blurb": "Les tableaux unidimensionnels de taille fixe en Fortran : constructeurs de tableau, déclarations, indices à partir de 1, taille, sections comme a(2:4), boucles sur un tableau, arguments de forme supposée et fonctions qui renvoient un tableau."
+  "concept:arrays:blurb": "Les tableaux unidimensionnels de taille fixe en Fortran : constructeurs de tableau, déclarations, indices à partir de 1, taille, sections comme a(2:4), boucles sur un tableau, arguments de forme supposée et fonctions qui renvoient un tableau.",
+  "concept:array-operations:name": "Opérations sur les tableaux",
+  "concept:array-operations:blurb": "Travailler sur des tableaux entiers sans boucles : l'arithmétique et les comparaisons élément par élément, et les réductions sum, product, maxval, minval, count, any et all, avec maxloc et minloc pour en trouver les positions."
 }

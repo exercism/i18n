@@ -221,6 +221,11 @@ This page is generated from [the index](../../json/es-419/fortran.json) by `scri
 
 ## Concepts
 
+### Array Operations (Operaciones con arrays)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/es-419/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/about.md)): [Latest](../../../locales/es-419/content/68/e5/0dcfb16885776a7c95a14abb34edd938bfb6.md)
+
 ### Arrays
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/es-419/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)

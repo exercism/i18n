@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "String-Formatierung",
   "concept:string-formatting:blurb": "Zahlen in Text umwandeln, indem du sie in einen String schreibst, mit Formatstrings und den Edit-Deskriptoren a, i, f und x, führenden Nullen, Mindestbreiten und dem Einlesen von Zahlen aus einem String.",
   "concept:arrays:name": "Arrays",
-  "concept:arrays:blurb": "Die eindimensionalen Arrays fester Größe in Fortran: Array-Konstruktoren, Deklarationen, Indizierung ab 1, size, Array-Abschnitte wie a(2:4), Schleifen über ein Array, Argumente mit angenommener Gestalt und Funktionen, die ein Array zurückgeben."
+  "concept:arrays:blurb": "Die eindimensionalen Arrays fester Größe in Fortran: Array-Konstruktoren, Deklarationen, Indizierung ab 1, size, Array-Abschnitte wie a(2:4), Schleifen über ein Array, Argumente mit angenommener Gestalt und Funktionen, die ein Array zurückgeben.",
+  "concept:array-operations:name": "Array-Operationen",
+  "concept:array-operations:blurb": "Ohne Schleifen mit ganzen Arrays arbeiten: elementweise Arithmetik und Vergleiche sowie die Reduktionen sum, product, maxval, minval, count, any und all, dazu maxloc und minloc, um Positionen zu finden."
 }

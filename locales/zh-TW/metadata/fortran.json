@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "字串格式化",
   "concept:string-formatting:blurb": "透過格式字串與編輯描述元 a、i、f、x，把數字寫入字串以轉成文字，並涵蓋前導零、最小寬度，以及從字串讀取數字。",
   "concept:arrays:name": "陣列",
-  "concept:arrays:blurb": "Fortran 的一維固定大小陣列：陣列建構子、宣告、從 1 開始的索引、大小、像 a(2:4) 這樣的切片、走訪陣列的迴圈、假定形狀引數，以及回傳陣列的函式。"
+  "concept:arrays:blurb": "Fortran 的一維固定大小陣列：陣列建構子、宣告、從 1 開始的索引、大小、像 a(2:4) 這樣的切片、走訪陣列的迴圈、假定形狀引數，以及回傳陣列的函式。",
+  "concept:array-operations:name": "陣列運算",
+  "concept:array-operations:blurb": "不用迴圈就能處理整個陣列：逐元素的算術運算與比較，以及歸約函式 sum、product、maxval、minval、count、any 和 all，還有用來找出位置的 maxloc 和 minloc。"
 }

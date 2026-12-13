@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "de",
   "names": {
+    "concepts/array-operations": {"de":"Array-Operationen","en":"Array Operations"},
     "concepts/arrays": {"de":"Arrays","en":"Arrays"},
     "concepts/basics": {"de":"Grundlagen","en":"Basics"},
     "concepts/booleans": {"de":"Boolesche Werte","en":"Booleans"},
@@ -62,6 +63,8 @@
     "exercises/practice/yacht": {"de":"Yacht","en":"Yacht"}
   },
   "paths": {
+    "concepts/array-operations/about.md": ["68e50dcfb16885776a7c95a14abb34edd938bfb6"],
+    "concepts/array-operations/introduction.md": ["62e905c940d7cf6044f7f05749f41842603a76c4"],
     "concepts/arrays/about.md": ["352e5aa9f585a5101552b9ea0bac5822392bc1f2"],
     "concepts/arrays/introduction.md": ["01ccd1f556b51eafde988837d1945b34fe25f7c7"],
     "concepts/basics/about.md": ["82d469a7c4638a13f0c99741891ce8311ea6d20b"],

@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "Formattazione di stringhe",
   "concept:string-formatting:blurb": "Trasformare i numeri in testo scrivendoli dentro una stringa, con stringhe di formato e i descrittori di modifica a, i, f e x, gli zeri iniziali, le larghezze minime, e la lettura dei numeri da una stringa.",
   "concept:arrays:name": "Array",
-  "concept:arrays:blurb": "Gli array monodimensionali di dimensione fissa di Fortran: costruttori di array, dichiarazioni, indicizzazione a partire da 1, dimensione, sezioni come a(2:4), cicli su un array, argomenti a forma assunta e funzioni che restituiscono un array."
+  "concept:arrays:blurb": "Gli array monodimensionali di dimensione fissa di Fortran: costruttori di array, dichiarazioni, indicizzazione a partire da 1, dimensione, sezioni come a(2:4), cicli su un array, argomenti a forma assunta e funzioni che restituiscono un array.",
+  "concept:array-operations:name": "Operazioni sugli array",
+  "concept:array-operations:blurb": "Lavorare su interi array senza cicli: aritmetica e confronti elemento per elemento, e le riduzioni sum, product, maxval, minval, count, any e all, con maxloc e minloc per trovare le posizioni."
 }

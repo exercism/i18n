@@ -221,6 +221,11 @@ This page is generated from [the index](../../json/uk/fortran.json) by `scripts/
 
 ## Concepts
 
+### Array Operations (Операції з масивами)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/uk/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/about.md)): [Latest](../../../locales/uk/content/68/e5/0dcfb16885776a7c95a14abb34edd938bfb6.md)
+
 ### Arrays (Масиви)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/uk/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)

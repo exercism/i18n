@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "Stringformázás",
   "concept:string-formatting:blurb": "Számok szöveggé alakítása úgy, hogy stringbe írjuk őket: formázó stringekkel és az a, i, f és x szerkesztési leíróval, vezető nullákkal és minimális mezőszélességgel, valamint számok beolvasása stringből.",
   "concept:arrays:name": "Tömbök",
-  "concept:arrays:blurb": "A Fortran rögzített méretű, egydimenziós tömbjei: tömbkonstruktorok, deklarációk, az 1-től induló indexelés, a méret lekérdezése, szeletek, például a(2:4), a tömbön végigmenő ciklusok, assumed-shape argumentumok és a tömböt visszaadó függvények."
+  "concept:arrays:blurb": "A Fortran rögzített méretű, egydimenziós tömbjei: tömbkonstruktorok, deklarációk, az 1-től induló indexelés, a méret lekérdezése, szeletek, például a(2:4), a tömbön végigmenő ciklusok, assumed-shape argumentumok és a tömböt visszaadó függvények.",
+  "concept:array-operations:name": "Tömbműveletek",
+  "concept:array-operations:blurb": "Egész tömbökkel ciklusok nélkül dolgozhatsz: elemenkénti aritmetika és összehasonlítások, valamint a sum, product, maxval, minval, count, any és all redukciók, a maxloc és a minloc segítségével pedig a pozíciókat keresheted meg."
 }

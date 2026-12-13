@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "字符串格式化",
   "concept:string-formatting:blurb": "通过格式化字符串以及编辑描述符 a、i、f 和 x，把数字写入字符串从而转成文本，涉及前导零、最小宽度，以及从字符串中读取数字。",
   "concept:arrays:name": "数组",
-  "concept:arrays:blurb": "Fortran 的一维固定大小数组：数组构造器、声明、从 1 开始的下标、大小、诸如 a(2:4) 这样的切片、遍历数组的循环、假定形状实参，以及返回数组的函数。"
+  "concept:arrays:blurb": "Fortran 的一维固定大小数组：数组构造器、声明、从 1 开始的下标、大小、诸如 a(2:4) 这样的切片、遍历数组的循环、假定形状实参，以及返回数组的函数。",
+  "concept:array-operations:name": "数组操作",
+  "concept:array-operations:blurb": "不用循环操作整个数组：逐元素的算术运算和比较，以及归约函数 sum、product、maxval、minval、count、any 和 all，再用 maxloc 和 minloc 找出位置。"
 }

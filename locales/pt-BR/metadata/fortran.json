@@ -169,5 +169,7 @@
   "concept:string-formatting:name": "Formatação de strings",
   "concept:string-formatting:blurb": "Transformar números em texto escrevendo-os em uma string, com strings de formato e os descritores de edição a, i, f e x, zeros à esquerda, larguras mínimas e leitura de números a partir de uma string.",
   "concept:arrays:name": "Arrays",
-  "concept:arrays:blurb": "Arrays unidimensionais de tamanho fixo no Fortran: construtores de array, declarações, indexação a partir de 1, tamanho, seções como a(2:4), laços sobre um array, argumentos de forma assumida e funções que retornam um array."
+  "concept:arrays:blurb": "Arrays unidimensionais de tamanho fixo no Fortran: construtores de array, declarações, indexação a partir de 1, tamanho, seções como a(2:4), laços sobre um array, argumentos de forma assumida e funções que retornam um array.",
+  "concept:array-operations:name": "Operações com arrays",
+  "concept:array-operations:blurb": "Trabalhar com arrays inteiros sem usar laços: aritmética e comparações elemento por elemento, e as reduções sum, product, maxval, minval, count, any e all, com maxloc e minloc para encontrar posições."
 }
