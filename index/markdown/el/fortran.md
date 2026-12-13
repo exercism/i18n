@@ -221,6 +221,11 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 
 ## Concepts
 
+### Array Masks (Μάσκες Πινάκων)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/el/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/about.md)): [Latest](../../../locales/el/content/53/01/9b8f9218d775af981b3e0c727490b37274d4.md)
+
 ### Array Operations (Πράξεις με πίνακες)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/el/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)

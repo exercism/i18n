@@ -171,5 +171,7 @@
   "concept:arrays:name": "Arrays",
   "concept:arrays:blurb": "Los arrays unidimensionales de tamaño fijo de Fortran: constructores de array, declaraciones, indexación desde 1, size, secciones como a(2:4), bucles sobre un array, argumentos de forma asumida y funciones que devuelven un array.",
   "concept:array-operations:name": "Operaciones con arrays",
-  "concept:array-operations:blurb": "Trabajar con arrays enteros sin bucles: aritmética y comparaciones elemento a elemento, y las reducciones sum, product, maxval, minval, count, any y all, con maxloc y minloc para encontrar posiciones."
+  "concept:array-operations:blurb": "Trabajar con arrays enteros sin bucles: aritmética y comparaciones elemento a elemento, y las reducciones sum, product, maxval, minval, count, any y all, con maxloc y minloc para encontrar posiciones.",
+  "concept:array-masks:name": "Máscaras de arrays",
+  "concept:array-masks:blurb": "Máscaras lógicas que seleccionan elementos de un array: el argumento de máscara de sum y otras reducciones, pack para seleccionar elementos, merge y where para elegirlos y cambiarlos, y findloc para buscar."
 }

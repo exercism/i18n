@@ -171,5 +171,7 @@
   "concept:arrays:name": "المصفوفات",
   "concept:arrays:blurb": "المصفوفات أحادية البعد ذات الحجم الثابت في Fortran: بانيّات المصفوفات، والتعريفات، والفهرسة بدءًا من 1، والحجم، ومقاطع مثل a(2:4)، وحلقات على مصفوفة، ووسائط ذات شكل مفترض، ودوال تُرجع مصفوفة.",
   "concept:array-operations:name": "عمليات المصفوفات",
-  "concept:array-operations:blurb": "العمل على المصفوفات بأكملها دون حلقات: عمليات حسابية ومقارنات عنصرًا بعنصر، وعمليات الاختزال `sum` و`product` و`maxval` و`minval` و`count` و`any` و`all`، مع `maxloc` و`minloc` لإيجاد المواضع."
+  "concept:array-operations:blurb": "العمل على المصفوفات بأكملها دون حلقات: عمليات حسابية ومقارنات عنصرًا بعنصر، وعمليات الاختزال `sum` و`product` و`maxval` و`minval` و`count` و`any` و`all`، مع `maxloc` و`minloc` لإيجاد المواضع.",
+  "concept:array-masks:name": "أقنعة المصفوفة",
+  "concept:array-masks:blurb": "أقنعة منطقية تختار عناصر من المصفوفة: وسيط القناع في `sum` وغيرها من عمليات الاختزال، و`pack` لاختيار العناصر، و`merge` و`where` لاختيارها وتغييرها، و`findloc` للبحث."
 }

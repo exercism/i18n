@@ -171,5 +171,7 @@
   "concept:arrays:name": "陣列",
   "concept:arrays:blurb": "Fortran 的一維固定大小陣列：陣列建構子、宣告、從 1 開始的索引、大小、像 a(2:4) 這樣的切片、走訪陣列的迴圈、假定形狀引數，以及回傳陣列的函式。",
   "concept:array-operations:name": "陣列運算",
-  "concept:array-operations:blurb": "不用迴圈就能處理整個陣列：逐元素的算術運算與比較，以及歸約函式 sum、product、maxval、minval、count、any 和 all，還有用來找出位置的 maxloc 和 minloc。"
+  "concept:array-operations:blurb": "不用迴圈就能處理整個陣列：逐元素的算術運算與比較，以及歸約函式 sum、product、maxval、minval、count、any 和 all，還有用來找出位置的 maxloc 和 minloc。",
+  "concept:array-masks:name": "陣列遮罩",
+  "concept:array-masks:blurb": "用邏輯遮罩挑出陣列中的元素：sum 和其他縮減運算的遮罩引數、用 pack 選取元素、用 merge 和 where 挑選並修改元素，以及用 findloc 搜尋。"
 }

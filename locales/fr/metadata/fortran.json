@@ -171,5 +171,7 @@
   "concept:arrays:name": "Tableaux",
   "concept:arrays:blurb": "Les tableaux unidimensionnels de taille fixe en Fortran : constructeurs de tableau, déclarations, indices à partir de 1, taille, sections comme a(2:4), boucles sur un tableau, arguments de forme supposée et fonctions qui renvoient un tableau.",
   "concept:array-operations:name": "Opérations sur les tableaux",
-  "concept:array-operations:blurb": "Travailler sur des tableaux entiers sans boucles : l'arithmétique et les comparaisons élément par élément, et les réductions sum, product, maxval, minval, count, any et all, avec maxloc et minloc pour en trouver les positions."
+  "concept:array-operations:blurb": "Travailler sur des tableaux entiers sans boucles : l'arithmétique et les comparaisons élément par élément, et les réductions sum, product, maxval, minval, count, any et all, avec maxloc et minloc pour en trouver les positions.",
+  "concept:array-masks:name": "Masques de tableau",
+  "concept:array-masks:blurb": "Des masques logiques qui sélectionnent des éléments d'un tableau : l'argument masque de sum et des autres réductions, pack pour sélectionner des éléments, merge et where pour les choisir et les modifier, et findloc pour effectuer une recherche."
 }

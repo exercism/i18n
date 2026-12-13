@@ -171,5 +171,7 @@
   "concept:arrays:name": "ऐरे",
   "concept:arrays:blurb": "Fortran के निश्चित आकार वाले एक-आयामी ऐरे: ऐरे कंस्ट्रक्टर, घोषणाएँ, 1 से इंडेक्सिंग, size, a(2:4) जैसे सेक्शन, ऐरे पर लूप, अनुमानित आकार वाले आर्गुमेंट, और ऐरे लौटाने वाले फंक्शन।",
   "concept:array-operations:name": "ऐरे ऑपरेशंस",
-  "concept:array-operations:blurb": "पूरे ऐरे पर बिना लूप के काम करना: हर एलिमेंट पर अलग-अलग अंकगणित और तुलना, और sum, product, maxval, minval, count, any तथा all जैसे रिडक्शन, साथ ही स्थान ढूँढने के लिए maxloc और minloc।"
+  "concept:array-operations:blurb": "पूरे ऐरे पर बिना लूप के काम करना: हर एलिमेंट पर अलग-अलग अंकगणित और तुलना, और sum, product, maxval, minval, count, any तथा all जैसे रिडक्शन, साथ ही स्थान ढूँढने के लिए maxloc और minloc।",
+  "concept:array-masks:name": "ऐरे मास्क",
+  "concept:array-masks:blurb": "तार्किक मास्क जो ऐरे के एलिमेंट चुनते हैं: sum और दूसरे रिडक्शन का मास्क आर्गुमेंट, एलिमेंट चुनने के लिए pack, उन्हें चुनने और बदलने के लिए merge और where, और खोजने के लिए findloc।"
 }

@@ -2,6 +2,7 @@
   "kind": "track",
   "locale": "hi",
   "names": {
+    "concepts/array-masks": {"en":"Array Masks","hi":"ऐरे मास्क"},
     "concepts/array-operations": {"en":"Array Operations","hi":"ऐरे ऑपरेशंस"},
     "concepts/arrays": {"en":"Arrays","hi":"ऐरे"},
     "concepts/basics": {"en":"Basics","hi":"मूल बातें"},
@@ -63,6 +64,8 @@
     "exercises/practice/yacht": {"en":"Yacht","hi":"Yacht"}
   },
   "paths": {
+    "concepts/array-masks/about.md": ["53019b8f9218d775af981b3e0c727490b37274d4"],
+    "concepts/array-masks/introduction.md": ["2bf3c9556e8dffc0d218113eb3e796885ce142d2"],
     "concepts/array-operations/about.md": ["68e50dcfb16885776a7c95a14abb34edd938bfb6"],
     "concepts/array-operations/introduction.md": ["62e905c940d7cf6044f7f05749f41842603a76c4"],
     "concepts/arrays/about.md": ["352e5aa9f585a5101552b9ea0bac5822392bc1f2"],
