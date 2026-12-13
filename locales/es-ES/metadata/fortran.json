@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "Arrays asignables",
   "concept:allocatable-arrays:blurb": "Los arrays asignables en Fortran: arrays cuyo tamaño se fija mientras el programa se ejecuta, con allocate, deallocate y allocated, la reasignación al asignar, argumentos y resultados asignables, y move_alloc.",
   "concept:errors:name": "Errores",
-  "concept:errors:blurb": "Los errores en Fortran, un lenguaje que no tiene excepciones: informar de los fallos mediante argumentos de estado con códigos de error con nombre, los argumentos `stat`, `errmsg` e `iostat` de las propias sentencias de Fortran, y `error stop`."
+  "concept:errors:blurb": "Los errores en Fortran, un lenguaje que no tiene excepciones: informar de los fallos mediante argumentos de estado con códigos de error con nombre, los argumentos `stat`, `errmsg` e `iostat` de las propias sentencias de Fortran, y `error stop`.",
+  "concept:derived-types:name": "Tipos derivados",
+  "concept:derived-types:blurb": "Los tipos derivados agrupan componentes con nombre en un único valor: define un tipo, construye valores con constructores de estructura, accede a los componentes con % y pasa tipos a los procedimientos y desde ellos."
 }

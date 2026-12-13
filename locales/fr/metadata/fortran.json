@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "Tableaux allouables",
   "concept:allocatable-arrays:blurb": "Les tableaux allouables en Fortran : des tableaux dont la taille est définie pendant l'exécution du programme, avec allocate, deallocate et allocated, la réallocation lors de l'affectation, les arguments et les résultats allouables, ainsi que move_alloc.",
   "concept:errors:name": "Erreurs",
-  "concept:errors:blurb": "Les erreurs en Fortran, un langage dépourvu d'exceptions : signaler les échecs par des arguments de statut accompagnés de codes d'erreur nommés, par les arguments stat, errmsg et iostat des instructions propres à Fortran, et par error stop."
+  "concept:errors:blurb": "Les erreurs en Fortran, un langage dépourvu d'exceptions : signaler les échecs par des arguments de statut accompagnés de codes d'erreur nommés, par les arguments stat, errmsg et iostat des instructions propres à Fortran, et par error stop.",
+  "concept:derived-types:name": "Types dérivés",
+  "concept:derived-types:blurb": "Les types dérivés regroupent des composants nommés en une seule valeur : on définit un type, on construit des valeurs avec les constructeurs de structure, on accède aux composants avec `%`, et on passe des types à des procédures, et inversement."
 }

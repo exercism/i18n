@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "المصفوفات القابلة للتخصيص",
   "concept:allocatable-arrays:blurb": "المصفوفات القابلة للتخصيص في Fortran: مصفوفات يُحدَّد حجمها أثناء تشغيل البرنامج، مع `allocate` و`deallocate` و`allocated`، وإعادة التخصيص عند الإسناد، ووسائط ونتائج قابلة للتخصيص، و`move_alloc`.",
   "concept:errors:name": "الأخطاء",
-  "concept:errors:blurb": "الأخطاء في Fortran، حيث لا توجد استثناءات: الإبلاغ عن حالات الفشل عبر وسائط الحالة ذات رموز الأخطاء المسماة، ووسائط `stat` و`errmsg` و`iostat` في عبارات Fortran نفسها، و`error stop`."
+  "concept:errors:blurb": "الأخطاء في Fortran، حيث لا توجد استثناءات: الإبلاغ عن حالات الفشل عبر وسائط الحالة ذات رموز الأخطاء المسماة، ووسائط `stat` و`errmsg` و`iostat` في عبارات Fortran نفسها، و`error stop`.",
+  "concept:derived-types:name": "الأنواع المشتقة",
+  "concept:derived-types:blurb": "تجمّع الأنواع المشتقة مكوّنات مسمّاة في قيمة واحدة: عرّف نوعًا، وأنشئ قيمًا بمنشئات البنية، وصل إلى المكوّنات بالرمز `%`، ومرّر الأنواع إلى الإجراءات ومنها."
 }

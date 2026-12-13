@@ -261,6 +261,11 @@ This page is generated from [the index](../../json/ar/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/ar/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/ar/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
+### Derived Types (الأنواع المشتقة)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/introduction.md)): [Latest](../../../locales/ar/content/82/a2/47400a4b7d62f967cf7b9b676a96b1c58610.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/about.md)): [Latest](../../../locales/ar/content/6f/41/4a2c9e2ee65a35bb46df79aa6c68d4700791.md)
+
 ### Elemental Procedures (الإجراءات العنصرية)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/ar/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)

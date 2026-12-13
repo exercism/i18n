@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "Allokierbare Arrays",
   "concept:allocatable-arrays:blurb": "Allokierbare Arrays in Fortran: Arrays, deren Größe erst beim Lauf des Programms festgelegt wird, mit allocate, deallocate und allocated, Reallokation bei Zuweisung, allokierbaren Argumenten und Ergebnissen sowie move_alloc.",
   "concept:errors:name": "Fehler",
-  "concept:errors:blurb": "Fehler in Fortran, das keine Ausnahmen kennt: Fehlschläge über Status-Argumente mit benannten Fehlercodes melden, die Argumente stat, errmsg und iostat der Fortran-Anweisungen sowie error stop."
+  "concept:errors:blurb": "Fehler in Fortran, das keine Ausnahmen kennt: Fehlschläge über Status-Argumente mit benannten Fehlercodes melden, die Argumente stat, errmsg und iostat der Fortran-Anweisungen sowie error stop.",
+  "concept:derived-types:name": "Abgeleitete Typen",
+  "concept:derived-types:blurb": "Abgeleitete Typen fassen benannte Komponenten zu einem einzigen Wert zusammen: Definiere einen Typ, baue Werte mit Strukturkonstruktoren, greife mit % auf die Komponenten zu und übergib Typen an Prozeduren und wieder zurück."
 }

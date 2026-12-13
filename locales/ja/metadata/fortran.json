@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "割付け可能配列",
   "concept:allocatable-arrays:blurb": "Fortranの割付け可能配列は、プログラムの実行中にサイズが決まる配列です。`allocate`と`deallocate`、`allocated`による割付けと解放、代入時の再割付け、割付け可能な引数と結果、そして`move_alloc`を扱います。",
   "concept:errors:name": "エラー",
-  "concept:errors:blurb": "例外を持たないFortranでは、ステータス引数と名前付きエラーコードによる失敗の報告、Fortran自身の文の`stat`、`errmsg`、`iostat`引数、そして`error stop`を通じてエラーを扱います。"
+  "concept:errors:blurb": "例外を持たないFortranでは、ステータス引数と名前付きエラーコードによる失敗の報告、Fortran自身の文の`stat`、`errmsg`、`iostat`引数、そして`error stop`を通じてエラーを扱います。",
+  "concept:derived-types:name": "派生型",
+  "concept:derived-types:blurb": "派生型は、名前付きの構成要素を1つの値にまとめるもので、型を定義し、構造体コンストラクターで値を作り、`%`で構成要素にアクセスし、型を手続きに渡したり手続きから受け取ったりします。"
 }

@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "可分配陣列",
   "concept:allocatable-arrays:blurb": "Fortran 的可分配陣列：大小會在程式執行時才決定的陣列，包含 allocate、deallocate 和 allocated，賦值時重新分配，可分配的引數與結果，以及 move_alloc。",
   "concept:errors:name": "錯誤",
-  "concept:errors:blurb": "Fortran 中的錯誤。Fortran 沒有例外機制，失敗要透過狀態引數回報，並使用具名的錯誤碼；此外還有 Fortran 本身敘述的 stat、errmsg 與 iostat 引數，以及 error stop。"
+  "concept:errors:blurb": "Fortran 中的錯誤。Fortran 沒有例外機制，失敗要透過狀態引數回報，並使用具名的錯誤碼；此外還有 Fortran 本身敘述的 stat、errmsg 與 iostat 引數，以及 error stop。",
+  "concept:derived-types:name": "衍生型別",
+  "concept:derived-types:blurb": "衍生型別會把具名元件組合為單一值：定義型別、用結構建構子建立值、以 % 存取元件，並將型別傳入程序或從程序傳出。"
 }

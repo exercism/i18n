@@ -187,5 +187,7 @@
   "concept:allocatable-arrays:name": "एलोकेटेबल ऐरे",
   "concept:allocatable-arrays:blurb": "Fortran में एलोकेटेबल ऐरे: ऐसे ऐरे जिनका आकार प्रोग्राम चलने के दौरान तय होता है; इनमें allocate, deallocate और allocated, असाइनमेंट पर फिर से एलोकेशन, एलोकेटेबल आर्गुमेंट और परिणाम, तथा move_alloc शामिल हैं।",
   "concept:errors:name": "एरर",
-  "concept:errors:blurb": "Fortran में एरर, जिसमें एक्सेप्शन नहीं होते: नामित एरर कोडों वाले स्टेटस आर्गुमेंट के ज़रिए विफलताएँ बताना, Fortran के अपने स्टेटमेंट के stat, errmsg और iostat आर्गुमेंट, और error stop."
+  "concept:errors:blurb": "Fortran में एरर, जिसमें एक्सेप्शन नहीं होते: नामित एरर कोडों वाले स्टेटस आर्गुमेंट के ज़रिए विफलताएँ बताना, Fortran के अपने स्टेटमेंट के stat, errmsg और iostat आर्गुमेंट, और error stop.",
+  "concept:derived-types:name": "व्युत्पन्न टाइप",
+  "concept:derived-types:blurb": "व्युत्पन्न टाइप नाम वाले कंपोनेंट को एक ही वैल्यू में समेटते हैं: एक टाइप बनाइए, स्ट्रक्चर कंस्ट्रक्टर से वैल्यू बनाइए, % की मदद से कंपोनेंट तक पहुँचिए, और प्रोसीजर को तथा प्रोसीजर से टाइप भेजिए।"
 }
