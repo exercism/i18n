@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "ভিন্ন আকারের দুটি বালতি দিয়ে নির্দিষ্ট পরিমাণ লিটার কীভাবে মাপা যায় তা দেখান।",
   "exercise:two-bucket:source": "Water Pouring Problem",
   "concept:basics:name": "মৌলিক বিষয়",
-  "concept:basics:blurb": "Fortran মডিউল, ফাংশন, ইন্টিজার পাটিগণিত ও কনস্ট্যান্টের একটি পরিচিতি।"
+  "concept:basics:blurb": "Fortran মডিউল, ফাংশন, ইন্টিজার পাটিগণিত ও কনস্ট্যান্টের একটি পরিচিতি।",
+  "concept:booleans:name": "বুলিয়ান",
+  "concept:booleans:blurb": "Fortran-এর লজিক্যাল টাইপ, যার মানগুলি হলো .true. ও .false., এবং অপারেটরগুলি হলো .not., .and., .or., .eqv. ও .neqv.।"
 }

@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "給定兩個大小不同的水桶，示範如何量出確切公升數的水。",
   "exercise:two-bucket:source": "倒水問題",
   "concept:basics:name": "基礎",
-  "concept:basics:blurb": "Fortran 的模組、函式、整數運算與常數入門。"
+  "concept:basics:blurb": "Fortran 的模組、函式、整數運算與常數入門。",
+  "concept:booleans:name": "布林值",
+  "concept:booleans:blurb": "Fortran 的邏輯型別，以及它的值 .true. 和 .false.，還有運算子 .not.、.and.、.or.、.eqv. 和 .neqv."
 }

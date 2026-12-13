@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "Étant donné deux seaux de tailles différentes, montre comment mesurer une quantité exacte de litres.",
   "exercise:two-bucket:source": "Problème de transvasement d'eau",
   "concept:basics:name": "Les bases",
-  "concept:basics:blurb": "Une introduction aux modules, aux fonctions, à l'arithmétique entière et aux constantes de Fortran."
+  "concept:basics:blurb": "Une introduction aux modules, aux fonctions, à l'arithmétique entière et aux constantes de Fortran.",
+  "concept:booleans:name": "Booléens",
+  "concept:booleans:blurb": "Le type logique de Fortran, avec ses valeurs .true. et .false., et les opérateurs .not., .and., .or., .eqv. et .neqv."
 }

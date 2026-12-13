@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "Με δεδομένους δύο κουβάδες διαφορετικού μεγέθους, δείξε πώς να μετρήσεις μια ακριβή ποσότητα λίτρων.",
   "exercise:two-bucket:source": "Πρόβλημα έκχυσης νερού",
   "concept:basics:name": "Τα βασικά",
-  "concept:basics:blurb": "Μια εισαγωγή στις ενότητες, τις συναρτήσεις, την ακέραια αριθμητική και τις σταθερές της Fortran."
+  "concept:basics:blurb": "Μια εισαγωγή στις ενότητες, τις συναρτήσεις, την ακέραια αριθμητική και τις σταθερές της Fortran.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "Ο λογικός τύπος της Fortran, με τις τιμές .true. και .false., και τους τελεστές .not., .and., .or., .eqv. και .neqv."
 }

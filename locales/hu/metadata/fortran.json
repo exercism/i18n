@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "Adott két különböző méretű vödör, mutasd meg, hogyan mérhetsz ki pontosan egy adott számú litert.",
   "exercise:two-bucket:source": "Water Pouring Problem",
   "concept:basics:name": "Alapok",
-  "concept:basics:blurb": "Bevezetés a Fortran moduljaiba, függvényeibe, az egész számokkal végzett műveletekbe és a konstansokba."
+  "concept:basics:blurb": "Bevezetés a Fortran moduljaiba, függvényeibe, az egész számokkal végzett műveletekbe és a konstansokba.",
+  "concept:booleans:name": "Booleanok",
+  "concept:booleans:blurb": "A Fortran logikai típusa a .true. és .false. értékkel, valamint a .not., .and., .or., .eqv. és .neqv. operátorral."
 }

@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "Dados dois baldes de tamanhos diferentes, demonstre como medir uma quantidade exata de litros.",
   "exercise:two-bucket:source": "Problema dos baldes de água",
   "concept:basics:name": "Noções básicas",
-  "concept:basics:blurb": "Uma introdução aos módulos, às funções, à aritmética de inteiros e às constantes em Fortran."
+  "concept:basics:blurb": "Uma introdução aos módulos, às funções, à aritmética de inteiros e às constantes em Fortran.",
+  "concept:booleans:name": "Booleans",
+  "concept:booleans:blurb": "O tipo lógico do Fortran, com seus valores .true. e .false., e os operadores .not., .and., .or., .eqv. e .neqv."
 }

@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "大きさの異なる2つのバケツを使い、決まった量の水を正確に量る方法を示します。",
   "exercise:two-bucket:source": "水差し問題",
   "concept:basics:name": "基本",
-  "concept:basics:blurb": "Fortranのモジュール、関数、整数演算、定数について紹介します。"
+  "concept:basics:blurb": "Fortranのモジュール、関数、整数演算、定数について紹介します。",
+  "concept:booleans:name": "真偽値",
+  "concept:booleans:blurb": "Fortranの論理型で、値は.true.と.false.、演算子は.not.、.and.、.or.、.eqv.、.neqv.です。"
 }

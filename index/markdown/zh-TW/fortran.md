@@ -226,6 +226,11 @@ This page is generated from [the index](../../json/zh-TW/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/zh-TW/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/zh-TW/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
 
+### Booleans (布林值)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/zh-TW/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/zh-TW/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
+
 ## Track docs
 
 ### ABOUT.md

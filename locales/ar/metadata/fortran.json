@@ -151,5 +151,7 @@
   "exercise:two-bucket:blurb": "إذا كان لديك دلوان مختلفان في الحجم، فأوضح كيفية قياس عدد دقيق من اللترات.",
   "exercise:two-bucket:source": "مسألة صب الماء",
   "concept:basics:name": "الأساسيات",
-  "concept:basics:blurb": "مقدمة إلى وحدات Fortran ودوالها والعمليات الحسابية على الأعداد الصحيحة والثوابت."
+  "concept:basics:blurb": "مقدمة إلى وحدات Fortran ودوالها والعمليات الحسابية على الأعداد الصحيحة والثوابت.",
+  "concept:booleans:name": "القيم المنطقية",
+  "concept:booleans:blurb": "النوع المنطقي في Fortran، مع قيمتيه `.true.` و`.false.`، والعوامل `.not.` و`.and.` و`.or.` و`.eqv.` و`.neqv.`."
 }
