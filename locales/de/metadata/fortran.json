@@ -159,5 +159,7 @@
   "concept:conditionals:name": "Bedingte Anweisungen",
   "concept:conditionals:blurb": "Die Vergleichsoperatoren von Fortran wie == und /= sowie das if-Konstrukt mit else if und else, das bestimmt, welche Anweisungen ausgeführt werden.",
   "concept:loops:name": "Schleifen",
-  "concept:loops:blurb": "Fortrans do-Schleifen: gezählte Schleifen mit optionaler Schrittweite, do while, Endlosschleifen sowie exit und cycle, um eine Schleife zu verlassen oder zum nächsten Durchlauf zu springen, dazu benannte Schleifen für Verschachtelungen."
+  "concept:loops:blurb": "Fortrans do-Schleifen: gezählte Schleifen mit optionaler Schrittweite, do while, Endlosschleifen sowie exit und cycle, um eine Schleife zu verlassen oder zum nächsten Durchlauf zu springen, dazu benannte Schleifen für Verschachtelungen.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "Fortran-Zeichenketten: feste, angenommene und erst zur Laufzeit festgelegte Längen, Auffüllen mit Leerzeichen, Verkettung mit //, Teilzeichenketten sowie die eingebauten Funktionen len, len_trim, trim, adjustl und index."
 }

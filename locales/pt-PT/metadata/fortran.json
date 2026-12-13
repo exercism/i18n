@@ -159,5 +159,7 @@
   "concept:conditionals:name": "Condicionais",
   "concept:conditionals:blurb": "Os operadores de comparação de Fortran, tais como == e /=, e a construção if com else if e else, que escolhe que instruções executar.",
   "concept:loops:name": "Ciclos",
-  "concept:loops:blurb": "Em Fortran, os ciclos do: ciclos contados com um passo opcional, do while, ciclos infinitos, e exit e cycle para sair ou saltar à frente, com ciclos com nome para os aninhar."
+  "concept:loops:blurb": "Em Fortran, os ciclos do: ciclos contados com um passo opcional, do while, ciclos infinitos, e exit e cycle para sair ou saltar à frente, com ciclos com nome para os aninhar.",
+  "concept:strings:name": "Strings",
+  "concept:strings:blurb": "As strings de carateres do Fortran: comprimentos fixos, assumidos e diferidos, preenchimento com espaços, junção com //, substrings e as funções intrínsecas len, len_trim, trim, adjustl e index."
 }

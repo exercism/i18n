@@ -159,5 +159,7 @@
   "concept:conditionals:name": "條件式",
   "concept:conditionals:blurb": "Fortran 的比較運算子（例如 == 和 /=），以及帶有 else if 和 else 的 if 結構，會決定要執行哪些敘述。",
   "concept:loops:name": "迴圈",
-  "concept:loops:blurb": "Fortran 的 `do` 迴圈：可指定步長的計數迴圈、`do while`、無窮迴圈，以及用來離開迴圈或略過後續程式的 `exit` 與 `cycle`，還有供巢狀使用的具名迴圈。"
+  "concept:loops:blurb": "Fortran 的 `do` 迴圈：可指定步長的計數迴圈、`do while`、無窮迴圈，以及用來離開迴圈或略過後續程式的 `exit` 與 `cycle`，還有供巢狀使用的具名迴圈。",
+  "concept:strings:name": "字串",
+  "concept:strings:blurb": "Fortran 的字元字串，具有固定、假定與延遲長度及空白填充，可用 // 串接、取子字串，並使用內建函式 len、len_trim、trim、adjustl 與 index。"
 }

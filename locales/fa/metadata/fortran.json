@@ -159,5 +159,7 @@
   "concept:conditionals:name": "دستورهای شرطی",
   "concept:conditionals:blurb": "عملگرهای مقایسه‌ای Fortran مانند `==` و `/=`, به‌همراه ساختار `if` با `else if` و `else` که تعیین می‌کند کدام دستورها اجرا شوند.",
   "concept:loops:name": "حلقه",
-  "concept:loops:blurb": "حلقه‌های do در Fortran: حلقه‌های شمارشی با گام اختیاری، do while و حلقه‌های بی‌پایان؛ به‌علاوه exit و cycle برای خروج یا پرش به تکرار بعد، همراه با حلقه‌های نامدار برای تودرتویی."
+  "concept:loops:blurb": "حلقه‌های do در Fortran: حلقه‌های شمارشی با گام اختیاری، do while و حلقه‌های بی‌پایان؛ به‌علاوه exit و cycle برای خروج یا پرش به تکرار بعد، همراه با حلقه‌های نامدار برای تودرتویی.",
+  "concept:strings:name": "رشته",
+  "concept:strings:blurb": "رشته‌های نویسه‌ای Fortran، با طول‌های ثابت، فرض‌شده و معوق و پُر کردن انتها با فاصله، پیوند دادن با //، زیررشته‌ها و توابع درونی len، len_trim، trim، adjustl و index."
 }

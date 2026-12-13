@@ -159,5 +159,7 @@
   "concept:conditionals:name": "分支语句",
   "concept:conditionals:blurb": "Fortran 的比较运算符（例如 == 和 /=），以及带 else if 和 else 的 if 结构，由它决定运行哪些语句。",
   "concept:loops:name": "循环",
-  "concept:loops:blurb": "Fortran 的 do 循环：可带步长的计数循环、do while、无限循环，以及用于跳出循环或跳到下一轮迭代的 exit 和 cycle，嵌套时还可以给循环命名。"
+  "concept:loops:blurb": "Fortran 的 do 循环：可带步长的计数循环、do while、无限循环，以及用于跳出循环或跳到下一轮迭代的 exit 和 cycle，嵌套时还可以给循环命名。",
+  "concept:strings:name": "字符串",
+  "concept:strings:blurb": "Fortran 的字符串有固定长度、假定长度和延迟长度三种，会进行空格填充，可用 // 连接，也可取子串，并提供内置函数 len、len_trim、trim、adjustl 和 index。"
 }

@@ -159,5 +159,7 @@
   "concept:conditionals:name": "কন্ডিশনাল",
   "concept:conditionals:blurb": "Fortran-এর তুলনা অপারেটর, যেমন == এবং /=, আর else if ও else-সহ if কনস্ট্রাক্ট, যা ঠিক করে কোন স্টেটমেন্টগুলো রান করা হবে।",
   "concept:loops:name": "লুপ",
-  "concept:loops:blurb": "Fortran-এর do লুপ: ঐচ্ছিক স্টেপসহ গণনাভিত্তিক লুপ, do while, অসীম লুপ, আর লুপ থেকে বেরোতে বা এগিয়ে যেতে exit ও cycle, সাথে নেস্টিংয়ের জন্য নামযুক্ত লুপ।"
+  "concept:loops:blurb": "Fortran-এর do লুপ: ঐচ্ছিক স্টেপসহ গণনাভিত্তিক লুপ, do while, অসীম লুপ, আর লুপ থেকে বেরোতে বা এগিয়ে যেতে exit ও cycle, সাথে নেস্টিংয়ের জন্য নামযুক্ত লুপ।",
+  "concept:strings:name": "স্ট্রিং",
+  "concept:strings:blurb": "Fortran-এর ক্যারেক্টার স্ট্রিং: ফিক্সড, অ্যাসিউমড ও ডিফার্ড দৈর্ঘ্য এবং ব্ল্যাংক প্যাডিং, // দিয়ে জোড়া লাগানো, সাবস্ট্রিং, আর len, len_trim, trim, adjustl ও index বিল্ট-ইন ফাংশন।"
 }

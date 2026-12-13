@@ -246,6 +246,11 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hi/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hi/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
+### Strings (स्ट्रिंग)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/hi/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/hi/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
+
 ## Track docs
 
 ### ABOUT.md
