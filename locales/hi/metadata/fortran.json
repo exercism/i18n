@@ -153,5 +153,7 @@
   "concept:basics:name": "मूल बातें",
   "concept:basics:blurb": "Fortran के मॉड्यूल, फंक्शन, पूर्णांक अंकगणित और स्थिरांकों का परिचय।",
   "concept:booleans:name": "बूलियन",
-  "concept:booleans:blurb": "Fortran का लॉजिकल टाइप, जिसकी वैल्यू .true. और .false. होती हैं, और ऑपरेटर .not., .and., .or., .eqv. तथा .neqv."
+  "concept:booleans:blurb": "Fortran का लॉजिकल टाइप, जिसकी वैल्यू .true. और .false. होती हैं, और ऑपरेटर .not., .and., .or., .eqv. तथा .neqv.",
+  "concept:numbers:name": "संख्याएँ",
+  "concept:numbers:blurb": "Fortran के पूर्णांक, रियल और डबल प्रिसिज़न टाइप, उनके साथ होने वाला अंकगणित, पूर्णांक विभाजन, और संख्याओं को बदलने व राउंड करने के लिए अंतर्निहित फंक्शन, जैसे int, nint, floor, dble, mod और modulo."
 }

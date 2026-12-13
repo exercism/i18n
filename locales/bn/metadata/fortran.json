@@ -153,5 +153,7 @@
   "concept:basics:name": "মৌলিক বিষয়",
   "concept:basics:blurb": "Fortran মডিউল, ফাংশন, ইন্টিজার পাটিগণিত ও কনস্ট্যান্টের একটি পরিচিতি।",
   "concept:booleans:name": "বুলিয়ান",
-  "concept:booleans:blurb": "Fortran-এর লজিক্যাল টাইপ, যার মানগুলি হলো .true. ও .false., এবং অপারেটরগুলি হলো .not., .and., .or., .eqv. ও .neqv.।"
+  "concept:booleans:blurb": "Fortran-এর লজিক্যাল টাইপ, যার মানগুলি হলো .true. ও .false., এবং অপারেটরগুলি হলো .not., .and., .or., .eqv. ও .neqv.।",
+  "concept:numbers:name": "সংখ্যা",
+  "concept:numbers:blurb": "ফোরট্রানের ইন্টিজার, রিয়েল ও ডাবল প্রিসিশন টাইপ, এদের পাটিগণিত, ইন্টিজার ডিভিশন, এবং সংখ্যা রূপান্তর ও রাউন্ড করার বিল্ট-ইন ফাংশন যেমন int, nint, floor, dble, mod এবং modulo."
 }

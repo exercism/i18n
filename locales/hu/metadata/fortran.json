@@ -153,5 +153,7 @@
   "concept:basics:name": "Alapok",
   "concept:basics:blurb": "Bevezetés a Fortran moduljaiba, függvényeibe, az egész számokkal végzett műveletekbe és a konstansokba.",
   "concept:booleans:name": "Booleanok",
-  "concept:booleans:blurb": "A Fortran logikai típusa a .true. és .false. értékkel, valamint a .not., .and., .or., .eqv. és .neqv. operátorral."
+  "concept:booleans:blurb": "A Fortran logikai típusa a .true. és .false. értékkel, valamint a .not., .and., .or., .eqv. és .neqv. operátorral.",
+  "concept:numbers:name": "Számok",
+  "concept:numbers:blurb": "A Fortran egész, valós és dupla pontosságú típusai, a velük végzett aritmetika, az egészosztás, valamint a beépített függvények, amelyekkel a számokat átalakíthatod és kerekítheted, például az int, nint, floor, dble, mod és modulo."
 }

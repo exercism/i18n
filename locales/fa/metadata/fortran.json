@@ -153,5 +153,7 @@
   "concept:basics:name": "مبانی",
   "concept:basics:blurb": "آشنایی با ماژول‌ها، توابع، محاسبات عدد صحیح و ثابت‌های Fortran.",
   "concept:booleans:name": "مقدار منطقی",
-  "concept:booleans:blurb": "نوع منطقی Fortran، همراه با مقدارهای `.true.` و `.false.` و عملگرهای `.not.`، `.and.`، `.or.`، `.eqv.` و `.neqv.`."
+  "concept:booleans:blurb": "نوع منطقی Fortran، همراه با مقدارهای `.true.` و `.false.` و عملگرهای `.not.`، `.and.`، `.or.`، `.eqv.` و `.neqv.`.",
+  "concept:numbers:name": "اعداد",
+  "concept:numbers:blurb": "انواع عدد صحیح، حقیقی و دقت مضاعف در Fortran، حساب آن‌ها، تقسیم صحیح، و توابع درونی برای تبدیل و گرد کردن اعداد، مانند `int`، `nint`، `floor`، `dble`، `mod` و `modulo`."
 }

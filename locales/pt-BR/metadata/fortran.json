@@ -153,5 +153,7 @@
   "concept:basics:name": "Noções básicas",
   "concept:basics:blurb": "Uma introdução aos módulos, às funções, à aritmética de inteiros e às constantes em Fortran.",
   "concept:booleans:name": "Booleans",
-  "concept:booleans:blurb": "O tipo lógico do Fortran, com seus valores .true. e .false., e os operadores .not., .and., .or., .eqv. e .neqv."
+  "concept:booleans:blurb": "O tipo lógico do Fortran, com seus valores .true. e .false., e os operadores .not., .and., .or., .eqv. e .neqv.",
+  "concept:numbers:name": "Números",
+  "concept:numbers:blurb": "Os tipos inteiro, real e de dupla precisão do Fortran, a aritmética entre eles, a divisão inteira e as funções embutidas para converter e arredondar números, como int, nint, floor, dble, mod e modulo."
 }

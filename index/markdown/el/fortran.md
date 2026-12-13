@@ -231,6 +231,11 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/el/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/el/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
 
+### Numbers (Αριθμοί)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/el/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/el/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
+
 ## Track docs
 
 ### ABOUT.md

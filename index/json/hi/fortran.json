@@ -4,6 +4,7 @@
   "names": {
     "concepts/basics": {"en":"Basics","hi":"मूल बातें"},
     "concepts/booleans": {"en":"Booleans","hi":"बूलियन"},
+    "concepts/numbers": {"en":"Numbers","hi":"संख्याएँ"},
     "docs/INSTALLATION.md": {"en":"Installing Fortran locally","hi":"Fortran को अपने कंप्यूटर पर इंस्टॉल करना"},
     "docs/RESOURCES.md": {"en":"Useful Fortran resources","hi":"उपयोगी Fortran संसाधन"},
     "docs/TESTS.md": {"en":"Testing on the Fortran track","hi":"Fortran ट्रैक पर जाँच"},
@@ -58,6 +59,8 @@
     "concepts/basics/introduction.md": ["d4245f4508c95a4ea8c6c9cefeeeee422bbd18d7"],
     "concepts/booleans/about.md": ["83819b2fbfaebdeb789762e6428fa5379702d95b"],
     "concepts/booleans/introduction.md": ["06904f3abb3f424c220c34e839825896814c068d"],
+    "concepts/numbers/about.md": ["4b906bed795c938d9226c05c8aaa900090b10587"],
+    "concepts/numbers/introduction.md": ["5bdb3bc94d233094b8f250e75eadfca1b7bf5856"],
     "docs/ABOUT.md": ["9a8e49626f77deedc83ca6c59e2d6ca2bec7652a"],
     "docs/INSTALLATION.md": ["b83523dc35e5bc07da68b2c8aca93e58464ad027","701d478b5a952b1b462a12da8237790f37e421f9","fa4c85a0d341b4669226b45987d0b331831d3b78","efd8fa7fd241bebef7db3f8dd2ea384ac9e1f8ec"],
     "docs/LEARNING.md": ["1d2c4d1ccf7d55ad26ea115fe44491551be46d01"],

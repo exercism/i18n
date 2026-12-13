@@ -153,5 +153,7 @@
   "concept:basics:name": "기초",
   "concept:basics:blurb": "Fortran의 모듈, 함수, 정수 연산, 상수를 소개해요.",
   "concept:booleans:name": "불리언",
-  "concept:booleans:blurb": "Fortran의 논리형과 그 값인 .true., .false., 그리고 .not., .and., .or., .eqv., .neqv. 연산자를 살펴봐요."
+  "concept:booleans:blurb": "Fortran의 논리형과 그 값인 .true., .false., 그리고 .not., .and., .or., .eqv., .neqv. 연산자를 살펴봐요.",
+  "concept:numbers:name": "숫자",
+  "concept:numbers:blurb": "Fortran의 integer, real, double precision 타입과 그 연산, 정수 나누기, 그리고 숫자를 변환하고 반올림하는 내장 함수(int, nint, floor, dble, mod, modulo 등)를 다뤄요."
 }

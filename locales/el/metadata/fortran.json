@@ -153,5 +153,7 @@
   "concept:basics:name": "Τα βασικά",
   "concept:basics:blurb": "Μια εισαγωγή στις ενότητες, τις συναρτήσεις, την ακέραια αριθμητική και τις σταθερές της Fortran.",
   "concept:booleans:name": "Booleans",
-  "concept:booleans:blurb": "Ο λογικός τύπος της Fortran, με τις τιμές .true. και .false., και τους τελεστές .not., .and., .or., .eqv. και .neqv."
+  "concept:booleans:blurb": "Ο λογικός τύπος της Fortran, με τις τιμές .true. και .false., και τους τελεστές .not., .and., .or., .eqv. και .neqv.",
+  "concept:numbers:name": "Αριθμοί",
+  "concept:numbers:blurb": "Οι τύποι ακεραίων, πραγματικών και διπλής ακρίβειας της Fortran, η αριθμητική τους, η ακέραια διαίρεση και οι ενσωματωμένες συναρτήσεις για μετατροπή και στρογγυλοποίηση αριθμών, όπως οι int, nint, floor, dble, mod και modulo."
 }

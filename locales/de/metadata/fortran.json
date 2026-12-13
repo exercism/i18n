@@ -153,5 +153,7 @@
   "concept:basics:name": "Grundlagen",
   "concept:basics:blurb": "Eine Einführung in Fortran-Module, Funktionen, Ganzzahlarithmetik und Konstanten.",
   "concept:booleans:name": "Boolesche Werte",
-  "concept:booleans:blurb": "Fortrans logischer Datentyp mit den Werten .true. und .false. sowie den Operatoren .not., .and., .or., .eqv. und .neqv."
+  "concept:booleans:blurb": "Fortrans logischer Datentyp mit den Werten .true. und .false. sowie den Operatoren .not., .and., .or., .eqv. und .neqv.",
+  "concept:numbers:name": "Zahlen",
+  "concept:numbers:blurb": "Fortran kennt Typen für Ganzzahlen, reelle Zahlen und doppelte Genauigkeit, dazu ihre Arithmetik, die Ganzzahldivision und eingebaute Funktionen zum Umwandeln und Runden von Zahlen wie int, nint, floor, dble, mod und modulo."
 }
