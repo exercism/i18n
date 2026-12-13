@@ -163,5 +163,7 @@
   "concept:strings:name": "字串",
   "concept:strings:blurb": "Fortran 的字元字串，具有固定、假定與延遲長度及空白填充，可用 // 串接、取子字串，並使用內建函式 len、len_trim、trim、adjustl 與 index。",
   "concept:characters:name": "字元",
-  "concept:characters:blurb": "處理 Fortran 字串裡的單一字元：用迴圈逐一走訪、以 iachar 和 achar 取得字元的 ASCII 碼、比較字元、透過算術改變大小寫，以及用 scan 和 verify 搜尋。"
+  "concept:characters:blurb": "處理 Fortran 字串裡的單一字元：用迴圈逐一走訪、以 iachar 和 achar 取得字元的 ASCII 碼、比較字元、透過算術改變大小寫，以及用 scan 和 verify 搜尋。",
+  "concept:select-case:name": "Select Case",
+  "concept:select-case:blurb": "Fortran 的 select case 建構，會將整數、字元或邏輯值與常數清單及範圍進行比較，藉此選擇要執行的程式區塊，其他情況則交由 case default 處理。"
 }

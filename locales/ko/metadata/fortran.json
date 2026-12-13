@@ -163,5 +163,7 @@
   "concept:strings:name": "문자열",
   "concept:strings:blurb": "Fortran의 문자열에서는 고정 길이, 가정 길이, 지연 길이와 공백 패딩, //로 결합하기, 부분 문자열, 내장 함수 len, len_trim, trim, adjustl, index를 다뤄요.",
   "concept:characters:name": "문자",
-  "concept:characters:blurb": "Fortran 문자열을 이루는 개별 문자를 다뤄요. 문자를 하나씩 반복해서 살펴보고, `iachar`와 `achar`로 ASCII 코드를 구하고, 문자를 비교하고, 산술 연산으로 대소문자를 바꾸고, `scan`과 `verify`로 검색해요."
+  "concept:characters:blurb": "Fortran 문자열을 이루는 개별 문자를 다뤄요. 문자를 하나씩 반복해서 살펴보고, `iachar`와 `achar`로 ASCII 코드를 구하고, 문자를 비교하고, 산술 연산으로 대소문자를 바꾸고, `scan`과 `verify`로 검색해요.",
+  "concept:select-case:name": "Select Case",
+  "concept:select-case:blurb": "Fortran의 select case 구문에서는 정수, 문자, 논리 값을 상수 목록이나 범위와 비교해 실행할 블록을 고르고, 그 밖의 값은 case default로 처리해요."
 }

@@ -251,6 +251,11 @@ This page is generated from [the index](../../json/uk/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/uk/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/uk/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
+### Select Case
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/uk/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/uk/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
+
 ### Strings (Рядки тексту)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/uk/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)

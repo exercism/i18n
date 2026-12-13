@@ -163,5 +163,7 @@
   "concept:strings:name": "السلاسل النصية",
   "concept:strings:blurb": "السلاسل النصية للمحارف في Fortran، بأطوال ثابتة ومفترضة ومؤجلة وحشو بالفراغات، والربط باستخدام `//`، والسلاسل الفرعية، والدوال المدمجة `len` و`len_trim` و`trim` و`adjustl` و`index`.",
   "concept:characters:name": "المحارف",
-  "concept:characters:blurb": "العمل مع الأحرف المفردة في السلسلة النصية في Fortran: المرور عليها في حلقة، وأكواد ASCII الخاصة بها باستخدام `iachar` و`achar`، ومقارنتها، وتغيير حالة الأحرف بالعمليات الحسابية، والبحث باستخدام `scan` و`verify`."
+  "concept:characters:blurb": "العمل مع الأحرف المفردة في السلسلة النصية في Fortran: المرور عليها في حلقة، وأكواد ASCII الخاصة بها باستخدام `iachar` و`achar`، ومقارنتها، وتغيير حالة الأحرف بالعمليات الحسابية، والبحث باستخدام `scan` و`verify`.",
+  "concept:select-case:name": "اختيار الحالة",
+  "concept:select-case:blurb": "بنية `select case` في Fortran، التي تختار كتلة بمقارنة قيمة صحيحة أو حرف أو منطقية بقوائم ونطاقات من الثوابت، مع `case default` لكل ما عدا ذلك."
 }

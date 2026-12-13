@@ -163,5 +163,7 @@
   "concept:strings:name": "Strings",
   "concept:strings:blurb": "As strings de caracteres do Fortran, com comprimentos fixos, assumidos e diferidos e preenchimento com espaços em branco, a junção com //, as substrings e as funções intrínsecas len, len_trim, trim, adjustl e index.",
   "concept:characters:name": "Caracteres",
-  "concept:characters:blurb": "Trabalhar com os caracteres individuais de uma string em Fortran: iterar sobre eles, ver seus códigos ASCII com iachar e achar, compará-los, alterar maiúsculas e minúsculas por aritmética e buscar com scan e verify."
+  "concept:characters:blurb": "Trabalhar com os caracteres individuais de uma string em Fortran: iterar sobre eles, ver seus códigos ASCII com iachar e achar, compará-los, alterar maiúsculas e minúsculas por aritmética e buscar com scan e verify.",
+  "concept:select-case:name": "Select Case",
+  "concept:select-case:blurb": "A construção select case do Fortran, que escolhe um bloco comparando um valor inteiro, caractere ou lógico com listas e intervalos de constantes, com case default para todo o resto."
 }

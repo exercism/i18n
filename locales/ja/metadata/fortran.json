@@ -163,5 +163,7 @@
   "concept:strings:name": "文字列",
   "concept:strings:blurb": "Fortranの文字列では、固定長・仮定長・遅延長、空白埋め、`//`による連結、部分文字列、組み込み関数`len`、`len_trim`、`trim`、`adjustl`、`index`を扱えます。",
   "concept:characters:name": "文字",
-  "concept:characters:blurb": "Fortranの文字列を1文字ずつ扱い、ループでの取り出し、`iachar`と`achar`を使ったASCIIコードの取得、文字の比較、算術による大文字・小文字の変換、`scan`と`verify`での検索について学びます。"
+  "concept:characters:blurb": "Fortranの文字列を1文字ずつ扱い、ループでの取り出し、`iachar`と`achar`を使ったASCIIコードの取得、文字の比較、算術による大文字・小文字の変換、`scan`と`verify`での検索について学びます。",
+  "concept:select-case:name": "`select case`構文",
+  "concept:select-case:blurb": "Fortranの`select case`構文は、整数・文字・論理値のいずれかを定数のリストや範囲と比較して実行するブロックを選び、それ以外のすべてには`case default`を使います。"
 }
