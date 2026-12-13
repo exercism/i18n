@@ -157,5 +157,7 @@
   "concept:numbers:name": "Números",
   "concept:numbers:blurb": "Os tipos inteiro, real e de dupla precisão do Fortran, a respetiva aritmética, a divisão inteira e as funções incorporadas para converter e arredondar números, como int, nint, floor, dble, mod e modulo.",
   "concept:conditionals:name": "Condicionais",
-  "concept:conditionals:blurb": "Os operadores de comparação de Fortran, tais como == e /=, e a construção if com else if e else, que escolhe que instruções executar."
+  "concept:conditionals:blurb": "Os operadores de comparação de Fortran, tais como == e /=, e a construção if com else if e else, que escolhe que instruções executar.",
+  "concept:loops:name": "Ciclos",
+  "concept:loops:blurb": "Em Fortran, os ciclos do: ciclos contados com um passo opcional, do while, ciclos infinitos, e exit e cycle para sair ou saltar à frente, com ciclos com nome para os aninhar."
 }

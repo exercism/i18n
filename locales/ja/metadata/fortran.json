@@ -157,5 +157,7 @@
   "concept:numbers:name": "数値",
   "concept:numbers:blurb": "Fortranの整数型、実数型、倍精度型、それらの算術演算、整数除算、および数値を変換したり丸めたりする組み込み関数（`int`、`nint`、`floor`、`dble`、`mod`、`modulo`など）を学びます。",
   "concept:conditionals:name": "条件分岐",
-  "concept:conditionals:blurb": "Fortranの比較演算子（`==`や`/=`など）と、`else if`や`else`を伴い、実行する文を選ぶ`if`構文です。"
+  "concept:conditionals:blurb": "Fortranの比較演算子（`==`や`/=`など）と、`else if`や`else`を伴い、実行する文を選ぶ`if`構文です。",
+  "concept:loops:name": "ループ",
+  "concept:loops:blurb": "Fortranの`do`ループでは、省略可能なステップを指定できる回数指定ループ、`do while`、無限ループ、ループを抜ける`exit`と先へスキップする`cycle`、入れ子に使う名前付きループを扱います。"
 }

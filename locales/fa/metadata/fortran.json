@@ -157,5 +157,7 @@
   "concept:numbers:name": "اعداد",
   "concept:numbers:blurb": "انواع عدد صحیح، حقیقی و دقت مضاعف در Fortran، حساب آن‌ها، تقسیم صحیح، و توابع درونی برای تبدیل و گرد کردن اعداد، مانند `int`، `nint`، `floor`، `dble`، `mod` و `modulo`.",
   "concept:conditionals:name": "دستورهای شرطی",
-  "concept:conditionals:blurb": "عملگرهای مقایسه‌ای Fortran مانند `==` و `/=`, به‌همراه ساختار `if` با `else if` و `else` که تعیین می‌کند کدام دستورها اجرا شوند."
+  "concept:conditionals:blurb": "عملگرهای مقایسه‌ای Fortran مانند `==` و `/=`, به‌همراه ساختار `if` با `else if` و `else` که تعیین می‌کند کدام دستورها اجرا شوند.",
+  "concept:loops:name": "حلقه",
+  "concept:loops:blurb": "حلقه‌های do در Fortran: حلقه‌های شمارشی با گام اختیاری، do while و حلقه‌های بی‌پایان؛ به‌علاوه exit و cycle برای خروج یا پرش به تکرار بعد، همراه با حلقه‌های نامدار برای تودرتویی."
 }

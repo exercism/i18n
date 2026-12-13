@@ -236,6 +236,11 @@ This page is generated from [the index](../../json/zh-TW/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/zh-TW/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/zh-TW/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
+### Loops (迴圈)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/zh-TW/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/zh-TW/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
+
 ### Numbers (數字)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/zh-TW/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)

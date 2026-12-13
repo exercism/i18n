@@ -157,5 +157,7 @@
   "concept:numbers:name": "Zahlen",
   "concept:numbers:blurb": "Fortran kennt Typen für Ganzzahlen, reelle Zahlen und doppelte Genauigkeit, dazu ihre Arithmetik, die Ganzzahldivision und eingebaute Funktionen zum Umwandeln und Runden von Zahlen wie int, nint, floor, dble, mod und modulo.",
   "concept:conditionals:name": "Bedingte Anweisungen",
-  "concept:conditionals:blurb": "Die Vergleichsoperatoren von Fortran wie == und /= sowie das if-Konstrukt mit else if und else, das bestimmt, welche Anweisungen ausgeführt werden."
+  "concept:conditionals:blurb": "Die Vergleichsoperatoren von Fortran wie == und /= sowie das if-Konstrukt mit else if und else, das bestimmt, welche Anweisungen ausgeführt werden.",
+  "concept:loops:name": "Schleifen",
+  "concept:loops:blurb": "Fortrans do-Schleifen: gezählte Schleifen mit optionaler Schrittweite, do while, Endlosschleifen sowie exit und cycle, um eine Schleife zu verlassen oder zum nächsten Durchlauf zu springen, dazu benannte Schleifen für Verschachtelungen."
 }

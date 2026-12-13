@@ -157,5 +157,7 @@
   "concept:numbers:name": "Les nombres",
   "concept:numbers:blurb": "Les types entier, réel et double précision de Fortran, leur arithmétique, la division entière, ainsi que les fonctions intrinsèques pour convertir et arrondir des nombres, comme int, nint, floor, dble, mod et modulo.",
   "concept:conditionals:name": "Conditionnelles",
-  "concept:conditionals:blurb": "Les opérateurs de comparaison de Fortran, tels que == et /=, ainsi que la construction if avec else if et else, qui détermine quelles instructions exécuter."
+  "concept:conditionals:blurb": "Les opérateurs de comparaison de Fortran, tels que == et /=, ainsi que la construction if avec else if et else, qui détermine quelles instructions exécuter.",
+  "concept:loops:name": "Boucles",
+  "concept:loops:blurb": "Les boucles `do` de Fortran : des boucles comptées avec un pas facultatif, `do while`, des boucles infinies, ainsi que `exit` et `cycle` pour quitter la boucle ou passer à l'itération suivante, avec des boucles nommées pour gérer l'imbrication."
 }

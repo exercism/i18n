@@ -157,5 +157,7 @@
   "concept:numbers:name": "الأعداد",
   "concept:numbers:blurb": "أنواع الأعداد الصحيحة والحقيقية ومزدوجة الدقة في Fortran، وعملياتها الحسابية، والقسمة الصحيحة، والدوال المدمجة لتحويل الأعداد وتقريبها، مثل `int` و`nint` و`floor` و`dble` و`mod` و`modulo`.",
   "concept:conditionals:name": "الجمل الشرطية",
-  "concept:conditionals:blurb": "عوامل المقارنة في Fortran، مثل `==` و`/=`، والجملة الشرطية `if` مع `else if` و`else`، التي تحدد العبارات التي ستُنفَّذ."
+  "concept:conditionals:blurb": "عوامل المقارنة في Fortran، مثل `==` و`/=`، والجملة الشرطية `if` مع `else if` و`else`، التي تحدد العبارات التي ستُنفَّذ.",
+  "concept:loops:name": "الحلقات",
+  "concept:loops:blurb": "حلقات `do` في Fortran: حلقات معدودة بخطوة اختيارية، و`do while`، وحلقات لا متناهية، و`exit` و`cycle` للخروج من الحلقة أو التخطي إلى الأمام، مع حلقات مسماة للتداخل."
 }
