@@ -694,8 +694,10 @@ This page is generated from [the index](../../json/es-419/moonscript.json) by `s
 
 ### List Comprehensions (Listas por comprensión)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/introduction.md)): [Latest](../../../locales/es-419/content/75/fc/c02578567e8c7c8fcc4ff1117620281b6298.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/about.md)): [Latest](../../../locales/es-419/content/43/f6/6457a58de1d2e4ce8d64562beabbbef5ee7d.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/introduction.md)): [Latest](../../../locales/es-419/content/2a/80/24b6867a988175bfa79cdebe9b85fcd7e819.md)
+  - [`75fcc02578`](../../../locales/es-419/content/75/fc/c02578567e8c7c8fcc4ff1117620281b6298.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/list-comprehensions/about.md)): [Latest](../../../locales/es-419/content/e2/05/fed340ff60e07961e4c6f90d53c0e67f25a6.md)
+  - [`43f66457a5`](../../../locales/es-419/content/43/f6/6457a58de1d2e4ce8d64562beabbbef5ee7d.md)
   - [`8300663384`](../../../locales/es-419/content/83/00/66338450da02ee75f778a327693db9421912.md)
 
 ### Loops (Bucles)
