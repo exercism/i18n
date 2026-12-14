@@ -191,5 +191,7 @@
   "concept:derived-types:name": "Származtatott típusok",
   "concept:derived-types:blurb": "A származtatott típusok névvel ellátott komponenseket fognak össze egyetlen értékké: definiálj egy típust, struktúrakonstruktorokkal hozz létre értékeket, a % jellel érd el a komponenseket, a típusokat pedig add át eljárásoknak és fogadd vissza tőlük.",
   "concept:type-bound-procedures:name": "Típushoz kötött eljárások",
-  "concept:type-bound-procedures:blurb": "A típushoz kötött eljárások eljárásokat kapcsolnak egy származtatott típushoz: hozzákötöd őket a típushoz, az átadott objektumot class használatával fogadod, % jellel hívod meg őket, az adatokat pedig privát komponensekben rejted el."
+  "concept:type-bound-procedures:blurb": "A típushoz kötött eljárások eljárásokat kapcsolnak egy származtatott típushoz: hozzákötöd őket a típushoz, az átadott objektumot class használatával fogadod, % jellel hívod meg őket, az adatokat pedig privát komponensekben rejted el.",
+  "concept:type-extension:name": "Típusbővítés",
+  "concept:type-extension:blurb": "A típusbővítés meglévő típusokra épít új típusokat: egy típus kiterjesztése, bindingjainak felülírása, absztrakt típusok definiálása elhalasztott bindingokkal, valamint polimorf osztályértékek használata a select type szerkezettel."
 }

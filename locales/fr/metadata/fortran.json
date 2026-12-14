@@ -191,5 +191,7 @@
   "concept:derived-types:name": "Types dérivés",
   "concept:derived-types:blurb": "Les types dérivés regroupent des composants nommés en une seule valeur : on définit un type, on construit des valeurs avec les constructeurs de structure, on accède aux composants avec `%`, et on passe des types à des procédures, et inversement.",
   "concept:type-bound-procedures:name": "Procédures liées à un type",
-  "concept:type-bound-procedures:blurb": "Les procédures liées à un type attachent des procédures à un type dérivé : on les lie dans le type, on reçoit l'objet passé avec class, on les appelle avec %, et on cache les données dans des composants privés."
+  "concept:type-bound-procedures:blurb": "Les procédures liées à un type attachent des procédures à un type dérivé : on les lie dans le type, on reçoit l'objet passé avec class, on les appelle avec %, et on cache les données dans des composants privés.",
+  "concept:type-extension:name": "Extension de type",
+  "concept:type-extension:blurb": "L'extension de type construit de nouveaux types à partir de types existants : étendre un type, redéfinir ses liaisons, définir des types abstraits avec des liaisons différées et utiliser des valeurs de classe polymorphes avec select type."
 }

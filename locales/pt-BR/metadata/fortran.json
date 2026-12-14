@@ -191,5 +191,7 @@
   "concept:derived-types:name": "Tipos derivados",
   "concept:derived-types:blurb": "Os tipos derivados agrupam componentes nomeados em um único valor: defina um tipo, construa valores com construtores de estrutura, acesse os componentes com % e use tipos como argumento e valor de retorno de procedimentos.",
   "concept:type-bound-procedures:name": "Procedimentos vinculados ao tipo",
-  "concept:type-bound-procedures:blurb": "Procedimentos vinculados ao tipo anexam procedimentos a um tipo derivado: vincule-os no tipo, receba o objeto passado com class, chame-os com % e oculte dados em components privados."
+  "concept:type-bound-procedures:blurb": "Procedimentos vinculados ao tipo anexam procedimentos a um tipo derivado: vincule-os no tipo, receba o objeto passado com class, chame-os com % e oculte dados em components privados.",
+  "concept:type-extension:name": "Extensão de tipo",
+  "concept:type-extension:blurb": "A extensão de tipo constrói novos tipos a partir de tipos existentes: estenda um tipo, sobrescreva seus vínculos, defina tipos abstratos com vínculos adiados e use valores polimórficos de classe com select type."
 }

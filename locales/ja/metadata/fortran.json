@@ -191,5 +191,7 @@
   "concept:derived-types:name": "派生型",
   "concept:derived-types:blurb": "派生型は、名前付きの構成要素を1つの値にまとめるもので、型を定義し、構造体コンストラクターで値を作り、`%`で構成要素にアクセスし、型を手続きに渡したり手続きから受け取ったりします。",
   "concept:type-bound-procedures:name": "型束縛手続き",
-  "concept:type-bound-procedures:blurb": "型束縛手続きは、手続きを派生型に結びつける仕組みです。型の中で束縛し、渡されるオブジェクトは`class`で受け取り、`%`で呼び出し、データは`private`な成分に隠します。"
+  "concept:type-bound-procedures:blurb": "型束縛手続きは、手続きを派生型に結びつける仕組みです。型の中で束縛し、渡されるオブジェクトは`class`で受け取り、`%`で呼び出し、データは`private`な成分に隠します。",
+  "concept:type-extension:name": "型拡張",
+  "concept:type-extension:blurb": "型拡張は、既存の型をもとに新しい型を作る仕組みです。型を拡張して束縛を上書きしたり、遅延束縛を持つ抽象型を定義したり、`select type`で多態的なクラス値を使ったりできます。"
 }

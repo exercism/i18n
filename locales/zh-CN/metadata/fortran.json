@@ -191,5 +191,7 @@
   "concept:derived-types:name": "派生类型",
   "concept:derived-types:blurb": "派生类型把有名字的组件组合成一个值：定义类型，用结构构造函数构造值，用 % 访问组件，并把类型传入和传出过程。",
   "concept:type-bound-procedures:name": "类型绑定过程",
-  "concept:type-bound-procedures:blurb": "类型绑定过程把过程附加到派生类型上：在类型中绑定过程，用 `class` 接收传入的对象，用 `%` 调用它们，再把数据藏在私有组件里。"
+  "concept:type-bound-procedures:blurb": "类型绑定过程把过程附加到派生类型上：在类型中绑定过程，用 `class` 接收传入的对象，用 `%` 调用它们，再把数据藏在私有组件里。",
+  "concept:type-extension:name": "类型扩展",
+  "concept:type-extension:blurb": "类型扩展在已有类型的基础上构建新类型：扩展一个类型、覆盖它的绑定、定义带延迟绑定的抽象类型，并使用多态的类值和 select type。"
 }

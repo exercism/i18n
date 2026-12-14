@@ -191,5 +191,7 @@
   "concept:derived-types:name": "衍生型別",
   "concept:derived-types:blurb": "衍生型別會把具名元件組合為單一值：定義型別、用結構建構子建立值、以 % 存取元件，並將型別傳入程序或從程序傳出。",
   "concept:type-bound-procedures:name": "型別綁定程序",
-  "concept:type-bound-procedures:blurb": "型別綁定程序會將程序附加到衍生型別：在型別中綁定這些程序，用 class 接收傳入的物件，用 % 呼叫它們，並將資料藏在 private 元件中。"
+  "concept:type-bound-procedures:blurb": "型別綁定程序會將程序附加到衍生型別：在型別中綁定這些程序，用 class 接收傳入的物件，用 % 呼叫它們，並將資料藏在 private 元件中。",
+  "concept:type-extension:name": "型別擴充",
+  "concept:type-extension:blurb": "型別擴充以現有的型別為基礎，建立新的型別：擴充型別、覆寫它的綁定、定義含有延遲綁定的抽象型別，以及使用多型的類別值搭配 select type 進行選擇。"
 }

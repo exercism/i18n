@@ -321,6 +321,11 @@ This page is generated from [the index](../../json/fr/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/fr/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/fr/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
 
+### Type Extension (Extension de type)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/introduction.md)): [Latest](../../../locales/fr/content/76/e5/0ddd36a74cf922cbf7c6e990dceb1ff27d5e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/about.md)): [Latest](../../../locales/fr/content/45/86/795918477e1c3698e0e60363bd1163584417.md)
+
 ### Type-Bound Procedures (Procédures liées à un type)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/fr/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)

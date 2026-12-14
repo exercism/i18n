@@ -191,5 +191,7 @@
   "concept:derived-types:name": "Tipi derivati",
   "concept:derived-types:blurb": "I tipi derivati raggruppano componenti con un nome in un unico valore: definisci un tipo, costruisci i valori con i costruttori di struttura, accedi ai componenti con % e passa i tipi dentro e fuori dalle procedure.",
   "concept:type-bound-procedures:name": "Procedure legate al tipo",
-  "concept:type-bound-procedures:blurb": "Le procedure legate al tipo collegano procedure a un tipo derivato: si legano nel tipo, si riceve l'oggetto passato con class, si chiamano con % e si nascondono i dati in componenti private."
+  "concept:type-bound-procedures:blurb": "Le procedure legate al tipo collegano procedure a un tipo derivato: si legano nel tipo, si riceve l'oggetto passato con class, si chiamano con % e si nascondono i dati in componenti private.",
+  "concept:type-extension:name": "Estensione di tipo",
+  "concept:type-extension:blurb": "L'estensione di tipo costruisce nuovi tipi a partire da quelli esistenti: estendere un tipo, sovrascriverne i binding, definire tipi astratti con binding differiti e usare valori di classe polimorfici con select type."
 }
