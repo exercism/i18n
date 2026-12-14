@@ -3932,5 +3932,44 @@
   "components/forum/thread/ExerciseLink.tsx": {
     "trackExercise": "تمرين {{track}}",
     "open": "افتح <arrow>→</arrow>"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "المزيد",
+    "keyboardShortcuts": "اختصارات لوحة المفاتيح"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "الانتقال إلى:",
+    "places.h": "الرئيسية",
+    "places.l": "الأحدث",
+    "places.n": "الجديد",
+    "places.u": "غير المقروء",
+    "places.t": "الأعلى"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "اختصارات لوحة المفاتيح",
+    "close": "إغلاق",
+    "useShortcuts": "استخدام اختصارات لوحة المفاتيح",
+    "useShortcutsHint": "عند إيقاف هذا، تُعطَّل كل الاختصارات. أعد تشغيلها من اختصارات لوحة المفاتيح، في قائمة ⋮ بجانب بدء موضوع جديد.",
+    "joins.or": "أو",
+    "joins.then": "ثم",
+    "groups.moveAround": "التنقل",
+    "groups.goTo": "الانتقال إلى",
+    "groups.takePart": "المشاركة",
+    "shortcuts.select": "اختيار الموضوع أو المنشور التالي أو السابق",
+    "shortcuts.open": "فتح الموضوع المحدد",
+    "shortcuts.back": "العودة إلى قائمة المواضيع",
+    "shortcuts.search": "بحث",
+    "shortcuts.help": "إظهار هذه القائمة",
+    "shortcuts.home": "الصفحة الرئيسية للمنتدى",
+    "shortcuts.latest": "أحدث المواضيع",
+    "shortcuts.new": "مواضيع جديدة",
+    "shortcuts.unread": "المواضيع غير المقروءة",
+    "shortcuts.top": "أعلى المواضيع",
+    "shortcuts.newThread": "بدء موضوع",
+    "shortcuts.reply": "الرد على المنشور المحدد",
+    "shortcuts.replyToThread": "الرد على الموضوع",
+    "shortcuts.like": "الإعجاب بالمنشور المحدد",
+    "shortcuts.edit": "تعديل المنشور المحدد",
+    "shortcuts.quote": "اقتباس النص المحدد"
   }
 }

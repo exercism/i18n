@@ -3580,5 +3580,44 @@
   },
   "components/forum/post/PostEditedNote.tsx": {
     "edited": "Bearbeitet <when />"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Mehr",
+    "keyboardShortcuts": "Tastenkürzel"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Gehe zu:",
+    "places.h": "Startseite",
+    "places.l": "Neueste",
+    "places.n": "Neu",
+    "places.u": "Ungelesen",
+    "places.t": "Top"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Tastenkürzel",
+    "close": "Schließen",
+    "useShortcuts": "Tastenkürzel verwenden",
+    "useShortcutsHint": "Wenn das ausgeschaltet ist, sind alle Tastenkürzel aus. Schalte sie wieder ein über „Tastenkürzel“ im ⋮-Menü neben „Neuen Thread starten“.",
+    "joins.or": "oder",
+    "joins.then": "dann",
+    "groups.moveAround": "Bewegen",
+    "groups.goTo": "Gehe zu",
+    "groups.takePart": "Mitmachen",
+    "shortcuts.select": "Den nächsten oder vorherigen Thread oder Beitrag auswählen",
+    "shortcuts.open": "Den ausgewählten Thread öffnen",
+    "shortcuts.back": "Zurück zur Thread-Liste",
+    "shortcuts.search": "Suchen",
+    "shortcuts.help": "Diese Liste anzeigen",
+    "shortcuts.home": "Forum-Startseite",
+    "shortcuts.latest": "Neueste Threads",
+    "shortcuts.new": "Neue Threads",
+    "shortcuts.unread": "Ungelesene Threads",
+    "shortcuts.top": "Top-Threads",
+    "shortcuts.newThread": "Einen Thread starten",
+    "shortcuts.reply": "Auf den ausgewählten Beitrag antworten",
+    "shortcuts.replyToThread": "Auf den Thread antworten",
+    "shortcuts.like": "Den ausgewählten Beitrag liken",
+    "shortcuts.edit": "Den ausgewählten Beitrag bearbeiten",
+    "shortcuts.quote": "Den ausgewählten Text zitieren"
   }
 }

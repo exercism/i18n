@@ -3676,5 +3676,44 @@
     "anyTrack": "Tous les parcours",
     "language": "Langage",
     "anyLanguage": "Tous les langages"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Plus",
+    "keyboardShortcuts": "Raccourcis clavier"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Aller à :",
+    "places.h": "Accueil",
+    "places.l": "Récents",
+    "places.n": "Nouveaux",
+    "places.u": "Non lus",
+    "places.t": "Populaires"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Raccourcis clavier",
+    "close": "Fermer",
+    "useShortcuts": "Utiliser les raccourcis clavier",
+    "useShortcutsHint": "Quand cette option est désactivée, tous les raccourcis le sont aussi. Réactive-les depuis « Raccourcis clavier », dans le menu ⋮ à côté de « Créer un sujet ».",
+    "joins.or": "ou",
+    "joins.then": "puis",
+    "groups.moveAround": "Se déplacer",
+    "groups.goTo": "Aller à",
+    "groups.takePart": "Participer",
+    "shortcuts.select": "Sélectionner le sujet ou le message suivant ou précédent",
+    "shortcuts.open": "Ouvrir le sujet sélectionné",
+    "shortcuts.back": "Revenir à la liste des sujets",
+    "shortcuts.search": "Rechercher",
+    "shortcuts.help": "Afficher cette liste",
+    "shortcuts.home": "Accueil du forum",
+    "shortcuts.latest": "Sujets récents",
+    "shortcuts.new": "Nouveaux sujets",
+    "shortcuts.unread": "Sujets non lus",
+    "shortcuts.top": "Sujets populaires",
+    "shortcuts.newThread": "Créer un sujet",
+    "shortcuts.reply": "Répondre au message sélectionné",
+    "shortcuts.replyToThread": "Répondre au sujet",
+    "shortcuts.like": "Aimer le message sélectionné",
+    "shortcuts.edit": "Modifier le message sélectionné",
+    "shortcuts.quote": "Citer le texte sélectionné"
   }
 }

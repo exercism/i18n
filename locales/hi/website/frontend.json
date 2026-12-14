@@ -3580,5 +3580,44 @@
     "anyTrack": "कोई भी ट्रैक",
     "language": "भाषा",
     "anyLanguage": "कोई भी भाषा"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "अधिक",
+    "keyboardShortcuts": "कीबोर्ड शॉर्टकट"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "यहाँ जाएँ:",
+    "places.h": "होम",
+    "places.l": "नवीनतम",
+    "places.n": "नया",
+    "places.u": "अपठित",
+    "places.t": "शीर्ष"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "कीबोर्ड शॉर्टकट",
+    "close": "बंद करें",
+    "useShortcuts": "कीबोर्ड शॉर्टकट इस्तेमाल करें",
+    "useShortcutsHint": "जब यह बंद रहता है, तो हर शॉर्टकट बंद रहता है। इन्हें फिर से चालू करने के लिए ⋮ मेन्यू में कीबोर्ड शॉर्टकट चुनिए, जो नया थ्रेड शुरू करें के बगल में है।",
+    "joins.or": "या",
+    "joins.then": "फिर",
+    "groups.moveAround": "इधर-उधर जाना",
+    "groups.goTo": "यहाँ जाएँ",
+    "groups.takePart": "भाग लें",
+    "shortcuts.select": "अगला या पिछला थ्रेड या पोस्ट चुनें",
+    "shortcuts.open": "चुना गया थ्रेड खोलें",
+    "shortcuts.back": "थ्रेड सूची पर वापस जाएँ",
+    "shortcuts.search": "खोजें",
+    "shortcuts.help": "यह सूची दिखाएँ",
+    "shortcuts.home": "फोरम होम",
+    "shortcuts.latest": "नवीनतम थ्रेड",
+    "shortcuts.new": "नए थ्रेड",
+    "shortcuts.unread": "अपठित थ्रेड",
+    "shortcuts.top": "शीर्ष थ्रेड",
+    "shortcuts.newThread": "थ्रेड शुरू करें",
+    "shortcuts.reply": "चुनी गई पोस्ट का जवाब दें",
+    "shortcuts.replyToThread": "थ्रेड का जवाब दें",
+    "shortcuts.like": "चुनी गई पोस्ट पसंद करें",
+    "shortcuts.edit": "चुनी गई पोस्ट संपादित करें",
+    "shortcuts.quote": "चुने गए टेक्स्ट को उद्धृत करें"
   }
 }

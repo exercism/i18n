@@ -3678,5 +3678,44 @@
     "next.post": "Próximo post",
     "next.user": "Próximo usuário",
     "position": "{{current}} de {{total}}"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Mais",
+    "keyboardShortcuts": "Atalhos de teclado"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Ir para:",
+    "places.h": "Início",
+    "places.l": "Recentes",
+    "places.n": "Novos",
+    "places.u": "Não lidos",
+    "places.t": "Principais"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Atalhos de teclado",
+    "close": "Fechar",
+    "useShortcuts": "Usar atalhos de teclado",
+    "useShortcutsHint": "Quando isto está desativado, todos os atalhos ficam desativados. Reative-os em Atalhos de teclado, no menu ⋮ ao lado de Iniciar novo tópico.",
+    "joins.or": "ou",
+    "joins.then": "depois",
+    "groups.moveAround": "Navegar",
+    "groups.goTo": "Ir para",
+    "groups.takePart": "Participar",
+    "shortcuts.select": "Selecionar o próximo tópico ou post, ou o anterior",
+    "shortcuts.open": "Abrir o tópico selecionado",
+    "shortcuts.back": "Voltar para a lista de tópicos",
+    "shortcuts.search": "Buscar",
+    "shortcuts.help": "Mostrar esta lista",
+    "shortcuts.home": "Início do fórum",
+    "shortcuts.latest": "Tópicos recentes",
+    "shortcuts.new": "Novos tópicos",
+    "shortcuts.unread": "Tópicos não lidos",
+    "shortcuts.top": "Principais tópicos",
+    "shortcuts.newThread": "Iniciar um tópico",
+    "shortcuts.reply": "Responder ao post selecionado",
+    "shortcuts.replyToThread": "Responder ao tópico",
+    "shortcuts.like": "Curtir o post selecionado",
+    "shortcuts.edit": "Editar o post selecionado",
+    "shortcuts.quote": "Citar o texto selecionado"
   }
 }

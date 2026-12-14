@@ -3668,5 +3668,44 @@
     "somethingTheyWrote": "Algo que escribió",
     "posted": "Publicado <date/>",
     "blockedByClassifier": "Nuestro clasificador bloqueó el envío."
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Más",
+    "keyboardShortcuts": "Atajos de teclado"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Ir a:",
+    "places.h": "Inicio",
+    "places.l": "Recientes",
+    "places.n": "Nuevos",
+    "places.u": "No leídos",
+    "places.t": "Destacados"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Atajos de teclado",
+    "close": "Cerrar",
+    "useShortcuts": "Usar atajos de teclado",
+    "useShortcutsHint": "Cuando esto está desactivado, todos los atajos quedan desactivados. Puedes volver a activarlos desde «Atajos de teclado», en el menú ⋮ junto a «Iniciar un hilo».",
+    "joins.or": "o",
+    "joins.then": "luego",
+    "groups.moveAround": "Navegar",
+    "groups.goTo": "Ir a",
+    "groups.takePart": "Participar",
+    "shortcuts.select": "Seleccionar el hilo o la publicación siguiente o anterior",
+    "shortcuts.open": "Abrir el hilo seleccionado",
+    "shortcuts.back": "Volver a la lista de hilos",
+    "shortcuts.search": "Buscar",
+    "shortcuts.help": "Mostrar esta lista",
+    "shortcuts.home": "Inicio del foro",
+    "shortcuts.latest": "Hilos recientes",
+    "shortcuts.new": "Hilos nuevos",
+    "shortcuts.unread": "Hilos no leídos",
+    "shortcuts.top": "Hilos destacados",
+    "shortcuts.newThread": "Iniciar un hilo",
+    "shortcuts.reply": "Responder a la publicación seleccionada",
+    "shortcuts.replyToThread": "Responder al hilo",
+    "shortcuts.like": "Dar me gusta a la publicación seleccionada",
+    "shortcuts.edit": "Editar la publicación seleccionada",
+    "shortcuts.quote": "Citar el texto seleccionado"
   }
 }

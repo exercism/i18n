@@ -3492,5 +3492,44 @@
     "next.post": "次の投稿",
     "next.user": "次のユーザー",
     "position": "{{total}}件中{{current}}件"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "その他",
+    "keyboardShortcuts": "キーボードショートカット"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "移動：",
+    "places.h": "ホーム",
+    "places.l": "最新",
+    "places.n": "新着",
+    "places.u": "未読",
+    "places.t": "トップ"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "キーボードショートカット",
+    "close": "閉じる",
+    "useShortcuts": "キーボードショートカットを使う",
+    "useShortcutsHint": "これをオフにすると、すべてのショートカットが無効になります。再びオンにするには、「新しいスレッドを開始」の横にある⋮メニューの「キーボードショートカット」から有効にしてください。",
+    "joins.or": "または",
+    "joins.then": "そのあと",
+    "groups.moveAround": "カーソル移動",
+    "groups.goTo": "ページ移動",
+    "groups.takePart": "参加する",
+    "shortcuts.select": "次または前のスレッドや投稿を選択します",
+    "shortcuts.open": "選択中のスレッドを開きます",
+    "shortcuts.back": "スレッド一覧に戻ります",
+    "shortcuts.search": "検索します",
+    "shortcuts.help": "この一覧を表示します",
+    "shortcuts.home": "フォーラムのホーム",
+    "shortcuts.latest": "最新のスレッド",
+    "shortcuts.new": "新しいスレッド",
+    "shortcuts.unread": "未読のスレッド",
+    "shortcuts.top": "トップスレッド",
+    "shortcuts.newThread": "スレッドを立てる",
+    "shortcuts.reply": "選択中の投稿に返信します",
+    "shortcuts.replyToThread": "スレッドに返信します",
+    "shortcuts.like": "選択中の投稿にいいねします",
+    "shortcuts.edit": "選択中の投稿を編集します",
+    "shortcuts.quote": "選択中のテキストを引用します"
   }
 }

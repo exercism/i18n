@@ -3492,5 +3492,44 @@
     "somethingTheyWrote": "用户写的内容",
     "posted": "发布于 <date/>",
     "blockedByClassifier": "被我们的分类器阻止发送。"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "更多",
+    "keyboardShortcuts": "键盘快捷键"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "前往：",
+    "places.h": "首页",
+    "places.l": "最新",
+    "places.n": "新帖",
+    "places.u": "未读",
+    "places.t": "热门"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "键盘快捷键",
+    "close": "关闭",
+    "useShortcuts": "使用键盘快捷键",
+    "useShortcutsHint": "关闭后，所有快捷键都会失效。想重新开启，可以在“发起新话题”旁的⋮菜单里选择“键盘快捷键”。",
+    "joins.or": "或",
+    "joins.then": "然后",
+    "groups.moveAround": "移动",
+    "groups.goTo": "跳转",
+    "groups.takePart": "参与",
+    "shortcuts.select": "选择下一条或上一条话题或帖子",
+    "shortcuts.open": "打开选中的话题",
+    "shortcuts.back": "返回话题列表",
+    "shortcuts.search": "搜索",
+    "shortcuts.help": "显示此列表",
+    "shortcuts.home": "论坛首页",
+    "shortcuts.latest": "最新话题",
+    "shortcuts.new": "新话题",
+    "shortcuts.unread": "未读话题",
+    "shortcuts.top": "热门话题",
+    "shortcuts.newThread": "发起话题",
+    "shortcuts.reply": "回复选中的帖子",
+    "shortcuts.replyToThread": "回复话题",
+    "shortcuts.like": "给选中的帖子点赞",
+    "shortcuts.edit": "编辑选中的帖子",
+    "shortcuts.quote": "引用选中的文字"
   }
 }

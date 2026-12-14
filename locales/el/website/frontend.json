@@ -3586,5 +3586,44 @@
   },
   "components/forum/post/PostEditedNote.tsx": {
     "edited": "Επεξεργάστηκε <when />"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Περισσότερα",
+    "keyboardShortcuts": "Συντομεύσεις πληκτρολογίου"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Πήγαινε σε:",
+    "places.h": "Αρχική",
+    "places.l": "Πρόσφατα",
+    "places.n": "Νέα",
+    "places.u": "Αδιάβαστα",
+    "places.t": "Κορυφαία"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Συντομεύσεις πληκτρολογίου",
+    "close": "Κλείσιμο",
+    "useShortcuts": "Χρήση συντομεύσεων πληκτρολογίου",
+    "useShortcutsHint": "Όταν αυτό είναι απενεργοποιημένο, όλες οι συντομεύσεις είναι ανενεργές. Ενεργοποίησέ τες ξανά από τις Συντομεύσεις πληκτρολογίου, στο μενού ⋮ δίπλα στο \"Ξεκίνα νέο νήμα\".",
+    "joins.or": "ή",
+    "joins.then": "μετά",
+    "groups.moveAround": "Μετακίνηση",
+    "groups.goTo": "Πήγαινε σε",
+    "groups.takePart": "Συμμετοχή",
+    "shortcuts.select": "Επιλογή επόμενου ή προηγούμενου νήματος ή ανάρτησης",
+    "shortcuts.open": "Άνοιγμα του επιλεγμένου νήματος",
+    "shortcuts.back": "Επιστροφή στη λίστα νημάτων",
+    "shortcuts.search": "Αναζήτηση",
+    "shortcuts.help": "Εμφάνιση αυτής της λίστας",
+    "shortcuts.home": "Αρχική του φόρουμ",
+    "shortcuts.latest": "Πρόσφατα νήματα",
+    "shortcuts.new": "Νέα νήματα",
+    "shortcuts.unread": "Αδιάβαστα νήματα",
+    "shortcuts.top": "Κορυφαία νήματα",
+    "shortcuts.newThread": "Έναρξη νήματος",
+    "shortcuts.reply": "Απάντηση στην επιλεγμένη ανάρτηση",
+    "shortcuts.replyToThread": "Απάντηση στο νήμα",
+    "shortcuts.like": "Δήλωση \"Μου αρέσει\" στην επιλεγμένη ανάρτηση",
+    "shortcuts.edit": "Επεξεργασία της επιλεγμένης ανάρτησης",
+    "shortcuts.quote": "Παράθεση του επιλεγμένου κειμένου"
   }
 }

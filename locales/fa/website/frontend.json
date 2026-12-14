@@ -3580,5 +3580,44 @@
     "unresolved": "حل‌نشده",
     "resolved": "حل‌شده",
     "clear": "پاک کردن"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "بیشتر",
+    "keyboardShortcuts": "میانبرهای صفحه‌کلید"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "رفتن به:",
+    "places.h": "خانه",
+    "places.l": "تازه‌ترین",
+    "places.n": "جدید",
+    "places.u": "خوانده‌نشده",
+    "places.t": "برترین"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "میانبرهای صفحه‌کلید",
+    "close": "بستن",
+    "useShortcuts": "استفاده از میانبرهای صفحه‌کلید",
+    "useShortcutsHint": "وقتی این خاموش باشد، همه‌ی میانبرها خاموش می‌شوند. برای روشن کردن دوباره‌شان، از «میانبرهای صفحه‌کلید» در منوی ⋮ کنار «شروع موضوع تازه» استفاده کنید.",
+    "joins.or": "یا",
+    "joins.then": "سپس",
+    "groups.moveAround": "جابه‌جایی",
+    "groups.goTo": "رفتن به",
+    "groups.takePart": "مشارکت",
+    "shortcuts.select": "انتخاب موضوع یا پست بعدی یا قبلی",
+    "shortcuts.open": "باز کردن موضوع انتخاب‌شده",
+    "shortcuts.back": "بازگشت به فهرست موضوع‌ها",
+    "shortcuts.search": "جست‌وجو",
+    "shortcuts.help": "نمایش این فهرست",
+    "shortcuts.home": "خانه‌ی انجمن",
+    "shortcuts.latest": "تازه‌ترین موضوع‌ها",
+    "shortcuts.new": "موضوع‌های تازه",
+    "shortcuts.unread": "موضوع‌های خوانده‌نشده",
+    "shortcuts.top": "برترین موضوع‌ها",
+    "shortcuts.newThread": "شروع یک موضوع",
+    "shortcuts.reply": "پاسخ به پست انتخاب‌شده",
+    "shortcuts.replyToThread": "پاسخ به موضوع",
+    "shortcuts.like": "پسندیدن پست انتخاب‌شده",
+    "shortcuts.edit": "ویرایش پست انتخاب‌شده",
+    "shortcuts.quote": "نقل‌قول متن انتخاب‌شده"
   }
 }

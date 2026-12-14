@@ -3668,5 +3668,44 @@
     "anyTrack": "Cualquier itinerario",
     "language": "Lenguaje",
     "anyLanguage": "Cualquier lenguaje"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Más",
+    "keyboardShortcuts": "Atajos de teclado"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Ir a:",
+    "places.h": "Inicio",
+    "places.l": "Recientes",
+    "places.n": "Nuevos",
+    "places.u": "No leídos",
+    "places.t": "Destacados"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Atajos de teclado",
+    "close": "Cerrar",
+    "useShortcuts": "Usar atajos de teclado",
+    "useShortcutsHint": "Cuando está desactivado, todos los atajos están desactivados. Vuelve a activarlos desde Atajos de teclado, en el menú ⋮ que hay junto a Iniciar un hilo nuevo.",
+    "joins.or": "o",
+    "joins.then": "y luego",
+    "groups.moveAround": "Moverse",
+    "groups.goTo": "Ir a",
+    "groups.takePart": "Participar",
+    "shortcuts.select": "Selecciona el hilo o mensaje siguiente o anterior",
+    "shortcuts.open": "Abre el hilo seleccionado",
+    "shortcuts.back": "Vuelve a la lista de hilos",
+    "shortcuts.search": "Buscar",
+    "shortcuts.help": "Muestra esta lista",
+    "shortcuts.home": "Inicio del foro",
+    "shortcuts.latest": "Hilos recientes",
+    "shortcuts.new": "Hilos nuevos",
+    "shortcuts.unread": "Hilos no leídos",
+    "shortcuts.top": "Hilos destacados",
+    "shortcuts.newThread": "Inicia un hilo",
+    "shortcuts.reply": "Responde al mensaje seleccionado",
+    "shortcuts.replyToThread": "Responde al hilo",
+    "shortcuts.like": "Da me gusta al mensaje seleccionado",
+    "shortcuts.edit": "Edita el mensaje seleccionado",
+    "shortcuts.quote": "Cita el texto seleccionado"
   }
 }

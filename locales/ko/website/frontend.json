@@ -3492,5 +3492,44 @@
   "pages/Moderation/ReviewUsers/Index.tsx": {
     "heading": "검토할 사용자",
     "intro": "이 사용자들은 저희 분류기가 표시했거나 신고된 사용자예요. 심사 대기 상태의 사용자는 결정을 내릴 때까지 작성한 모든 글이 다른 사람에게 보류 중인 것으로 표시돼요. 정상적인 사용자라면 승인하고, 스팸을 보내거나 욕설을 한다면 비활성화해요."
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "더 보기",
+    "keyboardShortcuts": "키보드 단축키"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "이동:",
+    "places.h": "홈",
+    "places.l": "최신",
+    "places.n": "새 글",
+    "places.u": "읽지 않음",
+    "places.t": "인기"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "키보드 단축키",
+    "close": "닫기",
+    "useShortcuts": "키보드 단축키 사용",
+    "useShortcutsHint": "이걸 끄면 모든 단축키가 꺼져요. 다시 켜려면 '새 스레드 시작' 옆의 ⋮ 메뉴에서 키보드 단축키를 선택해요.",
+    "joins.or": "또는",
+    "joins.then": "그다음",
+    "groups.moveAround": "이동하기",
+    "groups.goTo": "이동",
+    "groups.takePart": "참여하기",
+    "shortcuts.select": "다음 또는 이전 스레드나 게시물을 선택해요",
+    "shortcuts.open": "선택한 스레드를 열어요",
+    "shortcuts.back": "스레드 목록으로 돌아가요",
+    "shortcuts.search": "검색해요",
+    "shortcuts.help": "이 목록을 보여줘요",
+    "shortcuts.home": "포럼 홈으로 이동해요",
+    "shortcuts.latest": "최신 스레드로 이동해요",
+    "shortcuts.new": "새 스레드로 이동해요",
+    "shortcuts.unread": "읽지 않은 스레드로 이동해요",
+    "shortcuts.top": "인기 스레드로 이동해요",
+    "shortcuts.newThread": "스레드 시작하기",
+    "shortcuts.reply": "선택한 게시물에 답글을 달아요",
+    "shortcuts.replyToThread": "스레드에 답글을 달아요",
+    "shortcuts.like": "선택한 게시물에 좋아요를 눌러요",
+    "shortcuts.edit": "선택한 게시물을 편집해요",
+    "shortcuts.quote": "선택한 텍스트를 인용해요"
   }
 }

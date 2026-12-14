@@ -3766,5 +3766,44 @@
     "unresolved": "Невирішені",
     "resolved": "Вирішені",
     "clear": "Очистити"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Ще",
+    "keyboardShortcuts": "Клавіатурні скорочення"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Перейти до:",
+    "places.h": "Головна",
+    "places.l": "Останні",
+    "places.n": "Нові",
+    "places.u": "Непрочитані",
+    "places.t": "Топ"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Клавіатурні скорочення",
+    "close": "Закрити",
+    "useShortcuts": "Використовувати клавіатурні скорочення",
+    "useShortcutsHint": "Коли це вимкнено, усі скорочення вимкнено. Увімкнути їх знову можна в розділі «Клавіатурні скорочення» в меню ⋮ поруч із «Почати нову тему».",
+    "joins.or": "або",
+    "joins.then": "потім",
+    "groups.moveAround": "Переміщення",
+    "groups.goTo": "Перейти до",
+    "groups.takePart": "Взяти участь",
+    "shortcuts.select": "Вибрати наступну або попередню тему чи допис",
+    "shortcuts.open": "Відкрити вибрану тему",
+    "shortcuts.back": "Повернутися до списку тем",
+    "shortcuts.search": "Пошук",
+    "shortcuts.help": "Показати цей список",
+    "shortcuts.home": "Головна форуму",
+    "shortcuts.latest": "Останні теми",
+    "shortcuts.new": "Нові теми",
+    "shortcuts.unread": "Непрочитані теми",
+    "shortcuts.top": "Топ теми",
+    "shortcuts.newThread": "Почати тему",
+    "shortcuts.reply": "Відповісти на вибраний допис",
+    "shortcuts.replyToThread": "Відповісти в темі",
+    "shortcuts.like": "Вподобати вибраний допис",
+    "shortcuts.edit": "Редагувати вибраний допис",
+    "shortcuts.quote": "Цитувати вибраний текст"
   }
 }

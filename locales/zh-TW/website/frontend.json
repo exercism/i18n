@@ -3492,5 +3492,44 @@
     "next.post": "下一則貼文",
     "next.user": "下一位使用者",
     "position": "{{current}}／{{total}}"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "更多",
+    "keyboardShortcuts": "鍵盤快速鍵"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "前往：",
+    "places.h": "首頁",
+    "places.l": "最新",
+    "places.n": "新討論",
+    "places.u": "未讀",
+    "places.t": "熱門"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "鍵盤快速鍵",
+    "close": "關閉",
+    "useShortcuts": "使用鍵盤快速鍵",
+    "useShortcutsHint": "關閉這個選項後，所有快速鍵也會一併停用。想重新開啟的話，請到「開始新討論」旁邊的 ⋮ 選單，選擇「鍵盤快速鍵」喔。",
+    "joins.or": "或",
+    "joins.then": "然後",
+    "groups.moveAround": "移動",
+    "groups.goTo": "前往",
+    "groups.takePart": "參與",
+    "shortcuts.select": "選取下一個或上一個討論或貼文",
+    "shortcuts.open": "開啟選取的討論",
+    "shortcuts.back": "回到討論列表",
+    "shortcuts.search": "搜尋",
+    "shortcuts.help": "顯示這份清單",
+    "shortcuts.home": "論壇首頁",
+    "shortcuts.latest": "最新討論",
+    "shortcuts.new": "新討論",
+    "shortcuts.unread": "未讀討論",
+    "shortcuts.top": "熱門討論",
+    "shortcuts.newThread": "開始新討論",
+    "shortcuts.reply": "回覆選取的貼文",
+    "shortcuts.replyToThread": "回覆這則討論",
+    "shortcuts.like": "對選取的貼文按讚",
+    "shortcuts.edit": "編輯選取的貼文",
+    "shortcuts.quote": "引用選取的文字"
   }
 }

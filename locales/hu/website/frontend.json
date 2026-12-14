@@ -3599,5 +3599,44 @@
     "anyTrack": "Bármelyik kurzus",
     "language": "Nyelv",
     "anyLanguage": "Bármelyik nyelv"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Továbbiak",
+    "keyboardShortcuts": "Billentyűparancsok"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Ugrás:",
+    "places.h": "Kezdőlap",
+    "places.l": "Legutóbbi",
+    "places.n": "Új",
+    "places.u": "Olvasatlan",
+    "places.t": "Népszerű"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Billentyűparancsok",
+    "close": "Bezárás",
+    "useShortcuts": "Billentyűparancsok használata",
+    "useShortcutsHint": "Ha ez ki van kapcsolva, minden gyorsbillentyű ki van kapcsolva. A Billentyűparancsok menüben kapcsolhatod vissza őket, a Téma indítása melletti ⋮ menüben.",
+    "joins.or": "vagy",
+    "joins.then": "majd",
+    "groups.moveAround": "Mozgás",
+    "groups.goTo": "Ugrás",
+    "groups.takePart": "Részvétel",
+    "shortcuts.select": "A következő vagy előző téma, illetve bejegyzés kiválasztása",
+    "shortcuts.open": "A kiválasztott téma megnyitása",
+    "shortcuts.back": "Vissza a témák listájához",
+    "shortcuts.search": "Keresés",
+    "shortcuts.help": "A lista megjelenítése",
+    "shortcuts.home": "Fórum kezdőlapja",
+    "shortcuts.latest": "Legutóbbi témák",
+    "shortcuts.new": "Új témák",
+    "shortcuts.unread": "Olvasatlan témák",
+    "shortcuts.top": "Népszerű témák",
+    "shortcuts.newThread": "Téma indítása",
+    "shortcuts.reply": "Válasz a kiválasztott bejegyzésre",
+    "shortcuts.replyToThread": "Válasz a témára",
+    "shortcuts.like": "A kiválasztott bejegyzés kedvelése",
+    "shortcuts.edit": "A kiválasztott bejegyzés szerkesztése",
+    "shortcuts.quote": "A kijelölt szöveg idézése"
   }
 }

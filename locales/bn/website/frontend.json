@@ -3580,5 +3580,44 @@
     "unresolved": "অসমাধানকৃত",
     "resolved": "সমাধানকৃত",
     "clear": "মুছুন"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "আরও",
+    "keyboardShortcuts": "কীবোর্ড শর্টকাট"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "যান:",
+    "places.h": "হোম",
+    "places.l": "সর্বশেষ",
+    "places.n": "নতুন",
+    "places.u": "অপঠিত",
+    "places.t": "শীর্ষ"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "কীবোর্ড শর্টকাট",
+    "close": "বন্ধ করুন",
+    "useShortcuts": "কীবোর্ড শর্টকাট ব্যবহার করুন",
+    "useShortcutsHint": "এটি বন্ধ থাকলে সব শর্টকাট বন্ধ থাকে। সেগুলো আবার চালু করতে ‘নতুন থ্রেড শুরু করুন’-এর পাশের ⋮ মেনু থেকে ‘কীবোর্ড শর্টকাট’ খুলে চালু করুন।",
+    "joins.or": "অথবা",
+    "joins.then": "তারপর",
+    "groups.moveAround": "এদিক-ওদিক চলুন",
+    "groups.goTo": "যান",
+    "groups.takePart": "অংশ নিন",
+    "shortcuts.select": "পরের বা আগের থ্রেড বা পোস্ট নির্বাচন করুন",
+    "shortcuts.open": "নির্বাচিত থ্রেড খুলুন",
+    "shortcuts.back": "থ্রেড তালিকায় ফিরে যান",
+    "shortcuts.search": "খুঁজুন",
+    "shortcuts.help": "এই তালিকাটি দেখান",
+    "shortcuts.home": "ফোরাম হোম",
+    "shortcuts.latest": "সর্বশেষ থ্রেড",
+    "shortcuts.new": "নতুন থ্রেড",
+    "shortcuts.unread": "অপঠিত থ্রেড",
+    "shortcuts.top": "শীর্ষ থ্রেড",
+    "shortcuts.newThread": "একটি থ্রেড শুরু করুন",
+    "shortcuts.reply": "নির্বাচিত পোস্টে উত্তর দিন",
+    "shortcuts.replyToThread": "থ্রেডে উত্তর দিন",
+    "shortcuts.like": "নির্বাচিত পোস্টে লাইক দিন",
+    "shortcuts.edit": "নির্বাচিত পোস্ট সম্পাদনা করুন",
+    "shortcuts.quote": "নির্বাচিত লেখা উদ্ধৃত করুন"
   }
 }

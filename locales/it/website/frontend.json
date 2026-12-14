@@ -3668,5 +3668,44 @@
   },
   "components/forum/post/PostEditedNote.tsx": {
     "edited": "Modificato <when />"
+  },
+  "components/forum/layout/ForumMenu.tsx": {
+    "more": "Altro",
+    "keyboardShortcuts": "Scorciatoie da tastiera"
+  },
+  "components/forum/layout/GoHint.tsx": {
+    "goTo": "Vai a:",
+    "places.h": "Home",
+    "places.l": "Recenti",
+    "places.n": "Nuove",
+    "places.u": "Non lette",
+    "places.t": "In evidenza"
+  },
+  "components/forum/layout/ShortcutsModal.tsx": {
+    "title": "Scorciatoie da tastiera",
+    "close": "Chiudi",
+    "useShortcuts": "Usa le scorciatoie da tastiera",
+    "useShortcutsHint": "Quando è disattivato, tutte le scorciatoie sono disattivate. Riattivale da \"Scorciatoie da tastiera\", nel menu ⋮ accanto a \"Crea una nuova discussione\".",
+    "joins.or": "oppure",
+    "joins.then": "poi",
+    "groups.moveAround": "Spostarsi",
+    "groups.goTo": "Vai a",
+    "groups.takePart": "Partecipare",
+    "shortcuts.select": "Seleziona la discussione o il post successivo o precedente",
+    "shortcuts.open": "Apri la discussione selezionata",
+    "shortcuts.back": "Torna all'elenco delle discussioni",
+    "shortcuts.search": "Cerca",
+    "shortcuts.help": "Mostra questo elenco",
+    "shortcuts.home": "Home del forum",
+    "shortcuts.latest": "Discussioni recenti",
+    "shortcuts.new": "Nuove discussioni",
+    "shortcuts.unread": "Discussioni non lette",
+    "shortcuts.top": "Discussioni in evidenza",
+    "shortcuts.newThread": "Inizia una discussione",
+    "shortcuts.reply": "Rispondi al post selezionato",
+    "shortcuts.replyToThread": "Rispondi alla discussione",
+    "shortcuts.like": "Aggiungi un mi piace al post selezionato",
+    "shortcuts.edit": "Modifica il post selezionato",
+    "shortcuts.quote": "Cita il testo selezionato"
   }
 }
