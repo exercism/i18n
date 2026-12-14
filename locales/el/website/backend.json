@@ -1575,7 +1575,9 @@
             "other": "%{count} ασκήσεις"
           },
           "signup_button": "Γράψου, είναι δωρεάν!",
-          "login_button": "Συνδέσου στο Exercism"
+          "login_button": "Συνδέσου στο Exercism",
+          "description_with_two_links_html": "Γράψου στο Exercism για να μάθεις και να κατακτήσεις τη διαδρομή %{track_link} με %{concepts_link}, %{exercises_link} και πραγματική ανθρώπινη καθοδήγηση, <strong>όλα δωρεάν.</strong>",
+          "description_with_one_link_html": "Γράψου στο Exercism για να μάθεις και να κατακτήσεις τη διαδρομή %{track_link} με %{exercises_link} και πραγματική ανθρώπινη καθοδήγηση, <strong>όλα δωρεάν.</strong>"
         },
         "action_box_dig_deeper_practice_exercise": {
           "description": "Το να λύσεις την άσκηση είναι μόνο το πρώτο βήμα για να βελτιωθείς. Τώρα είναι η ώρα να μάθεις από τους άλλους. Αυτά τα βήματα είναι προαιρετικά, αλλά θα εμπλουτίσουν σημαντικά τις γνώσεις σου.",

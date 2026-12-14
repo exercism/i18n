@@ -1468,7 +1468,9 @@
             "other": "연습 문제 %{count}개"
           },
           "signup_button": "가입하세요, 무료예요!",
-          "login_button": "Exercism에 로그인"
+          "login_button": "Exercism에 로그인",
+          "description_with_two_links_html": "Exercism에 가입하고 %{track_link} 트랙을 %{concepts_link}, %{exercises_link}, 실제 사람이 직접 해주는 멘토링과 함께 배우고 마스터해요. <strong>모두 무료예요.</strong>",
+          "description_with_one_link_html": "Exercism에 가입하고 %{track_link} 트랙을 %{exercises_link}, 실제 사람이 직접 해주는 멘토링과 함께 배우고 마스터해요. <strong>모두 무료예요.</strong>"
         },
         "action_box_dig_deeper_mentoring": {
           "code_review_in_progress": {

@@ -1818,7 +1818,9 @@
             "other": "%{count} Übungen"
           },
           "signup_button": "Registriere dich, es ist kostenlos!",
-          "login_button": "Bei Exercism anmelden"
+          "login_button": "Bei Exercism anmelden",
+          "description_with_two_links_html": "Melde dich bei Exercism an, um %{track_link} zu lernen und zu meistern, mit %{concepts_link}, %{exercises_link} und echtem Mentoring durch echte Menschen, <strong>und das alles kostenlos.</strong>",
+          "description_with_one_link_html": "Melde dich bei Exercism an, um %{track_link} zu lernen und zu meistern, mit %{exercises_link} und echtem Mentoring durch echte Menschen, <strong>und das alles kostenlos.</strong>"
         },
         "action_box_dig_deeper_mentoring": {
           "code_review_in_progress": {

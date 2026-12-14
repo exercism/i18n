@@ -724,7 +724,9 @@
             "other": "%{count} вправи"
           },
           "signup_button": "Зареєструйтеся, це безкоштовно!",
-          "login_button": "Увійдіть на Exercism"
+          "login_button": "Увійдіть на Exercism",
+          "description_with_two_links_html": "Зареєструйтеся на Exercism, щоб вивчити й опанувати %{track_link} разом із %{concepts_link}, %{exercises_link} та справжнім наставництвом від людей, <strong>і все це безкоштовно.</strong>",
+          "description_with_one_link_html": "Зареєструйтеся на Exercism, щоб вивчити й опанувати %{track_link} разом із %{exercises_link} та справжнім наставництвом від людей, <strong>і все це безкоштовно.</strong>"
         }
       },
       "no_test_runner": {

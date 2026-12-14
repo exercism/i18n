@@ -2077,7 +2077,9 @@
             "other": "%{count} feladat"
           },
           "signup_button": "Iratkozz fel, ingyen van!",
-          "login_button": "Jelentkezz be az Exercism-be"
+          "login_button": "Jelentkezz be az Exercism-be",
+          "description_with_two_links_html": "Regisztrálj az Exercism-re, hogy megtanuld és elsajátítsd a(z) %{track_link} kurzust a(z) %{concepts_link}, a(z) %{exercises_link} és az igazi emberi mentorálás révén, <strong>mindez ingyen.</strong>",
+          "description_with_one_link_html": "Regisztrálj az Exercism-re, hogy megtanuld és elsajátítsd a(z) %{track_link} kurzust a(z) %{exercises_link} és az igazi emberi mentorálás révén, <strong>mindez ingyen.</strong>"
         }
       },
       "no_test_runner": {

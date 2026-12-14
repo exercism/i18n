@@ -2122,7 +2122,9 @@
             "other": "%{count} exercices"
           },
           "signup_button": "Inscris-toi, c'est gratuit !",
-          "login_button": "Connecte-toi à Exercism"
+          "login_button": "Connecte-toi à Exercism",
+          "description_with_two_links_html": "Inscris-toi sur Exercism pour apprendre et maîtriser %{track_link} avec %{concepts_link}, %{exercises_link} et un vrai mentorat humain, <strong>le tout gratuitement.</strong>",
+          "description_with_one_link_html": "Inscris-toi sur Exercism pour apprendre et maîtriser %{track_link} avec %{exercises_link} et un vrai mentorat humain, <strong>le tout gratuitement.</strong>"
         },
         "action_box_dig_deeper_practice_exercise": {
           "description": "Résoudre l'exercice n'est que la première étape pour progresser. Il est maintenant temps d'apprendre des autres. Ces étapes sont facultatives, mais elles enrichiront grandement tes connaissances.",

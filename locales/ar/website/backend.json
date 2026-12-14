@@ -2348,7 +2348,9 @@
             "other": "%{count} تمرين"
           },
           "signup_button": "سجّل، إنه مجاني!",
-          "login_button": "سجّل الدخول إلى Exercism"
+          "login_button": "سجّل الدخول إلى Exercism",
+          "description_with_two_links_html": "سجّل في Exercism لتتعلم وتتقن %{track_link} مع %{concepts_link} و%{exercises_link}، وإرشاد بشري حقيقي، <strong>كل ذلك مجانًا.</strong>",
+          "description_with_one_link_html": "سجّل في Exercism لتتعلم وتتقن %{track_link} مع %{exercises_link} وإرشاد بشري حقيقي، <strong>كل ذلك مجانًا.</strong>"
         },
         "action_box_dig_deeper_mentoring": {
           "code_review_in_progress": {

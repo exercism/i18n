@@ -1195,7 +1195,7 @@
     "knowledgeInfo.intermediateKnowledge": "這項任務需要<strong>中階</strong>的 Exercism 知識。",
     "knowledgeInfo.keyPrinciplesOfArea": "你需要了解 {{desc}} 的關鍵原則，才能進行這項任務。如果你不熟悉，可以在做任務的同時學習，但可能需要花幾個小時閱讀文件才能上手。",
     "knowledgeInfo.advancedKnowledge": "這項任務需要<strong>進階</strong>的 Exercism 知識。",
-    "knowledgeInfo.solidUnderstandingOfArea": "你需要對 {{desc}} 有扎實的理解，才能進行這項任務。如果不熟悉，你可能需要和更有經驗的人一起合作來完成。",
+    "knowledgeInfo.solidUnderstandingOfArea": "你需要對 {{desc}} 有扎實的理解，才能進行這項任務。如果不熟悉，你可能需要和更有經驗的人一起合作來完成這項任務。",
     "moduleInfo.analyzers": "這項任務中，你將會著手處理<strong>Analyzers</strong>。。",
     "moduleInfo.analyzersDescription": "Analyzers 會接收程式碼，並自動產生建議，讓程式碼寫得更道地。",
     "moduleInfo.concepts": "這項任務的主題是<strong>Concepts</strong>。",

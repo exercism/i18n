@@ -2479,6 +2479,8 @@
     "tracks.exercises.show.action_box_dig_deeper_youtube_video.title": "f529c0d4da33e2ac0b34c3d734f97ed6b47136dd",
     "tracks.exercises.show.action_box_join_exercism.concept_plural.*": "cf2ea142238f9b69795fd9619fa7a1b294e88148",
     "tracks.exercises.show.action_box_join_exercism.description_html": "f27146a297f3a59bae21fa54782491112176c02d",
+    "tracks.exercises.show.action_box_join_exercism.description_with_one_link_html": "848c6cda03238e143eee809ee1297ff909c990a7",
+    "tracks.exercises.show.action_box_join_exercism.description_with_two_links_html": "b04b7406cbf43a15209211ea0c1008460823bebb",
     "tracks.exercises.show.action_box_join_exercism.exercise_plural.*": "eca584ea2168aa723486e4db19a8a27e021ec74c",
     "tracks.exercises.show.action_box_join_exercism.login_button": "20d95741075f51781ece6fde99be99b33aaa1d4e",
     "tracks.exercises.show.action_box_join_exercism.signup_button": "db9f0ec585fcea2fe6304af951c5a065ff8ffbf6",

@@ -1164,7 +1164,7 @@
     "knowledgeInfo.intermediateKnowledge": "这个任务需要<strong>中级</strong>的 Exercism 知识。",
     "knowledgeInfo.keyPrinciplesOfArea": "要完成这个任务，你需要了解 {{desc}} 的关键原理。如果你不熟悉，可以在做任务的过程中学习，不过可能需要花几个小时阅读文档才能跟上。",
     "knowledgeInfo.advancedKnowledge": "这个任务需要<strong>高级</strong>的 Exercism 知识。",
-    "knowledgeInfo.solidUnderstandingOfArea": "要完成这个任务，你需要扎实地理解{{desc}}。如果不具备，你可能需要和更有经验的人结对来完成。",
+    "knowledgeInfo.solidUnderstandingOfArea": "要完成这个任务，你需要扎实地理解{{desc}}。如果不具备，你很可能需要和更有经验的人结对来完成。",
     "moduleInfo.analyzers": "在这个任务中，你要处理的是<strong>分析器</strong>。",
     "moduleInfo.analyzersDescription": "分析器会读取代码，并自动生成建议，告诉你如何让代码更符合惯用法。",
     "moduleInfo.concepts": "这个任务涉及<strong>概念</strong>。",

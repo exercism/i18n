@@ -1934,7 +1934,9 @@
             "other": "%{count} exercícios"
           },
           "signup_button": "Inscreve-te, é grátis!",
-          "login_button": "Inicia sessão no Exercism"
+          "login_button": "Inicia sessão no Exercism",
+          "description_with_two_links_html": "Inscreve-te no Exercism para aprender e dominar %{track_link} com %{concepts_link}, %{exercises_link} e mentoria humana real, <strong>tudo gratuitamente.</strong>",
+          "description_with_one_link_html": "Inscreve-te no Exercism para aprender e dominar %{track_link} com %{exercises_link} e mentoria humana real, <strong>tudo gratuitamente.</strong>"
         },
         "action_box_locked": {
           "title": "Desbloqueia %{exercise_title}",

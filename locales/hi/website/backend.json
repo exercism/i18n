@@ -849,7 +849,9 @@
             "other": "%{count} अभ्यास"
           },
           "signup_button": "साइन अप कीजिए, यह मुफ्त है!",
-          "login_button": "Exercism में लॉग इन कीजिए"
+          "login_button": "Exercism में लॉग इन कीजिए",
+          "description_with_two_links_html": "Exercism पर साइन अप कीजिए और %{concepts_link}, %{exercises_link} और असली इंसानों द्वारा मेंटरिंग के साथ %{track_link} सीखिए और उसमें महारत हासिल कीजिए, <strong>सब मुफ्त में।</strong>",
+          "description_with_one_link_html": "Exercism पर साइन अप कीजिए और %{exercises_link} और असली इंसानों द्वारा मेंटरिंग के साथ %{track_link} सीखिए और उसमें महारत हासिल कीजिए, <strong>सब मुफ्त में।</strong>"
         },
         "view_track_documentation": "ट्रैक डॉक्युमेंटेशन देखें",
         "action_box_solve_locked": {

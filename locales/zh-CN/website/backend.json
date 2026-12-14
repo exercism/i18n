@@ -1460,7 +1460,9 @@
             "other": "%{count} 个练习"
           },
           "signup_button": "注册吧，完全免费！",
-          "login_button": "登录 Exercism"
+          "login_button": "登录 Exercism",
+          "description_with_two_links_html": "注册 Exercism，借助 %{concepts_link}、%{exercises_link} 和真人导师指导，学习并掌握 %{track_link}，<strong>全部免费。</strong>",
+          "description_with_one_link_html": "注册 Exercism，借助 %{exercises_link} 和真人导师指导，学习并掌握 %{track_link}，<strong>全部免费。</strong>"
         },
         "action_box_locked": {
           "title": "解锁 %{exercise_title}",

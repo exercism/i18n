@@ -2174,7 +2174,7 @@
     "knowledgeInfo.intermediateKnowledge": "Per questo compito serve una conoscenza <strong>intermedia</strong> di Exercism.",
     "knowledgeInfo.keyPrinciplesOfArea": "Per lavorare a questo compito dovrai conoscere i principi chiave di {{desc}}. Se non li conosci, puoi imparare mentre svolgi il compito, ma potresti aver bisogno di un paio d'ore per leggere la documentazione e metterti al passo.",
     "knowledgeInfo.advancedKnowledge": "Per questo compito serve una conoscenza <strong>avanzata</strong> di Exercism.",
-    "knowledgeInfo.solidUnderstandingOfArea": "Per lavorare a questo compito dovrai avere una solida comprensione di{{desc}}. Se non ce l'hai, probabilmente dovrai lavorare in coppia con qualcuno più esperto.",
+    "knowledgeInfo.solidUnderstandingOfArea": "Per lavorare a questo compito dovrai avere una solida comprensione di {{desc}}. Se non ce l'hai, probabilmente dovrai lavorare in coppia con qualcuno più esperto.",
     "moduleInfo.analyzers": "Per questo compito, lavorerai sugli <strong>Analyzers</strong>..",
     "moduleInfo.analyzersDescription": "Gli Analyzers prendono il codice e generano suggerimenti automatici su come rendere il codice più idiomatico.",
     "moduleInfo.concepts": "Questo compito riguarda i <strong>Concetti</strong>.",

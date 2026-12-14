@@ -2224,7 +2224,9 @@
             "other": "%{count}個の演習"
           },
           "signup_button": "登録は無料です！",
-          "login_button": "Exercismにログイン"
+          "login_button": "Exercismにログイン",
+          "description_with_two_links_html": "Exercismに登録して、%{concepts_link}や%{exercises_link}、そして実際の人によるメンタリングとともに%{track_link}を学んでマスターしましょう。<strong>すべて無料です。</strong>",
+          "description_with_one_link_html": "Exercismに登録して、%{exercises_link}や実際の人によるメンタリングとともに%{track_link}を学んでマスターしましょう。<strong>すべて無料です。</strong>"
         },
         "action_box_locked": {
           "title": "%{exercise_title}のロックを解除",

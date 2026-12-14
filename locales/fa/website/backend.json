@@ -2655,7 +2655,9 @@
             "other": "%{count} تمرین"
           },
           "signup_button": "ثبت‌نام کنید، رایگان است!",
-          "login_button": "به Exercism وارد شوید"
+          "login_button": "به Exercism وارد شوید",
+          "description_with_two_links_html": "برای یادگیری و تسلط بر %{track_link} در Exercism ثبت‌نام کنید، همراه با %{concepts_link}، %{exercises_link} و راهنمایی واقعی انسانی، <strong>همه‌اش رایگان.</strong>",
+          "description_with_one_link_html": "برای یادگیری و تسلط بر %{track_link} در Exercism ثبت‌نام کنید، همراه با %{exercises_link} و راهنمایی واقعی انسانی، <strong>همه‌اش رایگان.</strong>"
         },
         "action_box_dig_deeper_mentoring": {
           "code_review_in_progress": {

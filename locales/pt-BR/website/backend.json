@@ -1481,7 +1481,9 @@
             "other": "%{count} exercícios"
           },
           "signup_button": "Crie sua conta, é grátis!",
-          "login_button": "Entre no Exercism"
+          "login_button": "Entre no Exercism",
+          "description_with_two_links_html": "Crie sua conta no Exercism para aprender e dominar %{track_link} com %{concepts_link}, %{exercises_link} e mentoria com pessoas reais, <strong>tudo de graça.</strong>",
+          "description_with_one_link_html": "Crie sua conta no Exercism para aprender e dominar %{track_link} com %{exercises_link} e mentoria com pessoas reais, <strong>tudo de graça.</strong>"
         },
         "action_box_dig_deeper_mentoring": {
           "code_review_in_progress": {

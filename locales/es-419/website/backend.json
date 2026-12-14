@@ -3050,7 +3050,9 @@
             "other": "%{count} ejercicios"
           },
           "signup_button": "¡Regístrate, es gratis!",
-          "login_button": "Inicia sesión en Exercism"
+          "login_button": "Inicia sesión en Exercism",
+          "description_with_two_links_html": "Regístrate en Exercism para aprender y dominar %{track_link} con %{concepts_link}, %{exercises_link} y mentoría humana real, <strong>todo gratis.</strong>",
+          "description_with_one_link_html": "Regístrate en Exercism para aprender y dominar %{track_link} con %{exercises_link} y mentoría humana real, <strong>todo gratis.</strong>"
         },
         "action_box_locked": {
           "title": "Desbloquea %{exercise_title}",

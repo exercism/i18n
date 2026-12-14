@@ -2117,7 +2117,7 @@
     "knowledgeInfo.intermediateKnowledge": "Esta tarea requiere un conocimiento <strong>intermedio</strong> de Exercism.",
     "knowledgeInfo.keyPrinciplesOfArea": "Necesitarás conocer los principios clave de {{desc}} para trabajar en esta tarea. Si no los conoces bien, puedes aprender mientras haces la tarea, pero quizá necesites un par de horas leyendo la documentación para ponerte al día.",
     "knowledgeInfo.advancedKnowledge": "Esta tarea requiere un conocimiento <strong>avanzado</strong> de Exercism.",
-    "knowledgeInfo.solidUnderstandingOfArea": "Necesitarás tener un conocimiento sólido de{{desc}} para trabajar en esta tarea. Si no cuentas con ello, probablemente necesites trabajar junto a alguien con más experiencia.",
+    "knowledgeInfo.solidUnderstandingOfArea": "Necesitarás tener un conocimiento sólido de {{desc}} para trabajar en esta tarea. Si no cuentas con ello, probablemente necesites trabajar junto a alguien con más experiencia para sacarla adelante.",
     "moduleInfo.analyzers": "Para esta tarea, trabajarás en los <strong>Analizadores</strong>..",
     "moduleInfo.analyzersDescription": "Los analizadores toman código y generan sugerencias automáticas sobre cómo hacer que el código sea más idiomático.",
     "moduleInfo.concepts": "Esta tarea trata sobre los <strong>Conceptos</strong>.",

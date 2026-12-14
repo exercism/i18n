@@ -1332,7 +1332,9 @@
             "other": "%{count}টি অনুশীলনী"
           },
           "signup_button": "সাইন আপ করুন, বিনামূল্যে!",
-          "login_button": "Exercism-এ লগ ইন করুন"
+          "login_button": "Exercism-এ লগ ইন করুন",
+          "description_with_two_links_html": "%{track_link} শেখা ও তাতে দক্ষ হওয়ার জন্য Exercism-এ সাইন আপ করুন, সাথে থাকছে %{concepts_link}, %{exercises_link} এবং প্রকৃত মানুষের মেন্টরিং, <strong>সবই বিনামূল্যে।</strong>",
+          "description_with_one_link_html": "%{track_link} শেখা ও তাতে দক্ষ হওয়ার জন্য Exercism-এ সাইন আপ করুন, সাথে থাকছে %{exercises_link} এবং প্রকৃত মানুষের মেন্টরিং, <strong>সবই বিনামূল্যে।</strong>"
         },
         "view_track_documentation": "ট্র্যাক ডকুমেন্টেশন দেখুন",
         "action_box_solve_locked": {

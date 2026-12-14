@@ -618,7 +618,9 @@
             "other": "%{count} 個練習"
           },
           "signup_button": "註冊吧，免費喔！",
-          "login_button": "登入 Exercism"
+          "login_button": "登入 Exercism",
+          "description_with_two_links_html": "註冊 Exercism，透過 %{concepts_link}、%{exercises_link} 和真人引導來學習並精通 %{track_link}，<strong>完全免費。</strong>",
+          "description_with_one_link_html": "註冊 Exercism，透過 %{exercises_link} 和真人引導來學習並精通 %{track_link}，<strong>完全免費。</strong>"
         },
         "action_box_locked": {
           "title": "解鎖 %{exercise_title}",
