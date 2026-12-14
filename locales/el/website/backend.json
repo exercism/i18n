@@ -4515,7 +4515,7 @@
       "help_header": "Χρειάζεσαι βοήθεια;",
       "help_intro": "Αν θέλεις βοήθεια για να λύσεις την άσκηση, δες τις παρακάτω σελίδες:",
       "help_check_pages": "Αν αυτοί οι πόροι δεν είναι αρκετοί, δες τις παρακάτω σελίδες:",
-      "help_pages": "- Η [τεκμηρίωση της διαδρομής %{track_title}](https://exercism.org/docs/tracks/%{track_slug})\n- Η [κατηγορία προγραμματισμού της διαδρομής %{track_title} στο φόρουμ](https://forum.exercism.org/c/programming/%{track_slug})\n- Η [κατηγορία προγραμματισμού του Exercism στο φόρουμ](https://forum.exercism.org/c/programming/5)\n- Οι [Συχνές Ερωτήσεις](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- Η [τεκμηρίωση της διαδρομής %{track_title}](https://exercism.org/docs/tracks/%{track_slug})\n- Η [κατηγορία προγραμματισμού της διαδρομής %{track_title} στο φόρουμ](https://exercism.org/forum/search?q=track:%{track_slug})\n- Η [κατηγορία προγραμματισμού του Exercism στο φόρουμ](https://exercism.org/forum/programming)\n- Οι [Συχνές Ερωτήσεις](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "Αν αυτοί οι πόροι δεν είναι αρκετοί, μπορείς να υποβάλεις τη (ημιτελή) λύση σου για να ζητήσεις καθοδήγηση."
     }
   },

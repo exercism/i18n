@@ -4493,7 +4493,7 @@
       "help_header": "需要帮助吗？",
       "help_intro": "如果你在解这道练习时需要帮助，请查看以下页面：",
       "help_check_pages": "如果这些资源还不够，请查看以下页面：",
-      "help_pages": "- [%{track_title} 轨道文档](https://exercism.org/docs/tracks/%{track_slug})\n- [%{track_title} 轨道在论坛上的编程版块](https://forum.exercism.org/c/programming/%{track_slug})\n- [Exercism 在论坛上的编程版块](https://forum.exercism.org/c/programming/5)\n- [常见问题解答](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- [%{track_title} 轨道文档](https://exercism.org/docs/tracks/%{track_slug})\n- [%{track_title} 轨道在论坛上的编程版块](https://exercism.org/forum/search?q=track:%{track_slug})\n- [Exercism 在论坛上的编程版块](https://exercism.org/forum/programming)\n- [常见问题解答](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "如果这些资源还不够，你也可以提交（不完整的）解答，以申请导师指导。"
     }
   },

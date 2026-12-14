@@ -4585,7 +4585,7 @@
       "help_header": "Precisas de ajuda?",
       "help_intro": "Se quiseres ajuda para resolver o exercício, consulta as seguintes páginas:",
       "help_check_pages": "Se esses recursos não forem suficientes, consulta as seguintes páginas:",
-      "help_pages": "- A [documentação do percurso %{track_title}](https://exercism.org/docs/tracks/%{track_slug})\n- A [categoria de programação do percurso %{track_title} no fórum](https://forum.exercism.org/c/programming/%{track_slug})\n- A [categoria de programação do Exercism no fórum](https://forum.exercism.org/c/programming/5)\n- As [Perguntas Frequentes](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- A [documentação do percurso %{track_title}](https://exercism.org/docs/tracks/%{track_slug})\n- A [categoria de programação do percurso %{track_title} no fórum](https://exercism.org/forum/search?q=track:%{track_slug})\n- A [categoria de programação do Exercism no fórum](https://exercism.org/forum/programming)\n- As [Perguntas Frequentes](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "Se esses recursos não forem suficientes, podes submeter a tua solução (incompleta) para pedir mentoria."
     }
   },

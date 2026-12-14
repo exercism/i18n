@@ -3706,7 +3706,7 @@
       "help_header": "助けが必要ですか？",
       "help_intro": "演習の解き方について助けが必要な場合は、次のページを確認してください。",
       "help_check_pages": "それでも足りない場合は、次のページを確認してください。",
-      "help_pages": "- [%{track_title}トラックのドキュメント](https://exercism.org/docs/tracks/%{track_slug})\n- [フォーラムの%{track_title}トラックのプログラミングカテゴリ](https://forum.exercism.org/c/programming/%{track_slug})\n- [フォーラムのExercismプログラミングカテゴリ](https://forum.exercism.org/c/programming/5)\n- [よくある質問](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- [%{track_title}トラックのドキュメント](https://exercism.org/docs/tracks/%{track_slug})\n- [フォーラムの%{track_title}トラックのプログラミングカテゴリ](https://exercism.org/forum/search?q=track:%{track_slug})\n- [フォーラムのExercismプログラミングカテゴリ](https://exercism.org/forum/programming)\n- [よくある質問](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "それでも足りない場合は、（未完成の）解答を提出してメンタリングを依頼することもできます。"
     }
   },
@@ -4276,7 +4276,7 @@
     },
     "joined_exercism": {
       "subject": "Exercismへようこそ",
-      "body_markdown": "こんにちは。\n\n[Exercism](https://exercism.org)へようこそ！  \nコミュニティの一員として迎えられて嬉しく思います。プログラミングの旅をさらに深めていくお手伝いができることを楽しみにしています。\n\nExercismは、学びたいプログラミング言語を深く理解できるように設計されています。  \n登録された非営利団体が運営していて、完全に無料です。\n\n登録したときに見たかもしれませんが、いくつかの重要なポイントをまとめた動画を私が用意しました 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n行き詰まったり、質問が出てきたりしたときは、遠慮なく[フォーラム](https://forum.exercism.org)に投稿してください。  \n私たちのコミュニティは温かく、支え合う気持ちにあふれていて、いつでも喜んで力になります。  \n学びはみんなで取り組むもので、お互いから学べると考えています。\n\n最後に、[YouTubeチャンネル](https://www.youtube.com/@Exercism_org)もぜひのぞいてみてください。Exercismに関する興味深いインタビューや解説、チュートリアルを紹介しています。  \n学習の旅をさらに楽しくするヒントやコツが見つかるかもしれません。\n\nそれでは、よい一日を！\n\nJeremy Walker  \nExercismの共同創業者兼CEO\n\n[Exercismを見る](%{root_url})"
+      "body_markdown": "こんにちは。\n\n[Exercism](https://exercism.org)へようこそ！  \nコミュニティの一員として迎えられて嬉しく思います。プログラミングの旅をさらに深めていくお手伝いができることを楽しみにしています。\n\nExercismは、学びたいプログラミング言語を深く理解できるように設計されています。  \n登録された非営利団体が運営していて、完全に無料です。\n\n登録したときに見たかもしれませんが、いくつかの重要なポイントをまとめた動画を私が用意しました 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n行き詰まったり、質問が出てきたりしたときは、遠慮なく[フォーラム](https://exercism.org/forum)に投稿してください。  \n私たちのコミュニティは温かく、支え合う気持ちにあふれていて、いつでも喜んで力になります。  \n学びはみんなで取り組むもので、お互いから学べると考えています。\n\n最後に、[YouTubeチャンネル](https://www.youtube.com/@Exercism_org)もぜひのぞいてみてください。Exercismに関する興味深いインタビューや解説、チュートリアルを紹介しています。  \n学習の旅をさらに楽しくするヒントやコツが見つかるかもしれません。\n\nそれでは、よい一日を！\n\nJeremy Walker  \nExercismの共同創業者兼CEO\n\n[Exercismを見る](%{root_url})"
     },
     "eligible_for_insiders": {
       "subject": "Exercism Insidersの対象になりました",

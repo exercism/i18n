@@ -3759,7 +3759,7 @@
       "help_header": "도움이 필요하세요?",
       "help_intro": "연습 문제를 푸는 데 도움이 필요하면 다음 페이지를 확인해 봐요:",
       "help_check_pages": "그래도 충분하지 않다면 다음 페이지를 확인해 봐요:",
-      "help_pages": "- [%{track_title} 트랙 문서](https://exercism.org/docs/tracks/%{track_slug})\n- [포럼의 %{track_title} 트랙 프로그래밍 카테고리](https://forum.exercism.org/c/programming/%{track_slug})\n- [포럼의 Exercism 프로그래밍 카테고리](https://forum.exercism.org/c/programming/5)\n- [자주 묻는 질문](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- [%{track_title} 트랙 문서](https://exercism.org/docs/tracks/%{track_slug})\n- [포럼의 %{track_title} 트랙 프로그래밍 카테고리](https://exercism.org/forum/search?q=track:%{track_slug})\n- [포럼의 Exercism 프로그래밍 카테고리](https://exercism.org/forum/programming)\n- [자주 묻는 질문](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "그래도 충분하지 않다면 (완성되지 않은) 풀이를 제출해서 멘토링을 요청할 수 있어요."
     }
   },
@@ -4153,7 +4153,7 @@
     },
     "joined_exercism": {
       "subject": "Exercism에 오신 것을 환영해요",
-      "body_markdown": "안녕하세요,\n\n[Exercism](https://exercism.org)에 오신 것을 환영해요!  \n커뮤니티의 일원이 되어 주셔서 기쁘고, 프로그래밍 여정을 더 깊이 나아가도록 돕게 되어 기대돼요.\n\nExercism은 어떤 언어를 배우기로 선택하든 그 언어를 깊이 이해하도록 돕기 위해 만들어졌어요.  \n우리는 등록된 비영리 단체이며, 100% 무료예요.\n\n가입할 때 보셨을 수도 있는 이 영상에서 몇 가지 핵심 내용을 안내해 드려요 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n막히거나 궁금한 점이 있다면 [우리 포럼](https://forum.exercism.org)에 주저 없이 글을 남겨 주세요.  \n우리 커뮤니티는 친절하고 서로를 잘 도와주며, 언제든 기꺼이 도움을 드릴 준비가 되어 있어요.  \n배움은 함께 하는 것이고, 우리 모두 서로에게서 배울 수 있다고 믿어요.\n\n마지막으로, Exercism에 관한 흥미로운 인터뷰와 설명, 튜토리얼을 공유하는 [YouTube 채널](https://www.youtube.com/@Exercism_org)도 놓치지 마세요.  \n학습 여정을 더 즐겁게 만들어 줄 팁과 노하우를 찾을 수도 있어요.\n\n좋은 하루 보내세요!\n\nJeremy Walker  \nExercism의 공동 창립자 겸 CEO\n\n[Exercism 방문하기](%{root_url})"
+      "body_markdown": "안녕하세요,\n\n[Exercism](https://exercism.org)에 오신 것을 환영해요!  \n커뮤니티의 일원이 되어 주셔서 기쁘고, 프로그래밍 여정을 더 깊이 나아가도록 돕게 되어 기대돼요.\n\nExercism은 어떤 언어를 배우기로 선택하든 그 언어를 깊이 이해하도록 돕기 위해 만들어졌어요.  \n우리는 등록된 비영리 단체이며, 100% 무료예요.\n\n가입할 때 보셨을 수도 있는 이 영상에서 몇 가지 핵심 내용을 안내해 드려요 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n막히거나 궁금한 점이 있다면 [우리 포럼](https://exercism.org/forum)에 주저 없이 글을 남겨 주세요.  \n우리 커뮤니티는 친절하고 서로를 잘 도와주며, 언제든 기꺼이 도움을 드릴 준비가 되어 있어요.  \n배움은 함께 하는 것이고, 우리 모두 서로에게서 배울 수 있다고 믿어요.\n\n마지막으로, Exercism에 관한 흥미로운 인터뷰와 설명, 튜토리얼을 공유하는 [YouTube 채널](https://www.youtube.com/@Exercism_org)도 놓치지 마세요.  \n학습 여정을 더 즐겁게 만들어 줄 팁과 노하우를 찾을 수도 있어요.\n\n좋은 하루 보내세요!\n\nJeremy Walker  \nExercism의 공동 창립자 겸 CEO\n\n[Exercism 방문하기](%{root_url})"
     },
     "eligible_for_insiders": {
       "subject": "Exercism Insiders를 이용할 자격이 생겼어요",

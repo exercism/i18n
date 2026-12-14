@@ -4262,7 +4262,7 @@
     },
     "joined_exercism": {
       "subject": "歡迎加入 Exercism",
-      "body_markdown": "嗨，\n\n歡迎加入 [Exercism](https://exercism.org)！  \n很開心你能成為我們社群的一員，也期待在你更深入程式設計旅程時一路幫助你。\n\nExercism 的設計目的，是幫助你深入了解你選擇學習的任何程式語言。  \n我們是註冊的非營利組織，而且完全免費。\n\n我準備了這支影片（你註冊時可能看過），帶你了解幾個重點 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n如果你卡住了或有任何問題，歡迎到[我們的論壇](https://forum.exercism.org)發問。  \n我們的社群友善又樂於助人，我們隨時都很樂意幫忙。  \n我們相信學習是彼此合作的事，大家都能互相學習。\n\n最後，別錯過我們的 [YouTube 頻道](https://www.youtube.com/@Exercism_org)，我們在那裡分享關於 Exercism 的有趣訪談、實作導覽和教學。  \n也許你會找到一些讓學習旅程更有趣的小技巧。\n\n祝你今天愉快！\n\nJeremy Walker  \nExercism 的共同創辦人兼執行長\n\n[造訪 Exercism](%{root_url})"
+      "body_markdown": "嗨，\n\n歡迎加入 [Exercism](https://exercism.org)！  \n很開心你能成為我們社群的一員，也期待在你更深入程式設計旅程時一路幫助你。\n\nExercism 的設計目的，是幫助你深入了解你選擇學習的任何程式語言。  \n我們是註冊的非營利組織，而且完全免費。\n\n我準備了這支影片（你註冊時可能看過），帶你了解幾個重點 👇\n\n<a href=\"%{youtube_video_url}\" style=\"display:block; box-shadow: 0px 2px 4px #0F0923\">\n  <img src=\"%{youtube_thumbnail_url}\" style=\"width:100%; display:block\" />\n</a>\n\n如果你卡住了或有任何問題，歡迎到[我們的論壇](https://exercism.org/forum)發問。  \n我們的社群友善又樂於助人，我們隨時都很樂意幫忙。  \n我們相信學習是彼此合作的事，大家都能互相學習。\n\n最後，別錯過我們的 [YouTube 頻道](https://www.youtube.com/@Exercism_org)，我們在那裡分享關於 Exercism 的有趣訪談、實作導覽和教學。  \n也許你會找到一些讓學習旅程更有趣的小技巧。\n\n祝你今天愉快！\n\nJeremy Walker  \nExercism 的共同創辦人兼執行長\n\n[造訪 Exercism](%{root_url})"
     },
     "eligible_for_insiders": {
       "subject": "你符合 Exercism Insiders 的資格",
@@ -4414,7 +4414,7 @@
       "help_header": "需要協助嗎？",
       "help_intro": "如果你想找人幫忙解這個練習，請看看下列頁面：",
       "help_check_pages": "如果這些資源還不夠，請看看下列頁面：",
-      "help_pages": "- [%{track_title} 賽道的說明文件](https://exercism.org/docs/tracks/%{track_slug})\n- [論壇上 %{track_title} 賽道的程式設計分類](https://forum.exercism.org/c/programming/%{track_slug})\n- [論壇上 Exercism 的程式設計分類](https://forum.exercism.org/c/programming/5)\n- [常見問題](https://exercism.org/docs/using/faqs)",
+      "help_pages": "- [%{track_title} 賽道的說明文件](https://exercism.org/docs/tracks/%{track_slug})\n- [論壇上 %{track_title} 賽道的程式設計分類](https://exercism.org/forum/search?q=track:%{track_slug})\n- [論壇上 Exercism 的程式設計分類](https://exercism.org/forum/programming)\n- [常見問題](https://exercism.org/docs/using/faqs)",
       "help_submit_incomplete": "如果這些資源還不夠，你也可以提交（尚未完成的）解答來請求引導。"
     }
   },
