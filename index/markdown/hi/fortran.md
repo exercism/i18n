@@ -296,6 +296,11 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hi/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hi/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
+### Operator Overloading (ऑपरेटर ओवरलोडिंग)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/hi/content/e1/6d/cb3624af73fc048d4463df4cc9429344206d.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/hi/content/cd/38/af90a05a2f0d5efd6fb470de085051668077.md)
+
 ### Optional Arguments (वैकल्पिक आर्गुमेंट)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/hi/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)

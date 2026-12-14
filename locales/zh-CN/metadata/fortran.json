@@ -193,5 +193,7 @@
   "concept:type-bound-procedures:name": "类型绑定过程",
   "concept:type-bound-procedures:blurb": "类型绑定过程把过程附加到派生类型上：在类型中绑定过程，用 `class` 接收传入的对象，用 `%` 调用它们，再把数据藏在私有组件里。",
   "concept:type-extension:name": "类型扩展",
-  "concept:type-extension:blurb": "类型扩展在已有类型的基础上构建新类型：扩展一个类型、覆盖它的绑定、定义带延迟绑定的抽象类型，并使用多态的类值和 select type。"
+  "concept:type-extension:blurb": "类型扩展在已有类型的基础上构建新类型：扩展一个类型、覆盖它的绑定、定义带延迟绑定的抽象类型，并使用多态的类值和 select type。",
+  "concept:operator-overloading:name": "运算符重载",
+  "concept:operator-overloading:blurb": "运算符重载借助接口块，让你自己的类型也能理解 + 和 == 等运算符：重载已有运算符，定义 .dot. 等新运算符，定义赋值运算，并编写泛型接口。"
 }

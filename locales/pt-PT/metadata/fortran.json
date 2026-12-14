@@ -193,5 +193,7 @@
   "concept:type-bound-procedures:name": "Procedimentos associados ao tipo",
   "concept:type-bound-procedures:blurb": "Os procedimentos associados ao tipo ligam procedimentos a um tipo derivado: associa-os no tipo, recebe o objeto passado com class, chama-os com % e esconde os dados em componentes private.",
   "concept:type-extension:name": "Extensão de tipos",
-  "concept:type-extension:blurb": "A extensão de tipos constrói novos tipos a partir dos existentes: estende um tipo, substitui as suas ligações, define tipos abstratos com ligações diferidas e utiliza valores de classe polimórficos com select type."
+  "concept:type-extension:blurb": "A extensão de tipos constrói novos tipos a partir dos existentes: estende um tipo, substitui as suas ligações, define tipos abstratos com ligações diferidas e utiliza valores de classe polimórficos com select type.",
+  "concept:operator-overloading:name": "Sobrecarga de operadores",
+  "concept:operator-overloading:blurb": "A sobrecarga de operadores confere significado a operadores como + e == nos teus próprios tipos, através de blocos de interface: sobrecarrega operadores existentes, define novos como .dot., define a atribuição e escreve interfaces genéricas."
 }

@@ -193,5 +193,7 @@
   "concept:type-bound-procedures:name": "型別綁定程序",
   "concept:type-bound-procedures:blurb": "型別綁定程序會將程序附加到衍生型別：在型別中綁定這些程序，用 class 接收傳入的物件，用 % 呼叫它們，並將資料藏在 private 元件中。",
   "concept:type-extension:name": "型別擴充",
-  "concept:type-extension:blurb": "型別擴充以現有的型別為基礎，建立新的型別：擴充型別、覆寫它的綁定、定義含有延遲綁定的抽象型別，以及使用多型的類別值搭配 select type 進行選擇。"
+  "concept:type-extension:blurb": "型別擴充以現有的型別為基礎，建立新的型別：擴充型別、覆寫它的綁定、定義含有延遲綁定的抽象型別，以及使用多型的類別值搭配 select type 進行選擇。",
+  "concept:operator-overloading:name": "運算子多載",
+  "concept:operator-overloading:blurb": "運算子重載讓你透過介面區塊，為自訂型別賦予`+`和`==`等運算子的意義：重載既有的運算子、定義`.dot.`這類新的運算子、定義指定運算子，並撰寫泛型介面。"
 }

@@ -193,5 +193,7 @@
   "concept:type-bound-procedures:name": "Procédures liées à un type",
   "concept:type-bound-procedures:blurb": "Les procédures liées à un type attachent des procédures à un type dérivé : on les lie dans le type, on reçoit l'objet passé avec class, on les appelle avec %, et on cache les données dans des composants privés.",
   "concept:type-extension:name": "Extension de type",
-  "concept:type-extension:blurb": "L'extension de type construit de nouveaux types à partir de types existants : étendre un type, redéfinir ses liaisons, définir des types abstraits avec des liaisons différées et utiliser des valeurs de classe polymorphes avec select type."
+  "concept:type-extension:blurb": "L'extension de type construit de nouveaux types à partir de types existants : étendre un type, redéfinir ses liaisons, définir des types abstraits avec des liaisons différées et utiliser des valeurs de classe polymorphes avec select type.",
+  "concept:operator-overloading:name": "Surcharge d'opérateurs",
+  "concept:operator-overloading:blurb": "La surcharge d'opérateurs donne un sens aux opérateurs tels que + et == pour tes propres types, grâce aux blocs d'interface : surcharger des opérateurs existants, en définir de nouveaux comme .dot., définir l'affectation et écrire des interfaces génériques."
 }

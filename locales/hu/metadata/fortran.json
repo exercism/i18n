@@ -193,5 +193,7 @@
   "concept:type-bound-procedures:name": "Típushoz kötött eljárások",
   "concept:type-bound-procedures:blurb": "A típushoz kötött eljárások eljárásokat kapcsolnak egy származtatott típushoz: hozzákötöd őket a típushoz, az átadott objektumot class használatával fogadod, % jellel hívod meg őket, az adatokat pedig privát komponensekben rejted el.",
   "concept:type-extension:name": "Típusbővítés",
-  "concept:type-extension:blurb": "A típusbővítés meglévő típusokra épít új típusokat: egy típus kiterjesztése, bindingjainak felülírása, absztrakt típusok definiálása elhalasztott bindingokkal, valamint polimorf osztályértékek használata a select type szerkezettel."
+  "concept:type-extension:blurb": "A típusbővítés meglévő típusokra épít új típusokat: egy típus kiterjesztése, bindingjainak felülírása, absztrakt típusok definiálása elhalasztott bindingokkal, valamint polimorf osztályértékek használata a select type szerkezettel.",
+  "concept:operator-overloading:name": "Operátortúlterhelés",
+  "concept:operator-overloading:blurb": "Az operátorok túlterhelése az interfészblokkokon keresztül értelmet ad a + és az == operátoroknak a saját típusaid számára: túlterhelhetsz meglévő operátorokat, definiálhatsz újakat is, például a .dot. operátort, definiálhatsz értékadást, és generikus interfészeket írhatsz."
 }
