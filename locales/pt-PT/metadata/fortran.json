@@ -189,5 +189,7 @@
   "concept:errors:name": "Erros",
   "concept:errors:blurb": "Erros em Fortran, que não tem exceções: reportar falhas através de argumentos de estado com códigos de erro nomeados, os argumentos stat, errmsg e iostat das próprias instruções de Fortran, e error stop.",
   "concept:derived-types:name": "Tipos derivados",
-  "concept:derived-types:blurb": "Os tipos derivados agrupam components nomeados num único valor: define um tipo, constrói valores com construtores de estrutura, acede aos components com % e passa tipos a procedimentos e recebe-os deles."
+  "concept:derived-types:blurb": "Os tipos derivados agrupam components nomeados num único valor: define um tipo, constrói valores com construtores de estrutura, acede aos components com % e passa tipos a procedimentos e recebe-os deles.",
+  "concept:type-bound-procedures:name": "Procedimentos associados ao tipo",
+  "concept:type-bound-procedures:blurb": "Os procedimentos associados ao tipo ligam procedimentos a um tipo derivado: associa-os no tipo, recebe o objeto passado com class, chama-os com % e esconde os dados em componentes private."
 }

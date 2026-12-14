@@ -189,5 +189,7 @@
   "concept:errors:name": "Erreurs",
   "concept:errors:blurb": "Les erreurs en Fortran, un langage dépourvu d'exceptions : signaler les échecs par des arguments de statut accompagnés de codes d'erreur nommés, par les arguments stat, errmsg et iostat des instructions propres à Fortran, et par error stop.",
   "concept:derived-types:name": "Types dérivés",
-  "concept:derived-types:blurb": "Les types dérivés regroupent des composants nommés en une seule valeur : on définit un type, on construit des valeurs avec les constructeurs de structure, on accède aux composants avec `%`, et on passe des types à des procédures, et inversement."
+  "concept:derived-types:blurb": "Les types dérivés regroupent des composants nommés en une seule valeur : on définit un type, on construit des valeurs avec les constructeurs de structure, on accède aux composants avec `%`, et on passe des types à des procédures, et inversement.",
+  "concept:type-bound-procedures:name": "Procédures liées à un type",
+  "concept:type-bound-procedures:blurb": "Les procédures liées à un type attachent des procédures à un type dérivé : on les lie dans le type, on reçoit l'objet passé avec class, on les appelle avec %, et on cache les données dans des composants privés."
 }

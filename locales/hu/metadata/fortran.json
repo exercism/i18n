@@ -189,5 +189,7 @@
   "concept:errors:name": "Hibák",
   "concept:errors:blurb": "Hibák a Fortranban, amely nem ismeri a kivételeket: a hibák jelzése státuszargumentumokkal, névvel ellátott hibakódokkal, a Fortran saját utasításainak stat, errmsg és iostat argumentumaival, valamint az error stop használatával.",
   "concept:derived-types:name": "Származtatott típusok",
-  "concept:derived-types:blurb": "A származtatott típusok névvel ellátott komponenseket fognak össze egyetlen értékké: definiálj egy típust, struktúrakonstruktorokkal hozz létre értékeket, a % jellel érd el a komponenseket, a típusokat pedig add át eljárásoknak és fogadd vissza tőlük."
+  "concept:derived-types:blurb": "A származtatott típusok névvel ellátott komponenseket fognak össze egyetlen értékké: definiálj egy típust, struktúrakonstruktorokkal hozz létre értékeket, a % jellel érd el a komponenseket, a típusokat pedig add át eljárásoknak és fogadd vissza tőlük.",
+  "concept:type-bound-procedures:name": "Típushoz kötött eljárások",
+  "concept:type-bound-procedures:blurb": "A típushoz kötött eljárások eljárásokat kapcsolnak egy származtatott típushoz: hozzákötöd őket a típushoz, az átadott objektumot class használatával fogadod, % jellel hívod meg őket, az adatokat pedig privát komponensekben rejted el."
 }

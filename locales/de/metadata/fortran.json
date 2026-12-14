@@ -189,5 +189,7 @@
   "concept:errors:name": "Fehler",
   "concept:errors:blurb": "Fehler in Fortran, das keine Ausnahmen kennt: Fehlschläge über Status-Argumente mit benannten Fehlercodes melden, die Argumente stat, errmsg und iostat der Fortran-Anweisungen sowie error stop.",
   "concept:derived-types:name": "Abgeleitete Typen",
-  "concept:derived-types:blurb": "Abgeleitete Typen fassen benannte Komponenten zu einem einzigen Wert zusammen: Definiere einen Typ, baue Werte mit Strukturkonstruktoren, greife mit % auf die Komponenten zu und übergib Typen an Prozeduren und wieder zurück."
+  "concept:derived-types:blurb": "Abgeleitete Typen fassen benannte Komponenten zu einem einzigen Wert zusammen: Definiere einen Typ, baue Werte mit Strukturkonstruktoren, greife mit % auf die Komponenten zu und übergib Typen an Prozeduren und wieder zurück.",
+  "concept:type-bound-procedures:name": "Typgebundene Prozeduren",
+  "concept:type-bound-procedures:blurb": "Typgebundene Prozeduren verknüpfen Prozeduren mit einem abgeleiteten Typ: Du bindest sie im Typ, empfängst das übergebene Objekt mit class, rufst sie mit % auf und versteckst Daten in privaten Komponenten."
 }

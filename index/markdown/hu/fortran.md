@@ -351,6 +351,11 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/hu/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/hu/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
 
+### Type-Bound Procedures (Típushoz kötött eljárások)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/hu/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/about.md)): [Latest](../../../locales/hu/content/ed/42/d3d8e01df1d59abdee3aae1a6071196adb48.md)
+
 ## Track docs
 
 ### ABOUT.md

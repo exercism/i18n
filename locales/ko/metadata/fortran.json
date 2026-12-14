@@ -189,5 +189,7 @@
   "concept:errors:name": "오류",
   "concept:errors:blurb": "예외가 없는 Fortran에서의 오류 처리: 이름이 붙은 오류 코드와 함께 상태 인자로 실패를 알리는 방법, Fortran 자체 문장의 stat, errmsg, iostat 인자, 그리고 error stop을 다뤄요.",
   "concept:derived-types:name": "파생 타입",
-  "concept:derived-types:blurb": "파생 타입은 이름이 붙은 구성 요소들을 하나의 값으로 묶으며, 타입을 정의하고 구조체 생성자로 값을 만들고 %로 구성 요소에 접근하고 타입을 프로시저에 주고받는 방법을 다뤄요."
+  "concept:derived-types:blurb": "파생 타입은 이름이 붙은 구성 요소들을 하나의 값으로 묶으며, 타입을 정의하고 구조체 생성자로 값을 만들고 %로 구성 요소에 접근하고 타입을 프로시저에 주고받는 방법을 다뤄요.",
+  "concept:type-bound-procedures:name": "타입 바인딩 프로시저",
+  "concept:type-bound-procedures:blurb": "타입 바인딩 프로시저는 프로시저를 파생 타입에 연결하는 것으로, 타입 안에 바인딩하고 전달된 객체를 class로 받으며 %로 호출하고 데이터는 private 컴포넌트에 숨겨요."
 }
