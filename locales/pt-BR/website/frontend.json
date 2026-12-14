@@ -3423,7 +3423,12 @@
     "replyToThisThread": "Responder a este tópico",
     "locked": "Este tópico está bloqueado",
     "lockedForModerators": "Este tópico está bloqueado. Apenas moderadores podem responder a ele.",
-    "gone": "Este tópico não está mais disponível"
+    "gone": "Este tópico não está mais disponível",
+    "goneDialog.title": "Este tópico foi excluído",
+    "goneDialog.description": "Ele não está mais no fórum, então ninguém consegue responder.",
+    "goneDialog.descriptionReplying": "Você não pode mais responder a ele. Tudo o que você estava escrevendo continua na caixa de resposta, então é só copiar.",
+    "goneDialog.backToCategory": "Voltar para a categoria",
+    "goneDialog.close": "Fechar"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Acompanhar este tópico",

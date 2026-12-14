@@ -3409,7 +3409,12 @@
     "replyToThisThread": "이 스레드에 답글 달기",
     "locked": "이 스레드는 잠겨 있어요",
     "lockedForModerators": "이 스레드는 잠겨 있어요. 모더레이터만 답글을 달 수 있어요.",
-    "gone": "이 스레드는 더 이상 사용할 수 없어요"
+    "gone": "이 스레드는 더 이상 사용할 수 없어요",
+    "goneDialog.title": "이 스레드는 삭제됐어요",
+    "goneDialog.description": "더 이상 포럼에 없어서 아무도 답글을 달 수 없어요.",
+    "goneDialog.descriptionReplying": "더 이상 답글을 달 수 없어요. 작성 중이던 내용은 답글 입력창에 그대로 남아 있으니 복사할 수 있어요.",
+    "goneDialog.backToCategory": "카테고리로 돌아가기",
+    "goneDialog.close": "닫기"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "이 스레드 지켜보기",

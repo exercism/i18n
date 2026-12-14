@@ -3546,7 +3546,12 @@
     "replyToThisThread": "इस थ्रेड में जवाब दीजिए",
     "locked": "यह थ्रेड लॉक है",
     "lockedForModerators": "यह थ्रेड लॉक है। इसका जवाब सिर्फ मॉडरेटर ही दे सकते हैं।",
-    "gone": "यह थ्रेड अब उपलब्ध नहीं है।"
+    "gone": "यह थ्रेड अब उपलब्ध नहीं है।",
+    "goneDialog.title": "यह थ्रेड हटा दिया गया है",
+    "goneDialog.description": "यह अब फोरम पर नहीं है, इसलिए कोई इसका जवाब नहीं दे सकता।",
+    "goneDialog.descriptionReplying": "अब आप इसका जवाब नहीं दे सकते। आप जो लिख रहे थे, वह अब भी जवाब वाले बॉक्स में है, इसलिए आप उसे कॉपी कर सकते हैं।",
+    "goneDialog.backToCategory": "श्रेणी पर वापस जाएँ",
+    "goneDialog.close": "बंद करें"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "इस थ्रेड पर नज़र रखें",

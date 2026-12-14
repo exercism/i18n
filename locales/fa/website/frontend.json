@@ -3399,7 +3399,12 @@
     "replyToThisThread": "به این موضوع پاسخ دهید",
     "locked": "این موضوع قفل شده است",
     "lockedForModerators": "این موضوع قفل شده است. فقط ناظم‌ها می‌توانند به آن پاسخ دهند.",
-    "gone": "این بحث دیگر در دسترس نیست"
+    "gone": "این بحث دیگر در دسترس نیست",
+    "goneDialog.title": "این موضوع حذف شده است",
+    "goneDialog.description": "دیگر در انجمن نیست، بنابراین هیچ‌کس نمی‌تواند به آن پاسخ دهد.",
+    "goneDialog.descriptionReplying": "دیگر نمی‌توانید به آن پاسخ دهید. هر چیزی که در حال نوشتنش بودید هنوز در کادر پاسخ هست، بنابراین می‌توانید آن را کپی کنید.",
+    "goneDialog.backToCategory": "بازگشت به دسته",
+    "goneDialog.close": "بستن"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "دنبال کردن این موضوع",

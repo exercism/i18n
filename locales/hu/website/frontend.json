@@ -3565,7 +3565,12 @@
     "replyToThisThread": "Válasz ebben a témában",
     "locked": "Ez a téma zárolva van",
     "lockedForModerators": "Ez a téma zárolva van. Csak a moderátorok válaszolhatnak rá.",
-    "gone": "Ez a téma már nem érhető el"
+    "gone": "Ez a téma már nem érhető el",
+    "goneDialog.title": "Ez a téma törlődött",
+    "goneDialog.description": "Már nincs a fórumon, ezért senki sem tud válaszolni rá.",
+    "goneDialog.descriptionReplying": "Már nem tudsz válaszolni rá. Amit írtál, még mindig ott van a válaszmezőben, ezért kimásolhatod.",
+    "goneDialog.backToCategory": "Vissza a kategóriához",
+    "goneDialog.close": "Bezárás"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Figyeld ezt a témát",

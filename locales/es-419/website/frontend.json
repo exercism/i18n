@@ -3605,7 +3605,12 @@
     "replyToThisThread": "Responder a este hilo",
     "locked": "Este hilo está bloqueado",
     "lockedForModerators": "Este hilo está bloqueado. Solo los moderadores pueden responder en él.",
-    "gone": "Este hilo ya no está disponible"
+    "gone": "Este hilo ya no está disponible",
+    "goneDialog.title": "Este hilo se ha eliminado",
+    "goneDialog.description": "Ya no está en el foro, así que nadie puede responder.",
+    "goneDialog.descriptionReplying": "Ya no puedes responder. Lo que estabas escribiendo sigue en el cuadro de respuesta, así que puedes copiarlo.",
+    "goneDialog.backToCategory": "Volver a la categoría",
+    "goneDialog.close": "Cerrar"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Seguir este hilo",

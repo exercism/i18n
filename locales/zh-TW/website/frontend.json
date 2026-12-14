@@ -3168,7 +3168,12 @@
     "replyToThisThread": "回覆這個討論串",
     "locked": "這個討論串已鎖定",
     "lockedForModerators": "這個討論串已鎖定，只有版主可以回覆。",
-    "gone": "這個討論串已不存在"
+    "gone": "這個討論串已不存在",
+    "goneDialog.title": "這個討論串已被刪除",
+    "goneDialog.description": "它已經不在論壇上了，所以沒有人可以回覆。",
+    "goneDialog.descriptionReplying": "你已經無法再回覆這個討論串了。你剛剛寫的內容還在回覆框中，可以把它複製下來。",
+    "goneDialog.backToCategory": "返回分類",
+    "goneDialog.close": "關閉"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "關注這個討論串",

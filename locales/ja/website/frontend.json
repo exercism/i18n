@@ -3398,7 +3398,12 @@
     "replyToThisThread": "このスレッドに返信",
     "locked": "このスレッドはロックされています",
     "lockedForModerators": "このスレッドはロックされています。返信できるのはモデレーターだけです。",
-    "gone": "このスレッドはもう利用できません"
+    "gone": "このスレッドはもう利用できません",
+    "goneDialog.title": "このスレッドは削除されました",
+    "goneDialog.description": "フォーラムにはもう表示されていないため、誰も返信できません。",
+    "goneDialog.descriptionReplying": "このスレッドにはもう返信できません。書きかけの内容は返信欄に残っているので、コピーできます。",
+    "goneDialog.backToCategory": "カテゴリーに戻る",
+    "goneDialog.close": "閉じる"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "このスレッドをウォッチ",

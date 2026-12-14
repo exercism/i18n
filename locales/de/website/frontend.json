@@ -3090,7 +3090,12 @@
     "replyToThisThread": "Auf diesen Thread antworten",
     "locked": "Dieser Thread ist gesperrt",
     "lockedForModerators": "Dieser Thread ist gesperrt. Nur Moderierende können darauf antworten.",
-    "gone": "Dieser Thread ist nicht mehr verfügbar"
+    "gone": "Dieser Thread ist nicht mehr verfügbar",
+    "goneDialog.title": "Dieser Thread wurde gelöscht",
+    "goneDialog.description": "Er ist nicht mehr im Forum, deshalb kann niemand darauf antworten.",
+    "goneDialog.descriptionReplying": "Du kannst nicht mehr darauf antworten. Was du geschrieben hast, steht noch im Antwortfeld, also kannst du es kopieren.",
+    "goneDialog.backToCategory": "Zurück zur Kategorie",
+    "goneDialog.close": "Schließen"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Diesen Thread beobachten",

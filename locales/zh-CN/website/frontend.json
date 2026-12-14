@@ -3241,7 +3241,12 @@
     "replyToThisThread": "回复这个话题",
     "locked": "这个话题已锁定",
     "lockedForModerators": "这个话题已锁定，只有版主可以回复。",
-    "gone": "这个帖子已不存在"
+    "gone": "这个帖子已不存在",
+    "goneDialog.title": "该帖子已被删除",
+    "goneDialog.description": "这个帖子已经不在论坛里了，所以谁都无法回复它。",
+    "goneDialog.descriptionReplying": "你已经无法再回复它了。你之前写的内容仍然留在回复框里，可以复制下来。",
+    "goneDialog.backToCategory": "返回分类",
+    "goneDialog.close": "关闭"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "关注这个话题",

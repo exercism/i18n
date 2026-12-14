@@ -3689,7 +3689,12 @@
     "replyToThisThread": "Відповісти в цій темі",
     "locked": "Цю тему заблоковано",
     "lockedForModerators": "Цю тему заблоковано. Відповідати можуть лише модератори.",
-    "gone": "Ця тема обговорення більше недоступна"
+    "gone": "Ця тема обговорення більше недоступна",
+    "goneDialog.title": "Цю тему видалено",
+    "goneDialog.description": "Її більше немає на форумі, тому ніхто не може на неї відповісти.",
+    "goneDialog.descriptionReplying": "Відповісти на неї більше не можна. Усе, що було написано, досі в полі для відповіді, тож його можна скопіювати.",
+    "goneDialog.backToCategory": "Назад до категорії",
+    "goneDialog.close": "Закрити"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Стежити за цією темою",

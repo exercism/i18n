@@ -3842,7 +3842,12 @@
     "replyToThisThread": "الرد على هذا الموضوع",
     "locked": "هذا الموضوع مغلق",
     "lockedForModerators": "هذا الموضوع مغلق. يمكن للمشرفين فقط الرد عليه.",
-    "gone": "لم يعد هذا الموضوع متاحًا"
+    "gone": "لم يعد هذا الموضوع متاحًا",
+    "goneDialog.title": "تم حذف هذا الموضوع",
+    "goneDialog.description": "لم يعد موجودًا في المنتدى، لذا لا يمكن لأحد الرد عليه.",
+    "goneDialog.descriptionReplying": "لم يعد بإمكانك الرد عليه. كل ما كنت تكتبه لا يزال في مربع الرد، فيمكنك نسخه.",
+    "goneDialog.backToCategory": "العودة إلى القسم",
+    "goneDialog.close": "إغلاق"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "تابع هذا الموضوع",

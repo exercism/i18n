@@ -3642,7 +3642,12 @@
     "replyToThisThread": "Répondre à ce sujet",
     "locked": "Ce sujet est verrouillé",
     "lockedForModerators": "Ce sujet est verrouillé. Seuls les modérateurs peuvent y répondre.",
-    "gone": "Cette discussion n'est plus disponible"
+    "gone": "Cette discussion n'est plus disponible",
+    "goneDialog.title": "Ce fil a été supprimé",
+    "goneDialog.description": "Il n'est plus sur le forum, donc personne ne peut y répondre.",
+    "goneDialog.descriptionReplying": "Tu ne peux plus y répondre. Ce que tu étais en train d'écrire est toujours dans la zone de réponse, tu peux donc le copier.",
+    "goneDialog.backToCategory": "Retour à la catégorie",
+    "goneDialog.close": "Fermer"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "Suivre ce sujet",

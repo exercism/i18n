@@ -3503,7 +3503,12 @@
     "replyToThisThread": "এই থ্রেডে উত্তর দিন",
     "locked": "এই থ্রেডটি লক করা আছে",
     "lockedForModerators": "এই থ্রেডটি লক করা আছে। শুধু মডারেটররা এতে উত্তর দিতে পারেন।",
-    "gone": "এই থ্রেডটি আর পাওয়া যাচ্ছে না"
+    "gone": "এই থ্রেডটি আর পাওয়া যাচ্ছে না",
+    "goneDialog.title": "এই থ্রেডটি মুছে ফেলা হয়েছে",
+    "goneDialog.description": "এটি আর ফোরামে নেই, তাই কেউ এতে উত্তর দিতে পারবে না।",
+    "goneDialog.descriptionReplying": "আপনি আর এতে উত্তর দিতে পারবেন না। আপনি যা লিখছিলেন তা এখনও উত্তর বক্সে আছে, তাই কপি করে নিতে পারেন।",
+    "goneDialog.backToCategory": "ক্যাটাগরিতে ফিরে যান",
+    "goneDialog.close": "বন্ধ করুন"
   },
   "components/forum/thread/ThreadWatchToggle.tsx": {
     "watchThisThread": "এই থ্রেডটি ফলো করুন",
