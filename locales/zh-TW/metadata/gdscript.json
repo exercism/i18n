@@ -181,7 +181,7 @@
   "exercise:game-of-life:blurb": "實作康威生命遊戲。",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:killer-sudoku-helper:name": "殺手數獨助手",
-  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具",
+  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具。",
   "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 為 Exercism 上的 Julia 學習路徑所建立。",
   "exercise:pythagorean-triplet:name": "畢氏三元組",
   "exercise:pythagorean-triplet:blurb": "給定整數 N，找出所有滿足 a + b + c = N 的畢氏三元組。",

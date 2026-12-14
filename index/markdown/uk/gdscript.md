@@ -71,7 +71,8 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 ### Collatz Conjecture (Гіпотеза Коллатца)
 
 - `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/uk/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (Гра життя Конвея)
 
@@ -142,7 +143,8 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### Killer Sudoku Helper (Помічник для Killer Sudoku)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/uk/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/uk/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/uk/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Leap (Високосний рік)
 
@@ -218,7 +220,8 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### Rational Numbers (Раціональні числа)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/uk/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/uk/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/uk/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### Resistor Color (Кольори резистора)
 
@@ -235,11 +238,13 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### Resistor Color Tolerance (Кольоровий допуск резистора)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/uk/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/uk/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+  - [`f47950f014`](../../../locales/uk/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
 
 ### Resistor Color Trio (Тріо кольорів резистора)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Перевернутий рядок)
 
@@ -291,12 +296,14 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### Sieve (Решето)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/uk/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/uk/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/uk/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/uk/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Простий шифр)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/uk/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/uk/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/uk/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Simple Linked List (Простий звʼязаний список)
 
@@ -322,7 +329,8 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### State of Tic-Tac-Toe (Стан гри у хрестики-нулики)
 
-- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/uk/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/gdscript/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/uk/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/uk/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
 ### Sublist (Підмасив)
 
@@ -385,8 +393,8 @@ This page is generated from [the index](../../json/uk/gdscript.json) by `scripts
 
 ### Installing GDScript locally (Локальне встановлення GDScript)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/gdscript/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/26/c3/9ddb1cef15c8b536c40eaf163f0da53107c4.md)
-  - [`7986e4d227`](../../../locales/uk/content/79/86/e4d227a47082a0ade5c587a32bb46b99dabd.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/gdscript/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/79/86/e4d227a47082a0ade5c587a32bb46b99dabd.md)
+  - [`26c39ddb1c`](../../../locales/uk/content/26/c3/9ddb1cef15c8b536c40eaf163f0da53107c4.md)
   - [`af68336c04`](../../../locales/uk/content/af/68/336c0416e18d12015c9c8b154ace48b89b47.md)
   - [`a92cec1dd3`](../../../locales/uk/content/a9/2c/ec1dd35597abd59eeb4a43e313bc4a0c3fbe.md)
   - [`435c67e3c0`](../../../locales/uk/content/43/5c/67e3c0809614be9bfc28abaa223f1c9ad166.md)
