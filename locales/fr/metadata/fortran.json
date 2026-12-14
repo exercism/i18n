@@ -207,5 +207,7 @@
   "concept:kinds:name": "Paramètres kind",
   "concept:kinds:blurb": "Chaque type numérique Fortran se décline en plusieurs paramètres kind : nomme-les avec iso_fortran_env ou choisis-les avec selected_int_kind et selected_real_kind, trouve leurs limites avec huge, tiny et epsilon, et vérifie avant qu'une opération ne déborde.",
   "concept:randomness:name": "Aléatoire",
-  "concept:randomness:blurb": "Le sous-programme random_number de Fortran fournit des nombres réels aléatoires suivant une loi uniforme : on peut les mettre à l'échelle pour couvrir d'autres intervalles, les transformer en entiers aléatoires et en choix aléatoires, mélanger des tableaux et définir la graine avec random_seed."
+  "concept:randomness:blurb": "Le sous-programme random_number de Fortran fournit des nombres réels aléatoires suivant une loi uniforme : on peut les mettre à l'échelle pour couvrir d'autres intervalles, les transformer en entiers aléatoires et en choix aléatoires, mélanger des tableaux et définir la graine avec random_seed.",
+  "concept:file-io:name": "Entrées/sorties de fichiers",
+  "concept:file-io:blurb": "Lire et écrire des fichiers en Fortran : ouvrir et fermer avec newunit, lire et écrire des lignes avec des formats, détecter les erreurs et la fin d'un fichier avec iostat, et interroger des fichiers avec inquire."
 }

@@ -207,5 +207,7 @@
   "concept:kinds:name": "Variantes",
   "concept:kinds:blurb": "Cada tipo numérico do Fortran vem em várias variantes: nomeie-as com iso_fortran_env ou escolha-as com selected_int_kind e selected_real_kind, descubra seus limites com huge, tiny e epsilon e verifique antes que uma operação estoure.",
   "concept:randomness:name": "Aleatoriedade",
-  "concept:randomness:blurb": "A sub-rotina random_number do Fortran gera números reais aleatórios uniformes: escale-os para outras faixas, transforme-os em inteiros e escolhas aleatórias, embaralhe arrays e defina a semente com random_seed."
+  "concept:randomness:blurb": "A sub-rotina random_number do Fortran gera números reais aleatórios uniformes: escale-os para outras faixas, transforme-os em inteiros e escolhas aleatórias, embaralhe arrays e defina a semente com random_seed.",
+  "concept:file-io:name": "E/S de arquivos",
+  "concept:file-io:blurb": "Leitura e escrita de arquivos em Fortran: abra e feche com newunit, leia e escreva linhas com formatos, detecte erros e o fim de um arquivo com iostat, e consulte informações sobre arquivos com inquire."
 }

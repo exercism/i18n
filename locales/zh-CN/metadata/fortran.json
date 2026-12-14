@@ -207,5 +207,7 @@
   "concept:kinds:name": "种类",
   "concept:kinds:blurb": "Fortran 的每种数字类型都有若干种类：可以用 iso_fortran_env 为它们命名，或用 selected_int_kind 和 selected_real_kind 来选择，用 huge、tiny 和 epsilon 获取它们的极限值，并在运算溢出之前进行检查。",
   "concept:randomness:name": "随机性",
-  "concept:randomness:blurb": "Fortran 的 random_number 子程序会给出均匀分布的随机实数：把它们缩放到其他范围，转换成随机整数和随机选择，打乱数组，并用 random_seed 设置种子。"
+  "concept:randomness:blurb": "Fortran 的 random_number 子程序会给出均匀分布的随机实数：把它们缩放到其他范围，转换成随机整数和随机选择，打乱数组，并用 random_seed 设置种子。",
+  "concept:file-io:name": "文件 I/O",
+  "concept:file-io:blurb": "在 Fortran 中读写文件：用 newunit 打开和关闭文件，按格式读写每一行，用 iostat 检测错误和文件末尾，并用 inquire 查询文件信息。"
 }

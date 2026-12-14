@@ -207,5 +207,7 @@
   "concept:kinds:name": "種類",
   "concept:kinds:blurb": "Fortran 的每種數字型態都分成多個種類：用 iso_fortran_env 為它們命名，或用 selected_int_kind 與 selected_real_kind 挑選，再用 huge、tiny 和 epsilon 找出它們的界限，並在運算溢位前先檢查。",
   "concept:randomness:name": "隨機性",
-  "concept:randomness:blurb": "Fortran 的`random_number`副程式會產生均勻分布的隨機浮點數：你可以把它們縮放到其他範圍、轉成隨機整數與隨機挑選、打亂陣列順序，並用`random_seed`設定種子。"
+  "concept:randomness:blurb": "Fortran 的`random_number`副程式會產生均勻分布的隨機浮點數：你可以把它們縮放到其他範圍、轉成隨機整數與隨機挑選、打亂陣列順序，並用`random_seed`設定種子。",
+  "concept:file-io:name": "檔案 I/O",
+  "concept:file-io:blurb": "在 Fortran 中讀寫檔案：用 newunit 開啟與關閉檔案，用格式讀寫每一行，用 iostat 偵測錯誤與檔案結尾，並用 inquire 查詢檔案的相關資訊。"
 }

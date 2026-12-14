@@ -207,5 +207,7 @@
   "concept:kinds:name": "Variantes",
   "concept:kinds:blurb": "Cada tipo de número de Fortran existe en varias variantes: ponles nombre con iso_fortran_env o elígelas con selected_int_kind y selected_real_kind, consulta sus límites con huge, tiny y epsilon y comprueba que una operación no vaya a desbordar antes de ejecutarla.",
   "concept:randomness:name": "Aleatoriedad",
-  "concept:randomness:blurb": "La subrutina random_number de Fortran proporciona números reales aleatorios uniformes: escálalos a otros intervalos, conviértelos en enteros aleatorios y selecciones aleatorias, baraja arrays y establece la semilla con random_seed."
+  "concept:randomness:blurb": "La subrutina random_number de Fortran proporciona números reales aleatorios uniformes: escálalos a otros intervalos, conviértelos en enteros aleatorios y selecciones aleatorias, baraja arrays y establece la semilla con random_seed.",
+  "concept:file-io:name": "E/S de ficheros",
+  "concept:file-io:blurb": "Lectura y escritura de ficheros en Fortran: abrir y cerrar con newunit, leer y escribir líneas con formatos, detectar errores y el final de un fichero con iostat, y consultar información sobre los ficheros con inquire."
 }

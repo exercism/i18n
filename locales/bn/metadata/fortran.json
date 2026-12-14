@@ -207,5 +207,7 @@
   "concept:kinds:name": "কাইন্ড",
   "concept:kinds:blurb": "Fortran-এর প্রতিটি সংখ্যা টাইপ কয়েকটি কাইন্ডে আসে: iso_fortran_env দিয়ে সেগুলোর নাম দিন অথবা selected_int_kind ও selected_real_kind দিয়ে বেছে নিন, huge, tiny ও epsilon দিয়ে সেগুলোর সীমা খুঁজে নিন, এবং কোনো অপারেশন ওভারফ্লো হওয়ার আগেই যাচাই করে নিন।",
   "concept:randomness:name": "র‍্যান্ডমনেস",
-  "concept:randomness:blurb": "Fortran-এর random_number সাবরুটিন ইউনিফর্ম র্যান্ডম রিয়েল সংখ্যা দেয়: সেগুলোকে অন্য রেঞ্জে স্কেল করুন, র্যান্ডম ইন্টিজার ও চয়েসে রূপান্তর করুন, অ্যারে শাফল করুন, আর random_seed দিয়ে সিড সেট করুন।"
+  "concept:randomness:blurb": "Fortran-এর random_number সাবরুটিন ইউনিফর্ম র্যান্ডম রিয়েল সংখ্যা দেয়: সেগুলোকে অন্য রেঞ্জে স্কেল করুন, র্যান্ডম ইন্টিজার ও চয়েসে রূপান্তর করুন, অ্যারে শাফল করুন, আর random_seed দিয়ে সিড সেট করুন।",
+  "concept:file-io:name": "ফাইল I/O",
+  "concept:file-io:blurb": "Fortran-এ ফাইল পড়া ও লেখা: newunit দিয়ে খোলা ও বন্ধ করা, ফরম্যাট ব্যবহার করে লাইন পড়া ও লেখা, iostat দিয়ে এরর ও ফাইলের শেষ শনাক্ত করা, এবং inquire দিয়ে ফাইল সম্পর্কে জানা।"
 }

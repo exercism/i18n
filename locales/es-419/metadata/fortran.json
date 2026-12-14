@@ -207,5 +207,7 @@
   "concept:kinds:name": "Clases de tipo",
   "concept:kinds:blurb": "Cada tipo numérico de Fortran viene en varias clases: nómbralas con iso_fortran_env o elígelas con selected_int_kind y selected_real_kind, consulta sus límites con huge, tiny y epsilon, y verifica que la operación no se desborde antes de realizarla.",
   "concept:randomness:name": "Aleatoriedad",
-  "concept:randomness:blurb": "La subrutina random_number de Fortran produce números reales aleatorios con distribución uniforme: escálalos a otros rangos, conviértelos en enteros y en selecciones aleatorias, mezcla arrays y define la semilla con random_seed."
+  "concept:randomness:blurb": "La subrutina random_number de Fortran produce números reales aleatorios con distribución uniforme: escálalos a otros rangos, conviértelos en enteros y en selecciones aleatorias, mezcla arrays y define la semilla con random_seed.",
+  "concept:file-io:name": "Entrada y salida de archivos",
+  "concept:file-io:blurb": "Lectura y escritura de archivos en Fortran: abrir y cerrar con newunit, leer y escribir líneas con formatos, detectar errores y el final de un archivo con iostat, y consultar información sobre los archivos con inquire."
 }

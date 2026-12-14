@@ -207,5 +207,7 @@
   "concept:kinds:name": "Kind-Parameter",
   "concept:kinds:blurb": "Jeder Zahlentyp in Fortran hat mehrere Kind-Parameter: Benenne sie mit iso_fortran_env oder wähle sie mit selected_int_kind und selected_real_kind, ermittle ihre Grenzen mit huge, tiny und epsilon und prüfe vor einer Operation, ob ein Überlauf droht.",
   "concept:randomness:name": "Zufälligkeit",
-  "concept:randomness:blurb": "Die Fortran-Subroutine random_number liefert gleichverteilte reelle Zufallszahlen: Skaliere sie auf andere Bereiche, erzeuge daraus zufällige Ganzzahlen und Auswahlen, mische Arrays und setze den Startwert mit random_seed."
+  "concept:randomness:blurb": "Die Fortran-Subroutine random_number liefert gleichverteilte reelle Zufallszahlen: Skaliere sie auf andere Bereiche, erzeuge daraus zufällige Ganzzahlen und Auswahlen, mische Arrays und setze den Startwert mit random_seed.",
+  "concept:file-io:name": "Datei-Ein-/Ausgabe",
+  "concept:file-io:blurb": "Dateien in Fortran lesen und schreiben: Mit newunit öffnen und schließen, Zeilen mit Formatangaben lesen und schreiben, Fehler und das Dateiende mit iostat erkennen und mit inquire Informationen zu Dateien abfragen."
 }

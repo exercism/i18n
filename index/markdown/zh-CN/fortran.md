@@ -287,6 +287,11 @@ This page is generated from [the index](../../json/zh-CN/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/zh-CN/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/zh-CN/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
 
+### File I/O (文件 I/O)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/zh-CN/content/7a/ea/667ae0a27f8c87382f74adadee41a27ea2d0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/zh-CN/content/1d/15/bb79c89d4f4bacf35c5c496d235c3f302091.md)
+
 ### Kinds (种类)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/zh-CN/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)

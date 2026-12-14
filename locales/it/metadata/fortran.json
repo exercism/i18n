@@ -207,5 +207,7 @@
   "concept:kinds:name": "Tipi",
   "concept:kinds:blurb": "Ogni tipo numerico Fortran è disponibile in diversi kind: puoi assegnare loro un nome con iso_fortran_env o sceglierli con selected_int_kind e selected_real_kind, trovarne i limiti con huge, tiny ed epsilon, e verificare prima che un'operazione vada in overflow.",
   "concept:randomness:name": "Casualità",
-  "concept:randomness:blurb": "La subroutine random_number di Fortran fornisce numeri reali casuali con distribuzione uniforme: scalali ad altri intervalli, trasformali in numeri interi e scelte casuali, mescola gli array e imposta il seme con random_seed."
+  "concept:randomness:blurb": "La subroutine random_number di Fortran fornisce numeri reali casuali con distribuzione uniforme: scalali ad altri intervalli, trasformali in numeri interi e scelte casuali, mescola gli array e imposta il seme con random_seed.",
+  "concept:file-io:name": "I/O su file",
+  "concept:file-io:blurb": "Lettura e scrittura di file in Fortran: apri e chiudi con newunit, leggi e scrivi righe con i formati, rileva errori e la fine di un file con iostat e interroga i file con inquire."
 }

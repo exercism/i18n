@@ -207,5 +207,7 @@
   "concept:kinds:name": "Fajták",
   "concept:kinds:blurb": "Minden Fortran-számtípusnak több fajtája van: az iso_fortran_env segítségével nevezd el őket, vagy a selected_int_kind és a selected_real_kind függvénnyel válaszd ki őket. A határaikat a huge, a tiny és az epsilon segítségével keresd ki, és még a művelet előtt ellenőrizd, hogy nem csordul-e túl.",
   "concept:randomness:name": "Véletlenszerűség",
-  "concept:randomness:blurb": "A Fortran random_number szubrutinja egyenletes eloszlású valós véletlenszámokat ad: skálázd át őket más tartományokra, alakítsd őket véletlen egész számokká és véletlenszerű választásokká, keverd meg a tömböket, majd a random_seed segítségével állítsd be a magot."
+  "concept:randomness:blurb": "A Fortran random_number szubrutinja egyenletes eloszlású valós véletlenszámokat ad: skálázd át őket más tartományokra, alakítsd őket véletlen egész számokká és véletlenszerű választásokká, keverd meg a tömböket, majd a random_seed segítségével állítsd be a magot.",
+  "concept:file-io:name": "Fájl I/O",
+  "concept:file-io:blurb": "Fájlok olvasása és írása Fortranban: fájlok megnyitása és bezárása a `newunit` kulcsszóval, sorok olvasása és írása formátumokkal, hibák és a fájl végének észlelése az `iostat` kulcsszóval, valamint fájlok lekérdezése az `inquire` kulcsszóval."
 }
