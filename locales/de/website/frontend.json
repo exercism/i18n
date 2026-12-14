@@ -3155,7 +3155,7 @@
     "results_one": "{{formattedCount}} Ergebnis",
     "results_other": "{{formattedCount}} Ergebnisse",
     "noMatches.title": "Keine Treffer gefunden",
-    "noMatches.text": "Versuche es mit weniger Wörtern oder weniger Filtern.",
+    "noMatches.text": "Prüfe die Schreibweise, versuche es mit anderen Wörtern oder entferne einen Filter.",
     "searching": "Suche läuft",
     "showMore": "Mehr anzeigen"
   },
@@ -3163,7 +3163,7 @@
     "title": "Forum durchsuchen",
     "intro": "Gib etwas ein, um Threads und Beiträge zu durchsuchen, oder nutze die erweiterte Suche, um sie zu filtern.",
     "noMatches.title": "Keine Treffer gefunden",
-    "noMatches.text": "Versuche es mit weniger Wörtern oder weniger Filtern.",
+    "noMatches.text": "Prüfe die Schreibweise, versuche es mit anderen Wörtern oder entferne einen Filter.",
     "results_one": "{{formattedCount}} Ergebnis wird angezeigt",
     "results_other": "{{formattedCount}} Ergebnisse werden angezeigt"
   },

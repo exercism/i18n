@@ -3035,7 +3035,7 @@
     "tryAgain": "再试一次",
     "results_other": "{{formattedCount}} 个结果",
     "noMatches.title": "没有找到匹配结果",
-    "noMatches.text": "试试减少关键词或筛选条件。",
+    "noMatches.text": "检查拼写，试试不同的关键词，或者移除筛选条件。",
     "searching": "搜索中",
     "showMore": "显示更多"
   },
@@ -3043,7 +3043,7 @@
     "title": "搜索论坛",
     "intro": "输入内容即可搜索主题和帖子，也可以使用高级搜索来筛选。",
     "noMatches.title": "没有找到匹配结果",
-    "noMatches.text": "试试减少关键词或筛选条件。",
+    "noMatches.text": "检查拼写，试试不同的关键词，或者移除筛选条件。",
     "results_other": "显示 {{formattedCount}} 个结果"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {

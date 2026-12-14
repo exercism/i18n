@@ -2841,7 +2841,7 @@
     "tryAgain": "もう一度試す",
     "results_other": "{{formattedCount}}件の結果",
     "noMatches.title": "一致するものが見つかりません",
-    "noMatches.text": "言葉やフィルターを減らしてみてください。",
+    "noMatches.text": "綴りを確認して、別の言葉を試すか、フィルターを外してみてください。",
     "searching": "検索中",
     "showMore": "もっと見る"
   },
@@ -2849,7 +2849,7 @@
     "title": "フォーラムを検索",
     "intro": "スレッドや投稿を検索するには、言葉を入力してください。詳細検索を使えば、絞り込むこともできます。",
     "noMatches.title": "一致するものが見つかりません",
-    "noMatches.text": "言葉やフィルターを減らしてみてください。",
+    "noMatches.text": "綴りを確認して、別の言葉を試すか、フィルターを外してみてください。",
     "results_other": "{{formattedCount}}件の結果を表示しています"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {

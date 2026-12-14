@@ -2949,7 +2949,7 @@
     "results_one": "{{formattedCount}} találat",
     "results_other": "{{formattedCount}} találat",
     "noMatches.title": "Nincs találat",
-    "noMatches.text": "Próbálkozz kevesebb szóval vagy kevesebb szűrővel.",
+    "noMatches.text": "Ellenőrizd a helyesírást, próbálkozz más szavakkal, vagy távolíts el egy szűrőt.",
     "searching": "Keresés folyamatban",
     "showMore": "Továbbiak megjelenítése"
   },
@@ -2957,7 +2957,7 @@
     "title": "Keresés a fórumon",
     "intro": "Írj be valamit, hogy témákban és bejegyzésekben keress, vagy használd a részletes keresést a szűrésükhöz.",
     "noMatches.title": "Nincs találat",
-    "noMatches.text": "Próbálkozz kevesebb szóval vagy kevesebb szűrővel.",
+    "noMatches.text": "Ellenőrizd a helyesírást, próbálkozz más szavakkal, vagy távolíts el egy szűrőt.",
     "results_one": "{{formattedCount}} találat",
     "results_other": "{{formattedCount}} találat"
   },

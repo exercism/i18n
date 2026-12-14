@@ -3202,7 +3202,7 @@
     "results_one": "{{formattedCount}} परिणाम",
     "results_other": "{{formattedCount}} परिणाम",
     "noMatches.title": "कोई मेल नहीं मिला",
-    "noMatches.text": "कम शब्द या कम फिल्टर आज़माइए।",
+    "noMatches.text": "वर्तनी जाँचिए, दूसरे शब्द आज़माइए, या कोई फिल्टर हटाइए।",
     "searching": "खोजा जा रहा है",
     "showMore": "और दिखाएँ"
   },
@@ -3210,7 +3210,7 @@
     "title": "फोरम में खोजें",
     "intro": "थ्रेड और पोस्ट खोजने के लिए कुछ लिखें, या उन्हें फिल्टर करने के लिए एडवांस्ड खोज का उपयोग करें।",
     "noMatches.title": "कोई मेल नहीं मिला",
-    "noMatches.text": "कम शब्द या कम फिल्टर आज़माइए।",
+    "noMatches.text": "वर्तनी जाँचिए, दूसरे शब्द आज़माइए, या कोई फिल्टर हटाइए।",
     "results_one": "{{formattedCount}} परिणाम दिख रहा है",
     "results_other": "{{formattedCount}} परिणाम दिख रहे हैं"
   },

@@ -3175,7 +3175,7 @@
     "results_many": "{{formattedCount}} resultados",
     "results_other": "{{formattedCount}} resultados",
     "noMatches.title": "No se encontraron coincidencias",
-    "noMatches.text": "Prueba con menos palabras o menos filtros.",
+    "noMatches.text": "Revisa la ortografía, prueba con otras palabras o quita un filtro.",
     "searching": "Buscando",
     "showMore": "Mostrar más"
   },
@@ -3183,7 +3183,7 @@
     "title": "Buscar en el foro",
     "intro": "Escribe algo para buscar en hilos y publicaciones, o usa la búsqueda avanzada para filtrarlas.",
     "noMatches.title": "No se encontraron coincidencias",
-    "noMatches.text": "Prueba con menos palabras o menos filtros.",
+    "noMatches.text": "Revisa la ortografía, prueba con otras palabras o quita un filtro.",
     "results_one": "Mostrando {{formattedCount}} resultado",
     "results_many": "Mostrando {{formattedCount}} resultados",
     "results_other": "Mostrando {{formattedCount}} resultados"

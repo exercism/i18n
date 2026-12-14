@@ -3383,7 +3383,7 @@
     "tryAgain": "再試一次",
     "results_other": "{{formattedCount}} 個結果",
     "noMatches.title": "找不到符合的結果",
-    "noMatches.text": "試著減少關鍵字或篩選條件。",
+    "noMatches.text": "檢查拼字、試試不同的字詞，或移除篩選條件。",
     "searching": "搜尋中",
     "showMore": "顯示更多"
   },
@@ -3391,7 +3391,7 @@
     "title": "搜尋論壇",
     "intro": "輸入內容即可搜尋討論串和貼文，或使用進階搜尋來篩選。",
     "noMatches.title": "找不到符合的結果",
-    "noMatches.text": "試著減少關鍵字或篩選條件。",
+    "noMatches.text": "檢查拼字、試試不同的字詞，或移除篩選條件。",
     "results_other": "顯示 {{formattedCount}} 個結果"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {

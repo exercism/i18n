@@ -2859,7 +2859,7 @@
     "tryAgain": "다시 시도",
     "results_other": "{{formattedCount}}개의 결과",
     "noMatches.title": "일치하는 결과가 없어요",
-    "noMatches.text": "단어나 필터를 줄여서 시도해 보세요.",
+    "noMatches.text": "철자를 확인하거나 다른 단어로 시도해 보거나 필터를 제거해 보세요.",
     "searching": "검색 중",
     "showMore": "더 보기"
   },
@@ -2867,7 +2867,7 @@
     "title": "포럼 검색",
     "intro": "검색어를 입력해 스레드와 게시글을 검색하거나, 고급 검색으로 결과를 필터링해 보세요.",
     "noMatches.title": "일치하는 결과가 없어요",
-    "noMatches.text": "단어나 필터를 줄여서 시도해 보세요.",
+    "noMatches.text": "철자를 확인하거나 다른 단어로 시도해 보거나 필터를 제거해 보세요.",
     "results_other": "{{formattedCount}}개의 결과"
   },
   "components/forum/thread/DeleteThreadButton.tsx": {
