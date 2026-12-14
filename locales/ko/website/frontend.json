@@ -2730,7 +2730,9 @@
     "unresolved": "미해결"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "트랙 없음"
+    "noTrack": "트랙 없음",
+    "filterTracks": "트랙 필터",
+    "noMatches": "트랙을 찾지 못했어요"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "더 이상 지켜보지 않음"

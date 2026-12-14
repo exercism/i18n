@@ -2800,7 +2800,9 @@
     "unresolved": "حل‌نشده"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "بدون مسیر"
+    "noTrack": "بدون مسیر",
+    "filterTracks": "فیلتر مسیرها",
+    "noMatches": "هیچ مسیری پیدا نشد"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "دیگر پیگیری نمی‌کنید"

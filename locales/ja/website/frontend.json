@@ -2730,7 +2730,9 @@
     "unresolved": "未解決"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "トラックなし"
+    "noTrack": "トラックなし",
+    "filterTracks": "トラックを絞り込む",
+    "noMatches": "トラックが見つかりません"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "ウォッチを解除しました"

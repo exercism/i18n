@@ -2800,7 +2800,9 @@
     "unresolved": "সমাধান হয়নি"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "কোনো ট্র্যাক নেই"
+    "noTrack": "কোনো ট্র্যাক নেই",
+    "filterTracks": "ট্র্যাক ফিল্টার করুন",
+    "noMatches": "কোনো ট্র্যাক পাওয়া যায়নি"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "আর ফলো করছেন না"

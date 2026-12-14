@@ -2880,7 +2880,9 @@
     "unresolved": "Não resolvido"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Nenhuma trilha"
+    "noTrack": "Nenhuma trilha",
+    "filterTracks": "Filtrar trilhas",
+    "noMatches": "Nenhuma trilha encontrada"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Não está mais acompanhando"

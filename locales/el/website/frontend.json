@@ -2806,7 +2806,9 @@
     "unresolved": "Δεν επιλύθηκε"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Καμία διαδρομή"
+    "noTrack": "Καμία διαδρομή",
+    "filterTracks": "Φίλτραρε τις διαδρομές",
+    "noMatches": "Δεν βρέθηκαν διαδρομές"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Δεν παρακολουθείς πλέον"

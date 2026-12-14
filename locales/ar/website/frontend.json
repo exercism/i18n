@@ -3080,7 +3080,9 @@
     "unresolved": "غير محلول"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "لا يوجد مسار"
+    "noTrack": "لا يوجد مسار",
+    "filterTracks": "تصفية المسارات",
+    "noMatches": "لم يتم العثور على مسارات"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "لم تعد تتابع"

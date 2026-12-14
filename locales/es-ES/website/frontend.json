@@ -2870,7 +2870,9 @@
     "unresolved": "Sin resolver"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Ningún track"
+    "noTrack": "Ningún track",
+    "filterTracks": "Filtrar tracks",
+    "noMatches": "No se han encontrado tracks"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Has dejado de seguir"

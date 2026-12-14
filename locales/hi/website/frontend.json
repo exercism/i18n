@@ -2800,7 +2800,9 @@
     "unresolved": "अनसुलझा"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "कोई ट्रैक नहीं"
+    "noTrack": "कोई ट्रैक नहीं",
+    "filterTracks": "ट्रैक फिल्टर करें",
+    "noMatches": "कोई ट्रैक नहीं मिला"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "अब आप इसे नहीं देख रहे हैं"

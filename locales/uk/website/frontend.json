@@ -2950,7 +2950,9 @@
     "unresolved": "Не вирішено"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Не вибрано трек"
+    "noTrack": "Не вибрано трек",
+    "filterTracks": "Фільтрувати треки",
+    "noMatches": "Треків не знайдено"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Стеження вимкнено"

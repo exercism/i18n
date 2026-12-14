@@ -2819,7 +2819,9 @@
     "unresolved": "Nincs megoldva"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Nincs kurzus"
+    "noTrack": "Nincs kurzus",
+    "filterTracks": "Kurzusok szűrése",
+    "noMatches": "Nem található kurzus"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Már nem követed"

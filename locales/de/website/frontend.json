@@ -2800,7 +2800,9 @@
     "unresolved": "Ungelöst"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Kein Track"
+    "noTrack": "Kein Track",
+    "filterTracks": "Tracks filtern",
+    "noMatches": "Keine Tracks gefunden"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Du beobachtest diesen Thread nicht mehr"

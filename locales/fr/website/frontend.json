@@ -2878,7 +2878,9 @@
     "unresolved": "Non résolu"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "Aucun parcours"
+    "noTrack": "Aucun parcours",
+    "filterTracks": "Filtrer les parcours",
+    "noMatches": "Aucun parcours trouvé"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "Tu ne suis plus ce fil"

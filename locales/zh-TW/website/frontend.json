@@ -2730,7 +2730,9 @@
     "unresolved": "未解決"
   },
   "components/forum/common/TrackPicker.tsx": {
-    "noTrack": "沒有學習軌道"
+    "noTrack": "沒有學習軌道",
+    "filterTracks": "篩選學習軌道",
+    "noMatches": "找不到學習軌道"
   },
   "components/forum/common/WatchButton.tsx": {
     "noLongerWatching": "已取消關注"
