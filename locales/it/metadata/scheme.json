@@ -297,5 +297,8 @@
   "concept:macros:blurb": "Estendi il linguaggio con define-syntax e syntax-rules: pattern, template, ellissi, letterali, macro ricorsive e igiene.",
   "exercise:killer-sudoku-helper:name": "Assistente per il Killer Sudoku",
   "exercise:killer-sudoku-helper:blurb": "Scrivi uno strumento che semplifica la risoluzione dei Killer Sudoku.",
-  "exercise:killer-sudoku-helper:source": "Creato da Sascha Mann, Jeremy Walker e BethanyG per la traccia Julia su Exercism."
+  "exercise:killer-sudoku-helper:source": "Creato da Sascha Mann, Jeremy Walker e BethanyG per la traccia Julia su Exercism.",
+  "exercise:game-of-life:name": "Il gioco della vita di Conway",
+  "exercise:game-of-life:blurb": "Implementa il gioco della vita di Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

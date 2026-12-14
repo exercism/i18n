@@ -297,5 +297,8 @@
   "concept:macros:blurb": "Розширити мову за допомогою define-syntax і syntax-rules: зразки, шаблони, еліпсиси, літерали, рекурсивні макроси й гігієна.",
   "exercise:killer-sudoku-helper:name": "Помічник для Killer Sudoku",
   "exercise:killer-sudoku-helper:blurb": "Напишіть інструмент, який полегшує розвʼязування головоломок Killer Sudoku.",
-  "exercise:killer-sudoku-helper:source": "Створено Сашею Манном, Джеремі Вокером і BethanyG для треку Julia на Exercism."
+  "exercise:killer-sudoku-helper:source": "Створено Сашею Манном, Джеремі Вокером і BethanyG для треку Julia на Exercism.",
+  "exercise:game-of-life:name": "Гра життя Конвея",
+  "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

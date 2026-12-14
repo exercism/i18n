@@ -297,5 +297,8 @@
   "concept:macros:blurb": "define-syntax और syntax-rules से भाषा का विस्तार कीजिए: पैटर्न, टेम्पलेट, एलिप्सिस, लिटरल, रिकर्सिव मैक्रो और हाइजीन।",
   "exercise:killer-sudoku-helper:name": "किलर सुडोकू सहायक",
   "exercise:killer-sudoku-helper:blurb": "एक ऐसा टूल लिखिए जिससे किलर सुडोकू हल करना आसान हो जाए",
-  "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker और BethanyG द्वारा Exercism के Julia ट्रैक के लिए बनाया गया।"
+  "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker और BethanyG द्वारा Exercism के Julia ट्रैक के लिए बनाया गया।",
+  "exercise:game-of-life:name": "Conway's Game of Life",
+  "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
+  "exercise:game-of-life:source": "Wikipedia"
 }

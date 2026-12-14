@@ -297,5 +297,8 @@
   "concept:macros:blurb": "وسّع اللغة عبر define-syntax و syntax-rules: الأنماط، والقوالب، وعلامات الحذف، والحرفيات، ووحدات الماكرو التكرارية، والنظافة.",
   "exercise:killer-sudoku-helper:name": "مساعد Killer Sudoku",
   "exercise:killer-sudoku-helper:blurb": "اكتب أداة تسهّل حل ألغاز Killer Sudoku.",
-  "exercise:killer-sudoku-helper:source": "أنشأه Sascha Mann وJeremy Walker وBethanyG لمسار Julia على Exercism."
+  "exercise:killer-sudoku-helper:source": "أنشأه Sascha Mann وJeremy Walker وBethanyG لمسار Julia على Exercism.",
+  "exercise:game-of-life:name": "لعبة الحياة لـ Conway",
+  "exercise:game-of-life:blurb": "نفّذ لعبة الحياة لـ Conway.",
+  "exercise:game-of-life:source": "ويكيبيديا"
 }

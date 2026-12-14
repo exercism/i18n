@@ -297,5 +297,8 @@
   "concept:macros:blurb": "define-syntax ও syntax-rules দিয়ে ভাষাটি সম্প্রসারিত করুন: প্যাটার্ন, টেমপ্লেট, ইলিপসিস, লিটারেল, রিকার্সিভ ম্যাক্রো এবং হাইজিন।",
   "exercise:killer-sudoku-helper:name": "Killer Sudoku হেল্পার",
   "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন।",
-  "exercise:killer-sudoku-helper:source": "Exercism-এর Julia ট্র্যাকের জন্য Sascha Mann, Jeremy Walker এবং BethanyG তৈরি করেছেন।"
+  "exercise:killer-sudoku-helper:source": "Exercism-এর Julia ট্র্যাকের জন্য Sascha Mann, Jeremy Walker এবং BethanyG তৈরি করেছেন।",
+  "exercise:game-of-life:name": "কনওয়ের গেম অফ লাইফ",
+  "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
+  "exercise:game-of-life:source": "Wikipedia"
 }

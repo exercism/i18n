@@ -297,5 +297,8 @@
   "concept:macros:blurb": "Επέκτεινε τη γλώσσα με τα define-syntax και syntax-rules: μοτίβα, πρότυπα, αποσιωπητικά, κυριολεκτικές τιμές, αναδρομικές μακροεντολές και υγιεινή.",
   "exercise:killer-sudoku-helper:name": "Βοηθός Killer Sudoku",
   "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku.",
-  "exercise:killer-sudoku-helper:source": "Δημιουργήθηκε από τους Sascha Mann, Jeremy Walker και BethanyG για τη Julia στο Exercism."
+  "exercise:killer-sudoku-helper:source": "Δημιουργήθηκε από τους Sascha Mann, Jeremy Walker και BethanyG για τη Julia στο Exercism.",
+  "exercise:game-of-life:name": "Το Παιχνίδι της Ζωής του Conway",
+  "exercise:game-of-life:blurb": "Υλοποίησε το Παιχνίδι της Ζωής του Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

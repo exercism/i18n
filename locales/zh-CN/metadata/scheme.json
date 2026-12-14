@@ -297,5 +297,8 @@
   "concept:macros:blurb": "用 define-syntax 和 syntax-rules 扩展语言：模式、模板、省略号、字面量、递归宏和卫生性。",
   "exercise:killer-sudoku-helper:name": "杀手数独助手",
   "exercise:killer-sudoku-helper:blurb": "写一个工具，让解杀手数独变得更容易。",
-  "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 为 Exercism 的 Julia 学习轨道创建。"
+  "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 为 Exercism 的 Julia 学习轨道创建。",
+  "exercise:game-of-life:name": "康威生命游戏",
+  "exercise:game-of-life:blurb": "实现康威生命游戏。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

@@ -297,5 +297,8 @@
   "concept:macros:blurb": "define-syntax와 syntax-rules로 패턴, 템플릿, 줄임표, 리터럴, 재귀 매크로, 위생까지 아우르며 언어를 확장해요.",
   "exercise:killer-sudoku-helper:name": "킬러 스도쿠 도우미",
   "exercise:killer-sudoku-helper:blurb": "킬러 스도쿠를 더 쉽게 풀 수 있게 도와주는 도구를 만들어요.",
-  "exercise:killer-sudoku-helper:source": "Exercism의 Julia 트랙을 위해 Sascha Mann, Jeremy Walker, BethanyG가 만들었어요."
+  "exercise:killer-sudoku-helper:source": "Exercism의 Julia 트랙을 위해 Sascha Mann, Jeremy Walker, BethanyG가 만들었어요.",
+  "exercise:game-of-life:name": "콘웨이의 생명 게임",
+  "exercise:game-of-life:blurb": "콘웨이의 생명 게임을 구현해요.",
+  "exercise:game-of-life:source": "Wikipedia"
 }
