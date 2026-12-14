@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "सम्मिश्र संख्याएँ",
   "concept:complex-numbers:blurb": "Fortran में कॉम्प्लेक्स टाइप अंतर्निहित है: इसे kind के साथ घोषित कीजिए, cmplx से वैल्यू बनाइए, real, aimag, abs और conjg से उन्हें अलग-अलग कीजिए, और समतल में घुमाव के लिए ध्रुवीय रूप का उपयोग कीजिए।",
   "concept:kinds:name": "काइंड्स",
-  "concept:kinds:blurb": "Fortran का हर संख्या टाइप कई काइंड्स में मिलता है: इनके नाम iso_fortran_env से रखिए या selected_int_kind और selected_real_kind से चुनिए, huge, tiny और epsilon से इनकी सीमाएँ जानिए, और किसी ऑपरेशन के ओवरफ्लो होने से पहले जाँच कीजिए।"
+  "concept:kinds:blurb": "Fortran का हर संख्या टाइप कई काइंड्स में मिलता है: इनके नाम iso_fortran_env से रखिए या selected_int_kind और selected_real_kind से चुनिए, huge, tiny और epsilon से इनकी सीमाएँ जानिए, और किसी ऑपरेशन के ओवरफ्लो होने से पहले जाँच कीजिए।",
+  "concept:randomness:name": "यादृच्छिकता",
+  "concept:randomness:blurb": "Fortran का random_number सबरूटीन एकसमान वितरण वाली रैंडम वास्तविक संख्याएँ देता है: इनका पैमाना दूसरे दायरों के अनुसार बदलिए, इनसे रैंडम पूर्णांक और विकल्प बनाइए, ऐरे के एलिमेंटों को रैंडम क्रम में लगाइए, और random_seed से सीड तय कीजिए।"
 }

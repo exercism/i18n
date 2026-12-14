@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "Números complexos",
   "concept:complex-numbers:blurb": "O Fortran tem um tipo complexo nativo: declare-o com um kind, construa valores com cmplx, separe-os com real, aimag, abs e conjg, e use a forma polar para rotações no plano.",
   "concept:kinds:name": "Variantes",
-  "concept:kinds:blurb": "Cada tipo numérico do Fortran vem em várias variantes: nomeie-as com iso_fortran_env ou escolha-as com selected_int_kind e selected_real_kind, descubra seus limites com huge, tiny e epsilon e verifique antes que uma operação estoure."
+  "concept:kinds:blurb": "Cada tipo numérico do Fortran vem em várias variantes: nomeie-as com iso_fortran_env ou escolha-as com selected_int_kind e selected_real_kind, descubra seus limites com huge, tiny e epsilon e verifique antes que uma operação estoure.",
+  "concept:randomness:name": "Aleatoriedade",
+  "concept:randomness:blurb": "A sub-rotina random_number do Fortran gera números reais aleatórios uniformes: escale-os para outras faixas, transforme-os em inteiros e escolhas aleatórias, embaralhe arrays e defina a semente com random_seed."
 }

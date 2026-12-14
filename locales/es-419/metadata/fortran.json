@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "Números complejos",
   "concept:complex-numbers:blurb": "Fortran tiene un tipo complejo integrado: se declara con un kind, los valores se construyen con cmplx, se separan en sus partes con real, aimag, abs y conjg, y se usa la forma polar para las rotaciones en el plano.",
   "concept:kinds:name": "Clases de tipo",
-  "concept:kinds:blurb": "Cada tipo numérico de Fortran viene en varias clases: nómbralas con iso_fortran_env o elígelas con selected_int_kind y selected_real_kind, consulta sus límites con huge, tiny y epsilon, y verifica que la operación no se desborde antes de realizarla."
+  "concept:kinds:blurb": "Cada tipo numérico de Fortran viene en varias clases: nómbralas con iso_fortran_env o elígelas con selected_int_kind y selected_real_kind, consulta sus límites con huge, tiny y epsilon, y verifica que la operación no se desborde antes de realizarla.",
+  "concept:randomness:name": "Aleatoriedad",
+  "concept:randomness:blurb": "La subrutina random_number de Fortran produce números reales aleatorios con distribución uniforme: escálalos a otros rangos, conviértelos en enteros y en selecciones aleatorias, mezcla arrays y define la semilla con random_seed."
 }

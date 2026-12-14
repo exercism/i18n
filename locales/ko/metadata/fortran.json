@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "복소수",
   "concept:complex-numbers:blurb": "Fortran에는 내장 복소수 타입이 있어요: kind를 지정해 선언하고, cmplx로 값을 만들고, real, aimag, abs, conjg로 값을 풀어내며, 평면에서의 회전에는 극형식을 사용해요.",
   "concept:kinds:name": "종류",
-  "concept:kinds:blurb": "Fortran의 숫자 타입은 각각 여러 종류가 있어요. iso_fortran_env로 종류의 이름을 정하거나 selected_int_kind와 selected_real_kind로 종류를 고르고, huge, tiny, epsilon으로 한계를 확인한 뒤 연산이 넘치기 전에 미리 점검해요."
+  "concept:kinds:blurb": "Fortran의 숫자 타입은 각각 여러 종류가 있어요. iso_fortran_env로 종류의 이름을 정하거나 selected_int_kind와 selected_real_kind로 종류를 고르고, huge, tiny, epsilon으로 한계를 확인한 뒤 연산이 넘치기 전에 미리 점검해요.",
+  "concept:randomness:name": "무작위성",
+  "concept:randomness:blurb": "Fortran의 random_number 서브루틴은 균일한 무작위 실수를 제공하니까, 이를 다른 범위로 조정하고, 무작위 정수와 선택으로 바꾸고, 배열을 섞고, random_seed로 시드를 설정할 수 있어요."
 }

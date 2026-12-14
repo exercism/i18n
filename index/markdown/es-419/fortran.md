@@ -327,6 +327,11 @@ This page is generated from [the index](../../json/es-419/fortran.json) by `scri
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/es-419/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/es-419/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
 
+### Randomness (Aleatoriedad)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/es-419/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/about.md)): [Latest](../../../locales/es-419/content/3c/c4/984385342e05c3b63067ff1464b6859e78b3.md)
+
 ### Recursion (Recursión)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/es-419/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)

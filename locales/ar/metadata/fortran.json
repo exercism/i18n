@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "الأعداد المركبة",
   "concept:complex-numbers:blurb": "توفّر Fortran نوعًا مدمجًا للأعداد المركبة: صرّح عنه باستخدام `kind`، وأنشئ القيم باستخدام `cmplx`، وفكّكها باستخدام `real` و`aimag` و`abs` و`conjg`، واستخدم الصيغة القطبية للدوران في المستوي.",
   "concept:kinds:name": "الأنماط",
-  "concept:kinds:blurb": "يأتي كل نوع عدد في Fortran بعدة أنماط: سمِّها باستخدام `iso_fortran_env` أو اخترها باستخدام `selected_int_kind` و`selected_real_kind`، واعرف حدودها باستخدام `huge` و`tiny` و`epsilon`، وتحقّق من عدم تجاوز العملية لحدودها."
+  "concept:kinds:blurb": "يأتي كل نوع عدد في Fortran بعدة أنماط: سمِّها باستخدام `iso_fortran_env` أو اخترها باستخدام `selected_int_kind` و`selected_real_kind`، واعرف حدودها باستخدام `huge` و`tiny` و`epsilon`، وتحقّق من عدم تجاوز العملية لحدودها.",
+  "concept:randomness:name": "العشوائية",
+  "concept:randomness:blurb": "يمنحك الإجراء الفرعي `random_number` في Fortran أعدادًا حقيقية عشوائية موزعة بانتظام: يمكنك تحجيمها إلى نطاقات أخرى، وتحويلها إلى أعداد صحيحة واختيارات عشوائية، وخلط المصفوفات، وضبط البذرة باستخدام `random_seed`."
 }

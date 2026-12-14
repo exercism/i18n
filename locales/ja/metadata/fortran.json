@@ -205,5 +205,7 @@
   "concept:complex-numbers:name": "複素数",
   "concept:complex-numbers:blurb": "Fortranには組み込みの複素数型があります。宣言するときはkindで種類を指定し、値はcmplxで作り、real、aimag、abs、conjgで取り出せます。平面内の回転には極形式を使います。",
   "concept:kinds:name": "種別",
-  "concept:kinds:blurb": "Fortranの各数値型には複数の種別があり、`iso_fortran_env`で名前を付けるか、`selected_int_kind`と`selected_real_kind`で選び、`huge`、`tiny`、`epsilon`で限界を調べ、演算がオーバーフローする前に確認します。"
+  "concept:kinds:blurb": "Fortranの各数値型には複数の種別があり、`iso_fortran_env`で名前を付けるか、`selected_int_kind`と`selected_real_kind`で選び、`huge`、`tiny`、`epsilon`で限界を調べ、演算がオーバーフローする前に確認します。",
+  "concept:randomness:name": "乱数",
+  "concept:randomness:blurb": "Fortranの`random_number`サブルーチンを使うと一様乱数の実数値が得られ、別の範囲への拡大、ランダムな整数や選択への変換、配列のシャッフル、`random_seed`によるシードの設定ができます。"
 }
