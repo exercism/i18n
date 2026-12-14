@@ -402,7 +402,8 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 ### Basics (Fundamentos)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/es-ES/content/54/c0/24c7b84271f3756b6fd14e7cbe49b99f9cad.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/es-ES/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/basics/about.md)): [Latest](../../../locales/es-ES/content/4c/0a/c9177257475323f9e65db35ec58dd9c23d48.md)
+  - [`94b364cdab`](../../../locales/es-ES/content/94/b3/64cdabc42a4a691fce639f58a8ab3a68ead1.md)
 
 ### Bitwise Operations (Operaciones bit a bit)
 
@@ -426,13 +427,16 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 
 ### Equality (Igualdad)
 
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/es-ES/content/40/09/5bd11cfa694fc8cf0db6b77028eb3da1d451.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/about.md)): [Latest](../../../locales/es-ES/content/a3/c2/fc661100877a8c74460fef1fb0b13384867d.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/introduction.md)): [Latest](../../../locales/es-ES/content/4b/fb/2df7f7ce71e100fefa80deb99dcc84487264.md)
+  - [`40095bd11c`](../../../locales/es-ES/content/40/09/5bd11cfa694fc8cf0db6b77028eb3da1d451.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/equality/about.md)): [Latest](../../../locales/es-ES/content/73/86/83d003bfad1a9ed38c160cd633fd2e44e1de.md)
+  - [`a3c2fc6611`](../../../locales/es-ES/content/a3/c2/fc661100877a8c74460fef1fb0b13384867d.md)
 
 ### Errors (Errores)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/es-ES/content/75/20/7a09cf32f01f437b26cb622a91530a35d060.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/errors/about.md)): [Latest](../../../locales/es-ES/content/de/c0/8702b16cddb686e80fb19955099fecfd50be.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/errors/about.md)): [Latest](../../../locales/es-ES/content/07/81/c8ab63f4884484cc29f82058ea67d5498fdf.md)
+  - [`dec08702b1`](../../../locales/es-ES/content/de/c0/8702b16cddb686e80fb19955099fecfd50be.md)
 
 ### Hash Tables (Tablas hash)
 
@@ -458,7 +462,8 @@ This page is generated from [the index](../../json/es-ES/scheme.json) by `script
 ### Lists (Listas)
 
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-ES/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-ES/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-ES/content/6e/6d/3fa097a7fe2f92d7350701e88592bcd5e22e.md)
+  - [`6f61ee6b0f`](../../../locales/es-ES/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
 
 ### Macros
 
