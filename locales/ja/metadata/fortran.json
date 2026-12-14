@@ -209,5 +209,7 @@
   "concept:randomness:name": "乱数",
   "concept:randomness:blurb": "Fortranの`random_number`サブルーチンを使うと一様乱数の実数値が得られ、別の範囲への拡大、ランダムな整数や選択への変換、配列のシャッフル、`random_seed`によるシードの設定ができます。",
   "concept:file-io:name": "ファイル入出力",
-  "concept:file-io:blurb": "Fortranでファイルを読み書きするときは、`newunit`で開閉し、書式を指定して行を読み書きし、`iostat`でエラーやファイルの終わりを検出し、`inquire`でファイルの情報を調べます。"
+  "concept:file-io:blurb": "Fortranでファイルを読み書きするときは、`newunit`で開閉し、書式を指定して行を読み書きし、`iostat`でエラーやファイルの終わりを検出し、`inquire`でファイルの情報を調べます。",
+  "concept:procedure-arguments:name": "手続き引数",
+  "concept:procedure-arguments:blurb": "Fortranで手続きを引数として渡すときには、インターフェースブロック、抽象インターフェース、`procedure`宣言を使い、1つの手続きで条件に合う任意の関数を適用できるようにします。"
 }

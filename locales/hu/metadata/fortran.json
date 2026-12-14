@@ -209,5 +209,7 @@
   "concept:randomness:name": "Véletlenszerűség",
   "concept:randomness:blurb": "A Fortran random_number szubrutinja egyenletes eloszlású valós véletlenszámokat ad: skálázd át őket más tartományokra, alakítsd őket véletlen egész számokká és véletlenszerű választásokká, keverd meg a tömböket, majd a random_seed segítségével állítsd be a magot.",
   "concept:file-io:name": "Fájl I/O",
-  "concept:file-io:blurb": "Fájlok olvasása és írása Fortranban: fájlok megnyitása és bezárása a `newunit` kulcsszóval, sorok olvasása és írása formátumokkal, hibák és a fájl végének észlelése az `iostat` kulcsszóval, valamint fájlok lekérdezése az `inquire` kulcsszóval."
+  "concept:file-io:blurb": "Fájlok olvasása és írása Fortranban: fájlok megnyitása és bezárása a `newunit` kulcsszóval, sorok olvasása és írása formátumokkal, hibák és a fájl végének észlelése az `iostat` kulcsszóval, valamint fájlok lekérdezése az `inquire` kulcsszóval.",
+  "concept:procedure-arguments:name": "Eljárásargumentumok",
+  "concept:procedure-arguments:blurb": "Eljárások átadása argumentumként Fortranban: interfészblokkok, absztrakt interfészek és az eljárásdeklaráció, hogy egyetlen eljárás bármelyik illeszkedő függvényt alkalmazhassa."
 }

@@ -209,5 +209,7 @@
   "concept:randomness:name": "Aleatoriedad",
   "concept:randomness:blurb": "La subrutina random_number de Fortran produce números reales aleatorios con distribución uniforme: escálalos a otros rangos, conviértelos en enteros y en selecciones aleatorias, mezcla arrays y define la semilla con random_seed.",
   "concept:file-io:name": "Entrada y salida de archivos",
-  "concept:file-io:blurb": "Lectura y escritura de archivos en Fortran: abrir y cerrar con newunit, leer y escribir líneas con formatos, detectar errores y el final de un archivo con iostat, y consultar información sobre los archivos con inquire."
+  "concept:file-io:blurb": "Lectura y escritura de archivos en Fortran: abrir y cerrar con newunit, leer y escribir líneas con formatos, detectar errores y el final de un archivo con iostat, y consultar información sobre los archivos con inquire.",
+  "concept:procedure-arguments:name": "Argumentos de procedimientos",
+  "concept:procedure-arguments:blurb": "Pasar procedimientos como argumentos en Fortran: bloques de interfaz, interfaces abstractas y la declaración de procedimiento, para que un procedimiento pueda aplicar cualquier función que encaje."
 }

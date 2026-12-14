@@ -362,6 +362,11 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/hu/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/hu/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
 
+### Procedure Arguments (Eljárásargumentumok)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/introduction.md)): [Latest](../../../locales/hu/content/7e/53/bd256db490d0c414e887de245ec87ed6c413.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/about.md)): [Latest](../../../locales/hu/content/4b/1d/8e5ff11ac5651aedd9cffc49c772cd8eab9a.md)
+
 ### Randomness (Véletlenszerűség)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/hu/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)

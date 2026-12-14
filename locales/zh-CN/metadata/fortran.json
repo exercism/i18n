@@ -209,5 +209,7 @@
   "concept:randomness:name": "随机性",
   "concept:randomness:blurb": "Fortran 的 random_number 子程序会给出均匀分布的随机实数：把它们缩放到其他范围，转换成随机整数和随机选择，打乱数组，并用 random_seed 设置种子。",
   "concept:file-io:name": "文件 I/O",
-  "concept:file-io:blurb": "在 Fortran 中读写文件：用 newunit 打开和关闭文件，按格式读写每一行，用 iostat 检测错误和文件末尾，并用 inquire 查询文件信息。"
+  "concept:file-io:blurb": "在 Fortran 中读写文件：用 newunit 打开和关闭文件，按格式读写每一行，用 iostat 检测错误和文件末尾，并用 inquire 查询文件信息。",
+  "concept:procedure-arguments:name": "过程参数",
+  "concept:procedure-arguments:blurb": "在 Fortran 中把过程作为实参传递：接口块、抽象接口和过程声明，让同一个过程可以套用任何符合条件的函数。"
 }

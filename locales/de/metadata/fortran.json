@@ -209,5 +209,7 @@
   "concept:randomness:name": "Zufälligkeit",
   "concept:randomness:blurb": "Die Fortran-Subroutine random_number liefert gleichverteilte reelle Zufallszahlen: Skaliere sie auf andere Bereiche, erzeuge daraus zufällige Ganzzahlen und Auswahlen, mische Arrays und setze den Startwert mit random_seed.",
   "concept:file-io:name": "Datei-Ein-/Ausgabe",
-  "concept:file-io:blurb": "Dateien in Fortran lesen und schreiben: Mit newunit öffnen und schließen, Zeilen mit Formatangaben lesen und schreiben, Fehler und das Dateiende mit iostat erkennen und mit inquire Informationen zu Dateien abfragen."
+  "concept:file-io:blurb": "Dateien in Fortran lesen und schreiben: Mit newunit öffnen und schließen, Zeilen mit Formatangaben lesen und schreiben, Fehler und das Dateiende mit iostat erkennen und mit inquire Informationen zu Dateien abfragen.",
+  "concept:procedure-arguments:name": "Prozedurargumente",
+  "concept:procedure-arguments:blurb": "Prozeduren als Argumente in Fortran: Interface-Blöcke, abstrakte Interfaces und die procedure-Deklaration, damit eine Prozedur jede passende Funktion anwenden kann."
 }
