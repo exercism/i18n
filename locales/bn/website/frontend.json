@@ -3249,7 +3249,11 @@
     "pagination.label": "নিষ্ক্রিয় ব্যবহারকারীদের তালিকার পৃষ্ঠাগুলো",
     "pagination.previous": "পূর্ববর্তী",
     "pagination.next": "পরবর্তী",
-    "pagination.pageOf": "মোট {{total}} পৃষ্ঠার মধ্যে {{current}} নম্বর পৃষ্ঠা"
+    "pagination.pageOf": "মোট {{total}} পৃষ্ঠার মধ্যে {{current}} নম্বর পৃষ্ঠা",
+    "disabledUsers.noMatches": "আপনার অনুসন্ধানের সাথে কোনো নিষ্ক্রিয় ব্যবহারকারী মেলে না।",
+    "search.label": "হ্যান্ডেল বা নাম দিয়ে নিষ্ক্রিয় ব্যবহারকারী খুঁজুন",
+    "search.placeholder": "হ্যান্ডেল বা নাম দিয়ে খুঁজুন",
+    "search.submit": "খুঁজুন"
   },
   "components/moderation/UserCard.tsx": {
     "inPurgatory": "পার্গেটারিতে",

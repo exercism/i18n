@@ -2931,7 +2931,11 @@
     "recentActions.empty": "아직 조치가 없어요.",
     "recentActions.when": "일시",
     "recentActions.by": "수행자",
-    "recentActions.action": "조치"
+    "recentActions.action": "조치",
+    "disabledUsers.noMatches": "검색어와 일치하는 비활성화된 사용자가 없어요.",
+    "search.label": "핸들 또는 이름으로 비활성화된 사용자 검색",
+    "search.placeholder": "핸들 또는 이름으로 검색",
+    "search.submit": "검색"
   },
   "utils/forum/api.ts": {
     "tooFast": "너무 빨라요. 잠시 기다렸다가 다시 시도해 주세요."

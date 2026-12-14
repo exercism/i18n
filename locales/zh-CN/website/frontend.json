@@ -2799,7 +2799,11 @@
     "recentActions.empty": "暂无操作。",
     "recentActions.when": "时间",
     "recentActions.by": "操作者",
-    "recentActions.action": "操作"
+    "recentActions.action": "操作",
+    "disabledUsers.noMatches": "没有符合搜索条件的已禁用用户。",
+    "search.label": "按用户名或姓名搜索已禁用用户",
+    "search.placeholder": "按用户名或姓名搜索",
+    "search.submit": "搜索"
   },
   "utils/forum/api.ts": {
     "tooFast": "你操作得太快了。请稍等片刻再试一次。"

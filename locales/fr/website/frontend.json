@@ -3152,7 +3152,11 @@
     "recentActions.empty": "Aucune action pour le moment.",
     "recentActions.when": "Quand",
     "recentActions.by": "Par",
-    "recentActions.action": "Action"
+    "recentActions.action": "Action",
+    "disabledUsers.noMatches": "Aucun utilisateur désactivé ne correspond à ta recherche.",
+    "search.label": "Rechercher des utilisateurs désactivés par nom d'utilisateur ou par nom",
+    "search.placeholder": "Rechercher par nom d'utilisateur ou par nom",
+    "search.submit": "Rechercher"
   },
   "utils/forum/api.ts": {
     "tooFast": "Tu vas trop vite. Patiente un peu et réessaie."

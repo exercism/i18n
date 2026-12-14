@@ -3302,7 +3302,11 @@
     "recentActions.empty": "لا توجد إجراءات بعد.",
     "recentActions.when": "الوقت",
     "recentActions.by": "بواسطة",
-    "recentActions.action": "الإجراء"
+    "recentActions.action": "الإجراء",
+    "disabledUsers.noMatches": "لا يوجد مستخدمون معطّلون يطابقون بحثك.",
+    "search.label": "ابحث عن المستخدمين المعطّلين باسم المستخدم أو الاسم",
+    "search.placeholder": "ابحث باسم المستخدم أو الاسم",
+    "search.submit": "بحث"
   },
   "utils/forum/api.ts": {
     "tooFast": "لقد أسرعتَ كثيرًا. انتظر قليلًا ثم حاول مرة أخرى."

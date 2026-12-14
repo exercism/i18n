@@ -2939,7 +2939,11 @@
     "recentActions.empty": "Ainda não há ações.",
     "recentActions.when": "Quando",
     "recentActions.by": "Por",
-    "recentActions.action": "Ação"
+    "recentActions.action": "Ação",
+    "disabledUsers.noMatches": "Não há utilizadores desativados que correspondam à tua pesquisa.",
+    "search.label": "Pesquisa utilizadores desativados por nome de utilizador ou por nome",
+    "search.placeholder": "Pesquisa por nome de utilizador ou por nome",
+    "search.submit": "Pesquisar"
   },
   "utils/forum/api.ts": {
     "tooFast": "Foste demasiado rápido. Espera um pouco e tenta novamente."

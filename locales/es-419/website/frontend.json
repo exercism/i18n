@@ -3061,7 +3061,11 @@
     "recentActions.empty": "Todavía no hay acciones.",
     "recentActions.when": "Cuándo",
     "recentActions.by": "Por",
-    "recentActions.action": "Acción"
+    "recentActions.action": "Acción",
+    "disabledUsers.noMatches": "Ningún usuario deshabilitado coincide con tu búsqueda.",
+    "search.label": "Busca usuarios deshabilitados por handle o nombre",
+    "search.placeholder": "Busca por handle o nombre",
+    "search.submit": "Buscar"
   },
   "utils/forum/api.ts": {
     "tooFast": "Has ido demasiado rápido. Espera un poco y vuelve a intentarlo."

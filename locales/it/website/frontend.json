@@ -3005,7 +3005,11 @@
     "recentActions.empty": "Ancora nessuna azione.",
     "recentActions.when": "Quando",
     "recentActions.by": "Da",
-    "recentActions.action": "Azione"
+    "recentActions.action": "Azione",
+    "disabledUsers.noMatches": "Nessun utente disabilitato corrisponde alla tua ricerca.",
+    "search.label": "Cerca utenti disabilitati per handle o nome",
+    "search.placeholder": "Cerca per handle o nome",
+    "search.submit": "Cerca"
   },
   "utils/forum/api.ts": {
     "tooFast": "Sei andato troppo veloce. Aspetta un momento e riprova."

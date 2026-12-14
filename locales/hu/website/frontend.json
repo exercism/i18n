@@ -3068,7 +3068,11 @@
     "recentActions.empty": "Még nincs művelet.",
     "recentActions.when": "Mikor",
     "recentActions.by": "Ki",
-    "recentActions.action": "Művelet"
+    "recentActions.action": "Művelet",
+    "disabledUsers.noMatches": "Nincs a keresésednek megfelelő letiltott felhasználó.",
+    "search.label": "Letiltott felhasználók keresése felhasználónév vagy név alapján",
+    "search.placeholder": "Keresés felhasználónév vagy név alapján",
+    "search.submit": "Keresés"
   },
   "utils/forum/api.ts": {
     "tooFast": "Túl gyorsan haladtál. Várj egy kicsit, és próbáld újra."

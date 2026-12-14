@@ -3091,7 +3091,11 @@
     "recentActions.empty": "Δεν υπάρχουν ενέργειες ακόμα.",
     "recentActions.when": "Πότε",
     "recentActions.by": "Από",
-    "recentActions.action": "Ενέργεια"
+    "recentActions.action": "Ενέργεια",
+    "disabledUsers.noMatches": "Κανένας απενεργοποιημένος χρήστης δεν ταιριάζει με την αναζήτησή σου.",
+    "search.label": "Αναζήτηση απενεργοποιημένων χρηστών με όνομα χρήστη ή όνομα",
+    "search.placeholder": "Αναζήτηση με όνομα χρήστη ή όνομα",
+    "search.submit": "Αναζήτηση"
   },
   "utils/forum/api.ts": {
     "tooFast": "Πήγες πολύ γρήγορα. Περίμενε λίγο και δοκίμασε ξανά."

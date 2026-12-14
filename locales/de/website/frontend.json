@@ -3376,7 +3376,11 @@
     "recentActions.empty": "Noch keine Aktionen.",
     "recentActions.when": "Wann",
     "recentActions.by": "Von",
-    "recentActions.action": "Aktion"
+    "recentActions.action": "Aktion",
+    "disabledUsers.noMatches": "Keine deaktivierten Nutzer passen zu deiner Suche.",
+    "search.label": "Deaktivierte Nutzer nach Handle oder Name durchsuchen",
+    "search.placeholder": "Nach Handle oder Name suchen",
+    "search.submit": "Suchen"
   },
   "utils/forum/api.ts": {
     "tooFast": "Du warst zu schnell. Warte bitte einen Moment und versuch es dann noch einmal."

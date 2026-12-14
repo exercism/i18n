@@ -3085,7 +3085,11 @@
     "recentActions.empty": "Дій ще немає.",
     "recentActions.when": "Коли",
     "recentActions.by": "Хто",
-    "recentActions.action": "Дія"
+    "recentActions.action": "Дія",
+    "disabledUsers.noMatches": "Немає вимкнених користувачів, які відповідають пошуку.",
+    "search.label": "Пошук вимкнених користувачів за нікнеймом або іменем",
+    "search.placeholder": "Пошук за нікнеймом або іменем",
+    "search.submit": "Пошук"
   },
   "utils/forum/api.ts": {
     "tooFast": "Занадто швидко. Будь ласка, трохи зачекайте і спробуйте ще раз."

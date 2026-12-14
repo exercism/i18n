@@ -2855,7 +2855,11 @@
     "recentActions.empty": "尚無任何操作。",
     "recentActions.when": "時間",
     "recentActions.by": "操作者",
-    "recentActions.action": "操作"
+    "recentActions.action": "操作",
+    "disabledUsers.noMatches": "沒有符合你搜尋條件的已停用使用者。",
+    "search.label": "依帳號或姓名搜尋已停用使用者",
+    "search.placeholder": "依帳號或姓名搜尋",
+    "search.submit": "搜尋"
   },
   "utils/forum/api.ts": {
     "tooFast": "你動作太快了。請稍等一下再試一次。"

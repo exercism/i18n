@@ -2984,7 +2984,11 @@
     "pagination.label": "صفحه‌های کاربران غیرفعال",
     "pagination.previous": "قبلی",
     "pagination.next": "بعدی",
-    "pagination.pageOf": "صفحه‌ی {{current}} از {{total}}"
+    "pagination.pageOf": "صفحه‌ی {{current}} از {{total}}",
+    "disabledUsers.noMatches": "هیچ کاربر غیرفعالی با جستجوی شما مطابقت ندارد.",
+    "search.label": "جستجوی کاربران غیرفعال بر اساس نام کاربری یا اسم",
+    "search.placeholder": "جستجو بر اساس نام کاربری یا اسم",
+    "search.submit": "جستجو"
   },
   "utils/forum/api.ts": {
     "tooFast": "بسیار سریع پیش رفتید. کمی صبر کنید و دوباره امتحان کنید."

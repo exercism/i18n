@@ -2799,7 +2799,11 @@
     "recentActions.empty": "操作はまだありません。",
     "recentActions.when": "日時",
     "recentActions.by": "実行者",
-    "recentActions.action": "操作"
+    "recentActions.action": "操作",
+    "disabledUsers.noMatches": "検索に一致する無効化されたユーザーはいません。",
+    "search.label": "ハンドルまたは名前で無効化されたユーザーを検索",
+    "search.placeholder": "ハンドルまたは名前で検索",
+    "search.submit": "検索"
   },
   "utils/forum/api.ts": {
     "tooFast": "操作が速すぎます。少し待ってから、もう一度お試しください。"

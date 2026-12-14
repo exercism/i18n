@@ -2869,7 +2869,11 @@
     "recentActions.empty": "अभी कोई कार्रवाई नहीं हुई।",
     "recentActions.when": "कब",
     "recentActions.by": "किसने",
-    "recentActions.action": "कार्रवाई"
+    "recentActions.action": "कार्रवाई",
+    "disabledUsers.noMatches": "आपकी खोज से मेल खाने वाला कोई अक्षम उपयोगकर्ता नहीं है।",
+    "search.label": "अक्षम उपयोगकर्ताओं को हैंडल या नाम से खोजें",
+    "search.placeholder": "हैंडल या नाम से खोजें",
+    "search.submit": "खोजें"
   },
   "utils/forum/api.ts": {
     "tooFast": "आप बहुत तेज़ चले गए। कृपया थोड़ी देर रुककर फिर कोशिश करें।"
