@@ -690,7 +690,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 ### Lasagna Master (Maestro di lasagna)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/instructions.md)): [Latest](../../../locales/it/content/f0/91/c4f2d60a49fbb76a42e8520fb0a2d037f80a.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/it/content/d7/6c/37d4997886b7c88f2688697d7ddb86dd06e5.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/it/content/a2/45/f6a01c0c0925f897fe32ca45bec8b9417a19.md)
+  - [`d76c37d499`](../../../locales/it/content/d7/6c/37d4997886b7c88f2688697d7ddb86dd06e5.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/hints.md)): [Latest](../../../locales/it/content/f8/87/46d31da7fdc3eb9f97c86879969dd052dc15.md)
 
 ### Logs, Logs, Logs! (Log, log, log!)
@@ -714,8 +715,10 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 ### Pipeline Filter (Filtro di pipeline)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/instructions.md)): [Latest](../../../locales/it/content/b1/0d/a4ff5a60a6b136ec9ecf20b9b4fc97530724.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/introduction.md)): [Latest](../../../locales/it/content/01/3d/cc48b11376ef5ebf59d8e2ad93b405e60c84.md)
-- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/hints.md)): [Latest](../../../locales/it/content/cc/8d/f2b84dd658dcee70c082fcddd18763108ed5.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/introduction.md)): [Latest](../../../locales/it/content/10/27/0011dc2ed74c0535ed247b7848ac206402f9.md)
+  - [`013dcc48b1`](../../../locales/it/content/01/3d/cc48b11376ef5ebf59d8e2ad93b405e60c84.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/hints.md)): [Latest](../../../locales/it/content/1f/3a/a7c001875cef8fd1f4ce379f69fb67531aa2.md)
+  - [`cc8df2b84d`](../../../locales/it/content/cc/8d/f2b84dd658dcee70c082fcddd18763108ed5.md)
 
 ### Poetry Club Door Policy (Regole d'ingresso del club di poesia)
 
@@ -815,8 +818,10 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 
 ### Closures (Closure)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/introduction.md)): [Latest](../../../locales/it/content/93/1e/f14eec865989b8ff468b0c8aba7c1c5a6e49.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/about.md)): [Latest](../../../locales/it/content/1c/56/0e5fe6936af0f109086200bfc70e90c1cb32.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/introduction.md)): [Latest](../../../locales/it/content/8c/bf/e368a11b96b524eade09e7eb3b4ac7f4344f.md)
+  - [`931ef14eec`](../../../locales/it/content/93/1e/f14eec865989b8ff468b0c8aba7c1c5a6e49.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/closures/about.md)): [Latest](../../../locales/it/content/29/7d/f564bf6404c6da3be4cf13576fe7a881fa15.md)
+  - [`1c560e5fe6`](../../../locales/it/content/1c/56/0e5fe6936af0f109086200bfc70e90c1cb32.md)
 
 ### Conditionals (Condizionali)
 
@@ -973,7 +978,8 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 
 ### Testing on the MoonScript track (Testare sul track MoonScript)
 
-- `TESTS.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/it/content/21/5d/962f62f9719b8e776552fb7727da9f942317.md)
+- `TESTS.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/it/content/fc/5d/331d7d853d32f161049f4a94728f8eaaf3f8.md)
+  - [`215d962f62`](../../../locales/it/content/21/5d/962f62f9719b8e776552fb7727da9f942317.md)
   - [`189adea153`](../../../locales/it/content/18/9a/dea153d81f99fa6156343b04ebe932c0a3aa.md)
   - [`bec9502b89`](../../../locales/it/content/be/c9/502b8987111c0315223e21e299485767937f.md)
 
@@ -991,6 +997,7 @@ This page is generated from [the index](../../json/it/moonscript.json) by `scrip
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/it/content/a4/98/98b5dac54ef7270849dd4855255854609d8c.md)
+- `tests.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/it/content/cd/86/583f095c63c21f7428690786e0cd5988d841.md)
+  - [`a49898b5da`](../../../locales/it/content/a4/98/98b5dac54ef7270849dd4855255854609d8c.md)
   - [`5e988f41be`](../../../locales/it/content/5e/98/8f41be017e40f836e1b1384aee2b1414534d.md)
   - [`1f197bf7fc`](../../../locales/it/content/1f/19/7bf7fc362ce77b023b134ec9d0b7d18a16e0.md)
