@@ -3101,7 +3101,8 @@
     "watchThisThread": "Diesen Thread beobachten",
     "watchingThread": "Thread wird beobachtet",
     "tipWatching": "Du beobachtest diesen Thread. Klick, um ihn nicht mehr zu beobachten.",
-    "tipNotWatching": "Du beobachtest diesen Thread nicht. Klick, um ihn zu beobachten."
+    "tipNotWatching": "Du beobachtest diesen Thread nicht. Klick, um ihn zu beobachten.",
+    "noLongerWatching": "Du beobachtest nicht mehr"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Keine E-Mails mehr zu diesem Thread?",
@@ -3139,7 +3140,12 @@
     "area.watching": "Bereich wird beobachtet",
     "area.tipWatching": "Du beobachtest diesen Bereich. Klick, um ihn nicht mehr zu beobachten.",
     "area.tipNotWatching": "Du beobachtest diesen Bereich nicht. Klick, um ihn zu beobachten.",
-    "area.tipWatchingParent": "Du beobachtest jeden Bereich von {{category}}"
+    "area.tipWatchingParent": "Du beobachtest jeden Bereich von {{category}}",
+    "watch": "„{{name}}“ beobachten",
+    "watching": "Du beobachtest „{{name}}“",
+    "noLongerWatching": "Du beobachtest „{{name}}“ nicht mehr",
+    "unwatch": "„{{name}}“ nicht mehr beobachten",
+    "tipWatchingWithin": "Du beobachtest alle Inhalte in „{{name}}“"
   },
   "components/forum/search/SearchModal.tsx": {
     "close": "Schließen",

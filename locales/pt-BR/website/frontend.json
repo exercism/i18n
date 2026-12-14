@@ -3434,7 +3434,8 @@
     "watchThisThread": "Acompanhar este tópico",
     "watchingThread": "Acompanhando o tópico",
     "tipWatching": "Você está acompanhando este tópico. Clique para deixar de acompanhar.",
-    "tipNotWatching": "Você não está acompanhando este tópico. Clique para acompanhar."
+    "tipNotWatching": "Você não está acompanhando este tópico. Clique para acompanhar.",
+    "noLongerWatching": "Não está mais acompanhando"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Parar de receber e-mails sobre este tópico?",
@@ -3472,7 +3473,12 @@
     "area.watching": "Acompanhando a área",
     "area.tipWatching": "Você está acompanhando esta área. Clique para deixar de acompanhar.",
     "area.tipNotWatching": "Você não está acompanhando esta área. Clique para acompanhar.",
-    "area.tipWatchingParent": "Você está acompanhando todas as áreas de {{category}}"
+    "area.tipWatchingParent": "Você está acompanhando todas as áreas de {{category}}",
+    "watch": "Acompanhar “{{name}}”",
+    "watching": "Acompanhando “{{name}}”",
+    "noLongerWatching": "Não está mais acompanhando “{{name}}”",
+    "unwatch": "Deixar de acompanhar “{{name}}”",
+    "tipWatchingWithin": "Você está acompanhando tudo em “{{name}}”"
   },
   "components/forum/search/FilterFields.tsx": {
     "loadingFilters": "Carregando os filtros",

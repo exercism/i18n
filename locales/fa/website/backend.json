@@ -1160,7 +1160,7 @@
     "email_on_student_replied_to_discussion_notification": "وقتی دانش‌آموزی به بحثی که من مربی‌گری می‌کنم پاسخ می‌دهد، به من ایمیل بزنید",
     "email_on_student_finished_discussion_notification": "وقتی دانش‌آموزی بحثی را که من مربی‌گری می‌کنم تمام می‌کند، به من ایمیل بزنید",
     "email_on_student_added_iteration_notification": "وقتی دانش‌آموزی نسخه‌ای به راه‌حلی که من مربی‌گری می‌کنم اضافه می‌کند، به من ایمیل بزنید",
-    "email_on_forum_thread_notification": "درباره‌ی موضوع‌های جدید در دسته‌های انجمنی که دنبال می‌کنم برایم ایمیل بفرستید",
+    "email_on_forum_thread_notification": "درباره‌ی موضوع‌های جدید در بخش‌هایی از انجمن که دنبال می‌کنم برایم ایمیل بفرستید",
     "email_on_forum_post_notification": "درباره‌ی پست‌های جدید در موضوع‌های انجمنی که دنبال می‌کنم برایم ایمیل بفرستید",
     "email_on_forum_mention_notification": "وقتی کسی در انجمن به من اشاره می‌کند برایم ایمیل بفرستید",
     "email_on_conversation_message_notification": "وقتی کسی برایم پیام خصوصی می‌فرستد، برایم ایمیل بفرستید"
@@ -4219,7 +4219,7 @@
       "reply_markdown": "[در Exercism بخوانید و پاسخ دهید](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "تاپیک جدید در دسته‌ای که دنبال می‌کنید.",
+      "title": "تاپیک جدید در «%{watched_name}».",
       "subject": "%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در %{category_name} شروع کرد",
       "intro": "@%{author_handle} تاپیک تازه‌ای با عنوان «%{thread_title}» در دسته‌ی «%{category_name}» شروع کرد.",
       "why": "این ایمیل را دریافت می‌کنید چون «%{category_name}» را در انجمن دنبال می‌کنید. برای هر تاپیک جدید در آن، یک ایمیل برایتان می‌فرستیم."

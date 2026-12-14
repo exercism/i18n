@@ -3453,7 +3453,12 @@
     "area.tipWatching": "أنت تتابع هذا القسم. انقر لإلغاء المتابعة.",
     "area.tipNotWatching": "أنت لا تتابع هذا القسم. انقر للمتابعة.",
     "area.tipWatchingParent": "أنت تتابع كل الأقسام في {{category}}",
-    "category.label": "تابع هذه الفئة"
+    "category.label": "تابع هذه الفئة",
+    "watch": "تابع “{{name}}”",
+    "watching": "تتابع “{{name}}”",
+    "noLongerWatching": "لم تعد تتابع “{{name}}”",
+    "unwatch": "أوقف متابعة “{{name}}”",
+    "tipWatchingWithin": "أنت تتابع كل ما في “{{name}}”"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "تسجيل الدخول",
@@ -3853,7 +3858,8 @@
     "watchThisThread": "تابع هذا الموضوع",
     "watchingThread": "متابعة الموضوع",
     "tipWatching": "أنت تتابع هذا الموضوع. اضغط لإلغاء المتابعة.",
-    "tipNotWatching": "أنت لا تتابع هذا الموضوع. اضغط للمتابعة."
+    "tipNotWatching": "أنت لا تتابع هذا الموضوع. اضغط للمتابعة.",
+    "noLongerWatching": "لم تعد تتابع"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "إيقاف رسائل البريد الإلكتروني عن هذا الموضوع؟",

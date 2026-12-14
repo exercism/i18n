@@ -2912,7 +2912,12 @@
     "area.tipWatching": "你正在关注这个区域。点击取消关注。",
     "area.tipNotWatching": "你还没有关注这个区域。点击关注。",
     "area.tipWatchingParent": "你正在关注 {{category}} 的所有区域",
-    "category.label": "关注此分类"
+    "category.label": "关注此分类",
+    "watch": "关注“{{name}}”",
+    "watching": "正在关注“{{name}}”",
+    "noLongerWatching": "不再关注“{{name}}”",
+    "unwatch": "取消关注“{{name}}”",
+    "tipWatchingWithin": "你正在关注整个“{{name}}”"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "登录",
@@ -3252,7 +3257,8 @@
     "watchThisThread": "关注这个话题",
     "watchingThread": "正在关注话题",
     "tipWatching": "你正在关注这个话题。点击取消关注。",
-    "tipNotWatching": "你还没有关注这个话题。点击关注。"
+    "tipNotWatching": "你还没有关注这个话题。点击关注。",
+    "noLongerWatching": "不再关注"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "停止接收这个话题的邮件？",

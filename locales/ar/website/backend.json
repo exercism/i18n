@@ -4706,9 +4706,9 @@
       "reply_markdown": "[اقرأ الرسالة وردّ عليها على Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "موضوع جديد في قسم تتابعه.",
+      "title": "موضوع جديد في «%{watched_name}».",
       "subject": "%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في %{category_name}",
-      "intro": "@%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في قسم «%{category_name}».",
+      "intro": "@%{author_handle} بدأ موضوعًا جديدًا بعنوان «%{thread_title}» في «%{category_name}».",
       "why": "تصلك هذه الرسالة لأنك تتابع «%{category_name}» في المنتدى. نرسل إليك رسالة واحدة عن كل موضوع جديد فيه."
     },
     "spoiler_hidden": "(حرق الأحداث مخفي، اعرضه على Exercism)"

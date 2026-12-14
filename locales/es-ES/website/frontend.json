@@ -3306,7 +3306,12 @@
     "area.tipWatching": "Estás siguiendo esta área. Haz clic para dejar de seguirla.",
     "area.tipNotWatching": "No estás siguiendo esta área. Haz clic para seguirla.",
     "area.tipWatchingParent": "Estás siguiendo todas las áreas de {{category}}",
-    "category.label": "Seguir esta categoría"
+    "category.label": "Seguir esta categoría",
+    "watch": "Seguir «{{name}}»",
+    "watching": "Siguiendo «{{name}}»",
+    "noLongerWatching": "Ya no sigues «{{name}}»",
+    "unwatch": "Dejar de seguir «{{name}}»",
+    "tipWatchingWithin": "Estás siguiendo «{{name}}» al completo"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "Inicia sesión",
@@ -3645,7 +3650,8 @@
     "watchThisThread": "Seguir este hilo",
     "watchingThread": "Siguiendo el hilo",
     "tipWatching": "Estás siguiendo este hilo. Haz clic para dejar de seguirlo.",
-    "tipNotWatching": "No estás siguiendo este hilo. Haz clic para seguirlo."
+    "tipNotWatching": "No estás siguiendo este hilo. Haz clic para seguirlo.",
+    "noLongerWatching": "Ya no sigues"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "¿Dejar de recibir correos sobre este hilo?",

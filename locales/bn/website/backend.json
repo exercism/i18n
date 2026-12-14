@@ -303,7 +303,7 @@
     "email_on_student_replied_to_discussion_notification": "আমি যে আলোচনার মেন্টরিং করছি সেখানে কোনো শিক্ষার্থী উত্তর দিলে",
     "email_on_student_finished_discussion_notification": "আমি যে আলোচনার মেন্টরিং করছি তা কোনো শিক্ষার্থী শেষ করলে",
     "email_on_student_added_iteration_notification": "আমি যে সলিউশনের মেন্টরিং করছি সেখানে কোনো শিক্ষার্থী একটি ইটারেশন যোগ করলে",
-    "email_on_forum_thread_notification": "আমি যে ফোরাম ক্যাটাগরিগুলো ফলো করি, সেগুলোর নতুন থ্রেড সম্পর্কে আমাকে ইমেইল করুন",
+    "email_on_forum_thread_notification": "আমি ফোরামের যে অংশগুলো নজরে রাখি, সেগুলোর নতুন থ্রেড সম্পর্কে আমাকে ইমেইল করুন",
     "email_on_forum_post_notification": "আমি যে ফোরাম থ্রেডগুলো ফলো করি, সেগুলোর নতুন পোস্ট সম্পর্কে আমাকে ইমেইল করুন",
     "email_on_forum_mention_notification": "কেউ ফোরামে আমাকে মেনশন করলে আমাকে ইমেইল করুন",
     "email_on_conversation_message_notification": "কেউ আমাকে ব্যক্তিগত বার্তা পাঠালে আমাকে ইমেইল করুন"
@@ -4318,7 +4318,7 @@
       "reply_markdown": "[Exercism-এ পড়ুন ও উত্তর দিন](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "আপনি যে বিভাগটি দেখছেন সেখানে নতুন থ্রেড।",
+      "title": "“%{watched_name}” অংশে নতুন থ্রেড।",
       "subject": "%{author_handle} %{category_name} বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন",
       "intro": "@%{author_handle} “%{category_name}” বিভাগে “%{thread_title}” শিরোনামে নতুন একটি থ্রেড শুরু করেছেন।",
       "why": "আপনি ফোরামে “%{category_name}” দেখেন বলে এই ইমেইলটি পাচ্ছেন। এর মধ্যে নতুন প্রতিটি থ্রেড সম্পর্কে আমরা আপনাকে একবার ইমেইল করি।"

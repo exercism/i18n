@@ -859,7 +859,7 @@
     "email_on_student_replied_to_discussion_notification": "Un apprenant répond à une discussion que je mentore",
     "email_on_student_finished_discussion_notification": "Un apprenant a terminé une discussion que je mentore",
     "email_on_student_added_iteration_notification": "Un apprenant ajoute une itération à une solution que je mentore",
-    "email_on_forum_thread_notification": "Envoie-moi un e-mail quand un nouveau sujet est créé dans les catégories du forum que je suis",
+    "email_on_forum_thread_notification": "Envoie-moi un e-mail au sujet des nouveaux fils dans les parties du forum que je suis",
     "email_on_forum_post_notification": "Envoie-moi un e-mail quand un nouveau message est publié dans les sujets du forum que je suis",
     "email_on_forum_mention_notification": "Envoie-moi un e-mail quand quelqu’un me mentionne sur le forum",
     "email_on_conversation_message_notification": "Recevoir un email quand quelqu'un m'envoie un message privé"
@@ -4469,9 +4469,9 @@
       "reply_markdown": "[Lire et répondre sur Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Un nouveau fil dans une catégorie que tu surveilles.",
+      "title": "Un nouveau fil dans « %{watched_name} ».",
       "subject": "%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans %{category_name}",
-      "intro": "@%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans la catégorie « %{category_name} ».",
+      "intro": "@%{author_handle} a lancé un nouveau fil intitulé « %{thread_title} » dans « %{category_name} ».",
       "why": "Tu reçois cet e-mail parce que tu suis « %{category_name} » sur le forum. On t'envoie un e-mail pour chaque nouveau fil qui y est publié."
     },
     "spoiler_hidden": "(spoiler masqué, consulte-le sur Exercism)"

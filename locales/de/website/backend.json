@@ -2884,7 +2884,7 @@
     "email_on_student_replied_to_discussion_notification": "Schick mir eine E-Mail, wenn ein Schüler auf eine Diskussion antwortet, die ich betreue",
     "email_on_student_finished_discussion_notification": "Schick mir eine E-Mail, wenn ein Schüler eine Diskussion beendet hat, die ich betreue",
     "email_on_student_added_iteration_notification": "Schick mir eine E-Mail, wenn ein Schüler eine Iteration zu einer Lösung hinzufügt, die ich betreue",
-    "email_on_forum_thread_notification": "Schick mir eine E-Mail zu neuen Threads in Forumskategorien, die ich beobachte",
+    "email_on_forum_thread_notification": "Schick mir eine E-Mail zu neuen Threads in den Forenbereichen, die ich beobachte",
     "email_on_forum_post_notification": "Schick mir eine E-Mail zu neuen Beiträgen in Forumsthreads, die ich beobachte",
     "email_on_forum_mention_notification": "Schick mir eine E-Mail, wenn mich jemand im Forum erwähnt",
     "email_on_conversation_message_notification": "Schick mir eine E-Mail, wenn mir jemand eine private Nachricht sendet"
@@ -4456,7 +4456,7 @@
       "reply_markdown": "[Auf Exercism lesen und antworten](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Neuer Thread in einer Kategorie, die du beobachtest.",
+      "title": "Neuer Thread in „%{watched_name}“.",
       "subject": "%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in %{category_name} gestartet",
       "intro": "@%{author_handle} hat einen neuen Thread mit dem Titel „%{thread_title}“ in der Kategorie „%{category_name}“ gestartet.",
       "why": "Du bekommst diese E-Mail, weil du „%{category_name}“ im Forum beobachtest. Wir schreiben dir einmal zu jedem neuen Thread darin."

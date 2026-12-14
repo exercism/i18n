@@ -3255,7 +3255,12 @@
     "area.tipWatching": "이 영역을 구독하고 있어요. 클릭하면 구독을 취소할 수 있어요.",
     "area.tipNotWatching": "이 영역을 구독하지 않고 있어요. 클릭하면 구독할 수 있어요.",
     "area.tipWatchingParent": "{{category}}의 모든 영역을 구독하고 있어요",
-    "category.label": "이 카테고리 지켜보기"
+    "category.label": "이 카테고리 지켜보기",
+    "watch": "“{{name}}” 지켜보기",
+    "watching": "“{{name}}” 지켜보는 중",
+    "noLongerWatching": "“{{name}}” 더 이상 지켜보지 않아요",
+    "unwatch": "“{{name}}” 지켜보기 취소",
+    "tipWatchingWithin": "“{{name}}” 전체를 지켜보고 있어요"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "로그인",
@@ -3420,7 +3425,8 @@
     "watchThisThread": "이 스레드 지켜보기",
     "watchingThread": "스레드 지켜보는 중",
     "tipWatching": "이 스레드를 지켜보고 있어요. 클릭하면 지켜보기를 해제해요.",
-    "tipNotWatching": "이 스레드를 지켜보지 않고 있어요. 클릭하면 지켜보기 시작해요."
+    "tipNotWatching": "이 스레드를 지켜보지 않고 있어요. 클릭하면 지켜보기 시작해요.",
+    "noLongerWatching": "더 이상 지켜보지 않아요"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "이 스레드에 관한 이메일을 그만 받을까요?",

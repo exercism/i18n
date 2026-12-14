@@ -3410,7 +3410,8 @@
     "watchThisThread": "دنبال کردن این موضوع",
     "watchingThread": "در حال دنبال کردن موضوع",
     "tipWatching": "شما این موضوع را دنبال می‌کنید. برای توقف دنبال کردن کلیک کنید.",
-    "tipNotWatching": "شما این موضوع را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید."
+    "tipNotWatching": "شما این موضوع را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید.",
+    "noLongerWatching": "دیگر دنبال نمی‌کنید"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "ایمیل‌های مربوط به این موضوع متوقف شود؟",
@@ -3448,7 +3449,12 @@
     "area.watching": "در حال دنبال کردن بخش",
     "area.tipWatching": "شما این بخش را دنبال می‌کنید. برای توقف دنبال کردن کلیک کنید.",
     "area.tipNotWatching": "شما این بخش را دنبال نمی‌کنید. برای دنبال کردن کلیک کنید.",
-    "area.tipWatchingParent": "شما همه‌ی بخش‌های {{category}} را دنبال می‌کنید"
+    "area.tipWatchingParent": "شما همه‌ی بخش‌های {{category}} را دنبال می‌کنید",
+    "watch": "«{{name}}» را دنبال کنید",
+    "watching": "«{{name}}» را دنبال می‌کنید",
+    "noLongerWatching": "دیگر «{{name}}» را دنبال نمی‌کنید",
+    "unwatch": "دنبال کردن «{{name}}» را متوقف کنید",
+    "tipWatchingWithin": "شما همه‌ی «{{name}}» را دنبال می‌کنید"
   },
   "components/forum/threads/ThreadList.tsx": {
     "activity": "فعالیت",

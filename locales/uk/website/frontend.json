@@ -3700,7 +3700,8 @@
     "watchThisThread": "Стежити за цією темою",
     "watchingThread": "Стеження за темою",
     "tipWatching": "Стеження за цією темою ввімкнено. Натисніть, щоб припинити.",
-    "tipNotWatching": "Стеження за цією темою вимкнено. Натисніть, щоб стежити."
+    "tipNotWatching": "Стеження за цією темою вимкнено. Натисніть, щоб стежити.",
+    "noLongerWatching": "Більше не стежимо"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Припинити отримувати листи про цю тему?",
@@ -3738,7 +3739,12 @@
     "area.watching": "Стеження за розділом",
     "area.tipWatching": "Цей розділ додано до стеження. Натиснути, щоб припинити стеження.",
     "area.tipNotWatching": "Цей розділ не додано до стеження. Натиснути, щоб стежити.",
-    "area.tipWatchingParent": "Усі розділи категорії {{category}} додано до стеження"
+    "area.tipWatchingParent": "Усі розділи категорії {{category}} додано до стеження",
+    "watch": "Стежити за «{{name}}»",
+    "watching": "Стежимо за «{{name}}»",
+    "noLongerWatching": "Більше не стежимо за «{{name}}»",
+    "unwatch": "Припинити стеження за «{{name}}»",
+    "tipWatchingWithin": "Ми стежимо за всім у «{{name}}»"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "Увійти",

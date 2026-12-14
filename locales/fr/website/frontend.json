@@ -3413,7 +3413,12 @@
     "area.tipWatching": "Tu suis cette zone. Clique pour ne plus la suivre.",
     "area.tipNotWatching": "Tu ne suis pas cette zone. Clique pour la suivre.",
     "area.tipWatchingParent": "Tu suis toutes les zones de {{category}}",
-    "category.label": "Suivre cette catégorie"
+    "category.label": "Suivre cette catégorie",
+    "watch": "Suivre « {{name}} »",
+    "watching": "Tu suis « {{name}} »",
+    "noLongerWatching": "Tu ne suis plus « {{name}} »",
+    "unwatch": "Ne plus suivre « {{name}} »",
+    "tipWatchingWithin": "Tu suis l'intégralité de « {{name}} »"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "Se connecter",
@@ -3653,7 +3658,8 @@
     "watchThisThread": "Suivre ce sujet",
     "watchingThread": "Sujet suivi",
     "tipWatching": "Tu suis ce sujet. Clique pour ne plus le suivre.",
-    "tipNotWatching": "Tu ne suis pas ce sujet. Clique pour le suivre."
+    "tipNotWatching": "Tu ne suis pas ce sujet. Clique pour le suivre.",
+    "noLongerWatching": "Tu ne suis plus"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Arrêter les e-mails à propos de ce sujet ?",

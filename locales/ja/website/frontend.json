@@ -3024,7 +3024,12 @@
     "area.tipWatching": "このエリアをウォッチしています。クリックするとウォッチを解除します。",
     "area.tipNotWatching": "このエリアをウォッチしていません。クリックするとウォッチします。",
     "area.tipWatchingParent": "{{category}}のすべてのエリアをウォッチしています",
-    "category.label": "このカテゴリーをウォッチ"
+    "category.label": "このカテゴリーをウォッチ",
+    "watch": "「{{name}}」をウォッチする",
+    "watching": "「{{name}}」をウォッチ中",
+    "noLongerWatching": "「{{name}}」のウォッチを解除しました",
+    "unwatch": "「{{name}}」のウォッチを解除する",
+    "tipWatchingWithin": "「{{name}}」全体をウォッチしています"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "ログイン",
@@ -3409,7 +3414,8 @@
     "watchThisThread": "このスレッドをウォッチ",
     "watchingThread": "スレッドをウォッチ中",
     "tipWatching": "このスレッドをウォッチしています。クリックするとウォッチを解除します。",
-    "tipNotWatching": "このスレッドはウォッチしていません。クリックするとウォッチします。"
+    "tipNotWatching": "このスレッドはウォッチしていません。クリックするとウォッチします。",
+    "noLongerWatching": "ウォッチを解除しました"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "このスレッドのメール通知を停止しますか？",

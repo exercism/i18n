@@ -520,7 +520,7 @@
     "email_on_general_update_notification": "A fiókom egyéb, nem lényeges frissítései",
     "email_on_acquired_badge_notification": "Új jelvényt oldok fel",
     "email_on_acquired_trophy_notification": "Új trófeát oldok fel",
-    "email_on_forum_thread_notification": "Küldj e-mailt az általam figyelt fórumkategóriák új témáiról",
+    "email_on_forum_thread_notification": "Küldj e-mailt az általam figyelt fórumrészek új témáiról",
     "email_on_forum_post_notification": "Küldj e-mailt az általam figyelt fórumtémák új bejegyzéseiről",
     "email_on_forum_mention_notification": "Küldj e-mailt, ha valaki megemlít a fórumon",
     "email_on_conversation_message_notification": "Küldj e-mailt, ha valaki privát üzenetet küld nekem"
@@ -4083,7 +4083,7 @@
       "reply_markdown": "[Olvasd el és válaszolj az Exercism-ön](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Új témaszál egy általad figyelt kategóriában.",
+      "title": "Új témaszál a(z) „%{watched_name}” kategóriában.",
       "subject": "%{author_handle} új témaszálat indított „%{thread_title}” címmel itt: %{category_name}",
       "intro": "@%{author_handle} új témaszálat indított „%{thread_title}” címmel a(z) „%{category_name}” kategóriában.",
       "why": "Azért kapod ezt az e-mailt, mert figyeled a(z) „%{category_name}” kategóriát a fórumon. Minden új témaszálról egyszer küldünk e-mailt."

@@ -3488,7 +3488,12 @@
     "area.tipWatching": "Stai seguendo quest'area. Clicca per smettere di seguirla.",
     "area.tipNotWatching": "Non stai seguendo quest'area. Clicca per seguirla.",
     "area.tipWatchingParent": "Stai seguendo tutte le aree di {{category}}",
-    "category.label": "Segui questa categoria"
+    "category.label": "Segui questa categoria",
+    "watch": "Segui «{{name}}»",
+    "watching": "Stai seguendo «{{name}}»",
+    "noLongerWatching": "Non stai più seguendo «{{name}}»",
+    "unwatch": "Smetti di seguire «{{name}}»",
+    "tipWatchingWithin": "Stai seguendo «{{name}}» per intero"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "Accedi",
@@ -3630,7 +3635,8 @@
     "watchThisThread": "Segui questa discussione",
     "watchingThread": "Discussione seguita",
     "tipWatching": "Stai seguendo questa discussione. Clicca per smettere di seguirla.",
-    "tipNotWatching": "Non stai seguendo questa discussione. Clicca per seguirla."
+    "tipNotWatching": "Non stai seguendo questa discussione. Clicca per seguirla.",
+    "noLongerWatching": "Non stai più seguendo"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Vuoi smettere di ricevere email su questa discussione?",

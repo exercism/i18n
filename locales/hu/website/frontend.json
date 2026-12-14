@@ -3375,7 +3375,12 @@
     "area.tipWatching": "Figyeled ezt a területet. Kattints a figyelés kikapcsolásához.",
     "area.tipNotWatching": "Nem figyeled ezt a területet. Kattints a figyelés bekapcsolásához.",
     "area.tipWatchingParent": "{{category}} minden területét figyeled.",
-    "category.label": "Figyeld ezt a kategóriát"
+    "category.label": "Figyeld ezt a kategóriát",
+    "watch": "Kövesd a(z) „{{name}}” kategóriát",
+    "watching": "Követed a(z) „{{name}}” kategóriát",
+    "noLongerWatching": "Már nem követed a(z) „{{name}}” kategóriát",
+    "unwatch": "Ne kövesd tovább a(z) „{{name}}” kategóriát",
+    "tipWatchingWithin": "A(z) „{{name}}” kategória minden témáját követed."
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "Bejelentkezés",
@@ -3576,7 +3581,8 @@
     "watchThisThread": "Figyeld ezt a témát",
     "watchingThread": "Téma figyelése",
     "tipWatching": "Figyeled ezt a témát. Kattints, ha nem akarod tovább figyelni.",
-    "tipNotWatching": "Nem figyeled ezt a témát. Kattints a figyeléshez."
+    "tipNotWatching": "Nem figyeled ezt a témát. Kattints a figyeléshez.",
+    "noLongerWatching": "Már nem követed"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "Leállítod az e-mailes értesítéseket erről a témáról?",

@@ -616,7 +616,7 @@
     "email_on_general_update_notification": "我账户的其他非必要更新时给我发邮件",
     "email_on_acquired_badge_notification": "我解锁新徽章时给我发邮件",
     "email_on_acquired_trophy_notification": "我解锁新奖杯时给我发邮件",
-    "email_on_forum_thread_notification": "当我关注的论坛分类有新主题时发邮件通知我",
+    "email_on_forum_thread_notification": "当我关注的论坛版块有新主题时发邮件通知我",
     "email_on_forum_post_notification": "当我关注的论坛主题有新帖子时发邮件通知我",
     "email_on_forum_mention_notification": "当有人在论坛中提到我时发邮件通知我",
     "email_on_conversation_message_notification": "有人给我发私信时用邮件通知我"
@@ -4426,9 +4426,9 @@
       "reply_markdown": "[在 Exercism 上阅读并回复](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "你关注的分类中有新主题。",
+      "title": "“%{watched_name}”中有新主题。",
       "subject": "%{author_handle} 在 %{category_name} 中发布了一个新主题“%{thread_title}”",
-      "intro": "@%{author_handle} 在“%{category_name}”分类中发布了一个新主题“%{thread_title}”。",
+      "intro": "@%{author_handle} 在“%{category_name}”中发布了一个新主题“%{thread_title}”。",
       "why": "你收到这封邮件，是因为你在论坛上关注了“%{category_name}”。该分类里每出现一个新主题，我们只会给你发一封邮件。"
     },
     "spoiler_hidden": "（剧透已隐藏，请在 Exercism 上查看）"

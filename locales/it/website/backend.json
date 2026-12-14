@@ -4367,7 +4367,7 @@
       "reply_markdown": "[Leggi e rispondi su Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Nuovo thread in una categoria che stai osservando.",
+      "title": "Nuovo thread in «%{watched_name}».",
       "subject": "%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» in %{category_name}",
       "intro": "@%{author_handle} ha aperto un nuovo thread dal titolo «%{thread_title}» nella categoria «%{category_name}».",
       "why": "Ricevi questa email perché segui «%{category_name}» sul forum. Ti scriviamo una sola volta per ogni nuovo thread che vi compare."

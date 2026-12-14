@@ -3335,7 +3335,7 @@
     "email_on_general_update_notification": "Me envie emails sobre outras atualizações não essenciais da minha conta",
     "email_on_acquired_badge_notification": "Me envie um email quando eu desbloqueio um novo badge",
     "email_on_acquired_trophy_notification": "Me envie um email quando eu desbloqueio um novo troféu",
-    "email_on_forum_thread_notification": "Me envie um e-mail sobre novos tópicos nas categorias do fórum que eu acompanho",
+    "email_on_forum_thread_notification": "Me envie um e-mail sobre novos tópicos nas partes do fórum que eu acompanho",
     "email_on_forum_post_notification": "Me envie um e-mail sobre novos posts nos tópicos do fórum que eu acompanho",
     "email_on_forum_mention_notification": "Me envie um e-mail quando alguém me mencionar no fórum",
     "email_on_conversation_message_notification": "Me envie um e-mail quando alguém me enviar uma mensagem privada"
@@ -4509,9 +4509,9 @@
       "reply_markdown": "[Leia e responda no Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Novo tópico em uma categoria que você está acompanhando.",
+      "title": "Novo tópico em “%{watched_name}”.",
       "subject": "%{author_handle} criou um novo tópico com o título “%{thread_title}” em %{category_name}",
-      "intro": "@%{author_handle} criou um novo tópico com o título “%{thread_title}” na categoria “%{category_name}”.",
+      "intro": "@%{author_handle} criou um novo tópico com o título “%{thread_title}” em “%{category_name}”.",
       "why": "Você está recebendo este e-mail porque acompanha “%{category_name}” no fórum. Enviamos um e-mail sobre cada novo tópico nele."
     },
     "spoiler_hidden": "(spoiler oculto, veja no Exercism)"

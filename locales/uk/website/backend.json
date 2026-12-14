@@ -4279,7 +4279,7 @@
       "reply_markdown": "[Прочитати й відповісти на Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Нова тема в категорії, за якою ми стежимо.",
+      "title": "Нова тема в «%{watched_name}».",
       "intro": "У категорії «%{category_name}» зʼявилася нова тема «%{thread_title}» від @%{author_handle}.",
       "why": "Цей лист надійшов, бо ми стежимо за розділом «%{category_name}» на форумі. Про кожну нову тему в ньому ми надсилаємо один лист.",
       "subject": "У %{category_name} зʼявилася нова тема від %{author_handle} з назвою «%{thread_title}»"

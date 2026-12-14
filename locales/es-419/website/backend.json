@@ -1338,7 +1338,7 @@
     "email_on_student_replied_to_discussion_notification": "Un estudiante responde en una conversación en la que soy mentor",
     "email_on_student_finished_discussion_notification": "Un estudiante termina una conversación en la que soy mentor",
     "email_on_student_added_iteration_notification": "Un estudiante agrega una iteración a una solución en la que soy mentor",
-    "email_on_forum_thread_notification": "Envíame un correo sobre los hilos nuevos en las categorías del foro que sigo",
+    "email_on_forum_thread_notification": "Envíame un correo sobre los hilos nuevos en las secciones del foro que sigo",
     "email_on_forum_post_notification": "Envíame un correo sobre las publicaciones nuevas en los hilos del foro que sigo",
     "email_on_forum_mention_notification": "Envíame un correo cuando alguien me mencione en el foro",
     "email_on_conversation_message_notification": "Envíame un correo cuando alguien me mande un mensaje privado"
@@ -4495,7 +4495,7 @@
       "reply_markdown": "[Lee y responde en Exercism](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "Hay un nuevo hilo en una categoría que sigues.",
+      "title": "Hay un hilo nuevo en «%{watched_name}».",
       "subject": "%{author_handle} inició un nuevo hilo titulado «%{thread_title}» en %{category_name}",
       "intro": "@%{author_handle} inició un nuevo hilo titulado «%{thread_title}» en la categoría «%{category_name}».",
       "why": "Recibes este correo porque sigues «%{category_name}» en el foro. Te enviamos un solo correo por cada hilo nuevo que aparece en esa categoría."

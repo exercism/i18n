@@ -2173,7 +2173,7 @@
     "email_on_student_replied_to_discussion_notification": "कोई छात्र उस चर्चा का जवाब देता है जिसमें मैं मेंटर हूँ",
     "email_on_student_finished_discussion_notification": "किसी छात्र ने वह चर्चा पूरी की जिसमें मैं मेंटर हूँ",
     "email_on_student_added_iteration_notification": "कोई छात्र उस हल में नया इटरेशन जोड़ता है जिसका मैं मेंटर हूँ",
-    "email_on_forum_thread_notification": "जिन फोरम कैटेगरी पर मेरी नज़र रहती है, उनमें नए थ्रेड के बारे में मुझे ईमेल भेजें",
+    "email_on_forum_thread_notification": "फोरम के जिन हिस्सों पर मेरी नज़र रहती है, उनमें नए थ्रेड के बारे में मुझे ईमेल भेजें",
     "email_on_forum_post_notification": "जिन फोरम थ्रेड पर मेरी नज़र रहती है, उनमें नई पोस्ट के बारे में मुझे ईमेल भेजें",
     "email_on_forum_mention_notification": "जब कोई फोरम पर मेरा उल्लेख करे तो मुझे ईमेल भेजें",
     "email_on_conversation_message_notification": "जब कोई मुझे निजी संदेश भेजे तो मुझे ईमेल करें"
@@ -4511,7 +4511,7 @@
       "reply_markdown": "[Exercism पर पढ़ें और जवाब दें](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "आप जिस श्रेणी को देख रहे हैं, उसमें एक नया थ्रेड आया है।",
+      "title": "“%{watched_name}” में एक नया थ्रेड आया है।",
       "subject": "%{author_handle} ने %{category_name} में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया",
       "intro": "@%{author_handle} ने “%{category_name}” श्रेणी में “%{thread_title}” नाम से एक नया थ्रेड शुरू किया।",
       "why": "आपको यह ईमेल इसलिए मिल रहा है क्योंकि आप फोरम पर “%{category_name}” को देखते हैं। इसमें आने वाले हर नए थ्रेड के बारे में हम आपको एक बार ईमेल भेजते हैं।"

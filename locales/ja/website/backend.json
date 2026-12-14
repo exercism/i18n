@@ -2398,7 +2398,7 @@
     "email_on_student_replied_to_discussion_notification": "自分がメンタリングしているディスカッションに生徒が返信したときにメールを受け取る",
     "email_on_student_finished_discussion_notification": "自分がメンタリングしているディスカッションを生徒が終了したときにメールを受け取る",
     "email_on_student_added_iteration_notification": "自分がメンタリングしている解答に生徒がイテレーションを追加したときにメールを受け取る",
-    "email_on_forum_thread_notification": "ウォッチしているフォーラムカテゴリーの新しいスレッドをメールで受け取る",
+    "email_on_forum_thread_notification": "ウォッチしているフォーラム内の新しいスレッドをメールで受け取る",
     "email_on_forum_post_notification": "ウォッチしているフォーラムスレッドの新しい投稿をメールで受け取る",
     "email_on_forum_mention_notification": "フォーラムで誰かが自分にメンションしたときにメールで受け取る",
     "email_on_conversation_message_notification": "誰かからプライベートメッセージが届いたらメールで知らせる"
@@ -4405,7 +4405,7 @@
       "reply_markdown": "[Exercismで読んで返信する](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "ウォッチしているカテゴリに新しいスレッドができました",
+      "title": "%{watched_name}に新しいスレッドができました",
       "subject": "%{author_handle}さんが%{category_name}で「%{thread_title}」という新しいスレッドを立てました",
       "intro": "@%{author_handle}さんが「%{category_name}」カテゴリで「%{thread_title}」という新しいスレッドを立てました",
       "why": "このメールが届くのは、フォーラムで「%{category_name}」をウォッチしているためです。新しいスレッドができるたびに、1回だけメールをお送りします。"

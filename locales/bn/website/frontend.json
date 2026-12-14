@@ -3514,7 +3514,8 @@
     "watchThisThread": "এই থ্রেডটি ফলো করুন",
     "watchingThread": "থ্রেড ফলো করছেন",
     "tipWatching": "আপনি এই থ্রেডটি ফলো করছেন। আনফলো করতে ক্লিক করুন।",
-    "tipNotWatching": "আপনি এই থ্রেডটি ফলো করছেন না। ফলো করতে ক্লিক করুন।"
+    "tipNotWatching": "আপনি এই থ্রেডটি ফলো করছেন না। ফলো করতে ক্লিক করুন।",
+    "noLongerWatching": "আর নজরে রাখা হচ্ছে না"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "এই থ্রেড সম্পর্কে ইমেইল বন্ধ করবেন?",
@@ -3552,7 +3553,12 @@
     "area.watching": "এলাকা নজরে রাখছেন",
     "area.tipWatching": "আপনি এই এলাকাটি নজরে রাখছেন। নজরে রাখা বন্ধ করতে ক্লিক করুন।",
     "area.tipNotWatching": "আপনি এই এলাকাটি নজরে রাখছেন না। নজরে রাখতে ক্লিক করুন।",
-    "area.tipWatchingParent": "আপনি {{category}} ক্যাটাগরির প্রতিটি এলাকা নজরে রাখছেন"
+    "area.tipWatchingParent": "আপনি {{category}} ক্যাটাগরির প্রতিটি এলাকা নজরে রাখছেন",
+    "watch": "“{{name}}” নজরে রাখুন",
+    "watching": "“{{name}}” নজরে রাখছেন",
+    "noLongerWatching": "“{{name}}” আর নজরে রাখছেন না",
+    "unwatch": "“{{name}}” নজরে রাখা বন্ধ করুন",
+    "tipWatchingWithin": "আপনি “{{name}}” বিভাগের সবকিছু নজরে রাখছেন"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "লগ ইন করুন",

@@ -3257,7 +3257,12 @@
     "area.tipWatching": "आप इस क्षेत्र को देख रहे हैं। देखना बंद करने के लिए क्लिक करें।",
     "area.tipNotWatching": "आप इस क्षेत्र को नहीं देख रहे हैं। देखने के लिए क्लिक करें।",
     "area.tipWatchingParent": "आप {{category}} के हर क्षेत्र को देख रहे हैं",
-    "category.label": "इस श्रेणी पर नज़र रखें"
+    "category.label": "इस श्रेणी पर नज़र रखें",
+    "watch": "“{{name}}” देखें",
+    "watching": "“{{name}}” देख रहे हैं",
+    "noLongerWatching": "“{{name}}” अब नहीं देख रहे",
+    "unwatch": "“{{name}}” देखना बंद करें",
+    "tipWatchingWithin": "आप पूरा “{{name}}” देख रहे हैं"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "लॉग इन करें",
@@ -3557,7 +3562,8 @@
     "watchThisThread": "इस थ्रेड पर नज़र रखें",
     "watchingThread": "थ्रेड पर नज़र",
     "tipWatching": "आप इस थ्रेड पर नज़र रख रहे हैं। नज़र हटाने के लिए क्लिक करें।",
-    "tipNotWatching": "आप इस थ्रेड पर नज़र नहीं रख रहे हैं। नज़र रखने के लिए क्लिक करें।"
+    "tipNotWatching": "आप इस थ्रेड पर नज़र नहीं रख रहे हैं। नज़र रखने के लिए क्लिक करें।",
+    "noLongerWatching": "अब नहीं देख रहे"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "इस थ्रेड के बारे में ईमेल बंद करें?",

@@ -2780,7 +2780,12 @@
     "area.tipWatching": "你正在關注這個區域。點擊即可取消關注。",
     "area.tipNotWatching": "你還沒有關注這個區域。點擊即可關注。",
     "area.tipWatchingParent": "你正在關注 {{category}} 的所有區域",
-    "category.label": "關注這個分類"
+    "category.label": "關注這個分類",
+    "watch": "關注「{{name}}」",
+    "watching": "正在關注「{{name}}」",
+    "noLongerWatching": "不再關注「{{name}}」",
+    "unwatch": "取消關注「{{name}}」",
+    "tipWatchingWithin": "你正在關注整個「{{name}}」"
   },
   "components/forum/threads/EmptyThreads.tsx": {
     "logIn": "登入",
@@ -3179,7 +3184,8 @@
     "watchThisThread": "關注這個討論串",
     "watchingThread": "已關注討論串",
     "tipWatching": "你正在關注這個討論串。點擊即可取消關注。",
-    "tipNotWatching": "你還沒有關注這個討論串。點擊即可關注吧。"
+    "tipNotWatching": "你還沒有關注這個討論串。點擊即可關注吧。",
+    "noLongerWatching": "不再關注"
   },
   "components/forum/thread/UnwatchModal.tsx": {
     "thread.title": "要停止接收這個討論串的電子郵件嗎？",

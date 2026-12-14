@@ -4391,7 +4391,7 @@
       "reply_markdown": "[在 Exercism 上閱讀並回覆](%{conversation_url})"
     },
     "forum_thread": {
-      "title": "你關注的分類中有新討論串。",
+      "title": "「%{watched_name}」中有新討論串。",
       "subject": "%{author_handle} 在 %{category_name} 發起了一個新討論串：「%{thread_title}」",
       "intro": "@%{author_handle} 在「%{category_name}」分類發起了一個新討論串：「%{thread_title}」。",
       "why": "你會收到這封電子郵件，是因為你在論壇上關注了「%{category_name}」。每個新討論串我們只會寄一次通知給你。"
