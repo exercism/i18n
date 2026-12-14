@@ -3536,5 +3536,10 @@
     "shortcuts.like": "给选中的帖子点赞",
     "shortcuts.edit": "编辑选中的帖子",
     "shortcuts.quote": "引用选中的文字"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_other": "{{formattedCount}} 个新发布或更新的主题帖",
+    "listChanged": "列表已发生变化",
+    "show": "显示"
   }
 }

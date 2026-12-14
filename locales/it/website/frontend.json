@@ -3712,5 +3712,12 @@
     "shortcuts.like": "Aggiungi un mi piace al post selezionato",
     "shortcuts.edit": "Modifica il post selezionato",
     "shortcuts.quote": "Cita il testo selezionato"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} discussione nuova o aggiornata",
+    "changedThreads_many": "{{formattedCount}} discussioni nuove o aggiornate",
+    "changedThreads_other": "{{formattedCount}} discussioni nuove o aggiornate",
+    "listChanged": "L'elenco è cambiato",
+    "show": "Mostra"
   }
 }

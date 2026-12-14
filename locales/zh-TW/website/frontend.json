@@ -3536,5 +3536,10 @@
     "shortcuts.like": "對選取的貼文按讚",
     "shortcuts.edit": "編輯選取的貼文",
     "shortcuts.quote": "引用選取的文字"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_other": "{{formattedCount}} 個新增或更新的討論串",
+    "listChanged": "清單已更新",
+    "show": "顯示"
   }
 }

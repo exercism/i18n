@@ -3976,5 +3976,15 @@
     "shortcuts.like": "الإعجاب بالمنشور المحدد",
     "shortcuts.edit": "تعديل المنشور المحدد",
     "shortcuts.quote": "اقتباس النص المحدد"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_zero": "{{formattedCount}} مواضيع جديدة أو محدّثة",
+    "changedThreads_one": "{{formattedCount}} موضوع جديد أو محدّث",
+    "changedThreads_two": "{{formattedCount}} موضوعان جديدان أو محدّثان",
+    "changedThreads_few": "{{formattedCount}} مواضيع جديدة أو محدّثة",
+    "changedThreads_many": "{{formattedCount}} موضوعًا جديدًا أو محدّثًا",
+    "changedThreads_other": "{{formattedCount}} موضوع جديد أو محدّث",
+    "listChanged": "تغيّرت القائمة",
+    "show": "عرض"
   }
 }

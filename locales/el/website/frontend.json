@@ -3630,5 +3630,11 @@
     "shortcuts.like": "Δήλωση \"Μου αρέσει\" στην επιλεγμένη ανάρτηση",
     "shortcuts.edit": "Επεξεργασία της επιλεγμένης ανάρτησης",
     "shortcuts.quote": "Παράθεση του επιλεγμένου κειμένου"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} νέο ή ενημερωμένο νήμα",
+    "changedThreads_other": "{{formattedCount}} νέα ή ενημερωμένα νήματα",
+    "listChanged": "Η λίστα άλλαξε",
+    "show": "Εμφάνιση"
   }
 }

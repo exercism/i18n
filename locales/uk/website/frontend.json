@@ -3810,5 +3810,13 @@
     "shortcuts.like": "Вподобати вибраний допис",
     "shortcuts.edit": "Редагувати вибраний допис",
     "shortcuts.quote": "Цитувати вибраний текст"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} нова або оновлена тема",
+    "changedThreads_few": "{{formattedCount}} нові або оновлені теми",
+    "changedThreads_many": "{{formattedCount}} нових або оновлених тем",
+    "changedThreads_other": "{{formattedCount}} нової або оновленої теми",
+    "listChanged": "Список змінився",
+    "show": "Показати"
   }
 }

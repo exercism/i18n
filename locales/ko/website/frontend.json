@@ -3536,5 +3536,10 @@
     "shortcuts.like": "선택한 게시물에 좋아요를 눌러요",
     "shortcuts.edit": "선택한 게시물을 편집해요",
     "shortcuts.quote": "선택한 텍스트를 인용해요"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_other": "새로 추가되었거나 업데이트된 스레드 {{formattedCount}}개",
+    "listChanged": "목록이 변경되었어요",
+    "show": "보기"
   }
 }

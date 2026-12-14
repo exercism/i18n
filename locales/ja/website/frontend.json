@@ -3536,5 +3536,10 @@
     "shortcuts.like": "選択中の投稿にいいねします",
     "shortcuts.edit": "選択中の投稿を編集します",
     "shortcuts.quote": "選択中のテキストを引用します"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_other": "新規または更新されたスレッドが{{formattedCount}}件",
+    "listChanged": "リストが変更されました",
+    "show": "表示"
   }
 }

@@ -3712,5 +3712,12 @@
     "shortcuts.like": "Dar me gusta a la publicación seleccionada",
     "shortcuts.edit": "Editar la publicación seleccionada",
     "shortcuts.quote": "Citar el texto seleccionado"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} hilo nuevo o actualizado",
+    "changedThreads_many": "{{formattedCount}} hilos nuevos o actualizados",
+    "changedThreads_other": "{{formattedCount}} hilos nuevos o actualizados",
+    "listChanged": "La lista ha cambiado",
+    "show": "Mostrar"
   }
 }

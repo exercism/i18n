@@ -3624,5 +3624,11 @@
     "shortcuts.like": "चुनी गई पोस्ट पसंद करें",
     "shortcuts.edit": "चुनी गई पोस्ट संपादित करें",
     "shortcuts.quote": "चुने गए टेक्स्ट को उद्धृत करें"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} नया या अपडेट किया गया थ्रेड",
+    "changedThreads_other": "{{formattedCount}} नए या अपडेट किए गए थ्रेड",
+    "listChanged": "सूची बदल गई है",
+    "show": "दिखाएँ"
   }
 }

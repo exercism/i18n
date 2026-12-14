@@ -3624,5 +3624,11 @@
     "shortcuts.like": "پسندیدن پست انتخاب‌شده",
     "shortcuts.edit": "ویرایش پست انتخاب‌شده",
     "shortcuts.quote": "نقل‌قول متن انتخاب‌شده"
+  },
+  "components/forum/threads/ThreadListChangedBar.tsx": {
+    "changedThreads_one": "{{formattedCount}} موضوع جدید یا به‌روزرسانی‌شده",
+    "changedThreads_other": "{{formattedCount}} موضوع جدید یا به‌روزرسانی‌شده",
+    "listChanged": "فهرست تغییر کرده است",
+    "show": "نمایش"
   }
 }
