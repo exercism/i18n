@@ -199,5 +199,7 @@
   "concept:pointers:name": "Ponteiros",
   "concept:pointers:blurb": "Ponteiros se referem a outras variáveis: declare ponteiros e alvos, associe-os com =>, teste-os com associated, desassocie-os com null() e aloque novos alvos.",
   "concept:recursion:name": "Recursão",
-  "concept:recursion:blurb": "Uma função recursiva chama a si mesma: declare-a como recursiva, nomeie o resultado com uma cláusula `result`, defina casos base e casos recursivos e saiba quando um laço é a melhor escolha."
+  "concept:recursion:blurb": "Uma função recursiva chama a si mesma: declare-a como recursiva, nomeie o resultado com uma cláusula `result`, defina casos base e casos recursivos e saiba quando um laço é a melhor escolha.",
+  "concept:bitwise-operations:name": "Operações bit a bit",
+  "concept:bitwise-operations:blurb": "Fortran manipula os bits de números inteiros com funções intrínsecas: iand, ior, ieor e not as combinam, shiftl e shiftr deslocam os bits, btest, ibset e ibclr atuam em bits individuais, e popcnt os conta."
 }

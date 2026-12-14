@@ -199,5 +199,7 @@
   "concept:pointers:name": "Pointeurs",
   "concept:pointers:blurb": "Les pointeurs font référence à d'autres variables : déclare des pointeurs et des cibles, associe-les avec `=>`, teste-les avec `associated`, dissocie-les avec `null()` et alloue de nouvelles cibles.",
   "concept:recursion:name": "Récursivité",
-  "concept:recursion:blurb": "Une fonction récursive s'appelle elle-même : déclare-la récursive, nomme son résultat avec une clause `result`, dote-la de cas de base et de cas récursifs, et sache quand une boucle est le meilleur choix."
+  "concept:recursion:blurb": "Une fonction récursive s'appelle elle-même : déclare-la récursive, nomme son résultat avec une clause `result`, dote-la de cas de base et de cas récursifs, et sache quand une boucle est le meilleur choix.",
+  "concept:bitwise-operations:name": "Opérations bit à bit",
+  "concept:bitwise-operations:blurb": "Fortran manipule les bits des entiers avec des fonctions intrinsèques : iand, ior, ieor et not les combinent, shiftl et shiftr les déplacent, btest, ibset et ibclr agissent sur des bits isolés, et popcnt les compte."
 }

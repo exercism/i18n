@@ -199,5 +199,7 @@
   "concept:pointers:name": "Zeiger",
   "concept:pointers:blurb": "Zeiger verweisen auf andere Variablen: deklariere Zeiger und Ziele, verknüpfe sie mit =>, prüfe sie mit associated, löse die Verknüpfung mit null() auf und lege neue Ziele an.",
   "concept:recursion:name": "Rekursion",
-  "concept:recursion:blurb": "Eine rekursive Funktion ruft sich selbst auf: Deklariere sie als recursive, benenne ihr Ergebnis mit einer result-Klausel, gib ihr Basisfälle und rekursive Fälle und entscheide, wann eine Schleife die bessere Wahl ist."
+  "concept:recursion:blurb": "Eine rekursive Funktion ruft sich selbst auf: Deklariere sie als recursive, benenne ihr Ergebnis mit einer result-Klausel, gib ihr Basisfälle und rekursive Fälle und entscheide, wann eine Schleife die bessere Wahl ist.",
+  "concept:bitwise-operations:name": "Bitweise Operationen",
+  "concept:bitwise-operations:blurb": "Fortran manipuliert die Bits von Ganzzahlen mit intrinsischen Funktionen: iand, ior, ieor und not kombinieren sie, shiftl und shiftr verschieben sie, btest, ibset und ibclr arbeiten an einzelnen Bits, und popcnt zählt sie."
 }

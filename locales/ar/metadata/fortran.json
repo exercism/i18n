@@ -199,5 +199,7 @@
   "concept:pointers:name": "المؤشرات",
   "concept:pointers:blurb": "تشير المؤشرات إلى متغيرات أخرى: صرّح بالمؤشرات والأهداف، واربطها باستخدام `=>`، واختبر ارتباطها باستخدام `associated`، وافصل ارتباطها باستخدام `null()`، وخصّص أهدافًا جديدة.",
   "concept:recursion:name": "الاستدعاء الذاتي",
-  "concept:recursion:blurb": "الدالة التعاودية تنادي نفسها: أعلن أنها `recursive`، وسمِّ ناتجها بجملة `result`، وامنحها حالات أساسية وحالات تعاودية، واعرف متى تكون الحلقة الخيار الأفضل."
+  "concept:recursion:blurb": "الدالة التعاودية تنادي نفسها: أعلن أنها `recursive`، وسمِّ ناتجها بجملة `result`، وامنحها حالات أساسية وحالات تعاودية، واعرف متى تكون الحلقة الخيار الأفضل.",
+  "concept:bitwise-operations:name": "العمليات البتية",
+  "concept:bitwise-operations:blurb": "تتعامل Fortran مع بتات الأعداد الصحيحة باستخدام دوال أصلية: تجمع iand وior وieor وnot بينها، وتزيحها shiftl وshiftr، وتعمل btest وibset وibclr على بتات مفردة، وتحصيها popcnt."
 }

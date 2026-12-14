@@ -199,5 +199,7 @@
   "concept:pointers:name": "포인터",
   "concept:pointers:blurb": "포인터는 다른 변수를 가리켜요: 포인터와 대상을 선언하고, `=>`로 연결하고, `associated`로 확인하고, `null()`로 연결을 끊고, 새 대상을 할당해요.",
   "concept:recursion:name": "재귀",
-  "concept:recursion:blurb": "재귀 함수는 자기 자신을 호출해요: 함수를 재귀적으로 선언하고, 결과 절로 결과의 이름을 정하고, 기저 사례와 재귀 사례를 두며, 언제 루프가 더 나은 선택인지 알아둬요."
+  "concept:recursion:blurb": "재귀 함수는 자기 자신을 호출해요: 함수를 재귀적으로 선언하고, 결과 절로 결과의 이름을 정하고, 기저 사례와 재귀 사례를 두며, 언제 루프가 더 나은 선택인지 알아둬요.",
+  "concept:bitwise-operations:name": "비트 연산",
+  "concept:bitwise-operations:blurb": "Fortran은 내장 함수로 정수의 비트를 조작해요: iand, ior, ieor, not은 비트를 결합하고, shiftl과 shiftr은 비트를 이동하며, btest, ibset, ibclr은 개별 비트를 다루고, popcnt는 비트 수를 세요."
 }

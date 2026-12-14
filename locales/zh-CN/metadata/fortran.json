@@ -199,5 +199,7 @@
   "concept:pointers:name": "指针",
   "concept:pointers:blurb": "指针指向其他变量：声明指针和目标，用 => 将它们关联起来，用 associated 进行测试，用 null() 解除关联，并分配新的目标。",
   "concept:recursion:name": "递归",
-  "concept:recursion:blurb": "递归函数会调用自身：将其声明为 recursive，用 result 子句为结果命名，设置基准情况和递归情况，并判断什么时候用循环更合适。"
+  "concept:recursion:blurb": "递归函数会调用自身：将其声明为 recursive，用 result 子句为结果命名，设置基准情况和递归情况，并判断什么时候用循环更合适。",
+  "concept:bitwise-operations:name": "位运算",
+  "concept:bitwise-operations:blurb": "Fortran 用内置函数操作整数的各个位：iand、ior、ieor 和 not 用来组合这些位，shiftl 和 shiftr 用来移动它们，btest、ibset 和 ibclr 针对单个位操作，popcnt 则用来计数。"
 }

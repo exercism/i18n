@@ -199,5 +199,7 @@
   "concept:pointers:name": "Puntatori",
   "concept:pointers:blurb": "I puntatori fanno riferimento ad altre variabili: dichiara i puntatori e i target, associali con =>, verificali con associated, dissociali con null() e alloca nuovi target.",
   "concept:recursion:name": "Ricorsione",
-  "concept:recursion:blurb": "Una funzione ricorsiva chiama se stessa: dichiarala ricorsiva, dai un nome al risultato con una clausola result, prevedi casi base e casi ricorsivi e riconosci quando un ciclo è la scelta migliore."
+  "concept:recursion:blurb": "Una funzione ricorsiva chiama se stessa: dichiarala ricorsiva, dai un nome al risultato con una clausola result, prevedi casi base e casi ricorsivi e riconosci quando un ciclo è la scelta migliore.",
+  "concept:bitwise-operations:name": "Operazioni bitwise",
+  "concept:bitwise-operations:blurb": "Fortran manipola i bit degli interi con funzioni intrinseche: iand, ior, ieor e not li combinano, shiftl e shiftr li spostano, btest, ibset e ibclr lavorano su singoli bit e popcnt li conta."
 }

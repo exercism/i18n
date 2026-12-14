@@ -199,5 +199,7 @@
   "concept:pointers:name": "Punteros",
   "concept:pointers:blurb": "Los apuntadores hacen referencia a otras variables: declara apuntadores y objetivos, asócialos con =>, pruébalos con associated, desasócialos con null() y asigna nuevos objetivos.",
   "concept:recursion:name": "Recursión",
-  "concept:recursion:blurb": "Una función recursiva se llama a sí misma: declárala como recursiva, nombra su resultado con una cláusula result, dale casos base y casos recursivos, y reconoce cuándo un bucle es la mejor opción."
+  "concept:recursion:blurb": "Una función recursiva se llama a sí misma: declárala como recursiva, nombra su resultado con una cláusula result, dale casos base y casos recursivos, y reconoce cuándo un bucle es la mejor opción.",
+  "concept:bitwise-operations:name": "Operaciones bit a bit",
+  "concept:bitwise-operations:blurb": "Fortran manipula los bits de los enteros con funciones intrínsecas: iand, ior, ieor y not los combinan, shiftl y shiftr los mueven, btest, ibset e ibclr trabajan en bits individuales, y popcnt los cuenta."
 }

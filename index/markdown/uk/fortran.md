@@ -246,6 +246,11 @@ This page is generated from [the index](../../json/uk/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/uk/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/uk/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
 
+### Bitwise Operations (Побітові операції)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/uk/content/e6/ff/e5137b11fe4671bfa149c9d05a8ab044d05e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/uk/content/39/e6/a4e18834939c41ee0fddd17f0ba4d3a8d85f.md)
+
 ### Booleans (Булеві значення)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/uk/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
