@@ -425,7 +425,7 @@
     "exercises/concept/little-sisters-vocab/.docs/instructions.md": ["991845a704393d54a6981d269e340a5e508a15fd"],
     "exercises/concept/little-sisters-vocab/.docs/introduction.md": ["db6090fa8adc9cf32e12e4a85f8cd30ed5cdbf80"],
     "exercises/concept/locomotive-engineer/.docs/hints.md": ["877f4decb976653569d80e5344cf1645cda7679d"],
-    "exercises/concept/locomotive-engineer/.docs/instructions.md": ["99d0129eaaae098f4b1b0f055d9fbd9c85589526"],
+    "exercises/concept/locomotive-engineer/.docs/instructions.md": ["e5504b9dfde8cc36f79cbdb0bae2e445965d5bc3","99d0129eaaae098f4b1b0f055d9fbd9c85589526"],
     "exercises/concept/locomotive-engineer/.docs/introduction.md": ["b10fff1217f7ba1db75e9d962628418a23388160"],
     "exercises/concept/log-levels/.docs/hints.md": ["140da86ecbad612ad6eab3680d3b5d69a28900fd"],
     "exercises/concept/log-levels/.docs/instructions.md": ["82b7bb933de314883be502e7ce65505f113452b2"],

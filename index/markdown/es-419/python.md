@@ -812,7 +812,8 @@ This page is generated from [the index](../../json/es-419/python.json) by `scrip
 
 ### Locomotive Engineer (Ingeniero de locomotoras)
 
-- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/locomotive-engineer/.docs/instructions.md)): [Latest](../../../locales/es-419/content/99/d0/129eaaae098f4b1b0f055d9fbd9c85589526.md)
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/locomotive-engineer/.docs/instructions.md)): [Latest](../../../locales/es-419/content/e5/50/4b9dfde8cc36f79cbdb0bae2e445965d5bc3.md)
+  - [`99d0129eaa`](../../../locales/es-419/content/99/d0/129eaaae098f4b1b0f055d9fbd9c85589526.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/locomotive-engineer/.docs/introduction.md)): [Latest](../../../locales/es-419/content/b1/0f/ff1217f7ba1db75e9d962628418a23388160.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/locomotive-engineer/.docs/hints.md)): [Latest](../../../locales/es-419/content/87/7f/4decb976653569d80e5344cf1645cda7679d.md)
 
