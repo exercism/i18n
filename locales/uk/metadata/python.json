@@ -603,5 +603,7 @@
   "exercise:nucleotide-count:source": "Задача «Calculating DNA Nucleotides» на Rosalind",
   "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення.",
   "exercise:save-the-cow:name": "Врятуйте корову",
-  "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів."
+  "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів.",
+  "exercise:micro-blog:blurb": "Дано вхідний рядок тексту (англ. string); обріжте його до 5 символів.",
+  "exercise:micro-blog:name": "Мікроблог"
 }

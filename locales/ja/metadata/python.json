@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "RosalindのCalculating DNA Nucleotides問題",
   "exercise:parallel-letter-frequency:blurb": "並列計算を使って、テキスト中の文字の出現頻度を数えます。",
   "exercise:save-the-cow:name": "牛を救え",
-  "exercise:save-the-cow:blurb": "単語当てゲームを実装します。"
+  "exercise:save-the-cow:blurb": "単語当てゲームを実装します。",
+  "exercise:micro-blog:blurb": "入力文字列が与えられたとき、それを5文字に切り詰めます。",
+  "exercise:micro-blog:name": "マイクロブログ"
 }

@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "出自 Rosalind 的 The Calculating DNA Nucleotides_problem",
   "exercise:parallel-letter-frequency:blurb": "使用并行计算统计文本中字母出现的频率。",
   "exercise:save-the-cow:name": "拯救奶牛",
-  "exercise:save-the-cow:blurb": "实现一个猜词游戏。"
+  "exercise:save-the-cow:blurb": "实现一个猜词游戏。",
+  "exercise:micro-blog:blurb": "给定一个输入字符串，把它截断为 5 个字符。",
+  "exercise:micro-blog:name": "微博"
 }

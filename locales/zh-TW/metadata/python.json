@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "Rosalind 上的 The Calculating DNA Nucleotides 問題",
   "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。",
   "exercise:save-the-cow:name": "拯救乳牛",
-  "exercise:save-the-cow:blurb": "實作一個猜字遊戲。"
+  "exercise:save-the-cow:blurb": "實作一個猜字遊戲。",
+  "exercise:micro-blog:blurb": "給定一個輸入字串，將其截斷為 5 個字元。",
+  "exercise:micro-blog:name": "微網誌"
 }

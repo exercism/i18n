@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "Rosalind의 Calculating DNA Nucleotides_problem",
   "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요.",
   "exercise:save-the-cow:name": "소를 구해요",
-  "exercise:save-the-cow:blurb": "단어 맞히기 게임을 구현해요."
+  "exercise:save-the-cow:blurb": "단어 맞히기 게임을 구현해요.",
+  "exercise:micro-blog:blurb": "입력 문자열이 주어졌을 때, 5글자로 잘라요.",
+  "exercise:micro-blog:name": "마이크로블로그"
 }

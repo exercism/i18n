@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem في Rosalind",
   "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية.",
   "exercise:save-the-cow:name": "أنقذ البقرة",
-  "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات."
+  "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات.",
+  "exercise:micro-blog:blurb": "بمعطى سلسلة نصية مُدخلة، اختصرها إلى 5 أحرف.",
+  "exercise:micro-blog:name": "مدونة مصغّرة"
 }

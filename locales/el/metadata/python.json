@@ -603,5 +603,7 @@
   "exercise:nucleotide-count:source": "Το Calculating DNA Nucleotides_problem στη Rosalind",
   "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό.",
   "exercise:save-the-cow:name": "Σώσε την αγελάδα",
-  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων."
+  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων.",
+  "exercise:micro-blog:blurb": "Με δεδομένη μια συμβολοσειρά εισόδου, περιόρισέ τη σε 5 χαρακτήρες.",
+  "exercise:micro-blog:name": "Μικροϊστολόγιο"
 }

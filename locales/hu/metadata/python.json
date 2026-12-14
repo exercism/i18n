@@ -603,5 +603,7 @@
   "exercise:nucleotide-count:source": "A Calculating DNA Nucleotides probléma a Rosalindon",
   "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással.",
   "exercise:save-the-cow:name": "Mentsd meg a tehenet",
-  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot."
+  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot.",
+  "exercise:micro-blog:blurb": "Egy bemeneti string alapján vágd le 5 karakterre.",
+  "exercise:micro-blog:name": "Mikroblog"
 }

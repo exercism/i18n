@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem em Rosalind",
   "exercise:parallel-letter-frequency:blurb": "Conte a frequência de letras em textos usando computação paralela.",
   "exercise:save-the-cow:name": "Salve a vaca",
-  "exercise:save-the-cow:blurb": "Implemente um jogo de adivinhação de palavras."
+  "exercise:save-the-cow:blurb": "Implemente um jogo de adivinhação de palavras.",
+  "exercise:micro-blog:blurb": "Dada uma string de entrada, trunque-a para 5 caracteres.",
+  "exercise:micro-blog:name": "Microblog"
 }

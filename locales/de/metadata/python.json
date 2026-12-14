@@ -597,5 +597,7 @@
   "exercise:nucleotide-count:source": "The Calculating DNA Nucleotides_problem bei Rosalind",
   "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung.",
   "exercise:save-the-cow:name": "Rette die Kuh",
-  "exercise:save-the-cow:blurb": "Implementiere ein Wortratespiel."
+  "exercise:save-the-cow:blurb": "Implementiere ein Wortratespiel.",
+  "exercise:micro-blog:blurb": "Kürze einen Eingabe-String auf 5 Zeichen.",
+  "exercise:micro-blog:name": "Mikroblog"
 }
