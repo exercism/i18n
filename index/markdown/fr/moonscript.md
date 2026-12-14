@@ -607,15 +607,195 @@ This page is generated from [the index](../../json/fr/moonscript.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/zebra-puzzle/.docs/instructions.md)): [Latest](../../../locales/fr/content/ae/dc/e9b25e7ed65c8f05d32cdae4cbd12adbb245.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/practice/zebra-puzzle/.docs/introduction.md)): [Latest](../../../locales/fr/content/bb/ca/a6fd203b1287d74439822b072473408e4799.md)
 
+## Concept exercises
+
+### Annalyn's Infiltration (L'infiltration d'Annalyn)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/annalyns-infiltration/.docs/instructions.md)): [Latest](../../../locales/fr/content/8e/1d/38d04fb40f3ddd1f61f9511148c17193d38a.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/fr/content/d9/a3/dd0a0499ef9773b62914f1192fe5f6d010da.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/fr/content/ba/b1/a5ba42c3ab9ad930348873c40167fdd8e94a.md)
+
+### Bird Watcher (Observateur d'oiseaux)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/fr/content/98/ae/321f66a12dd387bbdbdd6fcc213768e0bb1d.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/fr/content/4b/86/5e3665cc7098b63eec37f9b6b0df8ab07167.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/fr/content/b9/7e/2dffd800b1eeba49570ed7ca9114953f19e3.md)
+
+### Bonus Board (Tableau des bonus)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bonus-board/.docs/instructions.md)): [Latest](../../../locales/fr/content/43/07/5dd3637b994c0ad083999eefa74d1a37b22c.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bonus-board/.docs/introduction.md)): [Latest](../../../locales/fr/content/89/9a/0e717cf2f7e521ea1cdfb48b449df0eb815d.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/bonus-board/.docs/hints.md)): [Latest](../../../locales/fr/content/d7/85/a02b8f44990f8e41c698c6c658f4ec794c5d.md)
+
+### Booking Up for Beauty (Rendez-vous beauté)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/instructions.md)): [Latest](../../../locales/fr/content/a2/8a/093a487ad34f6c103fdac78ec8b4dc721837.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/fr/content/e1/4c/f7eed854193030d4f93cc45abd21177aa2a2.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/fr/content/82/ad/d9f3216e0e9c0d632589774efb4822deecbd.md)
+
+### Calculator Conundrum (Le casse-tête de la calculatrice)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/instructions.md)): [Latest](../../../locales/fr/content/02/98/5341bcf985ac163a305acb46439423fc2cf9.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/introduction.md)): [Latest](../../../locales/fr/content/a9/85/70d9a7a5e6dd9080ca048f78d66235c12b47.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/hints.md)): [Latest](../../../locales/fr/content/ce/d1/d5408577d59bab2ed4a1b80937b5e1096ed4.md)
+
+### Cars, Assemble! (Voitures, assemble !)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/fr/content/41/84/4533bae327e89ac009bc8b3a6a3c35cda164.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/fr/content/60/ec/1a38c4c8aaf15818287b006b066af7b07989.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/fr/content/ab/5f/42d9d54a08698edbe4e26a598fd228dd36c8.md)
+
+### Config Unpacker (Extracteur de configuration)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/config-unpacker/.docs/instructions.md)): [Latest](../../../locales/fr/content/39/2f/a6dfb2b5974b45b5c3c6475bd4b68a80eb63.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/config-unpacker/.docs/introduction.md)): [Latest](../../../locales/fr/content/ef/96/753b3e23801bfc8419c148e75f5517f1fbc7.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/config-unpacker/.docs/hints.md)): [Latest](../../../locales/fr/content/95/b3/3532ca2f00a0f6dbc36e07047c65abdf858b.md)
+
+### Currency Value (Valeur monétaire)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/currency-value/.docs/instructions.md)): [Latest](../../../locales/fr/content/76/a8/02a0aef5adebce127bce98f6c1d0e5d74664.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/currency-value/.docs/introduction.md)): [Latest](../../../locales/fr/content/50/b2/66b6b1c50e5662f42f391f62b1020ce37667.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/currency-value/.docs/hints.md)): [Latest](../../../locales/fr/content/bf/54/6c526f5079bbea19464bfcf33b80e05b7197.md)
+
+### Elon's Toys (Les jouets d'Elon)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/elons-toys/.docs/instructions.md)): [Latest](../../../locales/fr/content/c1/88/a32a26cf7cad9dc3473b69baafdf3cb73be2.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/elons-toys/.docs/introduction.md)): [Latest](../../../locales/fr/content/3e/9f/f209f95aa45237dfcbaa8ad5c74beac6602e.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/elons-toys/.docs/hints.md)): [Latest](../../../locales/fr/content/92/00/92f9928a6fb2175b601580a86c557f8469d2.md)
+
+### Freelancer Rates (Tarifs d'un freelance)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/freelancer-rates/.docs/instructions.md)): [Latest](../../../locales/fr/content/9f/90/4a59ae975d18e124b14bc6b652996e0bb62e.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/freelancer-rates/.docs/introduction.md)): [Latest](../../../locales/fr/content/d1/d3/1e117935c84f8103d0ddfe2d11f431a5ec7b.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/freelancer-rates/.docs/hints.md)): [Latest](../../../locales/fr/content/ed/cd/57ea407ec5c7903f5bfaac408b584595dfa2.md)
+
+### Handler Hierarchy (Hiérarchie de gestionnaires)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/instructions.md)): [Latest](../../../locales/fr/content/1d/18/5db42507c3b90a1e7988ef98e9f094e0e1da.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/introduction.md)): [Latest](../../../locales/fr/content/57/d6/e016cb1d518af1483b3fc2bfca0e421c6c24.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/hints.md)): [Latest](../../../locales/fr/content/ed/7e/d272adead240e4049de4dffc77c75c3cc2c4.md)
+
+### High Score Board (Tableau des meilleurs scores)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/high-score-board/.docs/instructions.md)): [Latest](../../../locales/fr/content/da/83/d448cb013edb891fac5accf6fa1c1338fded.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/high-score-board/.docs/introduction.md)): [Latest](../../../locales/fr/content/13/37/ab28b892bd2482b7c0c08b56389e04371683.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/high-score-board/.docs/hints.md)): [Latest](../../../locales/fr/content/7e/db/19f4e218146f9069625fa0b797182b94799d.md)
+
+### Language List (Liste de langages)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/language-list/.docs/instructions.md)): [Latest](../../../locales/fr/content/dc/05/5a5ce75c09a708c1c39ce6ec838a50aadd43.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/language-list/.docs/introduction.md)): [Latest](../../../locales/fr/content/dc/6e/d68f24180b128d224f9bf812375af687cd26.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/language-list/.docs/hints.md)): [Latest](../../../locales/fr/content/f2/95/6bbb311a2faa84f9f9a91d27d3f1257de40b.md)
+
+### Lasagna Master (Maître de la lasagne)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/instructions.md)): [Latest](../../../locales/fr/content/f0/91/c4f2d60a49fbb76a42e8520fb0a2d037f80a.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/fr/content/d7/6c/37d4997886b7c88f2688697d7ddb86dd06e5.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lasagna-master/.docs/hints.md)): [Latest](../../../locales/fr/content/f8/87/46d31da7fdc3eb9f97c86879969dd052dc15.md)
+
+### Logs, Logs, Logs! (Des logs, des logs, des logs !)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/logs-logs-logs/.docs/instructions.md)): [Latest](../../../locales/fr/content/56/d5/15c1a7e26bbd4fbae7faaa7c9d2104d1c0e0.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/logs-logs-logs/.docs/introduction.md)): [Latest](../../../locales/fr/content/dd/48/ab7fdb9424456151bf21fcd3b3bae614c784.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/logs-logs-logs/.docs/hints.md)): [Latest](../../../locales/fr/content/3f/9a/9155a720a35bc4e710cf23da0d51ea0a2176.md)
+
+### Lucian's Luscious Lasagna (Les lasagnes délicieuses de Lucian)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/instructions.md)): [Latest](../../../locales/fr/content/61/6c/f2f81d8d5113bae5c46738e7cd2eac8a046b.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/introduction.md)): [Latest](../../../locales/fr/content/d8/0e/c4e47e21a8c87db1da5240e24b7921a72b79.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/lucians-luscious-lasagna/.docs/hints.md)): [Latest](../../../locales/fr/content/02/61/7fc3b43dee668c849c90c3d026aa72f44bb6.md)
+
+### Parsing Log Files (Analyse les fichiers de logs)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/parsing-log-files/.docs/instructions.md)): [Latest](../../../locales/fr/content/0f/b7/aa89b7c25b6580528f59a2f108709284895f.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/parsing-log-files/.docs/introduction.md)): [Latest](../../../locales/fr/content/50/34/44503f1a209fab94475d1d60478b53800c83.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/parsing-log-files/.docs/hints.md)): [Latest](../../../locales/fr/content/ab/80/0513a13d8b96a03bd25571304b94604de720.md)
+
+### Pipeline Filter (Filtre de pipeline)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/instructions.md)): [Latest](../../../locales/fr/content/b1/0d/a4ff5a60a6b136ec9ecf20b9b4fc97530724.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/introduction.md)): [Latest](../../../locales/fr/content/01/3d/cc48b11376ef5ebf59d8e2ad93b405e60c84.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/pipeline-filter/.docs/hints.md)): [Latest](../../../locales/fr/content/cc/8d/f2b84dd658dcee70c082fcddd18763108ed5.md)
+
+### Poetry Club Door Policy (Règles d'accès du club de poésie)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/poetry-club-door-policy/.docs/instructions.md)): [Latest](../../../locales/fr/content/af/91/0be76ab76bb31e2519f3a9aa589aab30e543.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/poetry-club-door-policy/.docs/introduction.md)): [Latest](../../../locales/fr/content/24/7e/09c1f8f36c9e45c4115f17ae6b63024cecf0.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/poetry-club-door-policy/.docs/hints.md)): [Latest](../../../locales/fr/content/47/36/8d19f412af85d099b1c13e38335ca50d79f4.md)
+
+### Read-Only Schema (Schéma en lecture seule)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/read-only-schema/.docs/instructions.md)): [Latest](../../../locales/fr/content/c2/36/b2251f0ef5c00ee39ea69bfe8a0218da5886.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/read-only-schema/.docs/introduction.md)): [Latest](../../../locales/fr/content/42/5d/c01bdb1c7b3d49842549ee21e80fb919f9e8.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/read-only-schema/.docs/hints.md)): [Latest](../../../locales/fr/content/af/a8/762a5e813ccbca9ba730609028ef10d60664.md)
+
+### Regular Chatbot (Chatbot à expressions régulières)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/regular-chatbot/.docs/instructions.md)): [Latest](../../../locales/fr/content/75/19/8b2a13ec11af8bb53cf800cabd48bc2c5026.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/regular-chatbot/.docs/introduction.md)): [Latest](../../../locales/fr/content/82/e2/8752a4321f9269878824308b8219c1010a22.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/regular-chatbot/.docs/hints.md)): [Latest](../../../locales/fr/content/42/97/7fd8341355b54e7c09972a9b4c6ee50e439b.md)
+
+### Request Builder (Constructeur de requêtes)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/instructions.md)): [Latest](../../../locales/fr/content/dc/2e/3d6a3fd3e1458d898932af9c0f303fd586ea.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/introduction.md)): [Latest](../../../locales/fr/content/51/ec/f4996fb943e8ab47808efeef37dc95ccc727.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/hints.md)): [Latest](../../../locales/fr/content/2a/47/96f7f35492027125332e5360e27aa96e66e0.md)
+
+### Scope Guard (Garde de portée)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/scope-guard/.docs/instructions.md)): [Latest](../../../locales/fr/content/0e/29/81542463c5f5830ba1ae9bf52b3541c8ba60.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/scope-guard/.docs/introduction.md)): [Latest](../../../locales/fr/content/66/29/37224cce1f4bb2c40c2d52777b54d403b8cf.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/scope-guard/.docs/hints.md)): [Latest](../../../locales/fr/content/47/8c/614bf07fc7fa6d6ffcf41c9638dd6da3f32a.md)
+
+### Tag Catalog (Catalogue d'étiquettes)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/instructions.md)): [Latest](../../../locales/fr/content/e6/bc/e8948a91d26aeb497a2a4b4c1dda9a155d32.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/introduction.md)): [Latest](../../../locales/fr/content/f7/40/b18bffbb21500802a89d30449d52cd502ae5.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/hints.md)): [Latest](../../../locales/fr/content/f8/6a/bb9eae1f4b032cacb07f909b3ae12eca02c3.md)
+
+### Take-A-Number (Prends un numéro)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/instructions.md)): [Latest](../../../locales/fr/content/fb/7a/59dc97d12a1fdc93b3428ffd6be54e9865f8.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/introduction.md)): [Latest](../../../locales/fr/content/f9/df/459dfaa105b9f7148429df215468ad9fe856.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/hints.md)): [Latest](../../../locales/fr/content/a3/a8/938d89dcc6e63e76b4414971d2db33830146.md)
+
+### Tracks on Tracks on Tracks (Parcours sur parcours sur parcours)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/instructions.md)): [Latest](../../../locales/fr/content/ee/06/43135f060afab37ac252f4dae9b07a306790.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/introduction.md)): [Latest](../../../locales/fr/content/35/43/98738c817fbc4aa2764c30e92e5ab1c41718.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/hints.md)): [Latest](../../../locales/fr/content/2b/e5/00635f3840de02bc852e780b5150ba55f6eb.md)
+
+### Trait Composer (Compositeur de traits)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/trait-composer/.docs/instructions.md)): [Latest](../../../locales/fr/content/d4/9d/4580315f40ad1811787aad72939390a260f9.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/trait-composer/.docs/introduction.md)): [Latest](../../../locales/fr/content/4f/9a/61ac400b79ead7ad3420c1719a7be3b3d858.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/trait-composer/.docs/hints.md)): [Latest](../../../locales/fr/content/34/3c/17995580a2bc899f8749c78a391b8a8fe374.md)
+
+### Unicode Inspector (Inspecteur Unicode)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unicode-inspector/.docs/instructions.md)): [Latest](../../../locales/fr/content/56/e2/3270b660fc5826e31d90a516cd96a6c44531.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unicode-inspector/.docs/introduction.md)): [Latest](../../../locales/fr/content/42/08/abc08956212c2c499ca39adef407978903d6.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unicode-inspector/.docs/hints.md)): [Latest](../../../locales/fr/content/58/67/5a2859a51ecc3acf38d26087056d158bd67f.md)
+
+### Unit Registry (Registre d'unités)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unit-registry/.docs/instructions.md)): [Latest](../../../locales/fr/content/b2/b5/13c1b586568ed487a644b11f6ff573d23240.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unit-registry/.docs/introduction.md)): [Latest](../../../locales/fr/content/71/9f/5ad59847b2ab7ce453217fe2e6f451514550.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/unit-registry/.docs/hints.md)): [Latest](../../../locales/fr/content/45/36/496008968ef210dfa06aa0043e69f66c905d.md)
+
+### Windowed Stream (Flux fenêtré)
+
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/windowed-stream/.docs/instructions.md)): [Latest](../../../locales/fr/content/2f/9f/cbfc6b28fef0555693779636e53cbc6d1ef7.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/windowed-stream/.docs/introduction.md)): [Latest](../../../locales/fr/content/94/c9/836ba615be56d3fb62a608362e82cb57bff3.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/windowed-stream/.docs/hints.md)): [Latest](../../../locales/fr/content/41/ea/772cbe3808db5b98aee4a2d78acee76a8f1a.md)
+
 ## Concepts
 
 ### Basics (Les bases)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/fr/content/b7/18/aa2bb77b9b7a09b5ee39553c67b2fba510a9.md)
-  - [`8d6f10a656`](../../../locales/fr/content/8d/6f/10a656a1066630ec80c437d70dff07247d8b.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/basics/about.md)): [Latest](../../../locales/fr/content/bb/8f/d4dd30b2fa25c8ec02e6876e8b6fe6f1f1d6.md)
   - [`72a2a21272`](../../../locales/fr/content/72/a2/a21272fd6cc42f54002c5a918766c7007fd9.md)
-  - [`5af352db8d`](../../../locales/fr/content/5a/f3/52db8d120d88e0cf1d4e725e4959481e1207.md)
 
 ### Booleans (Booléens)
 
@@ -779,33 +959,38 @@ This page is generated from [the index](../../json/fr/moonscript.json) by `scrip
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/ABOUT.md)): [Latest](../../../locales/fr/content/26/0c/bc8e125953fde6638ebb4f0a884c061195ee.md)
+  - [`9864ed0030`](../../../locales/fr/content/98/64/ed00303fd196319f4058cddc6994eaed0a14.md)
 
 ### How to learn MoonScript (Comment apprendre MoonScript)
 
 - `LEARNING.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/LEARNING.md)): [Latest](../../../locales/fr/content/bf/cd/dfc76febd4f2b71ea9a6cee4ab92231c3308.md)
+  - [`b14434dc01`](../../../locales/fr/content/b1/44/34dc01362de2abac1b97d0cc6b759d3a2c8b.md)
 
 ### Installing MoonScript locally (Installe MoonScript en local)
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fr/content/a1/47/50cacde98b9caec8eed303e66f337ba20da4.md)
+  - [`cd6ce8521d`](../../../locales/fr/content/cd/6c/e8521d1baba7dc72cdaf56a8a9eb3cb23882.md)
 
 ### Testing on the MoonScript track (Tester sur le parcours MoonScript)
 
-- `TESTS.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/fr/content/fc/5d/331d7d853d32f161049f4a94728f8eaaf3f8.md)
-  - [`215d962f62`](../../../locales/fr/content/21/5d/962f62f9719b8e776552fb7727da9f942317.md)
+- `TESTS.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/fr/content/21/5d/962f62f9719b8e776552fb7727da9f942317.md)
   - [`189adea153`](../../../locales/fr/content/18/9a/dea153d81f99fa6156343b04ebe932c0a3aa.md)
+  - [`bec9502b89`](../../../locales/fr/content/be/c9/502b8987111c0315223e21e299485767937f.md)
 
 ### Useful MoonScript resources (Ressources utiles pour MoonScript)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/moonscript/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/fr/content/1d/18/2b98479b878992926dba3aefeeeb50abc480.md)
+  - [`9811f04604`](../../../locales/fr/content/98/11/f0460410a89cfc315937e9d39dc64e17f016.md)
 
 ## Shared exercise docs
 
 ### help.md
 
 - `help.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/fr/content/01/fd/b0b8f7bd3e5a9e6ab0dcd8c9c181fe1daeaa.md)
+  - [`45aa2d6411`](../../../locales/fr/content/45/aa/2d6411fe5d62666ad52d0981ca77f05503cd.md)
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/fr/content/cd/86/583f095c63c21f7428690786e0cd5988d841.md)
-  - [`a49898b5da`](../../../locales/fr/content/a4/98/98b5dac54ef7270849dd4855255854609d8c.md)
+- `tests.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/fr/content/a4/98/98b5dac54ef7270849dd4855255854609d8c.md)
   - [`5e988f41be`](../../../locales/fr/content/5e/98/8f41be017e40f836e1b1384aee2b1414534d.md)
+  - [`1f197bf7fc`](../../../locales/fr/content/1f/19/7bf7fc362ce77b023b134ec9d0b7d18a16e0.md)
