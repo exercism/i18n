@@ -284,7 +284,7 @@
     "knowledgeInfo.intermediateKnowledge": "Це завдання потребує <strong>середніх</strong> знань Exercism.",
     "knowledgeInfo.keyPrinciplesOfArea": "Щоб узятися за це завдання, потрібно знати ключові принципи {{desc}}. Якщо ця тема незнайома, можна вчитися в процесі роботи, але, ймовірно, знадобиться кілька годин на читання документації, щоб надолужити.",
     "knowledgeInfo.advancedKnowledge": "Це завдання потребує <strong>просунутих</strong> знань Exercism.",
-    "knowledgeInfo.solidUnderstandingOfArea": "Щоб узятися за це завдання, потрібне ґрунтовне розуміння{{desc}}. Якщо його немає, ймовірно, доведеться працювати в парі з кимось досвідченішим.",
+    "knowledgeInfo.solidUnderstandingOfArea": "Щоб узятися за це завдання, потрібне ґрунтовне розуміння {{desc}}. Якщо його немає, ймовірно, доведеться працювати в парі з кимось досвідченішим.",
     "moduleInfo.analyzers": "У цьому завданні ми працюватимемо над <strong>аналізаторами</strong>.",
     "moduleInfo.analyzersDescription": "Аналізатори беруть код і генерують автоматичні підказки, як зробити код більш ідіоматичним.",
     "moduleInfo.concepts": "Це завдання про <strong>концепції</strong>.",
