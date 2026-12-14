@@ -387,7 +387,8 @@ This page is generated from [the index](../../json/zh-CN/arturo.json) by `script
 
 ### Installing Arturo locally (在本地安装 Arturo)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-CN/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/zh-CN/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+  - [`99b6505602`](../../../locales/zh-CN/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
 
 ### Testing on the Arturo track (在 Arturo 赛道上测试)
 

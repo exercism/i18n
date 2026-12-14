@@ -212,7 +212,7 @@ This page is generated from [the index](../../json/hu/arturo.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/nucleotide-count/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/8d/9ba5a5ee79a79fc4ff3e1d942c6c7f7c68af.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/hu/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
@@ -407,7 +407,8 @@ This page is generated from [the index](../../json/hu/arturo.json) by `scripts/b
 
 ### Installing Arturo locally (Az Arturo helyi telepítése)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hu/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hu/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+  - [`99b6505602`](../../../locales/hu/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
 
 ### Testing on the Arturo track (Tesztelés az Arturo-kurzuson)
 

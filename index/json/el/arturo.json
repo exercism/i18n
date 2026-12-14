@@ -88,7 +88,7 @@
   },
   "paths": {
     "docs/ABOUT.md": ["48e9769defea649cd2bacf53e60be0d530db7be6"],
-    "docs/INSTALLATION.md": ["99b650560267708e62150853af6be1fce4ba09ea"],
+    "docs/INSTALLATION.md": ["659b2c078a4bd8a487ce4c2f9ecd934f01959f0f","99b650560267708e62150853af6be1fce4ba09ea"],
     "docs/LEARNING.md": ["41a3b2e8a735bd0fec1975fbf2b89d814d09f4be"],
     "docs/RESOURCES.md": ["b330ecd15b779711e9f84505af805d69578ad200"],
     "docs/TESTS.md": ["5ddf1df351e4d1867b7ef8d94ca7227a2b84dd19"],

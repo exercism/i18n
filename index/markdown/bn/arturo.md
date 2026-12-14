@@ -387,7 +387,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Installing Arturo locally (স্থানীয়ভাবে আর্টুরো ইনস্টল করা)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+  - [`99b6505602`](../../../locales/bn/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
 
 ### Testing on the Arturo track (আর্টুরো ট্র্যাকে টেস্টিং)
 

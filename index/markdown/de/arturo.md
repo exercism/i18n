@@ -387,7 +387,8 @@ This page is generated from [the index](../../json/de/arturo.json) by `scripts/b
 
 ### Installing Arturo locally (Arturo lokal installieren)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/de/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/de/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+  - [`99b6505602`](../../../locales/de/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
 
 ### Testing on the Arturo track (Testen im Arturo-Track)
 
