@@ -306,6 +306,11 @@ This page is generated from [the index](../../json/ar/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/ar/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/ar/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
 
+### Pointers (المؤشرات)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/ar/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/ar/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
+
 ### Select Case (اختيار الحالة)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/ar/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)

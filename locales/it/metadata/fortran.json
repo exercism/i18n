@@ -195,5 +195,7 @@
   "concept:type-extension:name": "Estensione di tipo",
   "concept:type-extension:blurb": "L'estensione di tipo costruisce nuovi tipi a partire da quelli esistenti: estendere un tipo, sovrascriverne i binding, definire tipi astratti con binding differiti e usare valori di classe polimorfici con select type.",
   "concept:operator-overloading:name": "Overload degli operatori",
-  "concept:operator-overloading:blurb": "Il sovraccarico degli operatori dà un significato a operatori come + e == per i tuoi tipi, tramite blocchi di interfaccia: puoi sovraccaricare operatori esistenti, definirne di nuovi come .dot., definire l'assegnazione e scrivere interfacce generiche."
+  "concept:operator-overloading:blurb": "Il sovraccarico degli operatori dà un significato a operatori come + e == per i tuoi tipi, tramite blocchi di interfaccia: puoi sovraccaricare operatori esistenti, definirne di nuovi come .dot., definire l'assegnazione e scrivere interfacce generiche.",
+  "concept:pointers:name": "Puntatori",
+  "concept:pointers:blurb": "I puntatori fanno riferimento ad altre variabili: dichiara i puntatori e i target, associali con =>, verificali con associated, dissociali con null() e alloca nuovi target."
 }

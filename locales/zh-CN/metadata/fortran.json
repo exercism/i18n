@@ -195,5 +195,7 @@
   "concept:type-extension:name": "类型扩展",
   "concept:type-extension:blurb": "类型扩展在已有类型的基础上构建新类型：扩展一个类型、覆盖它的绑定、定义带延迟绑定的抽象类型，并使用多态的类值和 select type。",
   "concept:operator-overloading:name": "运算符重载",
-  "concept:operator-overloading:blurb": "运算符重载借助接口块，让你自己的类型也能理解 + 和 == 等运算符：重载已有运算符，定义 .dot. 等新运算符，定义赋值运算，并编写泛型接口。"
+  "concept:operator-overloading:blurb": "运算符重载借助接口块，让你自己的类型也能理解 + 和 == 等运算符：重载已有运算符，定义 .dot. 等新运算符，定义赋值运算，并编写泛型接口。",
+  "concept:pointers:name": "指针",
+  "concept:pointers:blurb": "指针指向其他变量：声明指针和目标，用 => 将它们关联起来，用 associated 进行测试，用 null() 解除关联，并分配新的目标。"
 }

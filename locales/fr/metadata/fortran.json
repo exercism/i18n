@@ -195,5 +195,7 @@
   "concept:type-extension:name": "Extension de type",
   "concept:type-extension:blurb": "L'extension de type construit de nouveaux types à partir de types existants : étendre un type, redéfinir ses liaisons, définir des types abstraits avec des liaisons différées et utiliser des valeurs de classe polymorphes avec select type.",
   "concept:operator-overloading:name": "Surcharge d'opérateurs",
-  "concept:operator-overloading:blurb": "La surcharge d'opérateurs donne un sens aux opérateurs tels que + et == pour tes propres types, grâce aux blocs d'interface : surcharger des opérateurs existants, en définir de nouveaux comme .dot., définir l'affectation et écrire des interfaces génériques."
+  "concept:operator-overloading:blurb": "La surcharge d'opérateurs donne un sens aux opérateurs tels que + et == pour tes propres types, grâce aux blocs d'interface : surcharger des opérateurs existants, en définir de nouveaux comme .dot., définir l'affectation et écrire des interfaces génériques.",
+  "concept:pointers:name": "Pointeurs",
+  "concept:pointers:blurb": "Les pointeurs font référence à d'autres variables : déclare des pointeurs et des cibles, associe-les avec `=>`, teste-les avec `associated`, dissocie-les avec `null()` et alloue de nouvelles cibles."
 }

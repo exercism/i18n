@@ -195,5 +195,7 @@
   "concept:type-extension:name": "타입 확장",
   "concept:type-extension:blurb": "타입 확장은 기존 타입을 바탕으로 새 타입을 만들어요: 타입을 확장하고 바인딩을 재정의하며, 지연된 바인딩을 가진 추상 타입을 정의하고, select type으로 다형 클래스 값을 사용해요.",
   "concept:operator-overloading:name": "연산자 오버로딩",
-  "concept:operator-overloading:blurb": "연산자 오버로딩은 인터페이스 블록을 통해 +와 == 같은 연산자에 직접 만든 타입에서의 의미를 부여하며, 기존 연산자를 오버로드하고 .dot. 같은 새 연산자와 대입 연산자를 정의하고 제네릭 인터페이스를 작성할 수 있게 해요."
+  "concept:operator-overloading:blurb": "연산자 오버로딩은 인터페이스 블록을 통해 +와 == 같은 연산자에 직접 만든 타입에서의 의미를 부여하며, 기존 연산자를 오버로드하고 .dot. 같은 새 연산자와 대입 연산자를 정의하고 제네릭 인터페이스를 작성할 수 있게 해요.",
+  "concept:pointers:name": "포인터",
+  "concept:pointers:blurb": "포인터는 다른 변수를 가리켜요: 포인터와 대상을 선언하고, `=>`로 연결하고, `associated`로 확인하고, `null()`로 연결을 끊고, 새 대상을 할당해요."
 }

@@ -195,5 +195,7 @@
   "concept:type-extension:name": "Típusbővítés",
   "concept:type-extension:blurb": "A típusbővítés meglévő típusokra épít új típusokat: egy típus kiterjesztése, bindingjainak felülírása, absztrakt típusok definiálása elhalasztott bindingokkal, valamint polimorf osztályértékek használata a select type szerkezettel.",
   "concept:operator-overloading:name": "Operátortúlterhelés",
-  "concept:operator-overloading:blurb": "Az operátorok túlterhelése az interfészblokkokon keresztül értelmet ad a + és az == operátoroknak a saját típusaid számára: túlterhelhetsz meglévő operátorokat, definiálhatsz újakat is, például a .dot. operátort, definiálhatsz értékadást, és generikus interfészeket írhatsz."
+  "concept:operator-overloading:blurb": "Az operátorok túlterhelése az interfészblokkokon keresztül értelmet ad a + és az == operátoroknak a saját típusaid számára: túlterhelhetsz meglévő operátorokat, definiálhatsz újakat is, például a .dot. operátort, definiálhatsz értékadást, és generikus interfészeket írhatsz.",
+  "concept:pointers:name": "Mutatók",
+  "concept:pointers:blurb": "A mutatók más változókra hivatkoznak: deklaráld a mutatókat és a célváltozókat, társítsd őket a => jellel, ellenőrizd őket az associated függvénnyel, szüntesd meg a társításukat a null() hívással, és foglalj új célváltozókat."
 }

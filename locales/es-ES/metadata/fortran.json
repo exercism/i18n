@@ -195,5 +195,7 @@
   "concept:type-extension:name": "Extensión de tipos",
   "concept:type-extension:blurb": "La extensión de tipos crea tipos nuevos a partir de los existentes: extiende un tipo, sobrescribe sus enlaces, define tipos abstractos con enlaces diferidos y usa valores polimórficos de class con select type.",
   "concept:operator-overloading:name": "Sobrecarga de operadores",
-  "concept:operator-overloading:blurb": "La sobrecarga de operadores da un significado a operadores como + y == para tus propios tipos, a través de bloques de interfaz: sobrecarga operadores existentes, define otros nuevos como .dot., define la asignación y escribe interfaces genéricas."
+  "concept:operator-overloading:blurb": "La sobrecarga de operadores da un significado a operadores como + y == para tus propios tipos, a través de bloques de interfaz: sobrecarga operadores existentes, define otros nuevos como .dot., define la asignación y escribe interfaces genéricas.",
+  "concept:pointers:name": "Punteros",
+  "concept:pointers:blurb": "Los punteros hacen referencia a otras variables: declara punteros y destinos, asócialos con =>, compruébalos con associated, desasócialos con null() y asigna nuevos destinos."
 }

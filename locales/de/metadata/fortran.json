@@ -195,5 +195,7 @@
   "concept:type-extension:name": "Typerweiterung",
   "concept:type-extension:blurb": "Die Typerweiterung baut neue Typen auf bestehenden auf: Du erweiterst einen Typ, überschreibst seine Bindungen, definierst abstrakte Typen mit verzögerten Bindungen und nutzt polymorphe Klassenwerte mit select type.",
   "concept:operator-overloading:name": "Operatorüberladung",
-  "concept:operator-overloading:blurb": "Mit der Operatorüberladung bekommen Operatoren wie + und == eine Bedeutung für deine eigenen Typen, und zwar über Interface-Blöcke: Du überlädst vorhandene Operatoren, definierst neue wie .dot., legst die Zuweisung fest und schreibst generische Interfaces."
+  "concept:operator-overloading:blurb": "Mit der Operatorüberladung bekommen Operatoren wie + und == eine Bedeutung für deine eigenen Typen, und zwar über Interface-Blöcke: Du überlädst vorhandene Operatoren, definierst neue wie .dot., legst die Zuweisung fest und schreibst generische Interfaces.",
+  "concept:pointers:name": "Zeiger",
+  "concept:pointers:blurb": "Zeiger verweisen auf andere Variablen: deklariere Zeiger und Ziele, verknüpfe sie mit =>, prüfe sie mit associated, löse die Verknüpfung mit null() auf und lege neue Ziele an."
 }
