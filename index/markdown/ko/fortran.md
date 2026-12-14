@@ -238,7 +238,8 @@ This page is generated from [the index](../../json/ko/fortran.json) by `scripts/
 
 ### Arrays (배열)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/ko/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/ko/content/f7/6d/05a0d071397a5b5293542f02b5ace2ab6d91.md)
+  - [`01ccd1f556`](../../../locales/ko/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/ko/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
 
 ### Basics (기초)
