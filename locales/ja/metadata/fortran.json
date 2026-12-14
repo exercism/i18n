@@ -201,5 +201,7 @@
   "concept:recursion:name": "再帰",
   "concept:recursion:blurb": "再帰関数は自分自身を呼び出す関数で、再帰的であることを宣言し、`result`節で結果に名前を付け、基底ケースと再帰ケースを用意し、ループを使うほうがよい場面も見極めます。",
   "concept:bitwise-operations:name": "ビット演算",
-  "concept:bitwise-operations:blurb": "Fortranでは、組み込み関数を使って整数のビットを操作し、`iand`、`ior`、`ieor`、`not`でビットを組み合わせ、`shiftl`と`shiftr`で移動させ、`btest`、`ibset`、`ibclr`で個々のビットを扱い、`popcnt`でビットを数えます。"
+  "concept:bitwise-operations:blurb": "Fortranでは、組み込み関数を使って整数のビットを操作し、`iand`、`ior`、`ieor`、`not`でビットを組み合わせ、`shiftl`と`shiftr`で移動させ、`btest`、`ibset`、`ibclr`で個々のビットを扱い、`popcnt`でビットを数えます。",
+  "concept:complex-numbers:name": "複素数",
+  "concept:complex-numbers:blurb": "Fortranには組み込みの複素数型があります。宣言するときはkindで種類を指定し、値はcmplxで作り、real、aimag、abs、conjgで取り出せます。平面内の回転には極形式を使います。"
 }

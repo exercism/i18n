@@ -201,5 +201,7 @@
   "concept:recursion:name": "الاستدعاء الذاتي",
   "concept:recursion:blurb": "الدالة التعاودية تنادي نفسها: أعلن أنها `recursive`، وسمِّ ناتجها بجملة `result`، وامنحها حالات أساسية وحالات تعاودية، واعرف متى تكون الحلقة الخيار الأفضل.",
   "concept:bitwise-operations:name": "العمليات البتية",
-  "concept:bitwise-operations:blurb": "تتعامل Fortran مع بتات الأعداد الصحيحة باستخدام دوال أصلية: تجمع iand وior وieor وnot بينها، وتزيحها shiftl وshiftr، وتعمل btest وibset وibclr على بتات مفردة، وتحصيها popcnt."
+  "concept:bitwise-operations:blurb": "تتعامل Fortran مع بتات الأعداد الصحيحة باستخدام دوال أصلية: تجمع iand وior وieor وnot بينها، وتزيحها shiftl وshiftr، وتعمل btest وibset وibclr على بتات مفردة، وتحصيها popcnt.",
+  "concept:complex-numbers:name": "الأعداد المركبة",
+  "concept:complex-numbers:blurb": "توفّر Fortran نوعًا مدمجًا للأعداد المركبة: صرّح عنه باستخدام `kind`، وأنشئ القيم باستخدام `cmplx`، وفكّكها باستخدام `real` و`aimag` و`abs` و`conjg`، واستخدم الصيغة القطبية للدوران في المستوي."
 }

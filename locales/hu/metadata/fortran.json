@@ -201,5 +201,7 @@
   "concept:recursion:name": "Rekurzió",
   "concept:recursion:blurb": "A rekurzív függvény önmagát hívja: rekurzívként deklaráld, az eredményét egy result záradékkal nevezd el, adj meg hozzá alap- és rekurzív eseteket, és tudnod kell, mikor jobb választás egy ciklus.",
   "concept:bitwise-operations:name": "Bitenkénti műveletek",
-  "concept:bitwise-operations:blurb": "A Fortran az egész számok bitjeit beépített függvényekkel kezeli: az iand, ior, ieor és not kombinálják őket, a shiftl és a shiftr eltolják őket, a btest, ibset és ibclr egyes biteken működnek, a popcnt pedig megszámolja őket."
+  "concept:bitwise-operations:blurb": "A Fortran az egész számok bitjeit beépített függvényekkel kezeli: az iand, ior, ieor és not kombinálják őket, a shiftl és a shiftr eltolják őket, a btest, ibset és ibclr egyes biteken működnek, a popcnt pedig megszámolja őket.",
+  "concept:complex-numbers:name": "Komplex számok",
+  "concept:complex-numbers:blurb": "A Fortran beépített komplex típussal rendelkezik: deklaráld egy kind értékkel, hozz létre értékeket a cmplx függvénnyel, szedd szét őket a real, aimag, abs és conjg függvénnyel, a síkbeli forgatásokhoz pedig használd a poláris alakot."
 }

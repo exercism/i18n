@@ -291,6 +291,11 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/hu/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/hu/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
 
+### Complex Numbers (Komplex számok)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/introduction.md)): [Latest](../../../locales/hu/content/99/60/26348e8a43201e6c4e79705db0a56ef1a3d9.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/about.md)): [Latest](../../../locales/hu/content/db/18/1bfff418da1890ef3c71ef8e7b67f5e9ff3b.md)
+
 ### Conditionals (Elágazások)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)

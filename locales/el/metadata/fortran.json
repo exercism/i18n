@@ -201,5 +201,7 @@
   "concept:recursion:name": "Αναδρομή",
   "concept:recursion:blurb": "Μια αναδρομική συνάρτηση καλεί τον εαυτό της: δήλωσέ τη ως αναδρομική, όρισε το αποτέλεσμά της με μια ρήτρα αποτελέσματος, δώσε της περιπτώσεις βάσης και αναδρομικές περιπτώσεις και μάθε πότε ο βρόχος είναι η καλύτερη επιλογή.",
   "concept:bitwise-operations:name": "Πράξεις σε επίπεδο bit",
-  "concept:bitwise-operations:blurb": "Η Fortran χειρίζεται τα bit των ακεραίων με ενσωματωμένες συναρτήσεις: οι iand, ior, ieor και not τα συνδυάζουν, οι shiftl και shiftr τα μετακινούν, οι btest, ibset και ibclr δουλεύουν σε μεμονωμένα bit και η popcnt τα μετράει."
+  "concept:bitwise-operations:blurb": "Η Fortran χειρίζεται τα bit των ακεραίων με ενσωματωμένες συναρτήσεις: οι iand, ior, ieor και not τα συνδυάζουν, οι shiftl και shiftr τα μετακινούν, οι btest, ibset και ibclr δουλεύουν σε μεμονωμένα bit και η popcnt τα μετράει.",
+  "concept:complex-numbers:name": "Μιγαδικοί αριθμοί",
+  "concept:complex-numbers:blurb": "Η Fortran διαθέτει ενσωματωμένο τύπο complex: δήλωσέ τον με ένα kind, κατασκεύασε τιμές με cmplx, χώρισέ τες στα μέρη τους με real, aimag, abs και conjg, και χρησιμοποίησε την πολική μορφή για περιστροφές στο επίπεδο."
 }

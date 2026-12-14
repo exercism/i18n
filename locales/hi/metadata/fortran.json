@@ -201,5 +201,7 @@
   "concept:recursion:name": "रिकर्शन",
   "concept:recursion:blurb": "रिकर्शन वाला फंक्शन खुद को कॉल करता है: उसे recursive घोषित कीजिए, result क्लॉज़ से उसके परिणाम का नाम रखिए, उसे बेस केस और रिकर्शन केस दीजिए, और यह भी समझिए कि कब लूप बेहतर विकल्प होता है।",
   "concept:bitwise-operations:name": "बिटवाइज़ ऑपरेशन",
-  "concept:bitwise-operations:blurb": "Fortran पूर्णांकों के बिट को इंट्रिन्सिक फंक्शन के ज़रिए बदलता है: iand, ior, ieor और not बिट को जोड़ते हैं, shiftl और shiftr उन्हें खिसकाते हैं, btest, ibset और ibclr एक ही बिट पर काम करते हैं, और popcnt बिट गिनता है।"
+  "concept:bitwise-operations:blurb": "Fortran पूर्णांकों के बिट को इंट्रिन्सिक फंक्शन के ज़रिए बदलता है: iand, ior, ieor और not बिट को जोड़ते हैं, shiftl और shiftr उन्हें खिसकाते हैं, btest, ibset और ibclr एक ही बिट पर काम करते हैं, और popcnt बिट गिनता है।",
+  "concept:complex-numbers:name": "सम्मिश्र संख्याएँ",
+  "concept:complex-numbers:blurb": "Fortran में कॉम्प्लेक्स टाइप अंतर्निहित है: इसे kind के साथ घोषित कीजिए, cmplx से वैल्यू बनाइए, real, aimag, abs और conjg से उन्हें अलग-अलग कीजिए, और समतल में घुमाव के लिए ध्रुवीय रूप का उपयोग कीजिए।"
 }

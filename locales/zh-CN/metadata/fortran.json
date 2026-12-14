@@ -201,5 +201,7 @@
   "concept:recursion:name": "递归",
   "concept:recursion:blurb": "递归函数会调用自身：将其声明为 recursive，用 result 子句为结果命名，设置基准情况和递归情况，并判断什么时候用循环更合适。",
   "concept:bitwise-operations:name": "位运算",
-  "concept:bitwise-operations:blurb": "Fortran 用内置函数操作整数的各个位：iand、ior、ieor 和 not 用来组合这些位，shiftl 和 shiftr 用来移动它们，btest、ibset 和 ibclr 针对单个位操作，popcnt 则用来计数。"
+  "concept:bitwise-operations:blurb": "Fortran 用内置函数操作整数的各个位：iand、ior、ieor 和 not 用来组合这些位，shiftl 和 shiftr 用来移动它们，btest、ibset 和 ibclr 针对单个位操作，popcnt 则用来计数。",
+  "concept:complex-numbers:name": "复数",
+  "concept:complex-numbers:blurb": "Fortran 内置了复数类型：用 kind 声明，用 cmplx 构造值，用 real、aimag、abs 和 conjg 拆解复数，并用极坐标形式完成平面上的旋转。"
 }

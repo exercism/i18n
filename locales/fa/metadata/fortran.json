@@ -201,5 +201,7 @@
   "concept:recursion:name": "بازگشت",
   "concept:recursion:blurb": "تابع بازگشتی خودش را فراخوانی می‌کند: آن را بازگشتی اعلام کنید، نتیجه‌اش را با یک عبارت `result` نام‌گذاری کنید، حالت‌های پایه و حالت‌های بازگشتی را برایش تعریف کنید و بدانید چه زمانی حلقه انتخاب بهتری است.",
   "concept:bitwise-operations:name": "عملیات بیتی",
-  "concept:bitwise-operations:blurb": "Fortran با توابع ذاتی، بیت‌های اعداد صحیح را دستکاری می‌کند: `iand`، `ior`، `ieor` و `not` آن‌ها را با هم ترکیب می‌کنند، `shiftl` و `shiftr` آن‌ها را جابه‌جا می‌کنند، `btest`، `ibset` و `ibclr` روی تک‌بیت‌ها کار می‌کنند و `popcnt` آن‌ها را می‌شمارد."
+  "concept:bitwise-operations:blurb": "Fortran با توابع ذاتی، بیت‌های اعداد صحیح را دستکاری می‌کند: `iand`، `ior`، `ieor` و `not` آن‌ها را با هم ترکیب می‌کنند، `shiftl` و `shiftr` آن‌ها را جابه‌جا می‌کنند، `btest`، `ibset` و `ibclr` روی تک‌بیت‌ها کار می‌کنند و `popcnt` آن‌ها را می‌شمارد.",
+  "concept:complex-numbers:name": "عدد مختلط",
+  "concept:complex-numbers:blurb": "Fortran یک نوع `complex` داخلی دارد: آن را با `kind` اعلام کنید، مقادیر را با `cmplx` بسازید، آن‌ها را با `real`، `aimag`، `abs` و `conjg` تجزیه کنید و برای چرخش‌ها در صفحه از شکل قطبی استفاده کنید."
 }

@@ -201,5 +201,7 @@
   "concept:recursion:name": "Rekursion",
   "concept:recursion:blurb": "Eine rekursive Funktion ruft sich selbst auf: Deklariere sie als recursive, benenne ihr Ergebnis mit einer result-Klausel, gib ihr Basisfälle und rekursive Fälle und entscheide, wann eine Schleife die bessere Wahl ist.",
   "concept:bitwise-operations:name": "Bitweise Operationen",
-  "concept:bitwise-operations:blurb": "Fortran manipuliert die Bits von Ganzzahlen mit intrinsischen Funktionen: iand, ior, ieor und not kombinieren sie, shiftl und shiftr verschieben sie, btest, ibset und ibclr arbeiten an einzelnen Bits, und popcnt zählt sie."
+  "concept:bitwise-operations:blurb": "Fortran manipuliert die Bits von Ganzzahlen mit intrinsischen Funktionen: iand, ior, ieor und not kombinieren sie, shiftl und shiftr verschieben sie, btest, ibset und ibclr arbeiten an einzelnen Bits, und popcnt zählt sie.",
+  "concept:complex-numbers:name": "Komplexe Zahlen",
+  "concept:complex-numbers:blurb": "Fortran hat einen eingebauten komplexen Typ: Deklariere ihn mit einer kind-Angabe, erzeuge Werte mit cmplx, zerlege sie mit real, aimag, abs und conjg und nutze die Polarform für Drehungen in der Ebene."
 }

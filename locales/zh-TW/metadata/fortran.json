@@ -201,5 +201,7 @@
   "concept:recursion:name": "遞迴",
   "concept:recursion:blurb": "遞迴函式會呼叫自己：將它宣告為遞迴、用結果子句為其結果命名、給它基本情況與遞迴情況，並了解什麼時候用迴圈會是更好的選擇。",
   "concept:bitwise-operations:name": "位元運算",
-  "concept:bitwise-operations:blurb": "Fortran 使用內建函式來操作整數的位元：iand、ior、ieor 和 not 用來組合位元，shiftl 和 shiftr 用來移動位元，btest、ibset 和 ibclr 處理單一位元，popcnt 則用來計算位元的數量。"
+  "concept:bitwise-operations:blurb": "Fortran 使用內建函式來操作整數的位元：iand、ior、ieor 和 not 用來組合位元，shiftl 和 shiftr 用來移動位元，btest、ibset 和 ibclr 處理單一位元，popcnt 則用來計算位元的數量。",
+  "concept:complex-numbers:name": "複數",
+  "concept:complex-numbers:blurb": "Fortran 內建複數型別：用 kind 宣告，用 cmplx 建立值，用 real、aimag、abs 與 conjg 拆解出各部分，並使用極座標形式在平面上進行旋轉。"
 }

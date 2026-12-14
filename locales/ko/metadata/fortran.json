@@ -201,5 +201,7 @@
   "concept:recursion:name": "재귀",
   "concept:recursion:blurb": "재귀 함수는 자기 자신을 호출해요: 함수를 재귀적으로 선언하고, 결과 절로 결과의 이름을 정하고, 기저 사례와 재귀 사례를 두며, 언제 루프가 더 나은 선택인지 알아둬요.",
   "concept:bitwise-operations:name": "비트 연산",
-  "concept:bitwise-operations:blurb": "Fortran은 내장 함수로 정수의 비트를 조작해요: iand, ior, ieor, not은 비트를 결합하고, shiftl과 shiftr은 비트를 이동하며, btest, ibset, ibclr은 개별 비트를 다루고, popcnt는 비트 수를 세요."
+  "concept:bitwise-operations:blurb": "Fortran은 내장 함수로 정수의 비트를 조작해요: iand, ior, ieor, not은 비트를 결합하고, shiftl과 shiftr은 비트를 이동하며, btest, ibset, ibclr은 개별 비트를 다루고, popcnt는 비트 수를 세요.",
+  "concept:complex-numbers:name": "복소수",
+  "concept:complex-numbers:blurb": "Fortran에는 내장 복소수 타입이 있어요: kind를 지정해 선언하고, cmplx로 값을 만들고, real, aimag, abs, conjg로 값을 풀어내며, 평면에서의 회전에는 극형식을 사용해요."
 }
