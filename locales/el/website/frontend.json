@@ -3556,9 +3556,10 @@
     "replyLabel": "Επεξεργαστής απάντησης",
     "resize": "Αλλαγή μεγέθους του επεξεργαστή σύνταξης",
     "loadingDraft": "Φόρτωση προσχεδίου",
-    "discardEdit.title": "Απόρριψη των αλλαγών σου σε αυτήν την ανάρτηση;",
+    "discardEdit.title": "Απόρριψη των αλλαγών σου;",
     "discardEdit.description": "Οι αλλαγές σου σε αυτήν την ανάρτηση θα χαθούν.",
-    "discardEdit.button": "Απόρριψη αλλαγών"
+    "discardEdit.button": "Απόρριψη αλλαγών",
+    "discardEdit.eyebrow": "Ανάρτηση {{number}} σε αυτό το νήμα"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Διαδρομή πλοήγησης"

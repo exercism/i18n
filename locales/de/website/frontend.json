@@ -3285,9 +3285,10 @@
     "replyLabel": "Antwort-Editor",
     "resize": "Größe des Editors ändern",
     "loadingDraft": "Entwurf wird geladen",
-    "discardEdit.title": "Deine Änderungen an diesem Beitrag verwerfen?",
+    "discardEdit.title": "Deine Änderungen verwerfen?",
     "discardEdit.description": "Deine Änderungen an diesem Beitrag gehen verloren.",
-    "discardEdit.button": "Änderungen verwerfen"
+    "discardEdit.button": "Änderungen verwerfen",
+    "discardEdit.eyebrow": "Beitrag {{number}} in diesem Thread"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Breadcrumb-Navigation"

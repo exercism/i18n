@@ -3375,7 +3375,8 @@
     "loadingDraft": "ড্রাফট লোড হচ্ছে",
     "discardEdit.title": "এই পোস্টে আপনার পরিবর্তনগুলো বাতিল করবেন?",
     "discardEdit.description": "এই পোস্টে আপনার পরিবর্তনগুলো হারিয়ে যাবে।",
-    "discardEdit.button": "পরিবর্তনগুলো বাতিল করুন"
+    "discardEdit.button": "পরিবর্তনগুলো বাতিল করুন",
+    "discardEdit.eyebrow": "এই থ্রেডে {{number}} নম্বর পোস্ট"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "ব্রেডক্রাম্ব"

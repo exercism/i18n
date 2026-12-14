@@ -3540,9 +3540,10 @@
     "replyLabel": "Editor della risposta",
     "resize": "Ridimensiona l'editor",
     "loadingDraft": "Caricamento della bozza",
-    "discardEdit.title": "Scartare le modifiche a questo post?",
+    "discardEdit.title": "Scartare le modifiche?",
     "discardEdit.description": "Le modifiche a questo post andranno perse.",
-    "discardEdit.button": "Scarta le modifiche"
+    "discardEdit.button": "Scarta le modifiche",
+    "discardEdit.eyebrow": "Post {{number}} in questa discussione"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Percorso di navigazione"

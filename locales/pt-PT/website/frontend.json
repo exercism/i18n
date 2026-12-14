@@ -3403,9 +3403,10 @@
     "replyLabel": "Editor de resposta",
     "resize": "Redimensionar o editor",
     "loadingDraft": "A carregar o rascunho",
-    "discardEdit.title": "Descartar as tuas alterações a esta publicação?",
+    "discardEdit.title": "Descartar as tuas alterações?",
     "discardEdit.description": "As tuas alterações a esta publicação vão perder-se.",
-    "discardEdit.button": "Descartar alterações"
+    "discardEdit.button": "Descartar alterações",
+    "discardEdit.eyebrow": "Publicação {{number}} neste tópico"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Navegação estrutural"

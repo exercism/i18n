@@ -2910,7 +2910,8 @@
     "loadingDraft": "下書きを読み込み中",
     "discardEdit.title": "この投稿への変更を破棄しますか？",
     "discardEdit.description": "この投稿への変更は失われます。",
-    "discardEdit.button": "変更を破棄"
+    "discardEdit.button": "変更を破棄",
+    "discardEdit.eyebrow": "このスレッドの投稿{{number}}"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "パンくずリスト"

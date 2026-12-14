@@ -3395,9 +3395,10 @@
     "replyLabel": "Редактор відповіді",
     "resize": "Змінити розмір редактора",
     "loadingDraft": "Завантаження чернетки",
-    "discardEdit.title": "Відхилити зміни в цьому дописі?",
+    "discardEdit.title": "Відхилити зміни?",
     "discardEdit.description": "Зміни в цьому дописі буде втрачено.",
-    "discardEdit.button": "Відхилити зміни"
+    "discardEdit.button": "Відхилити зміни",
+    "discardEdit.eyebrow": "Допис {{number}} у цій темі"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Навігаційний шлях"

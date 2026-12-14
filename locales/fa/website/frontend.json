@@ -3353,9 +3353,10 @@
     "replyLabel": "کادر نوشتن پاسخ",
     "resize": "تغییر اندازه‌ی کادر نوشتن",
     "loadingDraft": "در حال بارگذاری پیش‌نویس",
-    "discardEdit.title": "تغییراتتان در این پست دور ریخته شود؟",
+    "discardEdit.title": "تغییراتتان دور ریخته شود؟",
     "discardEdit.description": "تغییراتتان در این پست از دست می‌رود.",
-    "discardEdit.button": "دور ریختن تغییرات"
+    "discardEdit.button": "دور ریختن تغییرات",
+    "discardEdit.eyebrow": "پست {{number}} در این موضوع"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "مسیر راهبری"

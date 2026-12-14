@@ -3185,9 +3185,10 @@
     "replyLabel": "Válaszíró",
     "resize": "Az üzenetíró átméretezése",
     "loadingDraft": "Piszkozat betöltése",
-    "discardEdit.title": "Elveted a hozzászólás módosításait?",
+    "discardEdit.title": "Elveted a módosításaidat?",
     "discardEdit.description": "A hozzászóláshoz tett módosításaid elvesznek.",
-    "discardEdit.button": "Módosítások elvetése"
+    "discardEdit.button": "Módosítások elvetése",
+    "discardEdit.eyebrow": "{{number}}. hozzászólás ebben a témában"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Morzsamenü"

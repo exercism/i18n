@@ -3383,9 +3383,10 @@
     "replyLabel": "回复编辑器",
     "resize": "调整编辑器大小",
     "loadingDraft": "正在加载草稿",
-    "discardEdit.title": "放弃对这篇帖子的修改？",
+    "discardEdit.title": "放弃你的修改？",
     "discardEdit.description": "你对这篇帖子的修改将会丢失。",
-    "discardEdit.button": "放弃修改"
+    "discardEdit.button": "放弃修改",
+    "discardEdit.eyebrow": "本主题中的第 {{number}} 帖"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "面包屑"

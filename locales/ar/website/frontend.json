@@ -3393,9 +3393,10 @@
     "replyLabel": "محرر الرد",
     "resize": "تغيير حجم المحرر",
     "loadingDraft": "جارٍ تحميل المسودة",
-    "discardEdit.title": "هل تريد تجاهل تغييراتك على هذا المنشور؟",
+    "discardEdit.title": "هل تريد تجاهل تغييراتك؟",
     "discardEdit.description": "ستفقد تغييراتك على هذا المنشور.",
-    "discardEdit.button": "تجاهل التغييرات"
+    "discardEdit.button": "تجاهل التغييرات",
+    "discardEdit.eyebrow": "المنشور {{number}} في هذا الموضوع"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "مسار التنقل"

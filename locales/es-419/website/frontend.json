@@ -3313,9 +3313,10 @@
     "replyLabel": "Editor de respuestas",
     "resize": "Cambiar el tamaño del editor",
     "loadingDraft": "Cargando borrador",
-    "discardEdit.title": "¿Descartar los cambios en esta publicación?",
+    "discardEdit.title": "¿Descartar los cambios?",
     "discardEdit.description": "Se perderán los cambios que hiciste en esta publicación.",
-    "discardEdit.button": "Descartar cambios"
+    "discardEdit.button": "Descartar cambios",
+    "discardEdit.eyebrow": "Publicación {{number}} en este hilo"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Ruta de navegación"

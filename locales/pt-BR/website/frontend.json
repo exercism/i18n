@@ -3180,9 +3180,10 @@
     "replyLabel": "Editor de resposta",
     "resize": "Redimensionar o editor",
     "loadingDraft": "Carregando rascunho",
-    "discardEdit.title": "Descartar suas alterações neste post?",
+    "discardEdit.title": "Descartar suas alterações?",
     "discardEdit.description": "Suas alterações neste post serão perdidas.",
-    "discardEdit.button": "Descartar alterações"
+    "discardEdit.button": "Descartar alterações",
+    "discardEdit.eyebrow": "Post {{number}} neste tópico"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Trilha de navegação"

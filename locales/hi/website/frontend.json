@@ -3053,9 +3053,10 @@
     "replyLabel": "जवाब लिखने का कंपोज़र",
     "resize": "कंपोज़र का आकार बदलें",
     "loadingDraft": "ड्राफ्ट लोड हो रहा है",
-    "discardEdit.title": "इस पोस्ट में किए गए बदलाव हटा दें?",
+    "discardEdit.title": "अपने बदलाव हटा दें?",
     "discardEdit.description": "इस पोस्ट में आपके बदलाव खो जाएँगे।",
-    "discardEdit.button": "बदलाव हटाएँ"
+    "discardEdit.button": "बदलाव हटाएँ",
+    "discardEdit.eyebrow": "इस थ्रेड में पोस्ट {{number}}"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "ब्रेडक्रम्ब"

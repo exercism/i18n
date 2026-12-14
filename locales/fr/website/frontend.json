@@ -2994,9 +2994,10 @@
     "replyLabel": "Zone de réponse",
     "resize": "Redimensionner la zone de rédaction",
     "loadingDraft": "Chargement du brouillon",
-    "discardEdit.title": "Abandonner tes modifications de ce message ?",
+    "discardEdit.title": "Abandonner tes modifications ?",
     "discardEdit.description": "Tes modifications de ce message seront perdues.",
-    "discardEdit.button": "Abandonner les modifications"
+    "discardEdit.button": "Abandonner les modifications",
+    "discardEdit.eyebrow": "Message {{number}} dans ce fil"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Fil d'Ariane"

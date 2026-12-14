@@ -3426,9 +3426,10 @@
     "replyLabel": "回覆編輯器",
     "resize": "調整編輯器大小",
     "loadingDraft": "正在載入草稿",
-    "discardEdit.title": "要捨棄你對這篇貼文所做的變更嗎？",
+    "discardEdit.title": "要捨棄你的變更嗎？",
     "discardEdit.description": "你對這篇貼文所做的變更將會遺失。",
-    "discardEdit.button": "捨棄變更"
+    "discardEdit.button": "捨棄變更",
+    "discardEdit.eyebrow": "討論串中的第 {{number}} 則貼文"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "麵包屑"
