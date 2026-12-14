@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "연산자 오버로딩",
   "concept:operator-overloading:blurb": "연산자 오버로딩은 인터페이스 블록을 통해 +와 == 같은 연산자에 직접 만든 타입에서의 의미를 부여하며, 기존 연산자를 오버로드하고 .dot. 같은 새 연산자와 대입 연산자를 정의하고 제네릭 인터페이스를 작성할 수 있게 해요.",
   "concept:pointers:name": "포인터",
-  "concept:pointers:blurb": "포인터는 다른 변수를 가리켜요: 포인터와 대상을 선언하고, `=>`로 연결하고, `associated`로 확인하고, `null()`로 연결을 끊고, 새 대상을 할당해요."
+  "concept:pointers:blurb": "포인터는 다른 변수를 가리켜요: 포인터와 대상을 선언하고, `=>`로 연결하고, `associated`로 확인하고, `null()`로 연결을 끊고, 새 대상을 할당해요.",
+  "concept:recursion:name": "재귀",
+  "concept:recursion:blurb": "재귀 함수는 자기 자신을 호출해요: 함수를 재귀적으로 선언하고, 결과 절로 결과의 이름을 정하고, 기저 사례와 재귀 사례를 두며, 언제 루프가 더 나은 선택인지 알아둬요."
 }

@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "Surcharge d'opérateurs",
   "concept:operator-overloading:blurb": "La surcharge d'opérateurs donne un sens aux opérateurs tels que + et == pour tes propres types, grâce aux blocs d'interface : surcharger des opérateurs existants, en définir de nouveaux comme .dot., définir l'affectation et écrire des interfaces génériques.",
   "concept:pointers:name": "Pointeurs",
-  "concept:pointers:blurb": "Les pointeurs font référence à d'autres variables : déclare des pointeurs et des cibles, associe-les avec `=>`, teste-les avec `associated`, dissocie-les avec `null()` et alloue de nouvelles cibles."
+  "concept:pointers:blurb": "Les pointeurs font référence à d'autres variables : déclare des pointeurs et des cibles, associe-les avec `=>`, teste-les avec `associated`, dissocie-les avec `null()` et alloue de nouvelles cibles.",
+  "concept:recursion:name": "Récursivité",
+  "concept:recursion:blurb": "Une fonction récursive s'appelle elle-même : déclare-la récursive, nomme son résultat avec une clause `result`, dote-la de cas de base et de cas récursifs, et sache quand une boucle est le meilleur choix."
 }

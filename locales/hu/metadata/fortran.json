@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "Operátortúlterhelés",
   "concept:operator-overloading:blurb": "Az operátorok túlterhelése az interfészblokkokon keresztül értelmet ad a + és az == operátoroknak a saját típusaid számára: túlterhelhetsz meglévő operátorokat, definiálhatsz újakat is, például a .dot. operátort, definiálhatsz értékadást, és generikus interfészeket írhatsz.",
   "concept:pointers:name": "Mutatók",
-  "concept:pointers:blurb": "A mutatók más változókra hivatkoznak: deklaráld a mutatókat és a célváltozókat, társítsd őket a => jellel, ellenőrizd őket az associated függvénnyel, szüntesd meg a társításukat a null() hívással, és foglalj új célváltozókat."
+  "concept:pointers:blurb": "A mutatók más változókra hivatkoznak: deklaráld a mutatókat és a célváltozókat, társítsd őket a => jellel, ellenőrizd őket az associated függvénnyel, szüntesd meg a társításukat a null() hívással, és foglalj új célváltozókat.",
+  "concept:recursion:name": "Rekurzió",
+  "concept:recursion:blurb": "A rekurzív függvény önmagát hívja: rekurzívként deklaráld, az eredményét egy result záradékkal nevezd el, adj meg hozzá alap- és rekurzív eseteket, és tudnod kell, mikor jobb választás egy ciklus."
 }

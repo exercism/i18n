@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "Sobrecarga de operadores",
   "concept:operator-overloading:blurb": "A sobrecarga de operadores confere significado a operadores como + e == nos teus próprios tipos, através de blocos de interface: sobrecarrega operadores existentes, define novos como .dot., define a atribuição e escreve interfaces genéricas.",
   "concept:pointers:name": "Ponteiros",
-  "concept:pointers:blurb": "Os ponteiros referem-se a outras variáveis: declara ponteiros e alvos, associa-os com =>, testa-os com associated, desassocia-os com null() e aloca novos alvos."
+  "concept:pointers:blurb": "Os ponteiros referem-se a outras variáveis: declara ponteiros e alvos, associa-os com =>, testa-os com associated, desassocia-os com null() e aloca novos alvos.",
+  "concept:recursion:name": "Recursão",
+  "concept:recursion:blurb": "Uma função recursiva chama-se a si própria: declara-a como recursiva, dá nome ao resultado com uma cláusula result, define casos base e casos recursivos e sabe quando um ciclo é a melhor escolha."
 }

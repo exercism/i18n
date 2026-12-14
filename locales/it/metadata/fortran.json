@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "Overload degli operatori",
   "concept:operator-overloading:blurb": "Il sovraccarico degli operatori dà un significato a operatori come + e == per i tuoi tipi, tramite blocchi di interfaccia: puoi sovraccaricare operatori esistenti, definirne di nuovi come .dot., definire l'assegnazione e scrivere interfacce generiche.",
   "concept:pointers:name": "Puntatori",
-  "concept:pointers:blurb": "I puntatori fanno riferimento ad altre variabili: dichiara i puntatori e i target, associali con =>, verificali con associated, dissociali con null() e alloca nuovi target."
+  "concept:pointers:blurb": "I puntatori fanno riferimento ad altre variabili: dichiara i puntatori e i target, associali con =>, verificali con associated, dissociali con null() e alloca nuovi target.",
+  "concept:recursion:name": "Ricorsione",
+  "concept:recursion:blurb": "Una funzione ricorsiva chiama se stessa: dichiarala ricorsiva, dai un nome al risultato con una clausola result, prevedi casi base e casi ricorsivi e riconosci quando un ciclo è la scelta migliore."
 }

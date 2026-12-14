@@ -311,6 +311,11 @@ This page is generated from [the index](../../json/bn/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/bn/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/bn/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
 
+### Recursion (রিকার্সন)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/bn/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/bn/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
+
 ### Select Case
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/bn/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)

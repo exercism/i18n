@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "運算子多載",
   "concept:operator-overloading:blurb": "運算子重載讓你透過介面區塊，為自訂型別賦予`+`和`==`等運算子的意義：重載既有的運算子、定義`.dot.`這類新的運算子、定義指定運算子，並撰寫泛型介面。",
   "concept:pointers:name": "指標",
-  "concept:pointers:blurb": "指標會指向其他變數：宣告指標與目標，用 => 將它們關聯起來，用 associated 測試，用 null() 解除關聯，並配置新的目標。"
+  "concept:pointers:blurb": "指標會指向其他變數：宣告指標與目標，用 => 將它們關聯起來，用 associated 測試，用 null() 解除關聯，並配置新的目標。",
+  "concept:recursion:name": "遞迴",
+  "concept:recursion:blurb": "遞迴函式會呼叫自己：將它宣告為遞迴、用結果子句為其結果命名、給它基本情況與遞迴情況，並了解什麼時候用迴圈會是更好的選擇。"
 }

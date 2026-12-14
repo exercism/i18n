@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "演算子のオーバーロード",
   "concept:operator-overloading:blurb": "演算子のオーバーロードを使うと、インターフェースブロックを通じて`+`や`==`などの演算子に独自の型に対する意味を持たせられ、既存の演算子のオーバーロード、`.dot.`のような新しい演算子の定義、代入の定義、総称インターフェースの記述ができます。",
   "concept:pointers:name": "ポインター",
-  "concept:pointers:blurb": "ポインターは他の変数を参照します。ポインターとターゲットを宣言し、`=>`で関連付け、`associated`で確認し、`null()`で関連付けを解除して、新しいターゲットを割り当てます。"
+  "concept:pointers:blurb": "ポインターは他の変数を参照します。ポインターとターゲットを宣言し、`=>`で関連付け、`associated`で確認し、`null()`で関連付けを解除して、新しいターゲットを割り当てます。",
+  "concept:recursion:name": "再帰",
+  "concept:recursion:blurb": "再帰関数は自分自身を呼び出す関数で、再帰的であることを宣言し、`result`節で結果に名前を付け、基底ケースと再帰ケースを用意し、ループを使うほうがよい場面も見極めます。"
 }

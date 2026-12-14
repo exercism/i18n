@@ -197,5 +197,7 @@
   "concept:operator-overloading:name": "Operatorüberladung",
   "concept:operator-overloading:blurb": "Mit der Operatorüberladung bekommen Operatoren wie + und == eine Bedeutung für deine eigenen Typen, und zwar über Interface-Blöcke: Du überlädst vorhandene Operatoren, definierst neue wie .dot., legst die Zuweisung fest und schreibst generische Interfaces.",
   "concept:pointers:name": "Zeiger",
-  "concept:pointers:blurb": "Zeiger verweisen auf andere Variablen: deklariere Zeiger und Ziele, verknüpfe sie mit =>, prüfe sie mit associated, löse die Verknüpfung mit null() auf und lege neue Ziele an."
+  "concept:pointers:blurb": "Zeiger verweisen auf andere Variablen: deklariere Zeiger und Ziele, verknüpfe sie mit =>, prüfe sie mit associated, löse die Verknüpfung mit null() auf und lege neue Ziele an.",
+  "concept:recursion:name": "Rekursion",
+  "concept:recursion:blurb": "Eine rekursive Funktion ruft sich selbst auf: Deklariere sie als recursive, benenne ihr Ergebnis mit einer result-Klausel, gib ihr Basisfälle und rekursive Fälle und entscheide, wann eine Schleife die bessere Wahl ist."
 }
