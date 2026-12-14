@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "Quasiquote",
   "concept:quasiquote:blurb": "Construye arrays y datos anidados a partir de una plantilla con quasiquote, rellenando las partes con unquote (,) y unquote-splicing (,@).",
   "concept:macros:name": "Macros",
-  "concept:macros:blurb": "Extiende el lenguaje con define-syntax y syntax-rules: patrones, plantillas, elipses, literales, macros recursivas e higiene."
+  "concept:macros:blurb": "Extiende el lenguaje con define-syntax y syntax-rules: patrones, plantillas, elipses, literales, macros recursivas e higiene.",
+  "exercise:killer-sudoku-helper:name": "Ayudante para el Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Escribe una herramienta que facilite la resolución de Killer Sudokus.",
+  "exercise:killer-sudoku-helper:source": "Creado por Sascha Mann, Jeremy Walker y BethanyG para el track de Julia en Exercism."
 }

@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "准引用",
   "concept:quasiquote:blurb": "用准引用从模板构建列表和嵌套数据，并用反引用 (,) 和反引用拼接 (,@) 填充其中的部分。",
   "concept:macros:name": "宏",
-  "concept:macros:blurb": "用 define-syntax 和 syntax-rules 扩展语言：模式、模板、省略号、字面量、递归宏和卫生性。"
+  "concept:macros:blurb": "用 define-syntax 和 syntax-rules 扩展语言：模式、模板、省略号、字面量、递归宏和卫生性。",
+  "exercise:killer-sudoku-helper:name": "杀手数独助手",
+  "exercise:killer-sudoku-helper:blurb": "写一个工具，让解杀手数独变得更容易。",
+  "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 为 Exercism 的 Julia 学习轨道创建。"
 }

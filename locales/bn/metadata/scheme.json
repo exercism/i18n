@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "কোয়াসিকোট",
   "concept:quasiquote:blurb": "কোয়াসিকোট দিয়ে একটি টেমপ্লেট থেকে অ্যারে ও নেস্টেড ডেটা তৈরি করুন, আর unquote (,) ও unquote-splicing (,@) দিয়ে অংশগুলো পূরণ করুন।",
   "concept:macros:name": "ম্যাক্রো",
-  "concept:macros:blurb": "define-syntax ও syntax-rules দিয়ে ভাষাটি সম্প্রসারিত করুন: প্যাটার্ন, টেমপ্লেট, ইলিপসিস, লিটারেল, রিকার্সিভ ম্যাক্রো এবং হাইজিন।"
+  "concept:macros:blurb": "define-syntax ও syntax-rules দিয়ে ভাষাটি সম্প্রসারিত করুন: প্যাটার্ন, টেমপ্লেট, ইলিপসিস, লিটারেল, রিকার্সিভ ম্যাক্রো এবং হাইজিন।",
+  "exercise:killer-sudoku-helper:name": "Killer Sudoku হেল্পার",
+  "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন।",
+  "exercise:killer-sudoku-helper:source": "Exercism-এর Julia ট্র্যাকের জন্য Sascha Mann, Jeremy Walker এবং BethanyG তৈরি করেছেন।"
 }

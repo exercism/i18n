@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "準引用",
   "concept:quasiquote:blurb": "使用準引用從範本建立陣列與巢狀資料，並用 unquote（,）和 unquote-splicing（,@）填入各部分。",
   "concept:macros:name": "巨集",
-  "concept:macros:blurb": "使用 define-syntax 和 syntax-rules 擴充語言：模式、樣板、省略號、字面值、遞迴巨集與巨集衛生。"
+  "concept:macros:blurb": "使用 define-syntax 和 syntax-rules 擴充語言：模式、樣板、省略號、字面值、遞迴巨集與巨集衛生。",
+  "exercise:killer-sudoku-helper:name": "殺手數獨助手",
+  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具。",
+  "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 為 Exercism 上的 Julia 學習路徑所建立。"
 }

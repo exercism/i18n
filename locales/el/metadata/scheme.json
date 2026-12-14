@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "Quasiquote",
   "concept:quasiquote:blurb": "Χτίσε λίστες και εμφωλευμένα δεδομένα από ένα πρότυπο με quasiquote, συμπληρώνοντας τμήματα με unquote (,) και unquote-splicing (,@).",
   "concept:macros:name": "Μακροεντολές",
-  "concept:macros:blurb": "Επέκτεινε τη γλώσσα με τα define-syntax και syntax-rules: μοτίβα, πρότυπα, αποσιωπητικά, κυριολεκτικές τιμές, αναδρομικές μακροεντολές και υγιεινή."
+  "concept:macros:blurb": "Επέκτεινε τη γλώσσα με τα define-syntax και syntax-rules: μοτίβα, πρότυπα, αποσιωπητικά, κυριολεκτικές τιμές, αναδρομικές μακροεντολές και υγιεινή.",
+  "exercise:killer-sudoku-helper:name": "Βοηθός Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku.",
+  "exercise:killer-sudoku-helper:source": "Δημιουργήθηκε από τους Sascha Mann, Jeremy Walker και BethanyG για τη Julia στο Exercism."
 }

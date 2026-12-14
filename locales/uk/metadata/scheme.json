@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "Квазіцитування",
   "concept:quasiquote:blurb": "Будуймо списки та вкладені дані за шаблоном за допомогою квазіцитування, заповнюючи частини через unquote (,) та unquote-splicing (,@).",
   "concept:macros:name": "Макроси",
-  "concept:macros:blurb": "Розширити мову за допомогою define-syntax і syntax-rules: зразки, шаблони, еліпсиси, літерали, рекурсивні макроси й гігієна."
+  "concept:macros:blurb": "Розширити мову за допомогою define-syntax і syntax-rules: зразки, шаблони, еліпсиси, літерали, рекурсивні макроси й гігієна.",
+  "exercise:killer-sudoku-helper:name": "Помічник для Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Напишіть інструмент, який полегшує розвʼязування головоломок Killer Sudoku.",
+  "exercise:killer-sudoku-helper:source": "Створено Сашею Манном, Джеремі Вокером і BethanyG для треку Julia на Exercism."
 }

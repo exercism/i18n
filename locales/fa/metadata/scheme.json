@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "کوازی‌کوت",
   "concept:quasiquote:blurb": "با کوازی‌کوت فهرست‌ها و داده‌های تودرتو را بر پایه‌ی یک قالب بسازید و بخش‌ها را با unquote (,) و unquote-splicing (,@) پر کنید.",
   "concept:macros:name": "ماکروها",
-  "concept:macros:blurb": "زبان را با `define-syntax` و `syntax-rules` گسترش دهید: الگوها، قالب‌ها، سه‌نقطه‌ها، لیترال‌ها، ماکروهای بازگشتی و «بهداشت»."
+  "concept:macros:blurb": "زبان را با `define-syntax` و `syntax-rules` گسترش دهید: الگوها، قالب‌ها، سه‌نقطه‌ها، لیترال‌ها، ماکروهای بازگشتی و «بهداشت».",
+  "exercise:killer-sudoku-helper:name": "کمک‌کننده‌ی سودوکوی قاتل",
+  "exercise:killer-sudoku-helper:blurb": "ابزاری بنویسید که حل سودوکوی قاتل را آسان‌تر کند.",
+  "exercise:killer-sudoku-helper:source": "ساخته‌شده توسط Sascha Mann، Jeremy Walker و BethanyG برای مسیر Julia در Exercism."
 }

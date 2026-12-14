@@ -294,5 +294,8 @@
   "concept:quasiquote:name": "Quasiquote",
   "concept:quasiquote:blurb": "Építs listákat és egymásba ágyazott adatokat sablonból a quasiquote segítségével, a részeket unquote (,) és unquote-splicing (,@) használatával kitöltve.",
   "concept:macros:name": "Makrók",
-  "concept:macros:blurb": "Bővítsd a nyelvet define-syntax és syntax-rules segítségével: minták, sablonok, ellipszisek, literálok, rekurzív makrók és higiénia."
+  "concept:macros:blurb": "Bővítsd a nyelvet define-syntax és syntax-rules segítségével: minták, sablonok, ellipszisek, literálok, rekurzív makrók és higiénia.",
+  "exercise:killer-sudoku-helper:name": "Killer Sudoku segéd",
+  "exercise:killer-sudoku-helper:blurb": "Írj egy eszközt, amely megkönnyíti a killer sudokuk megoldását.",
+  "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker és BethanyG készítette az Exercism Julia-kurzusához."
 }

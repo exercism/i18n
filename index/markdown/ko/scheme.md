@@ -146,6 +146,10 @@ This page is generated from [the index](../../json/ko/scheme.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/isbn-verifier/.docs/instructions.md)): [Latest](../../../locales/ko/content/4a/02/44e5523ff60ecfaa72771545a75a25190617.md)
 
+### Killer Sudoku Helper (킬러 스도쿠 도우미)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/ko/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+
 ### Kindergarten Garden (유치원 정원)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/kindergarten-garden/.docs/instructions.md)): [Latest](../../../locales/ko/content/6f/e1/1a58cec2888895b2a6ba323fc36010645b3e.md)
