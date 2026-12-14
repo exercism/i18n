@@ -549,7 +549,8 @@ This page is generated from [the index](../../json/fa/scheme.json) by `scripts/b
 
 ### Testing on the Scheme track (آزمایش کردن در مسیر Scheme)
 
-- `TESTS.md` ([English](https://github.com/exercism/scheme/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/df/af/d5de694afb068d05aba4761ad2027ee0b6d6.md)
+- `TESTS.md` ([English](https://github.com/exercism/scheme/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/ba/ff/3cde828ba3894d9fe48be59986f146faf65b.md)
+  - [`dfafd5de69`](../../../locales/fa/content/df/af/d5de694afb068d05aba4761ad2027ee0b6d6.md)
   - [`fd79c0c904`](../../../locales/fa/content/fd/79/c0c90470a018e9b9800744763322abb88136.md)
 
 ### Useful Scheme resources (منابع مفید Scheme)
@@ -564,5 +565,6 @@ This page is generated from [the index](../../json/fa/scheme.json) by `scripts/b
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/fa/content/7d/86/ee99f8bc43b9ba373999607efd84a343b171.md)
+- `tests.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/fa/content/09/bf/69c4e0647af0a58f2089026d4b38663f1bb5.md)
+  - [`7d86ee99f8`](../../../locales/fa/content/7d/86/ee99f8bc43b9ba373999607efd84a343b171.md)
   - [`50d5d042ae`](../../../locales/fa/content/50/d5/d042ae7f81f8cec3bb6c6485e362d0797fc1.md)
