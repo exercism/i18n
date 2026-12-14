@@ -594,6 +594,10 @@ This page is generated from [the index](../../json/el/bash.json) by `scripts/bui
 
 ### Debugging with \`bats\` (Debugging με \`bats\`)
 
+- `DEBUGGING.md` ([English](https://github.com/exercism/bash/blob/main/docs/DEBUGGING.md)): [Latest](../../../locales/el/content/be/9b/ae24e2c26c4fd95e305ef663a9ae84a6f0b0.md)
+
+### Debugging with \`bats\` (Debugging με \`bats\`)
+
 - `DEBUGGING_LOCALLY.md` ([English](https://github.com/exercism/bash/blob/main/docs/DEBUGGING_LOCALLY.md)): [Latest](../../../locales/el/content/18/45/689393303e6bd64855580637b7d046132e43.md)
 
 ### How to learn Bash (Πώς να μάθεις Bash)
@@ -614,7 +618,8 @@ This page is generated from [the index](../../json/el/bash.json) by `scripts/bui
 
 ### Testing on the Bash track (Testing στη διαδρομή Bash)
 
-- `TESTS.md` ([English](https://github.com/exercism/bash/blob/main/docs/TESTS.md)): [Latest](../../../locales/el/content/9c/ab/163486b1c6add040d959bcdc761a84b86d50.md)
+- `TESTS.md` ([English](https://github.com/exercism/bash/blob/main/docs/TESTS.md)): [Latest](../../../locales/el/content/ad/1a/8969858d5ecdf63492984a29c0b6b467ee0d.md)
+  - [`9cab163486`](../../../locales/el/content/9c/ab/163486b1c6add040d959bcdc761a84b86d50.md)
   - [`3352508711`](../../../locales/el/content/33/52/508711c97ae137e91d0edc943f0ba29501a1.md)
   - [`6e73e0d359`](../../../locales/el/content/6e/73/e0d359078bd0981063ad826ab79aff8dd564.md)
 
@@ -633,5 +638,6 @@ This page is generated from [the index](../../json/el/bash.json) by `scripts/bui
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/bash/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/el/content/57/f6/e0d2c3a97d1670472ef05ce62be8e2ad5ac9.md)
+- `tests.md` ([English](https://github.com/exercism/bash/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/el/content/8e/81/514df1e41d9e1c8c6710062200f1109c1889.md)
+  - [`57f6e0d2c3`](../../../locales/el/content/57/f6/e0d2c3a97d1670472ef05ce62be8e2ad5ac9.md)
   - [`8a422ff32e`](../../../locales/el/content/8a/42/2ff32eceabdd0e4af53054ab4221e6639b7a.md)
