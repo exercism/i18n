@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "Bitweise Operationen",
   "concept:bitwise-operations:blurb": "Fortran manipuliert die Bits von Ganzzahlen mit intrinsischen Funktionen: iand, ior, ieor und not kombinieren sie, shiftl und shiftr verschieben sie, btest, ibset und ibclr arbeiten an einzelnen Bits, und popcnt zählt sie.",
   "concept:complex-numbers:name": "Komplexe Zahlen",
-  "concept:complex-numbers:blurb": "Fortran hat einen eingebauten komplexen Typ: Deklariere ihn mit einer kind-Angabe, erzeuge Werte mit cmplx, zerlege sie mit real, aimag, abs und conjg und nutze die Polarform für Drehungen in der Ebene."
+  "concept:complex-numbers:blurb": "Fortran hat einen eingebauten komplexen Typ: Deklariere ihn mit einer kind-Angabe, erzeuge Werte mit cmplx, zerlege sie mit real, aimag, abs und conjg und nutze die Polarform für Drehungen in der Ebene.",
+  "concept:kinds:name": "Kind-Parameter",
+  "concept:kinds:blurb": "Jeder Zahlentyp in Fortran hat mehrere Kind-Parameter: Benenne sie mit iso_fortran_env oder wähle sie mit selected_int_kind und selected_real_kind, ermittle ihre Grenzen mit huge, tiny und epsilon und prüfe vor einer Operation, ob ein Überlauf droht."
 }

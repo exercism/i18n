@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "عملیات بیتی",
   "concept:bitwise-operations:blurb": "Fortran با توابع ذاتی، بیت‌های اعداد صحیح را دستکاری می‌کند: `iand`، `ior`، `ieor` و `not` آن‌ها را با هم ترکیب می‌کنند، `shiftl` و `shiftr` آن‌ها را جابه‌جا می‌کنند، `btest`، `ibset` و `ibclr` روی تک‌بیت‌ها کار می‌کنند و `popcnt` آن‌ها را می‌شمارد.",
   "concept:complex-numbers:name": "عدد مختلط",
-  "concept:complex-numbers:blurb": "Fortran یک نوع `complex` داخلی دارد: آن را با `kind` اعلام کنید، مقادیر را با `cmplx` بسازید، آن‌ها را با `real`، `aimag`، `abs` و `conjg` تجزیه کنید و برای چرخش‌ها در صفحه از شکل قطبی استفاده کنید."
+  "concept:complex-numbers:blurb": "Fortran یک نوع `complex` داخلی دارد: آن را با `kind` اعلام کنید، مقادیر را با `cmplx` بسازید، آن‌ها را با `real`، `aimag`، `abs` و `conjg` تجزیه کنید و برای چرخش‌ها در صفحه از شکل قطبی استفاده کنید.",
+  "concept:kinds:name": "گونه",
+  "concept:kinds:blurb": "هر نوع عددی در Fortran در چند «گونه» وجود دارد: اسم آن‌ها را با `iso_fortran_env` بگذارید یا با `selected_int_kind` و `selected_real_kind` انتخابشان کنید، محدودیت‌هایشان را با `huge`، `tiny` و `epsilon` پیدا کنید و پیش از آن‌که یک عملیات سرریز شود، آن را بررسی کنید."
 }

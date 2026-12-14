@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "العمليات البتية",
   "concept:bitwise-operations:blurb": "تتعامل Fortran مع بتات الأعداد الصحيحة باستخدام دوال أصلية: تجمع iand وior وieor وnot بينها، وتزيحها shiftl وshiftr، وتعمل btest وibset وibclr على بتات مفردة، وتحصيها popcnt.",
   "concept:complex-numbers:name": "الأعداد المركبة",
-  "concept:complex-numbers:blurb": "توفّر Fortran نوعًا مدمجًا للأعداد المركبة: صرّح عنه باستخدام `kind`، وأنشئ القيم باستخدام `cmplx`، وفكّكها باستخدام `real` و`aimag` و`abs` و`conjg`، واستخدم الصيغة القطبية للدوران في المستوي."
+  "concept:complex-numbers:blurb": "توفّر Fortran نوعًا مدمجًا للأعداد المركبة: صرّح عنه باستخدام `kind`، وأنشئ القيم باستخدام `cmplx`، وفكّكها باستخدام `real` و`aimag` و`abs` و`conjg`، واستخدم الصيغة القطبية للدوران في المستوي.",
+  "concept:kinds:name": "الأنماط",
+  "concept:kinds:blurb": "يأتي كل نوع عدد في Fortran بعدة أنماط: سمِّها باستخدام `iso_fortran_env` أو اخترها باستخدام `selected_int_kind` و`selected_real_kind`، واعرف حدودها باستخدام `huge` و`tiny` و`epsilon`، وتحقّق من عدم تجاوز العملية لحدودها."
 }

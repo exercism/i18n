@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "Πράξεις σε επίπεδο bit",
   "concept:bitwise-operations:blurb": "Η Fortran χειρίζεται τα bit των ακεραίων με ενσωματωμένες συναρτήσεις: οι iand, ior, ieor και not τα συνδυάζουν, οι shiftl και shiftr τα μετακινούν, οι btest, ibset και ibclr δουλεύουν σε μεμονωμένα bit και η popcnt τα μετράει.",
   "concept:complex-numbers:name": "Μιγαδικοί αριθμοί",
-  "concept:complex-numbers:blurb": "Η Fortran διαθέτει ενσωματωμένο τύπο complex: δήλωσέ τον με ένα kind, κατασκεύασε τιμές με cmplx, χώρισέ τες στα μέρη τους με real, aimag, abs και conjg, και χρησιμοποίησε την πολική μορφή για περιστροφές στο επίπεδο."
+  "concept:complex-numbers:blurb": "Η Fortran διαθέτει ενσωματωμένο τύπο complex: δήλωσέ τον με ένα kind, κατασκεύασε τιμές με cmplx, χώρισέ τες στα μέρη τους με real, aimag, abs και conjg, και χρησιμοποίησε την πολική μορφή για περιστροφές στο επίπεδο.",
+  "concept:kinds:name": "Είδη",
+  "concept:kinds:blurb": "Κάθε αριθμητικός τύπος της Fortran διατίθεται σε πολλά είδη: ονόμασέ τα με το iso_fortran_env ή επίλεξέ τα με τα selected_int_kind και selected_real_kind, βρες τα όριά τους με τα huge, tiny και epsilon και έλεγξε πριν υπερχειλίσει μια πράξη."
 }

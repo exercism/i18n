@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "বিটওয়াইজ অপারেশন",
   "concept:bitwise-operations:blurb": "Fortran ইনট্রিনসিক ফাংশনের মাধ্যমে ইন্টিজারের বিটগুলো পরিচালনা করে: iand, ior, ieor ও not বিটগুলোকে একত্র করে, shiftl ও shiftr সেগুলোকে সরায়, btest, ibset ও ibclr আলাদা আলাদা বিট নিয়ে কাজ করে, আর popcnt সেগুলোর সংখ্যা গণনা করে।",
   "concept:complex-numbers:name": "জটিল সংখ্যা",
-  "concept:complex-numbers:blurb": "Fortran-এ একটি বিল্ট-ইন কমপ্লেক্স টাইপ আছে: kind দিয়ে এটি ডিক্লেয়ার করুন, cmplx দিয়ে মান তৈরি করুন, real, aimag, abs আর conjg দিয়ে সেগুলো আলাদা করুন, এবং সমতলে ঘূর্ণনের জন্য পোলার ফর্ম ব্যবহার করুন।"
+  "concept:complex-numbers:blurb": "Fortran-এ একটি বিল্ট-ইন কমপ্লেক্স টাইপ আছে: kind দিয়ে এটি ডিক্লেয়ার করুন, cmplx দিয়ে মান তৈরি করুন, real, aimag, abs আর conjg দিয়ে সেগুলো আলাদা করুন, এবং সমতলে ঘূর্ণনের জন্য পোলার ফর্ম ব্যবহার করুন।",
+  "concept:kinds:name": "কাইন্ড",
+  "concept:kinds:blurb": "Fortran-এর প্রতিটি সংখ্যা টাইপ কয়েকটি কাইন্ডে আসে: iso_fortran_env দিয়ে সেগুলোর নাম দিন অথবা selected_int_kind ও selected_real_kind দিয়ে বেছে নিন, huge, tiny ও epsilon দিয়ে সেগুলোর সীমা খুঁজে নিন, এবং কোনো অপারেশন ওভারফ্লো হওয়ার আগেই যাচাই করে নিন।"
 }

@@ -317,6 +317,11 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/hu/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/hu/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
 
+### Kinds (Fajták)
+
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/hu/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/about.md)): [Latest](../../../locales/hu/content/ae/52/021b22378a545e40156d04b547db27525fe3.md)
+
 ### Linear Algebra (Lineáris algebra)
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/hu/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)

@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "Bitenkénti műveletek",
   "concept:bitwise-operations:blurb": "A Fortran az egész számok bitjeit beépített függvényekkel kezeli: az iand, ior, ieor és not kombinálják őket, a shiftl és a shiftr eltolják őket, a btest, ibset és ibclr egyes biteken működnek, a popcnt pedig megszámolja őket.",
   "concept:complex-numbers:name": "Komplex számok",
-  "concept:complex-numbers:blurb": "A Fortran beépített komplex típussal rendelkezik: deklaráld egy kind értékkel, hozz létre értékeket a cmplx függvénnyel, szedd szét őket a real, aimag, abs és conjg függvénnyel, a síkbeli forgatásokhoz pedig használd a poláris alakot."
+  "concept:complex-numbers:blurb": "A Fortran beépített komplex típussal rendelkezik: deklaráld egy kind értékkel, hozz létre értékeket a cmplx függvénnyel, szedd szét őket a real, aimag, abs és conjg függvénnyel, a síkbeli forgatásokhoz pedig használd a poláris alakot.",
+  "concept:kinds:name": "Fajták",
+  "concept:kinds:blurb": "Minden Fortran-számtípusnak több fajtája van: az iso_fortran_env segítségével nevezd el őket, vagy a selected_int_kind és a selected_real_kind függvénnyel válaszd ki őket. A határaikat a huge, a tiny és az epsilon segítségével keresd ki, és még a művelet előtt ellenőrizd, hogy nem csordul-e túl."
 }

@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "비트 연산",
   "concept:bitwise-operations:blurb": "Fortran은 내장 함수로 정수의 비트를 조작해요: iand, ior, ieor, not은 비트를 결합하고, shiftl과 shiftr은 비트를 이동하며, btest, ibset, ibclr은 개별 비트를 다루고, popcnt는 비트 수를 세요.",
   "concept:complex-numbers:name": "복소수",
-  "concept:complex-numbers:blurb": "Fortran에는 내장 복소수 타입이 있어요: kind를 지정해 선언하고, cmplx로 값을 만들고, real, aimag, abs, conjg로 값을 풀어내며, 평면에서의 회전에는 극형식을 사용해요."
+  "concept:complex-numbers:blurb": "Fortran에는 내장 복소수 타입이 있어요: kind를 지정해 선언하고, cmplx로 값을 만들고, real, aimag, abs, conjg로 값을 풀어내며, 평면에서의 회전에는 극형식을 사용해요.",
+  "concept:kinds:name": "종류",
+  "concept:kinds:blurb": "Fortran의 숫자 타입은 각각 여러 종류가 있어요. iso_fortran_env로 종류의 이름을 정하거나 selected_int_kind와 selected_real_kind로 종류를 고르고, huge, tiny, epsilon으로 한계를 확인한 뒤 연산이 넘치기 전에 미리 점검해요."
 }

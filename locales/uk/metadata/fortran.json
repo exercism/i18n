@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "Побітові операції",
   "concept:bitwise-operations:blurb": "Fortran керує бітами цілих чисел за допомогою вбудованих функцій: iand, ior, ieor і not їх поєднують, shiftl і shiftr переміщують їх, btest, ibset і ibclr працюють з окремими бітами, а popcnt підраховує їх.",
   "concept:complex-numbers:name": "Комплексні числа",
-  "concept:complex-numbers:blurb": "У Fortran є вбудований комплексний тип: оголошуємо його із зазначенням виду, створюємо значення за допомогою cmplx, розкладаємо їх на частини за допомогою real, aimag, abs і conjg, а полярну форму використовуємо для обертань на площині."
+  "concept:complex-numbers:blurb": "У Fortran є вбудований комплексний тип: оголошуємо його із зазначенням виду, створюємо значення за допомогою cmplx, розкладаємо їх на частини за допомогою real, aimag, abs і conjg, а полярну форму використовуємо для обертань на площині.",
+  "concept:kinds:name": "Види",
+  "concept:kinds:blurb": "Кожен числовий тип у Fortran має кілька видів: задайте їх через iso_fortran_env або виберіть за допомогою selected_int_kind і selected_real_kind, знайдіть їхні межі за допомогою huge, tiny й epsilon, а перед виконанням операції перевірте, чи не станеться переповнення."
 }

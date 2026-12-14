@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "बिटवाइज़ ऑपरेशन",
   "concept:bitwise-operations:blurb": "Fortran पूर्णांकों के बिट को इंट्रिन्सिक फंक्शन के ज़रिए बदलता है: iand, ior, ieor और not बिट को जोड़ते हैं, shiftl और shiftr उन्हें खिसकाते हैं, btest, ibset और ibclr एक ही बिट पर काम करते हैं, और popcnt बिट गिनता है।",
   "concept:complex-numbers:name": "सम्मिश्र संख्याएँ",
-  "concept:complex-numbers:blurb": "Fortran में कॉम्प्लेक्स टाइप अंतर्निहित है: इसे kind के साथ घोषित कीजिए, cmplx से वैल्यू बनाइए, real, aimag, abs और conjg से उन्हें अलग-अलग कीजिए, और समतल में घुमाव के लिए ध्रुवीय रूप का उपयोग कीजिए।"
+  "concept:complex-numbers:blurb": "Fortran में कॉम्प्लेक्स टाइप अंतर्निहित है: इसे kind के साथ घोषित कीजिए, cmplx से वैल्यू बनाइए, real, aimag, abs और conjg से उन्हें अलग-अलग कीजिए, और समतल में घुमाव के लिए ध्रुवीय रूप का उपयोग कीजिए।",
+  "concept:kinds:name": "काइंड्स",
+  "concept:kinds:blurb": "Fortran का हर संख्या टाइप कई काइंड्स में मिलता है: इनके नाम iso_fortran_env से रखिए या selected_int_kind और selected_real_kind से चुनिए, huge, tiny और epsilon से इनकी सीमाएँ जानिए, और किसी ऑपरेशन के ओवरफ्लो होने से पहले जाँच कीजिए।"
 }

@@ -203,5 +203,7 @@
   "concept:bitwise-operations:name": "Operazioni bitwise",
   "concept:bitwise-operations:blurb": "Fortran manipola i bit degli interi con funzioni intrinseche: iand, ior, ieor e not li combinano, shiftl e shiftr li spostano, btest, ibset e ibclr lavorano su singoli bit e popcnt li conta.",
   "concept:complex-numbers:name": "Numeri complessi",
-  "concept:complex-numbers:blurb": "Fortran ha un tipo complesso integrato: dichiaralo indicando un kind, costruisci i valori con cmplx, scomponili con real, aimag, abs e conjg e usa la forma polare per le rotazioni nel piano."
+  "concept:complex-numbers:blurb": "Fortran ha un tipo complesso integrato: dichiaralo indicando un kind, costruisci i valori con cmplx, scomponili con real, aimag, abs e conjg e usa la forma polare per le rotazioni nel piano.",
+  "concept:kinds:name": "Tipi",
+  "concept:kinds:blurb": "Ogni tipo numerico Fortran è disponibile in diversi kind: puoi assegnare loro un nome con iso_fortran_env o sceglierli con selected_int_kind e selected_real_kind, trovarne i limiti con huge, tiny ed epsilon, e verificare prima che un'operazione vada in overflow."
 }
