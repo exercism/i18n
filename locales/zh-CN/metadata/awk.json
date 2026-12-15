@@ -237,7 +237,7 @@
   "exercise:affine-cipher:blurb": "实现仿射密码，这是一种起源于中东的古老加密算法。",
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:forth:blurb": "为 Forth 的一个非常简单的子集实现一个求值器。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:nth-prime:blurb": "给定一个数字 n，确定第 n 个质数是多少。",
   "exercise:nth-prime:source": "Project Euler 第 7 题的变体",

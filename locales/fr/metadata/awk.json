@@ -241,7 +241,7 @@
   "exercise:affine-cipher:blurb": "Crée une implémentation du chiffrement affine, un ancien algorithme de chiffrement venu du Moyen-Orient.",
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:forth:blurb": "Implémente un évaluateur pour un sous-ensemble très simple de Forth.",
-  "exercise:grep:blurb": "Rechercher dans un fichier les lignes qui correspondent à un motif d'expression régulière.",
+  "exercise:grep:blurb": "Rechercher dans des fichiers les lignes qui correspondent à un motif.",
   "exercise:grep:source": "Conversation avec Nate Foster.",
   "exercise:nth-prime:blurb": "Étant donné un nombre n, détermine quel est le n-ième nombre premier.",
   "exercise:nth-prime:source": "Une variante du problème 7 de Project Euler",

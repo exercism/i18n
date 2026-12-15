@@ -241,7 +241,7 @@
   "exercise:affine-cipher:blurb": "Affine सिफर का कार्यान्वयन बनाइए। यह मध्य पूर्व का एक प्राचीन एन्क्रिप्शन एल्गोरिदम है।",
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:forth:blurb": "Forth के बहुत ही सरल उपसमुच्चय के लिए एक इवैल्यूएटर बनाइए।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:nth-prime:blurb": "एक संख्या n दी गई है; पता कीजिए कि nवाँ अभाज्य कौन-सा है।",
   "exercise:nth-prime:source": "Project Euler पर Problem 7 का एक रूपांतर",

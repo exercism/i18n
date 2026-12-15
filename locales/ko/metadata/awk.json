@@ -239,7 +239,7 @@
   "exercise:affine-cipher:blurb": "중동에서 만들어진 고대 암호화 알고리즘인 아핀 암호를 구현해요.",
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:forth:blurb": "Forth의 아주 단순한 부분 집합을 위한 평가기를 구현해요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:nth-prime:blurb": "숫자 n이 주어졌을 때, n번째 소수가 무엇인지 알아내요.",
   "exercise:nth-prime:source": "Project Euler의 Problem 7을 변형한 문제",
