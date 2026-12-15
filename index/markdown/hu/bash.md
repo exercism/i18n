@@ -595,8 +595,10 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Associative Arrays (Asszociatív tömbök)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/hu/content/8b/1d/dcd0d9918670771059d60c1d2dc4771cbab8.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/hu/content/da/cb/bbccec1269f5b14ab87d2bdef95353a49696.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/hu/content/3b/63/85d32905d825da945488d7a8919c807ac514.md)
+  - [`8b1ddcd0d9`](../../../locales/hu/content/8b/1d/dcd0d9918670771059d60c1d2dc4771cbab8.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/hu/content/7b/93/31a1c6a0a2fc55d244dd61fea2581f805b27.md)
+  - [`dacbbbccec`](../../../locales/hu/content/da/cb/bbccec1269f5b14ab87d2bdef95353a49696.md)
 
 ### Commands and Arguments (Parancsok és argumentumok)
 
