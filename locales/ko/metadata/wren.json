@@ -320,7 +320,7 @@
   "exercise:wordy:blurb": "간단한 수학 문장제를 분석하고 계산해 답을 정수로 반환해요.",
   "exercise:wordy:source": "Extreme Startup 게임에 나오는 생성된 질문 중 하나에서 착안했어요.",
   "exercise:flower-field:blurb": "정원에 있는 꽃을 모두 표시해요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:intergalactic-transmission:blurb": "전송을 위해 메시지에 패리티 비트를 추가해요.",
   "exercise:intergalactic-transmission:source": "Kah Goh",

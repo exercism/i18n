@@ -320,7 +320,7 @@
   "exercise:wordy:blurb": "解析并求值简单的数学文字题，以整数形式返回答案。",
   "exercise:wordy:source": "灵感来自 Extreme Startup 游戏中生成的一道题目。",
   "exercise:flower-field:blurb": "标出花园里所有的花。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:intergalactic-transmission:blurb": "为待传输的消息添加奇偶校验位。",
   "exercise:intergalactic-transmission:source": "Kah Goh",

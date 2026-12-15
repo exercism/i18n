@@ -320,7 +320,7 @@
   "exercise:wordy:blurb": "आसान गणितीय शब्द-समस्याओं को पार्स करके हल कीजिए और उत्तर पूर्णांक के रूप में लौटाइए।",
   "exercise:wordy:source": "Extreme Startup गेम में बनाए गए प्रश्नों में से एक से प्रेरित।",
   "exercise:flower-field:blurb": "बगीचे के सभी फूलों को चिह्नित कीजिए।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:intergalactic-transmission:blurb": "संचरण के लिए किसी संदेश में पैरिटी बिट जोड़िए",
   "exercise:intergalactic-transmission:source": "Kah Goh",
