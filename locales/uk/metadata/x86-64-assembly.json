@@ -292,7 +292,7 @@
   "exercise:camicia:source": "Beggar-My-Neighbour",
   "exercise:food-chain:blurb": "Згенеруйте слова пісні «I Know an Old Lady Who Swallowed a Fly».",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі",
+  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі.",
   "exercise:intergalactic-transmission:source": "Ка Го",
   "exercise:killer-sudoku-helper:blurb": "Напишіть інструмент, який полегшує розвʼязування головоломок Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Створено Сашею Манном, Джеремі Вокером і BethanyG для треку Julia на Exercism.",
