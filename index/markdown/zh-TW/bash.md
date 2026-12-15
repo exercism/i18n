@@ -578,10 +578,12 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 
 ### Variables (變數)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/zh-TW/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/zh-TW/content/0e/55/21a09e2c1e4be82fc412deb60ee4adf819fb.md)
+  - [`1b6df8bb36`](../../../locales/zh-TW/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
   - [`cbee49f8fc`](../../../locales/zh-TW/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
   - [`13534020cf`](../../../locales/zh-TW/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/zh-TW/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/zh-TW/content/92/29/42aa5d9e6316790a273a006150c578a18506.md)
+  - [`d8adc90868`](../../../locales/zh-TW/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
   - [`7979678489`](../../../locales/zh-TW/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
   - [`ed1d8962d5`](../../../locales/zh-TW/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
 
