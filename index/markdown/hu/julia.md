@@ -22,7 +22,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Affine Cipher (Affin-rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/hints.md)): [Latest](../../../locales/hu/content/8b/82/4a242ce9e0aa22128a05ba578d824b2688f5.md)
 
 ### All Your Base
@@ -112,7 +113,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplex számok)
 
@@ -132,7 +134,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Crypto Square (Kriptonégyzet)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Saját halmaz)
 
@@ -229,7 +232,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Intergalactic Transmission (Intergalaktikus átvitel)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/hu/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/hu/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/hu/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/hints.md)): [Latest](../../../locales/hu/content/eb/e3/b6fd3adda1243529d4bee3f4cad6c6a1bc20.md)
 
@@ -247,7 +251,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Killer Sudoku Helper (Killer Sudoku segéd)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hu/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hu/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/hu/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
   - [`fdafdca8fb`](../../../locales/hu/content/fd/af/dca8fbe9d5dce2af6d9d19936eb02abd2906.md)
 
 ### Kindergarten Garden (Óvodakert)
@@ -335,10 +340,12 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/hu/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Tökéletes számok)
 
@@ -355,7 +362,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Pig Latin (Malaclatin)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/hu/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (Prímtényezők)
@@ -394,7 +402,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Rational Numbers (Racionális számok)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/hu/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 - `instructions.append.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/6b/58/4a3927f745790553f81bd5ffa75e5040b196.md)
 
@@ -412,7 +421,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (String megfordítása)
 
@@ -440,9 +450,11 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
 - `instructions.append.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/8f/c1/ae19a305e158b5a1f826628109238743f0b8.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -465,7 +477,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Satellite (Műhold)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/hints.md)): [Latest](../../../locales/hu/content/ee/39/ab1c3bb2508a495956aa39a11f83b22a984b.md)
 
 ### Save the Cow (Mentsd meg a tehenet)
@@ -480,7 +493,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
   - [`77136cf0f7`](../../../locales/hu/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
@@ -490,13 +504,15 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Egyszerű rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Space Age (Űrkorszak)
 
@@ -516,7 +532,8 @@ This page is generated from [the index](../../json/hu/julia.json) by `scripts/bu
 
 ### State of Tic-Tac-Toe (Az amőba állása)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/hints.md)): [Latest](../../../locales/hu/content/5c/99/ef78733d06a36861600603f8cdb2062b0dd9.md)
   - [`acd283d80a`](../../../locales/hu/content/ac/d2/83d80a6e18a69ad51a338ca4277d83e2755b.md)
 

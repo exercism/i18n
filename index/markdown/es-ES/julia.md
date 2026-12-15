@@ -21,7 +21,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Affine Cipher (Cifrado afín)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/es-ES/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/affine-cipher/.docs/hints.md)): [Latest](../../../locales/es-ES/content/8b/82/4a242ce9e0aa22128a05ba578d824b2688f5.md)
 
 ### All Your Base
@@ -99,7 +100,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 ### Collatz Conjecture (Conjetura de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/es-ES/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Números complejos)
 
@@ -118,7 +120,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Crypto Square (Cuadrado criptográfico)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/es-ES/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Conjunto personalizado)
 
@@ -204,7 +207,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Intergalactic Transmission (Transmisión intergaláctica)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/es-ES/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/intergalactic-transmission/.docs/hints.md)): [Latest](../../../locales/es-ES/content/eb/e3/b6fd3adda1243529d4bee3f4cad6c6a1bc20.md)
 
@@ -220,7 +224,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Killer Sudoku Helper (Ayudante para el Killer Sudoku)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/es-ES/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (Jardín de infantil)
 
@@ -295,8 +300,10 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Pascal's Triangle (Triángulo de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/es-ES/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/es-ES/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Números perfectos)
 
@@ -310,7 +317,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/es-ES/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (Factores primos)
@@ -345,7 +353,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Rational Numbers (Números racionales)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/es-ES/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 - `instructions.append.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/rational-numbers/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/6b/58/4a3927f745790553f81bd5ffa75e5040b196.md)
 
 ### Rectangles (Rectángulos)
@@ -362,7 +371,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Resistor Color Trio (Trío de colores de resistencia)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/es-ES/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Invertir un string)
 
@@ -387,9 +397,11 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/es-ES/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
 - `instructions.append.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/8f/c1/ae19a305e158b5a1f826628109238743f0b8.md)
-- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/es-ES/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifrado por rotación)
 
@@ -408,7 +420,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Satellite (Satélite)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/es-ES/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/satellite/.docs/hints.md)): [Latest](../../../locales/es-ES/content/ee/39/ab1c3bb2508a495956aa39a11f83b22a984b.md)
 
 ### Save the Cow (Salva a la vaca)
@@ -423,7 +436,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Secret Handshake (Apretón de manos secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/es-ES/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series
@@ -432,12 +446,14 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### Sieve (Criba)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/es-ES/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Cifrado simple)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/es-ES/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Space Age (Era espacial)
 
@@ -456,7 +472,8 @@ This page is generated from [the index](../../json/es-ES/julia.json) by `scripts
 
 ### State of Tic-Tac-Toe (Estado del tres en raya)
 
-- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/es-ES/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `hints.md` ([English](https://github.com/exercism/julia/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/hints.md)): [Latest](../../../locales/es-ES/content/5c/99/ef78733d06a36861600603f8cdb2062b0dd9.md)
   - [`acd283d80a`](../../../locales/es-ES/content/ac/d2/83d80a6e18a69ad51a338ca4277d83e2755b.md)
 

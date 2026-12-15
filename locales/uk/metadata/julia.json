@@ -311,7 +311,7 @@
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:two-bucket:blurb": "Маючи два відра різного розміру, покажіть, як відміряти точну кількість літрів.",
   "exercise:two-bucket:source": "Задача про переливання води",
-  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі",
+  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі.",
   "exercise:intergalactic-transmission:source": "Ка Го",
   "exercise:baffling-birthdays:blurb": "Оцініть імовірності парадоксу днів народження.",
   "exercise:baffling-birthdays:source": "Erik Schierboom",
