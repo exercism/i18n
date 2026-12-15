@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Segna tutti i fiori di un giardino.",
   "exercise:food-chain:blurb": "Genera il testo della canzone «I Know an Old Lady Who Swallowed a Fly».",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Cerca in un file le righe che corrispondono a un modello di espressione regolare.",
+  "exercise:grep:blurb": "Cerca nei file le righe che corrispondono a un modello.",
   "exercise:grep:source": "Conversazione con Nate Foster.",
   "exercise:house:blurb": "Stampa la filastrocca «This is the House that Jack Built».",
   "exercise:house:source": "Filastrocca britannica",

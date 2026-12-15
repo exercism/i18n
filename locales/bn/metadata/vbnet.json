@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।",
   "exercise:food-chain:blurb": "'I Know an Old Lady Who Swallowed a Fly' গানটির লিরিক তৈরি করুন।",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "রেগুলার এক্সপ্রেশন প্যাটার্নের সাথে মেলে এমন লাইনের জন্য একটি ফাইল অনুসন্ধান করুন।",
+  "exercise:grep:blurb": "প্যাটার্নের সাথে মেলে এমন লাইনের জন্য ফাইলগুলোতে অনুসন্ধান করুন।",
   "exercise:grep:source": "Nate Foster-এর সাথে কথোপকথন।",
   "exercise:house:blurb": "'This is the House that Jack Built' ছড়াটি আউটপুট দিন।",
   "exercise:house:source": "ব্রিটিশ ছড়া",

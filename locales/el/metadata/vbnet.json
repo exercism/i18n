@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο.",
   "exercise:food-chain:blurb": "Δημιούργησε τους στίχους του τραγουδιού \"I Know an Old Lady Who Swallowed a Fly\".",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Αναζήτησε σε ένα αρχείο τις γραμμές που ταιριάζουν με ένα μοτίβο κανονικής έκφρασης.",
+  "exercise:grep:blurb": "Αναζήτησε σε αρχεία τις γραμμές που ταιριάζουν με ένα μοτίβο.",
   "exercise:grep:source": "Συζήτηση με τον Nate Foster.",
   "exercise:house:blurb": "Εκτύπωσε το παιδικό τραγούδι \"This is the House that Jack Built\".",
   "exercise:house:source": "Βρετανικό παιδικό τραγούδι",

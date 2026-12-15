@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Markiere alle Blumen in einem Garten.",
   "exercise:food-chain:blurb": "Erzeuge den Liedtext des Songs „I Know an Old Lady Who Swallowed a Fly“.",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Durchsuche eine Datei nach Zeilen, die einem regulären Ausdruck entsprechen.",
+  "exercise:grep:blurb": "Durchsuche Dateien nach Zeilen, die einem Muster entsprechen.",
   "exercise:grep:source": "Ein Gespräch mit Nate Foster.",
   "exercise:house:blurb": "Gib den Kinderreim 'This is the House that Jack Built' aus.",
   "exercise:house:source": "Britischer Kinderreim",

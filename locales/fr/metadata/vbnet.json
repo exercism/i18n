@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Marque toutes les fleurs d'un jardin.",
   "exercise:food-chain:blurb": "Génère les paroles de la chanson « I Know an Old Lady Who Swallowed a Fly ».",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Rechercher dans un fichier les lignes qui correspondent à un motif d'expression régulière.",
+  "exercise:grep:blurb": "Rechercher dans des fichiers les lignes qui correspondent à un motif.",
   "exercise:grep:source": "Conversation avec Nate Foster.",
   "exercise:house:blurb": "Afficher la comptine « This is the House that Jack Built ».",
   "exercise:house:source": "Comptine britannique.",

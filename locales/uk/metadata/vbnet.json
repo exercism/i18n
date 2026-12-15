@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Позначте всі квіти в саду.",
   "exercise:food-chain:blurb": "Згенеруйте слова пісні «I Know an Old Lady Who Swallowed a Fly».",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Знайдіть у файлі рядки, що збігаються з регулярним виразом.",
+  "exercise:grep:blurb": "Знайдіть у файлах рядки, що збігаються зі зразком.",
   "exercise:grep:source": "Розмова з Нейтом Фостером.",
   "exercise:house:blurb": "Виведіть дитячий віршик «This is the House that Jack Built».",
   "exercise:house:source": "Британський дитячий віршик",

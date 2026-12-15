@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "Marca todas as flores de um jardim.",
   "exercise:food-chain:blurb": "Gera a letra da canção 'I Know an Old Lady Who Swallowed a Fly'.",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "Procura num ficheiro as linhas que correspondem a um padrão de expressão regular.",
+  "exercise:grep:blurb": "Procura em ficheiros as linhas que correspondem a um padrão.",
   "exercise:grep:source": "Conversa com Nate Foster.",
   "exercise:house:blurb": "Reproduz a rima infantil 'This is the House that Jack Built'.",
   "exercise:house:source": "Rima infantil britânica",

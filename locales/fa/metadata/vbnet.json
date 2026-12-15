@@ -258,7 +258,7 @@
   "exercise:flower-field:blurb": "همه‌ی گل‌های یک باغ را علامت بزنید.",
   "exercise:food-chain:blurb": "متن ترانه‌ی «I Know an Old Lady Who Swallowed a Fly» را تولید کنید.",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "در یک فایل، خطوطی را جست‌وجو کنید که با الگوی یک عبارت باقاعده مطابقت دارند.",
+  "exercise:grep:blurb": "در فایل‌ها، خطوطی را جست‌وجو کنید که با یک الگو مطابقت دارند.",
   "exercise:grep:source": "گفت‌وگو با Nate Foster.",
   "exercise:house:blurb": "شعر کودکانه‌ی «This is the House that Jack Built» را چاپ کنید.",
   "exercise:house:source": "شعر کودکانه‌ی بریتانیایی",
