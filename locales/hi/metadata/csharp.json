@@ -368,7 +368,7 @@
   "exercise:linked-list:source": "कंप्यूटर विज्ञान का एक क्लासिक विषय",
   "exercise:diamond:blurb": "एक अक्षर दिया जाए तो 'A' से शुरू होने वाला हीरा छापिए, जिसके सबसे चौड़े हिस्से पर वही दिया गया अक्षर हो।",
   "exercise:diamond:source": "Seb Rose",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:luhn:blurb": "एक संख्या दी गई है; तय कीजिए कि वह Luhn फॉर्मूले के अनुसार मान्य है या नहीं।",
   "exercise:luhn:source": "Wikipedia पर Luhn एल्गोरिदम",

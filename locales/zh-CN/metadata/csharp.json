@@ -361,7 +361,7 @@
   "exercise:linked-list:source": "经典的计算机科学主题",
   "exercise:diamond:blurb": "给定一个字母，打印一个以 'A' 开头的菱形，最宽处为所给的字母。",
   "exercise:diamond:source": "Seb Rose",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:luhn:blurb": "给定一个数字，判断它是否符合 Luhn 公式。",
   "exercise:luhn:source": "维基百科上的 Luhn 算法",

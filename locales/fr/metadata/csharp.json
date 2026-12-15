@@ -363,7 +363,7 @@
   "exercise:linked-list:source": "Un classique de l'informatique.",
   "exercise:diamond:blurb": "Étant donné une lettre, affiche un diamant commençant par 'A', la lettre fournie se trouvant au point le plus large.",
   "exercise:diamond:source": "Seb Rose",
-  "exercise:grep:blurb": "Rechercher dans un fichier les lignes qui correspondent à un motif d'expression régulière.",
+  "exercise:grep:blurb": "Rechercher dans des fichiers les lignes qui correspondent à un motif.",
   "exercise:grep:source": "Conversation avec Nate Foster.",
   "exercise:luhn:blurb": "Étant donné un nombre, détermine s'il est valide ou non selon la formule de Luhn.",
   "exercise:luhn:source": "L'algorithme de Luhn sur Wikipédia",

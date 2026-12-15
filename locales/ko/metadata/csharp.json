@@ -358,7 +358,7 @@
   "exercise:linked-list:source": "고전적인 컴퓨터 과학 주제",
   "exercise:diamond:blurb": "문자 하나가 주어지면, 'A'로 시작하고 주어진 문자가 가장 넓은 지점에 오는 다이아몬드를 출력해요.",
   "exercise:diamond:source": "Seb Rose",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:luhn:blurb": "숫자가 주어졌을 때 Luhn 공식에 따라 유효한지 판별해요.",
   "exercise:luhn:source": "Wikipedia의 Luhn 알고리즘",
