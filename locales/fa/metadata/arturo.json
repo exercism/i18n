@@ -159,7 +159,7 @@
   "exercise:food-chain:source": "Wikipedia",
   "exercise:grains:blurb": "تعداد دانه‌های گندم روی صفحه‌ی شطرنج را محاسبه کنید، با این فرض که تعداد دانه‌ها در هر خانه دو برابر می‌شود.",
   "exercise:grains:source": "The CodeRanch Cattle Drive، تمرین ۶",
-  "exercise:grep:blurb": "در یک فایل، خطوطی را جست‌وجو کنید که با الگوی یک عبارت باقاعده مطابقت دارند.",
+  "exercise:grep:blurb": "در فایل‌ها، خطوطی را جست‌وجو کنید که با یک الگو مطابقت دارند.",
   "exercise:grep:source": "گفت‌وگو با Nate Foster.",
   "exercise:house:blurb": "شعر کودکانه‌ی «This is the House that Jack Built» را چاپ کنید.",
   "exercise:house:source": "شعر کودکانه‌ی بریتانیایی",

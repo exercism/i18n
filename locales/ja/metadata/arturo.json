@@ -163,7 +163,7 @@
   "exercise:food-chain:source": "Wikipedia",
   "exercise:grains:blurb": "それぞれのマス目の数が2倍になっていくとして、チェス盤上の小麦の粒の数を計算します。",
   "exercise:grains:source": "CodeRanchのCattle Drive、課題6",
-  "exercise:grep:blurb": "ファイルから正規表現パターンに一致する行を検索します。",
+  "exercise:grep:blurb": "ファイルからパターンに一致する行を検索します。",
   "exercise:grep:source": "Nate Fosterとの会話",
   "exercise:house:blurb": "童謡『This is the House that Jack Built』を出力します。",
   "exercise:house:source": "イギリスの童謡",
