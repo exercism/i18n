@@ -845,8 +845,10 @@ This page is generated from [the index](../../json/hi/moonscript.json) by `scrip
 
 ### Error Handling (एरर हैंडलिंग)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/hi/content/ba/c7/7373470b2489fd8444150371a81fd611f6cc.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/hi/content/e6/77/9d307a1f82365e44a8dc7c6958a85af51a99.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/hi/content/57/33/15120f9aa8cf0f05a58464595936414a11e1.md)
+  - [`bac7737347`](../../../locales/hi/content/ba/c7/7373470b2489fd8444150371a81fd611f6cc.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/hi/content/b6/db/abcf6b5cf141445d9f48cb954165d85da01f.md)
+  - [`e6779d307a`](../../../locales/hi/content/e6/77/9d307a1f82365e44a8dc7c6958a85af51a99.md)
 
 ### Functions (फंक्शन)
 
