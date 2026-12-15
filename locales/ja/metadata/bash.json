@@ -226,7 +226,7 @@
   "exercise:flower-field:blurb": "庭にあるすべての花に印を付けます。",
   "exercise:food-chain:blurb": "『I Know an Old Lady Who Swallowed a Fly』という歌の歌詞を生成します。",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "ファイルから正規表現パターンに一致する行を検索します。",
+  "exercise:grep:blurb": "ファイルからパターンに一致する行を検索します。",
   "exercise:grep:source": "Nate Fosterとの会話",
   "exercise:intergalactic-transmission:blurb": "送信するメッセージにパリティビットを追加します。",
   "exercise:intergalactic-transmission:source": "Kah Goh",

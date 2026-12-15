@@ -14,7 +14,8 @@ This page is generated from [the index](../../json/zh-CN/bash.json) by `scripts/
 
 ### Affine Cipher (仿射密码)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`bc890882d3`](../../../locales/zh-CN/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
   - [`1603dbbce9`](../../../locales/zh-CN/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base
@@ -88,7 +89,8 @@ This page is generated from [the index](../../json/zh-CN/bash.json) by `scripts/
 
 ### Crypto Square (密码方阵)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/zh-CN/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### D&D Character (D&D 角色)
 
@@ -390,7 +392,8 @@ This page is generated from [the index](../../json/zh-CN/bash.json) by `scripts/
 
 ### Secret Handshake (秘密握手)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/zh-CN/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (数列)

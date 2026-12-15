@@ -226,7 +226,7 @@
   "exercise:flower-field:blurb": "标出花园里所有的花。",
   "exercise:food-chain:blurb": "生成歌曲《I Know an Old Lady Who Swallowed a Fly》的歌词。",
   "exercise:food-chain:source": "Wikipedia",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:intergalactic-transmission:blurb": "为待传输的消息添加奇偶校验位。",
   "exercise:intergalactic-transmission:source": "Kah Goh",
