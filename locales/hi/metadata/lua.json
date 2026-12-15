@@ -299,7 +299,7 @@
   "exercise:crypto-square:source": "J Dalbey की प्रोग्रामिंग अभ्यास की समस्याएँ",
   "exercise:flatten-array:blurb": "नेस्टेड ऐरे लीजिए और nil/null को छोड़कर सभी वैल्यू वाला एक ही ऐरे लौटाइए।",
   "exercise:flatten-array:source": "इंटरव्यू प्रश्न",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:kindergarten-garden:blurb": "एक आरेख दिया गया हो, तो पता कीजिए कि किंडरगार्टन कक्षा का हर बच्चा किन पौधों के लिए ज़िम्मेदार है।",
   "exercise:kindergarten-garden:source": "JumpstartLab टीम द्वारा The Turing School of Software and Design के छात्रों के लिए बनाया गया अभ्यास।",

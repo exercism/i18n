@@ -299,7 +299,7 @@
   "exercise:crypto-square:source": "Les problèmes de Programming Practice de J Dalbey",
   "exercise:flatten-array:blurb": "Prends un tableau imbriqué et renvoie un seul tableau contenant toutes les valeurs sauf nil/null.",
   "exercise:flatten-array:source": "Question d'entretien",
-  "exercise:grep:blurb": "Rechercher dans un fichier les lignes qui correspondent à un motif d'expression régulière.",
+  "exercise:grep:blurb": "Rechercher dans des fichiers les lignes qui correspondent à un motif.",
   "exercise:grep:source": "Conversation avec Nate Foster.",
   "exercise:kindergarten-garden:blurb": "À partir d'un diagramme, déterminer quelles plantes chaque enfant de la classe de maternelle doit entretenir.",
   "exercise:kindergarten-garden:source": "Exercice proposé par l'équipe JumpstartLab pour les étudiants de The Turing School of Software and Design.",

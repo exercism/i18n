@@ -299,7 +299,7 @@
   "exercise:crypto-square:source": "J Dalbey의 Programming Practice problems",
   "exercise:flatten-array:blurb": "중첩된 배열을 받아서, nil/null을 제외한 모든 값을 담은 하나의 배열로 반환해요.",
   "exercise:flatten-array:source": "면접 질문",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:kindergarten-garden:blurb": "도표가 주어지면 유치원 반의 각 아이가 어떤 식물을 담당하는지 알아내요.",
   "exercise:kindergarten-garden:source": "JumpstartLab 팀이 The Turing School of Software and Design 학생들을 위해 만든 연습 문제예요.",

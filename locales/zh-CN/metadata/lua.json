@@ -299,7 +299,7 @@
   "exercise:crypto-square:source": "J Dalbey 的 Programming Practice 习题",
   "exercise:flatten-array:blurb": "接收一个嵌套数组，返回一个包含除 nil/null 之外所有值的单一数组。",
   "exercise:flatten-array:source": "面试题",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:kindergarten-garden:blurb": "给定一张示意图，判断幼儿园班级里的每个孩子负责哪些植物。",
   "exercise:kindergarten-garden:source": "由 JumpstartLab 团队为 The Turing School of Software and Design 的学生编写的练习。",
