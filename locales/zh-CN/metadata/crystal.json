@@ -302,7 +302,7 @@
   "exercise:variable-length-quantity:blurb": "实现可变长度数量的编码和解码。",
   "exercise:variable-length-quantity:source": "出自一位可怜的 Splice 开发者，他不得不实现 MIDI 的编码和解码。",
   "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:complex-numbers:blurb": "实现复数。",
   "exercise:complex-numbers:source": "Wikipedia",

@@ -304,7 +304,7 @@
   "exercise:variable-length-quantity:blurb": "Implémente l'encodage et le décodage de quantités de longueur variable.",
   "exercise:variable-length-quantity:source": "Un pauvre développeur de Splice obligé d'implémenter l'encodage et le décodage MIDI.",
   "exercise:rectangles:blurb": "Compte les rectangles dans un diagramme ASCII.",
-  "exercise:grep:blurb": "Rechercher dans un fichier les lignes qui correspondent à un motif d'expression régulière.",
+  "exercise:grep:blurb": "Rechercher dans des fichiers les lignes qui correspondent à un motif.",
   "exercise:grep:source": "Conversation avec Nate Foster.",
   "exercise:complex-numbers:blurb": "Implémente les nombres complexes.",
   "exercise:complex-numbers:source": "Wikipedia",

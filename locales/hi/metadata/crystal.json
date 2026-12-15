@@ -303,7 +303,7 @@
   "exercise:variable-length-quantity:blurb": "वेरिएबल लंबाई की मात्रा की एन्कोडिंग और डिकोडिंग लागू कीजिए।",
   "exercise:variable-length-quantity:source": "एक बेचारा Splice डेवलपर, जिसे MIDI की एन्कोडिंग/डिकोडिंग लागू करनी पड़ी।",
   "exercise:rectangles:blurb": "एक ASCII आरेख में आयत गिनिए।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:complex-numbers:blurb": "सम्मिश्र संख्याएँ बनाइए।",
   "exercise:complex-numbers:source": "Wikipedia",

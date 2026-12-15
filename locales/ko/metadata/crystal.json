@@ -302,7 +302,7 @@
   "exercise:variable-length-quantity:blurb": "가변 길이 수량 인코딩과 디코딩을 구현해요.",
   "exercise:variable-length-quantity:source": "MIDI 인코딩/디코딩을 구현해야 했던 Splice의 가여운 개발자.",
   "exercise:rectangles:blurb": "ASCII 다이어그램에 있는 직사각형의 개수를 세요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:complex-numbers:blurb": "복소수를 구현해요.",
   "exercise:complex-numbers:source": "Wikipedia",

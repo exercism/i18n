@@ -14,7 +14,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Affine Cipher (Chiffrement affine)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/fr/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/fr/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/fr/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base
 
@@ -73,7 +74,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Book Store (Librairie)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/fr/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/fr/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/fr/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/book-store/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/b6/02/8f1b24e284f47b751c857c7a68be75f4533a.md)
 
 ### Bottle Song (La chanson des bouteilles)
@@ -105,7 +107,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 ### Collatz Conjecture (Conjecture de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/fr/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/fr/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/fr/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/fr/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Nombres complexes)
 
@@ -123,7 +126,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Crypto Square (Carré cryptographique)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/fr/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/fr/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/fr/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Ensemble personnalisé)
 
@@ -131,7 +135,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### D&D Character (Personnage de D&D)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/fr/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/fr/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/fr/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/fr/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (Fléchettes)
@@ -214,7 +219,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Intergalactic Transmission (Transmission intergalactique)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/fr/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/fr/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/fr/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/fr/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 
 ### ISBN Verifier (Vérificateur d'ISBN)
@@ -227,7 +233,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Killer Sudoku Helper (Assistant de Killer Sudoku)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/fr/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/fr/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/fr/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (Jardin de maternelle)
 
@@ -262,7 +269,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### List Ops (Opérations sur les tableaux)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/fr/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/fr/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/fr/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -302,7 +310,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### OCR Numbers (Nombres OCR)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/fr/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/fr/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/fr/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/fr/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Palindrome Products (Produits palindromes)
@@ -321,8 +330,10 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Pascal's Triangle (Triangle de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/fr/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/fr/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/fr/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/fr/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/fr/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/fr/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Nombres parfaits)
 
@@ -335,7 +346,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/fr/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/fr/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/fr/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/fr/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker
@@ -374,7 +386,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Rational Numbers (Nombres rationnels)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/fr/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/fr/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/fr/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### React
 
@@ -404,7 +417,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Resistor Color Trio (Trio de couleurs de résistance)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/fr/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/fr/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/fr/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Inverse une chaîne de caractères)
 
@@ -423,9 +437,11 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Roman Numerals (Chiffres romains)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/fr/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/fr/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/fr/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
 - `instructions.append.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/roman-numerals/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/4b/1a/a4adf33dc481f6b176d30e65f58671e84f0d.md)
-- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/fr/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/fr/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/fr/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Chiffre rotatif)
 
@@ -456,7 +472,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Secret Handshake (Poignée de main secrète)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/fr/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/fr/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/fr/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/fr/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Séries)
@@ -465,12 +482,14 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Sieve (Crible)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/fr/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/fr/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/fr/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/fr/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Chiffrement simple)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/fr/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/fr/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/fr/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Space Age (Ère spatiale)
 
@@ -489,7 +508,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### State of Tic-Tac-Toe (État du morpion)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/fr/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/fr/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/fr/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `instructions.append.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/af/e7/e4b721656baf552a345db55216d2c36654ef.md)
 
 ### Strain (Filtrage)
@@ -543,7 +563,8 @@ This page is generated from [the index](../../json/fr/crystal.json) by `scripts/
 
 ### Word Search (Mots mêlés)
 
-- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/fr/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/crystal/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/fr/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/fr/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy (Bavard)
 
