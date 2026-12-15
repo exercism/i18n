@@ -360,7 +360,7 @@
   "exercise:binary-search-tree:blurb": "在二叉树中插入和查找数字。",
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:forth:blurb": "为 Forth 的一个非常简单的子集实现一个求值器。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:intergalactic-transmission:blurb": "为待传输的消息添加奇偶校验位。",
   "exercise:intergalactic-transmission:source": "Kah Goh",

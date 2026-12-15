@@ -360,7 +360,7 @@
   "exercise:binary-search-tree:blurb": "बाइनरी ट्री में संख्याएँ डालिए और उन्हें ढूँढिए।",
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:forth:blurb": "Forth के बहुत ही सरल उपसमुच्चय के लिए एक इवैल्यूएटर बनाइए।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:intergalactic-transmission:blurb": "संचरण के लिए किसी संदेश में पैरिटी बिट जोड़िए",
   "exercise:intergalactic-transmission:source": "Kah Goh",

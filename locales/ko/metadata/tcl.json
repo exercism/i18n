@@ -360,7 +360,7 @@
   "exercise:binary-search-tree:blurb": "이진 트리에 숫자를 삽입하고 탐색해요.",
   "exercise:binary-search-tree:source": "Josh Cheek",
   "exercise:forth:blurb": "Forth의 아주 단순한 부분 집합을 위한 평가기를 구현해요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:intergalactic-transmission:blurb": "전송을 위해 메시지에 패리티 비트를 추가해요.",
   "exercise:intergalactic-transmission:source": "Kah Goh",

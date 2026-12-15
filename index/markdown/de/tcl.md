@@ -22,7 +22,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Affine Cipher (Affine Chiffre)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/de/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/de/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
   - [`4eff918de7`](../../../locales/de/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
   - [`26ce153426`](../../../locales/de/content/26/ce/153426251557744f0889d195f08819fb3de0.md)
@@ -106,7 +107,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Book Store (Buchladen)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/de/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/de/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/de/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
   - [`8ec0a7ba20`](../../../locales/de/content/8e/c0/a7ba2047a1aa18316d20bf7164b160db7cb2.md)
 
 ### Bottle Song (Flaschenlied)
@@ -145,7 +147,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/de/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/de/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/de/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/de/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/de/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/de/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplexe Zahlen)
 
@@ -165,7 +168,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Crypto Square (Krypto-Quadrat)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/de/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/de/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/de/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
   - [`41615f8190`](../../../locales/de/content/41/61/5f8190a887cf5283bff00688c0b2b0b4ba08.md)
 
 ### Custom Set (Eigene Menge)
@@ -174,7 +178,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### D&D Character (D&D-Charakter)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/de/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/de/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/de/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
   - [`53d9f98517`](../../../locales/de/content/53/d9/f98517aa02758420eb9a0db12a78b0cdc39f.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/de/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
@@ -208,7 +213,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/de/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/de/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/de/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/de/content/63/31/df60db3efe17856154b66adc26dcd0053e8e.md)
 
 ### Eliud's Eggs (Eliuds Eier)
@@ -316,7 +322,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Intergalactic Transmission (Intergalaktische Übertragung)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/de/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/de/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/de/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/de/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 
 ### ISBN Verifier (ISBN-Prüfer)
@@ -332,7 +339,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Killer Sudoku Helper (Killer-Sudoku-Helfer)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/de/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/de/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/de/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
   - [`fdafdca8fb`](../../../locales/de/content/fd/af/dca8fbe9d5dce2af6d9d19936eb02abd2906.md)
 
 ### Kindergarten Garden (Kindergarten-Garten)
@@ -377,7 +385,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### List Ops (Listenoperationen)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/de/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/de/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/de/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
   - [`d34533387a`](../../../locales/de/content/d3/45/33387ae1a822191db4199a37da27f6def5ed.md)
   - [`b5b20ff20a`](../../../locales/de/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/de/content/89/2c/23146094f8f3590f3bbe904a17cf1dc562b9.md)
@@ -444,7 +453,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### OCR Numbers (OCR-Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/de/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
   - [`7beb257795`](../../../locales/de/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
   - [`4086329bd8`](../../../locales/de/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/de/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
@@ -476,10 +486,12 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Pascal's Triangle (Pascalsches Dreieck)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/de/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/de/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/de/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/de/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/de/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/de/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/de/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/de/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/de/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (Vollkommene Zahlen)
@@ -504,7 +516,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/de/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/de/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/de/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
   - [`6c843080d4`](../../../locales/de/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
   - [`571708814c`](../../../locales/de/content/57/17/08814cdbb326b6cd36d08ed6dcc785e64038.md)
   - [`c9de5ca186`](../../../locales/de/content/c9/de/5ca186500645c6ea0dacca87d2b69105d909.md)
@@ -519,7 +532,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### POV
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/de/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/de/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/de/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
   - [`25820172a1`](../../../locales/de/content/25/82/0172a15ae36eb48fa8e6f82482c82dc4795d.md)
 
 ### Prime Factors (Primfaktoren)
@@ -570,7 +584,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Rational Numbers (Rationale Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/de/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/de/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### React
@@ -597,11 +612,13 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Resistor Color Trio (Widerstandsfarben-Trio)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/de/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/de/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/de/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### REST API
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/de/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/de/content/6c/c5/c91ee67091420872d1c3cd4137337f8e5679.md)
+  - [`e889b1bf20`](../../../locales/de/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
 
 ### Reverse String (String umkehren)
 
@@ -629,11 +646,13 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Roman Numerals (Römische Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
   - [`247ea0892e`](../../../locales/de/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
   - [`bb7e909dbf`](../../../locales/de/content/bb/7e/909dbf2219e43649946f4e90b04fe7366972.md)
   - [`ce25f205e9`](../../../locales/de/content/ce/25/f205e9bc94ea1f7ba4ed23b251e4c55503ae.md)
-- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotationschiffre)
 
@@ -656,7 +675,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Satellite (Satellit)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/de/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/de/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/de/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Say (Sag)
 
@@ -681,7 +701,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Secret Handshake (Geheimer Handschlag)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
   - [`77136cf0f7`](../../../locales/de/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/de/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
@@ -693,11 +714,13 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### SGF Parsing (SGF-Parsing)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/de/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/de/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/de/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 
 ### Sieve (Sieb)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/de/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/de/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
   - [`3adf1d551b`](../../../locales/de/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
   - [`c3c0abeb84`](../../../locales/de/content/c3/c0/abeb84024491c5b8aef17c5db4f6804932b8.md)
@@ -706,7 +729,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Simple Cipher (Einfache Chiffre)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/de/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
   - [`337857442a`](../../../locales/de/content/33/78/57442a34b3eaf503f48807ecf0af973a583e.md)
   - [`475af61828`](../../../locales/de/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 
@@ -742,7 +766,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### State of Tic-Tac-Toe (Zustand von Tic-Tac-Toe)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/de/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/de/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/de/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
   - [`f525d3585b`](../../../locales/de/content/f5/25/d3585be35ad822164b9c57a37b8979169976.md)
 
 ### Strain (Aussieben)
@@ -813,7 +838,8 @@ This page is generated from [the index](../../json/de/tcl.json) by `scripts/buil
 
 ### Word Search (Wortsuche)
 
-- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/de/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/tcl/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/de/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/de/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy (Wortreich)
 
