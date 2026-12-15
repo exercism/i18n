@@ -4818,7 +4818,8 @@
         "building_maintainer_admins": "مدیران نگه‌دارنده",
         "building_moderators": "ناظران",
         "off_topic": "خارج از موضوع",
-        "bootcamp": "بوت‌کمپ"
+        "bootcamp": "بوت‌کمپ",
+        "building_forum": "انجمن"
       },
       "descriptions": {
         "announcements": "اخبار و به‌روزرسانی‌های تیم Exercism.",
@@ -4834,7 +4835,8 @@
         "building_maintainer_admins": "برای مدیران نگه‌دارنده‌ی Exercism.",
         "building_moderators": "برای ناظران Exercism.",
         "off_topic": "همه‌چیز دیگر.",
-        "bootcamp": "برای کسانی که در بوت‌کمپ Exercism شرکت کرده‌اند."
+        "bootcamp": "برای کسانی که در بوت‌کمپ Exercism شرکت کرده‌اند.",
+        "building_forum": "ساخت و بهبود انجمن Exercism."
       }
     },
     "name": "انجمن",

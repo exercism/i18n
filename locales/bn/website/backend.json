@@ -4713,7 +4713,8 @@
         "building_maintainer_admins": "মেইনটেইনার অ্যাডমিন",
         "building_moderators": "মডারেটর",
         "off_topic": "বিষয়ের বাইরে",
-        "bootcamp": "বুটক্যাম্প"
+        "bootcamp": "বুটক্যাম্প",
+        "building_forum": "ফোরাম"
       },
       "descriptions": {
         "announcements": "Exercism টিমের খবর ও হালনাগাদ তথ্য।",
@@ -4729,7 +4730,8 @@
         "building_maintainer_admins": "Exercism-এর মেইনটেইনার অ্যাডমিনদের জন্য।",
         "building_moderators": "Exercism-এর মডারেটরদের জন্য।",
         "off_topic": "বাকি সবকিছু।",
-        "bootcamp": "Exercism বুটক্যাম্পে অংশ নেওয়া মানুষদের জন্য।"
+        "bootcamp": "Exercism বুটক্যাম্পে অংশ নেওয়া মানুষদের জন্য।",
+        "building_forum": "Exercism-এর ফোরাম গড়ে তোলা ও উন্নত করা।"
       }
     },
     "name": "ফোরাম",

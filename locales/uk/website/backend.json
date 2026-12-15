@@ -4850,7 +4850,8 @@
         "building_maintainer_admins": "Адміністратори супровідників",
         "building_moderators": "Модератори",
         "off_topic": "Поза темою",
-        "bootcamp": "Буткемп"
+        "bootcamp": "Буткемп",
+        "building_forum": "Форум"
       },
       "descriptions": {
         "announcements": "Новини та оновлення від команди Exercism.",
@@ -4866,7 +4867,8 @@
         "building_maintainer_admins": "Для адміністраторів супровідників Exercism.",
         "building_moderators": "Для модераторів Exercism.",
         "off_topic": "Усе інше.",
-        "bootcamp": "Для тих, хто брав участь у Буткемпі Exercism."
+        "bootcamp": "Для тих, хто брав участь у Буткемпі Exercism.",
+        "building_forum": "Створення та вдосконалення форуму Exercism."
       }
     },
     "name": "Форум",

@@ -4793,7 +4793,8 @@
         "building_maintainer_admins": "Karbantartó adminok",
         "building_moderators": "Moderátorok",
         "off_topic": "Off-topic",
-        "bootcamp": "Bootcamp"
+        "bootcamp": "Bootcamp",
+        "building_forum": "Fórum"
       },
       "descriptions": {
         "announcements": "Hírek és újdonságok az Exercism csapatától.",
@@ -4809,7 +4810,8 @@
         "building_maintainer_admins": "Az Exercism karbantartó adminjainak szól.",
         "building_moderators": "Az Exercism moderátorainak szól.",
         "off_topic": "Minden más.",
-        "bootcamp": "Azoknak, akik részt vettek az Exercism Bootcampen."
+        "bootcamp": "Azoknak, akik részt vettek az Exercism Bootcampen.",
+        "building_forum": "Az Exercism fórumának építése és fejlesztése."
       }
     },
     "name": "Fórum",

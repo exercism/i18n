@@ -4637,7 +4637,8 @@
         "building_maintainer_admins": "メンテナーの管理者",
         "building_moderators": "モデレーター",
         "off_topic": "雑談",
-        "bootcamp": "ブートキャンプ"
+        "bootcamp": "ブートキャンプ",
+        "building_forum": "フォーラム"
       },
       "descriptions": {
         "announcements": "Exercismチームからのニュースとアップデート。",
@@ -4653,7 +4654,8 @@
         "building_maintainer_admins": "Exercismのメンテナー管理者向けです。",
         "building_moderators": "Exercismのモデレーター向けです。",
         "off_topic": "それ以外のすべて。",
-        "bootcamp": "Exercismブートキャンプに参加した人向けです。"
+        "bootcamp": "Exercismブートキャンプに参加した人向けです。",
+        "building_forum": "Exercismのフォーラムを構築し、改善すること。"
       }
     },
     "name": "フォーラム",

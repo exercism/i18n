@@ -4794,7 +4794,8 @@
         "building_maintainer_admins": "Συντηρητές-διαχειριστές",
         "building_moderators": "Συντονιστές",
         "off_topic": "Εκτός θέματος",
-        "bootcamp": "Bootcamp"
+        "bootcamp": "Bootcamp",
+        "building_forum": "Φόρουμ"
       },
       "descriptions": {
         "announcements": "Νέα και ενημερώσεις από την ομάδα του Exercism.",
@@ -4810,7 +4811,8 @@
         "building_maintainer_admins": "Για τους συντηρητές-διαχειριστές του Exercism.",
         "building_moderators": "Για τους συντονιστές του Exercism.",
         "off_topic": "Όλα τα υπόλοιπα.",
-        "bootcamp": "Για όσους συμμετείχαν στο Bootcamp του Exercism."
+        "bootcamp": "Για όσους συμμετείχαν στο Bootcamp του Exercism.",
+        "building_forum": "Δημιουργία και βελτίωση του φόρουμ του Exercism."
       }
     },
     "name": "Φόρουμ",

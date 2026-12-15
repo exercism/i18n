@@ -4713,7 +4713,8 @@
         "building_maintainer_admins": "मेंटेनर एडमिन",
         "building_moderators": "मॉडरेटर",
         "off_topic": "विषय से हटकर",
-        "bootcamp": "बूटकैंप"
+        "bootcamp": "बूटकैंप",
+        "building_forum": "फोरम"
       },
       "descriptions": {
         "announcements": "Exercism टीम की खबरें और अपडेट।",
@@ -4729,7 +4730,8 @@
         "building_maintainer_admins": "Exercism के मेंटेनर एडमिन के लिए।",
         "building_moderators": "Exercism के मॉडरेटरों के लिए।",
         "off_topic": "बाकी सब कुछ।",
-        "bootcamp": "उन लोगों के लिए जिन्होंने Exercism बूटकैंप में हिस्सा लिया था।"
+        "bootcamp": "उन लोगों के लिए जिन्होंने Exercism बूटकैंप में हिस्सा लिया था।",
+        "building_forum": "Exercism के फोरम को बनाना और उसे बेहतर बनाना।"
       }
     },
     "name": "फोरम",

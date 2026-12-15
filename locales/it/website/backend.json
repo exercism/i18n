@@ -4888,7 +4888,8 @@
         "building_maintainer_admins": "Amministratori dei maintainer",
         "building_moderators": "Moderatori",
         "off_topic": "Off-topic",
-        "bootcamp": "Bootcamp"
+        "bootcamp": "Bootcamp",
+        "building_forum": "Forum"
       },
       "descriptions": {
         "announcements": "Notizie e aggiornamenti dal team di Exercism.",
@@ -4904,7 +4905,8 @@
         "building_maintainer_admins": "Per gli amministratori dei maintainer di Exercism.",
         "building_moderators": "Per i moderatori di Exercism.",
         "off_topic": "Tutto il resto.",
-        "bootcamp": "Per chi ha partecipato al Bootcamp di Exercism."
+        "bootcamp": "Per chi ha partecipato al Bootcamp di Exercism.",
+        "building_forum": "Creare e migliorare il forum di Exercism."
       }
     },
     "name": "Forum",

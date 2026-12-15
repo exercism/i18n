@@ -5072,7 +5072,8 @@
         "building_maintainer_admins": "مسؤولو الصيانة",
         "building_moderators": "المشرفون",
         "off_topic": "خارج الموضوع",
-        "bootcamp": "Bootcamp"
+        "bootcamp": "Bootcamp",
+        "building_forum": "المنتدى"
       },
       "descriptions": {
         "announcements": "أخبار وتحديثات من فريق Exercism.",
@@ -5088,7 +5089,8 @@
         "building_maintainer_admins": "مخصص لمسؤولي الصيانة في Exercism.",
         "building_moderators": "مخصص لمشرفي Exercism.",
         "off_topic": "كل ما عدا ذلك.",
-        "bootcamp": "لمن شاركوا في Bootcamp على Exercism."
+        "bootcamp": "لمن شاركوا في Bootcamp على Exercism.",
+        "building_forum": "بناء منتدى Exercism وتحسينه."
       }
     },
     "name": "المنتدى",

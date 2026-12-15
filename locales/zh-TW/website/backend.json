@@ -4718,7 +4718,8 @@
         "building_maintainer_admins": "維護者管理員",
         "building_moderators": "版主",
         "off_topic": "離題",
-        "bootcamp": "Bootcamp"
+        "bootcamp": "Bootcamp",
+        "building_forum": "論壇"
       },
       "descriptions": {
         "announcements": "Exercism 團隊的最新消息與更新。",
@@ -4734,7 +4735,8 @@
         "building_maintainer_admins": "供 Exercism 的維護者管理員使用。",
         "building_moderators": "供 Exercism 的版主使用。",
         "off_topic": "其他所有事情。",
-        "bootcamp": "給參加過 Exercism Bootcamp 的人。"
+        "bootcamp": "給參加過 Exercism Bootcamp 的人。",
+        "building_forum": "打造並改進 Exercism 的論壇。"
       }
     },
     "name": "論壇",
