@@ -344,7 +344,8 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 
 ### Recursion (रिकर्शन)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/hi/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/hi/content/f5/22/98015307b6339a4ffecdfa3303b2bdaafe32.md)
+  - [`af63e43442`](../../../locales/hi/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/hi/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
 
 ### Select Case
