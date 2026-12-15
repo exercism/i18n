@@ -631,7 +631,8 @@ This page is generated from [the index](../../json/zh-TW/moonscript.json) by `sc
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/a2/8a/093a487ad34f6c103fdac78ec8b4dc721837.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/e1/4c/f7eed854193030d4f93cc45abd21177aa2a2.md)
-- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/82/ad/d9f3216e0e9c0d632589774efb4822deecbd.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/e7/57/f1fcfaad4ed384208d4163b27d78a1cf588c.md)
+  - [`82add9f321`](../../../locales/zh-TW/content/82/ad/d9f3216e0e9c0d632589774efb4822deecbd.md)
 
 ### Calculator Conundrum (計算機難題)
 
@@ -835,8 +836,10 @@ This page is generated from [the index](../../json/zh-TW/moonscript.json) by `sc
 
 ### Date and Time (日期與時間)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/introduction.md)): [Latest](../../../locales/zh-TW/content/c0/5e/1ce0892827e3fa434629315db6320bfc9739.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/about.md)): [Latest](../../../locales/zh-TW/content/fe/c6/e995fcb31030281ab5423f94a66c2ce057ec.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/introduction.md)): [Latest](../../../locales/zh-TW/content/dd/97/946f47a6a879bec9ae7ee3c8361355f53e9d.md)
+  - [`c05e1ce089`](../../../locales/zh-TW/content/c0/5e/1ce0892827e3fa434629315db6320bfc9739.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/date-and-time/about.md)): [Latest](../../../locales/zh-TW/content/df/e9/20f4cb29655d7ec8c152b8f5b382304037c6.md)
+  - [`fec6e995fc`](../../../locales/zh-TW/content/fe/c6/e995fcb31030281ab5423f94a66c2ce057ec.md)
 
 ### Destructuring (解構)
 
