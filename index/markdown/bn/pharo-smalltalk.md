@@ -26,7 +26,8 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Anagram (অ্যানাগ্রাম)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/bn/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/bn/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
+  - [`a7298485b3`](../../../locales/bn/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/3c/0c/bff85df4480c73deed458dd859dcba4119b7.md)
 - `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/bn/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
@@ -37,7 +38,8 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Atbash Cipher (অ্যাটবাশ সাইফার)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
+  - [`21ca2ce0aa`](../../../locales/bn/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/atbash-cipher/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/17/31/f6c534c5f518502eb2e5cd2f5aec4a6d6ee7.md)
 
 ### Binary (বাইনারি)
@@ -47,7 +49,8 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Binary Search Tree (বাইনারি সার্চ ট্রি)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/binary-search-tree/.docs/instructions.md)): [Latest](../../../locales/bn/content/c9/bb/ba5b96df34462caa9482f3d6a810c6686524.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/binary-search-tree/.docs/instructions.md)): [Latest](../../../locales/bn/content/76/25/220e9a0fb2412ea4c5432e87b1309d425ff1.md)
+  - [`c9bbba5b96`](../../../locales/bn/content/c9/bb/ba5b96df34462caa9482f3d6a810c6686524.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/binary-search-tree/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/07/1b/743087b4a2bf143c09a7f33055795721edad.md)
 
 ### Bowling (বোলিং)
@@ -67,8 +70,10 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Collatz Conjecture (কোলাটজ অনুমান)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/bn/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/bn/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/bn/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/5c/08/a22052a3d2b1e916b068af2a54e3961b2e00.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/bn/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Darts (ডার্টস)
 
@@ -92,8 +97,10 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Flatten Array (অ্যারে ফ্ল্যাট করা)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/flatten-array/.docs/instructions.md)): [Latest](../../../locales/bn/content/51/be/a67909f879fe54d8ec2ee70c146ee6ba8f61.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/flatten-array/.docs/instructions.md)): [Latest](../../../locales/bn/content/b5/b8/2713d928a59e350e468d35c4ee92d49316cf.md)
+  - [`51bea67909`](../../../locales/bn/content/51/be/a67909f879fe54d8ec2ee70c146ee6ba8f61.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/flatten-array/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/bb/07/3a095ab51275530ccec5e318d379a390fffc.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/flatten-array/.docs/introduction.md)): [Latest](../../../locales/bn/content/a3/14/857465e75cc95c88b634ddd355f7393888ad.md)
 
 ### Forth
 
@@ -108,18 +115,23 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Grade School (প্রাথমিক বিদ্যালয়)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/bn/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/bn/content/3c/b1/b5d5f90032e59b5992fb588aff1758812973.md)
+  - [`9a63e398d8`](../../../locales/bn/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grade-school/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/1a/15/365ff474a2ed76da966fe9c59f938d2e4ccc.md)
 
 ### Grains (দানা)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/bn/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/bn/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
+  - [`df479fc0a1`](../../../locales/bn/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grains/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/2e/e3/f431b719857b4f9581c190d2dee6d62cff09.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/bn/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 
 ### Hamming
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/bn/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/bn/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`020fdd02d4`](../../../locales/bn/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/57/a0/5d071f8760ad3a47975f3af209d237f7c1b8.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/bn/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World
 
@@ -149,13 +161,17 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Luhn
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/bn/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/bn/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`8cbe791fc2`](../../../locales/bn/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/luhn/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/3e/45/8fc0d84de5437167ff5265006a6da73439c9.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/bn/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
 
 ### Matching Brackets (বন্ধনী মেলানো)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/bn/content/54/4d/aa968da3579efcfdacd96b50218df6a34a79.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/bn/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+  - [`544daa968d`](../../../locales/bn/content/54/4d/aa968da3579efcfdacd96b50218df6a34a79.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/matching-brackets/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/bb/93/65b6a7ec5f58d01e268d4c8e5992c7f6b2f5.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/bn/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
 
 ### Matrix (ম্যাট্রিক্স)
 
@@ -170,8 +186,10 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### OCR Numbers (OCR সংখ্যা)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/bn/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/bn/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`7beb257795`](../../../locales/bn/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/ocr-numbers/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/48/17/2238e80f5d1c0a83aaa2efa4d74ef3bf6211.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/bn/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Pangram (প্যানগ্রাম)
 
@@ -225,19 +243,23 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Sieve (চালনি)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+  - [`085c0a57d9`](../../../locales/bn/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/sieve/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/9a/c6/e29b35285e957f60d9e6d0a2b0ff56d6af17.md)
 - `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/bn/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (সরল সাইফার)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+  - [`475af61828`](../../../locales/bn/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/simple-cipher/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/56/64/45190f4f27413baa734b271bee61bd1e4586.md)
 
 ### Space Age (মহাকাশ যুগ)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/bn/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/bn/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
+  - [`fe938cc09e`](../../../locales/bn/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/space-age/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/72/50/9e1c76c87e26b0f453b3f91a72c856471088.md)
+- `introduction.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/bn/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
 ### Sum of Multiples (গুণিতকের যোগফল)
 
@@ -269,7 +291,9 @@ This page is generated from [the index](../../json/bn/pharo-smalltalk.json) by `
 
 ### Word Search (শব্দ খোঁজা)
 
-- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/bn/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/bn/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/bn/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.append.md` ([English](https://github.com/exercism/pharo-smalltalk/blob/main/exercises/practice/word-search/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/c6/90/fa0dfced106e8390a5492a767fbd5bf86b12.md)
 
 ## Track docs
 
