@@ -287,7 +287,7 @@
   "exercise:say:source": "A JavaRanch CattleDrive 4. feladatának egy változata",
   "exercise:nth-prime:blurb": "Adott egy n szám, határozd meg, mi az n-edik prímszám.",
   "exercise:nth-prime:source": "A Project Euler 7. feladatának egy változata",
-  "exercise:killer-sudoku-helper:blurb": "Írj egy eszközt, amely megkönnyíti a killer sudokuk megoldását",
+  "exercise:killer-sudoku-helper:blurb": "Írj egy eszközt, amely megkönnyíti a killer sudokuk megoldását.",
   "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker és BethanyG készítette az Exercism Julia-kurzusához.",
   "exercise:complex-numbers:blurb": "Valósítsd meg a komplex számokat.",
   "exercise:complex-numbers:source": "Wikipedia",

@@ -286,7 +286,7 @@
   "exercise:say:source": "Eine Variante des JavaRanch CattleDrive, Assignment 4",
   "exercise:nth-prime:blurb": "Bestimme für eine Zahl n, welche die n-te Primzahl ist.",
   "exercise:nth-prime:source": "Eine Variation von Problem 7 bei Project Euler",
-  "exercise:killer-sudoku-helper:blurb": "Schreibe ein Tool, mit dem sich Killer-Sudokus leichter lösen lassen",
+  "exercise:killer-sudoku-helper:blurb": "Schreibe ein Tool, mit dem sich Killer-Sudokus leichter lösen lassen.",
   "exercise:killer-sudoku-helper:source": "Erstellt von Sascha Mann, Jeremy Walker und BethanyG für den Julia-Track auf Exercism.",
   "exercise:complex-numbers:blurb": "Implementiere komplexe Zahlen.",
   "exercise:complex-numbers:source": "Wikipedia",

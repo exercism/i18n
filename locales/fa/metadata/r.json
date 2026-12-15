@@ -286,7 +286,7 @@
   "exercise:say:source": "نسخه‌ای متفاوت از JavaRanch CattleDrive، Assignment 4",
   "exercise:nth-prime:blurb": "با داشتن عدد n تعیین کنید که nاُمین عدد اول کدام است.",
   "exercise:nth-prime:source": "گونه‌ای از مسئله‌ی ۷ در Project Euler",
-  "exercise:killer-sudoku-helper:blurb": "ابزاری بنویسید که حل سودوکوی قاتل را آسان‌تر کند",
+  "exercise:killer-sudoku-helper:blurb": "ابزاری بنویسید که حل سودوکوی قاتل را آسان‌تر کند.",
   "exercise:killer-sudoku-helper:source": "ساخته‌شده توسط Sascha Mann، Jeremy Walker و BethanyG برای مسیر Julia در Exercism.",
   "exercise:complex-numbers:blurb": "عددهای مختلط را پیاده‌سازی کنید.",
   "exercise:complex-numbers:source": "Wikipedia",

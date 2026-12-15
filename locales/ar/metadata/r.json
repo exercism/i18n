@@ -286,7 +286,7 @@
   "exercise:say:source": "تنويع على JavaRanch CattleDrive، Assignment 4",
   "exercise:nth-prime:blurb": "إذا أُعطيت العدد `n`، فحدّد ما هو العدد الأولي ذو الرتبة `n`.",
   "exercise:nth-prime:source": "تنويع على المسألة 7 في Project Euler",
-  "exercise:killer-sudoku-helper:blurb": "اكتب أداة تسهّل حل ألغاز Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "اكتب أداة تسهّل حل ألغاز Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "أنشأه Sascha Mann وJeremy Walker وBethanyG لمسار Julia على Exercism.",
   "exercise:complex-numbers:blurb": "نفّذ الأعداد المركبة.",
   "exercise:complex-numbers:source": "ويكيبيديا",

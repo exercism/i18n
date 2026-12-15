@@ -286,7 +286,7 @@
   "exercise:say:source": "JavaRanch CattleDrive, Assignment 4-এর একটি ভিন্ন রূপ",
   "exercise:nth-prime:blurb": "একটি সংখ্যা n দেওয়া হলে, n-তম মৌলিক সংখ্যাটি কী তা নির্ণয় করুন।",
   "exercise:nth-prime:source": "Project Euler-এর Problem 7-এর একটি ভিন্ন রূপ।",
-  "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন",
+  "exercise:killer-sudoku-helper:blurb": "Killer Sudoku সমাধান করা সহজ করে এমন একটি টুল লিখুন।",
   "exercise:killer-sudoku-helper:source": "Exercism-এর Julia ট্র্যাকের জন্য Sascha Mann, Jeremy Walker এবং BethanyG তৈরি করেছেন।",
   "exercise:complex-numbers:blurb": "জটিল সংখ্যা ইমপ্লিমেন্ট করুন।",
   "exercise:complex-numbers:source": "Wikipedia",

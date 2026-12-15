@@ -286,7 +286,7 @@
   "exercise:say:source": "改編自 JavaRanch CattleDrive 的作業 4",
   "exercise:nth-prime:blurb": "給定一個數字 n，判斷第 n 個質數是多少。",
   "exercise:nth-prime:source": "Project Euler 第 7 題的變體",
-  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具",
+  "exercise:killer-sudoku-helper:blurb": "寫一個能讓你更輕鬆解開殺手數獨的工具。",
   "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 為 Exercism 上的 Julia 學習路徑所建立。",
   "exercise:complex-numbers:blurb": "實作複數。",
   "exercise:complex-numbers:source": "Wikipedia",

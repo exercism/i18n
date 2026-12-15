@@ -288,7 +288,7 @@
   "exercise:say:source": "Μια παραλλαγή του JavaRanch CattleDrive, Εργασία 4",
   "exercise:nth-prime:blurb": "Με δεδομένο έναν αριθμό n, προσδιόρισε ποιος είναι ο νιοστός πρώτος αριθμός.",
   "exercise:nth-prime:source": "Μια παραλλαγή του προβλήματος 7 στο Project Euler",
-  "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku",
+  "exercise:killer-sudoku-helper:blurb": "Γράψε ένα εργαλείο που κάνει πιο εύκολη τη λύση των Killer Sudoku.",
   "exercise:killer-sudoku-helper:source": "Δημιουργήθηκε από τους Sascha Mann, Jeremy Walker και BethanyG για τη Julia στο Exercism.",
   "exercise:complex-numbers:blurb": "Υλοποίησε μιγαδικούς αριθμούς.",
   "exercise:complex-numbers:source": "Wikipedia",

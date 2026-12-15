@@ -286,7 +286,7 @@
   "exercise:say:source": "Una variación del JavaRanch CattleDrive, Assignment 4",
   "exercise:nth-prime:blurb": "Dado un número n, determina cuál es el enésimo primo.",
   "exercise:nth-prime:source": "Una variación del problema 7 en Project Euler",
-  "exercise:killer-sudoku-helper:blurb": "Escribe una herramienta que facilite la resolución de Killer Sudokus",
+  "exercise:killer-sudoku-helper:blurb": "Escribe una herramienta que facilite la resolución de Killer Sudokus.",
   "exercise:killer-sudoku-helper:source": "Creado por Sascha Mann, Jeremy Walker y BethanyG para el track de Julia en Exercism.",
   "exercise:complex-numbers:blurb": "Implementa los números complejos.",
   "exercise:complex-numbers:source": "Wikipedia",
