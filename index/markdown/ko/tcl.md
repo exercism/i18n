@@ -1385,7 +1385,8 @@ This page is generated from [the index](../../json/ko/tcl.json) by `scripts/buil
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/ko/content/ae/68/9b19be2a62f4f833c848c5d49121e2c2e3ba.md)
+- `ABOUT.md` ([English](https://github.com/exercism/tcl/blob/main/docs/ABOUT.md)): [Latest](../../../locales/ko/content/5c/b6/2865f148e3636b3774720d8dafd4fdf54cf2.md)
+  - [`ae689b19be`](../../../locales/ko/content/ae/68/9b19be2a62f4f833c848c5d49121e2c2e3ba.md)
   - [`3f8e84a3aa`](../../../locales/ko/content/3f/8e/84a3aa8811f2bca2b8c911b31c0cb4ebbeeb.md)
   - [`6baa819b0d`](../../../locales/ko/content/6b/aa/819b0d0b450517c1614365e8025d1d4789e2.md)
   - [`e69de29bb2`](../../../locales/ko/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
@@ -1397,7 +1398,8 @@ This page is generated from [the index](../../json/ko/tcl.json) by `scripts/buil
 
 ### How to learn Tcl (Tcl 배우는 방법)
 
-- `LEARNING.md` ([English](https://github.com/exercism/tcl/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ko/content/68/a9/dfa5cc5b24a509f2a2add4eaa8977d107bdc.md)
+- `LEARNING.md` ([English](https://github.com/exercism/tcl/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ko/content/08/25/49240d88b19539dde657dd125dccfe3b6fbd.md)
+  - [`68a9dfa5cc`](../../../locales/ko/content/68/a9/dfa5cc5b24a509f2a2add4eaa8977d107bdc.md)
   - [`7823f78775`](../../../locales/ko/content/78/23/f78775cfd323faf174e4192e63c8cd1bf676.md)
   - [`5dc998be9e`](../../../locales/ko/content/5d/c9/98be9ede0eff5f3f63da530d5d6f9e9cca0a.md)
   - [`e69de29bb2`](../../../locales/ko/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
@@ -1417,7 +1419,8 @@ This page is generated from [the index](../../json/ko/tcl.json) by `scripts/buil
 
 ### Useful Tcl resources (유용한 Tcl 자료)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/tcl/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ko/content/59/a9/e1b37e0da4f6f5c62d74f7b56367824fb8d4.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/tcl/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ko/content/f7/a5/e3d50af18e1bc9a96770c02352c3470490e9.md)
+  - [`59a9e1b37e`](../../../locales/ko/content/59/a9/e1b37e0da4f6f5c62d74f7b56367824fb8d4.md)
   - [`e69de29bb2`](../../../locales/ko/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ## Shared exercise docs
