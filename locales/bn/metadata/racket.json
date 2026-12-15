@@ -119,7 +119,7 @@
   "exercise:gigasecond:source": "Chris Pine-এর অনলাইন Learn to Program টিউটোরিয়ালের ৯ নম্বর অধ্যায়।",
   "exercise:grains:blurb": "দাবা বোর্ডের প্রতিটি ঘরের সংখ্যা দ্বিগুণ হয় ধরে নিয়ে বোর্ডে গমের দানার সংখ্যা গণনা করুন।",
   "exercise:grains:source": "The CodeRanch Cattle Drive, অ্যাসাইনমেন্ট ৬",
-  "exercise:grep:blurb": "রেগুলার এক্সপ্রেশন প্যাটার্নের সাথে মেলে এমন লাইনের জন্য একটি ফাইল অনুসন্ধান করুন।",
+  "exercise:grep:blurb": "প্যাটার্নের সাথে মেলে এমন লাইনের জন্য ফাইলগুলোতে অনুসন্ধান করুন।",
   "exercise:grep:source": "Nate Foster-এর সাথে কথোপকথন।",
   "exercise:hamming:blurb": "দুটি DNA স্ট্র্যান্ডের মধ্যে হ্যামিং দূরত্ব গণনা করুন।",
   "exercise:hamming:source": "Rosalind-এর The Calculating Point Mutations সমস্যাটি",

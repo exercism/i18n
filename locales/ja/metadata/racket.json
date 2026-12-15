@@ -119,7 +119,7 @@
   "exercise:gigasecond:source": "Chris Pineのオンラインチュートリアル『Learn to Program』の第9章。",
   "exercise:grains:blurb": "それぞれのマス目の数が2倍になっていくとして、チェス盤上の小麦の粒の数を計算します。",
   "exercise:grains:source": "CodeRanchのCattle Drive、課題6",
-  "exercise:grep:blurb": "ファイルから正規表現パターンに一致する行を検索します。",
+  "exercise:grep:blurb": "ファイルからパターンに一致する行を検索します。",
   "exercise:grep:source": "Nate Fosterとの会話",
   "exercise:hamming:blurb": "2本のDNA鎖の間のハミング距離を計算します。",
   "exercise:hamming:source": "RosalindのCalculating Point Mutations問題",
