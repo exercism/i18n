@@ -567,7 +567,8 @@ This page is generated from [the index](../../json/ja/python.json) by `scripts/b
 ### Save the Cow (牛を救え)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.md)): [Latest](../../../locales/ja/content/1e/c9/8a43a4245d184d048235e6b2792b0fcf8d59.md)
-- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/5a/ef/3cab982207322004ecc62b462f2cf716acfe.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/bc/49/04cef02f5d3f5ce53fbc1c97559abd602101.md)
+  - [`5aef3cab98`](../../../locales/ja/content/5a/ef/3cab982207322004ecc62b462f2cf716acfe.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/introduction.md)): [Latest](../../../locales/ja/content/c8/7a/7fa92873b675ba6dd90749e1af7958b0d4bf.md)
 
 ### Say (言う)

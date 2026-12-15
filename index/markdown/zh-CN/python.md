@@ -567,7 +567,8 @@ This page is generated from [the index](../../json/zh-CN/python.json) by `script
 ### Save the Cow (拯救奶牛)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1e/c9/8a43a4245d184d048235e6b2792b0fcf8d59.md)
-- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/5a/ef/3cab982207322004ecc62b462f2cf716acfe.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/bc/49/04cef02f5d3f5ce53fbc1c97559abd602101.md)
+  - [`5aef3cab98`](../../../locales/zh-CN/content/5a/ef/3cab982207322004ecc62b462f2cf716acfe.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/save-the-cow/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/c8/7a/7fa92873b675ba6dd90749e1af7958b0d4bf.md)
 
 ### Say (说出来)
