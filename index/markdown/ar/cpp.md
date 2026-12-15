@@ -427,7 +427,8 @@ This page is generated from [the index](../../json/ar/cpp.json) by `scripts/buil
 
 - `instructions.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/concept/freelancer-rates/.docs/instructions.md)): [Latest](../../../locales/ar/content/8f/b8/5c91018df9b4f4764e795e14bcff4650d234.md)
   - [`d6b95b3ca1`](../../../locales/ar/content/d6/b9/5b3ca18b04c55d4fb52adaf24f8bd46d308d.md)
-- `introduction.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/concept/freelancer-rates/.docs/introduction.md)): [Latest](../../../locales/ar/content/83/c6/c14197189950ae793fe8b3c34e4955303edb.md)
+- `introduction.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/concept/freelancer-rates/.docs/introduction.md)): [Latest](../../../locales/ar/content/c2/46/cd42d42d3eb312a12c01bbb6b38713617e8f.md)
+  - [`83c6c14197`](../../../locales/ar/content/83/c6/c14197189950ae793fe8b3c34e4955303edb.md)
 - `hints.md` ([English](https://github.com/exercism/cpp/blob/main/exercises/concept/freelancer-rates/.docs/hints.md)): [Latest](../../../locales/ar/content/3e/f8/8e5615cdc807f51e50149bf8252d59723bbe.md)
 
 ### Interest is interesting (الفائدة مثيرة للاهتمام)
@@ -574,8 +575,10 @@ This page is generated from [the index](../../json/ar/cpp.json) by `scripts/buil
 
 ### Numbers (الأعداد)
 
-- `introduction.md` ([English](https://github.com/exercism/cpp/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ar/content/30/c7/fe2e5c6c5b31470c57aa2429a1e1ef588b54.md)
-- `about.md` ([English](https://github.com/exercism/cpp/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/ar/content/22/3f/35eb94e252d3763408059d051fd0fd6612a0.md)
+- `introduction.md` ([English](https://github.com/exercism/cpp/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/ar/content/c2/46/cd42d42d3eb312a12c01bbb6b38713617e8f.md)
+  - [`30c7fe2e5c`](../../../locales/ar/content/30/c7/fe2e5c6c5b31470c57aa2429a1e1ef588b54.md)
+- `about.md` ([English](https://github.com/exercism/cpp/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/ar/content/50/53/e4892e254e773e57eafb88fa382f5151b2d3.md)
+  - [`223f35eb94`](../../../locales/ar/content/22/3f/35eb94e252d3763408059d051fd0fd6612a0.md)
 
 ### Pointers (المؤشرات)
 
