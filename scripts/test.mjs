@@ -41,7 +41,7 @@ import { buildMetadataEnglish, changedCopyKeys, fileCopy, readTomlStrings } from
 import { buildWebsiteEnglish, globToRegExp, isWebsiteEnglishPath, loadExclusions } from "./lib/website-english.mjs";
 import { findDeletions } from "./no-deletions.mjs";
 import { HISTORY_CAP, describePath, displayNames, emptyIndex, recordTranslation, renderReadme, renderRepo, serialiseIndex, syncIndex } from "./lib/translation-index.mjs";
-import { COMPARE_FILE_CAP, pushChanges, readPaths, readPrFiles, summarise, toMarkdown } from "./english-changes.mjs";
+import { COMPARE_FILE_CAP, headTreeFrom, pushChanges, readPaths, readPrFiles, summarise, toMarkdown } from "./english-changes.mjs";
 import { KINDS, languageList, marker, readBodies, replyBody, shouldPost } from "./pr-reply.mjs";
 
 let failures = 0;
@@ -326,6 +326,39 @@ await test("the queue tells a config.json edit that changes copy from one that d
   assert.deepEqual(blind.needs.sort(), [blobId(base), blobId(copy)].sort());
   assert.deepEqual(changedCopyKeys(fileCopy("exercise-metadata", path_, base), fileCopy("exercise-metadata", path_, copy)), ["exercise:two-fer:blurb"]);
   assert.match(toMarkdown(run(copy), { repoName: "ruby" }), /metadata\/ruby\.json.*\n[\s\S]*`exercise:two-fer:blurb`/);
+});
+
+await test("a PR that changes a track's active flag queues every English file of the track", () => {
+  const inactive = { ...trackFiles({ ...TRACK_CONFIG, active: false }), "exercises/practice/two-fer/.docs/instructions.md": "# Two Fer\n", "concepts/strings/about.md": "# Strings\n", "lib/x.rb": "x" };
+  const active = { ...inactive, "config.json": JSON.stringify({ ...TRACK_CONFIG, active: true }) };
+  const blobs = new Map([...Object.values(inactive), ...Object.values(active)].map((text) => [blobId(text), text]));
+  const readBlob = (id) => blobs.get(id) ?? null;
+  const baseTree = new Map(asTree(inactive).map((entry) => [entry.path, entry.id]));
+  const files = JSON.stringify([{ filename: "config.json", sha: blobId(active["config.json"]), status: "modified" }]);
+  const headTree = headTreeFrom(baseTree, files);
+  const entries = readPrFiles(files);
+
+  const first = summarise("track", entries, { baseTree, headTree });
+  assert.deepEqual(first.needs.sort(), [blobId(active["config.json"]), blobId(inactive["config.json"])].sort(), "the first pass asks for both config.json blobs");
+  const launch = summarise("track", entries, { baseTree, headTree, readBlob });
+  assert.equal(launch.wholeTrack, true);
+  assert.deepEqual(launch.files.map((file) => file.path).sort(), ["concepts/strings/about.md", "exercises/practice/two-fer/.docs/instructions.md"]);
+  assert.ok(launch.metadata.some((file) => file.path === "config.json" && file.keys.includes("track:blurb")));
+  assert.match(toMarkdown(launch), /`active` flag/);
+
+  const activeTree = new Map(asTree(active).map((entry) => [entry.path, entry.id]));
+  const retire = summarise("track", [{ path: "config.json", id: blobId(inactive["config.json"]) }], { baseTree: activeTree, headTree: baseTree, readBlob });
+  assert.equal(retire.wholeTrack, true, "deactivating counts too, and the translator decides there is nothing to do");
+
+  const edited = JSON.stringify({ ...TRACK_CONFIG, active: false, blurb: "Ruby is fun." });
+  blobs.set(blobId(edited), edited);
+  const blurb = summarise("track", [{ path: "config.json", id: blobId(edited) }], { baseTree, headTree, readBlob });
+  assert.equal(blurb.wholeTrack, undefined, "an unchanged flag is an ordinary metadata change");
+  assert.deepEqual(blurb.metadata[0].keys, ["track:blurb"]);
+
+  const [one, two] = [blobId("one"), blobId("two")];
+  const tree = headTreeFrom(new Map([["a.md", one], ["b.md", one]]), JSON.stringify([{ filename: "a.md", status: "removed", sha: one }, { filename: "c.md", previous_filename: "b.md", status: "renamed", sha: two }]));
+  assert.deepEqual([...tree], [["c.md", two]]);
 });
 
 await test("a track's own config.json says whether Exercism still runs it, and an unreadable one counts as active", () => {

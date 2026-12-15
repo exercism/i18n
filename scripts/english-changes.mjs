@@ -49,6 +49,15 @@
 // track doc or that file, because only the docs it lists are served
 // (`trackDocsChanges` below). If it was not fetched, every track doc counts.
 //
+// ## A changed `active` flag
+//
+// A PR that flips a track's `active` flag in config.json changes which of its
+// English the website shows, even when it changes nothing else. So when the
+// two config.json blobs disagree about `active`, every English file of the
+// track at the head counts as changed (`wholeTrack`), and the translator works
+// out what is still missing. The head tree is the base tree with the PR's file
+// list applied (`headTreeFrom`).
+//
 // ## `--push`: did one push to a queued PR change English?
 //
 // The `ready-to-translate` label means "this English is final". A push that
@@ -78,7 +87,7 @@ import path from "node:path";
 import { fail } from "./lib/constants.mjs";
 import { parseArgs } from "./lib/args.mjs";
 import { BLOB_ID } from "./lib/git.mjs";
-import { TRACK_DOCS_CONFIG, kindForRepo, repoKind, servedTrackDocsFrom } from "./lib/source-repos.mjs";
+import { TRACK_DOCS_CONFIG, isActiveTrack, kindForRepo, repoKind, servedTrackDocsFrom } from "./lib/source-repos.mjs";
 import { isWebsiteEnglishPath } from "./lib/website-english.mjs";
 import { metadataFiles, translatableFiles } from "./lib/completeness.mjs";
 import { changedCopyKeys, fileCopy } from "./lib/metadata.mjs";
@@ -149,7 +158,7 @@ export function pushChanges(kind, { scope, beforeTree, afterTree, readBlob = nul
     if (after === null) removed.push({ path: file, id: before });
     else entries.push({ path: file, id: after });
   }
-  const summary = summarise(kind, entries, { baseTree: beforeTree, readBlob });
+  const summary = summarise(kind, entries, { baseTree: beforeTree, headTree: afterTree, readBlob });
   const english = (entry) => (kind === "website" ? isWebsiteEnglishPath(entry.path) : translatableFiles(kind, [entry]).length + metadataFiles(kind, [entry]).length > 0);
   const gone = removed.filter(english).map((entry) => entry.path);
   return { ...summary, removed: gone, count: summary.count + gone.length };
@@ -199,6 +208,80 @@ export function trackDocsChanges(entries, { baseTree = null, readBlob = null } =
   return { served, added, needs };
 }
 
+/**
+ * Whether the PR changes the track's `active` flag in config.json.
+ *
+ * Activating a track puts all of it on the website at once, so every English
+ * file is new to readers even though the PR's diff is one line. Deactivating
+ * one counts the same way, and the translator decides there is nothing to do.
+ * The base and head config.json come from the same two-pass blob fetch as the
+ * metadata files, so on the first pass this is false and config.json is
+ * already in `needs`.
+ */
+export function activeFlagChanged(entries, { baseTree = null, readBlob = null } = {}) {
+  const head = entries.find((entry) => entry.path === "config.json");
+  const baseId = baseTree?.get("config.json") ?? null;
+  if (!head || !baseId) return false;
+  const active = (id) => {
+    const text = readBlob?.(id) ?? null;
+    return text === null ? null : isActiveTrack([{ path: "config.json", id }], () => [{ path: "config.json", id, text }]);
+  };
+  const [before, after] = [active(baseId), active(head.id)];
+  return before !== null && after !== null && before !== after;
+}
+
+/**
+ * Every translatable file and every metadata file of the track at the PR's
+ * head, as if the base held none of it. `scripts/completeness.mjs` and the
+ * translator's issue scope treat a newly active track the same way.
+ *
+ * Only the two config.json blobs were fetched, so docs/config.json and the
+ * exercises' metadata files are usually unread. Then every track doc counts and
+ * each metadata file is listed with its keys unknown, which over-reports.
+ */
+export function wholeTrack(headTree, readBlob = null) {
+  const entries = [...headTree].map(([path_, id]) => ({ path: path_, id }));
+  const read = (list) => list.map((entry) => ({ ...entry, text: readBlob?.(entry.id) ?? "" }));
+  const files = translatableFiles("track", entries, read).map((file) => ({ ...file, store: contentRelativePath(file.id, file.extension) }));
+  const metadata = [];
+  for (const file of metadataFiles("track", entries)) {
+    const head = readBlob?.(file.id) ?? null;
+    let keys = null;
+    if (head !== null) {
+      try {
+        keys = changedCopyKeys({}, fileCopy(file.type, file.path, head));
+      } catch {
+        keys = null;
+      }
+    }
+    if (keys === null || keys.length > 0) metadata.push({ ...file, keys });
+  }
+  return { kind: "track", wholeTrack: true, count: files.length + metadata.length, files, metadata, needs: [] };
+}
+
+/**
+ * The tree at the PR's head: the base tree with the PR's file list applied.
+ * GitHub's list gives each changed file's new blob id, and names removed files
+ * and the old path of a renamed one.
+ */
+export function headTreeFrom(baseTree, raw) {
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    parsed = JSON.parse(`[${raw.trim().replace(/\]\s*\[/g, "],[")}]`);
+  }
+  const tree = new Map(baseTree);
+  const ok = (name) => typeof name === "string" && name.length > 0 && name.length <= 1024 && !/[\0\n\r]/.test(name);
+  for (const entry of [parsed].flat(2)) {
+    if (!ok(entry?.filename)) continue;
+    if (entry.status === "renamed" && ok(entry.previous_filename)) tree.delete(entry.previous_filename);
+    if (entry.status === "removed") tree.delete(entry.filename);
+    else if (typeof entry.sha === "string" && BLOB_ID.test(entry.sha)) tree.set(entry.filename, entry.sha);
+  }
+  return tree;
+}
+
 /** A path, safe inside a Markdown table cell's code span. */
 const code = (text) => `\`${String(text).replace(/`/g, "'").replace(/\|/g, "\\|")}\``;
 
@@ -212,11 +295,12 @@ export const MAX_METADATA_FILES = 150;
  *   was fetched. Without it a changed metadata file is reported with its keys
  *   unknown, which still opens an issue, since over-reporting is safer.
  */
-export function summarise(kind, entries, { baseTree = null, readBlob = null } = {}) {
+export function summarise(kind, entries, { baseTree = null, headTree = null, readBlob = null } = {}) {
   if (kind === "website") {
     const files = entries.filter((entry) => isWebsiteEnglishPath(entry.path));
     return { kind, count: files.length, files: files.map((entry) => ({ type: entry.path.endsWith(".ts") ? "website-frontend" : "website-backend", path: entry.path })), metadata: [], needs: [] };
   }
+  if (kind === "track" && headTree && activeFlagChanged(entries, { baseTree, readBlob })) return wholeTrack(headTree, readBlob);
   const docs = kind === "track" ? trackDocsChanges(entries, { baseTree, readBlob }) : { served: null, added: [], needs: [] };
   const files = translatableFiles(kind, [...entries, ...docs.added], null, { servedDocs: docs.served }).map((file) => ({ ...file, store: contentRelativePath(file.id, file.extension) }));
 
@@ -245,6 +329,7 @@ export function summarise(kind, entries, { baseTree = null, readBlob = null } = 
 
 export function toMarkdown(summary, { repoName = "<repo>" } = {}) {
   const lines = [];
+  if (summary.wholeTrack) lines.push("This PR changes the track's `active` flag, so every English file of the track is listed.", "");
   if (summary.kind === "website") {
     lines.push("| Catalog | English file |", "|---|---|");
     for (const file of summary.files.slice(0, SHOWN)) lines.push(`| ${file.type} | ${code(file.path)} |`);
@@ -305,8 +390,9 @@ if (isMain) {
 
   const entries = readPrFiles(fs.readFileSync(path.resolve(flags["pr-files"]), "utf8"));
   const baseTree = typeof flags["base-tree"] === "string" ? readBaseTree(read("base-tree")) : null;
+  const headTree = baseTree ? headTreeFrom(baseTree, read("pr-files")) : null;
 
-  const summary = summarise(kind, entries, { baseTree, readBlob });
+  const summary = summarise(kind, entries, { baseTree, headTree, readBlob });
   // `--needs` is the first of two passes. It lists the blob ids (40 hex
   // characters each, so safe to put in a URL) whose text lets the second pass
   // work out which keys changed. If there are too many, it lists none.
@@ -314,6 +400,6 @@ if (isMain) {
   if (typeof flags.markdown === "string") fs.writeFileSync(path.resolve(flags.markdown), toMarkdown(summary, { repoName: flags.repo.split("/").pop().replace(/[^A-Za-z0-9._-]/g, "") }));
   if (typeof flags.json === "string") fs.writeFileSync(path.resolve(flags.json), `${JSON.stringify(summary, null, 2)}\n`);
 
-  console.log(`${flags.repo} (${kind}): ${summary.files.length} whole file(s) and ${summary.metadata.length} metadata file(s) change English.`);
+  console.log(`${flags.repo} (${kind}): ${summary.files.length} whole file(s) and ${summary.metadata.length} metadata file(s) change English${summary.wholeTrack ? ", because the PR changes the track's active flag" : ""}.`);
   console.log(`count=${summary.count}`);
 }
