@@ -422,7 +422,8 @@ This page is generated from [the index](../../json/pt-BR/elm.json) by `scripts/b
 
 ### Blorkemon Cards (Cartas Blorkemon)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/06/3d/813bcc5cd158c75b1cafc8e768c3040617b2.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/dc/98/a919fb31a9c8af43df6f84bb4d6aa80e19b9.md)
+  - [`063d813bcc`](../../../locales/pt-BR/content/06/3d/813bcc5cd158c75b1cafc8e768c3040617b2.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/0a/f0/6ed11b254fab55c07b697f4d038b48614576.md)
 - `hints.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/hints.md)): [Latest](../../../locales/pt-BR/content/0f/d9/d8a06164982ae31013de997d89f08cb9c26a.md)
 

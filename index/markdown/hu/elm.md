@@ -241,7 +241,7 @@ This page is generated from [the index](../../json/hu/elm.json) by `scripts/buil
 - `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/hu/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
 - `instructions.append.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/palindrome-products/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/e3/f8/8690d70b0d95cd79dabb567e5f256f5f5568.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
   - [`d5698bc2a2`](../../../locales/hu/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
@@ -494,7 +494,8 @@ This page is generated from [the index](../../json/hu/elm.json) by `scripts/buil
 
 ### Blorkemon Cards (Blorkemon kártyák)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/instructions.md)): [Latest](../../../locales/hu/content/06/3d/813bcc5cd158c75b1cafc8e768c3040617b2.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/instructions.md)): [Latest](../../../locales/hu/content/dc/98/a919fb31a9c8af43df6f84bb4d6aa80e19b9.md)
+  - [`063d813bcc`](../../../locales/hu/content/06/3d/813bcc5cd158c75b1cafc8e768c3040617b2.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/introduction.md)): [Latest](../../../locales/hu/content/0a/f0/6ed11b254fab55c07b697f4d038b48614576.md)
 - `hints.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/blorkemon-cards/.docs/hints.md)): [Latest](../../../locales/hu/content/0f/d9/d8a06164982ae31013de997d89f08cb9c26a.md)
 
