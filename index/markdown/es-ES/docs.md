@@ -677,7 +677,8 @@ This page is generated from [the index](../../json/es-ES/docs.json) by `scripts/
 
 ### Snippet Extractor (Extractor de fragmentos)
 
-- `snippet-extractor.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/snippet-extractor.md)): [Latest](../../../locales/es-ES/content/13/65/060c7644fd193c9c7532a0a372778873037c.md)
+- `snippet-extractor.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/snippet-extractor.md)): [Latest](../../../locales/es-ES/content/97/19/4c3a299c2803cb65245c8021e37b7940996c.md)
+  - [`1365060c76`](../../../locales/es-ES/content/13/65/060c7644fd193c9c7532a0a372778873037c.md)
 
 ### Stage Heralding (Anuncio desde el escenario)
 

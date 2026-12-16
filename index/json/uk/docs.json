@@ -262,7 +262,7 @@
     "building/tooling/representers/docker.md": ["0c377747fc90bd5cf1263ac75ebcc18eb3dba70a"],
     "building/tooling/representers/interface.md": ["760bed87f7901759840a2acf2b2d358eb1cf0dab"],
     "building/tooling/representers/normalization.md": ["0f59edcd7842e204c960f72e32563bb5f0c0f8f2"],
-    "building/tooling/snippet-extractor.md": ["1365060c7644fd193c9c7532a0a372778873037c"],
+    "building/tooling/snippet-extractor.md": ["97194c3a299c2803cb65245c8021e37b7940996c","1365060c7644fd193c9c7532a0a372778873037c"],
     "building/tooling/test-generators.md": ["294e9b242a05bc58a4b52a298a1fb62b64734809"],
     "building/tooling/test-runners/README.md": ["2fb9bb17b6be0eb9e0c03f7429b719bf192e4b5e"],
     "building/tooling/test-runners/creating-from-scratch.md": ["6a9ec693cb3108a4056f02e09a390f03451fd7f8"],

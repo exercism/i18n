@@ -677,7 +677,8 @@ This page is generated from [the index](../../json/fa/docs.json) by `scripts/bui
 
 ### Snippet Extractor (استخراج‌کننده‌ی قطعه‌کد)
 
-- `snippet-extractor.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/snippet-extractor.md)): [Latest](../../../locales/fa/content/13/65/060c7644fd193c9c7532a0a372778873037c.md)
+- `snippet-extractor.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/snippet-extractor.md)): [Latest](../../../locales/fa/content/97/19/4c3a299c2803cb65245c8021e37b7940996c.md)
+  - [`1365060c76`](../../../locales/fa/content/13/65/060c7644fd193c9c7532a0a372778873037c.md)
 
 ### Stage Heralding (اعلام مرحله)
 
