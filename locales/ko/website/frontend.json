@@ -3534,7 +3534,9 @@
     "places.l": "최신",
     "places.n": "새 글",
     "places.u": "읽지 않음",
-    "places.t": "인기"
+    "places.t": "인기",
+    "places.j": "다음 스레드",
+    "places.k": "이전 스레드"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "키보드 단축키",
@@ -3561,7 +3563,11 @@
     "shortcuts.replyToThread": "스레드에 답글을 달아요",
     "shortcuts.like": "선택한 게시물에 좋아요를 눌러요",
     "shortcuts.edit": "선택한 게시물을 편집해요",
-    "shortcuts.quote": "선택한 텍스트를 인용해요"
+    "shortcuts.quote": "선택한 텍스트를 인용해요",
+    "shortcuts.firstUnread": "첫 번째 읽지 않은 게시물로 이동",
+    "shortcuts.nextThread": "다음 스레드",
+    "shortcuts.previousThread": "이전 스레드",
+    "shortcuts.backToReply": "작성 중인 답글로 돌아가기"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "새로 추가되었거나 업데이트된 스레드 {{formattedCount}}개",

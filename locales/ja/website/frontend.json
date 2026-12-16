@@ -3534,7 +3534,9 @@
     "places.l": "最新",
     "places.n": "新着",
     "places.u": "未読",
-    "places.t": "トップ"
+    "places.t": "トップ",
+    "places.j": "次のスレッド",
+    "places.k": "前のスレッド"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "キーボードショートカット",
@@ -3561,7 +3563,11 @@
     "shortcuts.replyToThread": "スレッドに返信します",
     "shortcuts.like": "選択中の投稿にいいねします",
     "shortcuts.edit": "選択中の投稿を編集します",
-    "shortcuts.quote": "選択中のテキストを引用します"
+    "shortcuts.quote": "選択中のテキストを引用します",
+    "shortcuts.firstUnread": "最初の未読投稿へ移動",
+    "shortcuts.nextThread": "次のスレッド",
+    "shortcuts.previousThread": "前のスレッド",
+    "shortcuts.backToReply": "作成中の返信に戻る"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "新規または更新されたスレッドが{{formattedCount}}件",

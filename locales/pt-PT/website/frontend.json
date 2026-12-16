@@ -3712,7 +3712,9 @@
     "places.l": "Recentes",
     "places.n": "Novos",
     "places.u": "Não lidos",
-    "places.t": "Populares"
+    "places.t": "Populares",
+    "places.j": "Tópico seguinte",
+    "places.k": "Tópico anterior"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Atalhos de teclado",
@@ -3739,7 +3741,11 @@
     "shortcuts.replyToThread": "Responde ao tópico",
     "shortcuts.like": "Gosta da mensagem selecionada",
     "shortcuts.edit": "Edita a mensagem selecionada",
-    "shortcuts.quote": "Cita o texto selecionado"
+    "shortcuts.quote": "Cita o texto selecionado",
+    "shortcuts.firstUnread": "Vai para a primeira publicação não lida",
+    "shortcuts.nextThread": "Tópico seguinte",
+    "shortcuts.previousThread": "Tópico anterior",
+    "shortcuts.backToReply": "Volta à resposta que estás a escrever"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} tópico novo ou atualizado",

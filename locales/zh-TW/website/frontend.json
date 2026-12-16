@@ -3534,7 +3534,9 @@
     "places.l": "最新",
     "places.n": "新討論",
     "places.u": "未讀",
-    "places.t": "熱門"
+    "places.t": "熱門",
+    "places.j": "下一個討論串",
+    "places.k": "上一個討論串"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "鍵盤快速鍵",
@@ -3561,7 +3563,11 @@
     "shortcuts.replyToThread": "回覆這則討論",
     "shortcuts.like": "對選取的貼文按讚",
     "shortcuts.edit": "編輯選取的貼文",
-    "shortcuts.quote": "引用選取的文字"
+    "shortcuts.quote": "引用選取的文字",
+    "shortcuts.firstUnread": "前往第一則未讀貼文",
+    "shortcuts.nextThread": "下一個討論串",
+    "shortcuts.previousThread": "上一個討論串",
+    "shortcuts.backToReply": "回到你正在撰寫的回覆"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "{{formattedCount}} 個新增或更新的討論串",

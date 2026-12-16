@@ -3720,7 +3720,9 @@
     "places.l": "Récents",
     "places.n": "Nouveaux",
     "places.u": "Non lus",
-    "places.t": "Populaires"
+    "places.t": "Populaires",
+    "places.j": "Fil suivant",
+    "places.k": "Fil précédent"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Raccourcis clavier",
@@ -3747,7 +3749,11 @@
     "shortcuts.replyToThread": "Répondre au sujet",
     "shortcuts.like": "Aimer le message sélectionné",
     "shortcuts.edit": "Modifier le message sélectionné",
-    "shortcuts.quote": "Citer le texte sélectionné"
+    "shortcuts.quote": "Citer le texte sélectionné",
+    "shortcuts.firstUnread": "Va au premier message non lu",
+    "shortcuts.nextThread": "Fil suivant",
+    "shortcuts.previousThread": "Fil précédent",
+    "shortcuts.backToReply": "Reviens à la réponse que tu es en train d'écrire"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} nouveau fil ou fil mis à jour",

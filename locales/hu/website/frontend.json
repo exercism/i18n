@@ -3642,7 +3642,9 @@
     "places.l": "Legutóbbi",
     "places.n": "Új",
     "places.u": "Olvasatlan",
-    "places.t": "Népszerű"
+    "places.t": "Népszerű",
+    "places.j": "Következő témaszál",
+    "places.k": "Előző témaszál"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Billentyűparancsok",
@@ -3669,7 +3671,11 @@
     "shortcuts.replyToThread": "Válasz a témára",
     "shortcuts.like": "A kiválasztott bejegyzés kedvelése",
     "shortcuts.edit": "A kiválasztott bejegyzés szerkesztése",
-    "shortcuts.quote": "A kijelölt szöveg idézése"
+    "shortcuts.quote": "A kijelölt szöveg idézése",
+    "shortcuts.firstUnread": "Ugrás az első olvasatlan hozzászóláshoz",
+    "shortcuts.nextThread": "Következő témaszál",
+    "shortcuts.previousThread": "Előző témaszál",
+    "shortcuts.backToReply": "Vissza az éppen írt válaszodhoz"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} új vagy frissített téma",

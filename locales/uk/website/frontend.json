@@ -3811,7 +3811,9 @@
     "places.l": "Останні",
     "places.n": "Нові",
     "places.u": "Непрочитані",
-    "places.t": "Топ"
+    "places.t": "Топ",
+    "places.j": "Наступна тема",
+    "places.k": "Попередня тема"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Клавіатурні скорочення",
@@ -3838,7 +3840,11 @@
     "shortcuts.replyToThread": "Відповісти в темі",
     "shortcuts.like": "Вподобати вибраний допис",
     "shortcuts.edit": "Редагувати вибраний допис",
-    "shortcuts.quote": "Цитувати вибраний текст"
+    "shortcuts.quote": "Цитувати вибраний текст",
+    "shortcuts.firstUnread": "Перейти до першого непрочитаного повідомлення",
+    "shortcuts.nextThread": "Наступна тема",
+    "shortcuts.previousThread": "Попередня тема",
+    "shortcuts.backToReply": "Повернутися до відповіді, над якою працюємо"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} нова або оновлена тема",

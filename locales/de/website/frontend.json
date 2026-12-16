@@ -3623,7 +3623,9 @@
     "places.l": "Neueste",
     "places.n": "Neu",
     "places.u": "Ungelesen",
-    "places.t": "Top"
+    "places.t": "Top",
+    "places.j": "Nächster Thread",
+    "places.k": "Vorheriger Thread"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Tastenkürzel",
@@ -3650,7 +3652,11 @@
     "shortcuts.replyToThread": "Auf den Thread antworten",
     "shortcuts.like": "Den ausgewählten Beitrag liken",
     "shortcuts.edit": "Den ausgewählten Beitrag bearbeiten",
-    "shortcuts.quote": "Den ausgewählten Text zitieren"
+    "shortcuts.quote": "Den ausgewählten Text zitieren",
+    "shortcuts.firstUnread": "Zum ersten ungelesenen Beitrag springen",
+    "shortcuts.nextThread": "Nächster Thread",
+    "shortcuts.previousThread": "Vorheriger Thread",
+    "shortcuts.backToReply": "Zurück zur Antwort, die du gerade schreibst"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} neuer oder aktualisierter Thread",

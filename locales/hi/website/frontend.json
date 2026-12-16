@@ -3623,7 +3623,9 @@
     "places.l": "नवीनतम",
     "places.n": "नया",
     "places.u": "अपठित",
-    "places.t": "शीर्ष"
+    "places.t": "शीर्ष",
+    "places.j": "अगला थ्रेड",
+    "places.k": "पिछला थ्रेड"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "कीबोर्ड शॉर्टकट",
@@ -3650,7 +3652,11 @@
     "shortcuts.replyToThread": "थ्रेड का जवाब दें",
     "shortcuts.like": "चुनी गई पोस्ट पसंद करें",
     "shortcuts.edit": "चुनी गई पोस्ट संपादित करें",
-    "shortcuts.quote": "चुने गए टेक्स्ट को उद्धृत करें"
+    "shortcuts.quote": "चुने गए टेक्स्ट को उद्धृत करें",
+    "shortcuts.firstUnread": "पहली बिना पढ़ी पोस्ट पर जाइए",
+    "shortcuts.nextThread": "अगला थ्रेड",
+    "shortcuts.previousThread": "पिछला थ्रेड",
+    "shortcuts.backToReply": "जो जवाब आप लिख रहे हैं, उसी पर वापस जाइए"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} नया या अपडेट किया गया थ्रेड",

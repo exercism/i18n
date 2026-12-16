@@ -3979,7 +3979,9 @@
     "places.l": "الأحدث",
     "places.n": "الجديد",
     "places.u": "غير المقروء",
-    "places.t": "الأعلى"
+    "places.t": "الأعلى",
+    "places.j": "الموضوع التالي",
+    "places.k": "الموضوع السابق"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "اختصارات لوحة المفاتيح",
@@ -4006,7 +4008,11 @@
     "shortcuts.replyToThread": "الرد على الموضوع",
     "shortcuts.like": "الإعجاب بالمنشور المحدد",
     "shortcuts.edit": "تعديل المنشور المحدد",
-    "shortcuts.quote": "اقتباس النص المحدد"
+    "shortcuts.quote": "اقتباس النص المحدد",
+    "shortcuts.firstUnread": "الانتقال إلى أول منشور غير مقروء",
+    "shortcuts.nextThread": "الموضوع التالي",
+    "shortcuts.previousThread": "الموضوع السابق",
+    "shortcuts.backToReply": "العودة إلى الرد الذي تكتبه"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_zero": "{{formattedCount}} مواضيع جديدة أو محدّثة",

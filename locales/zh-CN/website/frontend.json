@@ -3534,7 +3534,9 @@
     "places.l": "最新",
     "places.n": "新帖",
     "places.u": "未读",
-    "places.t": "热门"
+    "places.t": "热门",
+    "places.j": "下一个主题",
+    "places.k": "上一个主题"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "键盘快捷键",
@@ -3561,7 +3563,11 @@
     "shortcuts.replyToThread": "回复话题",
     "shortcuts.like": "给选中的帖子点赞",
     "shortcuts.edit": "编辑选中的帖子",
-    "shortcuts.quote": "引用选中的文字"
+    "shortcuts.quote": "引用选中的文字",
+    "shortcuts.firstUnread": "跳到第一条未读帖子",
+    "shortcuts.nextThread": "下一个主题",
+    "shortcuts.previousThread": "上一个主题",
+    "shortcuts.backToReply": "返回你正在写的回复"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "{{formattedCount}} 个新发布或更新的主题帖",

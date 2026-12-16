@@ -3623,7 +3623,9 @@
     "places.l": "تازه‌ترین",
     "places.n": "جدید",
     "places.u": "خوانده‌نشده",
-    "places.t": "برترین"
+    "places.t": "برترین",
+    "places.j": "موضوع بعدی",
+    "places.k": "موضوع قبلی"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "میانبرهای صفحه‌کلید",
@@ -3650,7 +3652,11 @@
     "shortcuts.replyToThread": "پاسخ به موضوع",
     "shortcuts.like": "پسندیدن پست انتخاب‌شده",
     "shortcuts.edit": "ویرایش پست انتخاب‌شده",
-    "shortcuts.quote": "نقل‌قول متن انتخاب‌شده"
+    "shortcuts.quote": "نقل‌قول متن انتخاب‌شده",
+    "shortcuts.firstUnread": "به اولین پست خوانده‌نشده بروید",
+    "shortcuts.nextThread": "موضوع بعدی",
+    "shortcuts.previousThread": "موضوع قبلی",
+    "shortcuts.backToReply": "به پاسخی که در حال نوشتن آن هستید برگردید"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} موضوع جدید یا به‌روزرسانی‌شده",

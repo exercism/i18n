@@ -3629,7 +3629,9 @@
     "places.l": "Πρόσφατα",
     "places.n": "Νέα",
     "places.u": "Αδιάβαστα",
-    "places.t": "Κορυφαία"
+    "places.t": "Κορυφαία",
+    "places.j": "Επόμενο νήμα",
+    "places.k": "Προηγούμενο νήμα"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "Συντομεύσεις πληκτρολογίου",
@@ -3656,7 +3658,11 @@
     "shortcuts.replyToThread": "Απάντηση στο νήμα",
     "shortcuts.like": "Δήλωση \"Μου αρέσει\" στην επιλεγμένη ανάρτηση",
     "shortcuts.edit": "Επεξεργασία της επιλεγμένης ανάρτησης",
-    "shortcuts.quote": "Παράθεση του επιλεγμένου κειμένου"
+    "shortcuts.quote": "Παράθεση του επιλεγμένου κειμένου",
+    "shortcuts.firstUnread": "Πήγαινε στην πρώτη μη αναγνωσμένη δημοσίευση",
+    "shortcuts.nextThread": "Επόμενο νήμα",
+    "shortcuts.previousThread": "Προηγούμενο νήμα",
+    "shortcuts.backToReply": "Επέστρεψε στην απάντηση που γράφεις"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} νέο ή ενημερωμένο νήμα",

@@ -3623,7 +3623,9 @@
     "places.l": "সর্বশেষ",
     "places.n": "নতুন",
     "places.u": "অপঠিত",
-    "places.t": "শীর্ষ"
+    "places.t": "শীর্ষ",
+    "places.j": "পরবর্তী থ্রেড",
+    "places.k": "পূর্ববর্তী থ্রেড"
   },
   "components/forum/layout/ShortcutsModal.tsx": {
     "title": "কীবোর্ড শর্টকাট",
@@ -3650,7 +3652,11 @@
     "shortcuts.replyToThread": "থ্রেডে উত্তর দিন",
     "shortcuts.like": "নির্বাচিত পোস্টে লাইক দিন",
     "shortcuts.edit": "নির্বাচিত পোস্ট সম্পাদনা করুন",
-    "shortcuts.quote": "নির্বাচিত লেখা উদ্ধৃত করুন"
+    "shortcuts.quote": "নির্বাচিত লেখা উদ্ধৃত করুন",
+    "shortcuts.firstUnread": "প্রথম অপঠিত পোস্টে যান",
+    "shortcuts.nextThread": "পরবর্তী থ্রেড",
+    "shortcuts.previousThread": "পূর্ববর্তী থ্রেড",
+    "shortcuts.backToReply": "আপনি যে রিপ্লাই লিখছেন সেখানে ফিরে যান"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}}টি নতুন বা আপডেট হওয়া থ্রেড",
