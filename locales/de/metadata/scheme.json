@@ -300,5 +300,7 @@
   "exercise:killer-sudoku-helper:source": "Erstellt von Sascha Mann, Jeremy Walker und BethanyG für den Julia-Track auf Exercism.",
   "exercise:game-of-life:name": "Conways Spiel des Lebens",
   "exercise:game-of-life:blurb": "Implementiere Conways Spiel des Lebens.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:alphametics:name": "Alphametik",
+  "exercise:alphametics:blurb": "Finde die richtige Lösung für ein Alphametik-Rätsel."
 }

@@ -300,5 +300,7 @@
   "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker और BethanyG द्वारा Exercism के Julia ट्रैक के लिए बनाया गया।",
   "exercise:game-of-life:name": "Conway's Game of Life",
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:alphametics:name": "अल्फामेटिक्स",
+  "exercise:alphametics:blurb": "दी गई अल्फामेटिक्स पहेली का सही हल निकालिए।"
 }

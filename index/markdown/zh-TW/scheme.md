@@ -26,6 +26,11 @@ This page is generated from [the index](../../json/zh-TW/scheme.json) by `script
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/all-your-base/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/68/aa/ffbed953c276623458752955558a09819203.md)
 
+### Alphametics (字母算術)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/alphametics/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ef/2c/bb4a71296cd830b1bc59eb7a63c9074e95a8.md)
+- `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/alphametics/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/4d/d6/a6f4de9eda2c4446ee85c6bc459b1bc9e52e.md)
+
 ### Anagram (變位詞)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)

@@ -300,5 +300,7 @@
   "exercise:killer-sudoku-helper:source": "Sascha Mann, Jeremy Walker és BethanyG készítette az Exercism Julia-kurzusához.",
   "exercise:game-of-life:name": "Conway életjátéka",
   "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:alphametics:name": "Alfametika",
+  "exercise:alphametics:blurb": "Adott egy alphametics rejtvény, keresd meg a helyes megoldást."
 }

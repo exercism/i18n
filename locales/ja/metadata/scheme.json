@@ -300,5 +300,7 @@
   "exercise:killer-sudoku-helper:source": "ExercismのJuliaトラックのために、Sascha Mann、Jeremy Walker、BethanyGが作成しました。",
   "exercise:game-of-life:name": "コンウェイのライフゲーム",
   "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:alphametics:name": "アルファメティックス",
+  "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。"
 }

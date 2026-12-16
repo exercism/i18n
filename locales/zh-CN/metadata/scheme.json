@@ -300,5 +300,7 @@
   "exercise:killer-sudoku-helper:source": "由 Sascha Mann、Jeremy Walker 和 BethanyG 为 Exercism 的 Julia 学习轨道创建。",
   "exercise:game-of-life:name": "康威生命游戏",
   "exercise:game-of-life:blurb": "实现康威生命游戏。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:alphametics:name": "字母算术",
+  "exercise:alphametics:blurb": "给定一道字母算术谜题，找出正确的答案。"
 }
