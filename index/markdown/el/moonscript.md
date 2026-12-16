@@ -744,7 +744,8 @@ This page is generated from [the index](../../json/el/moonscript.json) by `scrip
 
 ### Request Builder (Κατασκευαστής αιτημάτων)
 
-- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/instructions.md)): [Latest](../../../locales/el/content/dc/2e/3d6a3fd3e1458d898932af9c0f303fd586ea.md)
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/instructions.md)): [Latest](../../../locales/el/content/cb/b7/f8e5d801eb93ce2acc7cabfbb2e0b46b14a8.md)
+  - [`dc2e3d6a3f`](../../../locales/el/content/dc/2e/3d6a3fd3e1458d898932af9c0f303fd586ea.md)
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/introduction.md)): [Latest](../../../locales/el/content/51/ec/f4996fb943e8ab47808efeef37dc95ccc727.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/request-builder/.docs/hints.md)): [Latest](../../../locales/el/content/2a/47/96f7f35492027125332e5360e27aa96e66e0.md)
 

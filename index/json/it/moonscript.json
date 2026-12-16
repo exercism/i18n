@@ -324,7 +324,7 @@
     "exercises/concept/regular-chatbot/.docs/instructions.md": ["75198b2a13ec11af8bb53cf800cabd48bc2c5026"],
     "exercises/concept/regular-chatbot/.docs/introduction.md": ["82e28752a4321f9269878824308b8219c1010a22"],
     "exercises/concept/request-builder/.docs/hints.md": ["2a4796f7f35492027125332e5360e27aa96e66e0"],
-    "exercises/concept/request-builder/.docs/instructions.md": ["dc2e3d6a3fd3e1458d898932af9c0f303fd586ea"],
+    "exercises/concept/request-builder/.docs/instructions.md": ["cbb7f8e5d801eb93ce2acc7cabfbb2e0b46b14a8","dc2e3d6a3fd3e1458d898932af9c0f303fd586ea"],
     "exercises/concept/request-builder/.docs/introduction.md": ["51ecf4996fb943e8ab47808efeef37dc95ccc727"],
     "exercises/concept/scope-guard/.docs/hints.md": ["478c614bf07fc7fa6d6ffcf41c9638dd6da3f32a"],
     "exercises/concept/scope-guard/.docs/instructions.md": ["0e2981542463c5f5830ba1ae9bf52b3541c8ba60"],
