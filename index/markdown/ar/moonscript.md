@@ -868,8 +868,10 @@ This page is generated from [the index](../../json/ar/moonscript.json) by `scrip
 
 ### Inheritance (الوراثة)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/introduction.md)): [Latest](../../../locales/ar/content/cc/4c/b440b14b0acc0cd6b3b563482789da3af0e6.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/about.md)): [Latest](../../../locales/ar/content/5c/c1/9a43c931884cd8d127cb0fdbf42e3b182944.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/introduction.md)): [Latest](../../../locales/ar/content/eb/1c/e524a6912ca54937c9293aedd3f06a9fd521.md)
+  - [`cc4cb440b1`](../../../locales/ar/content/cc/4c/b440b14b0acc0cd6b3b563482789da3af0e6.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/inheritance/about.md)): [Latest](../../../locales/ar/content/72/c6/544ef399056c415b0d89ce0184810cb657f1.md)
+  - [`5cc19a43c9`](../../../locales/ar/content/5c/c1/9a43c931884cd8d127cb0fdbf42e3b182944.md)
   - [`f15653991d`](../../../locales/ar/content/f1/56/53991dc8d27d839d11f79b8caaab45fb50f3.md)
 
 ### Iterators (المكرّرات)
