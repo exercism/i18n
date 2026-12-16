@@ -4719,7 +4719,9 @@
         "building_moderators": "版主",
         "off_topic": "離題",
         "bootcamp": "Bootcamp",
-        "building_forum": "論壇"
+        "building_forum": "論壇",
+        "building_snippets": "程式碼片段",
+        "building_representations": "表示法"
       },
       "descriptions": {
         "announcements": "Exercism 團隊的最新消息與更新。",
@@ -4736,7 +4738,9 @@
         "building_moderators": "供 Exercism 的版主使用。",
         "off_topic": "其他所有事情。",
         "bootcamp": "給參加過 Exercism Bootcamp 的人。",
-        "building_forum": "打造並改進 Exercism 的論壇。"
+        "building_forum": "打造並改進 Exercism 的論壇。",
+        "building_snippets": "顯示在解法卡片上的程式碼，以及產生這些程式碼的規則。",
+        "building_representations": "解法如何被表示，讓導師的回饋能在不同解法之間共用。"
       }
     },
     "name": "論壇",

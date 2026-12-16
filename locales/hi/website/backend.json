@@ -4714,7 +4714,9 @@
         "building_moderators": "मॉडरेटर",
         "off_topic": "विषय से हटकर",
         "bootcamp": "बूटकैंप",
-        "building_forum": "फोरम"
+        "building_forum": "फोरम",
+        "building_snippets": "स्निपेट",
+        "building_representations": "रिप्रेज़ेंटेशन"
       },
       "descriptions": {
         "announcements": "Exercism टीम की खबरें और अपडेट।",
@@ -4731,7 +4733,9 @@
         "building_moderators": "Exercism के मॉडरेटरों के लिए।",
         "off_topic": "बाकी सब कुछ।",
         "bootcamp": "उन लोगों के लिए जिन्होंने Exercism बूटकैंप में हिस्सा लिया था।",
-        "building_forum": "Exercism के फोरम को बनाना और उसे बेहतर बनाना।"
+        "building_forum": "Exercism के फोरम को बनाना और उसे बेहतर बनाना।",
+        "building_snippets": "हल के कार्डों पर दिखाया जाने वाला कोड, और उसे बनाने वाले नियम।",
+        "building_representations": "हलों का रिप्रेज़ेंटेशन कैसे होता है, ताकि मेंटरों की फीडबैक उनके बीच साझा की जा सके।"
       }
     },
     "name": "फोरम",

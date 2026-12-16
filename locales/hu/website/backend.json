@@ -4794,7 +4794,9 @@
         "building_moderators": "Moderátorok",
         "off_topic": "Off-topic",
         "bootcamp": "Bootcamp",
-        "building_forum": "Fórum"
+        "building_forum": "Fórum",
+        "building_snippets": "Kódrészletek",
+        "building_representations": "Reprezentációk"
       },
       "descriptions": {
         "announcements": "Hírek és újdonságok az Exercism csapatától.",
@@ -4811,7 +4813,9 @@
         "building_moderators": "Az Exercism moderátorainak szól.",
         "off_topic": "Minden más.",
         "bootcamp": "Azoknak, akik részt vettek az Exercism Bootcampen.",
-        "building_forum": "Az Exercism fórumának építése és fejlesztése."
+        "building_forum": "Az Exercism fórumának építése és fejlesztése.",
+        "building_snippets": "A megoldáskártyákon látható kód, valamint azok a szabályok, amelyek előállítják.",
+        "building_representations": "Hogyan reprezentáljuk a megoldásokat, hogy a mentorok visszajelzései megoszthatók legyenek a reprezentációk között."
       }
     },
     "name": "Fórum",

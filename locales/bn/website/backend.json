@@ -4714,7 +4714,9 @@
         "building_moderators": "মডারেটর",
         "off_topic": "বিষয়ের বাইরে",
         "bootcamp": "বুটক্যাম্প",
-        "building_forum": "ফোরাম"
+        "building_forum": "ফোরাম",
+        "building_snippets": "স্নিপেট",
+        "building_representations": "রিপ্রেজেন্টেশন"
       },
       "descriptions": {
         "announcements": "Exercism টিমের খবর ও হালনাগাদ তথ্য।",
@@ -4731,7 +4733,9 @@
         "building_moderators": "Exercism-এর মডারেটরদের জন্য।",
         "off_topic": "বাকি সবকিছু।",
         "bootcamp": "Exercism বুটক্যাম্পে অংশ নেওয়া মানুষদের জন্য।",
-        "building_forum": "Exercism-এর ফোরাম গড়ে তোলা ও উন্নত করা।"
+        "building_forum": "Exercism-এর ফোরাম গড়ে তোলা ও উন্নত করা।",
+        "building_snippets": "সলিউশন কার্ডে দেখানো কোড, আর সেটি তৈরির নিয়মগুলো।",
+        "building_representations": "সলিউশনগুলো কীভাবে রিপ্রেজেন্ট করা হয়, যাতে মেন্টরদের ফিডব্যাক এগুলোর মধ্যে শেয়ার করা যায়।"
       }
     },
     "name": "ফোরাম",

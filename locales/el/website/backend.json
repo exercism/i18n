@@ -4795,7 +4795,9 @@
         "building_moderators": "Συντονιστές",
         "off_topic": "Εκτός θέματος",
         "bootcamp": "Bootcamp",
-        "building_forum": "Φόρουμ"
+        "building_forum": "Φόρουμ",
+        "building_snippets": "Αποσπάσματα κώδικα",
+        "building_representations": "Αναπαραστάσεις"
       },
       "descriptions": {
         "announcements": "Νέα και ενημερώσεις από την ομάδα του Exercism.",
@@ -4812,7 +4814,9 @@
         "building_moderators": "Για τους συντονιστές του Exercism.",
         "off_topic": "Όλα τα υπόλοιπα.",
         "bootcamp": "Για όσους συμμετείχαν στο Bootcamp του Exercism.",
-        "building_forum": "Δημιουργία και βελτίωση του φόρουμ του Exercism."
+        "building_forum": "Δημιουργία και βελτίωση του φόρουμ του Exercism.",
+        "building_snippets": "Ο κώδικας που εμφανίζεται στις κάρτες λύσεων και οι κανόνες που τον διαμορφώνουν.",
+        "building_representations": "Πώς αναπαρίστανται οι λύσεις, ώστε η ανατροφοδότηση των μεντόρων να μπορεί να μοιράζεται μεταξύ τους."
       }
     },
     "name": "Φόρουμ",

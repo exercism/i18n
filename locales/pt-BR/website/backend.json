@@ -4866,7 +4866,9 @@
         "building_moderators": "Moderadores",
         "off_topic": "Fora do tópico",
         "bootcamp": "Bootcamp",
-        "building_forum": "Fórum"
+        "building_forum": "Fórum",
+        "building_snippets": "Trechos de código",
+        "building_representations": "Representações"
       },
       "descriptions": {
         "announcements": "Novidades e atualizações da equipe do Exercism.",
@@ -4883,7 +4885,9 @@
         "building_moderators": "Para os moderadores do Exercism.",
         "off_topic": "Todo o resto.",
         "bootcamp": "Para quem participou do Bootcamp do Exercism.",
-        "building_forum": "Construindo e melhorando o fórum do Exercism."
+        "building_forum": "Construindo e melhorando o fórum do Exercism.",
+        "building_snippets": "O código exibido nos cartões de solução e as regras que o geram.",
+        "building_representations": "Como as soluções são representadas, para que o feedback dos mentores possa ser compartilhado entre elas."
       }
     },
     "name": "Fórum",

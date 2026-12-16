@@ -4718,7 +4718,9 @@
         "building_moderators": "版主",
         "off_topic": "无关话题",
         "bootcamp": "Bootcamp",
-        "building_forum": "论坛"
+        "building_forum": "论坛",
+        "building_snippets": "代码片段",
+        "building_representations": "表示形式"
       },
       "descriptions": {
         "announcements": "来自 Exercism 团队的消息和更新。",
@@ -4735,7 +4737,9 @@
         "building_moderators": "面向 Exercism 的版主。",
         "off_topic": "其他一切话题。",
         "bootcamp": "面向参加过 Exercism Bootcamp 的人。",
-        "building_forum": "建设和改进 Exercism 的论坛。"
+        "building_forum": "建设和改进 Exercism 的论坛。",
+        "building_snippets": "提交的解答卡片上展示的代码，以及生成这些代码的规则。",
+        "building_representations": "提交的解答以何种形式表示，以便导师的反馈可以在它们之间共享。"
       }
     },
     "name": "论坛",

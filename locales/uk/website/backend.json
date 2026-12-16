@@ -4851,7 +4851,9 @@
         "building_moderators": "Модератори",
         "off_topic": "Поза темою",
         "bootcamp": "Буткемп",
-        "building_forum": "Форум"
+        "building_forum": "Форум",
+        "building_snippets": "Фрагменти коду",
+        "building_representations": "Подання"
       },
       "descriptions": {
         "announcements": "Новини та оновлення від команди Exercism.",
@@ -4868,7 +4870,9 @@
         "building_moderators": "Для модераторів Exercism.",
         "off_topic": "Усе інше.",
         "bootcamp": "Для тих, хто брав участь у Буткемпі Exercism.",
-        "building_forum": "Створення та вдосконалення форуму Exercism."
+        "building_forum": "Створення та вдосконалення форуму Exercism.",
+        "building_snippets": "Код, що показується на картках рішень, і правила, за якими він формується.",
+        "building_representations": "Як подаються рішення, щоб відгуки наставників можна було передавати від одного рішення до іншого."
       }
     },
     "name": "Форум",

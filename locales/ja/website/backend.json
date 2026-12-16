@@ -4638,7 +4638,9 @@
         "building_moderators": "モデレーター",
         "off_topic": "雑談",
         "bootcamp": "ブートキャンプ",
-        "building_forum": "フォーラム"
+        "building_forum": "フォーラム",
+        "building_snippets": "スニペット",
+        "building_representations": "表現"
       },
       "descriptions": {
         "announcements": "Exercismチームからのニュースとアップデート。",
@@ -4655,7 +4657,9 @@
         "building_moderators": "Exercismのモデレーター向けです。",
         "off_topic": "それ以外のすべて。",
         "bootcamp": "Exercismブートキャンプに参加した人向けです。",
-        "building_forum": "Exercismのフォーラムを構築し、改善すること。"
+        "building_forum": "Exercismのフォーラムを構築し、改善すること。",
+        "building_snippets": "解答カードに表示されるコードと、そのコードを作るルールです。",
+        "building_representations": "解答をどのように表現するか、そしてメンターのフィードバックを解答同士で共有できるようにするための方法です。"
       }
     },
     "name": "フォーラム",

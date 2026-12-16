@@ -4819,7 +4819,9 @@
         "building_moderators": "ناظران",
         "off_topic": "خارج از موضوع",
         "bootcamp": "بوت‌کمپ",
-        "building_forum": "انجمن"
+        "building_forum": "انجمن",
+        "building_snippets": "قطعه‌کدها",
+        "building_representations": "بازنمایی‌ها"
       },
       "descriptions": {
         "announcements": "اخبار و به‌روزرسانی‌های تیم Exercism.",
@@ -4836,7 +4838,9 @@
         "building_moderators": "برای ناظران Exercism.",
         "off_topic": "همه‌چیز دیگر.",
         "bootcamp": "برای کسانی که در بوت‌کمپ Exercism شرکت کرده‌اند.",
-        "building_forum": "ساخت و بهبود انجمن Exercism."
+        "building_forum": "ساخت و بهبود انجمن Exercism.",
+        "building_snippets": "کدی که روی کارت‌های راه‌حل نمایش داده می‌شود و قواعدی که آن را تشکیل می‌دهند.",
+        "building_representations": "نحوه‌ی بازنمایی راه‌حل‌ها، تا بازخورد مربیان بتواند میان آن‌ها به اشتراک گذاشته شود."
       }
     },
     "name": "انجمن",

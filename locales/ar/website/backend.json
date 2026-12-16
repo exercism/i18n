@@ -5073,7 +5073,9 @@
         "building_moderators": "المشرفون",
         "off_topic": "خارج الموضوع",
         "bootcamp": "Bootcamp",
-        "building_forum": "المنتدى"
+        "building_forum": "المنتدى",
+        "building_snippets": "المقتطفات",
+        "building_representations": "التمثيلات"
       },
       "descriptions": {
         "announcements": "أخبار وتحديثات من فريق Exercism.",
@@ -5090,7 +5092,9 @@
         "building_moderators": "مخصص لمشرفي Exercism.",
         "off_topic": "كل ما عدا ذلك.",
         "bootcamp": "لمن شاركوا في Bootcamp على Exercism.",
-        "building_forum": "بناء منتدى Exercism وتحسينه."
+        "building_forum": "بناء منتدى Exercism وتحسينه.",
+        "building_snippets": "الكود المعروض على بطاقات الحلول، والقواعد التي تنتجه.",
+        "building_representations": "كيفية تمثيل الحلول، حتى يمكن مشاركة ملاحظات المرشدين بينها."
       }
     },
     "name": "المنتدى",
