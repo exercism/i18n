@@ -25,8 +25,10 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Anagram (Anagramm)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/de/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
-- `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/de/content/52/4b/3e796e112d664d0d3ea2051a0716b2088264.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/de/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
+  - [`a7298485b3`](../../../locales/de/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+- `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/de/content/26/17/0627e310c9f3c7c85e30ccff109092e7801e.md)
+  - [`524b3e796e`](../../../locales/de/content/52/4b/3e796e112d664d0d3ea2051a0716b2088264.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/de/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
 ### Armstrong Numbers (Armstrong-Zahlen)
@@ -35,7 +37,8 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Atbash Cipher (Atbash-Chiffre)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/de/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
+  - [`21ca2ce0aa`](../../../locales/de/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
 
 ### Bob
 
@@ -44,15 +47,20 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Collatz Conjecture (Collatz-Vermutung)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/de/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/de/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/de/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+- `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/de/content/e7/d8/19827f48df38785d697edce4871f0743355d.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/de/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
 
 ### Crypto Square (Krypto-Quadrat)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/de/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/de/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/de/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### D&D Character (D&D-Charakter)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/de/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/de/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/de/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/de/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts
@@ -70,7 +78,8 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 ### Eliud's Eggs (Eliuds Eier)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/de/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
-- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/de/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/de/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+  - [`49eaffd8bc`](../../../locales/de/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
 ### Food Chain (Nahrungskette)
 
@@ -78,11 +87,14 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Grade School (Grundschule)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/de/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/de/content/3c/b1/b5d5f90032e59b5992fb588aff1758812973.md)
+  - [`9a63e398d8`](../../../locales/de/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
 
 ### Hamming
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/de/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/de/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`020fdd02d4`](../../../locales/de/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/de/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World
 
@@ -104,8 +116,10 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Knapsack (Rucksack)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/de/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
-- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/de/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/de/content/0e/bf/7914c5505c5fe376d5466c5c12dcff37f14c.md)
+  - [`3411db9886`](../../../locales/de/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/de/content/9a/c9/df596b629552e1f89f828a734f99ebc769c7.md)
+  - [`9b2bed8b4e`](../../../locales/de/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
 
 ### Largest Series Product (Größtes Serienprodukt)
 
@@ -119,7 +133,9 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Luhn
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/de/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/de/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`8cbe791fc2`](../../../locales/de/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/de/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
 
 ### Matching Brackets (Passende Klammern)
 
@@ -128,7 +144,8 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Meetup (Treffen)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/de/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/de/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+  - [`000de2fd12`](../../../locales/de/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/de/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Minesweeper
@@ -147,21 +164,27 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Pascal's Triangle (Pascalsches Dreieck)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/de/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/de/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`f556785931`](../../../locales/de/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
 - `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pascals-triangle/.docs/instructions.append.md)): [Latest](../../../locales/de/content/1d/f0/66611c9e02af081991696c69a0a1d2478224.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/de/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
 
 ### Phone Number (Telefonnummer)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/de/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/de/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+  - [`62ba48e96f`](../../../locales/de/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/de/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/de/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/de/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`6c843080d4`](../../../locales/de/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/de/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Protein Translation (Protein-Translation)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/de/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/de/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`7dc34d2edf`](../../../locales/de/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
 
 ### Raindrops (Regentropfen)
 
@@ -178,11 +201,13 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Resistor Color Trio (Widerstandsfarben-Trio)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/de/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/de/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/de/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Rna Transcription (RNA-Transkription)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/de/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/de/content/4d/bf/d3a2719c7dc9a1096d8879e916cc1d55305a.md)
+  - [`36da381f5a`](../../../locales/de/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/rna-transcription/.docs/introduction.md)): [Latest](../../../locales/de/content/6b/3f/44b532d66665ff9c257ca28793f7e4bd1961.md)
 
 ### Robot Simulator (Robotersimulator)
@@ -192,8 +217,10 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Roman Numerals (Römische Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotationschiffre)
 
@@ -210,18 +237,22 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### Secret Handshake (Geheimer Handschlag)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/de/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Sieve (Sieb)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`085c0a57d9`](../../../locales/de/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/de/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Space Age (Weltraumzeitalter)
 
-- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/de/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/de/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
+  - [`fe938cc09e`](../../../locales/de/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/space-age/.docs/instructions.append.md)): [Latest](../../../locales/de/content/37/44/55ab04fb56424f556287aaa4014e1788c725.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/de/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
 ### Spiral Matrix (Spiralmatrix)
 
@@ -252,26 +283,32 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
 
 ### How to learn J (Wie du J lernst)
 
-- `LEARNING.md` ([English](https://github.com/exercism/j/blob/main/docs/LEARNING.md)): [Latest](../../../locales/de/content/b5/7d/94fbb9c4309f05964e457ca90ebc3872fc51.md)
+- `LEARNING.md` ([English](https://github.com/exercism/j/blob/main/docs/LEARNING.md)): [Latest](../../../locales/de/content/e7/69/789ca6ceaf51cc01e3506dfa9bb23ea886bf.md)
+  - [`b57d94fbb9`](../../../locales/de/content/b5/7d/94fbb9c4309f05964e457ca90ebc3872fc51.md)
 
 ### Installing J locally (J lokal installieren)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/j/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/de/content/44/80/f4e397ccee595a1d19b0c1672dad4ff314c1.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/j/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/de/content/17/b9/2e5d1bacf830e98260594c09eb47c25f15e2.md)
+  - [`4480f4e397`](../../../locales/de/content/44/80/f4e397ccee595a1d19b0c1672dad4ff314c1.md)
 
 ### Testing on the J track (Testen im J-Track)
 
-- `TESTS.md` ([English](https://github.com/exercism/j/blob/main/docs/TESTS.md)): [Latest](../../../locales/de/content/c3/56/aeb05f5cb7aa028a90480cee8dbd60d14c0f.md)
+- `TESTS.md` ([English](https://github.com/exercism/j/blob/main/docs/TESTS.md)): [Latest](../../../locales/de/content/13/de/6b559b4734229ca607220efa0277a38e8b18.md)
+  - [`c356aeb05f`](../../../locales/de/content/c3/56/aeb05f5cb7aa028a90480cee8dbd60d14c0f.md)
 
 ### Useful J resources (Nützliche J-Ressourcen)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/j/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/de/content/6a/05/6770a48b34b37419b51662c6111865096500.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/j/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/de/content/a7/f8/5ee5aff6abafeb759c502aab6402f562b2bd.md)
+  - [`6a056770a4`](../../../locales/de/content/6a/05/6770a48b34b37419b51662c6111865096500.md)
 
 ## Shared exercise docs
 
 ### help.md
 
-- `help.md` ([English](https://github.com/exercism/j/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/de/content/59/95/f8c1c5f1e11bc2d673ec84dc086db5d7ba14.md)
+- `help.md` ([English](https://github.com/exercism/j/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/de/content/29/f7/b8cfaedb4608901a51eac746404edb279997.md)
+  - [`5995f8c1c5`](../../../locales/de/content/59/95/f8c1c5f1e11bc2d673ec84dc086db5d7ba14.md)
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/j/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/de/content/f7/6f/e1f798f6370fcd6a60bec47812146c3365b7.md)
+- `tests.md` ([English](https://github.com/exercism/j/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/de/content/16/61/1ddaeb1e1c6c95c224fa244ea94c71f8a1cf.md)
+  - [`f76fe1f798`](../../../locales/de/content/f7/6f/e1f798f6370fcd6a60bec47812146c3365b7.md)
