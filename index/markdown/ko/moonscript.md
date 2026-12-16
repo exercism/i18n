@@ -675,7 +675,8 @@ This page is generated from [the index](../../json/ko/moonscript.json) by `scrip
 ### Handler Hierarchy (핸들러 계층)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/instructions.md)): [Latest](../../../locales/ko/content/1d/18/5db42507c3b90a1e7988ef98e9f094e0e1da.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/introduction.md)): [Latest](../../../locales/ko/content/57/d6/e016cb1d518af1483b3fc2bfca0e421c6c24.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/introduction.md)): [Latest](../../../locales/ko/content/e1/3d/065b2225b1b422066b51cc12e5dc2853af61.md)
+  - [`57d6e016cb`](../../../locales/ko/content/57/d6/e016cb1d518af1483b3fc2bfca0e421c6c24.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/handler-hierarchy/.docs/hints.md)): [Latest](../../../locales/ko/content/ed/7e/d272adead240e4049de4dffc77c75c3cc2c4.md)
 
 ### High Score Board (최고 점수 게시판)
@@ -818,7 +819,8 @@ This page is generated from [the index](../../json/ko/moonscript.json) by `scrip
 ### Classes (클래스)
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/introduction.md)): [Latest](../../../locales/ko/content/33/66/d1923e534d43dbd45bba3a7147d402bd5c8c.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/about.md)): [Latest](../../../locales/ko/content/d9/4d/f76548d3c222193663935d4013316fe8d126.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/classes/about.md)): [Latest](../../../locales/ko/content/a5/96/14b8f2a91403cc9fa2f4cc1c7a98e42b1788.md)
+  - [`d94df76548`](../../../locales/ko/content/d9/4d/f76548d3c222193663935d4013316fe8d126.md)
 
 ### Closures (클로저)
 
@@ -855,7 +857,8 @@ This page is generated from [the index](../../json/ko/moonscript.json) by `scrip
 
 - `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/introduction.md)): [Latest](../../../locales/ko/content/57/33/15120f9aa8cf0f05a58464595936414a11e1.md)
   - [`bac7737347`](../../../locales/ko/content/ba/c7/7373470b2489fd8444150371a81fd611f6cc.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/ko/content/b6/db/abcf6b5cf141445d9f48cb954165d85da01f.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/error-handling/about.md)): [Latest](../../../locales/ko/content/00/e8/181fce43571334d90bbd54cef3991d72d7d9.md)
+  - [`b6dbabcf6b`](../../../locales/ko/content/b6/db/abcf6b5cf141445d9f48cb954165d85da01f.md)
   - [`e6779d307a`](../../../locales/ko/content/e6/77/9d307a1f82365e44a8dc7c6958a85af51a99.md)
 
 ### Functions (함수)
