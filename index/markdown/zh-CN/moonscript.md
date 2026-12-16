@@ -630,14 +630,16 @@ This page is generated from [the index](../../json/zh-CN/moonscript.json) by `sc
 ### Booking Up for Beauty (预约美容)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/a2/8a/093a487ad34f6c103fdac78ec8b4dc721837.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/e1/4c/f7eed854193030d4f93cc45abd21177aa2a2.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/23/48/16ce11566d769c1540dec2e1a6124a564305.md)
+  - [`e14cf7eed8`](../../../locales/zh-CN/content/e1/4c/f7eed854193030d4f93cc45abd21177aa2a2.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/e7/57/f1fcfaad4ed384208d4163b27d78a1cf588c.md)
   - [`82add9f321`](../../../locales/zh-CN/content/82/ad/d9f3216e0e9c0d632589774efb4822deecbd.md)
 
 ### Calculator Conundrum (计算器难题)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/02/98/5341bcf985ac163a305acb46439423fc2cf9.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/a9/85/70d9a7a5e6dd9080ca048f78d66235c12b47.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/b8/9c/62b5a148e58a07ddb4d1d6290eee361b0452.md)
+  - [`a98570d9a7`](../../../locales/zh-CN/content/a9/85/70d9a7a5e6dd9080ca048f78d66235c12b47.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/calculator-conundrum/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/ce/d1/d5408577d59bab2ed4a1b80937b5e1096ed4.md)
 
 ### Cars, Assemble! (汽车，组装！)
@@ -760,7 +762,8 @@ This page is generated from [the index](../../json/zh-CN/moonscript.json) by `sc
 ### Take-A-Number (取号)
 
 - `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/fb/7a/59dc97d12a1fdc93b3428ffd6be54e9865f8.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f9/df/459dfaa105b9f7148429df215468ad9fe856.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/cf/b4/61220e13855f3a49081363798a61a53b41db.md)
+  - [`f9df459dfa`](../../../locales/zh-CN/content/f9/df/459dfaa105b9f7148429df215468ad9fe856.md)
 - `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/take-a-number/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/a3/a8/938d89dcc6e63e76b4414971d2db33830146.md)
 
 ### Tracks on Tracks on Tracks
@@ -831,8 +834,10 @@ This page is generated from [the index](../../json/zh-CN/moonscript.json) by `sc
 
 ### Coroutines (协程)
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/zh-CN/content/4f/0a/6aec02191818f5d414f386c7a39f97b4b8df.md)
-- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/zh-CN/content/1e/d8/36a6847fcb5fe6ab1fced6b40a6b824b5168.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/introduction.md)): [Latest](../../../locales/zh-CN/content/73/52/752b31c9cb8b3ec1d469eee95235bd964897.md)
+  - [`4f0a6aec02`](../../../locales/zh-CN/content/4f/0a/6aec02191818f5d414f386c7a39f97b4b8df.md)
+- `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/coroutines/about.md)): [Latest](../../../locales/zh-CN/content/f9/86/43bfabcca82bb3c5b3b8725079d6c087dc16.md)
+  - [`1ed836a684`](../../../locales/zh-CN/content/1e/d8/36a6847fcb5fe6ab1fced6b40a6b824b5168.md)
 
 ### Date and Time (日期与时间)
 
