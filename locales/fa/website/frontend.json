@@ -444,7 +444,9 @@
     "vimrc.skipped": "این خط‌ها نادیده گرفته می‌شوند:",
     "vimrc.line": "خط {{number}}:",
     "vimrc.save": "ذخیره",
-    "vimrc.cancel": "لغو"
+    "vimrc.cancel": "لغو",
+    "vimrc.skipped_one": "{{count}} خط نادیده گرفته می‌شود:",
+    "vimrc.skipped_other": "{{count}} خط نادیده گرفته می‌شوند:"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "آیا مطمئن هستید که می‌خواهید این فایل را حذف کنید؟",

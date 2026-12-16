@@ -1596,7 +1596,13 @@
     "vimrc.skipped": "سيتم تخطي هذه الأسطر:",
     "vimrc.line": "السطر {{number}}:",
     "vimrc.save": "حفظ",
-    "vimrc.cancel": "إلغاء"
+    "vimrc.cancel": "إلغاء",
+    "vimrc.skipped_zero": "سيتم تخطي {{count}} أسطر:",
+    "vimrc.skipped_one": "سيتم تخطي {{count}} سطر:",
+    "vimrc.skipped_two": "سيتم تخطي {{count}} سطرين:",
+    "vimrc.skipped_few": "سيتم تخطي {{count}} أسطر:",
+    "vimrc.skipped_many": "سيتم تخطي {{count}} سطرًا:",
+    "vimrc.skipped_other": "سيتم تخطي {{count}} سطر:"
   },
   "components/journey/solutions-list": {
     "testsStatusSelect.errored": "خطأ",

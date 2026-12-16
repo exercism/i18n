@@ -1132,7 +1132,9 @@
     "vimrc.skipped": "এই লাইনগুলো এড়িয়ে যাওয়া হবে:",
     "vimrc.line": "লাইন {{number}}:",
     "vimrc.save": "সেভ করুন",
-    "vimrc.cancel": "বাতিল করুন"
+    "vimrc.cancel": "বাতিল করুন",
+    "vimrc.skipped_one": "{{count}}টি লাইন বাদ দেওয়া হবে:",
+    "vimrc.skipped_other": "{{count}}টি লাইন বাদ দেওয়া হবে:"
   },
   "components/student/iterations-list": {
     "deleteIterationModal.unableToDeleteIteration": "ইটারেশন ডিলিট করা যাচ্ছে না",

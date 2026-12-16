@@ -1506,7 +1506,9 @@
     "vimrc.skipped": "Αυτές οι γραμμές θα παραλειφθούν:",
     "vimrc.line": "Γραμμή {{number}}:",
     "vimrc.save": "Αποθήκευση",
-    "vimrc.cancel": "Ακύρωση"
+    "vimrc.cancel": "Ακύρωση",
+    "vimrc.skipped_one": "{{count}} γραμμή θα παραλειφθεί:",
+    "vimrc.skipped_other": "{{count}} γραμμές θα παραλειφθούν:"
   },
   "components/donations": {
     "stripeForm.defaultError": "Δεν ήταν δυνατή η ανάκτηση των πληροφοριών συνδρομής",

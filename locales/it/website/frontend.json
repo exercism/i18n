@@ -1310,7 +1310,10 @@
     "vimrc.skipped": "Queste righe verranno ignorate:",
     "vimrc.line": "Riga {{number}}:",
     "vimrc.save": "Salva",
-    "vimrc.cancel": "Annulla"
+    "vimrc.cancel": "Annulla",
+    "vimrc.skipped_one": "{{count}} riga verrà saltata:",
+    "vimrc.skipped_many": "{{count}} righe verranno saltate:",
+    "vimrc.skipped_other": "{{count}} righe verranno saltate:"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Vuoi davvero eliminare questo file?",

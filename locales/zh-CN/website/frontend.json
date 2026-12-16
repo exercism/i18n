@@ -385,7 +385,8 @@
     "vimrc.skipped": "以下行将被跳过：",
     "vimrc.line": "第 {{number}} 行：",
     "vimrc.save": "保存",
-    "vimrc.cancel": "取消"
+    "vimrc.cancel": "取消",
+    "vimrc.skipped_other": "将跳过 {{count}} 行："
   },
   "components/dropdowns/track-menu": {
     "leaveTrackModal.leaveResetTrackForm.cancel": "取消",

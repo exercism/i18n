@@ -359,7 +359,10 @@
     "vimrc.skipped": "Estas líneas se omitirán:",
     "vimrc.line": "Línea {{number}}:",
     "vimrc.save": "Guardar",
-    "vimrc.cancel": "Cancelar"
+    "vimrc.cancel": "Cancelar",
+    "vimrc.skipped_one": "Se omitirá {{count}} línea:",
+    "vimrc.skipped_many": "Se omitirán {{count}} líneas:",
+    "vimrc.skipped_other": "Se omitirán {{count}} líneas:"
   },
   "components/profile": {
     "newProfileForm.howDoYouWantToBeKnown": "¿Cómo quieres que te conozcan?",

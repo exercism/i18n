@@ -1514,7 +1514,10 @@
     "vimrc.skipped": "Estas linhas serão ignoradas:",
     "vimrc.line": "Linha {{number}}:",
     "vimrc.save": "Salvar",
-    "vimrc.cancel": "Cancelar"
+    "vimrc.cancel": "Cancelar",
+    "vimrc.skipped_one": "{{count}} linha será ignorada:",
+    "vimrc.skipped_many": "{{count}} linhas serão ignoradas:",
+    "vimrc.skipped_other": "{{count}} linhas serão ignoradas:"
   },
   "components/modals/TaskHintsModal.tsx": {
     "taskHintsModal.hintsAndTips": "Dicas e sugestões"

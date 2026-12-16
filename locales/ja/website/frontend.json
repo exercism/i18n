@@ -1120,7 +1120,8 @@
     "vimrc.skipped": "次の行はスキップされます：",
     "vimrc.line": "{{number}}行目：",
     "vimrc.save": "保存",
-    "vimrc.cancel": "キャンセル"
+    "vimrc.cancel": "キャンセル",
+    "vimrc.skipped_other": "{{count}}行がスキップされます："
   },
   "components/student/mentoring-session/mentoring-request": {
     "mentoringRequestForm.learnMore": "もっと詳しく",

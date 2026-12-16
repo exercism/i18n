@@ -1099,7 +1099,8 @@
     "vimrc.skipped": "這些行會被略過：",
     "vimrc.line": "第 {{number}} 行：",
     "vimrc.save": "儲存",
-    "vimrc.cancel": "取消"
+    "vimrc.cancel": "取消",
+    "vimrc.skipped_other": "將略過 {{count}} 行："
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "確定要刪除這個檔案嗎？",

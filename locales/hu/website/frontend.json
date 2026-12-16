@@ -540,7 +540,9 @@
     "vimrc.skipped": "Ezeket a sorokat kihagyjuk:",
     "vimrc.line": "{{number}}. sor:",
     "vimrc.save": "Mentés",
-    "vimrc.cancel": "Mégse"
+    "vimrc.cancel": "Mégse",
+    "vimrc.skipped_one": "{{count}} sor kimarad:",
+    "vimrc.skipped_other": "{{count}} sor kimarad:"
   },
   "components/journey/overview/mentoring-section": {
     "trackSummary.session_one": "{{count}} mentorálási beszélgetés",

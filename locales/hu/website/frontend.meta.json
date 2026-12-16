@@ -531,6 +531,7 @@
     "components/editor/header:vimrc.line": "b1f3cdd57a6447d0b727e61ea58f49b1e7704c83",
     "components/editor/header:vimrc.save": "f0f54797bb85d7a20a142f7f4e27ac192a9d80fd",
     "components/editor/header:vimrc.skipped": "7aaf2131f3b1650a5572f57ae316c4450b70eea8",
+    "components/editor/header:vimrc.skipped_*": "ffa4bcab61cbd656046aca039a9d33d092358947",
     "components/editor/header:vimrc.title": "2cc826a5dfaee6d044518d3cc84f1a2801ed2c7f",
     "components/editor/legacy-file-banner:deleteFileModal.areYouSure": "41c6e5d40fab6352d14b050e0b48ac916b047ce1",
     "components/editor/legacy-file-banner:deleteFileModal.cancel": "d075cdd76eb99347312ef8ae6e907d1f8e61374d",

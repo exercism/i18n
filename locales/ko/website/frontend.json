@@ -746,7 +746,8 @@
     "vimrc.skipped": "다음 줄은 건너뛰어요:",
     "vimrc.line": "{{number}}번 줄:",
     "vimrc.save": "저장",
-    "vimrc.cancel": "취소"
+    "vimrc.cancel": "취소",
+    "vimrc.skipped_other": "{{count}}줄을 건너뛰어요:"
   },
   "components/mentoring/discussion/finished-wizard": {
     "favoriteStep.addToFavorites": "즐겨찾기에 추가",

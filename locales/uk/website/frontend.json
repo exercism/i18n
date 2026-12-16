@@ -1107,7 +1107,11 @@
     "vimrc.skipped": "Ці рядки буде пропущено:",
     "vimrc.line": "Рядок {{number}}:",
     "vimrc.save": "Зберегти",
-    "vimrc.cancel": "Скасувати"
+    "vimrc.cancel": "Скасувати",
+    "vimrc.skipped_one": "{{count}} рядок буде пропущено:",
+    "vimrc.skipped_few": "{{count}} рядки буде пропущено:",
+    "vimrc.skipped_many": "{{count}} рядків буде пропущено:",
+    "vimrc.skipped_other": "{{count}} рядків буде пропущено:"
   },
   "components/student/iterations-list": {
     "analysisInformation.passingTestsNeeded": "Щоб наші системи могли проаналізувати код, тести мають проходити успішно.",

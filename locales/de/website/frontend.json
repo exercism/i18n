@@ -702,7 +702,9 @@
     "vimrc.skipped": "Diese Zeilen werden übersprungen:",
     "vimrc.line": "Zeile {{number}}:",
     "vimrc.save": "Speichern",
-    "vimrc.cancel": "Abbrechen"
+    "vimrc.cancel": "Abbrechen",
+    "vimrc.skipped_one": "{{count}} Zeile wird übersprungen:",
+    "vimrc.skipped_other": "{{count}} Zeilen werden übersprungen:"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Bist du sicher, dass du diese Datei löschen möchtest?",

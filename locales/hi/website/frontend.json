@@ -746,7 +746,9 @@
     "vimrc.skipped": "ये पंक्तियाँ छोड़ दी जाएँगी:",
     "vimrc.line": "पंक्ति {{number}}:",
     "vimrc.save": "सेव करें",
-    "vimrc.cancel": "रद्द करें"
+    "vimrc.cancel": "रद्द करें",
+    "vimrc.skipped_one": "{{count}} लाइन छोड़ दी जाएगी:",
+    "vimrc.skipped_other": "{{count}} लाइनें छोड़ दी जाएँगी:"
   },
   "components/modals/EnableSolutionCommentsModal.tsx": {
     "enableSolutionCommentsModal.enableCommentsButton": "टिप्पणियाँ चालू करें",
