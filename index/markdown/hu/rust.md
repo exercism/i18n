@@ -22,7 +22,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Affine Cipher (Affin-rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/hu/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
   - [`4eff918de7`](../../../locales/hu/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
 
@@ -79,7 +80,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Book Store (Könyvesbolt)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
   - [`8ec0a7ba20`](../../../locales/hu/content/8e/c0/a7ba2047a1aa18316d20bf7164b160db7cb2.md)
 
 ### Bottle Song (Üvegdal)
@@ -106,11 +108,13 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Crypto Square (Kriptonégyzet)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
   - [`41615f8190`](../../../locales/hu/content/41/61/5f8190a887cf5283bff00688c0b2b0b4ba08.md)
 
 ### Custom Set (Saját halmaz)
@@ -146,7 +150,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/hu/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/hu/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/hu/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/c9/aa/be67cadea8b8041fbef892b961a36e08bc04.md)
 
 ### Doubly Linked List (Kétszeresen láncolt lista)
@@ -185,8 +190,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.md)): [Latest](../../../locales/hu/content/1e/20/f0022e47d16c84030db24f4c83f00b60652d.md)
   - [`680870f3a8`](../../../locales/hu/content/68/08/70f3a819b42543f8de62b1d8023bcd7e3db5.md)
-- `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/18/50/f8b8f814eb49b748efdf0aee2bba782acdb2.md)
-  - [`c44cba0742`](../../../locales/hu/content/c4/4c/ba0742116a5b771258b58630ac94dcd9da19.md)
+- `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/c4/4c/ba0742116a5b771258b58630ac94dcd9da19.md)
+  - [`1850f8b8f8`](../../../locales/hu/content/18/50/f8b8f814eb49b748efdf0aee2bba782acdb2.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/introduction.md)): [Latest](../../../locales/hu/content/18/a3/dc2005835723646b6cd216c36ae4dfc7550f.md)
 
 ### Grade School (Általános iskola)
@@ -267,7 +272,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### List Ops (Listaműveletek)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/cb/2d/e81001c063ae7f737f49ebde5716886ea6e0.md)
 
 ### Luhn
@@ -327,7 +333,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### OCR Numbers (OCR-számok)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
   - [`7beb257795`](../../../locales/hu/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
   - [`4086329bd8`](../../../locales/hu/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/hu/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
@@ -342,7 +349,7 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/hu/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
   - [`fd9a441247`](../../../locales/hu/content/fd/9a/441247b65a9a8604f6ef581df4b1054a1fad.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
   - [`d5698bc2a2`](../../../locales/hu/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
@@ -356,10 +363,12 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/hu/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/hu/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (Tökéletes számok)
@@ -376,7 +385,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Pig Latin (Malaclatin)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
   - [`6c843080d4`](../../../locales/hu/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/hu/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
@@ -389,7 +399,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### POV (Nézőpont)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/hu/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/hu/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/db/84/25a8161149686ad71423d534e47d18f4a1dc.md)
 
 ### Prime Factors (Prímtényezők)
@@ -462,8 +473,10 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -502,7 +515,8 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
   - [`77136cf0f7`](../../../locales/hu/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
@@ -514,13 +528,15 @@ This page is generated from [the index](../../json/hu/rust.json) by `scripts/bui
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Egyszerű rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
   - [`337857442a`](../../../locales/hu/content/33/78/57442a34b3eaf503f48807ecf0af973a583e.md)
   - [`475af61828`](../../../locales/hu/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 

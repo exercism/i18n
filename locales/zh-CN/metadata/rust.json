@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。",
   "exercise:book-store:blurb": "为了促进一套热门 5 卷丛书里各册图书的销量，一家书店决定对多本一起购买的订单提供折扣。",
   "exercise:book-store:source": "灵感来自 Cyber-Dojo 上的 harry potter kata。",
-  "exercise:grep:blurb": "在文件中搜索与正则表达式模式匹配的行。",
+  "exercise:grep:blurb": "在文件中搜索与模式匹配的行。",
   "exercise:grep:source": "与 Nate Foster 的一次对话。",
   "exercise:scale-generator:blurb": "给定一个起始音和一组音程，生成音阶。",
   "exercise:dominoes:blurb": "用多米诺骨牌摆出一条链。",

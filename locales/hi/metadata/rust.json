@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "एक ASCII आरेख में आयत गिनिए।",
   "exercise:book-store:blurb": "एक लोकप्रिय 5 किताबों की सीरीज़ की अलग-अलग किताबों की बिक्री बढ़ाने के लिए एक किताबों की दुकान ने एक साथ कई किताबें खरीदने पर छूट देने का फैसला किया है।",
   "exercise:book-store:source": "Cyber-Dojo के harry potter kata से प्रेरित।",
-  "exercise:grep:blurb": "किसी फाइल में रेगुलर एक्सप्रेशन पैटर्न से मेल खाने वाली लाइनें खोजिए।",
+  "exercise:grep:blurb": "फाइलों में पैटर्न से मेल खाने वाली लाइनें खोजिए।",
   "exercise:grep:source": "Nate Foster के साथ बातचीत।",
   "exercise:scale-generator:blurb": "एक शुरुआती सुर और अंतरालों के समूह को देखते हुए संगीत के स्केल बनाइए।",
   "exercise:dominoes:blurb": "डोमिनो की एक श्रृंखला बनाइए।",

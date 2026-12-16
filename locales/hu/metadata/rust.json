@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "Számold meg a téglalapokat egy ASCII-ábrában.",
   "exercise:book-store:blurb": "Hogy egy népszerű, öt részből álló könyvsorozat különböző köteteinek eladásait növelje, egy könyvesbolt úgy döntött, hogy kedvezményt ad a több könyv együttes vásárlására.",
   "exercise:book-store:source": "A Cyber-Dojo harry potter kata ihlette.",
-  "exercise:grep:blurb": "Keresd meg egy fájlban azokat a sorokat, amelyek megfelelnek egy reguláris kifejezésmintának.",
+  "exercise:grep:blurb": "Keresd meg a fájlokban azokat a sorokat, amelyek megfelelnek egy mintának.",
   "exercise:grep:source": "Beszélgetés Nate Foster-rel.",
   "exercise:scale-generator:blurb": "Generálj zenei hangsorokat egy kezdőhang és egy intervallumhalmaz alapján.",
   "exercise:dominoes:blurb": "Készíts dominóláncot.",

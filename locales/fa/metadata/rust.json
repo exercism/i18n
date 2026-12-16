@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "مستطیل‌های یک نمودار ASCII را بشمارید.",
   "exercise:book-store:blurb": "برای تشویق فروش بیشتر کتاب‌های مختلف از یک مجموعه‌ی محبوب ۵ جلدی، یک کتاب‌فروشی تصمیم گرفته است برای خرید چند کتاب به‌طور همزمان تخفیف ارائه دهد.",
   "exercise:book-store:source": "الهام‌گرفته از کاتای harry potter از Cyber-Dojo.",
-  "exercise:grep:blurb": "در یک فایل، خطوطی را جست‌وجو کنید که با الگوی یک عبارت باقاعده مطابقت دارند.",
+  "exercise:grep:blurb": "در فایل‌ها، خطوطی را جست‌وجو کنید که با یک الگو مطابقت دارند.",
   "exercise:grep:source": "گفت‌وگو با Nate Foster.",
   "exercise:scale-generator:blurb": "اگر یک نت شروع و مجموعه‌ای از فواصل داده شود، گام‌های موسیقی را تولید کنید.",
   "exercise:dominoes:blurb": "زنجیره‌ای از دومینو بسازید.",

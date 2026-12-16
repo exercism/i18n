@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "عُدّ المستطيلات في مخطط ASCII.",
   "exercise:book-store:blurb": "سعيًا إلى تشجيع بيع المزيد من النسخ المختلفة من مجموعة شائعة مؤلفة من خمسة كتب، قرر متجر كتب أن يقدّم خصومات على شراء عدة كتب في المرة الواحدة.",
   "exercise:book-store:source": "مستوحى من harry potter kata من Cyber-Dojo.",
-  "exercise:grep:blurb": "ابحث في ملف عن الأسطر التي تطابق نمط تعبير نمطي.",
+  "exercise:grep:blurb": "ابحث في الملفات عن الأسطر التي تطابق نمط تعبير نمطي.",
   "exercise:grep:source": "محادثة مع Nate Foster.",
   "exercise:scale-generator:blurb": "ولّد سلالم موسيقية انطلاقًا من نغمة بداية ومجموعة من الفواصل.",
   "exercise:dominoes:blurb": "اصنع صفًّا متصلًا من قطع الدومينو.",

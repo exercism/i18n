@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "Conta os retângulos num diagrama ASCII.",
   "exercise:book-store:blurb": "Para tentar aumentar as vendas dos diferentes livros de uma popular série de 5 livros, uma livraria decidiu oferecer descontos na compra de vários livros.",
   "exercise:book-store:source": "Inspirado no harry potter kata do Cyber-Dojo.",
-  "exercise:grep:blurb": "Procura num ficheiro as linhas que correspondem a um padrão de expressão regular.",
+  "exercise:grep:blurb": "Procura em ficheiros as linhas que correspondem a um padrão.",
   "exercise:grep:source": "Conversa com Nate Foster.",
   "exercise:scale-generator:blurb": "Gera escalas musicais, dada uma nota inicial e um conjunto de intervalos.",
   "exercise:dominoes:blurb": "Cria uma cadeia de dominós.",

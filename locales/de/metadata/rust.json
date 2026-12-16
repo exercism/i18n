@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "Zähle die Rechtecke in einem ASCII-Diagramm.",
   "exercise:book-store:blurb": "Um den Verkauf verschiedener Bücher aus einer beliebten fünfbändigen Reihe anzukurbeln, hat ein Buchladen beschlossen, Rabatte beim Kauf mehrerer Bücher anzubieten.",
   "exercise:book-store:source": "Inspiriert von der Harry-Potter-Kata von Cyber-Dojo.",
-  "exercise:grep:blurb": "Durchsuche eine Datei nach Zeilen, die einem regulären Ausdruck entsprechen.",
+  "exercise:grep:blurb": "Durchsuche Dateien nach Zeilen, die einem Muster entsprechen.",
   "exercise:grep:source": "Ein Gespräch mit Nate Foster.",
   "exercise:scale-generator:blurb": "Erzeuge musikalische Tonleitern aus einem Startton und einer Reihe von Intervallen.",
   "exercise:dominoes:blurb": "Bilde eine Kette aus Dominosteinen.",

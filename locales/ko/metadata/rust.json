@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "ASCII 다이어그램에 있는 직사각형의 개수를 세요.",
   "exercise:book-store:blurb": "인기 있는 5권 시리즈의 여러 책을 더 많이 팔려고, 어느 서점이 여러 권을 구매하면 할인을 제공하기로 했어요.",
   "exercise:book-store:source": "Cyber-Dojo의 harry potter kata에서 영감을 받았어요.",
-  "exercise:grep:blurb": "정규 표현식 패턴과 일치하는 줄을 파일에서 찾아요.",
+  "exercise:grep:blurb": "패턴과 일치하는 줄을 파일에서 찾아요.",
   "exercise:grep:source": "Nate Foster와의 대화",
   "exercise:scale-generator:blurb": "시작 음과 음정 집합이 주어지면, 음계를 생성해요.",
   "exercise:dominoes:blurb": "도미노를 이어서 하나의 사슬을 만들어요.",

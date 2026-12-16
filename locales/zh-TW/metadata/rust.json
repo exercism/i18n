@@ -304,7 +304,7 @@
   "exercise:rectangles:blurb": "計算 ASCII 圖形中的矩形數量。",
   "exercise:book-store:blurb": "為了刺激一套熱門系列中 5 本不同書籍的銷量，一家書店決定對一次購買多本書提供折扣。",
   "exercise:book-store:source": "靈感來自 Cyber-Dojo 的 harry potter kata。",
-  "exercise:grep:blurb": "在檔案中搜尋符合某個正規表達式模式的行。",
+  "exercise:grep:blurb": "在檔案中搜尋符合某個模式的行。",
   "exercise:grep:source": "與 Nate Foster 的對話。",
   "exercise:scale-generator:blurb": "給定起始音和一組音程，產生音階。",
   "exercise:dominoes:blurb": "排出一條骨牌鏈。",

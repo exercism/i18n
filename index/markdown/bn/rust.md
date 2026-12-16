@@ -20,7 +20,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Affine Cipher (অ্যাফাইন সাইফার)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/bn/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base (অল ইওর বেস)
 
@@ -68,7 +69,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Book Store (বইয়ের দোকান)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/bn/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/bn/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/bn/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Bottle Song (বোতলের গান)
 
@@ -90,11 +92,13 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 ### Collatz Conjecture (কোলাটজ অনুমান)
 
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/bn/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/bn/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/bn/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/bn/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Crypto Square (ক্রিপ্টো স্কয়ার)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/bn/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/bn/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/bn/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (কাস্টম সেট)
 
@@ -125,7 +129,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### DOT DSL
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/bn/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/bn/content/27/f1/7e17f0a0a92eb99354449bfdaf969bc5eb25.md)
+  - [`5e65ebef94`](../../../locales/bn/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/c9/aa/be67cadea8b8041fbef892b961a36e08bc04.md)
 
 ### Doubly Linked List (ডাবলি লিংকড লিস্ট)
@@ -161,8 +166,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 ### Gigasecond (গিগাসেকেন্ড)
 
 - `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.md)): [Latest](../../../locales/bn/content/1e/20/f0022e47d16c84030db24f4c83f00b60652d.md)
-- `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/18/50/f8b8f814eb49b748efdf0aee2bba782acdb2.md)
-  - [`c44cba0742`](../../../locales/bn/content/c4/4c/ba0742116a5b771258b58630ac94dcd9da19.md)
+- `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/c4/4c/ba0742116a5b771258b58630ac94dcd9da19.md)
+  - [`1850f8b8f8`](../../../locales/bn/content/18/50/f8b8f814eb49b748efdf0aee2bba782acdb2.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/gigasecond/.docs/introduction.md)): [Latest](../../../locales/bn/content/18/a3/dc2005835723646b6cd216c36ae4dfc7550f.md)
 
 ### Grade School (প্রাথমিক বিদ্যালয়)
@@ -231,7 +236,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### List Ops (অ্যারে অপারেশন)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/bn/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/bn/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/bn/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/cb/2d/e81001c063ae7f737f49ebde5716886ea6e0.md)
 
 ### Luhn
@@ -282,7 +288,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### OCR Numbers (OCR সংখ্যা)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/bn/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/bn/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/bn/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/bn/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### PaaS I/O
@@ -306,8 +313,10 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Pascal's Triangle (প্যাসকেলের ত্রিভুজ)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/bn/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/bn/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/bn/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/bn/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/bn/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/bn/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (নিখুঁত সংখ্যা)
 
@@ -320,7 +329,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Pig Latin (পিগ ল্যাটিন)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/bn/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/bn/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/bn/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/bn/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker (পোকার)
@@ -331,7 +341,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### POV
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/bn/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/bn/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/bn/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 - `instructions.append.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/pov/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/db/84/25a8161149686ad71423d534e47d18f4a1dc.md)
 
 ### Prime Factors (মৌলিক গুণনীয়ক)
@@ -394,8 +405,10 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Roman Numerals (রোমান সংখ্যা)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/bn/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/bn/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/bn/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/bn/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/bn/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/bn/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (রোটেশনাল সাইফার)
 
@@ -428,7 +441,8 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Secret Handshake (গোপন হ্যান্ডশেক)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/bn/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/bn/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/bn/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/bn/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (সিরিজ)
@@ -438,12 +452,14 @@ This page is generated from [the index](../../json/bn/rust.json) by `scripts/bui
 
 ### Sieve (চালনি)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/bn/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/bn/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (সরল সাইফার)
 
-- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/rust/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/bn/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/bn/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Simple Linked List (সরল লিংকড লিস্ট)
 
