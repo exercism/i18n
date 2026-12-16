@@ -3220,7 +3220,13 @@
     "rejectConsequence.hidden": "Μόνο το προσωπικό θα το βλέπει.",
     "rejectConsequence.deleted": "Θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί.",
     "rejectConsequence.openingPostCleared": "Αυτή είναι η αρχική δημοσίευση. Οι απαντήσεις θα παραμείνουν και θα εμφανίζεται το μήνυμα “This post has been deleted”. Αυτό δεν μπορεί να αναιρεθεί.",
-    "rejectConsequence.threadDeleted": "Κανείς άλλος δεν έχει απαντήσει σε αυτή την αρχική δημοσίευση, οπότε ολόκληρο το νήμα θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί."
+    "rejectConsequence.threadDeleted": "Κανείς άλλος δεν έχει απαντήσει σε αυτή την αρχική δημοσίευση, οπότε ολόκληρο το νήμα θα διαγραφτεί. Αυτό δεν μπορεί να αναιρεθεί.",
+    "approveTitle": "Έγκριση τίτλου",
+    "rejectEditedTitle": "Απόρριψη τίτλου",
+    "rejectEditedTitleQuestion": "Να απορριφθεί αυτός ο τίτλος;",
+    "oldTitle": "Παλιός τίτλος",
+    "newTitle": "Νέος τίτλος",
+    "rejectConsequence.titleRestored": "Το νήμα θα επιστρέψει στον παλιό του τίτλο, \"{{title}}\"."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Καμία δημοσίευση δεν χρειάζεται έλεγχο.",
@@ -3655,5 +3661,15 @@
     "changedThreads_other": "{{formattedCount}} νέα ή ενημερωμένα νήματα",
     "listChanged": "Η λίστα άλλαξε",
     "show": "Εμφάνιση"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Επεξεργασία τίτλου",
+    "title": "Επεξεργασία του τίτλου",
+    "description": "Άλλαξε τον τίτλο αυτού του νήματος.",
+    "titleLabel": "Τίτλος",
+    "tooShort": "Δώσε στο νήμα σου έναν τίτλο με τουλάχιστον {{count}} χαρακτήρες.",
+    "save": "Αποθήκευση",
+    "saved": "Ο τίτλος αποθηκεύτηκε.",
+    "saveFailed": "Δεν μπορέσαμε να το αποθηκεύσουμε. Δοκίμασε ξανά."
   }
 }

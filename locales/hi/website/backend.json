@@ -112,7 +112,8 @@
       "conversation_message_not_own": "आप सिर्फ अपने खुद के संदेश बदल सकते हैं।",
       "conversation_preview_too_long": "यह संदेश प्रीव्यू करने के लिए बहुत लंबा है।",
       "forum_unwatch_token_invalid": "यह अनवॉच लिंक मान्य नहीं है।",
-      "invalid_renderer": "यह मार्कडाउन रेंडरर पहचाना नहीं गया"
+      "invalid_renderer": "यह मार्कडाउन रेंडरर पहचाना नहीं गया",
+      "forum_thread_title_not_editable": "आप केवल अपने ही थ्रेड के शीर्षक संपादित कर सकते हैं।"
     }
   },
   "devise": {
@@ -4852,14 +4853,16 @@
       "mentoring_request": "मेंटरशिप अनुरोध",
       "mentoring_post": "मेंटरशिप पोस्ट",
       "solution_comment": "हल पर टिप्पणी",
-      "forum_post": "फोरम पोस्ट"
+      "forum_post": "फोरम पोस्ट",
+      "forum_thread_title": "फोरम थ्रेड का शीर्षक"
     },
     "contexts": {
       "mentoring_request": "%{track} पर मेंटरशिप अनुरोध: %{exercise}",
       "first_reply": "%{track} पर %{student} के मेंटरशिप अनुरोध का पहला जवाब: %{exercise}",
       "mentoring_post": "%{recipient} को %{track} पर मेंटरशिप पोस्ट: %{exercise}",
       "solution_comment": "%{track}: %{exercise} में %{owner} के हल पर टिप्पणी",
-      "forum_post": "“%{title}” में फोरम पोस्ट"
+      "forum_post": "“%{title}” में फोरम पोस्ट",
+      "forum_thread_title": "फोरम थ्रेड “%{title}” का नया शीर्षक"
     },
     "actions": {
       "none": "प्रतिबंध हटाए",
@@ -4869,7 +4872,9 @@
       "content_flagged": "एक पोस्ट फ्लैग की",
       "content_approved": "एक पोस्ट स्वीकृत की",
       "content_rejected": "एक पोस्ट अस्वीकृत की",
-      "dismissed": "एक रिपोर्ट खारिज की"
+      "dismissed": "एक रिपोर्ट खारिज की",
+      "edit_approved": "संपादन स्वीकृत किया",
+      "edit_rejected": "संपादन अस्वीकृत किया"
     },
     "messages": {
       "domain_blocked": "%{domain} अब ब्लॉक है।",
@@ -4879,7 +4884,9 @@
       "item_dismissed": "उस आइटम को खारिज किया।",
       "user_approved": "%{handle} स्वीकृत है।",
       "user_disabled": "%{handle} अब अक्षम है।",
-      "user_reversed": "%{handle} फिर से सामान्य है।"
+      "user_reversed": "%{handle} फिर से सामान्य है।",
+      "edit_approved": "उस संपादन को स्वीकृत किया गया।",
+      "edit_rejected": "उस संपादन को अस्वीकृत किया गया और जिसे उसने बदल दिया था, उसे वापस पहले जैसा कर दिया गया।"
     }
   }
 }

@@ -3247,7 +3247,13 @@
     "rejectConsequence.hidden": "Його бачитимуть лише співробітники.",
     "rejectConsequence.deleted": "Його буде видалено. Скасувати цю дію неможливо.",
     "rejectConsequence.openingPostCleared": "Це перше повідомлення теми. Відповіді залишаться, а на його місці буде напис «Це повідомлення видалено». Скасувати цю дію неможливо.",
-    "rejectConsequence.threadDeleted": "На це перше повідомлення ніхто не відповів, тож усю тему буде видалено. Скасувати цю дію неможливо."
+    "rejectConsequence.threadDeleted": "На це перше повідомлення ніхто не відповів, тож усю тему буде видалено. Скасувати цю дію неможливо.",
+    "approveTitle": "Схвалити заголовок",
+    "rejectEditedTitle": "Відхилити заголовок",
+    "rejectEditedTitleQuestion": "Відхилити цей заголовок?",
+    "oldTitle": "Старий заголовок",
+    "newTitle": "Новий заголовок",
+    "rejectConsequence.titleRestored": "Тема повернеться до свого старого заголовка «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Немає повідомлень, які потребують перевірки.",
@@ -3837,5 +3843,15 @@
     "changedThreads_other": "{{formattedCount}} нової або оновленої теми",
     "listChanged": "Список змінився",
     "show": "Показати"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Редагувати заголовок",
+    "title": "Редагування заголовка",
+    "description": "Змінити заголовок цієї теми.",
+    "titleLabel": "Заголовок",
+    "tooShort": "Дайте темі заголовок щонайменше з {{count}} символів.",
+    "save": "Зберегти",
+    "saved": "Заголовок збережено.",
+    "saveFailed": "Не вдалося зберегти. Спробуйте ще раз."
   }
 }

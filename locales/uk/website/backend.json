@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Змінювати можна лише власні повідомлення.",
       "conversation_preview_too_long": "Це повідомлення задовге для попереднього перегляду.",
       "forum_unwatch_token_invalid": "Це посилання для скасування стеження недійсне.",
-      "invalid_renderer": "Цей рендерер Markdown не розпізнано"
+      "invalid_renderer": "Цей рендерер Markdown не розпізнано",
+      "forum_thread_title_not_editable": "Редагувати можна лише заголовки власних тем."
     }
   },
   "tracks": {
@@ -4989,14 +4990,16 @@
       "mentoring_request": "Запит на наставництво",
       "mentoring_post": "Повідомлення наставника",
       "solution_comment": "Коментар до рішення",
-      "forum_post": "Пост на форумі"
+      "forum_post": "Пост на форумі",
+      "forum_thread_title": "Заголовок теми форуму"
     },
     "contexts": {
       "mentoring_request": "Запит на наставництво з треку %{track}: %{exercise}",
       "first_reply": "Перша відповідь на запит на наставництво з треку %{track}: %{exercise} від %{student}",
       "mentoring_post": "Повідомлення наставника для %{recipient} з треку %{track}: %{exercise}",
       "solution_comment": "Коментар до рішення %{owner} з треку %{track}: %{exercise}",
-      "forum_post": "Пост на форумі в темі «%{title}»"
+      "forum_post": "Пост на форумі в темі «%{title}»",
+      "forum_thread_title": "Новий заголовок теми форуму «%{title}»"
     },
     "actions": {
       "none": "Знято обмеження",
@@ -5006,7 +5009,9 @@
       "content_flagged": "Пост позначено скаргою",
       "content_approved": "Пост схвалено",
       "content_rejected": "Пост відхилено",
-      "dismissed": "Скаргу відхилено"
+      "dismissed": "Скаргу відхилено",
+      "edit_approved": "Схвалено редагування",
+      "edit_rejected": "Відхилено редагування"
     },
     "messages": {
       "domain_blocked": "Домен %{domain} тепер заблоковано.",
@@ -5016,7 +5021,9 @@
       "item_dismissed": "Елемент відхилено.",
       "user_approved": "Користувача %{handle} схвалено.",
       "user_disabled": "Користувача %{handle} заблоковано.",
-      "user_reversed": "Користувач %{handle} знову в звичайному режимі."
+      "user_reversed": "Користувач %{handle} знову в звичайному режимі.",
+      "edit_approved": "Це редагування схвалено.",
+      "edit_rejected": "Це редагування відхилено, і повернуто те, що воно замінювало."
     }
   }
 }

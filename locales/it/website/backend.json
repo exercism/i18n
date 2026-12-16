@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Puoi modificare solo i tuoi messaggi.",
       "conversation_preview_too_long": "Questo messaggio è troppo lungo per l'anteprima.",
       "forum_unwatch_token_invalid": "Questo link per smettere di seguire non è valido.",
-      "invalid_renderer": "Questo renderer markdown non è riconosciuto"
+      "invalid_renderer": "Questo renderer markdown non è riconosciuto",
+      "forum_thread_title_not_editable": "Puoi modificare solo i titoli dei tuoi thread."
     }
   },
   "tracks": {
@@ -4923,14 +4924,16 @@
       "mentoring_request": "Richiesta di mentoring",
       "mentoring_post": "Post di mentoring",
       "solution_comment": "Commento alla soluzione",
-      "forum_post": "Post del forum"
+      "forum_post": "Post del forum",
+      "forum_thread_title": "Titolo del thread del forum"
     },
     "contexts": {
       "mentoring_request": "Richiesta di mentoring su %{track}: %{exercise}",
       "first_reply": "Prima risposta alla richiesta di mentoring di %{student} su %{track}: %{exercise}",
       "mentoring_post": "Post di mentoring a %{recipient} su %{track}: %{exercise}",
       "solution_comment": "Commento alla soluzione di %{owner} per %{track}: %{exercise}",
-      "forum_post": "Post nel forum in «%{title}»"
+      "forum_post": "Post nel forum in «%{title}»",
+      "forum_thread_title": "Nuovo titolo del thread del forum «%{title}»"
     },
     "actions": {
       "none": "Restrizioni rimosse",
@@ -4940,7 +4943,9 @@
       "content_flagged": "Ha segnalato un post",
       "content_approved": "Ha approvato un post",
       "content_rejected": "Ha rifiutato un post",
-      "dismissed": "Ha archiviato una segnalazione"
+      "dismissed": "Ha archiviato una segnalazione",
+      "edit_approved": "Modifica approvata",
+      "edit_rejected": "Modifica rifiutata"
     },
     "messages": {
       "domain_blocked": "%{domain} è ora bloccato.",
@@ -4950,7 +4955,9 @@
       "item_dismissed": "Elemento archiviato.",
       "user_approved": "%{handle} è approvato.",
       "user_disabled": "%{handle} è ora disabilitato.",
-      "user_reversed": "Per %{handle} è tornato tutto alla normalità."
+      "user_reversed": "Per %{handle} è tornato tutto alla normalità.",
+      "edit_approved": "La modifica è stata approvata.",
+      "edit_rejected": "La modifica è stata rifiutata e il contenuto precedente è stato ripristinato."
     }
   }
 }

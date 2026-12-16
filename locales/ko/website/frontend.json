@@ -3246,7 +3246,13 @@
     "rejectConsequence.hidden": "운영진만 볼 수 있어요.",
     "rejectConsequence.deleted": "삭제되고 되돌릴 수 없어요.",
     "rejectConsequence.openingPostCleared": "첫 게시물이에요. 답글은 그대로 남고, 이 게시물에는 “삭제된 게시물이에요”라고 표시돼요. 되돌릴 수 없어요.",
-    "rejectConsequence.threadDeleted": "이 첫 게시물에 아무도 답글을 달지 않았기 때문에 스레드 전체가 삭제돼요. 되돌릴 수 없어요."
+    "rejectConsequence.threadDeleted": "이 첫 게시물에 아무도 답글을 달지 않았기 때문에 스레드 전체가 삭제돼요. 되돌릴 수 없어요.",
+    "approveTitle": "제목 승인",
+    "rejectEditedTitle": "제목 거부",
+    "rejectEditedTitleQuestion": "이 제목을 거부할까요?",
+    "oldTitle": "이전 제목",
+    "newTitle": "새 제목",
+    "rejectConsequence.titleRestored": "스레드는 이전 제목 “{{title}}” 상태로 되돌아가요."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "검토할 게시물이 없어요.",
@@ -3560,5 +3566,15 @@
     "changedThreads_other": "새로 추가되었거나 업데이트된 스레드 {{formattedCount}}개",
     "listChanged": "목록이 변경되었어요",
     "show": "보기"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "제목 편집",
+    "title": "제목 편집하기",
+    "description": "이 스레드의 제목을 변경해요.",
+    "titleLabel": "제목",
+    "tooShort": "스레드 제목은 {{count}}자 이상으로 지어 주세요.",
+    "save": "저장",
+    "saved": "제목을 저장했어요.",
+    "saveFailed": "저장하지 못했어요. 다시 시도해 주세요."
   }
 }

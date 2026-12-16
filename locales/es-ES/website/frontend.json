@@ -3617,7 +3617,13 @@
     "rejectConsequence.hidden": "Solo lo verá el personal.",
     "rejectConsequence.deleted": "Se eliminará. Esta acción no se puede deshacer.",
     "rejectConsequence.openingPostCleared": "Este es el mensaje inicial. Las respuestas se mantendrán y aparecerá «Este mensaje se ha eliminado». Esta acción no se puede deshacer.",
-    "rejectConsequence.threadDeleted": "Nadie más ha respondido a este mensaje inicial, así que se eliminará todo el hilo. Esta acción no se puede deshacer."
+    "rejectConsequence.threadDeleted": "Nadie más ha respondido a este mensaje inicial, así que se eliminará todo el hilo. Esta acción no se puede deshacer.",
+    "approveTitle": "Aprobar título",
+    "rejectEditedTitle": "Rechazar título",
+    "rejectEditedTitleQuestion": "¿Rechazar este título?",
+    "oldTitle": "Título anterior",
+    "newTitle": "Título nuevo",
+    "rejectConsequence.titleRestored": "El hilo volverá a su título anterior, «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "No hay mensajes que revisar.",
@@ -3738,5 +3744,15 @@
     "changedThreads_other": "{{formattedCount}} hilos nuevos o actualizados",
     "listChanged": "La lista ha cambiado",
     "show": "Mostrar"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Editar título",
+    "title": "Editar el título",
+    "description": "Cambia el título de este hilo.",
+    "titleLabel": "Título",
+    "tooShort": "Ponle a tu hilo un título de al menos {{count}} caracteres.",
+    "save": "Guardar",
+    "saved": "Título guardado.",
+    "saveFailed": "No hemos podido guardarlo. Inténtalo de nuevo."
   }
 }

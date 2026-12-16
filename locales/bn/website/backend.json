@@ -112,7 +112,8 @@
       "conversation_message_not_own": "আপনি কেবল নিজের বার্তাগুলোই পরিবর্তন করতে পারবেন।",
       "conversation_preview_too_long": "এই বার্তাটি প্রিভিউ করার জন্য খুব দীর্ঘ।",
       "forum_unwatch_token_invalid": "এই আনওয়াচ লিংকটি বৈধ নয়।",
-      "invalid_renderer": "এই markdown রেন্ডারারটি শনাক্ত করা যায় না"
+      "invalid_renderer": "এই markdown রেন্ডারারটি শনাক্ত করা যায় না",
+      "forum_thread_title_not_editable": "আপনি কেবল নিজের থ্রেডের শিরোনামই সম্পাদনা করতে পারবেন।"
     }
   },
   "doorkeeper": {
@@ -4852,14 +4853,16 @@
       "mentoring_request": "মেন্টরিং অনুরোধ",
       "mentoring_post": "মেন্টরিং পোস্ট",
       "solution_comment": "সমাধানের মন্তব্য",
-      "forum_post": "ফোরাম পোস্ট"
+      "forum_post": "ফোরাম পোস্ট",
+      "forum_thread_title": "ফোরাম থ্রেডের শিরোনাম"
     },
     "contexts": {
       "mentoring_request": "%{track} ট্র্যাকে মেন্টরিং অনুরোধ: %{exercise}",
       "first_reply": "%{student} শিক্ষার্থীর মেন্টরিং অনুরোধে %{track} ট্র্যাকে প্রথম উত্তর: %{exercise}",
       "mentoring_post": "%{recipient} প্রাপককে %{track} ট্র্যাকে মেন্টরিং পোস্ট: %{exercise}",
       "solution_comment": "%{track} ট্র্যাকে %{exercise} অনুশীলনীতে %{owner} মালিকের সমাধানে মন্তব্য",
-      "forum_post": "“%{title}” থ্রেডে ফোরাম পোস্ট"
+      "forum_post": "“%{title}” থ্রেডে ফোরাম পোস্ট",
+      "forum_thread_title": "“%{title}” নামের ফোরাম থ্রেডের নতুন শিরোনাম"
     },
     "actions": {
       "none": "নিষেধাজ্ঞা সরানো হয়েছে",
@@ -4869,7 +4872,9 @@
       "content_flagged": "একটি পোস্ট ফ্ল্যাগ করা হয়েছে",
       "content_approved": "একটি পোস্ট অনুমোদন করা হয়েছে",
       "content_rejected": "একটি পোস্ট প্রত্যাখ্যান করা হয়েছে",
-      "dismissed": "একটি রিপোর্ট খারিজ করা হয়েছে"
+      "dismissed": "একটি রিপোর্ট খারিজ করা হয়েছে",
+      "edit_approved": "একটি সম্পাদনা অনুমোদন করা হয়েছে",
+      "edit_rejected": "একটি সম্পাদনা প্রত্যাখ্যান করা হয়েছে"
     },
     "messages": {
       "domain_blocked": "%{domain} এখন ব্লক করা হয়েছে।",
@@ -4879,7 +4884,9 @@
       "item_dismissed": "ওই আইটেমটি খারিজ করা হয়েছে।",
       "user_approved": "%{handle} অনুমোদিত হয়েছে।",
       "user_disabled": "%{handle} এখন নিষ্ক্রিয় করা হয়েছে।",
-      "user_reversed": "%{handle} আবার স্বাভাবিক অবস্থায় ফিরে এসেছে।"
+      "user_reversed": "%{handle} আবার স্বাভাবিক অবস্থায় ফিরে এসেছে।",
+      "edit_approved": "ওই সম্পাদনাটি অনুমোদন করা হয়েছে।",
+      "edit_rejected": "ওই সম্পাদনাটি প্রত্যাখ্যান করা হয়েছে এবং এটি যা প্রতিস্থাপন করেছিল তা ফিরিয়ে আনা হয়েছে।"
     }
   }
 }

@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Μπορείς να αλλάξεις μόνο τα δικά σου μηνύματα.",
       "conversation_preview_too_long": "Αυτό το μήνυμα είναι πολύ μεγάλο για προεπισκόπηση.",
       "forum_unwatch_token_invalid": "Αυτός ο σύνδεσμος διακοπής παρακολούθησης δεν είναι έγκυρος.",
-      "invalid_renderer": "Αυτός ο renderer markdown δεν αναγνωρίζεται"
+      "invalid_renderer": "Αυτός ο renderer markdown δεν αναγνωρίζεται",
+      "forum_thread_title_not_editable": "Μπορείς να επεξεργαστείς μόνο τους τίτλους των δικών σου νημάτων συζήτησης."
     }
   },
   "devise": {
@@ -4853,14 +4854,16 @@
       "mentoring_request": "Αίτημα καθοδήγησης",
       "mentoring_post": "Ανάρτηση καθοδήγησης",
       "solution_comment": "Σχόλιο σε λύση",
-      "forum_post": "Ανάρτηση στο φόρουμ"
+      "forum_post": "Ανάρτηση στο φόρουμ",
+      "forum_thread_title": "Τίτλος νήματος συζήτησης"
     },
     "contexts": {
       "mentoring_request": "Αίτημα καθοδήγησης στη διαδρομή %{track}: %{exercise}",
       "first_reply": "Πρώτη απάντηση στο αίτημα καθοδήγησης από %{student} στη διαδρομή %{track}: %{exercise}",
       "mentoring_post": "Ανάρτηση καθοδήγησης προς %{recipient} στη διαδρομή %{track}: %{exercise}",
       "solution_comment": "Σχόλιο στη λύση που υπέβαλε %{owner} στη διαδρομή %{track}: %{exercise}",
-      "forum_post": "Ανάρτηση στο φόρουμ στο \"%{title}\""
+      "forum_post": "Ανάρτηση στο φόρουμ στο \"%{title}\"",
+      "forum_thread_title": "Νέος τίτλος του νήματος συζήτησης \"%{title}\""
     },
     "actions": {
       "none": "Αφαίρεση περιορισμών",
@@ -4870,7 +4873,9 @@
       "content_flagged": "Επισήμανε μια ανάρτηση",
       "content_approved": "Ενέκρινε μια ανάρτηση",
       "content_rejected": "Απέρριψε μια ανάρτηση",
-      "dismissed": "Αγνόησε μια αναφορά"
+      "dismissed": "Αγνόησε μια αναφορά",
+      "edit_approved": "Εγκρίθηκε μια επεξεργασία",
+      "edit_rejected": "Απορρίφθηκε μια επεξεργασία"
     },
     "messages": {
       "domain_blocked": "Το %{domain} είναι πλέον αποκλεισμένο.",
@@ -4880,7 +4885,9 @@
       "item_dismissed": "Αγνοήθηκε αυτό το στοιχείο.",
       "user_approved": "%{handle} εγκρίθηκε.",
       "user_disabled": "%{handle} απενεργοποιήθηκε.",
-      "user_reversed": "%{handle} επανήλθε στο κανονικό."
+      "user_reversed": "%{handle} επανήλθε στο κανονικό.",
+      "edit_approved": "Εγκρίθηκε αυτή η επεξεργασία.",
+      "edit_rejected": "Απορρίφθηκε αυτή η επεξεργασία και επαναφέρθηκε ό,τι είχε αντικαταστήσει."
     }
   }
 }

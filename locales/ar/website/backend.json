@@ -112,7 +112,8 @@
       "conversation_message_not_own": "لا يمكنك تغيير إلا رسائلك.",
       "conversation_preview_too_long": "هذه الرسالة أطول من أن تُعرض معاينة.",
       "forum_unwatch_token_invalid": "رابط إلغاء المتابعة هذا غير صالح.",
-      "invalid_renderer": "عارض markdown هذا غير معروف"
+      "invalid_renderer": "عارض markdown هذا غير معروف",
+      "forum_thread_title_not_editable": "يمكنك تعديل عناوين مواضيعك في المنتدى فقط."
     }
   },
   "components": {
@@ -5131,14 +5132,16 @@
       "mentoring_request": "طلب إرشاد",
       "mentoring_post": "منشور إرشادي",
       "solution_comment": "تعليق على حل",
-      "forum_post": "منشور في المنتدى"
+      "forum_post": "منشور في المنتدى",
+      "forum_thread_title": "عنوان موضوع المنتدى"
     },
     "contexts": {
       "mentoring_request": "طلب إرشاد في مسار %{track}: %{exercise}",
       "first_reply": "أول رد على طلب إرشاد %{student} في مسار %{track}: %{exercise}",
       "mentoring_post": "منشور إرشادي إلى %{recipient} في مسار %{track}: %{exercise}",
       "solution_comment": "تعليق على حل %{owner} في مسار %{track}: %{exercise}",
-      "forum_post": "منشور في المنتدى داخل “%{title}”"
+      "forum_post": "منشور في المنتدى داخل “%{title}”",
+      "forum_thread_title": "العنوان الجديد لموضوع المنتدى «%{title}»"
     },
     "actions": {
       "none": "أزال القيود",
@@ -5148,7 +5151,9 @@
       "content_flagged": "أبلغ عن منشور",
       "content_approved": "وافق على منشور",
       "content_rejected": "رفض منشورًا",
-      "dismissed": "تجاهل بلاغًا"
+      "dismissed": "تجاهل بلاغًا",
+      "edit_approved": "الموافقة على تعديل",
+      "edit_rejected": "رفض تعديل"
     },
     "messages": {
       "domain_blocked": "تم حظر %{domain} الآن.",
@@ -5158,7 +5163,9 @@
       "item_dismissed": "تم تجاهل ذلك العنصر.",
       "user_approved": "تمت الموافقة على %{handle}.",
       "user_disabled": "تم تعطيل %{handle} الآن.",
-      "user_reversed": "عاد %{handle} إلى وضعه الطبيعي."
+      "user_reversed": "عاد %{handle} إلى وضعه الطبيعي.",
+      "edit_approved": "تمت الموافقة على ذلك التعديل.",
+      "edit_rejected": "تم رفض ذلك التعديل، وأُعيد ما كان قد استبدله."
     }
   }
 }

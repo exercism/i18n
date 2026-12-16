@@ -3150,7 +3150,13 @@
     "rejectConsequence.hidden": "শুধু স্টাফরাই এটি দেখতে পাবেন।",
     "rejectConsequence.deleted": "এটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।",
     "rejectConsequence.openingPostCleared": "এটি শুরুর পোস্ট। উত্তরগুলো থেকে যাবে, আর সেখানে লেখা থাকবে “This post has been deleted”। এটি আর ফেরানো যাবে না।",
-    "rejectConsequence.threadDeleted": "এই শুরুর পোস্টে আর কেউ উত্তর দেননি, তাই পুরো থ্রেডটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।"
+    "rejectConsequence.threadDeleted": "এই শুরুর পোস্টে আর কেউ উত্তর দেননি, তাই পুরো থ্রেডটি মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।",
+    "approveTitle": "শিরোনাম অনুমোদন করুন",
+    "rejectEditedTitle": "শিরোনাম প্রত্যাখ্যান করুন",
+    "rejectEditedTitleQuestion": "এই শিরোনামটি প্রত্যাখ্যান করবেন?",
+    "oldTitle": "পুরোনো শিরোনাম",
+    "newTitle": "নতুন শিরোনাম",
+    "rejectConsequence.titleRestored": "থ্রেডটি আবার তার পুরোনো শিরোনামে ফিরে যাবে, “{{title}}”।"
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "পরীক্ষা করার মতো কোনো পোস্ট নেই।",
@@ -3649,5 +3655,15 @@
     "changedThreads_other": "{{formattedCount}}টি নতুন বা আপডেট হওয়া থ্রেড",
     "listChanged": "তালিকাটি পরিবর্তিত হয়েছে",
     "show": "দেখান"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "শিরোনাম সম্পাদনা করুন",
+    "title": "শিরোনামটি সম্পাদনা করুন",
+    "description": "এই থ্রেডের শিরোনাম পরিবর্তন করুন।",
+    "titleLabel": "শিরোনাম",
+    "tooShort": "আপনার থ্রেডের শিরোনাম কমপক্ষে {{count}} ক্যারেক্টারের হতে হবে।",
+    "save": "সেভ করুন",
+    "saved": "শিরোনাম সেভ করা হয়েছে।",
+    "saveFailed": "আমরা এটি সেভ করতে পারিনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
   }
 }

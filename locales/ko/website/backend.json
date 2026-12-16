@@ -112,7 +112,8 @@
       "conversation_message_not_own": "본인 메시지만 변경할 수 있어요.",
       "conversation_preview_too_long": "이 메시지는 너무 길어서 미리 볼 수 없어요.",
       "forum_unwatch_token_invalid": "이 지켜보기 해제 링크는 유효하지 않아요.",
-      "invalid_renderer": "이 마크다운 렌더러는 인식할 수 없어요"
+      "invalid_renderer": "이 마크다운 렌더러는 인식할 수 없어요",
+      "forum_thread_title_not_editable": "직접 작성한 스레드의 제목만 수정할 수 있어요."
     }
   },
   "components": {
@@ -4781,14 +4782,16 @@
       "mentoring_request": "멘토링 요청",
       "mentoring_post": "멘토링 게시물",
       "solution_comment": "풀이 댓글",
-      "forum_post": "포럼 게시물"
+      "forum_post": "포럼 게시물",
+      "forum_thread_title": "포럼 스레드 제목"
     },
     "contexts": {
       "mentoring_request": "%{track} 트랙의 %{exercise} 연습 문제에 대한 멘토링 요청",
       "first_reply": "%{track} 트랙의 %{exercise} 연습 문제에 대한 %{student}님의 멘토링 요청에 달린 첫 답글",
       "mentoring_post": "%{track} 트랙의 %{exercise} 연습 문제에 관해 %{recipient}님에게 남긴 멘토링 게시물",
       "solution_comment": "%{track} 트랙의 %{exercise} 연습 문제에 대한 %{owner}님의 풀이에 남긴 댓글",
-      "forum_post": "“%{title}”에 올라온 포럼 게시물"
+      "forum_post": "“%{title}”에 올라온 포럼 게시물",
+      "forum_thread_title": "포럼 스레드 “%{title}”의 새 제목"
     },
     "actions": {
       "none": "제한 해제",
@@ -4798,7 +4801,9 @@
       "content_flagged": "게시물을 신고함",
       "content_approved": "게시물을 승인함",
       "content_rejected": "게시물을 거부함",
-      "dismissed": "신고를 기각함"
+      "dismissed": "신고를 기각함",
+      "edit_approved": "수정 승인",
+      "edit_rejected": "수정 거부"
     },
     "messages": {
       "domain_blocked": "이제 %{domain} 차단이 적용돼요.",
@@ -4808,7 +4813,9 @@
       "item_dismissed": "그 항목을 기각했어요.",
       "user_approved": "%{handle}님이 승인되었어요.",
       "user_disabled": "%{handle}님 계정이 이제 비활성화되었어요.",
-      "user_reversed": "%{handle}님이 정상 상태로 돌아왔어요."
+      "user_reversed": "%{handle}님이 정상 상태로 돌아왔어요.",
+      "edit_approved": "해당 수정을 승인했어요.",
+      "edit_rejected": "해당 수정을 거부하고 원래 내용으로 되돌렸어요."
     }
   }
 }

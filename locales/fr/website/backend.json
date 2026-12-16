@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Tu ne peux modifier que tes propres messages.",
       "conversation_preview_too_long": "Ce message est trop long pour être prévisualisé.",
       "forum_unwatch_token_invalid": "Ce lien pour ne plus suivre n’est pas valide.",
-      "invalid_renderer": "Ce moteur de rendu Markdown n’est pas reconnu"
+      "invalid_renderer": "Ce moteur de rendu Markdown n’est pas reconnu",
+      "forum_thread_title_not_editable": "Tu ne peux modifier que les titres de tes propres sujets."
     }
   },
   "components": {
@@ -4924,14 +4925,16 @@
       "mentoring_request": "Demande de mentorat",
       "mentoring_post": "Message de mentorat",
       "solution_comment": "Commentaire de solution",
-      "forum_post": "Message sur le forum"
+      "forum_post": "Message sur le forum",
+      "forum_thread_title": "Titre du sujet du forum"
     },
     "contexts": {
       "mentoring_request": "Demande de mentorat sur le parcours %{track} : %{exercise}",
       "first_reply": "Première réponse à la demande de mentorat de %{student} sur le parcours %{track} : %{exercise}",
       "mentoring_post": "Message de mentorat à %{recipient} sur le parcours %{track} : %{exercise}",
       "solution_comment": "Commentaire sur la solution de %{owner} pour le parcours %{track} : %{exercise}",
-      "forum_post": "Message sur le forum dans « %{title} »"
+      "forum_post": "Message sur le forum dans « %{title} »",
+      "forum_thread_title": "Nouveau titre du sujet du forum « %{title} »"
     },
     "actions": {
       "none": "Restrictions levées",
@@ -4941,7 +4944,9 @@
       "content_flagged": "A signalé un message",
       "content_approved": "A approuvé un message",
       "content_rejected": "A rejeté un message",
-      "dismissed": "A ignoré un signalement"
+      "dismissed": "A ignoré un signalement",
+      "edit_approved": "A approuvé une modification",
+      "edit_rejected": "A rejeté une modification"
     },
     "messages": {
       "domain_blocked": "Le domaine %{domain} est désormais bloqué.",
@@ -4951,7 +4956,9 @@
       "item_dismissed": "Cet élément a été ignoré.",
       "user_approved": "Le compte de %{handle} est approuvé.",
       "user_disabled": "Le compte de %{handle} est désormais désactivé.",
-      "user_reversed": "Le compte de %{handle} est revenu à la normale."
+      "user_reversed": "Le compte de %{handle} est revenu à la normale.",
+      "edit_approved": "Cette modification a été approuvée.",
+      "edit_rejected": "Cette modification a été rejetée et ce qu'elle remplaçait a été remis en place."
     }
   }
 }

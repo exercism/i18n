@@ -3540,7 +3540,13 @@
     "rejectConsequence.hidden": "Seule l'équipe le verra.",
     "rejectConsequence.deleted": "Il sera supprimé. Cette action est irréversible.",
     "rejectConsequence.openingPostCleared": "Il s'agit du premier message. Les réponses resteront, et le message affichera « Ce message a été supprimé ». Cette action est irréversible.",
-    "rejectConsequence.threadDeleted": "Personne n'a répondu à ce premier message, donc tout le sujet sera supprimé. Cette action est irréversible."
+    "rejectConsequence.threadDeleted": "Personne n'a répondu à ce premier message, donc tout le sujet sera supprimé. Cette action est irréversible.",
+    "approveTitle": "Approuver le titre",
+    "rejectEditedTitle": "Rejeter le titre",
+    "rejectEditedTitleQuestion": "Rejeter ce titre ?",
+    "oldTitle": "Ancien titre",
+    "newTitle": "Nouveau titre",
+    "rejectConsequence.titleRestored": "Le fil de discussion reprendra son ancien titre, « {{title}} »."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Aucun message à vérifier.",
@@ -3746,5 +3752,15 @@
     "changedThreads_other": "{{formattedCount}} nouveaux fils ou fils mis à jour",
     "listChanged": "La liste a changé",
     "show": "Afficher"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Modifier le titre",
+    "title": "Modifier le titre",
+    "description": "Modifie le titre de ce fil de discussion.",
+    "titleLabel": "Titre",
+    "tooShort": "Donne à ton fil de discussion un titre d'au moins {{count}} caractères.",
+    "save": "Enregistrer",
+    "saved": "Titre enregistré.",
+    "saveFailed": "On n'a pas pu enregistrer. Réessaie."
   }
 }

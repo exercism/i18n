@@ -112,7 +112,8 @@
       "conversation_message_not_own": "変更できるのは自分のメッセージだけです。",
       "conversation_preview_too_long": "このメッセージは長すぎるためプレビューできません。",
       "forum_unwatch_token_invalid": "このウォッチ解除リンクは無効です。",
-      "invalid_renderer": "このMarkdownレンダラーは認識されません。"
+      "invalid_renderer": "このMarkdownレンダラーは認識されません。",
+      "forum_thread_title_not_editable": "自分のスレッドのタイトルだけを編集できます。"
     }
   },
   "components": {
@@ -4776,14 +4777,16 @@
       "mentoring_request": "メンタリングリクエスト",
       "mentoring_post": "メンタリングの投稿",
       "solution_comment": "解答へのコメント",
-      "forum_post": "フォーラムの投稿"
+      "forum_post": "フォーラムの投稿",
+      "forum_thread_title": "フォーラムスレッドのタイトル"
     },
     "contexts": {
       "mentoring_request": "%{track}の%{exercise}についてのメンタリングリクエスト",
       "first_reply": "%{track}の%{exercise}についての%{student}のメンタリングリクエストへの最初の返信",
       "mentoring_post": "%{track}の%{exercise}について%{recipient}へのメンタリングの投稿",
       "solution_comment": "%{track}の%{exercise}に対する%{owner}の解答へのコメント",
-      "forum_post": "「%{title}」へのフォーラムの投稿"
+      "forum_post": "「%{title}」へのフォーラムの投稿",
+      "forum_thread_title": "フォーラムスレッド「%{title}」の新しいタイトル"
     },
     "actions": {
       "none": "制限を解除しました",
@@ -4793,7 +4796,9 @@
       "content_flagged": "投稿にフラグを付けました",
       "content_approved": "投稿を承認しました",
       "content_rejected": "投稿を却下しました",
-      "dismissed": "通報を却下しました"
+      "dismissed": "通報を却下しました",
+      "edit_approved": "編集を承認しました",
+      "edit_rejected": "編集を却下しました"
     },
     "messages": {
       "domain_blocked": "%{domain}をブロックしました。",
@@ -4803,7 +4808,9 @@
       "item_dismissed": "その項目を却下しました。",
       "user_approved": "%{handle}を承認しました。",
       "user_disabled": "%{handle}を無効にしました。",
-      "user_reversed": "%{handle}は通常の状態に戻りました。"
+      "user_reversed": "%{handle}は通常の状態に戻りました。",
+      "edit_approved": "その編集を承認しました。",
+      "edit_rejected": "その編集を却下し、元の内容に戻しました。"
     }
   }
 }

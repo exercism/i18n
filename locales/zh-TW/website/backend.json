@@ -112,7 +112,8 @@
       "conversation_message_not_own": "你只能修改自己的訊息。",
       "conversation_preview_too_long": "這則訊息太長，無法預覽。",
       "forum_unwatch_token_invalid": "這個取消追蹤連結無效。",
-      "invalid_renderer": "無法辨識這個 Markdown 渲染器"
+      "invalid_renderer": "無法辨識這個 Markdown 渲染器",
+      "forum_thread_title_not_editable": "你只能編輯自己討論串的標題。"
     }
   },
   "tracks": {
@@ -4777,14 +4778,16 @@
       "mentoring_request": "引導請求",
       "mentoring_post": "引導貼文",
       "solution_comment": "解法評論",
-      "forum_post": "論壇貼文"
+      "forum_post": "論壇貼文",
+      "forum_thread_title": "論壇討論串標題"
     },
     "contexts": {
       "mentoring_request": "在 %{track} 中 %{exercise} 的引導請求",
       "first_reply": "對 %{student} 在 %{track} 中 %{exercise} 的引導請求的第一則回覆",
       "mentoring_post": "在 %{track} 中 %{exercise} 傳給 %{recipient} 的引導貼文",
       "solution_comment": "對 %{owner} 在 %{track} 中 %{exercise} 解法的評論",
-      "forum_post": "「%{title}」中的論壇貼文"
+      "forum_post": "「%{title}」中的論壇貼文",
+      "forum_thread_title": "論壇討論串「%{title}」的新標題"
     },
     "actions": {
       "none": "已移除限制",
@@ -4794,7 +4797,9 @@
       "content_flagged": "標記了貼文",
       "content_approved": "核准了貼文",
       "content_rejected": "拒絕了貼文",
-      "dismissed": "忽略了檢舉"
+      "dismissed": "忽略了檢舉",
+      "edit_approved": "核准了一筆編輯",
+      "edit_rejected": "拒絕了一筆編輯"
     },
     "messages": {
       "domain_blocked": "已封鎖 %{domain}。",
@@ -4804,7 +4809,9 @@
       "item_dismissed": "已忽略該項目。",
       "user_approved": "%{handle} 已通過核准。",
       "user_disabled": "%{handle} 已停用。",
-      "user_reversed": "%{handle} 已恢復正常。"
+      "user_reversed": "%{handle} 已恢復正常。",
+      "edit_approved": "已核准該筆編輯。",
+      "edit_rejected": "已拒絕該筆編輯，並還原它所取代的內容。"
     }
   }
 }

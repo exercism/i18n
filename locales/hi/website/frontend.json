@@ -3463,7 +3463,13 @@
     "rejectConsequence.hidden": "इसे केवल स्टाफ देख पाएगा।",
     "rejectConsequence.deleted": "इसे हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।",
     "rejectConsequence.openingPostCleared": "यह शुरुआती पोस्ट है। जवाब बने रहेंगे, और इसमें लिखा होगा “यह पोस्ट हटा दी गई है”। इसे वापस नहीं लाया जा सकता।",
-    "rejectConsequence.threadDeleted": "इस शुरुआती पोस्ट का जवाब किसी और ने नहीं दिया है, इसलिए पूरा थ्रेड हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।"
+    "rejectConsequence.threadDeleted": "इस शुरुआती पोस्ट का जवाब किसी और ने नहीं दिया है, इसलिए पूरा थ्रेड हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।",
+    "approveTitle": "शीर्षक स्वीकृत करें",
+    "rejectEditedTitle": "शीर्षक अस्वीकार करें",
+    "rejectEditedTitleQuestion": "यह शीर्षक अस्वीकार करें?",
+    "oldTitle": "पुराना शीर्षक",
+    "newTitle": "नया शीर्षक",
+    "rejectConsequence.titleRestored": "थ्रेड अपने पुराने शीर्षक “{{title}}” पर वापस लौट जाएगा।"
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "जाँचने के लिए कोई पोस्ट नहीं है।",
@@ -3649,5 +3655,15 @@
     "changedThreads_other": "{{formattedCount}} नए या अपडेट किए गए थ्रेड",
     "listChanged": "सूची बदल गई है",
     "show": "दिखाएँ"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "शीर्षक बदलें",
+    "title": "शीर्षक बदलें",
+    "description": "इस थ्रेड का शीर्षक बदलें।",
+    "titleLabel": "शीर्षक",
+    "tooShort": "अपने थ्रेड का शीर्षक कम से कम {{count}} अक्षरों का होना चाहिए।",
+    "save": "सहेजें",
+    "saved": "शीर्षक सहेजा गया।",
+    "saveFailed": "हम इसे सहेज नहीं सके। कृपया फिर से कोशिश करें।"
   }
 }

@@ -112,7 +112,8 @@
       "conversation_message_not_own": "你只能修改自己的消息。",
       "conversation_preview_too_long": "这条消息太长，无法预览。",
       "forum_unwatch_token_invalid": "这个取消关注链接无效。",
-      "invalid_renderer": "无法识别这个 markdown 渲染器"
+      "invalid_renderer": "无法识别这个 markdown 渲染器",
+      "forum_thread_title_not_editable": "你只能编辑自己发布的论坛帖子标题。"
     }
   },
   "devise": {
@@ -4776,14 +4777,16 @@
       "mentoring_request": "指导请求",
       "mentoring_post": "指导帖子",
       "solution_comment": "解答评论",
-      "forum_post": "论坛帖子"
+      "forum_post": "论坛帖子",
+      "forum_thread_title": "论坛帖子标题"
     },
     "contexts": {
       "mentoring_request": "关于 %{track} 的指导请求：%{exercise}",
       "first_reply": "对 %{student} 在 %{track} 上的指导请求的第一条回复：%{exercise}",
       "mentoring_post": "在 %{track} 上发给 %{recipient} 的指导帖子：%{exercise}",
       "solution_comment": "对 %{owner} 在 %{track} 上提交的 %{exercise} 解答的评论",
-      "forum_post": "“%{title}”中的论坛帖子"
+      "forum_post": "“%{title}”中的论坛帖子",
+      "forum_thread_title": "论坛帖子“%{title}”的新标题"
     },
     "actions": {
       "none": "已解除限制",
@@ -4793,7 +4796,9 @@
       "content_flagged": "已标记一个帖子",
       "content_approved": "已通过一个帖子",
       "content_rejected": "已拒绝一个帖子",
-      "dismissed": "已忽略一个举报"
+      "dismissed": "已忽略一个举报",
+      "edit_approved": "已批准编辑",
+      "edit_rejected": "已拒绝编辑"
     },
     "messages": {
       "domain_blocked": "%{domain} 现已被屏蔽。",
@@ -4803,7 +4808,9 @@
       "item_dismissed": "已忽略该项目。",
       "user_approved": "%{handle} 已通过审核。",
       "user_disabled": "%{handle} 现已被禁用。",
-      "user_reversed": "%{handle} 已恢复正常。"
+      "user_reversed": "%{handle} 已恢复正常。",
+      "edit_approved": "已批准该编辑。",
+      "edit_rejected": "已拒绝该编辑，并恢复了被替换的内容。"
     }
   }
 }

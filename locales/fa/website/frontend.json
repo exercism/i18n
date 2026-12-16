@@ -3518,7 +3518,13 @@
     "rejectConsequence.hidden": "فقط کارکنان آن را می‌بینند.",
     "rejectConsequence.deleted": "حذف می‌شود. این کار قابل بازگشت نیست.",
     "rejectConsequence.openingPostCleared": "این پست آغازین است. پاسخ‌ها باقی می‌مانند و نوشته می‌شود: «این پست حذف شده است». این کار قابل بازگشت نیست.",
-    "rejectConsequence.threadDeleted": "هیچ‌کس دیگری به این پست آغازین پاسخ نداده است، بنابراین کل موضوع حذف می‌شود. این کار قابل بازگشت نیست."
+    "rejectConsequence.threadDeleted": "هیچ‌کس دیگری به این پست آغازین پاسخ نداده است، بنابراین کل موضوع حذف می‌شود. این کار قابل بازگشت نیست.",
+    "approveTitle": "تأیید عنوان",
+    "rejectEditedTitle": "رد عنوان",
+    "rejectEditedTitleQuestion": "این عنوان رد شود؟",
+    "oldTitle": "عنوان قبلی",
+    "newTitle": "عنوان جدید",
+    "rejectConsequence.titleRestored": "موضوع به عنوان قبلی خود برمی‌گردد: «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "هیچ پستی نیاز به بررسی ندارد.",
@@ -3649,5 +3655,15 @@
     "changedThreads_other": "{{formattedCount}} موضوع جدید یا به‌روزرسانی‌شده",
     "listChanged": "فهرست تغییر کرده است",
     "show": "نمایش"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "ویرایش عنوان",
+    "title": "عنوان را ویرایش کنید",
+    "description": "عنوان این موضوع را تغییر دهید.",
+    "titleLabel": "عنوان",
+    "tooShort": "عنوان موضوع شما باید دست‌کم {{count}} نویسه باشد.",
+    "save": "ذخیره",
+    "saved": "عنوان ذخیره شد.",
+    "saveFailed": "ذخیره نشد. لطفاً دوباره امتحان کنید."
   }
 }

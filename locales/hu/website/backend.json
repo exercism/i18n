@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Csak a saját üzeneteidet módosíthatod.",
       "conversation_preview_too_long": "Ez az üzenet túl hosszú az előnézethez.",
       "forum_unwatch_token_invalid": "Ez a figyelés lemondását szolgáló hivatkozás érvénytelen.",
-      "invalid_renderer": "Ez a markdown-megjelenítő ismeretlen"
+      "invalid_renderer": "Ez a markdown-megjelenítő ismeretlen",
+      "forum_thread_title_not_editable": "Csak a saját fórumtémáid címét szerkesztheted."
     }
   },
   "about": {
@@ -4852,14 +4853,16 @@
       "mentoring_request": "Mentorálási kérés",
       "mentoring_post": "Mentorálási bejegyzés",
       "solution_comment": "Megjegyzés a megoldáshoz",
-      "forum_post": "Fórumbejegyzés"
+      "forum_post": "Fórumbejegyzés",
+      "forum_thread_title": "Fórumtéma címe"
     },
     "contexts": {
       "mentoring_request": "Mentorálási kérés a(z) %{track} kurzuson: %{exercise}",
       "first_reply": "Első válasz %{student} mentorálási kérésére a(z) %{track} kurzuson: %{exercise}",
       "mentoring_post": "Mentorálási bejegyzés %{recipient} részére a(z) %{track} kurzuson: %{exercise}",
       "solution_comment": "Megjegyzés %{owner} megoldásához a(z) %{track} kurzushoz: %{exercise}",
-      "forum_post": "Fórumbejegyzés a(z) „%{title}” témában"
+      "forum_post": "Fórumbejegyzés a(z) „%{title}” témában",
+      "forum_thread_title": "A(z) „%{title}” fórumtéma új címe"
     },
     "actions": {
       "none": "Korlátozások feloldva",
@@ -4869,7 +4872,9 @@
       "content_flagged": "Bejegyzés megjelölve",
       "content_approved": "Bejegyzés jóváhagyva",
       "content_rejected": "Bejegyzés elutasítva",
-      "dismissed": "Jelentés figyelmen kívül hagyva"
+      "dismissed": "Jelentés figyelmen kívül hagyva",
+      "edit_approved": "Jóváhagyott egy szerkesztést",
+      "edit_rejected": "Elutasított egy szerkesztést"
     },
     "messages": {
       "domain_blocked": "%{domain} mostantól le van tiltva.",
@@ -4879,7 +4884,9 @@
       "item_dismissed": "Figyelmen kívül hagytad azt az elemet.",
       "user_approved": "%{handle} jóváhagyva.",
       "user_disabled": "%{handle} mostantól le van tiltva.",
-      "user_reversed": "%{handle} újra normál állapotban van."
+      "user_reversed": "%{handle} újra normál állapotban van.",
+      "edit_approved": "Jóváhagyta a szerkesztést.",
+      "edit_rejected": "Elutasította a szerkesztést, és visszaállította az eredeti tartalmat."
     }
   }
 }

@@ -3633,7 +3633,13 @@
     "rejectConsequence.hidden": "Só a equipa a vai ver.",
     "rejectConsequence.deleted": "Vai ser eliminada. Não há como voltar atrás.",
     "rejectConsequence.openingPostCleared": "Esta é a publicação inicial. As respostas vão manter-se e vai aparecer «Esta publicação foi eliminada». Não há como voltar atrás.",
-    "rejectConsequence.threadDeleted": "Ninguém respondeu a esta publicação inicial, por isso o tópico inteiro vai ser eliminado. Não há como voltar atrás."
+    "rejectConsequence.threadDeleted": "Ninguém respondeu a esta publicação inicial, por isso o tópico inteiro vai ser eliminado. Não há como voltar atrás.",
+    "approveTitle": "Aprovar título",
+    "rejectEditedTitle": "Rejeitar título",
+    "rejectEditedTitleQuestion": "Rejeitar este título?",
+    "oldTitle": "Título anterior",
+    "newTitle": "Novo título",
+    "rejectConsequence.titleRestored": "O tópico volta ao título anterior, «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Nenhuma publicação precisa de ser verificada.",
@@ -3738,5 +3744,15 @@
     "changedThreads_other": "{{formattedCount}} tópicos novos ou atualizados",
     "listChanged": "A lista foi alterada",
     "show": "Mostrar"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Editar título",
+    "title": "Editar o título",
+    "description": "Altera o título deste tópico.",
+    "titleLabel": "Título",
+    "tooShort": "Dá ao teu tópico um título com pelo menos {{count}} carateres.",
+    "save": "Guardar",
+    "saved": "Título guardado.",
+    "saveFailed": "Não foi possível guardar. Tenta novamente."
   }
 }

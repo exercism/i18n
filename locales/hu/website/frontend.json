@@ -3349,7 +3349,13 @@
     "rejectConsequence.hidden": "Csak a csapat látja.",
     "rejectConsequence.deleted": "Törlődik. Ezt nem lehet visszavonni.",
     "rejectConsequence.openingPostCleared": "Ez a nyitóbejegyzés. A válaszok megmaradnak, és a helyén ez áll majd: „Ezt a bejegyzést törölték”. Ezt nem lehet visszavonni.",
-    "rejectConsequence.threadDeleted": "Erre a nyitóbejegyzésre még senki nem válaszolt, ezért a teljes téma törlődik. Ezt nem lehet visszavonni."
+    "rejectConsequence.threadDeleted": "Erre a nyitóbejegyzésre még senki nem válaszolt, ezért a teljes téma törlődik. Ezt nem lehet visszavonni.",
+    "approveTitle": "Cím jóváhagyása",
+    "rejectEditedTitle": "Cím elutasítása",
+    "rejectEditedTitleQuestion": "Elutasítod ezt a címet?",
+    "oldTitle": "Régi cím",
+    "newTitle": "Új cím",
+    "rejectConsequence.titleRestored": "A téma visszaáll a régi címére: „{{title}}”."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Nincs ellenőrzésre váró hozzászólás.",
@@ -3668,5 +3674,15 @@
     "changedThreads_other": "{{formattedCount}} új vagy frissített téma",
     "listChanged": "A lista megváltozott",
     "show": "Megjelenítés"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Cím szerkesztése",
+    "title": "A cím szerkesztése",
+    "description": "Módosítsd a téma címét.",
+    "titleLabel": "Cím",
+    "tooShort": "Adj a témádnak legalább {{count}} karakterből álló címet.",
+    "save": "Mentés",
+    "saved": "A cím elmentve.",
+    "saveFailed": "Nem sikerült elmenteni. Próbáld újra."
   }
 }

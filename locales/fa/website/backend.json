@@ -112,7 +112,8 @@
       "conversation_message_not_own": "فقط می‌توانید پیام‌های خودتان را تغییر دهید.",
       "conversation_preview_too_long": "این پیام برای پیش‌نمایش بیش از حد طولانی است.",
       "forum_unwatch_token_invalid": "این پیوند لغو دنبال‌کردن معتبر نیست.",
-      "invalid_renderer": "این نمایش‌دهنده‌ی Markdown شناخته نمی‌شود"
+      "invalid_renderer": "این نمایش‌دهنده‌ی Markdown شناخته نمی‌شود",
+      "forum_thread_title_not_editable": "فقط می‌توانید عنوان موضوع‌های خودتان را ویرایش کنید."
     }
   },
   "jiki": {
@@ -4853,14 +4854,16 @@
       "mentoring_request": "درخواست منتورینگ",
       "mentoring_post": "پست منتورینگ",
       "solution_comment": "نظر راه‌حل",
-      "forum_post": "پست انجمن"
+      "forum_post": "پست انجمن",
+      "forum_thread_title": "عنوان موضوع انجمن"
     },
     "contexts": {
       "mentoring_request": "درخواست منتورینگ در %{track}: %{exercise}",
       "first_reply": "اولین پاسخ به درخواست منتورینگ %{student} در %{track}: %{exercise}",
       "mentoring_post": "پست منتورینگ برای %{recipient} در %{track}: %{exercise}",
       "solution_comment": "نظر درباره‌ی راه‌حل %{owner} برای %{track}: %{exercise}",
-      "forum_post": "پست انجمن در «%{title}»"
+      "forum_post": "پست انجمن در «%{title}»",
+      "forum_thread_title": "عنوان جدید موضوع انجمن «%{title}»"
     },
     "actions": {
       "none": "محدودیت‌ها برداشته شد",
@@ -4870,7 +4873,9 @@
       "content_flagged": "علامت‌گذاری یک پست",
       "content_approved": "تأیید یک پست",
       "content_rejected": "رد یک پست",
-      "dismissed": "نادیده گرفتن یک گزارش"
+      "dismissed": "نادیده گرفتن یک گزارش",
+      "edit_approved": "ویرایش تأیید شد",
+      "edit_rejected": "ویرایش رد شد"
     },
     "messages": {
       "domain_blocked": "%{domain} اکنون مسدود است.",
@@ -4880,7 +4885,9 @@
       "item_dismissed": "آن مورد نادیده گرفته شد.",
       "user_approved": "%{handle} تأیید شد.",
       "user_disabled": "%{handle} اکنون غیرفعال است.",
-      "user_reversed": "%{handle} به وضعیت عادی برگشته است."
+      "user_reversed": "%{handle} به وضعیت عادی برگشته است.",
+      "edit_approved": "آن ویرایش تأیید شد.",
+      "edit_rejected": "آن ویرایش رد شد و آنچه جایگزینش شده بود بازگردانده شد."
     }
   }
 }

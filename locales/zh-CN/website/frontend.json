@@ -3461,7 +3461,13 @@
     "rejectConsequence.hidden": "只有工作人员能看到。",
     "rejectConsequence.deleted": "它将被删除，且无法撤销。",
     "rejectConsequence.openingPostCleared": "这是主题帖。回复会保留，并显示“此帖已被删除”。此操作无法撤销。",
-    "rejectConsequence.threadDeleted": "没有其他人回复这个主题帖，因此整个主题都会被删除。此操作无法撤销。"
+    "rejectConsequence.threadDeleted": "没有其他人回复这个主题帖，因此整个主题都会被删除。此操作无法撤销。",
+    "approveTitle": "批准标题",
+    "rejectEditedTitle": "拒绝标题",
+    "rejectEditedTitleQuestion": "拒绝这个标题？",
+    "oldTitle": "旧标题",
+    "newTitle": "新标题",
+    "rejectConsequence.titleRestored": "帖子将恢复为旧标题“{{title}}”。"
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "没有需要审核的帖子。",
@@ -3560,5 +3566,15 @@
     "changedThreads_other": "{{formattedCount}} 个新发布或更新的主题帖",
     "listChanged": "列表已发生变化",
     "show": "显示"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "编辑标题",
+    "title": "编辑标题",
+    "description": "更改这个帖子的标题。",
+    "titleLabel": "标题",
+    "tooShort": "给帖子起个标题，至少要有 {{count}} 个字符。",
+    "save": "保存",
+    "saved": "标题已保存。",
+    "saveFailed": "保存失败，请重试。"
   }
 }

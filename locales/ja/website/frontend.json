@@ -3504,7 +3504,13 @@
     "rejectConsequence.hidden": "スタッフだけが見ることができます。",
     "rejectConsequence.deleted": "削除されます。元に戻すことはできません。",
     "rejectConsequence.openingPostCleared": "これは最初の投稿です。返信は残りますが、この投稿には「この投稿は削除されました」と表示されます。元に戻すことはできません。",
-    "rejectConsequence.threadDeleted": "この最初の投稿には誰も返信していないため、スレッド全体が削除されます。元に戻すことはできません。"
+    "rejectConsequence.threadDeleted": "この最初の投稿には誰も返信していないため、スレッド全体が削除されます。元に戻すことはできません。",
+    "approveTitle": "タイトルを承認",
+    "rejectEditedTitle": "タイトルを却下",
+    "rejectEditedTitleQuestion": "このタイトルを却下しますか？",
+    "oldTitle": "変更前のタイトル",
+    "newTitle": "変更後のタイトル",
+    "rejectConsequence.titleRestored": "スレッドのタイトルは元の「{{title}}」に戻ります。"
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "確認が必要な投稿はありません。",
@@ -3560,5 +3566,15 @@
     "changedThreads_other": "新規または更新されたスレッドが{{formattedCount}}件",
     "listChanged": "リストが変更されました",
     "show": "表示"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "タイトルを編集",
+    "title": "タイトルを編集する",
+    "description": "このスレッドのタイトルを変更します。",
+    "titleLabel": "タイトル",
+    "tooShort": "スレッドのタイトルは{{count}}文字以上にしてください。",
+    "save": "保存",
+    "saved": "タイトルを保存しました。",
+    "saveFailed": "保存できませんでした。もう一度お試しください。"
   }
 }

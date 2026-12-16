@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Você só pode alterar suas próprias mensagens.",
       "conversation_preview_too_long": "Esta mensagem é longa demais para ser pré-visualizada.",
       "forum_unwatch_token_invalid": "Este link para deixar de acompanhar não é válido.",
-      "invalid_renderer": "Este renderizador de Markdown não é reconhecido"
+      "invalid_renderer": "Este renderizador de Markdown não é reconhecido",
+      "forum_thread_title_not_editable": "Você só pode editar os títulos dos seus próprios tópicos."
     }
   },
   "components": {
@@ -4924,14 +4925,16 @@
       "mentoring_request": "Pedido de mentoria",
       "mentoring_post": "Post de mentoria",
       "solution_comment": "Comentário na solução",
-      "forum_post": "Post no fórum"
+      "forum_post": "Post no fórum",
+      "forum_thread_title": "Título do tópico do fórum"
     },
     "contexts": {
       "mentoring_request": "Pedido de mentoria em %{track}: %{exercise}",
       "first_reply": "Primeira resposta ao pedido de mentoria de %{student} em %{track}: %{exercise}",
       "mentoring_post": "Post de mentoria para %{recipient} em %{track}: %{exercise}",
       "solution_comment": "Comentário na solução de %{owner} para %{track}: %{exercise}",
-      "forum_post": "Post no fórum em “%{title}”"
+      "forum_post": "Post no fórum em “%{title}”",
+      "forum_thread_title": "Novo título do tópico do fórum “%{title}”"
     },
     "actions": {
       "none": "Restrições removidas",
@@ -4941,7 +4944,9 @@
       "content_flagged": "Sinalizou um post",
       "content_approved": "Aprovou um post",
       "content_rejected": "Rejeitou um post",
-      "dismissed": "Descartou uma denúncia"
+      "dismissed": "Descartou uma denúncia",
+      "edit_approved": "Aprovou uma edição",
+      "edit_rejected": "Rejeitou uma edição"
     },
     "messages": {
       "domain_blocked": "%{domain} agora está bloqueado.",
@@ -4951,7 +4956,9 @@
       "item_dismissed": "Descartou esse item.",
       "user_approved": "A conta %{handle} foi aprovada.",
       "user_disabled": "A conta %{handle} agora está desativada.",
-      "user_reversed": "A conta %{handle} voltou ao normal."
+      "user_reversed": "A conta %{handle} voltou ao normal.",
+      "edit_approved": "Essa edição foi aprovada.",
+      "edit_rejected": "Essa edição foi rejeitada, e o conteúdo que ela substituiu foi restaurado."
     }
   }
 }

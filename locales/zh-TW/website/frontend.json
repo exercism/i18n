@@ -3504,7 +3504,13 @@
     "rejectConsequence.hidden": "只有工作人員看得到。",
     "rejectConsequence.deleted": "這則貼文將被刪除，且無法復原。",
     "rejectConsequence.openingPostCleared": "這是首篇貼文。回覆會保留，並顯示「這則貼文已被刪除」。此操作無法復原。",
-    "rejectConsequence.threadDeleted": "沒有其他人回覆這篇首篇貼文，因此整個討論串將被刪除。此操作無法復原。"
+    "rejectConsequence.threadDeleted": "沒有其他人回覆這篇首篇貼文，因此整個討論串將被刪除。此操作無法復原。",
+    "approveTitle": "核准標題",
+    "rejectEditedTitle": "拒絕標題",
+    "rejectEditedTitleQuestion": "要拒絕這個標題嗎？",
+    "oldTitle": "舊標題",
+    "newTitle": "新標題",
+    "rejectConsequence.titleRestored": "這則討論串會恢復成舊標題「{{title}}」。"
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "沒有需要檢查的貼文。",
@@ -3560,5 +3566,15 @@
     "changedThreads_other": "{{formattedCount}} 個新增或更新的討論串",
     "listChanged": "清單已更新",
     "show": "顯示"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "編輯標題",
+    "title": "編輯標題",
+    "description": "變更這則討論串的標題。",
+    "titleLabel": "標題",
+    "tooShort": "請為你的討論串設定至少 {{count}} 個字元的標題。",
+    "save": "儲存",
+    "saved": "標題已儲存。",
+    "saveFailed": "我們無法儲存。請再試一次。"
   }
 }

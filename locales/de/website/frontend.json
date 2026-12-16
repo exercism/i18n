@@ -2898,7 +2898,13 @@
     "rejectConsequence.hidden": "Nur das Team kann den Beitrag sehen.",
     "rejectConsequence.deleted": "Der Beitrag wird gelöscht. Das lässt sich nicht rückgängig machen.",
     "rejectConsequence.openingPostCleared": "Das ist der erste Beitrag. Die Antworten bleiben erhalten, und es wird „Dieser Beitrag wurde gelöscht“ angezeigt. Das lässt sich nicht rückgängig machen.",
-    "rejectConsequence.threadDeleted": "Niemand sonst hat auf diesen ersten Beitrag geantwortet, also wird der ganze Thread gelöscht. Das lässt sich nicht rückgängig machen."
+    "rejectConsequence.threadDeleted": "Niemand sonst hat auf diesen ersten Beitrag geantwortet, also wird der ganze Thread gelöscht. Das lässt sich nicht rückgängig machen.",
+    "approveTitle": "Titel genehmigen",
+    "rejectEditedTitle": "Titel ablehnen",
+    "rejectEditedTitleQuestion": "Diesen Titel ablehnen?",
+    "oldTitle": "Alter Titel",
+    "newTitle": "Neuer Titel",
+    "rejectConsequence.titleRestored": "Der Thread erhält wieder seinen alten Titel „{{title}}“."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Keine Beiträge zu prüfen.",
@@ -3649,5 +3655,15 @@
     "changedThreads_other": "{{formattedCount}} neue oder aktualisierte Threads",
     "listChanged": "Die Liste hat sich geändert",
     "show": "Anzeigen"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Titel bearbeiten",
+    "title": "Titel bearbeiten",
+    "description": "Ändere den Titel dieses Threads.",
+    "titleLabel": "Titel",
+    "tooShort": "Gib deinem Thread einen Titel mit mindestens {{count}} Zeichen.",
+    "save": "Speichern",
+    "saved": "Titel gespeichert.",
+    "saveFailed": "Wir konnten das nicht speichern. Bitte versuch es noch einmal."
   }
 }

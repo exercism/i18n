@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Du kannst nur deine eigenen Nachrichten ändern.",
       "conversation_preview_too_long": "Diese Nachricht ist zu lang für die Vorschau.",
       "forum_unwatch_token_invalid": "Dieser Link zum Beenden der Beobachtung ist ungültig.",
-      "invalid_renderer": "Dieser Markdown-Renderer wird nicht erkannt"
+      "invalid_renderer": "Dieser Markdown-Renderer wird nicht erkannt",
+      "forum_thread_title_not_editable": "Du kannst nur die Titel deiner eigenen Threads bearbeiten."
     }
   },
   "devise": {
@@ -4853,14 +4854,16 @@
       "mentoring_request": "Mentoring-Anfrage",
       "mentoring_post": "Mentoring-Beitrag",
       "solution_comment": "Lösungskommentar",
-      "forum_post": "Forumsbeitrag"
+      "forum_post": "Forumsbeitrag",
+      "forum_thread_title": "Titel des Forumsthreads"
     },
     "contexts": {
       "mentoring_request": "Mentoring-Anfrage in %{track}: %{exercise}",
       "first_reply": "Erste Antwort auf die Mentoring-Anfrage von %{student} in %{track}: %{exercise}",
       "mentoring_post": "Mentoring-Beitrag für %{recipient} in %{track}: %{exercise}",
       "solution_comment": "Kommentar zur Lösung von %{owner} in %{track}: %{exercise}",
-      "forum_post": "Forumsbeitrag in „%{title}“"
+      "forum_post": "Forumsbeitrag in „%{title}“",
+      "forum_thread_title": "Neuer Titel des Forumsthreads „%{title}“"
     },
     "actions": {
       "none": "Einschränkungen aufgehoben",
@@ -4870,7 +4873,9 @@
       "content_flagged": "Beitrag markiert",
       "content_approved": "Beitrag genehmigt",
       "content_rejected": "Beitrag abgelehnt",
-      "dismissed": "Meldung verworfen"
+      "dismissed": "Meldung verworfen",
+      "edit_approved": "Bearbeitung genehmigt",
+      "edit_rejected": "Bearbeitung abgelehnt"
     },
     "messages": {
       "domain_blocked": "%{domain} ist jetzt blockiert.",
@@ -4880,7 +4885,9 @@
       "item_dismissed": "Der Eintrag wurde verworfen.",
       "user_approved": "%{handle} ist jetzt freigegeben.",
       "user_disabled": "%{handle} ist jetzt deaktiviert.",
-      "user_reversed": "%{handle} ist wieder wie zuvor aktiv."
+      "user_reversed": "%{handle} ist wieder wie zuvor aktiv.",
+      "edit_approved": "Die Bearbeitung wurde genehmigt.",
+      "edit_rejected": "Die Bearbeitung wurde abgelehnt und der vorherige Inhalt wiederhergestellt."
     }
   }
 }

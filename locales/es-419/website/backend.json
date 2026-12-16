@@ -112,7 +112,8 @@
       "conversation_message_not_own": "Solo puedes cambiar tus propios mensajes.",
       "conversation_preview_too_long": "Este mensaje es demasiado largo para previsualizar.",
       "forum_unwatch_token_invalid": "Este enlace para dejar de seguir no es válido.",
-      "invalid_renderer": "No se reconoce este renderizador de Markdown"
+      "invalid_renderer": "No se reconoce este renderizador de Markdown",
+      "forum_thread_title_not_editable": "Solo puedes editar los títulos de tus propios hilos."
     }
   },
   "components": {
@@ -4924,14 +4925,16 @@
       "mentoring_request": "Solicitud de mentoría",
       "mentoring_post": "Publicación de mentoría",
       "solution_comment": "Comentario de solución",
-      "forum_post": "Publicación del foro"
+      "forum_post": "Publicación del foro",
+      "forum_thread_title": "Título del hilo del foro"
     },
     "contexts": {
       "mentoring_request": "Solicitud de mentoría en %{track}: %{exercise}",
       "first_reply": "Primera respuesta a la solicitud de mentoría de %{student} en %{track}: %{exercise}",
       "mentoring_post": "Publicación de mentoría para %{recipient} en %{track}: %{exercise}",
       "solution_comment": "Comentario en la solución de %{owner} a %{track}: %{exercise}",
-      "forum_post": "Publicación del foro en «%{title}»"
+      "forum_post": "Publicación del foro en «%{title}»",
+      "forum_thread_title": "Nuevo título del hilo del foro «%{title}»"
     },
     "actions": {
       "none": "Restricciones eliminadas",
@@ -4941,7 +4944,9 @@
       "content_flagged": "Publicación marcada",
       "content_approved": "Publicación aprobada",
       "content_rejected": "Publicación rechazada",
-      "dismissed": "Reporte descartado"
+      "dismissed": "Reporte descartado",
+      "edit_approved": "Aprobó una edición",
+      "edit_rejected": "Rechazó una edición"
     },
     "messages": {
       "domain_blocked": "El dominio %{domain} ahora está bloqueado.",
@@ -4951,7 +4956,9 @@
       "item_dismissed": "Se descartó ese elemento.",
       "user_approved": "El usuario %{handle} está aprobado.",
       "user_disabled": "El usuario %{handle} ahora está deshabilitado.",
-      "user_reversed": "El usuario %{handle} volvió a la normalidad."
+      "user_reversed": "El usuario %{handle} volvió a la normalidad.",
+      "edit_approved": "Aprobaste esa edición.",
+      "edit_rejected": "Rechazaste esa edición y volviste a poner lo que había reemplazado."
     }
   }
 }

@@ -3429,7 +3429,13 @@
     "rejectConsequence.hidden": "Lo vedrà solo lo staff.",
     "rejectConsequence.deleted": "Sarà eliminato. L'operazione non può essere annullata.",
     "rejectConsequence.openingPostCleared": "Questo è il post di apertura. Le risposte resteranno e comparirà la scritta «Questo post è stato eliminato». L'operazione non può essere annullata.",
-    "rejectConsequence.threadDeleted": "Nessun altro ha risposto a questo post di apertura, quindi l'intera discussione sarà eliminata. L'operazione non può essere annullata."
+    "rejectConsequence.threadDeleted": "Nessun altro ha risposto a questo post di apertura, quindi l'intera discussione sarà eliminata. L'operazione non può essere annullata.",
+    "approveTitle": "Approva titolo",
+    "rejectEditedTitle": "Rifiuta titolo",
+    "rejectEditedTitleQuestion": "Rifiutare questo titolo?",
+    "oldTitle": "Titolo precedente",
+    "newTitle": "Nuovo titolo",
+    "rejectConsequence.titleRestored": "La discussione tornerà al titolo precedente, «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "Nessun post da controllare.",
@@ -3738,5 +3744,15 @@
     "changedThreads_other": "{{formattedCount}} discussioni nuove o aggiornate",
     "listChanged": "L'elenco è cambiato",
     "show": "Mostra"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "Modifica titolo",
+    "title": "Modifica il titolo",
+    "description": "Cambia il titolo di questa discussione.",
+    "titleLabel": "Titolo",
+    "tooShort": "Dai un titolo alla discussione con almeno {{count}} caratteri.",
+    "save": "Salva",
+    "saved": "Titolo salvato.",
+    "saveFailed": "Non siamo riusciti a salvare. Riprova."
   }
 }

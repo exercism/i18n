@@ -3816,7 +3816,13 @@
     "rejectConsequence.hidden": "لن يراها إلا فريق العمل.",
     "rejectConsequence.deleted": "ستُحذف المشاركة. لا يمكن التراجع عن ذلك.",
     "rejectConsequence.openingPostCleared": "هذه هي المشاركة الافتتاحية. ستبقى الردود، وستظهر عبارة “حُذفت هذه المشاركة”. لا يمكن التراجع عن ذلك.",
-    "rejectConsequence.threadDeleted": "لم يردّ أحد على هذه المشاركة الافتتاحية، لذا سيُحذف الموضوع بأكمله. لا يمكن التراجع عن ذلك."
+    "rejectConsequence.threadDeleted": "لم يردّ أحد على هذه المشاركة الافتتاحية، لذا سيُحذف الموضوع بأكمله. لا يمكن التراجع عن ذلك.",
+    "approveTitle": "الموافقة على العنوان",
+    "rejectEditedTitle": "رفض العنوان",
+    "rejectEditedTitleQuestion": "هل تريد رفض هذا العنوان؟",
+    "oldTitle": "العنوان القديم",
+    "newTitle": "العنوان الجديد",
+    "rejectConsequence.titleRestored": "ستعود المناقشة إلى عنوانها القديم، «{{title}}»."
   },
   "components/moderation/Queue.tsx": {
     "empty.post": "لا توجد مشاركات تحتاج إلى مراجعة.",
@@ -4005,5 +4011,15 @@
     "changedThreads_other": "{{formattedCount}} موضوع جديد أو محدّث",
     "listChanged": "تغيّرت القائمة",
     "show": "عرض"
+  },
+  "components/forum/thread/EditTitleButton.tsx": {
+    "editTitle": "تعديل العنوان",
+    "title": "عدّل العنوان",
+    "description": "غيّر عنوان هذه المناقشة.",
+    "titleLabel": "العنوان",
+    "tooShort": "اجعل عنوان مناقشتك يتكوّن من {{count}} حرفًا على الأقل.",
+    "save": "حفظ",
+    "saved": "تم حفظ العنوان.",
+    "saveFailed": "تعذّر حفظ ذلك. يُرجى المحاولة مرة أخرى."
   }
 }
