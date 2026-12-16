@@ -1588,7 +1588,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "الإعدادات",
     "settings.editorConfigurationLabel": "مجموعة من أزرار الاختيار لضبط محرر الكود في Exercism",
-    "keyboardShortcuts": "اختصارات لوحة المفاتيح"
+    "keyboardShortcuts": "اختصارات لوحة المفاتيح",
+    "settings.manageVimrc": "يمكنك <0>إدارة ملف vimrc مخصص</0>",
+    "settings.manageVimrcKeyboardHint": "اضغط Enter على هذا الصف لإدارة ملف vimrc الخاص بك.",
+    "vimrc.title": "ملف vimrc الخاص بك",
+    "vimrc.instructions": "أضف تعيينات المفاتيح، واحدًا في كل سطر، باستخدام map أو noremap أو unmap وصيغها n و v و x و o و i. يتم تخطي الأسطر الأخرى.",
+    "vimrc.skipped": "سيتم تخطي هذه الأسطر:",
+    "vimrc.line": "السطر {{number}}:",
+    "vimrc.save": "حفظ",
+    "vimrc.cancel": "إلغاء"
   },
   "components/journey/solutions-list": {
     "testsStatusSelect.errored": "خطأ",

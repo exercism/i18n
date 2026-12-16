@@ -694,7 +694,15 @@
     "settings.tabMode": "Tab-Modus",
     "settings.light": "Hell",
     "settings.dark": "Dunkel",
-    "settings.default": "Standard"
+    "settings.default": "Standard",
+    "settings.manageVimrc": "Du kannst <0>eine eigene vimrc-Datei verwalten</0>",
+    "settings.manageVimrcKeyboardHint": "Drück die Eingabetaste auf dieser Zeile, um deine vimrc-Datei zu verwalten.",
+    "vimrc.title": "Deine vimrc",
+    "vimrc.instructions": "Füge Tastenbelegungen hinzu, eine pro Zeile, mit map, noremap oder unmap und deren Formen n, v, x, o und i. Andere Zeilen werden übersprungen.",
+    "vimrc.skipped": "Diese Zeilen werden übersprungen:",
+    "vimrc.line": "Zeile {{number}}:",
+    "vimrc.save": "Speichern",
+    "vimrc.cancel": "Abbrechen"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Bist du sicher, dass du diese Datei löschen möchtest?",

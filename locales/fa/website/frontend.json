@@ -436,7 +436,15 @@
     "settings.tabMode": "حالت Tab",
     "settings.light": "روشن",
     "settings.dark": "تیره",
-    "settings.default": "پیش‌فرض"
+    "settings.default": "پیش‌فرض",
+    "settings.manageVimrc": "می‌توانید <0>یک فایل vimrc سفارشی را مدیریت کنید</0>",
+    "settings.manageVimrcKeyboardHint": "برای مدیریت فایل vimrc خود، روی این ردیف کلید Enter را فشار دهید.",
+    "vimrc.title": "vimrc شما",
+    "vimrc.instructions": "نگاشت‌های کلید را، هر کدام در یک خط، با استفاده از map، noremap یا unmap و شکل‌های n، v، x، o و i آن‌ها اضافه کنید. سایر خط‌ها نادیده گرفته می‌شوند.",
+    "vimrc.skipped": "این خط‌ها نادیده گرفته می‌شوند:",
+    "vimrc.line": "خط {{number}}:",
+    "vimrc.save": "ذخیره",
+    "vimrc.cancel": "لغو"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "آیا مطمئن هستید که می‌خواهید این فایل را حذف کنید؟",

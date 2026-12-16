@@ -1099,7 +1099,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "Налаштування",
     "settings.editorConfigurationLabel": "Радіокнопки для налаштування редактора коду Exercism",
-    "keyboardShortcuts": "Клавіатурні скорочення"
+    "keyboardShortcuts": "Клавіатурні скорочення",
+    "settings.manageVimrc": "Можна <0>керувати власним файлом vimrc</0>",
+    "settings.manageVimrcKeyboardHint": "Натисніть Enter на цьому рядку, щоб керувати файлом vimrc.",
+    "vimrc.title": "Ваш vimrc",
+    "vimrc.instructions": "Додавайте привʼязки клавіш, по одній на рядок, використовуючи map, noremap або unmap та їхні форми n, v, x, o й i. Інші рядки буде пропущено.",
+    "vimrc.skipped": "Ці рядки буде пропущено:",
+    "vimrc.line": "Рядок {{number}}:",
+    "vimrc.save": "Зберегти",
+    "vimrc.cancel": "Скасувати"
   },
   "components/student/iterations-list": {
     "analysisInformation.passingTestsNeeded": "Щоб наші системи могли проаналізувати код, тести мають проходити успішно.",

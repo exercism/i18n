@@ -377,7 +377,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "设置",
     "settings.editorConfigurationLabel": "一组用于配置 Exercism 代码编辑器的单选按钮",
-    "keyboardShortcuts": "键盘快捷键"
+    "keyboardShortcuts": "键盘快捷键",
+    "settings.manageVimrc": "你可以<0>管理自定义 vimrc 文件</0>",
+    "settings.manageVimrcKeyboardHint": "在这一行按 Enter 即可管理你的 vimrc 文件。",
+    "vimrc.title": "你的 vimrc",
+    "vimrc.instructions": "每行添加一个按键映射，使用 map、noremap 或 unmap 及其 n、v、x、o、i 形式。其他行会被跳过。",
+    "vimrc.skipped": "以下行将被跳过：",
+    "vimrc.line": "第 {{number}} 行：",
+    "vimrc.save": "保存",
+    "vimrc.cancel": "取消"
   },
   "components/dropdowns/track-menu": {
     "leaveTrackModal.leaveResetTrackForm.cancel": "取消",

@@ -1498,7 +1498,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "Ρυθμίσεις",
     "settings.editorConfigurationLabel": "Μια σειρά από κουμπιά επιλογής για τη ρύθμιση του επεξεργαστή κώδικα του Exercism",
-    "keyboardShortcuts": "Συντομεύσεις πληκτρολογίου"
+    "keyboardShortcuts": "Συντομεύσεις πληκτρολογίου",
+    "settings.manageVimrc": "Μπορείς να <0>διαχειριστείς ένα προσαρμοσμένο αρχείο vimrc</0>",
+    "settings.manageVimrcKeyboardHint": "Πάτα Enter σε αυτή τη γραμμή για να διαχειριστείς το αρχείο vimrc σου.",
+    "vimrc.title": "Το vimrc σου",
+    "vimrc.instructions": "Πρόσθεσε αντιστοιχίσεις πλήκτρων, μία ανά γραμμή, χρησιμοποιώντας map, noremap ή unmap και τις μορφές τους n, v, x, o και i. Οι άλλες γραμμές παραλείπονται.",
+    "vimrc.skipped": "Αυτές οι γραμμές θα παραλειφθούν:",
+    "vimrc.line": "Γραμμή {{number}}:",
+    "vimrc.save": "Αποθήκευση",
+    "vimrc.cancel": "Ακύρωση"
   },
   "components/donations": {
     "stripeForm.defaultError": "Δεν ήταν δυνατή η ανάκτηση των πληροφοριών συνδρομής",

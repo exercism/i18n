@@ -1302,7 +1302,15 @@
     "settings.tabMode": "Modalità tab",
     "settings.light": "Chiaro",
     "settings.dark": "Scuro",
-    "settings.default": "Predefinito"
+    "settings.default": "Predefinito",
+    "settings.manageVimrc": "Puoi <0>gestire un file vimrc personalizzato</0>",
+    "settings.manageVimrcKeyboardHint": "Premi Invio su questa riga per gestire il tuo file vimrc.",
+    "vimrc.title": "Il tuo vimrc",
+    "vimrc.instructions": "Aggiungi mappature di tasti, una per riga, usando map, noremap o unmap e le relative forme n, v, x, o e i. Le altre righe vengono ignorate.",
+    "vimrc.skipped": "Queste righe verranno ignorate:",
+    "vimrc.line": "Riga {{number}}:",
+    "vimrc.save": "Salva",
+    "vimrc.cancel": "Annulla"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Vuoi davvero eliminare questo file?",

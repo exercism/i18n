@@ -1506,7 +1506,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "Configurações",
     "settings.editorConfigurationLabel": "Uma série de botões de opção para configurar o editor de código do Exercism",
-    "keyboardShortcuts": "Atalhos de teclado"
+    "keyboardShortcuts": "Atalhos de teclado",
+    "settings.manageVimrc": "Você pode <0>gerenciar um arquivo vimrc personalizado</0>",
+    "settings.manageVimrcKeyboardHint": "Pressione Enter nesta linha para gerenciar seu arquivo vimrc.",
+    "vimrc.title": "Seu vimrc",
+    "vimrc.instructions": "Adicione mapeamentos de teclas, um por linha, usando map, noremap ou unmap e suas formas n, v, x, o e i. Outras linhas serão ignoradas.",
+    "vimrc.skipped": "Estas linhas serão ignoradas:",
+    "vimrc.line": "Linha {{number}}:",
+    "vimrc.save": "Salvar",
+    "vimrc.cancel": "Cancelar"
   },
   "components/modals/TaskHintsModal.tsx": {
     "taskHintsModal.hintsAndTips": "Dicas e sugestões"

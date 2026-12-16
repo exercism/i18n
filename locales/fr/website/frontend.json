@@ -1127,7 +1127,15 @@
     "settings.tabMode": "Mode tabulation",
     "settings.light": "Clair",
     "settings.dark": "Sombre",
-    "settings.default": "Par défaut"
+    "settings.default": "Par défaut",
+    "settings.manageVimrc": "Tu peux <0>gérer un fichier vimrc personnalisé</0>",
+    "settings.manageVimrcKeyboardHint": "Appuie sur Entrée sur cette ligne pour gérer ton fichier vimrc.",
+    "vimrc.title": "Ton vimrc",
+    "vimrc.instructions": "Ajoute des mappages de touches, un par ligne, avec map, noremap ou unmap ainsi que leurs variantes n, v, x, o et i. Les autres lignes sont ignorées.",
+    "vimrc.skipped": "Ces lignes seront ignorées :",
+    "vimrc.line": "Ligne {{number}} :",
+    "vimrc.save": "Enregistrer",
+    "vimrc.cancel": "Annuler"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Tu es sûr de vouloir supprimer ce fichier ?",

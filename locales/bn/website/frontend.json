@@ -1124,7 +1124,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "সেটিংস",
     "settings.editorConfigurationLabel": "Exercism-এর কোড এডিটর কনফিগার করার জন্য একগুচ্ছ রেডিও বাটন",
-    "keyboardShortcuts": "কীবোর্ড শর্টকাট"
+    "keyboardShortcuts": "কীবোর্ড শর্টকাট",
+    "settings.manageVimrc": "আপনি একটি কাস্টম vimrc ফাইল <0>ম্যানেজ করতে পারেন</0>",
+    "settings.manageVimrcKeyboardHint": "আপনার vimrc ফাইল ম্যানেজ করতে এই সারিতে Enter চাপুন।",
+    "vimrc.title": "আপনার vimrc",
+    "vimrc.instructions": "map, noremap বা unmap এবং এদের n, v, x, o ও i রূপ ব্যবহার করে প্রতি লাইনে একটি করে কী ম্যাপিং যোগ করুন। অন্য লাইনগুলো এড়িয়ে যাওয়া হবে।",
+    "vimrc.skipped": "এই লাইনগুলো এড়িয়ে যাওয়া হবে:",
+    "vimrc.line": "লাইন {{number}}:",
+    "vimrc.save": "সেভ করুন",
+    "vimrc.cancel": "বাতিল করুন"
   },
   "components/student/iterations-list": {
     "deleteIterationModal.unableToDeleteIteration": "ইটারেশন ডিলিট করা যাচ্ছে না",

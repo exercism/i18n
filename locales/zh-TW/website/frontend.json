@@ -1091,7 +1091,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "設定",
     "settings.editorConfigurationLabel": "一系列選項按鈕，用來設定 Exercism 的程式碼編輯器",
-    "keyboardShortcuts": "鍵盤快速鍵"
+    "keyboardShortcuts": "鍵盤快速鍵",
+    "settings.manageVimrc": "你可以<0>管理自訂的 vimrc 檔案</0>",
+    "settings.manageVimrcKeyboardHint": "在這一行按下 Enter 鍵即可管理你的 vimrc 檔案。",
+    "vimrc.title": "你的 vimrc",
+    "vimrc.instructions": "新增按鍵對應，每行一組，使用 map、noremap 或 unmap，以及它們的 n、v、x、o、i 形式。其他行會被略過。",
+    "vimrc.skipped": "這些行會被略過：",
+    "vimrc.line": "第 {{number}} 行：",
+    "vimrc.save": "儲存",
+    "vimrc.cancel": "取消"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "確定要刪除這個檔案嗎？",

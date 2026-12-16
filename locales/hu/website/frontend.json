@@ -532,7 +532,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "Beállítások",
     "settings.editorConfigurationLabel": "Rádiógombok sora az Exercism kódszerkesztőjének beállításához",
-    "keyboardShortcuts": "Billentyűparancsok"
+    "keyboardShortcuts": "Billentyűparancsok",
+    "settings.manageVimrc": "<0>Kezelhetsz egy saját vimrc fájlt</0>",
+    "settings.manageVimrcKeyboardHint": "A vimrc fájlod kezeléséhez nyomd meg az Entert ezen a soron.",
+    "vimrc.title": "A vimrc fájlod",
+    "vimrc.instructions": "Adj hozzá billentyű-hozzárendeléseket, soronként egyet, a map, noremap vagy unmap, illetve azok n, v, x, o és i formájával. A többi sort kihagyjuk.",
+    "vimrc.skipped": "Ezeket a sorokat kihagyjuk:",
+    "vimrc.line": "{{number}}. sor:",
+    "vimrc.save": "Mentés",
+    "vimrc.cancel": "Mégse"
   },
   "components/journey/overview/mentoring-section": {
     "trackSummary.session_one": "{{count}} mentorálási beszélgetés",

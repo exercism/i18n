@@ -738,7 +738,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "सेटिंग्स",
     "settings.editorConfigurationLabel": "Exercism के कोड एडिटर को कॉन्फिगर करने वाले रेडियो बटनों का समूह",
-    "keyboardShortcuts": "कीबोर्ड शॉर्टकट"
+    "keyboardShortcuts": "कीबोर्ड शॉर्टकट",
+    "settings.manageVimrc": "आप <0>कस्टम vimrc फाइल का प्रबंधन कर</0> सकते हैं",
+    "settings.manageVimrcKeyboardHint": "अपनी vimrc फाइल का प्रबंधन करने के लिए इस पंक्ति पर Enter दबाइए।",
+    "vimrc.title": "आपका vimrc",
+    "vimrc.instructions": "map, noremap या unmap और उनके n, v, x, o और i रूपों का उपयोग करके हर पंक्ति में एक की मैपिंग जोड़िए। बाकी पंक्तियाँ छोड़ दी जाएँगी।",
+    "vimrc.skipped": "ये पंक्तियाँ छोड़ दी जाएँगी:",
+    "vimrc.line": "पंक्ति {{number}}:",
+    "vimrc.save": "सेव करें",
+    "vimrc.cancel": "रद्द करें"
   },
   "components/modals/EnableSolutionCommentsModal.tsx": {
     "enableSolutionCommentsModal.enableCommentsButton": "टिप्पणियाँ चालू करें",

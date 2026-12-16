@@ -1730,7 +1730,15 @@
     "settings.tabMode": "Modo de tabulação",
     "settings.light": "Claro",
     "settings.dark": "Escuro",
-    "settings.default": "Predefinido"
+    "settings.default": "Predefinido",
+    "settings.manageVimrc": "Podes <0>gerir um ficheiro vimrc personalizado</0>",
+    "settings.manageVimrcKeyboardHint": "Prime Enter nesta linha para gerires o teu ficheiro vimrc.",
+    "vimrc.title": "O teu vimrc",
+    "vimrc.instructions": "Adiciona mapeamentos de teclas, um por linha, usando map, noremap ou unmap e as respetivas formas n, v, x, o e i. As outras linhas são ignoradas.",
+    "vimrc.skipped": "Estas linhas serão ignoradas:",
+    "vimrc.line": "Linha {{number}}:",
+    "vimrc.save": "Guardar",
+    "vimrc.cancel": "Cancelar"
   },
   "components/editor/legacy-file-banner": {
     "deleteFileModal.areYouSure": "Tens a certeza de que queres eliminar este ficheiro?",

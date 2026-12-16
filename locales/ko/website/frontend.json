@@ -738,7 +738,15 @@
     "settings.emacs": "Emacs",
     "settings.settings": "설정",
     "settings.editorConfigurationLabel": "Exercism의 코드 에디터를 설정하는 라디오 버튼 모음",
-    "keyboardShortcuts": "키보드 단축키"
+    "keyboardShortcuts": "키보드 단축키",
+    "settings.manageVimrc": "<0>사용자 지정 vimrc 파일을 관리</0>할 수 있어요",
+    "settings.manageVimrcKeyboardHint": "이 행에서 Enter를 누르면 vimrc 파일을 관리할 수 있어요.",
+    "vimrc.title": "내 vimrc",
+    "vimrc.instructions": "map, noremap, unmap과 각각의 n, v, x, o, i 형태를 사용해 한 줄에 하나씩 키 매핑을 추가해요. 다른 줄은 건너뛰어요.",
+    "vimrc.skipped": "다음 줄은 건너뛰어요:",
+    "vimrc.line": "{{number}}번 줄:",
+    "vimrc.save": "저장",
+    "vimrc.cancel": "취소"
   },
   "components/mentoring/discussion/finished-wizard": {
     "favoriteStep.addToFavorites": "즐겨찾기에 추가",
