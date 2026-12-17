@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "Problemi di Programming Practice di J Dalbey",
   "exercise:word-count:name": "Conteggio delle parole",
   "exercise:word-count:blurb": "Data una frase, conta le occorrenze di ogni parola che contiene.",
-  "exercise:word-count:source": "Questo è un classico problema giocattolo, ma ce lo siamo ricordati vedendolo nel Go Tour."
+  "exercise:word-count:source": "Questo è un classico problema giocattolo, ma ce lo siamo ricordati vedendolo nel Go Tour.",
+  "exercise:game-of-life:name": "Il gioco della vita di Conway",
+  "exercise:game-of-life:blurb": "Implementa il gioco della vita di Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

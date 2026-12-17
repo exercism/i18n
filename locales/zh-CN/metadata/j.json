@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J Dalbey 的 Programming Practice 习题",
   "exercise:word-count:name": "单词计数",
   "exercise:word-count:blurb": "给定一个短语，统计其中每个单词出现的次数。",
-  "exercise:word-count:source": "这是一个经典的玩具问题，不过我们是在 Go Tour 中看到它后才想起来的。"
+  "exercise:word-count:source": "这是一个经典的玩具问题，不过我们是在 Go Tour 中看到它后才想起来的。",
+  "exercise:game-of-life:name": "康威生命游戏",
+  "exercise:game-of-life:blurb": "实现康威生命游戏。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

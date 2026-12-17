@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J DalbeyのProgramming Practiceの問題集",
   "exercise:word-count:name": "単語数",
   "exercise:word-count:blurb": "あるフレーズが与えられたとき、そのフレーズに含まれる各単語の出現回数を数えます。",
-  "exercise:word-count:source": "古典的な定番の問題ですが、Go Tourで見かけたことで思い出しました。"
+  "exercise:word-count:source": "古典的な定番の問題ですが、Go Tourで見かけたことで思い出しました。",
+  "exercise:game-of-life:name": "コンウェイのライフゲーム",
+  "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J Dalbey Programming Practice feladatai",
   "exercise:word-count:name": "Szószámlálás",
   "exercise:word-count:blurb": "Adott egy kifejezés; számold meg benne az egyes szavak előfordulásait.",
-  "exercise:word-count:source": "Ez egy klasszikus gyakorlófeladat, de a Go Tourban látva újra eszünkbe jutott."
+  "exercise:word-count:source": "Ez egy klasszikus gyakorlófeladat, de a Go Tourban látva újra eszünkbe jutott.",
+  "exercise:game-of-life:name": "Conway életjátéka",
+  "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

@@ -52,6 +52,11 @@ This page is generated from [the index](../../json/ja/j.json) by `scripts/build-
 - `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/e7/d8/19827f48df38785d697edce4871f0743355d.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
 
+### Conway's Game of Life (コンウェイのライフゲーム)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/game-of-life/.docs/instructions.md)): [Latest](../../../locales/ja/content/49/53/1406489df7cb6954979f2bf223729a268e22.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/game-of-life/.docs/introduction.md)): [Latest](../../../locales/ja/content/23/47/b936e442ec74936e574d83b9e845d8068f33.md)
+
 ### Crypto Square (スクエア暗号)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/ja/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)

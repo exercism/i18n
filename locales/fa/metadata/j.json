@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "مسائل Programming Practice از J Dalbey",
   "exercise:word-count:name": "شمارش کلمات",
   "exercise:word-count:blurb": "با داشتن یک عبارت، تعداد تکرار هر کلمه در آن عبارت را بشمارید.",
-  "exercise:word-count:source": "این یک مسئله‌ی تمرینی کلاسیک است، اما دیدن آن در Go Tour آن را به یادمان آورد."
+  "exercise:word-count:source": "این یک مسئله‌ی تمرینی کلاسیک است، اما دیدن آن در Go Tour آن را به یادمان آورد.",
+  "exercise:game-of-life:name": "بازی زندگی کانوی",
+  "exercise:game-of-life:blurb": "بازی زندگی کانوی را پیاده‌سازی کنید.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

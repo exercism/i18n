@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J Dalbey की प्रोग्रामिंग अभ्यास की समस्याएँ",
   "exercise:word-count:name": "शब्दों की गिनती",
   "exercise:word-count:blurb": "एक वाक्यांश दिया गया है; उसमें हर शब्द कितनी बार आता है, यह गिनिए।",
-  "exercise:word-count:source": "यह एक पुरानी, आसान-सी अभ्यास समस्या है, पर Go Tour में इसे देखकर हमें इसकी याद आई।"
+  "exercise:word-count:source": "यह एक पुरानी, आसान-सी अभ्यास समस्या है, पर Go Tour में इसे देखकर हमें इसकी याद आई।",
+  "exercise:game-of-life:name": "Conway's Game of Life",
+  "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
+  "exercise:game-of-life:source": "Wikipedia"
 }

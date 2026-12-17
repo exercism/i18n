@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J Dalbey's Programming Practice problems",
   "exercise:word-count:name": "單字計數",
   "exercise:word-count:blurb": "給定一個詞組，計算該詞組中每個單字出現的次數。",
-  "exercise:word-count:source": "這是個經典的玩具問題，但我們是在 Go Tour 中看到它才想起來的。"
+  "exercise:word-count:source": "這是個經典的玩具問題，但我們是在 Go Tour 中看到它才想起來的。",
+  "exercise:game-of-life:name": "康威生命遊戲",
+  "exercise:game-of-life:blurb": "實作康威生命遊戲。",
+  "exercise:game-of-life:source": "Wikipedia"
 }

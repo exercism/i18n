@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "Задачі з Programming Practice від J Dalbey",
   "exercise:word-count:name": "Підрахунок слів",
   "exercise:word-count:blurb": "Маючи фразу, підрахуйте, скільки разів у ній трапляється кожне слово.",
-  "exercise:word-count:source": "Це класична навчальна задача, але ми згадали про неї, побачивши її в Go Tour."
+  "exercise:word-count:source": "Це класична навчальна задача, але ми згадали про неї, побачивши її в Go Tour.",
+  "exercise:game-of-life:name": "Гра життя Конвея",
+  "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

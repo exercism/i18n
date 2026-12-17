@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "Problemas de Programming Practice, de J Dalbey",
   "exercise:word-count:name": "Contagem de palavras",
   "exercise:word-count:blurb": "Dada uma frase, conte as ocorrências de cada palavra nessa frase.",
-  "exercise:word-count:source": "Este é um problema clássico de treino, mas nos lembramos dele ao vê-lo no Tour of Go."
+  "exercise:word-count:source": "Este é um problema clássico de treino, mas nos lembramos dele ao vê-lo no Tour of Go.",
+  "exercise:game-of-life:name": "O Jogo da Vida de Conway",
+  "exercise:game-of-life:blurb": "Implemente o Jogo da Vida de Conway.",
+  "exercise:game-of-life:source": "Wikipedia"
 }

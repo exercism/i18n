@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "مسائل Programming Practice لـ J Dalbey",
   "exercise:word-count:name": "عدّ الكلمات",
   "exercise:word-count:blurb": "إذا أُعطيت عبارة، فاحسب عدد مرات ظهور كل كلمة فيها.",
-  "exercise:word-count:source": "هذه مسألة تدريبية كلاسيكية، لكننا تذكّرناها عندما رأيناها في Go Tour."
+  "exercise:word-count:source": "هذه مسألة تدريبية كلاسيكية، لكننا تذكّرناها عندما رأيناها في Go Tour.",
+  "exercise:game-of-life:name": "لعبة الحياة لـ Conway",
+  "exercise:game-of-life:blurb": "نفّذ لعبة الحياة لـ Conway.",
+  "exercise:game-of-life:source": "ويكيبيديا"
 }

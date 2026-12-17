@@ -176,5 +176,8 @@
   "exercise:saddle-points:source": "J Dalbey의 Programming Practice problems",
   "exercise:word-count:name": "단어 세기",
   "exercise:word-count:blurb": "문구가 주어졌을 때, 그 문구에 나오는 각 단어의 등장 횟수를 세요.",
-  "exercise:word-count:source": "고전적인 장난감 문제지만, Go Tour에서 보고 다시 떠올렸어요."
+  "exercise:word-count:source": "고전적인 장난감 문제지만, Go Tour에서 보고 다시 떠올렸어요.",
+  "exercise:game-of-life:name": "콘웨이의 생명 게임",
+  "exercise:game-of-life:blurb": "콘웨이의 생명 게임을 구현해요.",
+  "exercise:game-of-life:source": "Wikipedia"
 }
