@@ -211,5 +211,11 @@
   "concept:file-io:name": "फाइल I/O",
   "concept:file-io:blurb": "Fortran में फाइलों को पढ़ना और लिखना: newunit के साथ फाइल खोलना और बंद करना, फॉर्मेट का उपयोग करके लाइनें पढ़ना और लिखना, iostat से एरर और फाइल के अंत का पता लगाना, और inquire से फाइलों के बारे में जानकारी लेना।",
   "concept:procedure-arguments:name": "प्रोसीजर आर्गुमेंट",
-  "concept:procedure-arguments:blurb": "Fortran में प्रोसीजर को आर्गुमेंट के रूप में देना: इंटरफेस ब्लॉक, एब्स्ट्रैक्ट इंटरफेस और प्रोसीजर की घोषणा, ताकि एक ही प्रोसीजर किसी भी ऐसे फंक्शन को लागू कर सके जो उसके अनुरूप हो।"
+  "concept:procedure-arguments:blurb": "Fortran में प्रोसीजर को आर्गुमेंट के रूप में देना: इंटरफेस ब्लॉक, एब्स्ट्रैक्ट इंटरफेस और प्रोसीजर की घोषणा, ताकि एक ही प्रोसीजर किसी भी ऐसे फंक्शन को लागू कर सके जो उसके अनुरूप हो।",
+  "exercise:lasagna:name": "लसाग्ना",
+  "exercise:annalyns-infiltration:name": "अनलिन की घुसपैठ",
+  "exercise:currency-exchange:name": "मुद्रा विनिमय",
+  "exercise:lasagna:blurb": "स्वादिष्ट लसान्या बनाकर Fortran की बुनियादी बातें सीखिए।",
+  "exercise:annalyns-infiltration:blurb": "एक नए वीडियो गेम के लिए क्वेस्ट का लॉजिक लिखकर बूलियन वैल्यू के बारे में सीखिए।",
+  "exercise:currency-exchange:blurb": "विदेश की यात्रा के लिए करेंसी कैलकुलेटर बनाकर संख्याओं के बारे में सीखिए।"
 }

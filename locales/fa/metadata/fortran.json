@@ -211,5 +211,11 @@
   "concept:file-io:name": "ورودی/خروجی فایل",
   "concept:file-io:blurb": "خواندن و نوشتن فایل‌ها در Fortran: باز کردن و بستن با `newunit`، خواندن و نوشتن خطوط با قالب‌ها، تشخیص خطاها و پایان فایل با `iostat` و پرسیدن درباره‌ی فایل‌ها با `inquire`.",
   "concept:procedure-arguments:name": "آرگومان‌های رویه",
-  "concept:procedure-arguments:blurb": "انتقال رویه‌ها به عنوان آرگومان در Fortran: بلوک‌های واسط، واسط‌های انتزاعی و اعلان `procedure`، تا یک رویه بتواند هر تابعی را که مناسب است به کار ببرد."
+  "concept:procedure-arguments:blurb": "انتقال رویه‌ها به عنوان آرگومان در Fortran: بلوک‌های واسط، واسط‌های انتزاعی و اعلان `procedure`، تا یک رویه بتواند هر تابعی را که مناسب است به کار ببرد.",
+  "exercise:lasagna:name": "لازانیا",
+  "exercise:annalyns-infiltration:name": "نفوذ آنالین",
+  "exercise:currency-exchange:name": "تبدیل ارز",
+  "exercise:lasagna:blurb": "مبانی Fortran را با پختن یک لازانیای خوشمزه یاد بگیرید.",
+  "exercise:annalyns-infiltration:blurb": "با نوشتن منطق مأموریت‌های یک بازی ویدیویی تازه، «مقادیر منطقی» را یاد بگیرید.",
+  "exercise:currency-exchange:blurb": "با نوشتن یک ماشین‌حساب ارزی برای یک سفر خارجی، اعداد را یاد بگیرید."
 }

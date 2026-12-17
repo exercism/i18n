@@ -211,5 +211,11 @@
   "concept:file-io:name": "ফাইল I/O",
   "concept:file-io:blurb": "Fortran-এ ফাইল পড়া ও লেখা: newunit দিয়ে খোলা ও বন্ধ করা, ফরম্যাট ব্যবহার করে লাইন পড়া ও লেখা, iostat দিয়ে এরর ও ফাইলের শেষ শনাক্ত করা, এবং inquire দিয়ে ফাইল সম্পর্কে জানা।",
   "concept:procedure-arguments:name": "প্রসিডিউর আর্গুমেন্ট",
-  "concept:procedure-arguments:blurb": "Fortran-এ আর্গুমেন্ট হিসেবে প্রসিডিউর পাস করা: ইন্টারফেস ব্লক, অ্যাবস্ট্র্যাক্ট ইন্টারফেস ও প্রসিডিউর ডিক্লারেশন, যাতে একটি প্রসিডিউর যেকোনো মানানসই ফাংশন প্রয়োগ করতে পারে।"
+  "concept:procedure-arguments:blurb": "Fortran-এ আর্গুমেন্ট হিসেবে প্রসিডিউর পাস করা: ইন্টারফেস ব্লক, অ্যাবস্ট্র্যাক্ট ইন্টারফেস ও প্রসিডিউর ডিক্লারেশন, যাতে একটি প্রসিডিউর যেকোনো মানানসই ফাংশন প্রয়োগ করতে পারে।",
+  "exercise:lasagna:name": "লাসাগনা",
+  "exercise:annalyns-infiltration:name": "অ্যানালিনের অনুপ্রবেশ",
+  "exercise:currency-exchange:name": "মুদ্রা বিনিময়",
+  "exercise:lasagna:blurb": "মজাদার লাসানিয়া রান্না করে Fortran-এর মূল বিষয়গুলো শিখুন।",
+  "exercise:annalyns-infiltration:blurb": "একটি নতুন ভিডিও গেমের কোয়েস্ট লজিক লিখে লজিক্যাল মান সম্পর্কে শিখুন।",
+  "exercise:currency-exchange:blurb": "বিদেশ ভ্রমণের জন্য একটি কারেন্সি ক্যালকুলেটর লিখে সংখ্যা সম্পর্কে শিখুন।"
 }

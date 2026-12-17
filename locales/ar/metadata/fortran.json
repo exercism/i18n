@@ -211,5 +211,11 @@
   "concept:file-io:name": "إدخال وإخراج الملفات",
   "concept:file-io:blurb": "قراءة الملفات وكتابتها في Fortran: فتحها وإغلاقها باستخدام `newunit`، وقراءة الأسطر وكتابتها باستخدام التنسيقات، واكتشاف الأخطاء ونهاية الملف باستخدام `iostat`، والاستعلام عن الملفات باستخدام `inquire`.",
   "concept:procedure-arguments:name": "الإجراءات كوسائط",
-  "concept:procedure-arguments:blurb": "تمرير الإجراءات كوسائط في Fortran: كتل الواجهة، والواجهات المجردة، وتصريح الإجراء، بحيث يمكن لإجراء واحد أن يطبّق أي دالة تتوافق معه."
+  "concept:procedure-arguments:blurb": "تمرير الإجراءات كوسائط في Fortran: كتل الواجهة، والواجهات المجردة، وتصريح الإجراء، بحيث يمكن لإجراء واحد أن يطبّق أي دالة تتوافق معه.",
+  "exercise:lasagna:name": "اللازانيا",
+  "exercise:annalyns-infiltration:name": "تسلّل أنالين",
+  "exercise:currency-exchange:name": "تبادل العملات",
+  "exercise:lasagna:blurb": "تعلّم أساسيات Fortran من خلال طهي لازانيا لذيذة.",
+  "exercise:annalyns-infiltration:blurb": "تعرّف على القيم المنطقية من خلال كتابة منطق المهمة للعبة فيديو جديدة.",
+  "exercise:currency-exchange:blurb": "تعرّف على الأعداد من خلال كتابة آلة حاسبة للعملات لرحلة إلى الخارج."
 }

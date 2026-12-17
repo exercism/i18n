@@ -211,5 +211,11 @@
   "concept:file-io:name": "文件 I/O",
   "concept:file-io:blurb": "在 Fortran 中读写文件：用 newunit 打开和关闭文件，按格式读写每一行，用 iostat 检测错误和文件末尾，并用 inquire 查询文件信息。",
   "concept:procedure-arguments:name": "过程参数",
-  "concept:procedure-arguments:blurb": "在 Fortran 中把过程作为实参传递：接口块、抽象接口和过程声明，让同一个过程可以套用任何符合条件的函数。"
+  "concept:procedure-arguments:blurb": "在 Fortran 中把过程作为实参传递：接口块、抽象接口和过程声明，让同一个过程可以套用任何符合条件的函数。",
+  "exercise:lasagna:name": "千层面",
+  "exercise:annalyns-infiltration:name": "Annalyn 的潜入",
+  "exercise:currency-exchange:name": "货币兑换",
+  "exercise:lasagna:blurb": "通过烹饪美味的千层面，学习 Fortran 的基础知识。",
+  "exercise:annalyns-infiltration:blurb": "通过为一个新的电子游戏编写任务逻辑，学习布尔值。",
+  "exercise:currency-exchange:blurb": "通过为出国旅行编写货币换算器，学习数字的用法。"
 }

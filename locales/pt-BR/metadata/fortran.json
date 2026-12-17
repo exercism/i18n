@@ -211,5 +211,11 @@
   "concept:file-io:name": "E/S de arquivos",
   "concept:file-io:blurb": "Leitura e escrita de arquivos em Fortran: abra e feche com newunit, leia e escreva linhas com formatos, detecte erros e o fim de um arquivo com iostat, e consulte informações sobre arquivos com inquire.",
   "concept:procedure-arguments:name": "Argumentos de procedimentos",
-  "concept:procedure-arguments:blurb": "Passar procedimentos como argumentos em Fortran: blocos de interface, interfaces abstratas e a declaração `procedure`, para que um procedimento possa aplicar qualquer função que se encaixe."
+  "concept:procedure-arguments:blurb": "Passar procedimentos como argumentos em Fortran: blocos de interface, interfaces abstratas e a declaração `procedure`, para que um procedimento possa aplicar qualquer função que se encaixe.",
+  "exercise:lasagna:name": "Lasagna",
+  "exercise:annalyns-infiltration:name": "A infiltração de Annalyn",
+  "exercise:currency-exchange:name": "Câmbio de moedas",
+  "exercise:lasagna:blurb": "Aprenda o básico de Fortran cozinhando uma lasanha deliciosa.",
+  "exercise:annalyns-infiltration:blurb": "Aprenda sobre valores lógicos escrevendo a lógica de missões de um novo videogame.",
+  "exercise:currency-exchange:blurb": "Aprenda sobre números escrevendo uma calculadora de câmbio para uma viagem ao exterior."
 }

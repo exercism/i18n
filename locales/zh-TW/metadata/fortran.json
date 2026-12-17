@@ -211,5 +211,11 @@
   "concept:file-io:name": "檔案 I/O",
   "concept:file-io:blurb": "在 Fortran 中讀寫檔案：用 newunit 開啟與關閉檔案，用格式讀寫每一行，用 iostat 偵測錯誤與檔案結尾，並用 inquire 查詢檔案的相關資訊。",
   "concept:procedure-arguments:name": "程序引數",
-  "concept:procedure-arguments:blurb": "在 Fortran 中將程序當成引數傳遞：介面區塊、抽象介面，以及 procedure 宣告，讓同一個程序可以套用任何符合的函式。"
+  "concept:procedure-arguments:blurb": "在 Fortran 中將程序當成引數傳遞：介面區塊、抽象介面，以及 procedure 宣告，讓同一個程序可以套用任何符合的函式。",
+  "exercise:lasagna:name": "千層麵",
+  "exercise:annalyns-infiltration:name": "安娜琳的滲透行動",
+  "exercise:currency-exchange:name": "貨幣兌換",
+  "exercise:lasagna:blurb": "透過做出美味的千層麵，學習 Fortran 的基礎。",
+  "exercise:annalyns-infiltration:blurb": "透過為一款新的電玩遊戲撰寫任務邏輯，學習邏輯值。",
+  "exercise:currency-exchange:blurb": "透過為出國旅行撰寫貨幣換算工具，學習數字。"
 }

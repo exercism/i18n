@@ -211,5 +211,11 @@
   "concept:file-io:name": "Fájl I/O",
   "concept:file-io:blurb": "Fájlok olvasása és írása Fortranban: fájlok megnyitása és bezárása a `newunit` kulcsszóval, sorok olvasása és írása formátumokkal, hibák és a fájl végének észlelése az `iostat` kulcsszóval, valamint fájlok lekérdezése az `inquire` kulcsszóval.",
   "concept:procedure-arguments:name": "Eljárásargumentumok",
-  "concept:procedure-arguments:blurb": "Eljárások átadása argumentumként Fortranban: interfészblokkok, absztrakt interfészek és az eljárásdeklaráció, hogy egyetlen eljárás bármelyik illeszkedő függvényt alkalmazhassa."
+  "concept:procedure-arguments:blurb": "Eljárások átadása argumentumként Fortranban: interfészblokkok, absztrakt interfészek és az eljárásdeklaráció, hogy egyetlen eljárás bármelyik illeszkedő függvényt alkalmazhassa.",
+  "exercise:lasagna:name": "Lasagne",
+  "exercise:annalyns-infiltration:name": "Annalyn beszivárgása",
+  "exercise:currency-exchange:name": "Pénzváltás",
+  "exercise:lasagna:blurb": "Ismerd meg a Fortran alapjait egy finom lasagne elkészítése közben.",
+  "exercise:annalyns-infiltration:blurb": "Ismerd meg a logikai értékeket, miközben egy új videojáték küldetéslogikáját írod meg.",
+  "exercise:currency-exchange:blurb": "Ismerd meg a számokat, miközben egy külföldi utazásra való valutaszámolót írsz."
 }

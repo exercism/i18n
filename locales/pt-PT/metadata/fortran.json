@@ -211,5 +211,11 @@
   "concept:file-io:name": "Entrada e saída de ficheiros",
   "concept:file-io:blurb": "Ler e escrever ficheiros em Fortran: abrir e fechar com newunit, ler e escrever linhas com formatos, detetar erros e o fim de um ficheiro com iostat, e obter informações sobre ficheiros com inquire.",
   "concept:procedure-arguments:name": "Argumentos de procedimentos",
-  "concept:procedure-arguments:blurb": "Passar procedimentos como argumentos em Fortran: blocos de interface, interfaces abstratas e a declaração de procedimento, para que um procedimento possa aplicar qualquer função que se adeque."
+  "concept:procedure-arguments:blurb": "Passar procedimentos como argumentos em Fortran: blocos de interface, interfaces abstratas e a declaração de procedimento, para que um procedimento possa aplicar qualquer função que se adeque.",
+  "exercise:lasagna:name": "Lasanha",
+  "exercise:annalyns-infiltration:name": "A infiltração da Annalyn",
+  "exercise:currency-exchange:name": "Câmbio de moedas",
+  "exercise:lasagna:blurb": "Aprende os fundamentos do Fortran ao cozinhar uma lasanha deliciosa.",
+  "exercise:annalyns-infiltration:blurb": "Aprende a trabalhar com valores lógicos ao escrever a lógica de uma missão para um novo videojogo.",
+  "exercise:currency-exchange:blurb": "Aprende a trabalhar com números ao escrever uma calculadora de câmbios para uma viagem ao estrangeiro."
 }

@@ -211,5 +211,11 @@
   "concept:file-io:name": "I/O su file",
   "concept:file-io:blurb": "Lettura e scrittura di file in Fortran: apri e chiudi con newunit, leggi e scrivi righe con i formati, rileva errori e la fine di un file con iostat e interroga i file con inquire.",
   "concept:procedure-arguments:name": "Procedure come argomenti",
-  "concept:procedure-arguments:blurb": "Passare procedure come argomenti in Fortran: blocchi di interfaccia, interfacce astratte e la dichiarazione procedure, in modo che una procedura possa applicare qualsiasi funzione adatta."
+  "concept:procedure-arguments:blurb": "Passare procedure come argomenti in Fortran: blocchi di interfaccia, interfacce astratte e la dichiarazione procedure, in modo che una procedura possa applicare qualsiasi funzione adatta.",
+  "exercise:lasagna:name": "Lasagna",
+  "exercise:annalyns-infiltration:name": "L'infiltrazione di Annalyn",
+  "exercise:currency-exchange:name": "Cambio valuta",
+  "exercise:lasagna:blurb": "Impara le basi di Fortran cucinando una deliziosa lasagna.",
+  "exercise:annalyns-infiltration:blurb": "Impara i valori logici scrivendo la logica di una missione per un nuovo videogioco.",
+  "exercise:currency-exchange:blurb": "Impara i numeri scrivendo un calcolatore di valute per un viaggio all'estero."
 }

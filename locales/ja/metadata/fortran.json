@@ -211,5 +211,11 @@
   "concept:file-io:name": "ファイル入出力",
   "concept:file-io:blurb": "Fortranでファイルを読み書きするときは、`newunit`で開閉し、書式を指定して行を読み書きし、`iostat`でエラーやファイルの終わりを検出し、`inquire`でファイルの情報を調べます。",
   "concept:procedure-arguments:name": "手続き引数",
-  "concept:procedure-arguments:blurb": "Fortranで手続きを引数として渡すときには、インターフェースブロック、抽象インターフェース、`procedure`宣言を使い、1つの手続きで条件に合う任意の関数を適用できるようにします。"
+  "concept:procedure-arguments:blurb": "Fortranで手続きを引数として渡すときには、インターフェースブロック、抽象インターフェース、`procedure`宣言を使い、1つの手続きで条件に合う任意の関数を適用できるようにします。",
+  "exercise:lasagna:name": "ラザニア",
+  "exercise:annalyns-infiltration:name": "アナリンの潜入",
+  "exercise:currency-exchange:name": "通貨交換",
+  "exercise:lasagna:blurb": "おいしいラザニアを作りながら、Fortranの基本を学びましょう。",
+  "exercise:annalyns-infiltration:blurb": "新しいビデオゲームのクエストロジックを書きながら、真偽値について学びましょう。",
+  "exercise:currency-exchange:blurb": "海外旅行で使う通貨計算機を作りながら、数値について学びましょう。"
 }

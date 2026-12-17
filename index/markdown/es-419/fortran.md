@@ -257,6 +257,26 @@ This page is generated from [the index](../../json/es-419/fortran.json) by `scri
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/es-419/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/es-419/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
 
+## Concept exercises
+
+### Annalyn's Infiltration (La infiltración de Annalyn)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/instructions.md)): [Latest](../../../locales/es-419/content/c9/b8/9413169bc00e5d69884fb0b42e5e4096f126.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/es-419/content/58/22/bc3c462de19727f59d18e77ea3b18d55ab0c.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/es-419/content/bd/6e/48bf290be7b0e6acfd84fe05e3d534c2f81e.md)
+
+### Currency Exchange (Cambio de divisas)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/instructions.md)): [Latest](../../../locales/es-419/content/65/41/265b31e1dababe775f5fcbf3825df078e672.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/es-419/content/6c/28/4b1036733684cf2efc4cb05e0411ddadfa9a.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/es-419/content/67/ae/951713a5993ca621cf8ca39c8f0e02f8458c.md)
+
+### Lasagna (Lasaña)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/es-419/content/f5/45/8665f48994b9ed699db81501edd0a15e0bde.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/es-419/content/65/f1/86510a53b002d3876099f280938c0467de5b.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/es-419/content/f2/3f/5c1431904f1947b1012871340f0ca9c7b715.md)
+
 ## Concepts
 
 ### Allocatable Arrays (Arrays asignables)
