@@ -3583,5 +3583,12 @@
     "save": "儲存",
     "saved": "標題已儲存。",
     "saveFailed": "我們無法儲存。請再試一次。"
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "要將這段內容貼成程式碼嗎？",
+    "description_other": "你正在貼上 {{formattedCount}} 行。放進程式區塊後，程式碼會保留原本的間距，讀起來也更清楚。如果這段內容會透露答案，請再把它放進劇透中。",
+    "asIs": "直接貼上",
+    "spoiler": "放在劇透中的程式區塊",
+    "codeBlock": "程式區塊"
   }
 }

@@ -3763,5 +3763,14 @@
     "save": "Salva",
     "saved": "Titolo salvato.",
     "saveFailed": "Non siamo riusciti a salvare. Riprova."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "Incollare come codice?",
+    "description_one": "Stai incollando {{formattedCount}} riga. In un blocco di codice, il codice mantiene la spaziatura ed è facile da leggere. Se rivela una soluzione, mettilo anche in uno spoiler.",
+    "description_many": "Stai incollando {{formattedCount}} righe. In un blocco di codice, il codice mantiene la spaziatura ed è facile da leggere. Se rivela una soluzione, mettilo anche in uno spoiler.",
+    "description_other": "Stai incollando {{formattedCount}} righe. In un blocco di codice, il codice mantiene la spaziatura ed è facile da leggere. Se rivela una soluzione, mettilo anche in uno spoiler.",
+    "asIs": "Incolla così com'è",
+    "spoiler": "Blocco di codice in uno spoiler",
+    "codeBlock": "Blocco di codice"
   }
 }

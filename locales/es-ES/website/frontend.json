@@ -3763,5 +3763,14 @@
     "save": "Guardar",
     "saved": "Título guardado.",
     "saveFailed": "No hemos podido guardarlo. Inténtalo de nuevo."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "¿Pegar esto como código?",
+    "description_one": "Estás pegando {{formattedCount}} línea. En un bloque de código, el código conserva su espaciado y se lee fácilmente. Si revela una respuesta, ponlo también en un spoiler.",
+    "description_many": "Estás pegando {{formattedCount}} líneas. En un bloque de código, el código conserva su espaciado y se lee fácilmente. Si revela una respuesta, ponlo también en un spoiler.",
+    "description_other": "Estás pegando {{formattedCount}} líneas. En un bloque de código, el código conserva su espaciado y se lee fácilmente. Si revela una respuesta, ponlo también en un spoiler.",
+    "asIs": "Pegar tal cual",
+    "spoiler": "Bloque de código en un spoiler",
+    "codeBlock": "Bloque de código"
   }
 }

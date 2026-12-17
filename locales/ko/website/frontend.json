@@ -3583,5 +3583,12 @@
     "save": "저장",
     "saved": "제목을 저장했어요.",
     "saveFailed": "저장하지 못했어요. 다시 시도해 주세요."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "이 내용을 코드로 붙여넣을까요?",
+    "description_other": "{{formattedCount}}줄을 붙여넣고 있어요. 코드 블록에서는 코드의 간격이 그대로 유지되어 읽기 쉬워요. 정답이 드러난다면 스포일러에도 넣어 주세요.",
+    "asIs": "그대로 붙여넣기",
+    "spoiler": "스포일러 안에 코드 블록",
+    "codeBlock": "코드 블록"
   }
 }

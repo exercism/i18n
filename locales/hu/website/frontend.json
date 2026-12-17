@@ -3692,5 +3692,13 @@
     "save": "Mentés",
     "saved": "A cím elmentve.",
     "saveFailed": "Nem sikerült elmenteni. Próbáld újra."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "Kódként illeszted be?",
+    "description_one": "{{formattedCount}} sort illesztesz be. A kódblokkban a kód megtartja a térközeit, és könnyen olvasható. Ha elárul egy választ, tedd spoilerbe is.",
+    "description_other": "{{formattedCount}} sort illesztesz be. A kódblokkban a kód megtartja a térközeit, és könnyen olvasható. Ha elárul egy választ, tedd spoilerbe is.",
+    "asIs": "Beillesztés változatlanul",
+    "spoiler": "Kódblokk spoilerben",
+    "codeBlock": "Kódblokk"
   }
 }

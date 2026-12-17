@@ -3583,5 +3583,12 @@
     "save": "保存",
     "saved": "タイトルを保存しました。",
     "saveFailed": "保存できませんでした。もう一度お試しください。"
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "これをコードとして貼り付けますか？",
+    "description_other": "{{formattedCount}}行を貼り付けようとしています。コードブロックに入れると、コードの字下げや空白がそのまま保たれ、読みやすくなります。答えがわかってしまう内容なら、ネタバレで囲んでください。",
+    "asIs": "そのまま貼り付ける",
+    "spoiler": "ネタバレで囲んだコードブロック",
+    "codeBlock": "コードブロック"
   }
 }

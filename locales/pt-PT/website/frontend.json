@@ -3763,5 +3763,14 @@
     "save": "Guardar",
     "saved": "Título guardado.",
     "saveFailed": "Não foi possível guardar. Tenta novamente."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "Colar isto como código?",
+    "description_one": "Estás a colar {{formattedCount}} linha. Num bloco de código, o código mantém o espaçamento e é fácil de ler. Se revelar uma resposta, coloca-o também num spoiler.",
+    "description_many": "Estás a colar {{formattedCount}} linhas. Num bloco de código, o código mantém o espaçamento e é fácil de ler. Se revelar uma resposta, coloca-o também num spoiler.",
+    "description_other": "Estás a colar {{formattedCount}} linhas. Num bloco de código, o código mantém o espaçamento e é fácil de ler. Se revelar uma resposta, coloca-o também num spoiler.",
+    "asIs": "Colar tal como está",
+    "spoiler": "Bloco de código num spoiler",
+    "codeBlock": "Bloco de código"
   }
 }

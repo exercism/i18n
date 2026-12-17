@@ -3771,5 +3771,14 @@
     "save": "Enregistrer",
     "saved": "Titre enregistré.",
     "saveFailed": "On n'a pas pu enregistrer. Réessaie."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "Coller ceci comme du code ?",
+    "description_one": "Tu colles {{formattedCount}} ligne. Dans un bloc de code, le code conserve son espacement et reste facile à lire. Si cela dévoile une réponse, mets-le aussi dans un spoiler.",
+    "description_many": "Tu colles {{formattedCount}} lignes. Dans un bloc de code, le code conserve son espacement et reste facile à lire. Si cela dévoile une réponse, mets-le aussi dans un spoiler.",
+    "description_other": "Tu colles {{formattedCount}} lignes. Dans un bloc de code, le code conserve son espacement et reste facile à lire. Si cela dévoile une réponse, mets-le aussi dans un spoiler.",
+    "asIs": "Coller tel quel",
+    "spoiler": "Bloc de code dans un spoiler",
+    "codeBlock": "Bloc de code"
   }
 }

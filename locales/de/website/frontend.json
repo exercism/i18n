@@ -3673,5 +3673,13 @@
     "save": "Speichern",
     "saved": "Titel gespeichert.",
     "saveFailed": "Wir konnten das nicht speichern. Bitte versuch es noch einmal."
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "Als Code einfügen?",
+    "description_one": "Du fügst {{formattedCount}} Zeile ein. In einem Block bleiben die Abstände erhalten und der Code ist leicht zu lesen. Wenn er eine Lösung verrät, pack ihn zusätzlich in einen Spoiler.",
+    "description_other": "Du fügst {{formattedCount}} Zeilen ein. In einem Block bleiben die Abstände erhalten und der Code ist leicht zu lesen. Wenn er eine Lösung verrät, pack ihn zusätzlich in einen Spoiler.",
+    "asIs": "Unverändert einfügen",
+    "spoiler": "Block in einem Spoiler",
+    "codeBlock": "Block"
   }
 }

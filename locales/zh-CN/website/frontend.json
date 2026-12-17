@@ -3583,5 +3583,12 @@
     "save": "保存",
     "saved": "标题已保存。",
     "saveFailed": "保存失败，请重试。"
+  },
+  "components/forum/composer/LargePasteModal.tsx": {
+    "title": "把它作为代码粘贴？",
+    "description_other": "你正在粘贴 {{formattedCount}} 行。放进代码块里，代码会保留原有的间距，读起来也更轻松。如果这会泄露答案，请再把它放进剧透里。",
+    "asIs": "直接粘贴",
+    "spoiler": "放在剧透里的代码块",
+    "codeBlock": "代码块"
   }
 }
