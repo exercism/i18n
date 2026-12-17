@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare J",
   "exercise:saddle-points:name": "Punti di sella",
   "exercise:saddle-points:blurb": "Individua i punti di sella in una matrice.",
-  "exercise:saddle-points:source": "Problemi di Programming Practice di J Dalbey"
+  "exercise:saddle-points:source": "Problemi di Programming Practice di J Dalbey",
+  "exercise:word-count:name": "Conteggio delle parole",
+  "exercise:word-count:blurb": "Data una frase, conta le occorrenze di ogni parola che contiene.",
+  "exercise:word-count:source": "Questo è un classico problema giocattolo, ma ce lo siamo ricordati vedendolo nel Go Tour."
 }

@@ -274,6 +274,11 @@ This page is generated from [the index](../../json/pt-PT/j.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/variable-length-quantity/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/50/12/548268111bd52081b3774efc2a51a0271fd3.md)
 
+### Word Count (Contagem de Palavras)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/word-count/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/06/43/93c8a0f68810d215d0bec650f9cab19953b5.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/word-count/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/16/54/508e79dc91420825d8a1a9818089e4167f70.md)
+
 ### Yacht
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)

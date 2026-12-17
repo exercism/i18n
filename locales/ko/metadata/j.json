@@ -173,5 +173,8 @@
   "doc:resources:blurb": "J를 익히는 데 도움이 되는 유용한 자료 모음",
   "exercise:saddle-points:name": "안장점",
   "exercise:saddle-points:blurb": "행렬에서 안장점을 찾아요.",
-  "exercise:saddle-points:source": "J Dalbey의 Programming Practice problems"
+  "exercise:saddle-points:source": "J Dalbey의 Programming Practice problems",
+  "exercise:word-count:name": "단어 세기",
+  "exercise:word-count:blurb": "문구가 주어졌을 때, 그 문구에 나오는 각 단어의 등장 횟수를 세요.",
+  "exercise:word-count:source": "고전적인 장난감 문제지만, Go Tour에서 보고 다시 떠올렸어요."
 }

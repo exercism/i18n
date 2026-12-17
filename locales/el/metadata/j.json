@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη J",
   "exercise:saddle-points:name": "Σαγματικά σημεία",
   "exercise:saddle-points:blurb": "Εντόπισε τα σαγματικά σημεία σε έναν πίνακα.",
-  "exercise:saddle-points:source": "Οι ασκήσεις Programming Practice του J Dalbey"
+  "exercise:saddle-points:source": "Οι ασκήσεις Programming Practice του J Dalbey",
+  "exercise:word-count:name": "Μέτρηση λέξεων",
+  "exercise:word-count:blurb": "Με δεδομένη μια φράση, μέτρησε τις εμφανίσεις κάθε λέξης σε αυτή τη φράση.",
+  "exercise:word-count:source": "Αυτό είναι ένα κλασικό προβληματάκι, αλλά μας το θύμισε το Go Tour."
 }

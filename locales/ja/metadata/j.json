@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Jをマスターするのに役立つリソースを集めました。",
   "exercise:saddle-points:name": "鞍点",
   "exercise:saddle-points:blurb": "行列の中の鞍点を検出します。",
-  "exercise:saddle-points:source": "J DalbeyのProgramming Practiceの問題集"
+  "exercise:saddle-points:source": "J DalbeyのProgramming Practiceの問題集",
+  "exercise:word-count:name": "単語数",
+  "exercise:word-count:blurb": "あるフレーズが与えられたとき、そのフレーズに含まれる各単語の出現回数を数えます。",
+  "exercise:word-count:source": "古典的な定番の問題ですが、Go Tourで見かけたことで思い出しました。"
 }

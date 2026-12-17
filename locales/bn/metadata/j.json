@@ -173,5 +173,8 @@
   "doc:resources:blurb": "J-এ দক্ষতা অর্জনে সহায়ক কিছু উপকারী রিসোর্সের সংগ্রহ",
   "exercise:saddle-points:name": "স্যাডল পয়েন্ট",
   "exercise:saddle-points:blurb": "একটি ম্যাট্রিক্সের স্যাডল পয়েন্টগুলো শনাক্ত করুন।",
-  "exercise:saddle-points:source": "J Dalbey-এর Programming Practice সমস্যাগুলো"
+  "exercise:saddle-points:source": "J Dalbey-এর Programming Practice সমস্যাগুলো",
+  "exercise:word-count:name": "শব্দ গণনা",
+  "exercise:word-count:blurb": "একটি বাক্যাংশ দেওয়া হলে, সেই বাক্যাংশে প্রতিটি শব্দ কতবার এসেছে তা গণনা করুন।",
+  "exercise:word-count:source": "এটি একটি ক্লাসিক সহজ সমস্যা, তবে Go Tour-তে এটি দেখে আমাদের মনে পড়ে যায়।"
 }

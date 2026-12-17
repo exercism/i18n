@@ -173,5 +173,8 @@
   "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان J",
   "exercise:saddle-points:name": "نقاط السرج",
   "exercise:saddle-points:blurb": "اكتشف نقاط السرج في مصفوفة.",
-  "exercise:saddle-points:source": "مسائل Programming Practice لـ J Dalbey"
+  "exercise:saddle-points:source": "مسائل Programming Practice لـ J Dalbey",
+  "exercise:word-count:name": "عدّ الكلمات",
+  "exercise:word-count:blurb": "إذا أُعطيت عبارة، فاحسب عدد مرات ظهور كل كلمة فيها.",
+  "exercise:word-count:source": "هذه مسألة تدريبية كلاسيكية، لكننا تذكّرناها عندما رأيناها في Go Tour."
 }

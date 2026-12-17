@@ -173,5 +173,8 @@
   "doc:resources:blurb": "一系列實用資源，幫助你精通 J",
   "exercise:saddle-points:name": "鞍點",
   "exercise:saddle-points:blurb": "找出矩陣中的鞍點。",
-  "exercise:saddle-points:source": "J Dalbey's Programming Practice problems"
+  "exercise:saddle-points:source": "J Dalbey's Programming Practice problems",
+  "exercise:word-count:name": "單字計數",
+  "exercise:word-count:blurb": "給定一個詞組，計算該詞組中每個單字出現的次數。",
+  "exercise:word-count:source": "這是個經典的玩具問題，但我們是在 Go Tour 中看到它才想起來的。"
 }

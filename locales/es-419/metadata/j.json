@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar J",
   "exercise:saddle-points:name": "Puntos de silla",
   "exercise:saddle-points:blurb": "Detectar los puntos de silla en una matriz.",
-  "exercise:saddle-points:source": "Problemas de práctica de programación de J Dalbey"
+  "exercise:saddle-points:source": "Problemas de práctica de programación de J Dalbey",
+  "exercise:word-count:name": "Conteo de palabras",
+  "exercise:word-count:blurb": "Dada una frase, cuenta las apariciones de cada palabra en esa frase.",
+  "exercise:word-count:source": "Este es un problema clásico de juguete, pero lo recordamos al verlo en el Go Tour."
 }

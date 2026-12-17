@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser J",
   "exercise:saddle-points:name": "Points de selle",
   "exercise:saddle-points:blurb": "Détecter les points de selle dans une matrice.",
-  "exercise:saddle-points:source": "Les problèmes de Programming Practice de J Dalbey"
+  "exercise:saddle-points:source": "Les problèmes de Programming Practice de J Dalbey",
+  "exercise:word-count:name": "Comptage de mots",
+  "exercise:word-count:blurb": "Étant donné une phrase, compte les occurrences de chaque mot de cette phrase.",
+  "exercise:word-count:source": "C'est un problème jouet classique, mais on s'en est souvenu en le voyant dans le Go Tour."
 }

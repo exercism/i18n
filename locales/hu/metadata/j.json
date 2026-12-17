@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek elsajátítani a J-t",
   "exercise:saddle-points:name": "Nyeregpontok",
   "exercise:saddle-points:blurb": "Keresd meg a nyeregpontokat egy mátrixban.",
-  "exercise:saddle-points:source": "J Dalbey Programming Practice feladatai"
+  "exercise:saddle-points:source": "J Dalbey Programming Practice feladatai",
+  "exercise:word-count:name": "Szószámlálás",
+  "exercise:word-count:blurb": "Adott egy kifejezés; számold meg benne az egyes szavak előfordulásait.",
+  "exercise:word-count:source": "Ez egy klasszikus gyakorlófeladat, de a Go Tourban látva újra eszünkbe jutott."
 }

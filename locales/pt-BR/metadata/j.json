@@ -173,5 +173,8 @@
   "doc:resources:blurb": "Uma coleção de recursos úteis para ajudar você a dominar J",
   "exercise:saddle-points:name": "Pontos de sela",
   "exercise:saddle-points:blurb": "Detecte pontos de sela em uma matriz.",
-  "exercise:saddle-points:source": "Problemas de Programming Practice, de J Dalbey"
+  "exercise:saddle-points:source": "Problemas de Programming Practice, de J Dalbey",
+  "exercise:word-count:name": "Contagem de palavras",
+  "exercise:word-count:blurb": "Dada uma frase, conte as ocorrências de cada palavra nessa frase.",
+  "exercise:word-count:source": "Este é um problema clássico de treino, mas nos lembramos dele ao vê-lo no Tour of Go."
 }
