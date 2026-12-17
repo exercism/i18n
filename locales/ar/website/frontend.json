@@ -4047,5 +4047,23 @@
     "asIs": "الصق كما هو",
     "spoiler": "كتلة الكود داخل قسم الإخفاء",
     "codeBlock": "كتلة الكود"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "مخطط الأصناف",
+    "names.entityRelationship": "مخطط علاقات الكيانات",
+    "names.flowchart": "مخطط انسيابي",
+    "names.gantt": "مخطط جانت",
+    "names.gitGraph": "مخطط Git",
+    "names.journey": "رحلة المستخدم",
+    "names.mindmap": "خريطة ذهنية",
+    "names.pie": "مخطط دائري",
+    "names.sequence": "مخطط التتابع",
+    "names.state": "مخطط الحالات",
+    "names.timeline": "الخط الزمني",
+    "names.other": "مخطط",
+    "showSource": "إظهار المصدر",
+    "showDiagram": "إظهار المخطط",
+    "tooLong": "يمكن أن يبلغ طول المخططات {{maxLength}} حرفًا كحد أقصى.",
+    "cantDraw": "لا يمكن رسم هذا المخطط:"
   }
 }

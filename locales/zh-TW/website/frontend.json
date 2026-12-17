@@ -3592,5 +3592,23 @@
     "asIs": "直接貼上",
     "spoiler": "放在劇透中的程式區塊",
     "codeBlock": "程式區塊"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "類別圖",
+    "names.entityRelationship": "實體關係圖",
+    "names.flowchart": "流程圖",
+    "names.gantt": "甘特圖",
+    "names.gitGraph": "Git 圖",
+    "names.journey": "使用者旅程",
+    "names.mindmap": "心智圖",
+    "names.pie": "圓餅圖",
+    "names.sequence": "時序圖",
+    "names.state": "狀態圖",
+    "names.timeline": "時間軸",
+    "names.other": "圖表",
+    "showSource": "顯示原始碼",
+    "showDiagram": "顯示圖表",
+    "tooLong": "圖表最多可有 {{maxLength}} 個字元。",
+    "cantDraw": "無法繪製這張圖表："
   }
 }

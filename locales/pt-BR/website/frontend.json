@@ -3784,5 +3784,23 @@
     "asIs": "Colar como está",
     "spoiler": "Bloco de código em um spoiler",
     "codeBlock": "Bloco de código"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "Diagrama de classes",
+    "names.entityRelationship": "Diagrama de entidade-relacionamento",
+    "names.flowchart": "Fluxograma",
+    "names.gantt": "Gráfico de Gantt",
+    "names.gitGraph": "Grafo do Git",
+    "names.journey": "Jornada do usuário",
+    "names.mindmap": "Mapa mental",
+    "names.pie": "Gráfico de pizza",
+    "names.sequence": "Diagrama de sequência",
+    "names.state": "Diagrama de estados",
+    "names.timeline": "Linha do tempo",
+    "names.other": "Diagrama",
+    "showSource": "Mostrar código-fonte",
+    "showDiagram": "Mostrar diagrama",
+    "tooLong": "Os diagramas podem ter até {{maxLength}} caracteres.",
+    "cantDraw": "Não é possível desenhar este diagrama:"
   }
 }

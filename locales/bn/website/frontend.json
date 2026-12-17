@@ -3683,5 +3683,23 @@
     "asIs": "যেভাবে আছে সেভাবেই পেস্ট করুন",
     "spoiler": "স্পয়লারের ভেতরে কোড ব্লক",
     "codeBlock": "কোড ব্লক"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "ক্লাস ডায়াগ্রাম",
+    "names.entityRelationship": "এনটিটি রিলেশনশিপ ডায়াগ্রাম",
+    "names.flowchart": "ফ্লোচার্ট",
+    "names.gantt": "গ্যান্ট চার্ট",
+    "names.gitGraph": "Git গ্রাফ",
+    "names.journey": "ইউজার জার্নি",
+    "names.mindmap": "মাইন্ড ম্যাপ",
+    "names.pie": "পাই চার্ট",
+    "names.sequence": "সিকোয়েন্স ডায়াগ্রাম",
+    "names.state": "স্টেট ডায়াগ্রাম",
+    "names.timeline": "টাইমলাইন",
+    "names.other": "ডায়াগ্রাম",
+    "showSource": "সোর্স দেখুন",
+    "showDiagram": "ডায়াগ্রাম দেখুন",
+    "tooLong": "ডায়াগ্রাম সর্বোচ্চ {{maxLength}} অক্ষর পর্যন্ত লম্বা হতে পারে।",
+    "cantDraw": "এই ডায়াগ্রামটি আঁকা যাচ্ছে না:"
   }
 }

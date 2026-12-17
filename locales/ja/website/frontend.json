@@ -3592,5 +3592,23 @@
     "asIs": "そのまま貼り付ける",
     "spoiler": "ネタバレで囲んだコードブロック",
     "codeBlock": "コードブロック"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "クラス図",
+    "names.entityRelationship": "エンティティ関連図",
+    "names.flowchart": "フローチャート",
+    "names.gantt": "ガントチャート",
+    "names.gitGraph": "Gitグラフ",
+    "names.journey": "ユーザージャーニー",
+    "names.mindmap": "マインドマップ",
+    "names.pie": "円グラフ",
+    "names.sequence": "シーケンス図",
+    "names.state": "状態図",
+    "names.timeline": "タイムライン",
+    "names.other": "図",
+    "showSource": "ソースを表示",
+    "showDiagram": "図を表示",
+    "tooLong": "図は{{maxLength}}文字までです。",
+    "cantDraw": "この図は描画できません："
   }
 }

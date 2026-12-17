@@ -3683,5 +3683,23 @@
     "asIs": "بدون تغییر جای‌گذاری کنید",
     "spoiler": "بلوک کد در اسپویلر",
     "codeBlock": "بلوک کد"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "نمودار کلاس",
+    "names.entityRelationship": "نمودار رابطه‌ی موجودیت",
+    "names.flowchart": "نمودار گردش کار",
+    "names.gantt": "نمودار گانت",
+    "names.gitGraph": "نمودار Git",
+    "names.journey": "سفر کاربر",
+    "names.mindmap": "نقشه‌ی ذهنی",
+    "names.pie": "نمودار دایره‌ای",
+    "names.sequence": "نمودار توالی",
+    "names.state": "نمودار وضعیت",
+    "names.timeline": "خط زمانی",
+    "names.other": "نمودار",
+    "showSource": "نمایش منبع",
+    "showDiagram": "نمایش نمودار",
+    "tooLong": "طول نمودارها می‌تواند تا {{maxLength}} نویسه باشد.",
+    "cantDraw": "این نمودار را نمی‌توان رسم کرد:"
   }
 }

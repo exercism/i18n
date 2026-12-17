@@ -3702,5 +3702,23 @@
     "asIs": "Beillesztés változatlanul",
     "spoiler": "Kódblokk spoilerben",
     "codeBlock": "Kódblokk"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "Osztálydiagram",
+    "names.entityRelationship": "Egyed-kapcsolat diagram",
+    "names.flowchart": "Folyamatábra",
+    "names.gantt": "Gantt-diagram",
+    "names.gitGraph": "Git-gráf",
+    "names.journey": "Felhasználói utazás",
+    "names.mindmap": "Gondolattérkép",
+    "names.pie": "Kördiagram",
+    "names.sequence": "Szekvenciadiagram",
+    "names.state": "Állapotdiagram",
+    "names.timeline": "Idővonal",
+    "names.other": "Diagram",
+    "showSource": "Forrás megjelenítése",
+    "showDiagram": "Diagram megjelenítése",
+    "tooLong": "A diagramok legfeljebb {{maxLength}} karakter hosszúak lehetnek.",
+    "cantDraw": "Ezt a diagramot nem lehet megrajzolni:"
   }
 }

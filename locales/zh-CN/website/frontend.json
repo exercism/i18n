@@ -3592,5 +3592,23 @@
     "asIs": "直接粘贴",
     "spoiler": "放在剧透里的代码块",
     "codeBlock": "代码块"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "类图",
+    "names.entityRelationship": "实体关系图",
+    "names.flowchart": "流程图",
+    "names.gantt": "甘特图",
+    "names.gitGraph": "Git 图",
+    "names.journey": "用户旅程图",
+    "names.mindmap": "思维导图",
+    "names.pie": "饼图",
+    "names.sequence": "时序图",
+    "names.state": "状态图",
+    "names.timeline": "时间线",
+    "names.other": "图表",
+    "showSource": "显示源代码",
+    "showDiagram": "显示图表",
+    "tooLong": "图表最多可以有 {{maxLength}} 个字符。",
+    "cantDraw": "无法绘制这张图表："
   }
 }

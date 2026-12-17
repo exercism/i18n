@@ -3683,5 +3683,23 @@
     "asIs": "जैसा है वैसा ही पेस्ट करें",
     "spoiler": "स्पॉइलर में कोड ब्लॉक",
     "codeBlock": "कोड ब्लॉक"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "क्लास आरेख",
+    "names.entityRelationship": "एंटिटी संबंध आरेख",
+    "names.flowchart": "फ्लोचार्ट",
+    "names.gantt": "गैंट चार्ट",
+    "names.gitGraph": "Git ग्राफ",
+    "names.journey": "उपयोगकर्ता यात्रा",
+    "names.mindmap": "माइंड मैप",
+    "names.pie": "पाई चार्ट",
+    "names.sequence": "सीक्वेंस आरेख",
+    "names.state": "स्थिति आरेख",
+    "names.timeline": "टाइमलाइन",
+    "names.other": "आरेख",
+    "showSource": "स्रोत दिखाएँ",
+    "showDiagram": "आरेख दिखाएँ",
+    "tooLong": "आरेख में अधिकतम {{maxLength}} अक्षर हो सकते हैं।",
+    "cantDraw": "यह आरेख नहीं बनाया जा सकता:"
   }
 }

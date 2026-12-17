@@ -3689,5 +3689,23 @@
     "asIs": "Επικόλληση ως έχει",
     "spoiler": "Μπλοκ κώδικα σε spoiler",
     "codeBlock": "Μπλοκ κώδικα"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "Διάγραμμα κλάσεων",
+    "names.entityRelationship": "Διάγραμμα οντοτήτων-συσχετίσεων",
+    "names.flowchart": "Διάγραμμα ροής",
+    "names.gantt": "Διάγραμμα Gantt",
+    "names.gitGraph": "Γράφημα Git",
+    "names.journey": "Ταξίδι χρήστη",
+    "names.mindmap": "Νοητικός χάρτης",
+    "names.pie": "Κυκλικό διάγραμμα",
+    "names.sequence": "Διάγραμμα ακολουθίας",
+    "names.state": "Διάγραμμα καταστάσεων",
+    "names.timeline": "Χρονολόγιο",
+    "names.other": "Διάγραμμα",
+    "showSource": "Εμφάνιση πηγαίου κώδικα",
+    "showDiagram": "Εμφάνιση διαγράμματος",
+    "tooLong": "Τα διαγράμματα μπορούν να έχουν έως {{maxLength}} χαρακτήρες.",
+    "cantDraw": "Αυτό το διάγραμμα δε μπορεί να σχεδιαστεί:"
   }
 }

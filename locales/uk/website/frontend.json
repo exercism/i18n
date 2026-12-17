@@ -3875,5 +3875,23 @@
     "asIs": "Вставити як є",
     "spoiler": "Блок коду під спойлером",
     "codeBlock": "Блок коду"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "Діаграма класів",
+    "names.entityRelationship": "Діаграма звʼязків сутностей",
+    "names.flowchart": "Блок-схема",
+    "names.gantt": "Діаграма Ганта",
+    "names.gitGraph": "Граф Git",
+    "names.journey": "Подорож користувача",
+    "names.mindmap": "Карта думок",
+    "names.pie": "Кругова діаграма",
+    "names.sequence": "Діаграма послідовності",
+    "names.state": "Діаграма станів",
+    "names.timeline": "Часова шкала",
+    "names.other": "Діаграма",
+    "showSource": "Показати джерело",
+    "showDiagram": "Показати діаграму",
+    "tooLong": "Діаграми можуть містити до {{maxLength}} символів.",
+    "cantDraw": "Цю діаграму неможливо намалювати:"
   }
 }

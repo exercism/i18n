@@ -3683,5 +3683,23 @@
     "asIs": "Unverändert einfügen",
     "spoiler": "Block in einem Spoiler",
     "codeBlock": "Block"
+  },
+  "utils/forum/mermaid-diagrams.ts": {
+    "names.class": "Klassendiagramm",
+    "names.entityRelationship": "Entity-Relationship-Diagramm",
+    "names.flowchart": "Flussdiagramm",
+    "names.gantt": "Gantt-Diagramm",
+    "names.gitGraph": "Git-Graph",
+    "names.journey": "User Journey",
+    "names.mindmap": "Mindmap",
+    "names.pie": "Kreisdiagramm",
+    "names.sequence": "Sequenzdiagramm",
+    "names.state": "Zustandsdiagramm",
+    "names.timeline": "Zeitleiste",
+    "names.other": "Diagramm",
+    "showSource": "Quellcode anzeigen",
+    "showDiagram": "Diagramm anzeigen",
+    "tooLong": "Diagramme können bis zu {{maxLength}} Zeichen lang sein.",
+    "cantDraw": "Dieses Diagramm kann nicht gezeichnet werden:"
   }
 }
