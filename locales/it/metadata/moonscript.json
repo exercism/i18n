@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "Usa le metatabelle per creare tabelle con valori predefiniti, valori calcolati, scritture controllate e viste di sola lettura.",
   "exercise:request-builder:blurb": "Usa i blocchi with per configurare in modo conciso tabelle di richiesta e oggetti builder.",
   "exercise:trait-composer:blurb": "Usa il modulo moon per ispezionare classi, raggruppare valori e condividere capacità tra classi e oggetti.",
-  "exercise:tag-catalog:blurb": "Usa List, Set e tablex di Penlight per lavorare con elementi, tag e metadati di un catalogo di negozio.",
+  "exercise:tag-catalog:blurb": "Usa List, Set e tablex di Penlight per lavorare con elementi, tag e dettagli di un catalogo di negozio.",
   "exercise:regular-chatbot:blurb": "Usa il modulo re per costruire un chatbot che controlla i comandi, ripulisce il testo, estrae i dettagli e riconosce le parentesi annidate."
 }

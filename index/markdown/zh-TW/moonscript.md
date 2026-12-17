@@ -757,9 +757,12 @@ This page is generated from [the index](../../json/zh-TW/moonscript.json) by `sc
 
 ### Tag Catalog (標籤目錄)
 
-- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e6/bc/e8948a91d26aeb497a2a4b4c1dda9a155d32.md)
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/f7/40/b18bffbb21500802a89d30449d52cd502ae5.md)
-- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/f8/6a/bb9eae1f4b032cacb07f909b3ae12eca02c3.md)
+- `instructions.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/68/ff/dee19dc20bbc252155eea231a02cd8430501.md)
+  - [`e6bce8948a`](../../../locales/zh-TW/content/e6/bc/e8948a91d26aeb497a2a4b4c1dda9a155d32.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/80/c0/c276b5dfe8fb1d96619dbb0a6a9aaef0062e.md)
+  - [`f740b18bff`](../../../locales/zh-TW/content/f7/40/b18bffbb21500802a89d30449d52cd502ae5.md)
+- `hints.md` ([English](https://github.com/exercism/moonscript/blob/main/exercises/concept/tag-catalog/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/d3/12/d0496cfc11d3b749e8f32085bddb8ca88b04.md)
+  - [`f86abb9eae`](../../../locales/zh-TW/content/f8/6a/bb9eae1f4b032cacb07f909b3ae12eca02c3.md)
 
 ### Take-A-Number (抽號碼牌)
 
@@ -942,7 +945,8 @@ This page is generated from [the index](../../json/zh-TW/moonscript.json) by `sc
 
 ### Penlight
 
-- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/introduction.md)): [Latest](../../../locales/zh-TW/content/00/f9/5950326d54f90a3b56ed644b97c77d4dcd58.md)
+- `introduction.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/introduction.md)): [Latest](../../../locales/zh-TW/content/e3/a4/be4413eb792c5047b9f7ceed97f027d36669.md)
+  - [`00f9595032`](../../../locales/zh-TW/content/00/f9/5950326d54f90a3b56ed644b97c77d4dcd58.md)
 - `about.md` ([English](https://github.com/exercism/moonscript/blob/main/concepts/penlight/about.md)): [Latest](../../../locales/zh-TW/content/aa/ea/61a2dce0b42aba73e9957bcd289f3082dce4.md)
 
 ### Sequences (序列)

@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "使用元表构建带默认值、计算值、受检写入和只读视图的表。",
   "exercise:request-builder:blurb": "使用 with 块简洁地配置请求表和构建器对象。",
   "exercise:trait-composer:blurb": "使用 moon 模块检查类、对值分组，并在类和对象之间共享能力。",
-  "exercise:tag-catalog:blurb": "使用 Penlight 的 List、Set 和 tablex 处理商店目录中的条目、标签和元数据。",
+  "exercise:tag-catalog:blurb": "使用 Penlight 的 List、Set 和 tablex 处理商店目录中的条目、标签和详细信息。",
   "exercise:regular-chatbot:blurb": "使用 re 模块构建一个聊天机器人，让它检查命令、清理文本、提取细节，并匹配嵌套的括号。"
 }

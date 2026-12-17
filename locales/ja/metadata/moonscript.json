@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "メタテーブルを使って、デフォルト値、計算値、チェック付きの書き込み、読み取り専用のビューを持つテーブルを組み立てます。",
   "exercise:request-builder:blurb": "`with`ブロックを使って、リクエストのテーブルとビルダーオブジェクトを簡潔に設定します。",
   "exercise:trait-composer:blurb": "`moon`モジュールを使って、クラスを調べ、値をグループ化し、クラスとオブジェクトの間で機能を共有します。",
-  "exercise:tag-catalog:blurb": "Penlightの`List`、`Set`、`tablex`を使って、ショップカタログの項目、タグ、メタデータを扱います。",
+  "exercise:tag-catalog:blurb": "Penlightの`List`、`Set`、`tablex`を使って、ショップカタログの項目、タグ、詳細を扱います。",
   "exercise:regular-chatbot:blurb": "`re`モジュールを使って、コマンドの確認、テキストの整理、詳細の抽出、入れ子の括弧のマッチングを行うチャットボットを作りましょう。"
 }

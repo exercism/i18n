@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "Verwende Metatabellen, um Tabellen mit Standardwerten, berechneten Werten, geprüften Schreibzugriffen und schreibgeschützten Ansichten zu erstellen.",
   "exercise:request-builder:blurb": "Verwende with-Blöcke, um Request-Tabellen und Builder-Objekte prägnant zu konfigurieren.",
   "exercise:trait-composer:blurb": "Verwende das moon-Modul, um Klassen zu inspizieren, Werte zu gruppieren und Fähigkeiten zwischen Klassen und Objekten zu teilen.",
-  "exercise:tag-catalog:blurb": "Verwende Penlights List, Set und tablex, um mit den Artikeln, Tags und Metadaten eines Shop-Katalogs zu arbeiten.",
+  "exercise:tag-catalog:blurb": "Verwende Penlights List, Set und tablex, um mit den Artikeln, Tags und Details eines Shop-Katalogs zu arbeiten.",
   "exercise:regular-chatbot:blurb": "Nutze das re-Modul, um einen Chatbot zu bauen, der Befehle prüft, Text bereinigt, Details extrahiert und verschachtelte Klammern abgleicht."
 }

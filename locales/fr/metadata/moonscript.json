@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "Utilise des métatables pour construire des tables avec des valeurs par défaut, des valeurs calculées, des écritures contrôlées et des vues en lecture seule.",
   "exercise:request-builder:blurb": "Utilise les blocs `with` pour configurer de façon concise des tables de requête et des objets constructeurs.",
   "exercise:trait-composer:blurb": "Utilise le module `moon` pour inspecter des classes, regrouper des valeurs et partager des capacités entre classes et objets.",
-  "exercise:tag-catalog:blurb": "Utilise `List`, `Set` et `tablex` de Penlight pour manipuler les articles, les étiquettes et les métadonnées d'un catalogue de boutique.",
+  "exercise:tag-catalog:blurb": "Utilise `List`, `Set` et `tablex` de Penlight pour manipuler les articles, les étiquettes et les détails d'un catalogue de boutique.",
   "exercise:regular-chatbot:blurb": "Utilise le module `re` pour créer un chatbot qui vérifie les commandes, nettoie le texte, en extrait les détails et associe les crochets imbriqués par paires."
 }

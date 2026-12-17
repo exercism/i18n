@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "Használj metatáblákat alapértelmezett értékeket, számított értékeket, ellenőrzött írásokat és írásvédett nézeteket tartalmazó táblák építéséhez.",
   "exercise:request-builder:blurb": "Használj with blokkokat kéréstáblák és építő objektumok tömör beállításához.",
   "exercise:trait-composer:blurb": "Használd a moon modult osztályok vizsgálatához, értékek csoportosításához, valamint képességek megosztásához osztályok és objektumok között.",
-  "exercise:tag-catalog:blurb": "Használd a Penlight List, Set és tablex moduljait egy bolt katalógusának elemeivel, címkéivel és metaadataival való munkához.",
+  "exercise:tag-catalog:blurb": "Használd a Penlight List, Set és tablex moduljait egy bolt katalógusának elemeivel, címkéivel és részleteivel való munkához.",
   "exercise:regular-chatbot:blurb": "A re modul segítségével építs egy chatbotot, amely ellenőrzi a parancsokat, megtisztítja a szöveget, részleteket nyer ki, és párosítja az egymásba ágyazott zárójeleket."
 }

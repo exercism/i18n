@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "메타테이블을 사용해 기본값, 계산된 값, 쓰기 검사, 읽기 전용 뷰를 가진 테이블을 만들어요.",
   "exercise:request-builder:blurb": "with 블록을 사용해 요청 테이블과 빌더 객체를 간결하게 구성해요.",
   "exercise:trait-composer:blurb": "moon 모듈을 사용해 클래스를 검사하고, 값을 그룹화하고, 클래스와 객체 사이에 능력을 공유해요.",
-  "exercise:tag-catalog:blurb": "Penlight의 List, Set, tablex를 사용해 상점 카탈로그의 항목, 태그, 메타데이터를 다뤄요.",
+  "exercise:tag-catalog:blurb": "Penlight의 List, Set, tablex를 사용해 상점 카탈로그의 항목, 태그, 세부 정보를 다뤄요.",
   "exercise:regular-chatbot:blurb": "re 모듈을 사용해 명령을 확인하고 텍스트를 정리하며 세부 정보를 추출하고 중첩된 괄호의 짝을 맞추는 챗봇을 만들어요."
 }

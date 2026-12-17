@@ -498,6 +498,6 @@
   "exercise:read-only-schema:blurb": "使用中繼表建立具有預設值、計算值、受檢查的寫入與唯讀檢視的表。",
   "exercise:request-builder:blurb": "使用 with 區塊簡潔地設定請求表與建構器物件。",
   "exercise:trait-composer:blurb": "使用 moon 模組檢查類別、群組值，並在類別與物件之間共享能力。",
-  "exercise:tag-catalog:blurb": "使用 Penlight 的 List、Set 與 tablex 處理商店目錄的品項、標籤與中繼資料。",
+  "exercise:tag-catalog:blurb": "使用 Penlight 的 List、Set 與 tablex 處理商店目錄的品項、標籤與細節。",
   "exercise:regular-chatbot:blurb": "使用 re 模組打造一個聊天機器人，讓它檢查指令、清理文字、擷取細節，並比對巢狀括號。"
 }
