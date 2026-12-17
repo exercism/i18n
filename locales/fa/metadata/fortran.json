@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "میز گردان ردیاب",
   "exercise:secrets:blurb": "با رمزگشایی یک پیام محرمانه، با عملیات بیتی آشنا شوید.",
   "exercise:pipers-pie:blurb": "برای آشنایی با «بازگشت»، به Piper در محاسبه‌ی π برای پای بی‌نقصش کمک کنید.",
-  "exercise:tracking-turntable:blurb": "برای آشنایی با «اعداد مختلط»، سوزن صفحه‌گردان را بین ترک‌ها جابه‌جا کنید."
+  "exercise:tracking-turntable:blurb": "برای آشنایی با «اعداد مختلط»، سوزن صفحه‌گردان را بین ترک‌ها جابه‌جا کنید.",
+  "exercise:magician-in-training:name": "جادوگر کارآموز",
+  "exercise:party-robot:name": "ربات مهمانی",
+  "exercise:magician-in-training:blurb": "با کمک به الیز در ظاهر و ناپدید کردن کارت‌ها، درباره‌ی آرایه‌های قابل تخصیص یاد بگیرید.",
+  "exercise:party-robot:blurb": "با برنامه‌نویسی یک ربات مهمانی برای خوش‌آمدگویی به مهمان‌ها و راهنمایی آن‌ها به صندلی‌هایشان، درباره‌ی قالب‌بندی رشته‌ها یاد بگیرید."
 }

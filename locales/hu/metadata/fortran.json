@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "Lemezjátszó-követés",
   "exercise:secrets:blurb": "Ismerd meg a bitműveleteket egy titkos üzenet visszafejtésével.",
   "exercise:pipers-pie:blurb": "Ismerd meg a rekurziót, és segíts Pipernek kiszámítani a π-t a tökéletes pitéjéhez.",
-  "exercise:tracking-turntable:blurb": "Ismerd meg a komplex számokat, és mozgasd a lemezjátszó tűjét a sávok között."
+  "exercise:tracking-turntable:blurb": "Ismerd meg a komplex számokat, és mozgasd a lemezjátszó tűjét a sávok között.",
+  "exercise:magician-in-training:name": "Bűvésztanonc",
+  "exercise:party-robot:name": "Partirobot",
+  "exercise:magician-in-training:blurb": "Ismerd meg az allokálható tömböket, miközben segítesz Elyse-nek kártyákat megjeleníteni és eltüntetni.",
+  "exercise:party-robot:blurb": "Ismerd meg a stringek formázását azzal, hogy programozol egy partirobotot, amely köszönti a vendégeket, és elvezeti őket a helyükre."
 }

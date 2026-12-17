@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "Πικάπ παρακολούθησης",
   "exercise:secrets:blurb": "Μάθε για τις πράξεις bitwise αποκρυπτογραφώντας ένα μυστικό μήνυμα.",
   "exercise:pipers-pie:blurb": "Μάθε για την αναδρομή βοηθώντας την Piper να υπολογίσει το π για την τέλεια πίτα της.",
-  "exercise:tracking-turntable:blurb": "Μάθε για τους μιγαδικούς αριθμούς μετακινώντας τη βελόνα ενός πικάπ από κομμάτι σε κομμάτι."
+  "exercise:tracking-turntable:blurb": "Μάθε για τους μιγαδικούς αριθμούς μετακινώντας τη βελόνα ενός πικάπ από κομμάτι σε κομμάτι.",
+  "exercise:magician-in-training:name": "Ασκούμενος Μάγος",
+  "exercise:party-robot:name": "Ρομπότ πάρτι",
+  "exercise:magician-in-training:blurb": "Μάθε για τους πίνακες allocatable βοηθώντας την Elyse να εμφανίζει και να εξαφανίζει κάρτες.",
+  "exercise:party-robot:blurb": "Μάθε για τη μορφοποίηση συμβολοσειρών προγραμματίζοντας ένα ρομπότ πάρτι που χαιρετά τους καλεσμένους και τους δείχνει τις θέσεις τους."
 }

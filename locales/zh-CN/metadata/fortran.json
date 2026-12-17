@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "追踪转盘",
   "exercise:secrets:blurb": "通过解密一条秘密消息，学习位运算。",
   "exercise:pipers-pie:blurb": "帮 Piper 为她的完美馅饼算出 π，以此学习递归。",
-  "exercise:tracking-turntable:blurb": "通过拨动唱机的唱针切换音轨，学习复数。"
+  "exercise:tracking-turntable:blurb": "通过拨动唱机的唱针切换音轨，学习复数。",
+  "exercise:magician-in-training:name": "见习魔术师",
+  "exercise:party-robot:name": "派对机器人",
+  "exercise:magician-in-training:blurb": "帮助 Elyse 让卡片出现又消失，从中学习可分配数组。",
+  "exercise:party-robot:blurb": "给派对机器人编程，让它迎接客人并把他们带到座位上，从中学习字符串格式化。"
 }

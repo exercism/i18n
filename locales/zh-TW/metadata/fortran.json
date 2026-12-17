@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "追蹤轉盤",
   "exercise:secrets:blurb": "透過解密一則秘密訊息，學習位元運算。",
   "exercise:pipers-pie:blurb": "幫 Piper 計算她完美派所需的 π，從中學習遞迴。",
-  "exercise:tracking-turntable:blurb": "透過把唱盤的唱針移到不同曲目之間，學習複數。"
+  "exercise:tracking-turntable:blurb": "透過把唱盤的唱針移到不同曲目之間，學習複數。",
+  "exercise:magician-in-training:name": "見習魔術師",
+  "exercise:party-robot:name": "派對機器人",
+  "exercise:magician-in-training:blurb": "透過幫 Elyse 讓卡片出現和消失，學習可配置陣列。",
+  "exercise:party-robot:blurb": "透過寫程式讓派對機器人向賓客打招呼並帶他們入座，學習字串格式化。"
 }

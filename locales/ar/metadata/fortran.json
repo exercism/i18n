@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "تتبّع القرص الدوّار",
   "exercise:secrets:blurb": "تعرّف على العمليات البتّية من خلال فك تشفير رسالة سرية.",
   "exercise:pipers-pie:blurb": "تعلّم الاستدعاء الذاتي من خلال مساعدة Piper في حساب π لفطيرتها المثالية.",
-  "exercise:tracking-turntable:blurb": "تعلّم الأعداد المركبة من خلال تحريك إبرة القرص الدوّار بين المقطوعات."
+  "exercise:tracking-turntable:blurb": "تعلّم الأعداد المركبة من خلال تحريك إبرة القرص الدوّار بين المقطوعات.",
+  "exercise:magician-in-training:name": "ساحر متدرّب",
+  "exercise:party-robot:name": "روبوت الحفلة",
+  "exercise:magician-in-training:blurb": "تعرّف على المصفوفات القابلة للتخصيص من خلال مساعدة Elyse في جعل البطاقات تظهر وتختفي.",
+  "exercise:party-robot:blurb": "تعرّف على تنسيق السلاسل النصية من خلال برمجة روبوت حفلة ليرحّب بالضيوف ويرشدهم إلى مقاعدهم."
 }

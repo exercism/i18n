@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "턴테이블 추적",
   "exercise:secrets:blurb": "비밀 메시지를 해독하면서 비트 연산을 배워요.",
   "exercise:pipers-pie:blurb": "완벽한 파이를 만들기 위해 π를 계산하는 파이퍼를 도우면서 재귀에 대해 배워요.",
-  "exercise:tracking-turntable:blurb": "턴테이블의 바늘을 트랙 사이로 옮기면서 복소수에 대해 배워요."
+  "exercise:tracking-turntable:blurb": "턴테이블의 바늘을 트랙 사이로 옮기면서 복소수에 대해 배워요.",
+  "exercise:magician-in-training:name": "수습 마법사",
+  "exercise:party-robot:name": "파티 로봇",
+  "exercise:magician-in-training:blurb": "Elyse를 도와 카드가 나타났다 사라지게 하면서 할당 가능한 배열에 대해 배워요.",
+  "exercise:party-robot:blurb": "손님을 맞이하고 자리로 안내하는 파티 로봇을 프로그래밍하면서 문자열 포맷팅에 대해 배워요."
 }

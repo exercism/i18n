@@ -319,6 +319,18 @@ This page is generated from [the index](../../json/uk/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/uk/content/ce/1e/0deb82fe0e0ddf2e3bbf35eadbf72ee4523c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/uk/content/27/4e/73103bf2d16e8ec25389a74957ed871d856c.md)
 
+### Magician in Training (Маг-початківець)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/magician-in-training/.docs/instructions.md)): [Latest](../../../locales/uk/content/31/61/6bdd4b7d24fd2b948e5d64e27b0f8babff34.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/magician-in-training/.docs/introduction.md)): [Latest](../../../locales/uk/content/c5/24/7aa29660ea8c0df9421e7484db1c6246c70f.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/magician-in-training/.docs/hints.md)): [Latest](../../../locales/uk/content/53/26/15128d99f0ac94c164ba14a779e07064e991.md)
+
+### Party Robot (Робот для вечірки)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/party-robot/.docs/instructions.md)): [Latest](../../../locales/uk/content/16/f3/f23abfc852ef838b84234226ce7c36043d3d.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/party-robot/.docs/introduction.md)): [Latest](../../../locales/uk/content/d2/b2/eb8f4177b615a079bac6d6f2638d6782107f.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/party-robot/.docs/hints.md)): [Latest](../../../locales/uk/content/f7/53/7f8c151b05ac9f228f460ab349b0abff202c.md)
+
 ### Piper's Pie (Пиріг Пайпер)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/instructions.md)): [Latest](../../../locales/uk/content/e6/f4/d677c8483c82a86611c2286c01c68274ab45.md)

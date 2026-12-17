@@ -239,5 +239,9 @@
   "exercise:tracking-turntable:name": "Tornamesa de seguimiento",
   "exercise:secrets:blurb": "Aprende sobre operaciones bit a bit descifrando un mensaje secreto.",
   "exercise:pipers-pie:blurb": "Aprende sobre recursión ayudando a Piper a calcular π para su pastel perfecto.",
-  "exercise:tracking-turntable:blurb": "Aprende sobre los números complejos moviendo la aguja de un tocadiscos entre pistas."
+  "exercise:tracking-turntable:blurb": "Aprende sobre los números complejos moviendo la aguja de un tocadiscos entre pistas.",
+  "exercise:magician-in-training:name": "Aprendiz de mago",
+  "exercise:party-robot:name": "Robot fiestero",
+  "exercise:magician-in-training:blurb": "Aprende sobre los arrays asignables ayudando a Elyse a hacer que las tarjetas aparezcan y desaparezcan.",
+  "exercise:party-robot:blurb": "Aprende sobre el formato de strings programando un robot de fiesta para que reciba a los invitados y los acompañe hasta sus asientos."
 }
