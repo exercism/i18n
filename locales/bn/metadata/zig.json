@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Zig-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ",
   "exercise:game-of-life:name": "কনওয়ের গেম অফ লাইফ",
   "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "হতবুদ্ধিকর জন্মদিন",
+  "exercise:baffling-birthdays:blurb": "জন্মদিন প্যারাডক্সের সম্ভাব্যতা অনুমান করুন।",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, die dir helfen, Zig zu meistern",
   "exercise:game-of-life:name": "Conways Spiel des Lebens",
   "exercise:game-of-life:blurb": "Implementiere Conways Spiel des Lebens.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "Verblüffende Geburtstage",
+  "exercise:baffling-birthdays:blurb": "Schätze die Wahrscheinlichkeiten des Geburtstagsparadoxons.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

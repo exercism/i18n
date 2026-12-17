@@ -324,5 +324,8 @@
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Zig",
   "exercise:game-of-life:name": "بازی زندگی کانوی",
   "exercise:game-of-life:blurb": "بازی زندگی کانوی را پیاده‌سازی کنید.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "تولدهای گیج‌کننده",
+  "exercise:baffling-birthdays:blurb": "احتمال‌های پارادوکس تولد را تخمین بزنید.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

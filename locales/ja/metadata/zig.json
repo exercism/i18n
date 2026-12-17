@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Zigをマスターするのに役立つリソースを集めました。",
   "exercise:game-of-life:name": "コンウェイのライフゲーム",
   "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "不可解な誕生日",
+  "exercise:baffling-birthdays:blurb": "誕生日のパラドックスの確率を推定してください。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

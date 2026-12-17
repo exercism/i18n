@@ -45,6 +45,12 @@ This page is generated from [the index](../../json/es-419/zig.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/es-419/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
 
+### Baffling Birthdays (Cumpleaños desconcertantes)
+
+- `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/baffling-birthdays/.docs/instructions.md)): [Latest](../../../locales/es-419/content/a0/1e/c86796ac6bc6e2873dca01003a8e5f02ee32.md)
+- `instructions.append.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/baffling-birthdays/.docs/instructions.append.md)): [Latest](../../../locales/es-419/content/0f/38/f78561af2d34d148f0a25f4a4b4aef28d06c.md)
+- `introduction.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/baffling-birthdays/.docs/introduction.md)): [Latest](../../../locales/es-419/content/97/da/bd1e6cfffbcb4a20748b3b328e8cbc284b98.md)
+
 ### Binary Search (Búsqueda binaria)
 
 - `instructions.md` ([English](https://github.com/exercism/zig/blob/main/exercises/practice/binary-search/.docs/instructions.md)): [Latest](../../../locales/es-419/content/12/f4/358ebcd8c63ffc623eca661c55da4419e410.md)

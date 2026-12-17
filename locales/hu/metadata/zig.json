@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Ziget.",
   "exercise:game-of-life:name": "Conway életjátéka",
   "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "Meghökkentő születésnapok",
+  "exercise:baffling-birthdays:blurb": "Becsüld meg a születésnapi paradoxon valószínűségeit.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

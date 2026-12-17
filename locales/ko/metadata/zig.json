@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Zig를 마스터하는 데 도움이 되는 유용한 자료 모음",
   "exercise:game-of-life:name": "콘웨이의 생명 게임",
   "exercise:game-of-life:blurb": "콘웨이의 생명 게임을 구현해요.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "놀라운 생일",
+  "exercise:baffling-birthdays:blurb": "생일 역설의 확률을 추정해요.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

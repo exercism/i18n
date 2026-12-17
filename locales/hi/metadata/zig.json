@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Zig में महारत हासिल करने में मदद करने वाले उपयोगी संसाधनों का संग्रह",
   "exercise:game-of-life:name": "Conway's Game of Life",
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "चौंकाने वाले जन्मदिन",
+  "exercise:baffling-birthdays:blurb": "जन्मदिन विरोधाभास की प्रायिकताओं का अनुमान लगाइए।",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

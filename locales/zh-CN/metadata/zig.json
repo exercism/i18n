@@ -324,5 +324,8 @@
   "doc:resources:blurb": "帮助你精通 Zig 的实用资源合集",
   "exercise:game-of-life:name": "康威生命游戏",
   "exercise:game-of-life:blurb": "实现康威生命游戏。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "令人困惑的生日",
+  "exercise:baffling-birthdays:blurb": "估算生日悖论的概率。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

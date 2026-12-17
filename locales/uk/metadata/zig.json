@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Zig",
   "exercise:game-of-life:name": "Гра життя Конвея",
   "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "Незбагненні дні народження",
+  "exercise:baffling-birthdays:blurb": "Оцініть імовірності парадоксу днів народження.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

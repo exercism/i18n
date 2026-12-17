@@ -324,5 +324,8 @@
   "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη Zig",
   "exercise:game-of-life:name": "Το Παιχνίδι της Ζωής του Conway",
   "exercise:game-of-life:blurb": "Υλοποίησε το Παιχνίδι της Ζωής του Conway.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:baffling-birthdays:name": "Μπερδεμένα Γενέθλια",
+  "exercise:baffling-birthdays:blurb": "Εκτίμησε τις πιθανότητες του παράδοξου των γενεθλίων.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }
