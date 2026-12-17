@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "مصفوفة Exercism",
   "exercise:bandwagoner:name": "Bandwagoner",
   "exercise:exercism-matrix:blurb": "تعلّم عن المصفوفات متعددة الأبعاد من خلال صنع ملصقات لشعار Exercism.",
-  "exercise:bandwagoner:blurb": "تعلّم عن الأنواع المشتقة من خلال تتبّع فرق كرة السلة ومدربيها وإحصاءاتها."
+  "exercise:bandwagoner:blurb": "تعلّم عن الأنواع المشتقة من خلال تتبّع فرق كرة السلة ومدربيها وإحصاءاتها.",
+  "exercise:coordinate-transformation:name": "تحويل الإحداثيات",
+  "exercise:factory-sensors:name": "مستشعرات المصنع",
+  "exercise:coordinate-transformation:blurb": "تعرّف على الدوال النقية والدوال العنصرية من خلال تحريك النقاط وتغيير حجمها على الخريطة.",
+  "exercise:factory-sensors:blurb": "تعرّف على كيفية الإبلاغ عن الأخطاء من خلال مراقبة رطوبة الآلات وحرارتها في المصنع."
 }

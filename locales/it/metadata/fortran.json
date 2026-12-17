@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Matrice di Exercism",
   "exercise:bandwagoner:name": "Seguace della moda",
   "exercise:exercism-matrix:blurb": "Impara a gestire gli array multidimensionali creando adesivi con il logo di Exercism.",
-  "exercise:bandwagoner:blurb": "Impara a usare i tipi derivati tenendo traccia delle squadre di basket, dei loro allenatori e delle loro statistiche."
+  "exercise:bandwagoner:blurb": "Impara a usare i tipi derivati tenendo traccia delle squadre di basket, dei loro allenatori e delle loro statistiche.",
+  "exercise:coordinate-transformation:name": "Trasformazione di coordinate",
+  "exercise:factory-sensors:name": "Sensori di fabbrica",
+  "exercise:coordinate-transformation:blurb": "Impara a conoscere le funzioni pure ed elementali spostando e ridimensionando punti su una mappa.",
+  "exercise:factory-sensors:blurb": "Impara a segnalare gli errori monitorando l'umidità e la temperatura delle macchine in una fabbrica."
 }

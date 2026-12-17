@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercismマトリックス",
   "exercise:bandwagoner:name": "流行に乗る人",
   "exercise:exercism-matrix:blurb": "Exercismのロゴのステッカーを作りながら、多次元配列について学びます。",
-  "exercise:bandwagoner:blurb": "バスケットボールのチームとそのコーチ、チームの成績を管理しながら、派生型について学びます。"
+  "exercise:bandwagoner:blurb": "バスケットボールのチームとそのコーチ、チームの成績を管理しながら、派生型について学びます。",
+  "exercise:coordinate-transformation:name": "座標変換",
+  "exercise:factory-sensors:name": "工場のセンサー",
+  "exercise:coordinate-transformation:blurb": "地図上の点を移動させたり大きさを変えたりしながら、純粋関数と要素別関数について学びましょう。",
+  "exercise:factory-sensors:blurb": "工場の機械の湿度と温度を監視しながら、エラーを報告する方法について学びましょう。"
 }

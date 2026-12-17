@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Matriz de Exercism",
   "exercise:bandwagoner:name": "Subirse al carro",
   "exercise:exercism-matrix:blurb": "Aprende sobre los arrays multidimensionales haciendo calcomanías del logo de Exercism.",
-  "exercise:bandwagoner:blurb": "Aprende sobre los tipos derivados llevando un registro de equipos de baloncesto, sus entrenadores y sus estadísticas."
+  "exercise:bandwagoner:blurb": "Aprende sobre los tipos derivados llevando un registro de equipos de baloncesto, sus entrenadores y sus estadísticas.",
+  "exercise:coordinate-transformation:name": "Transformación de coordenadas",
+  "exercise:factory-sensors:name": "Sensores de fábrica",
+  "exercise:coordinate-transformation:blurb": "Aprende sobre funciones puras y elementales al mover y redimensionar puntos en un mapa.",
+  "exercise:factory-sensors:blurb": "Aprende a reportar errores al monitorear la humedad y la temperatura de las máquinas de una fábrica."
 }

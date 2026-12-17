@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism mátrix",
   "exercise:bandwagoner:name": "Trendlovag",
   "exercise:exercism-matrix:blurb": "Ismerd meg a többdimenziós tömböket, miközben matricákat készítesz az Exercism logójából.",
-  "exercise:bandwagoner:blurb": "Ismerd meg a származtatott típusokat, miközben kosárlabdacsapatokat, azok edzőit és statisztikáit követed nyomon."
+  "exercise:bandwagoner:blurb": "Ismerd meg a származtatott típusokat, miközben kosárlabdacsapatokat, azok edzőit és statisztikáit követed nyomon.",
+  "exercise:coordinate-transformation:name": "Koordináta-transzformáció",
+  "exercise:factory-sensors:name": "Gyári érzékelők",
+  "exercise:coordinate-transformation:blurb": "Ismerd meg a tiszta és elemi függvényeket úgy, hogy pontokat mozgatsz és méretezel át egy térképen.",
+  "exercise:factory-sensors:blurb": "Ismerd meg a hibák jelzését úgy, hogy egy gyár gépeinek páratartalmát és hőmérsékletét figyeled."
 }

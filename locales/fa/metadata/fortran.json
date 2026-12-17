@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "ماتریس Exercism",
   "exercise:bandwagoner:name": "همراه موج",
   "exercise:exercism-matrix:blurb": "برای آشنایی با آرایه‌های چندبعدی، از لوگوی Exercism برچسب بسازید.",
-  "exercise:bandwagoner:blurb": "برای آشنایی با نوع‌های مشتق‌شده، تیم‌های بسکتبال را به همراه مربیان و آمارشان پیگیری کنید."
+  "exercise:bandwagoner:blurb": "برای آشنایی با نوع‌های مشتق‌شده، تیم‌های بسکتبال را به همراه مربیان و آمارشان پیگیری کنید.",
+  "exercise:coordinate-transformation:name": "تبدیل مختصات",
+  "exercise:factory-sensors:name": "حس‌گرهای کارخانه",
+  "exercise:coordinate-transformation:blurb": "با جابه‌جایی و تغییر اندازه‌ی نقطه‌ها روی یک نقشه، توابع خالص و عنصری را یاد بگیرید.",
+  "exercise:factory-sensors:blurb": "با پایش رطوبت و دمای ماشین‌های یک کارخانه، نحوه‌ی گزارش خطاها را یاد بگیرید."
 }

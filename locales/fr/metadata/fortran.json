@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Matrice Exercism",
   "exercise:bandwagoner:name": "Le suiveur",
   "exercise:exercism-matrix:blurb": "Découvre les tableaux à plusieurs dimensions en fabriquant des autocollants du logo d'Exercism.",
-  "exercise:bandwagoner:blurb": "Découvre les types dérivés en gardant la trace d'équipes de basket, de leurs entraîneurs et de leurs statistiques."
+  "exercise:bandwagoner:blurb": "Découvre les types dérivés en gardant la trace d'équipes de basket, de leurs entraîneurs et de leurs statistiques.",
+  "exercise:coordinate-transformation:name": "Transformation de coordonnées",
+  "exercise:factory-sensors:name": "Capteurs d'usine",
+  "exercise:coordinate-transformation:blurb": "Découvre les fonctions pures et élémentaires en déplaçant et en redimensionnant des points sur une carte.",
+  "exercise:factory-sensors:blurb": "Découvre comment signaler des erreurs en surveillant l'humidité et la température des machines d'une usine."
 }

@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism 矩阵",
   "exercise:bandwagoner:name": "跟风者",
   "exercise:exercism-matrix:blurb": "制作 Exercism 标志的贴纸，了解多维数组。",
-  "exercise:bandwagoner:blurb": "通过记录篮球队、教练及其统计数据，了解派生类型。"
+  "exercise:bandwagoner:blurb": "通过记录篮球队、教练及其统计数据，了解派生类型。",
+  "exercise:coordinate-transformation:name": "坐标变换",
+  "exercise:factory-sensors:name": "工厂传感器",
+  "exercise:coordinate-transformation:blurb": "通过在地图上移动点并调整它们的大小，学习纯函数和逐元素函数。",
+  "exercise:factory-sensors:blurb": "通过监控工厂里机器的湿度和温度，学习如何报告错误。"
 }

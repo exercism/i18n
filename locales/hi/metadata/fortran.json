@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism मैट्रिक्स",
   "exercise:bandwagoner:name": "बैंडवैगनर",
   "exercise:exercism-matrix:blurb": "Exercism के लोगो के स्टिकर बनाकर बहुआयामी ऐरे के बारे में जानिए।",
-  "exercise:bandwagoner:blurb": "बास्केटबॉल टीमों, उनके कोच और उनके आँकड़ों का हिसाब रखकर डेराइव्ड टाइप के बारे में जानिए।"
+  "exercise:bandwagoner:blurb": "बास्केटबॉल टीमों, उनके कोच और उनके आँकड़ों का हिसाब रखकर डेराइव्ड टाइप के बारे में जानिए।",
+  "exercise:coordinate-transformation:name": "निर्देशांक रूपांतरण",
+  "exercise:factory-sensors:name": "फैक्ट्री सेंसर",
+  "exercise:coordinate-transformation:blurb": "नक्शे पर बिंदुओं को खिसकाकर और उनका आकार बदलकर प्योर और एलिमेंटल फंक्शन के बारे में सीखिए।",
+  "exercise:factory-sensors:blurb": "फैक्ट्री की मशीनों की नमी और तापमान पर नज़र रखकर एरर की जानकारी देना सीखिए।"
 }

@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism 행렬",
   "exercise:bandwagoner:name": "Bandwagoner",
   "exercise:exercism-matrix:blurb": "Exercism 로고 스티커를 만들면서 다차원 배열에 대해 배워요.",
-  "exercise:bandwagoner:blurb": "농구팀과 감독, 팀 기록을 관리하면서 파생 타입에 대해 배워요."
+  "exercise:bandwagoner:blurb": "농구팀과 감독, 팀 기록을 관리하면서 파생 타입에 대해 배워요.",
+  "exercise:coordinate-transformation:name": "좌표 변환",
+  "exercise:factory-sensors:name": "공장 센서",
+  "exercise:coordinate-transformation:blurb": "지도 위의 점을 옮기고 크기를 조절하면서 순수 함수와 원소 함수에 대해 배워요.",
+  "exercise:factory-sensors:blurb": "공장 기계의 습도와 온도를 모니터링하면서 오류 보고에 대해 배워요."
 }

@@ -289,6 +289,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/hi/content/51/65/0b10db700ccddff56cb0d50da89fac9f17b8.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/hi/content/fd/f7/5c98613daf157871f815d069c794e7062c39.md)
 
+### Coordinate Transformation (निर्देशांक रूपांतरण)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/coordinate-transformation/.docs/instructions.md)): [Latest](../../../locales/hi/content/af/b9/256011eb8d6f6d32a51833efaeeea62b2db8.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/coordinate-transformation/.docs/introduction.md)): [Latest](../../../locales/hi/content/b2/48/2004150d1f9048ff2d7cbefd1d8b33f3fd9c.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/coordinate-transformation/.docs/hints.md)): [Latest](../../../locales/hi/content/59/3b/c17e8c009eaa7c14d97565f9a3d3612dcff4.md)
+
 ### Currency Exchange (मुद्रा विनिमय)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/instructions.md)): [Latest](../../../locales/hi/content/65/41/265b31e1dababe775f5fcbf3825df078e672.md)
@@ -306,6 +312,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/instructions.md)): [Latest](../../../locales/hi/content/2b/4f/e388524a27d9abf6ec362476f141132135cf.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/introduction.md)): [Latest](../../../locales/hi/content/f8/ad/ce001ddfacf021b3479082c1c557da128203.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/hints.md)): [Latest](../../../locales/hi/content/9a/d6/cada3448c74f0a7ef71a6f75c52a577cac88.md)
+
+### Factory Sensors (फैक्ट्री सेंसर)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/instructions.md)): [Latest](../../../locales/hi/content/04/6e/097eee6e17e3576bf69b5f1e803105c4dc20.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/introduction.md)): [Latest](../../../locales/hi/content/57/60/eb3dd2b6dd0ac3fd3ab807e898fe6ebceb42.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/hints.md)): [Latest](../../../locales/hi/content/bc/2a/f053d9a84a760fbced67bf3a61f93abfd63f.md)
 
 ### Interest is Interesting (ब्याज दिलचस्प है)
 

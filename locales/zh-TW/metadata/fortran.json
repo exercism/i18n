@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism 矩陣",
   "exercise:bandwagoner:name": "跟風者",
   "exercise:exercism-matrix:blurb": "透過製作 Exercism 標誌的貼紙，學習多維陣列。",
-  "exercise:bandwagoner:blurb": "透過記錄籃球隊、他們的教練和統計數據，學習衍生型別。"
+  "exercise:bandwagoner:blurb": "透過記錄籃球隊、他們的教練和統計數據，學習衍生型別。",
+  "exercise:coordinate-transformation:name": "座標轉換",
+  "exercise:factory-sensors:name": "工廠感測器",
+  "exercise:coordinate-transformation:blurb": "透過在地圖上移動與調整點的大小，學習純函式和逐元素函式。",
+  "exercise:factory-sensors:blurb": "透過監控工廠機器的濕度和溫度，學習如何回報錯誤。"
 }

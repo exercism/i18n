@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism-Matrix",
   "exercise:bandwagoner:name": "Mitläufer",
   "exercise:exercism-matrix:blurb": "Lerne mehrdimensionale Arrays kennen, indem du Aufkleber mit dem Exercism-Logo anfertigst.",
-  "exercise:bandwagoner:blurb": "Lerne abgeleitete Datentypen kennen, indem du Basketballteams, ihre Trainer und ihre Statistiken verwaltest."
+  "exercise:bandwagoner:blurb": "Lerne abgeleitete Datentypen kennen, indem du Basketballteams, ihre Trainer und ihre Statistiken verwaltest.",
+  "exercise:coordinate-transformation:name": "Koordinatentransformation",
+  "exercise:factory-sensors:name": "Fabriksensoren",
+  "exercise:coordinate-transformation:blurb": "Lerne reine und elementare Funktionen kennen, indem du Punkte auf einer Karte verschiebst und ihre Größe änderst.",
+  "exercise:factory-sensors:blurb": "Lerne, wie du Fehler meldest, indem du die Luftfeuchtigkeit und die Temperatur von Maschinen in einer Fabrik überwachst."
 }

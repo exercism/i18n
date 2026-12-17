@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Exercism ম্যাট্রিক্স",
   "exercise:bandwagoner:name": "ব্যান্ডওয়াগনার",
   "exercise:exercism-matrix:blurb": "Exercism লোগোর স্টিকার তৈরি করে বহু-মাত্রিক অ্যারে সম্পর্কে শিখুন।",
-  "exercise:bandwagoner:blurb": "বাস্কেটবল দল, তাদের কোচ ও তাদের পরিসংখ্যানের হিসাব রেখে ডেরাইভড টাইপ সম্পর্কে শিখুন।"
+  "exercise:bandwagoner:blurb": "বাস্কেটবল দল, তাদের কোচ ও তাদের পরিসংখ্যানের হিসাব রেখে ডেরাইভড টাইপ সম্পর্কে শিখুন।",
+  "exercise:coordinate-transformation:name": "স্থানাঙ্ক রূপান্তর",
+  "exercise:factory-sensors:name": "কারখানার সেন্সর",
+  "exercise:coordinate-transformation:blurb": "ম্যাপে বিন্দুগুলো সরিয়ে ও আকার পরিবর্তন করে পিওর ও এলিমেন্টাল ফাংশন সম্পর্কে শিখুন।",
+  "exercise:factory-sensors:blurb": "ফ্যাক্টরির মেশিনগুলোর আর্দ্রতা ও তাপমাত্রা পর্যবেক্ষণ করে এরর রিপোর্ট করা সম্পর্কে শিখুন।"
 }

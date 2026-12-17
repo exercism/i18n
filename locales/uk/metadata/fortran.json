@@ -247,5 +247,9 @@
   "exercise:exercism-matrix:name": "Матриця Exercism",
   "exercise:bandwagoner:name": "Попутник",
   "exercise:exercism-matrix:blurb": "Дізнайтеся про багатовимірні масиви, створюючи наліпки із логотипом Exercism.",
-  "exercise:bandwagoner:blurb": "Дізнайтеся про похідні типи, відстежуючи баскетбольні команди, їхніх тренерів та їхню статистику."
+  "exercise:bandwagoner:blurb": "Дізнайтеся про похідні типи, відстежуючи баскетбольні команди, їхніх тренерів та їхню статистику.",
+  "exercise:coordinate-transformation:name": "Перетворення координат",
+  "exercise:factory-sensors:name": "Датчики на фабриці",
+  "exercise:coordinate-transformation:blurb": "Дізнаймося про чисті й елементальні функції, переміщуючи точки на карті та змінюючи їхній розмір.",
+  "exercise:factory-sensors:blurb": "Дізнаймося, як повідомляти про помилки, відстежуючи вологість і температуру машин на заводі."
 }
