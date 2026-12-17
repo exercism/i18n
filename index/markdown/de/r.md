@@ -470,7 +470,8 @@ This page is generated from [the index](../../json/de/r.json) by `scripts/build-
   - [`7be099d669`](../../../locales/de/content/7b/e0/99d66950a1cede38c60bb7470f814585af6f.md)
 - `introduction.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/blackjack/.docs/introduction.md)): [Latest](../../../locales/de/content/d2/40/1f897d9ee8e27ec39d93b69d0839ae197f25.md)
   - [`174b098f51`](../../../locales/de/content/17/4b/098f51db772d3d6fb159587cf69d1820a9e7.md)
-- `hints.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/de/content/51/dd/e08a778cb9d3d91e49c8aba4e256b4d2a82b.md)
+- `hints.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/de/content/4e/69/b47295116fc8252d4c2b5185880b4145da71.md)
+  - [`51dde08a77`](../../../locales/de/content/51/dd/e08a778cb9d3d91e49c8aba4e256b4d2a82b.md)
   - [`3ceb95cf6b`](../../../locales/de/content/3c/eb/95cf6b8d0e049645b3e1b1a567c818db90a2.md)
   - [`a709ae66eb`](../../../locales/de/content/a7/09/ae66eb2cd4ddafc206ef35660a6845a92d09.md)
 
