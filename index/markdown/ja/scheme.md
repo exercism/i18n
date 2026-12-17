@@ -452,6 +452,152 @@ This page is generated from [the index](../../json/ja/scheme.json) by `scripts/b
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/yacht/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/ad/3d/244ed049b1093a194053adc6007a72695aa1.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/ja/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
 
+## Concept exercises
+
+### Annalyn's Infiltration (アナリンの潜入)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/annalyns-infiltration/.docs/instructions.md)): [Latest](../../../locales/ja/content/2e/2c/9895b867371ae2279683189fb3dd9af32dc5.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/ja/content/7e/57/abf5632c421509ee6c97ff7e9f8068ea88eb.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/ja/content/64/b2/1737534c293d2d0e84ab63fd566b3b9f1597.md)
+
+### Bandwagoner (流行に乗る人)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bandwagoner/.docs/instructions.md)): [Latest](../../../locales/ja/content/bf/78/ce81256239890976dc45bb28f1059fb246ef.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bandwagoner/.docs/introduction.md)): [Latest](../../../locales/ja/content/4d/e5/6b10af39f25e298aa405bdf757644a3a8663.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bandwagoner/.docs/hints.md)): [Latest](../../../locales/ja/content/d4/ad/9e10dc855ce8110d4d72588c6db281f63416.md)
+
+### Bird Count (鳥の数え上げ)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bird-count/.docs/instructions.md)): [Latest](../../../locales/ja/content/63/c1/2d93c7bec93462bc9f2c9238f2517be4897f.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bird-count/.docs/introduction.md)): [Latest](../../../locales/ja/content/46/93/837a1b491a08adf484d1baee4c55d403de32.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/bird-count/.docs/hints.md)): [Latest](../../../locales/ja/content/ef/05/6457b83708f94341d97bd770ad76d91cc0e9.md)
+
+### Cars, Assemble! (車を組み立てよう！)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/ja/content/82/62/5a3fa8af640c1381c7aff02f7e888d3d6aa7.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/ja/content/68/07/3b4f8f4d7ddd415dcf76759bc31f5b2118b4.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/ja/content/56/08/eed1067972dd7f18ed6d66c4051ed33ad0b3.md)
+
+### Cheese Club (チーズクラブ)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cheese-club/.docs/instructions.md)): [Latest](../../../locales/ja/content/91/a2/8ac9b4bd526845a8d07abd1a74210e4b17ff.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cheese-club/.docs/introduction.md)): [Latest](../../../locales/ja/content/1c/59/f31c3acca9012b5e70f39840fee6e24e17fa.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/cheese-club/.docs/hints.md)): [Latest](../../../locales/ja/content/09/d6/47d54060a4db0fc006b5ef2e798a71bea188.md)
+
+### Coordinate Transformation (座標変換)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/instructions.md)): [Latest](../../../locales/ja/content/44/f8/784a5352ab81d441dbeea2f3484bdb03893e.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/introduction.md)): [Latest](../../../locales/ja/content/df/f0/8a6c621d0cafcf1598d1e3b44077d466c76d.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/hints.md)): [Latest](../../../locales/ja/content/90/8d/bee53b709cef36a3ca3f3a4fdb64e2c6ba94.md)
+
+### Currency Exchange (通貨交換)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/currency-exchange/.docs/instructions.md)): [Latest](../../../locales/ja/content/c9/05/55ab6a2539b56a4ed92a29c30461a5ee52dd.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/ja/content/d1/a4/8e73bf2d6bf5dfd7254386635319bffb7e3b.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/ja/content/37/db/17616fed7e70c79824bc894f029c1e67b9a0.md)
+
+### Elyse's Enchantments (Elyseの魔法)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/ja/content/ce/9f/c66d2bfbedfcbada6baf32f1a35252dcb611.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/elyses-enchantments/.docs/introduction.md)): [Latest](../../../locales/ja/content/98/cb/7ab45f0ea76b26b80ee31eb153b045601400.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/elyses-enchantments/.docs/hints.md)): [Latest](../../../locales/ja/content/28/d6/b76379ee4f3e2ce64befcfbdfb48b1bd7392.md)
+
+### Factory Sensors (工場のセンサー)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/factory-sensors/.docs/instructions.md)): [Latest](../../../locales/ja/content/9c/c2/eb105cd8ef3dbb3ba2aa61033cbee010dec8.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/factory-sensors/.docs/introduction.md)): [Latest](../../../locales/ja/content/c5/7d/21d65fbca2cb9cc9423a668f998c9c46f109.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/factory-sensors/.docs/hints.md)): [Latest](../../../locales/ja/content/12/f3/b9d3689ee19eb5484aff88e33527a181f604.md)
+
+### High Score Board (ハイスコアボード)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/high-score-board/.docs/instructions.md)): [Latest](../../../locales/ja/content/89/f3/2bb709ef0ef2175b8fda55cc5a8a1ce6c3f2.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/high-score-board/.docs/introduction.md)): [Latest](../../../locales/ja/content/17/54/9855a80ef6b5383c12ee2d52b6445bc24768.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/high-score-board/.docs/hints.md)): [Latest](../../../locales/ja/content/49/ba/c89566aa7d6dc16bd37c565311c5fb6a2f68.md)
+
+### Inventory Management (在庫管理)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/ja/content/81/b0/bc75eb07f2af4ac35a00b96c836785d70525.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/ja/content/c0/2b/db96cf71a124d1d123b16b5d23cee6c07c15.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/ja/content/e0/c3/2149b7b1b0da7f7a570dbc846d720bcd7ccb.md)
+
+### Key Comparison (鍵の比較)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/key-comparison/.docs/instructions.md)): [Latest](../../../locales/ja/content/da/c6/7d588f034b241e397b45530feae05880298b.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/key-comparison/.docs/introduction.md)): [Latest](../../../locales/ja/content/89/ff/6c48dad97ca0fd00336434bb996f9e80f0c7.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/key-comparison/.docs/hints.md)): [Latest](../../../locales/ja/content/c7/a1/1a7e3f49a964d13a767476a825fcf13d9878.md)
+
+### Lasagna (ラザニア)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/ja/content/d5/0f/c380ee0c2ab8983166f3ac79201deb7d2baf.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/ja/content/4d/05/39296ed297023f36df6aa0da25a7c5e4177a.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/ja/content/c7/3c/55266563da961cb89244c828837118e0614b.md)
+
+### Log Levels (ログレベル)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/log-levels/.docs/instructions.md)): [Latest](../../../locales/ja/content/3c/20/58bb500184beb3cc60df260b0c9873e0a2ce.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/ja/content/01/bf/5604cc14881ce5cdcf5ec420740e5cc58b0e.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/ja/content/f3/c0/3c28f188fee929d9ded884b7bc7737bc6576.md)
+
+### Mario's Marvellous Lasagna (マリオの素敵なラザニア)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/instructions.md)): [Latest](../../../locales/ja/content/06/e0/5a6e5f73355047f26edfc0300d2e62049728.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/introduction.md)): [Latest](../../../locales/ja/content/22/41/ac644449495f3d08e7e8229ba20a8f81d30e.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/hints.md)): [Latest](../../../locales/ja/content/76/19/1ca4a520bddbe7083f4ce767a7e840184d95.md)
+
+### Ordering Ordeal (並べ替えの試練)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/ordering-ordeal/.docs/instructions.md)): [Latest](../../../locales/ja/content/8e/c5/b1d2c655a768bdbc10f8a6c14147cc04fa21.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/ordering-ordeal/.docs/introduction.md)): [Latest](../../../locales/ja/content/6f/e3/f8728438288abcb8c933f596f47e685546f5.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/ordering-ordeal/.docs/hints.md)): [Latest](../../../locales/ja/content/d8/c2/da5a35e7c852bc7b4cb5dfad87c0c09e8f78.md)
+
+### Piper's Pie (パイパーのパイ)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/pipers-pie/.docs/instructions.md)): [Latest](../../../locales/ja/content/2f/54/b3057fa7ee64d2a5f546d5aa7b03d01801f6.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/pipers-pie/.docs/introduction.md)): [Latest](../../../locales/ja/content/1e/42/2b7ed23487d2ba85695bc6e8c089701ef24e.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/pipers-pie/.docs/hints.md)): [Latest](../../../locales/ja/content/3d/fa/b0a13a942ced3faa4aa2c5241b1ff8019eca.md)
+
+### Port of Palermo (パレルモ港)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/port-palermo/.docs/instructions.md)): [Latest](../../../locales/ja/content/c8/b9/97495b6304a85122e1036c29c413394491d7.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/port-palermo/.docs/introduction.md)): [Latest](../../../locales/ja/content/76/36/04ce9878ca57d5389122efa1f8b2e08c90d2.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/port-palermo/.docs/hints.md)): [Latest](../../../locales/ja/content/3d/dd/579596c643416e5dc034dd31a508da741cfc.md)
+
+### Problematic Probabilities (厄介な確率)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/instructions.md)): [Latest](../../../locales/ja/content/a7/c0/3cedaf008ece3a57968cbdeccf8fa87496b9.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/introduction.md)): [Latest](../../../locales/ja/content/03/67/8116869fec05644f1b40ebd561aabba815d1.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/hints.md)): [Latest](../../../locales/ja/content/b5/62/96507a4bfdbf5b6a71e2a03613ca33af9c95.md)
+
+### Reporting for Duty (任務に就く)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/reporting-for-duty/.docs/instructions.md)): [Latest](../../../locales/ja/content/5b/0e/531c20118a8704c5f22a9ca0d31cf19455cc.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/reporting-for-duty/.docs/introduction.md)): [Latest](../../../locales/ja/content/71/e9/936e01d4cf9597ef0a21f509d2456729524b.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/reporting-for-duty/.docs/hints.md)): [Latest](../../../locales/ja/content/b7/23/0ae049b4561e05667e90ef44440400101609.md)
+
+### Secrets (秘密)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/secrets/.docs/instructions.md)): [Latest](../../../locales/ja/content/90/cd/3501a196c4511ab2eb10312045d66fdf0d84.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/secrets/.docs/introduction.md)): [Latest](../../../locales/ja/content/88/d4/97ecad26d05b7167733352919f93e9e4fea7.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/secrets/.docs/hints.md)): [Latest](../../../locales/ja/content/35/c1/4885ecff2b5b46ae8d7a13fd45c69d945a17.md)
+
+### Signal Stencils (信号のステンシル)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/signal-stencils/.docs/instructions.md)): [Latest](../../../locales/ja/content/14/95/c0821155ee9359880d540deaa790fe3ffe18.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/signal-stencils/.docs/introduction.md)): [Latest](../../../locales/ja/content/7e/21/7cc8f21c0f7023b0b89f2ef86c72938bd415.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/signal-stencils/.docs/hints.md)): [Latest](../../../locales/ja/content/73/fa/9a0f607b81718296c61a2b1bfe0c3d5410ca.md)
+
+### Squeaky Clean (ピカピカ)
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/squeaky-clean/.docs/instructions.md)): [Latest](../../../locales/ja/content/32/7d/38e8a9c6fde6ab74974d4e430e993c6a33b4.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/squeaky-clean/.docs/introduction.md)): [Latest](../../../locales/ja/content/c7/12/d5c5e8324d7ab531d3005482c73620842415.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/squeaky-clean/.docs/hints.md)): [Latest](../../../locales/ja/content/84/9f/24740bd6b080097f84133e081b00237c3184.md)
+
+### Tracks on Tracks on Tracks
+
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/instructions.md)): [Latest](../../../locales/ja/content/4d/74/1cea8c6ebf7672994d3af30aa98a83704f30.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/introduction.md)): [Latest](../../../locales/ja/content/ff/be/cd63a0ab30b963bd94fbba7ef0ba79767ff5.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/hints.md)): [Latest](../../../locales/ja/content/82/25/21a9d79c3e4790873d51d51e0a8aa73ba357.md)
+
 ## Concepts
 
 ### Association Lists (連想リスト)
