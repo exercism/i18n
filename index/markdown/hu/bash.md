@@ -35,6 +35,7 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/hu/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
   - [`a7298485b3`](../../../locales/hu/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+  - [`7d1c8283ef`](../../../locales/hu/content/7d/1c/8283ef9284e827fabb92d8ae88f0cc8428b1.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/hu/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
 ### Armstrong Numbers (Armstrong-számok)
@@ -141,6 +142,7 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/hu/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/hu/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
   - [`8198974809`](../../../locales/hu/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
+  - [`49eaffd8bc`](../../../locales/hu/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
 ### Error Handling (Hibakezelés)
 
@@ -226,6 +228,7 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/hu/content/0e/bf/7914c5505c5fe376d5466c5c12dcff37f14c.md)
   - [`3411db9886`](../../../locales/hu/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
+  - [`fadcee1b18`](../../../locales/hu/content/fa/dc/ee1b18253288260e8501eb6e7119ea19682f.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/hu/content/9a/c9/df596b629552e1f89f828a734f99ebc769c7.md)
   - [`9b2bed8b4e`](../../../locales/hu/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
 
@@ -550,6 +553,7 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 ### Two Fer
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/hu/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
+  - [`bdd72bde11`](../../../locales/hu/content/bd/d7/2bde111ad97d06e7b5f1d23f20cc3fc2990c.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/hu/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
 
 ### Variable Length Quantity (Változó hosszúságú mennyiség)
@@ -570,6 +574,86 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/hu/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/hu/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
+
+## Concept exercises
+
+### Bird Watcher (Madárfigyelő)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/hu/content/6f/cd/9bb4ff9fa0b8b16f088f6b535d4fc0187d25.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/hu/content/48/98/927f2a01d4fb9cd849ea1935d75a9657ce3d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/hu/content/33/50/4a9711c85c60c9329053e77f3f8b8bb208d9.md)
+
+### Card Games (Kártyajátékok)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/hu/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/hu/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/hu/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
+
+### Cars Assemble (Autók összeszerelése)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/hu/content/ed/80/fedfe35bf135e6bd09c5e810d618373caee7.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/hu/content/74/02/9ca1a6a5e2ea26637776c24e8df48656840f.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/hu/content/8e/e6/4f3b0c86b9bc75812e7460837fa7622b6c60.md)
+
+### Elyses Enchantments (Elyse varázslatai)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/a2/5d24def8d9fc38b60a768ad5a49b675e3555.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/introduction.md)): [Latest](../../../locales/hu/content/09/1e/f9313d4c1c1482d095e581c287a92bbbaf9f.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/hints.md)): [Latest](../../../locales/hu/content/57/fa/bbb1614642067df86591a9ec11b4cc094f9a.md)
+
+### Ghost Gobble Arcade Game (Szellemfaló árkádjáték)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/instructions.md)): [Latest](../../../locales/hu/content/4d/90/97d870c1ad1cb86e1d3af5fa73ce0db3b9f4.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/introduction.md)): [Latest](../../../locales/hu/content/0f/e6/a7d532657ec16199f565e162dbeafd6e5272.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/hints.md)): [Latest](../../../locales/hu/content/37/f7/e4cc2af0fc1a81a6163b9398502230829523.md)
+
+### Inventory Management (Készletkezelés)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/hu/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/hu/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/hu/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
+
+### Lighthouse Logbook (Világítótorony-napló)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/instructions.md)): [Latest](../../../locales/hu/content/51/15/08f01cfba0f43e0fae1c5343992b097b5e9d.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/introduction.md)): [Latest](../../../locales/hu/content/dd/b5/10fe276c48ef09dc5b0d5528b930b7a94b7e.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/hints.md)): [Latest](../../../locales/hu/content/85/0b/e0ed7a054858e54aad1fc93db1be10ee1279.md)
+
+### Log Analyzer (Naplóelemző)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/instructions.md)): [Latest](../../../locales/hu/content/02/ea/b1643550e351edcbd28c1221ecef13a959c5.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/introduction.md)): [Latest](../../../locales/hu/content/7b/3d/095c161783033f53c6ce7a66ecca367d9328.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/hints.md)): [Latest](../../../locales/hu/content/a1/a8/11b2bb0bcdd69d2cb6af0ccfa7bebefae11c.md)
+
+### Lucian's Luscious Lasagna (Lucian ínycsiklandó lasagnéja)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/hu/content/f9/58/92a18de4c3bcb3576986178dabd694262817.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/hu/content/91/b2/89ff253a15ff49c633bcd37b06f2381edac9.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/hu/content/99/0e/ee2592090d669cf78bace7b772d8e04b678f.md)
+
+### Messy Downloads (Rendetlen letöltések)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/instructions.md)): [Latest](../../../locales/hu/content/36/d9/2147d38b73c75e678695b430749788f3ca54.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/introduction.md)): [Latest](../../../locales/hu/content/23/da/5b4f41599471830b6e3e7df14758979f635a.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/hints.md)): [Latest](../../../locales/hu/content/5a/db/9b991594a73b0f3b227609bd338fe9d990c7.md)
+
+### Party Invitations (Parti meghívók)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/instructions.md)): [Latest](../../../locales/hu/content/a9/7c/15e790c69897acaa5aa9f7370637ce63cf86.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/introduction.md)): [Latest](../../../locales/hu/content/54/01/de298707f632bb65b27131dff385bb9c92c6.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/hints.md)): [Latest](../../../locales/hu/content/08/e8/f688ffe6fce79800a4db205b3850325f00f2.md)
+
+### Shopping (Vásárlás)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/instructions.md)): [Latest](../../../locales/hu/content/bd/5e/fb3fb3da6c5c32b12a63bf80369beaac4cfa.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/introduction.md)): [Latest](../../../locales/hu/content/b9/00/c0c09596c6a0014079d8770044e8eecfce39.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/hints.md)): [Latest](../../../locales/hu/content/e5/96/8df315a9d3dd80a0ac348526350d382e8582.md)
+
+### Vehicle Purchase (Járművásárlás)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/instructions.md)): [Latest](../../../locales/hu/content/80/a7/0050b0f4719997b36b9b6b1e1c2f9ffffa10.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/introduction.md)): [Latest](../../../locales/hu/content/6e/d7/b2dcc856603bab75a7818c584d4678772329.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/hints.md)): [Latest](../../../locales/hu/content/b0/51/d1451b7351a8c785c6807af76369ca17513c.md)
 
 ## Concepts
 
