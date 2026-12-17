@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "Реалізуйте двобічно звʼязаний список.",
   "exercise:linked-list:source": "Класична тема з інформатики",
-  "track:blurb": "Fortran - одна з найстаріших мов, які використовуються досі; остання редакція - 2018 рік. Назва Fortran походить від FORmula TRANslation. Мова досі сяє у високопродуктивних чисельних обчисленнях.",
+  "track:blurb": "Fortran - одна з найстаріших мов, які використовуються досі; остання редакція - 2023 рік. Назва Fortran походить від FORmula TRANslation. Мова досі сяє у високопродуктивних чисельних обчисленнях.",
   "key_feature:scientific:title": "Наукові обчислення",
   "key_feature:scientific:content": "Fortran широко використовується в наукових обчисленнях та інженерії.",
   "key_feature:cross-platform:content": "Fortran переносна і працює майже на будь-якій платформі.",

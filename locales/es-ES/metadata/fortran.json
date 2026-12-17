@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "Implementa una lista doblemente enlazada.",
   "exercise:linked-list:source": "Tema clásico de la informática",
-  "track:blurb": "Fortran es uno de los lenguajes más antiguos que siguen en uso; su última revisión es de 2018. El nombre Fortran proviene de FORmula TRANslation. Sigue destacando en la computación numérica de alto rendimiento.",
+  "track:blurb": "Fortran es uno de los lenguajes más antiguos que siguen en uso; su última revisión es de 2023. El nombre Fortran proviene de FORmula TRANslation. Sigue destacando en la computación numérica de alto rendimiento.",
   "key_feature:scientific:title": "Computación científica",
   "key_feature:scientific:content": "Fortran se usa intensamente en la computación científica y la ingeniería.",
   "key_feature:cross-platform:content": "Fortran es portátil y puede ejecutarse en casi cualquier plataforma.",

@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "實作一個雙向連結串列。",
   "exercise:linked-list:source": "經典的電腦科學主題",
-  "track:blurb": "Fortran 是至今仍在使用的最古老程式語言之一，最新修訂版本是 2018 年。Fortran 這個名字源自 FORmula TRANslation。它在數值高效能運算方面依然表現亮眼。",
+  "track:blurb": "Fortran 是至今仍在使用的最古老程式語言之一，最新修訂版本是 2023 年。Fortran 這個名字源自 FORmula TRANslation。它在數值高效能運算方面依然表現亮眼。",
   "key_feature:scientific:title": "科學運算",
   "key_feature:scientific:content": "Fortran 廣泛應用於科學運算與工程領域。",
   "key_feature:cross-platform:content": "Fortran 具備可攜性，幾乎能在任何平台上執行。",
