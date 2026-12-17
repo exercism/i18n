@@ -170,5 +170,8 @@
   "doc:tests:title": "J track 上的測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 J 練習",
   "doc:resources:title": "實用的 J 資源",
-  "doc:resources:blurb": "一系列實用資源，幫助你精通 J"
+  "doc:resources:blurb": "一系列實用資源，幫助你精通 J",
+  "exercise:saddle-points:name": "鞍點",
+  "exercise:saddle-points:blurb": "找出矩陣中的鞍點。",
+  "exercise:saddle-points:source": "J Dalbey's Programming Practice problems"
 }

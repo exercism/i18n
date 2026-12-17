@@ -170,5 +170,8 @@
   "doc:tests:title": "تست در مسیر J",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های J خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید J",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر J"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر J",
+  "exercise:saddle-points:name": "نقاط زینی",
+  "exercise:saddle-points:blurb": "نقاط زینی را در یک ماتریس تشخیص دهید.",
+  "exercise:saddle-points:source": "مسائل Programming Practice از J Dalbey"
 }

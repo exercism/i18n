@@ -170,5 +170,8 @@
   "doc:tests:title": "Jトラックでのテスト",
   "doc:tests:blurb": "ExercismでJの演習をテストする方法を学びます。",
   "doc:resources:title": "役に立つJのリソース",
-  "doc:resources:blurb": "Jをマスターするのに役立つリソースを集めました。"
+  "doc:resources:blurb": "Jをマスターするのに役立つリソースを集めました。",
+  "exercise:saddle-points:name": "鞍点",
+  "exercise:saddle-points:blurb": "行列の中の鞍点を検出します。",
+  "exercise:saddle-points:source": "J DalbeyのProgramming Practiceの問題集"
 }

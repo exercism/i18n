@@ -170,5 +170,8 @@
   "doc:tests:title": "الاختبار في مسار J",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين J الخاصة بك على Exercism",
   "doc:resources:title": "مصادر J المفيدة",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان J"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة التي تساعدك على إتقان J",
+  "exercise:saddle-points:name": "نقاط السرج",
+  "exercise:saddle-points:blurb": "اكتشف نقاط السرج في مصفوفة.",
+  "exercise:saddle-points:source": "مسائل Programming Practice لـ J Dalbey"
 }

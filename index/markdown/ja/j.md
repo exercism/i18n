@@ -230,6 +230,11 @@ This page is generated from [the index](../../json/ja/j.json) by `scripts/build-
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/run-length-encoding/.docs/instructions.md)): [Latest](../../../locales/ja/content/fc/8c/e0569424400fd47414d998ffd7278103431f.md)
 
+### Saddle Points (鞍点)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/saddle-points/.docs/instructions.md)): [Latest](../../../locales/ja/content/f6/9c/dab9584a340834264ecee97cfd6df709cd21.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/saddle-points/.docs/introduction.md)): [Latest](../../../locales/ja/content/34/b2/c77e0cfd255425411a905ec311019c2d7375.md)
+
 ### Scrabble Score (スクラブルスコア)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/scrabble-score/.docs/instructions.md)): [Latest](../../../locales/ja/content/73/8f/928c5b64a1453fe44d29b22efbf90479500b.md)

@@ -170,5 +170,8 @@
   "doc:tests:title": "Tesztelés a J kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a J-feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos J-források",
-  "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek elsajátítani a J-t"
+  "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek elsajátítani a J-t",
+  "exercise:saddle-points:name": "Nyeregpontok",
+  "exercise:saddle-points:blurb": "Keresd meg a nyeregpontokat egy mátrixban.",
+  "exercise:saddle-points:source": "J Dalbey Programming Practice feladatai"
 }

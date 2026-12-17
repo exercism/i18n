@@ -170,5 +170,8 @@
   "doc:tests:title": "Тестування на треку J",
   "doc:tests:blurb": "Дізнаймося, як тестувати свої вправи з J на Exercism",
   "doc:resources:title": "Корисні ресурси для J",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати J"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати J",
+  "exercise:saddle-points:name": "Сідлові точки",
+  "exercise:saddle-points:blurb": "Знайдіть сідлові точки в матриці.",
+  "exercise:saddle-points:source": "Задачі з Programming Practice від J Dalbey"
 }

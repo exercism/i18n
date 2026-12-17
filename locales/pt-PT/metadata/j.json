@@ -170,5 +170,8 @@
   "doc:tests:title": "Testar no percurso de J",
   "doc:tests:blurb": "Aprende a testar os teus exercícios de J no Exercism",
   "doc:resources:title": "Recursos úteis sobre J",
-  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudar a dominar o J"
+  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudar a dominar o J",
+  "exercise:saddle-points:name": "Pontos de sela",
+  "exercise:saddle-points:blurb": "Deteta pontos de sela numa matriz.",
+  "exercise:saddle-points:source": "Programming Practice problems de J Dalbey"
 }

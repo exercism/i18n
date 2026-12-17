@@ -170,5 +170,8 @@
   "doc:tests:title": "J ট্র্যাকে টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার J অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা জানুন",
   "doc:resources:title": "উপকারী J রিসোর্স",
-  "doc:resources:blurb": "J-এ দক্ষতা অর্জনে সহায়ক কিছু উপকারী রিসোর্সের সংগ্রহ"
+  "doc:resources:blurb": "J-এ দক্ষতা অর্জনে সহায়ক কিছু উপকারী রিসোর্সের সংগ্রহ",
+  "exercise:saddle-points:name": "স্যাডল পয়েন্ট",
+  "exercise:saddle-points:blurb": "একটি ম্যাট্রিক্সের স্যাডল পয়েন্টগুলো শনাক্ত করুন।",
+  "exercise:saddle-points:source": "J Dalbey-এর Programming Practice সমস্যাগুলো"
 }

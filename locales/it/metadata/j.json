@@ -170,5 +170,8 @@
   "doc:tests:title": "Testare sulla track J",
   "doc:tests:blurb": "Scopri come testare i tuoi esercizi di J su Exercism",
   "doc:resources:title": "Risorse utili su J",
-  "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare J"
+  "doc:resources:blurb": "Una raccolta di risorse utili per aiutarti a padroneggiare J",
+  "exercise:saddle-points:name": "Punti di sella",
+  "exercise:saddle-points:blurb": "Individua i punti di sella in una matrice.",
+  "exercise:saddle-points:source": "Problemi di Programming Practice di J Dalbey"
 }

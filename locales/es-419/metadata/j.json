@@ -170,5 +170,8 @@
   "doc:tests:title": "Cómo probar en la pista de J",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de J en Exercism",
   "doc:resources:title": "Recursos útiles de J",
-  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar J"
+  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar J",
+  "exercise:saddle-points:name": "Puntos de silla",
+  "exercise:saddle-points:blurb": "Detectar los puntos de silla en una matriz.",
+  "exercise:saddle-points:source": "Problemas de práctica de programación de J Dalbey"
 }

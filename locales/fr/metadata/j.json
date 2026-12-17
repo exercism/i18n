@@ -170,5 +170,8 @@
   "doc:tests:title": "Teste tes exercices sur le parcours J",
   "doc:tests:blurb": "Apprends à tester tes exercices J sur Exercism",
   "doc:resources:title": "Ressources utiles pour J",
-  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser J"
+  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser J",
+  "exercise:saddle-points:name": "Points de selle",
+  "exercise:saddle-points:blurb": "Détecter les points de selle dans une matrice.",
+  "exercise:saddle-points:source": "Les problèmes de Programming Practice de J Dalbey"
 }
