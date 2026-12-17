@@ -3193,7 +3193,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "Spoiler",
-    "revealSpoiler": "Afficher le spoiler"
+    "revealSpoiler": "Afficher le spoiler",
+    "clickToReveal": "Clique pour révéler"
   },
   "utils/forum/users.ts": {
     "deletedUser": "utilisateur supprimé"

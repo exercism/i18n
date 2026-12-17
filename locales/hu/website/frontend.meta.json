@@ -2905,6 +2905,7 @@
     "utils/forum/post-quotes.ts:goToPost": "cf8ad1b9c4ae24a1a8640620d7e2f55a03e3ee66",
     "utils/forum/post-quotes.ts:quoteHead": "65f5e708efac647b580c320d1d3d83788a917956",
     "utils/forum/post-quotes.ts:resolution": "9cd8283676320aebb4bed2b8c973f492a16a6522",
+    "utils/forum/spoilers.ts:clickToReveal": "8aa46e061687301cf43e765c65a2e9a30834fd69",
     "utils/forum/spoilers.ts:revealSpoiler": "0f3462face7f664cf9a7b009d0617f1fb9b13ef1",
     "utils/forum/spoilers.ts:spoiler": "3d2f2fd47fe624b2f57b3edb1e7864508cd329d6",
     "utils/forum/users.ts:deletedUser": "ecf88b9e262e0710b10cb65772f34576c9345fb5"

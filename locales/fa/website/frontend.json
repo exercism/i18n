@@ -3023,7 +3023,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "اسپویلر",
-    "revealSpoiler": "نمایش اسپویلر"
+    "revealSpoiler": "نمایش اسپویلر",
+    "clickToReveal": "برای نمایش کلیک کنید"
   },
   "utils/forum/users.ts": {
     "deletedUser": "کاربر حذف‌شده"

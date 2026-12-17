@@ -3376,7 +3376,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "স্পয়লার",
-    "revealSpoiler": "স্পয়লার প্রকাশ করুন"
+    "revealSpoiler": "স্পয়লার প্রকাশ করুন",
+    "clickToReveal": "দেখতে ক্লিক করুন"
   },
   "utils/forum/users.ts": {
     "deletedUser": "মুছে ফেলা ব্যবহারকারী"

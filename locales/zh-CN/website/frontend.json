@@ -2837,7 +2837,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "剧透",
-    "revealSpoiler": "显示剧透内容"
+    "revealSpoiler": "显示剧透内容",
+    "clickToReveal": "点击显示"
   },
   "utils/forum/users.ts": {
     "deletedUser": "已注销用户"

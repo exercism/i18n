@@ -3107,7 +3107,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "Spoiler",
-    "revealSpoiler": "Spoiler felfedése"
+    "revealSpoiler": "Spoiler felfedése",
+    "clickToReveal": "Kattints a megjelenítéshez"
   },
   "utils/forum/users.ts": {
     "deletedUser": "törölt felhasználó"

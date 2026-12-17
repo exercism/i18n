@@ -2969,7 +2969,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "스포일러",
-    "revealSpoiler": "스포일러 보기"
+    "revealSpoiler": "스포일러 보기",
+    "clickToReveal": "클릭해서 보기"
   },
   "utils/forum/users.ts": {
     "deletedUser": "삭제된 사용자"

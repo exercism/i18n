@@ -3130,7 +3130,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "Spoiler",
-    "revealSpoiler": "Αποκάλυψε το spoiler"
+    "revealSpoiler": "Αποκάλυψε το spoiler",
+    "clickToReveal": "Κάνε κλικ για να εμφανιστεί"
   },
   "utils/forum/users.ts": {
     "deletedUser": "διαγραμμένος χρήστης"

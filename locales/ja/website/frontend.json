@@ -2837,7 +2837,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "ネタバレ",
-    "revealSpoiler": "ネタバレを表示"
+    "revealSpoiler": "ネタバレを表示",
+    "clickToReveal": "クリックして表示"
   },
   "utils/forum/users.ts": {
     "deletedUser": "削除されたユーザー"

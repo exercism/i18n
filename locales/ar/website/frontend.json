@@ -3345,7 +3345,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "محتوى مخفي",
-    "revealSpoiler": "اكشف المحتوى المخفي"
+    "revealSpoiler": "اكشف المحتوى المخفي",
+    "clickToReveal": "انقر للكشف"
   },
   "utils/forum/users.ts": {
     "deletedUser": "مستخدم محذوف"

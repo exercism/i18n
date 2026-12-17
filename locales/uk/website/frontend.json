@@ -3126,7 +3126,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "Спойлер",
-    "revealSpoiler": "Показати спойлер"
+    "revealSpoiler": "Показати спойлер",
+    "clickToReveal": "Натисніть, щоб розкрити"
   },
   "utils/forum/users.ts": {
     "deletedUser": "видалений користувач"

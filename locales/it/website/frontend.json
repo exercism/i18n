@@ -3045,7 +3045,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "Spoiler",
-    "revealSpoiler": "Mostra spoiler"
+    "revealSpoiler": "Mostra spoiler",
+    "clickToReveal": "Clicca per rivelare"
   },
   "utils/forum/users.ts": {
     "deletedUser": "utente eliminato"

@@ -2908,7 +2908,8 @@
   },
   "utils/forum/spoilers.ts": {
     "spoiler": "स्पॉइलर",
-    "revealSpoiler": "स्पॉइलर दिखाएँ"
+    "revealSpoiler": "स्पॉइलर दिखाएँ",
+    "clickToReveal": "दिखाने के लिए क्लिक करें"
   },
   "utils/forum/users.ts": {
     "deletedUser": "हटाया गया उपयोगकर्ता"
