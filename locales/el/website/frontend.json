@@ -3607,7 +3607,7 @@
     "linkCopied": "Ο σύνδεσμος αντιγράφηκε!"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "απαντάει σε {{name}}",
+    "replyingTo": "Ως απάντηση σε {{name}}",
     "markedAsTheResolution": "Σημειώθηκε ως λύση",
     "noLongerTheResolution": "Δεν είναι πια η λύση",
     "moveThisPost": "Μετακίνησε αυτή τη δημοσίευση",

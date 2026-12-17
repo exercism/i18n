@@ -3487,7 +3487,7 @@
     "position": "{{total}} में से {{current}}"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "{{name}} को जवाब दे रहे हैं",
+    "replyingTo": "{{name}} के जवाब में",
     "markedAsTheResolution": "समाधान के रूप में चिह्नित",
     "noLongerTheResolution": "अब समाधान के रूप में चिह्नित नहीं",
     "moveThisPost": "इस पोस्ट को ले जाएँ",

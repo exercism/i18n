@@ -3445,7 +3445,7 @@
     "likes_other": "{{count}} kedvelés"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "{{name}} felhasználónak válaszol",
+    "replyingTo": "{{name}} felhasználónak válaszul",
     "markedAsTheResolution": "Megoldásként megjelölve",
     "noLongerTheResolution": "Már nem ez a megoldás",
     "moveThisPost": "Bejegyzés áthelyezése",

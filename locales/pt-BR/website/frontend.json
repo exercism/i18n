@@ -3590,7 +3590,7 @@
     "threads": "Tópicos"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "respondendo a {{name}}",
+    "replyingTo": "Em resposta a {{name}}",
     "markedAsTheResolution": "Marcado como a resolução",
     "noLongerTheResolution": "Não é mais a resolução",
     "moveThisPost": "Mover este post",

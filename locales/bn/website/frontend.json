@@ -3493,7 +3493,7 @@
     "saveFailed": "আপনার লাইক সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "{{name}} নামের ব্যক্তিকে উত্তর দেওয়া হচ্ছে",
+    "replyingTo": "{{name}} নামের ব্যক্তিকে দেওয়া উত্তর",
     "markedAsTheResolution": "সমাধান হিসেবে চিহ্নিত",
     "noLongerTheResolution": "আর সমাধান হিসেবে চিহ্নিত নয়",
     "moveThisPost": "এই পোস্টটি সরান",

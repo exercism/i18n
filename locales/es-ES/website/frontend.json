@@ -3371,7 +3371,7 @@
     "threads": "Hilos"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "respondiendo a {{name}}",
+    "replyingTo": "En respuesta a {{name}}",
     "markedAsTheResolution": "Marcada como la solución",
     "noLongerTheResolution": "Ya no es la solución",
     "moveThisPost": "Mover esta publicación",

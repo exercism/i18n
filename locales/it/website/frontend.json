@@ -3690,7 +3690,7 @@
     "anyLanguage": "Qualsiasi linguaggio"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "in risposta a {{name}}",
+    "replyingTo": "In risposta a {{name}}",
     "markedAsTheResolution": "Contrassegnato come soluzione",
     "noLongerTheResolution": "Non è più la soluzione",
     "moveThisPost": "Sposta questo post",

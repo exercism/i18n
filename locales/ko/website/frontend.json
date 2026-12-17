@@ -3151,7 +3151,7 @@
     "likes_other": "좋아요 {{count}}개"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "{{name}} 님에게 답글 작성 중",
+    "replyingTo": "{{name}} 님에게 답글",
     "markedAsTheResolution": "해결책으로 표시됨",
     "noLongerTheResolution": "더 이상 해결책이 아님",
     "moveThisPost": "이 게시글 이동",

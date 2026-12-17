@@ -3152,7 +3152,7 @@
     "saveFailed": "我們無法儲存你的讚，請再試一次。"
   },
   "components/forum/post/Post.tsx": {
-    "replyingTo": "正在回覆 {{name}}",
+    "replyingTo": "回覆 {{name}}",
     "markedAsTheResolution": "已標記為解決方案",
     "noLongerTheResolution": "不再是解決方案",
     "moveThisPost": "移動這篇貼文",
