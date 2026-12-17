@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "Implementiere eine doppelt verkettete Liste.",
   "exercise:linked-list:source": "Klassisches Thema der Informatik",
-  "track:blurb": "Fortran ist eine der ältesten noch genutzten Programmiersprachen, die letzte Revision stammt von 2018. Der Name leitet sich von FORmula TRANslation ab. Beim numerischen Hochleistungsrechnen ist Fortran bis heute stark.",
+  "track:blurb": "Fortran ist eine der ältesten noch genutzten Programmiersprachen, die letzte Revision stammt von 2023. Der Name leitet sich von FORmula TRANslation ab. Beim numerischen Hochleistungsrechnen ist Fortran bis heute stark.",
   "key_feature:scientific:title": "Wissenschaftliches Rechnen",
   "key_feature:scientific:content": "Fortran wird im wissenschaftlichen Rechnen und im Ingenieurwesen intensiv eingesetzt.",
   "key_feature:cross-platform:content": "Fortran ist portabel und läuft auf fast jeder Plattform.",

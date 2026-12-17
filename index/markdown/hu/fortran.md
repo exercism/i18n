@@ -253,160 +253,216 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 
 ### Allocatable Arrays (Allokálható tömbök)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/introduction.md)): [Latest](../../../locales/hu/content/d5/8b/5e72a39ad05056c41806db35b4c8d6a6f2bd.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/about.md)): [Latest](../../../locales/hu/content/d8/a6/8e5eed75c5191acc9da5f31d525c776c622e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/introduction.md)): [Latest](../../../locales/hu/content/63/11/0cc028e80ef799b17ef522d1a2d985d546af.md)
+  - [`d58b5e72a3`](../../../locales/hu/content/d5/8b/5e72a39ad05056c41806db35b4c8d6a6f2bd.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/about.md)): [Latest](../../../locales/hu/content/ef/17/d8e9ece8533840a5a4cfb342a17140295b19.md)
+  - [`d8a68e5eed`](../../../locales/hu/content/d8/a6/8e5eed75c5191acc9da5f31d525c776c622e.md)
 
 ### Array Masks (Tömbmaszkok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/hu/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/about.md)): [Latest](../../../locales/hu/content/53/01/9b8f9218d775af981b3e0c727490b37274d4.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/hu/content/d5/4d/077d56314444ca969d88c6e25dbbece9efe3.md)
+  - [`2bf3c9556e`](../../../locales/hu/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/about.md)): [Latest](../../../locales/hu/content/de/a6/67e731f0be9788e08a75917ec83bc9341f14.md)
+  - [`53019b8f92`](../../../locales/hu/content/53/01/9b8f9218d775af981b3e0c727490b37274d4.md)
 
 ### Array Operations (Tömbműveletek)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/hu/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/hu/content/09/14/1347ce2bbf70df65ae7b50e4de07e4e6b0ca.md)
+  - [`62e905c940`](../../../locales/hu/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/about.md)): [Latest](../../../locales/hu/content/68/e5/0dcfb16885776a7c95a14abb34edd938bfb6.md)
 
 ### Arrays (Tömbök)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/hu/content/f7/6d/05a0d071397a5b5293542f02b5ace2ab6d91.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/hu/content/be/8b/32ff6692a9463085d9e76e69b97949a478ad.md)
+  - [`f76d05a0d0`](../../../locales/hu/content/f7/6d/05a0d071397a5b5293542f02b5ace2ab6d91.md)
   - [`01ccd1f556`](../../../locales/hu/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/hu/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/hu/content/e4/2a/7a0be9560f468a72f83f03ff003e3e3ed964.md)
+  - [`352e5aa9f5`](../../../locales/hu/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
 
 ### Basics (Alapok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/hu/content/2a/ea/8ff738ea73a5eed88262e3aecff136396bee.md)
+  - [`d4245f4508`](../../../locales/hu/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/hu/content/f4/17/33efb00620e80e2972037575e9a08e334f1e.md)
+  - [`82d469a7c4`](../../../locales/hu/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
 
 ### Bitwise Operations (Bitenkénti műveletek)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/hu/content/e6/ff/e5137b11fe4671bfa149c9d05a8ab044d05e.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/hu/content/39/e6/a4e18834939c41ee0fddd17f0ba4d3a8d85f.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/hu/content/a5/3d/065da92738e46076a4d12262f558a441d0f0.md)
+  - [`e6ffe5137b`](../../../locales/hu/content/e6/ff/e5137b11fe4671bfa149c9d05a8ab044d05e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/hu/content/1d/e1/9a4289f4602f8214114044056da6b5bab3fc.md)
+  - [`39e6a4e188`](../../../locales/hu/content/39/e6/a4e18834939c41ee0fddd17f0ba4d3a8d85f.md)
 
 ### Booleans (Booleanok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hu/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/hu/content/f1/2b/5b734c56a68d32ba283712f880297940d78e.md)
+  - [`06904f3abb`](../../../locales/hu/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/hu/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
 
 ### Characters (Karakterek)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/hu/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/hu/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/hu/content/3b/3b/db9138a95e2d41f7da66d902986e22b2b2a0.md)
+  - [`a95f6a5453`](../../../locales/hu/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/hu/content/24/72/c700491df65c2baead31481517ccc96b321c.md)
+  - [`5d396dcba4`](../../../locales/hu/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
 
 ### Complex Numbers (Komplex számok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/introduction.md)): [Latest](../../../locales/hu/content/99/60/26348e8a43201e6c4e79705db0a56ef1a3d9.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/about.md)): [Latest](../../../locales/hu/content/db/18/1bfff418da1890ef3c71ef8e7b67f5e9ff3b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/introduction.md)): [Latest](../../../locales/hu/content/de/02/18e99bbb65082efa5dbeebe371c8be6906aa.md)
+  - [`996026348e`](../../../locales/hu/content/99/60/26348e8a43201e6c4e79705db0a56ef1a3d9.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/about.md)): [Latest](../../../locales/hu/content/a0/65/9f1d418f09ff0cecae0570c56a2f06134ccf.md)
+  - [`db181bfff4`](../../../locales/hu/content/db/18/1bfff418da1890ef3c71ef8e7b67f5e9ff3b.md)
 
 ### Conditionals (Elágazások)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hu/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/hu/content/0b/82/0fe296403de2a45b7d046790c79b9c7444db.md)
+  - [`e5f91e5c2c`](../../../locales/hu/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/hu/content/d2/fa/7879ce3d32dd1598c0b10e547a5fa0aebcff.md)
+  - [`780608a989`](../../../locales/hu/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
 ### Derived Types (Származtatott típusok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/introduction.md)): [Latest](../../../locales/hu/content/82/a2/47400a4b7d62f967cf7b9b676a96b1c58610.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/about.md)): [Latest](../../../locales/hu/content/6f/41/4a2c9e2ee65a35bb46df79aa6c68d4700791.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/introduction.md)): [Latest](../../../locales/hu/content/e4/3f/a9c3ac4d04629778fa978c48877ce8e0bdb4.md)
+  - [`82a247400a`](../../../locales/hu/content/82/a2/47400a4b7d62f967cf7b9b676a96b1c58610.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/about.md)): [Latest](../../../locales/hu/content/c7/57/32230ca29d964ba1b06e84a3b960237f8810.md)
+  - [`6f414a2c9e`](../../../locales/hu/content/6f/41/4a2c9e2ee65a35bb46df79aa6c68d4700791.md)
 
 ### Elemental Procedures (Elemi eljárások)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/hu/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/hu/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/hu/content/71/00/442aef0db30c608eb3b8529c11501282e933.md)
+  - [`a3f92d13e3`](../../../locales/hu/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/hu/content/f0/01/122976503180af0c14d0a0bdadf68e227746.md)
+  - [`eb4f1d3993`](../../../locales/hu/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
 
 ### Errors (Hibák)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/hu/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/hu/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/hu/content/14/a1/0849c7e48387bf2310ba91f77ec6adee74c1.md)
+  - [`a4d485b433`](../../../locales/hu/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/hu/content/78/7b/833f958996f3f83cd6e7b56ee8471e43febc.md)
+  - [`6de68a1bc8`](../../../locales/hu/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
 
 ### File I/O (Fájl I/O)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/hu/content/7a/ea/667ae0a27f8c87382f74adadee41a27ea2d0.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/hu/content/1d/15/bb79c89d4f4bacf35c5c496d235c3f302091.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/hu/content/cf/69/d9663c0ccec7658d70ce546701ac36136cd1.md)
+  - [`7aea667ae0`](../../../locales/hu/content/7a/ea/667ae0a27f8c87382f74adadee41a27ea2d0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/hu/content/f2/b6/140cf5b32e5837c8c31d254907a4a3ad4c39.md)
+  - [`1d15bb79c8`](../../../locales/hu/content/1d/15/bb79c89d4f4bacf35c5c496d235c3f302091.md)
 
 ### Kinds (Fajták)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/hu/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/about.md)): [Latest](../../../locales/hu/content/ae/52/021b22378a545e40156d04b547db27525fe3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/hu/content/e2/61/c7ffec0ff0831ec847feb6c2b1f72456cc88.md)
+  - [`0096bf5b9d`](../../../locales/hu/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/about.md)): [Latest](../../../locales/hu/content/8e/fb/cc876141d291b93e116be0c1df061795e5f3.md)
+  - [`ae52021b22`](../../../locales/hu/content/ae/52/021b22378a545e40156d04b547db27525fe3.md)
 
 ### Linear Algebra (Lineáris algebra)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/hu/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/hu/content/b8/21/dbee6b529f3b563160055eff36ebc92c4472.md)
+  - [`8e5542a5ca`](../../../locales/hu/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/about.md)): [Latest](../../../locales/hu/content/9e/78/00f06fd220e35bbcb44382c73f394ac27b43.md)
 
 ### Loops (Ciklusok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/hu/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/hu/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/hu/content/d3/d7/eb2277f6bfe7228829d6949239f946e8f5ac.md)
+  - [`abb0c4758e`](../../../locales/hu/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/hu/content/d0/fc/c2fdad344503a5f7a93a56c988c8ef3ed9c6.md)
+  - [`41cec0bd0a`](../../../locales/hu/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
 
 ### Multi-dimensional Arrays (Többdimenziós tömbök)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/introduction.md)): [Latest](../../../locales/hu/content/52/e1/f676208f733b0e384c3b6a2019cddc7671cf.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/about.md)): [Latest](../../../locales/hu/content/7d/57/c8cb27a1f2e1ee1d633c590b81a6925aad60.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/introduction.md)): [Latest](../../../locales/hu/content/9c/e6/77852fec607a7400cd16be629f7666c68d26.md)
+  - [`52e1f67620`](../../../locales/hu/content/52/e1/f676208f733b0e384c3b6a2019cddc7671cf.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/about.md)): [Latest](../../../locales/hu/content/56/93/9dcdf8f705a40d68cf169506493eda4987cd.md)
+  - [`7d57c8cb27`](../../../locales/hu/content/7d/57/c8cb27a1f2e1ee1d633c590b81a6925aad60.md)
 
 ### Numbers (Számok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hu/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/hu/content/1e/cc/4c8335c9a4c656f7f24f1c5e7aa34b9a989e.md)
+  - [`5bdb3bc94d`](../../../locales/hu/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/hu/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
 ### Operator Overloading (Operátortúlterhelés)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/hu/content/e1/6d/cb3624af73fc048d4463df4cc9429344206d.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/hu/content/cd/38/af90a05a2f0d5efd6fb470de085051668077.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/hu/content/90/e7/9f97070f948734728dd7635b460d19d457cb.md)
+  - [`e16dcb3624`](../../../locales/hu/content/e1/6d/cb3624af73fc048d4463df4cc9429344206d.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/hu/content/8a/ca/70feeaf0914932d63a48286fa3b441b21ef0.md)
+  - [`cd38af90a0`](../../../locales/hu/content/cd/38/af90a05a2f0d5efd6fb470de085051668077.md)
 
 ### Optional Arguments (Választható argumentumok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/hu/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/hu/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/hu/content/71/c0/b324f7f70357e9773cf801432a5081fdb79c.md)
+  - [`59120c7aba`](../../../locales/hu/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/hu/content/77/fe/8234a6a16b0300990101415bb6002226b140.md)
+  - [`7a688193f8`](../../../locales/hu/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
 
 ### Pointers (Mutatók)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/hu/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/hu/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/hu/content/d5/d6/140992faccd2fe667afda7b0bf986e0564c9.md)
+  - [`efcf977976`](../../../locales/hu/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/hu/content/66/c9/d477319e49aadec6b2e58f5866facdfb2809.md)
+  - [`53e76fdda6`](../../../locales/hu/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
 
 ### Procedure Arguments (Eljárásargumentumok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/introduction.md)): [Latest](../../../locales/hu/content/7e/53/bd256db490d0c414e887de245ec87ed6c413.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/about.md)): [Latest](../../../locales/hu/content/4b/1d/8e5ff11ac5651aedd9cffc49c772cd8eab9a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/introduction.md)): [Latest](../../../locales/hu/content/bd/7a/75bb53b496711588eeaf1fec4edd5dad84e1.md)
+  - [`7e53bd256d`](../../../locales/hu/content/7e/53/bd256db490d0c414e887de245ec87ed6c413.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/about.md)): [Latest](../../../locales/hu/content/a0/21/dce2e9874efa7f476a4622e9c6f773636303.md)
+  - [`4b1d8e5ff1`](../../../locales/hu/content/4b/1d/8e5ff11ac5651aedd9cffc49c772cd8eab9a.md)
 
 ### Randomness (Véletlenszerűség)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/hu/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/about.md)): [Latest](../../../locales/hu/content/3c/c4/984385342e05c3b63067ff1464b6859e78b3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/hu/content/13/79/972118dec558741cc50bfa88b5a42f0d1f8d.md)
+  - [`6662fa5c80`](../../../locales/hu/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/about.md)): [Latest](../../../locales/hu/content/95/3f/b086783b01182314197e05aa974c8db4f6d9.md)
+  - [`3cc4984385`](../../../locales/hu/content/3c/c4/984385342e05c3b63067ff1464b6859e78b3.md)
 
 ### Recursion (Rekurzió)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/hu/content/f5/22/98015307b6339a4ffecdfa3303b2bdaafe32.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/hu/content/f4/c5/8ab06382969e6744bd87c4233d73a765e432.md)
+  - [`f522980153`](../../../locales/hu/content/f5/22/98015307b6339a4ffecdfa3303b2bdaafe32.md)
   - [`af63e43442`](../../../locales/hu/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/hu/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/hu/content/a2/b2/d54787b39b271c7b603bfb05e4d8268b5737.md)
+  - [`3c42f0aef5`](../../../locales/hu/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
 
 ### Select Case
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/hu/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/hu/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/hu/content/c5/ef/2184615ee4ac2f6db3111f2e2b18b9511b41.md)
+  - [`5f761d15c4`](../../../locales/hu/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
 
 ### String Formatting (Stringformázás)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/hu/content/bb/d9/61b89af8a1a65210420b222671d0edc432b5.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/hu/content/db/1f/289e8598048a55ed2d8dffc79a17fefa2f1d.md)
+  - [`bbd961b89a`](../../../locales/hu/content/bb/d9/61b89af8a1a65210420b222671d0edc432b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/hu/content/33/1e/0ce3efc2a53b054e6d80b9a19b48a4275d8e.md)
 
 ### Strings (Stringek)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/hu/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/hu/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/hu/content/36/b3/a05050131a048f0dc13775b40929a8df2d1c.md)
+  - [`7437a6d667`](../../../locales/hu/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/hu/content/81/0d/f547422f281dae57387731b5fed9d8196328.md)
+  - [`a1909ba5f3`](../../../locales/hu/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
 
 ### Subroutines (Szubrutinok)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/hu/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/hu/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/hu/content/ca/a5/7444b94bed6bc078bf8dc907b7696e619112.md)
+  - [`aa8f51b8a7`](../../../locales/hu/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/hu/content/46/55/37d9d6e4133c1a48d5e933b407ab71eb305f.md)
+  - [`bcbce83503`](../../../locales/hu/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
 
 ### Type Extension (Típusbővítés)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/introduction.md)): [Latest](../../../locales/hu/content/76/e5/0ddd36a74cf922cbf7c6e990dceb1ff27d5e.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/about.md)): [Latest](../../../locales/hu/content/45/86/795918477e1c3698e0e60363bd1163584417.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/introduction.md)): [Latest](../../../locales/hu/content/37/54/e7d4997b260ecba7bf5c563a95d172e3a724.md)
+  - [`76e50ddd36`](../../../locales/hu/content/76/e5/0ddd36a74cf922cbf7c6e990dceb1ff27d5e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/about.md)): [Latest](../../../locales/hu/content/d4/d3/d792034215c730e9afb7692bf8074025b8e6.md)
+  - [`4586795918`](../../../locales/hu/content/45/86/795918477e1c3698e0e60363bd1163584417.md)
 
 ### Type-Bound Procedures (Típushoz kötött eljárások)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/hu/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/about.md)): [Latest](../../../locales/hu/content/ed/42/d3d8e01df1d59abdee3aae1a6071196adb48.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/hu/content/64/ed/50b99039fb8b394bfbd7a43591c59e6c2d29.md)
+  - [`bf7d5af90f`](../../../locales/hu/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/about.md)): [Latest](../../../locales/hu/content/3c/ad/c8cae8a85eba259afe6676a8106ea6d53ec1.md)
+  - [`ed42d3d8e0`](../../../locales/hu/content/ed/42/d3d8e01df1d59abdee3aae1a6071196adb48.md)
 
 ## Track docs
 
@@ -417,7 +473,8 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 
 ### Installing Fortran locally (A Fortran helyi telepítése)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/fortran/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hu/content/b8/35/23dc35e5bc07da68b2c8aca93e58464ad027.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/fortran/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hu/content/9c/74/60fa9fcd729adc77d574c98a26f7dc829cc9.md)
+  - [`b83523dc35`](../../../locales/hu/content/b8/35/23dc35e5bc07da68b2c8aca93e58464ad027.md)
   - [`701d478b5a`](../../../locales/hu/content/70/1d/478b5a952b1b462a12da8237790f37e421f9.md)
   - [`fa4c85a0d3`](../../../locales/hu/content/fa/4c/85a0d341b4669226b45987d0b331831d3b78.md)
   - [`efd8fa7fd2`](../../../locales/hu/content/ef/d8/fa7fd241bebef7db3f8dd2ea384ac9e1f8ec.md)
@@ -435,7 +492,8 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 
 ### Testing on the Fortran track (Tesztelés a Fortran-kurzuson)
 
-- `TESTS.md` ([English](https://github.com/exercism/fortran/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
+- `TESTS.md` ([English](https://github.com/exercism/fortran/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/2f/41/87cd23a46a9788d865df47b43bd2f65ee29b.md)
+  - [`05ca89da75`](../../../locales/hu/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
   - [`e09b62696c`](../../../locales/hu/content/e0/9b/62696c2d6288af5074bd4f1d57f20458bead.md)
   - [`6e8225d459`](../../../locales/hu/content/6e/82/25d4599bdf2599caabd4fb7fa584221ea3d8.md)
   - [`8eca382864`](../../../locales/hu/content/8e/ca/382864b0b8b051ab9772e4b2f832ad4ebfac.md)
@@ -443,7 +501,8 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 
 ### Useful Fortran resources (Hasznos Fortran-források)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/fortran/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/hu/content/bd/c6/1a0e85df340d11a0d6b86db4298af2c8edb1.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/fortran/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/hu/content/de/7b/25b770db50b0104b99a414b590d955ab6286.md)
+  - [`bdc61a0e85`](../../../locales/hu/content/bd/c6/1a0e85df340d11a0d6b86db4298af2c8edb1.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ## Shared exercise docs

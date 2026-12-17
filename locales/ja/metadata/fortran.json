@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "双方向連結リストを実装します。",
   "exercise:linked-list:source": "コンピューターサイエンスの定番のテーマ",
-  "track:blurb": "Fortranは、現在も使われているプログラミング言語の中でもっとも古いものの一つで、最新の規格は2018年版です。Fortranという名前は、FORmula TRANslationに由来します。数値を使った高性能計算の分野では、今もその真価を発揮します。",
+  "track:blurb": "Fortranは、現在も使われているプログラミング言語の中でもっとも古いものの一つで、最新の規格は2023年版です。Fortranという名前は、FORmula TRANslationに由来します。数値を使った高性能計算の分野では、今もその真価を発揮します。",
   "key_feature:scientific:title": "科学技術計算",
   "key_feature:scientific:content": "Fortranは、科学技術計算や工学の分野で広く使われています。",
   "key_feature:cross-platform:content": "Fortranは移植性が高く、ほとんどどんなプラットフォームでも動作します。",

@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "实现一个双向链表。",
   "exercise:linked-list:source": "经典的计算机科学主题",
-  "track:blurb": "Fortran 是至今仍在使用的最古老的编程语言之一，最新一次修订是 2018 年。Fortran 这个名字源自 FORmula TRANslation。它在数值高性能计算领域依然表现出色。",
+  "track:blurb": "Fortran 是至今仍在使用的最古老的编程语言之一，最新一次修订是 2023 年。Fortran 这个名字源自 FORmula TRANslation。它在数值高性能计算领域依然表现出色。",
   "key_feature:scientific:title": "科学计算",
   "key_feature:scientific:content": "Fortran 在科学计算和工程领域被大量使用。",
   "key_feature:cross-platform:content": "Fortran 可移植性强，几乎可以在任何平台上运行。",

@@ -11,6 +11,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Acronym (سرنام)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/acronym/.docs/instructions.md)): [Latest](../../../locales/fa/content/13/3b/d2cbb78d186c92e5d2b8ca41cf13f77d6bea.md)
+  - [`e0515b4d1d`](../../../locales/fa/content/e0/51/5b4d1d8a82e331ca4a3439ce1494b58fee1e.md)
 
 ### All Your Base
 
@@ -20,6 +21,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Allergies (حساسیت‌ها)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/allergies/.docs/instructions.md)): [Latest](../../../locales/fa/content/da/f8/cfde214667c949800c801fafecaa053efa0e.md)
+  - [`b8bbd5a3f5`](../../../locales/fa/content/b8/bb/d5a3f5a4a0cbef4c8e44f2403512e0635537.md)
 
 ### Anagram (آناگرام)
 
@@ -29,6 +31,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Armstrong Numbers (اعداد آرمسترانگ)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/armstrong-numbers/.docs/instructions.md)): [Latest](../../../locales/fa/content/5e/56/bbe4656fc837237e9d778b2d0d614554330b.md)
+  - [`452a996fb1`](../../../locales/fa/content/45/2a/996fb189ac771da322205d53f532bb238d3e.md)
 
 ### Binary Search (جست‌وجوی دودویی)
 
@@ -38,11 +41,14 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Bob
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/bob/.docs/instructions.md)): [Latest](../../../locales/fa/content/bb/70/2f7bbe91ee7c4f8a095bff0bc6b9c090051b.md)
+  - [`edddb1413d`](../../../locales/fa/content/ed/dd/b1413dc631ad121f28584b30f6c0c8356552.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/bob/.docs/introduction.md)): [Latest](../../../locales/fa/content/ea/4a/80776b77fc8b547460b80cb4cdca084c0fa3.md)
 
 ### Collatz Conjecture (حدس کولاتز)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/fa/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/fa/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+  - [`f8c76e7f11`](../../../locales/fa/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/fa/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (بازی زندگی کانوی)
@@ -57,6 +63,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Difference of Squares (تفاضل مربع‌ها)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/difference-of-squares/.docs/instructions.md)): [Latest](../../../locales/fa/content/39/c3/8b5094a948fd87e8349a64d545ca847b3e89.md)
+  - [`c3999e86ab`](../../../locales/fa/content/c3/99/9e86ab7c64a85c9e048f7b93e31aafe789e4.md)
 
 ### Eliuds-Eggs
 
@@ -71,21 +78,26 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Grains (دانه)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/fa/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
+  - [`df479fc0a1`](../../../locales/fa/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/fa/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/grains/.docs/hints.md)): [Latest](../../../locales/fa/content/08/37/cbbff710a053268bcffa33fc0d41275dbce6.md)
 
 ### Hamming
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/fa/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`b9ae6efc51`](../../../locales/fa/content/b9/ae/6efc516eb335d6f456561f89a8b6acc4c850.md)
+  - [`56c5696de1`](../../../locales/fa/content/56/c5/696de15a9846b0717c8ca54479fe15aa8672.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/fa/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World (سلام دنیا)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/fa/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
+  - [`6e08ebba53`](../../../locales/fa/content/6e/08/ebba535b4523f69eaf89d50d387ff926daf0.md)
 
 ### High Scores (امتیازهای برتر)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/high-scores/.docs/instructions.md)): [Latest](../../../locales/fa/content/55/80/2488c7445ae5d2470884c62771105b998b19.md)
+  - [`1f8154d5f5`](../../../locales/fa/content/1f/81/54d5f5234de4cc512b07d60318be513464ca.md)
 
 ### ISBN Verifier (اعتبارسنج ISBN)
 
@@ -94,6 +106,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Isogram (ایزوگرام)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/isogram/.docs/instructions.md)): [Latest](../../../locales/fa/content/2e/8d/f851a99beccd161344d687e5b90ec194f954.md)
+  - [`5e48844762`](../../../locales/fa/content/5e/48/8447629a9739b28d4f1c84eac60f5b14ab21.md)
 
 ### Largest-Series-Product (بزرگ‌ترین حاصل‌ضرب دنباله)
 
@@ -119,24 +132,34 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Luhn
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/fa/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`df2e304a39`](../../../locales/fa/content/df/2e/304a39b4b4be81dbfc5ae8127f004f9143fa.md)
+  - [`5bbf007b07`](../../../locales/fa/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
+  - [`49934c1064`](../../../locales/fa/content/49/93/4c10646b3753256c6a6290f2ad11a8ae11a4.md)
+  - [`8cbe791fc2`](../../../locales/fa/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/fa/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+  - [`ec2bd709d2`](../../../locales/fa/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
 ### Matrix (ماتریس)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matrix/.docs/instructions.md)): [Latest](../../../locales/fa/content/da/de/a8acb59fba30ed9676608619dd52a12c6826.md)
+  - [`1b2d0f84b0`](../../../locales/fa/content/1b/2d/0f84b082e143ba3a8a0fb7d50ccc650224de.md)
 
 ### Nth Prime (عدد اولِ n)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/nth-prime/.docs/instructions.md)): [Latest](../../../locales/fa/content/06/5e/323ab2ca1bcfdd97c52d8051605b4872f94a.md)
+  - [`30a75216fd`](../../../locales/fa/content/30/a7/5216fd5395e4b31a69b3bf00c2e4d4acb189.md)
 
 ### Pangram (پانگرام)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/fa/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
+  - [`d5698bc2a2`](../../../locales/fa/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/fa/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
+  - [`d38fa341df`](../../../locales/fa/content/d3/8f/a341dfabb9408653c7914552fbd5554c06c1.md)
 
 ### Perfect Numbers (اعداد تام)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/fa/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)
+  - [`144c9133e4`](../../../locales/fa/content/14/4c/9133e45de7c49a649b8efef1f64c7d2d8c9c.md)
 
 ### Prime Factors (عوامل اول)
 
@@ -145,39 +168,48 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Protein Translation (ترجمه‌ی پروتئین)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/fa/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`44880802c5`](../../../locales/fa/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
+  - [`7dc34d2edf`](../../../locales/fa/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
 
 ### Queen Attack (حمله‌ی وزیر)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/queen-attack/.docs/instructions.md)): [Latest](../../../locales/fa/content/97/f2/2a0aee13f74801df153121aeb04104f68dbd.md)
+  - [`1f8e61a684`](../../../locales/fa/content/1f/8e/61a6846ba510b02797720b721ce56dbb16be.md)
 - `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/queen-attack/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/34/9a/a8528d9a397ff8bca0065c28f66e51740abb.md)
 
 ### Raindrops (قطره‌های باران)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/fa/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
+  - [`a78585df2e`](../../../locales/fa/content/a7/85/85df2ee2ae3bc695a819846bd679eb4a1da2.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/raindrops/.docs/introduction.md)): [Latest](../../../locales/fa/content/ba/12/100f3b87d51b814910614974e4923fbe5a6e.md)
 
 ### Rational Numbers (اعداد گویا)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/fa/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+  - [`1a7d3f3bd1`](../../../locales/fa/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### Reverse String (معکوس‌کردن رشته)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/fa/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)
+  - [`039ee33ae5`](../../../locales/fa/content/03/9e/e33ae5810838b279d60679d8f995ca286fb7.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/reverse-string/.docs/introduction.md)): [Latest](../../../locales/fa/content/02/23/3e0755e8aa76ba1fa8d6f7f05ae17ff9cc70.md)
 
 ### RNA Transcription (رونویسی RNA)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/fa/content/4d/bf/d3a2719c7dc9a1096d8879e916cc1d55305a.md)
+  - [`36da381f5a`](../../../locales/fa/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rna-transcription/.docs/introduction.md)): [Latest](../../../locales/fa/content/6b/3f/44b532d66665ff9c257ca28793f7e4bd1961.md)
 
 ### Roman Numerals (اعداد رومی)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/fa/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+  - [`247ea0892e`](../../../locales/fa/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/fa/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Saddle Points (نقاط زینی)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/saddle-points/.docs/instructions.md)): [Latest](../../../locales/fa/content/f6/9c/dab9584a340834264ecee97cfd6df709cd21.md)
+  - [`c585568b46`](../../../locales/fa/content/c5/85/568b4623765c3f860779d107521d27e35d34.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/saddle-points/.docs/introduction.md)): [Latest](../../../locales/fa/content/34/b2/c77e0cfd255425411a905ec311019c2d7375.md)
 
 ### Secret-Handshake (دست‌دادن مخفی)
@@ -188,11 +220,14 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Sieve (غربال)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/fa/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+  - [`085c0a57d9`](../../../locales/fa/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+  - [`3adf1d551b`](../../../locales/fa/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/fa/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Space Age (عصر فضا)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/fa/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
+  - [`19cca8bf98`](../../../locales/fa/content/19/cc/a8bf9823969b3a52cf1ea7af8539aa22371d.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/fa/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
 ### Sum of Multiples (جمع مضارب)
@@ -203,6 +238,7 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Triangle (مثلث)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/fa/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+  - [`ac39008726`](../../../locales/fa/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/triangle/.docs/hints.md)): [Latest](../../../locales/fa/content/c3/35/cdc964ca6b417c1c1bd1b344ebea0790c65d.md)
 
 ### Two Bucket (دو سطل)
@@ -212,7 +248,9 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 ### Two-Fer
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/fa/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
+  - [`37aa75297e`](../../../locales/fa/content/37/aa/75297ea593a8ba8215ab2fa075cb87fb6dc9.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/fa/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
+  - [`8c124394aa`](../../../locales/fa/content/8c/12/4394aacf423f3aba704a131aadeec3a98d12.md)
 
 ### Yacht
 
@@ -223,173 +261,233 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 
 ### Allocatable Arrays (آرایه‌ی قابل تخصیص)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/introduction.md)): [Latest](../../../locales/fa/content/d5/8b/5e72a39ad05056c41806db35b4c8d6a6f2bd.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/about.md)): [Latest](../../../locales/fa/content/d8/a6/8e5eed75c5191acc9da5f31d525c776c622e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/introduction.md)): [Latest](../../../locales/fa/content/63/11/0cc028e80ef799b17ef522d1a2d985d546af.md)
+  - [`d58b5e72a3`](../../../locales/fa/content/d5/8b/5e72a39ad05056c41806db35b4c8d6a6f2bd.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/allocatable-arrays/about.md)): [Latest](../../../locales/fa/content/ef/17/d8e9ece8533840a5a4cfb342a17140295b19.md)
+  - [`d8a68e5eed`](../../../locales/fa/content/d8/a6/8e5eed75c5191acc9da5f31d525c776c622e.md)
 
 ### Array Masks (ماسک آرایه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/fa/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/about.md)): [Latest](../../../locales/fa/content/53/01/9b8f9218d775af981b3e0c727490b37274d4.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/introduction.md)): [Latest](../../../locales/fa/content/d5/4d/077d56314444ca969d88c6e25dbbece9efe3.md)
+  - [`2bf3c9556e`](../../../locales/fa/content/2b/f3/c9556e8dffc0d218113eb3e796885ce142d2.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-masks/about.md)): [Latest](../../../locales/fa/content/de/a6/67e731f0be9788e08a75917ec83bc9341f14.md)
+  - [`53019b8f92`](../../../locales/fa/content/53/01/9b8f9218d775af981b3e0c727490b37274d4.md)
 
 ### Array Operations (عملیات آرایه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/fa/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/introduction.md)): [Latest](../../../locales/fa/content/09/14/1347ce2bbf70df65ae7b50e4de07e4e6b0ca.md)
+  - [`62e905c940`](../../../locales/fa/content/62/e9/05c940d7cf6044f7f05749f41842603a76c4.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/array-operations/about.md)): [Latest](../../../locales/fa/content/68/e5/0dcfb16885776a7c95a14abb34edd938bfb6.md)
 
 ### Arrays (آرایه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/fa/content/f7/6d/05a0d071397a5b5293542f02b5ace2ab6d91.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/fa/content/be/8b/32ff6692a9463085d9e76e69b97949a478ad.md)
+  - [`f76d05a0d0`](../../../locales/fa/content/f7/6d/05a0d071397a5b5293542f02b5ace2ab6d91.md)
   - [`01ccd1f556`](../../../locales/fa/content/01/cc/d1f556b51eafde988837d1945b34fe25f7c7.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/fa/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/fa/content/e4/2a/7a0be9560f468a72f83f03ff003e3e3ed964.md)
+  - [`352e5aa9f5`](../../../locales/fa/content/35/2e/5aa9f585a5101552b9ea0bac5822392bc1f2.md)
 
 ### Basics (مبانی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/fa/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/fa/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/fa/content/2a/ea/8ff738ea73a5eed88262e3aecff136396bee.md)
+  - [`d4245f4508`](../../../locales/fa/content/d4/24/5f4508c95a4ea8c6c9cefeeeee422bbd18d7.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/basics/about.md)): [Latest](../../../locales/fa/content/f4/17/33efb00620e80e2972037575e9a08e334f1e.md)
+  - [`82d469a7c4`](../../../locales/fa/content/82/d4/69a7c4638a13f0c99741891ce8311ea6d20b.md)
 
 ### Bitwise Operations (عملیات بیتی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/fa/content/e6/ff/e5137b11fe4671bfa149c9d05a8ab044d05e.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/fa/content/39/e6/a4e18834939c41ee0fddd17f0ba4d3a8d85f.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/fa/content/a5/3d/065da92738e46076a4d12262f558a441d0f0.md)
+  - [`e6ffe5137b`](../../../locales/fa/content/e6/ff/e5137b11fe4671bfa149c9d05a8ab044d05e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/fa/content/1d/e1/9a4289f4602f8214114044056da6b5bab3fc.md)
+  - [`39e6a4e188`](../../../locales/fa/content/39/e6/a4e18834939c41ee0fddd17f0ba4d3a8d85f.md)
 
 ### Booleans (مقدار منطقی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/fa/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/fa/content/f1/2b/5b734c56a68d32ba283712f880297940d78e.md)
+  - [`06904f3abb`](../../../locales/fa/content/06/90/4f3abb3f424c220c34e839825896814c068d.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/fa/content/83/81/9b2fbfaebdeb789762e6428fa5379702d95b.md)
 
 ### Characters (کاراکتر)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/fa/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/fa/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/introduction.md)): [Latest](../../../locales/fa/content/3b/3b/db9138a95e2d41f7da66d902986e22b2b2a0.md)
+  - [`a95f6a5453`](../../../locales/fa/content/a9/5f/6a54533705abc7791b427993ce13b90777a8.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/characters/about.md)): [Latest](../../../locales/fa/content/24/72/c700491df65c2baead31481517ccc96b321c.md)
+  - [`5d396dcba4`](../../../locales/fa/content/5d/39/6dcba4757cb1054dba049b6d85806c7ebb62.md)
 
 ### Complex Numbers (عدد مختلط)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/introduction.md)): [Latest](../../../locales/fa/content/99/60/26348e8a43201e6c4e79705db0a56ef1a3d9.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/about.md)): [Latest](../../../locales/fa/content/db/18/1bfff418da1890ef3c71ef8e7b67f5e9ff3b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/introduction.md)): [Latest](../../../locales/fa/content/de/02/18e99bbb65082efa5dbeebe371c8be6906aa.md)
+  - [`996026348e`](../../../locales/fa/content/99/60/26348e8a43201e6c4e79705db0a56ef1a3d9.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/complex-numbers/about.md)): [Latest](../../../locales/fa/content/a0/65/9f1d418f09ff0cecae0570c56a2f06134ccf.md)
+  - [`db181bfff4`](../../../locales/fa/content/db/18/1bfff418da1890ef3c71ef8e7b67f5e9ff3b.md)
 
 ### Conditionals (دستورهای شرطی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/fa/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/fa/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/fa/content/0b/82/0fe296403de2a45b7d046790c79b9c7444db.md)
+  - [`e5f91e5c2c`](../../../locales/fa/content/e5/f9/1e5c2cd15008f81c0a0c53a1003b2d34e1b5.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/fa/content/d2/fa/7879ce3d32dd1598c0b10e547a5fa0aebcff.md)
+  - [`780608a989`](../../../locales/fa/content/78/06/08a98991e5c1871f406862e09c373903e798.md)
 
 ### Derived Types (نوع مشتق)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/introduction.md)): [Latest](../../../locales/fa/content/82/a2/47400a4b7d62f967cf7b9b676a96b1c58610.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/about.md)): [Latest](../../../locales/fa/content/6f/41/4a2c9e2ee65a35bb46df79aa6c68d4700791.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/introduction.md)): [Latest](../../../locales/fa/content/e4/3f/a9c3ac4d04629778fa978c48877ce8e0bdb4.md)
+  - [`82a247400a`](../../../locales/fa/content/82/a2/47400a4b7d62f967cf7b9b676a96b1c58610.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/derived-types/about.md)): [Latest](../../../locales/fa/content/c7/57/32230ca29d964ba1b06e84a3b960237f8810.md)
+  - [`6f414a2c9e`](../../../locales/fa/content/6f/41/4a2c9e2ee65a35bb46df79aa6c68d4700791.md)
 
 ### Elemental Procedures (رویه‌های عنصری)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/fa/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/fa/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/introduction.md)): [Latest](../../../locales/fa/content/71/00/442aef0db30c608eb3b8529c11501282e933.md)
+  - [`a3f92d13e3`](../../../locales/fa/content/a3/f9/2d13e3ea963991b9443f3b7839e461e7ac50.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/elemental-procedures/about.md)): [Latest](../../../locales/fa/content/f0/01/122976503180af0c14d0a0bdadf68e227746.md)
+  - [`eb4f1d3993`](../../../locales/fa/content/eb/4f/1d3993f899c0c9f2e3ce371f1c64adf0183e.md)
 
 ### Errors (خطا)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/fa/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/fa/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/introduction.md)): [Latest](../../../locales/fa/content/14/a1/0849c7e48387bf2310ba91f77ec6adee74c1.md)
+  - [`a4d485b433`](../../../locales/fa/content/a4/d4/85b43384a20ac8fa16842a992d8f1e50ded0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/errors/about.md)): [Latest](../../../locales/fa/content/78/7b/833f958996f3f83cd6e7b56ee8471e43febc.md)
+  - [`6de68a1bc8`](../../../locales/fa/content/6d/e6/8a1bc84d083fe00e5afb1449e1b1c316cee5.md)
 
 ### File I/O (ورودی/خروجی فایل)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/fa/content/7a/ea/667ae0a27f8c87382f74adadee41a27ea2d0.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/fa/content/1d/15/bb79c89d4f4bacf35c5c496d235c3f302091.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/introduction.md)): [Latest](../../../locales/fa/content/cf/69/d9663c0ccec7658d70ce546701ac36136cd1.md)
+  - [`7aea667ae0`](../../../locales/fa/content/7a/ea/667ae0a27f8c87382f74adadee41a27ea2d0.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/file-io/about.md)): [Latest](../../../locales/fa/content/f2/b6/140cf5b32e5837c8c31d254907a4a3ad4c39.md)
+  - [`1d15bb79c8`](../../../locales/fa/content/1d/15/bb79c89d4f4bacf35c5c496d235c3f302091.md)
 
 ### Kinds (گونه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/fa/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/about.md)): [Latest](../../../locales/fa/content/ae/52/021b22378a545e40156d04b547db27525fe3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/introduction.md)): [Latest](../../../locales/fa/content/e2/61/c7ffec0ff0831ec847feb6c2b1f72456cc88.md)
+  - [`0096bf5b9d`](../../../locales/fa/content/00/96/bf5b9df49731771ce7e383198b6b6759ff21.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/kinds/about.md)): [Latest](../../../locales/fa/content/8e/fb/cc876141d291b93e116be0c1df061795e5f3.md)
+  - [`ae52021b22`](../../../locales/fa/content/ae/52/021b22378a545e40156d04b547db27525fe3.md)
 
 ### Linear Algebra (جبر خطی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/fa/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/introduction.md)): [Latest](../../../locales/fa/content/b8/21/dbee6b529f3b563160055eff36ebc92c4472.md)
+  - [`8e5542a5ca`](../../../locales/fa/content/8e/55/42a5ca24b3ba0baeff8f7c7f94fa866eedc3.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/linear-algebra/about.md)): [Latest](../../../locales/fa/content/9e/78/00f06fd220e35bbcb44382c73f394ac27b43.md)
 
 ### Loops (حلقه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/fa/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/fa/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/fa/content/d3/d7/eb2277f6bfe7228829d6949239f946e8f5ac.md)
+  - [`abb0c4758e`](../../../locales/fa/content/ab/b0/c4758ec0a292dcbdca853c0cee8c7c53f06f.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/loops/about.md)): [Latest](../../../locales/fa/content/d0/fc/c2fdad344503a5f7a93a56c988c8ef3ed9c6.md)
+  - [`41cec0bd0a`](../../../locales/fa/content/41/ce/c0bd0a56a0bc68ad4f58ce7da753d56c7341.md)
 
 ### Multi-dimensional Arrays (آرایه‌ی چندبعدی)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/introduction.md)): [Latest](../../../locales/fa/content/52/e1/f676208f733b0e384c3b6a2019cddc7671cf.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/about.md)): [Latest](../../../locales/fa/content/7d/57/c8cb27a1f2e1ee1d633c590b81a6925aad60.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/introduction.md)): [Latest](../../../locales/fa/content/9c/e6/77852fec607a7400cd16be629f7666c68d26.md)
+  - [`52e1f67620`](../../../locales/fa/content/52/e1/f676208f733b0e384c3b6a2019cddc7671cf.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/multi-dimensional-arrays/about.md)): [Latest](../../../locales/fa/content/56/93/9dcdf8f705a40d68cf169506493eda4987cd.md)
+  - [`7d57c8cb27`](../../../locales/fa/content/7d/57/c8cb27a1f2e1ee1d633c590b81a6925aad60.md)
 
 ### Numbers (اعداد)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fa/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/fa/content/1e/cc/4c8335c9a4c656f7f24f1c5e7aa34b9a989e.md)
+  - [`5bdb3bc94d`](../../../locales/fa/content/5b/db/3bc94d233094b8f250e75eadfca1b7bf5856.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/fa/content/4b/90/6bed795c938d9226c05c8aaa900090b10587.md)
 
 ### Operator Overloading (سربارگذاری عملگر)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/fa/content/e1/6d/cb3624af73fc048d4463df4cc9429344206d.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/fa/content/cd/38/af90a05a2f0d5efd6fb470de085051668077.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/fa/content/90/e7/9f97070f948734728dd7635b460d19d457cb.md)
+  - [`e16dcb3624`](../../../locales/fa/content/e1/6d/cb3624af73fc048d4463df4cc9429344206d.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/fa/content/8a/ca/70feeaf0914932d63a48286fa3b441b21ef0.md)
+  - [`cd38af90a0`](../../../locales/fa/content/cd/38/af90a05a2f0d5efd6fb470de085051668077.md)
 
 ### Optional Arguments (آرگومان اختیاری)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/fa/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/fa/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/introduction.md)): [Latest](../../../locales/fa/content/71/c0/b324f7f70357e9773cf801432a5081fdb79c.md)
+  - [`59120c7aba`](../../../locales/fa/content/59/12/0c7abad856d17544bbc6685b80d9bb4cbea4.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/optional-arguments/about.md)): [Latest](../../../locales/fa/content/77/fe/8234a6a16b0300990101415bb6002226b140.md)
+  - [`7a688193f8`](../../../locales/fa/content/7a/68/8193f8e2fd952ba7919ee69e4c35d634f32e.md)
 
 ### Pointers (اشاره‌گر)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/fa/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/fa/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/introduction.md)): [Latest](../../../locales/fa/content/d5/d6/140992faccd2fe667afda7b0bf986e0564c9.md)
+  - [`efcf977976`](../../../locales/fa/content/ef/cf/9779764c2cdbf826ee677ff80f0e0f86ab3c.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/pointers/about.md)): [Latest](../../../locales/fa/content/66/c9/d477319e49aadec6b2e58f5866facdfb2809.md)
+  - [`53e76fdda6`](../../../locales/fa/content/53/e7/6fdda607ab91a671015f2b659e6e5595ad7a.md)
 
 ### Procedure Arguments (آرگومان‌های رویه)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/introduction.md)): [Latest](../../../locales/fa/content/7e/53/bd256db490d0c414e887de245ec87ed6c413.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/about.md)): [Latest](../../../locales/fa/content/4b/1d/8e5ff11ac5651aedd9cffc49c772cd8eab9a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/introduction.md)): [Latest](../../../locales/fa/content/bd/7a/75bb53b496711588eeaf1fec4edd5dad84e1.md)
+  - [`7e53bd256d`](../../../locales/fa/content/7e/53/bd256db490d0c414e887de245ec87ed6c413.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/procedure-arguments/about.md)): [Latest](../../../locales/fa/content/a0/21/dce2e9874efa7f476a4622e9c6f773636303.md)
+  - [`4b1d8e5ff1`](../../../locales/fa/content/4b/1d/8e5ff11ac5651aedd9cffc49c772cd8eab9a.md)
 
 ### Randomness (تصادفی بودن)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/fa/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/about.md)): [Latest](../../../locales/fa/content/3c/c4/984385342e05c3b63067ff1464b6859e78b3.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/introduction.md)): [Latest](../../../locales/fa/content/13/79/972118dec558741cc50bfa88b5a42f0d1f8d.md)
+  - [`6662fa5c80`](../../../locales/fa/content/66/62/fa5c80f78a302285099ec737fbaaaefd5e07.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/randomness/about.md)): [Latest](../../../locales/fa/content/95/3f/b086783b01182314197e05aa974c8db4f6d9.md)
+  - [`3cc4984385`](../../../locales/fa/content/3c/c4/984385342e05c3b63067ff1464b6859e78b3.md)
 
 ### Recursion (بازگشت)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/fa/content/f5/22/98015307b6339a4ffecdfa3303b2bdaafe32.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/fa/content/f4/c5/8ab06382969e6744bd87c4233d73a765e432.md)
+  - [`f522980153`](../../../locales/fa/content/f5/22/98015307b6339a4ffecdfa3303b2bdaafe32.md)
   - [`af63e43442`](../../../locales/fa/content/af/63/e43442ca947832d3833ea74352d1156571a5.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/fa/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/fa/content/a2/b2/d54787b39b271c7b603bfb05e4d8268b5737.md)
+  - [`3c42f0aef5`](../../../locales/fa/content/3c/42/f0aef5328f225a005d88a7d679c2e178c709.md)
 
 ### Select Case
 
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/introduction.md)): [Latest](../../../locales/fa/content/9b/36/0973402e307a169e4be82e18fd95f8d4af0b.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/fa/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/select-case/about.md)): [Latest](../../../locales/fa/content/c5/ef/2184615ee4ac2f6db3111f2e2b18b9511b41.md)
+  - [`5f761d15c4`](../../../locales/fa/content/5f/76/1d15c455659dada80ed3ef9103da0f9f6e76.md)
 
 ### String Formatting (قالب‌بندی رشته)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/fa/content/bb/d9/61b89af8a1a65210420b222671d0edc432b5.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/introduction.md)): [Latest](../../../locales/fa/content/db/1f/289e8598048a55ed2d8dffc79a17fefa2f1d.md)
+  - [`bbd961b89a`](../../../locales/fa/content/bb/d9/61b89af8a1a65210420b222671d0edc432b5.md)
 - `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/string-formatting/about.md)): [Latest](../../../locales/fa/content/33/1e/0ce3efc2a53b054e6d80b9a19b48a4275d8e.md)
 
 ### Strings (رشته)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/fa/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/fa/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/fa/content/36/b3/a05050131a048f0dc13775b40929a8df2d1c.md)
+  - [`7437a6d667`](../../../locales/fa/content/74/37/a6d66712108973fb810e93d10f6e72775b7a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/strings/about.md)): [Latest](../../../locales/fa/content/81/0d/f547422f281dae57387731b5fed9d8196328.md)
+  - [`a1909ba5f3`](../../../locales/fa/content/a1/90/9ba5f38c1d69e82476b7119dab8340b5df02.md)
 
 ### Subroutines (زیرروال)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/fa/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/fa/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/introduction.md)): [Latest](../../../locales/fa/content/ca/a5/7444b94bed6bc078bf8dc907b7696e619112.md)
+  - [`aa8f51b8a7`](../../../locales/fa/content/aa/8f/51b8a7b457eb98b9fa6d3972ce095af3b76a.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/subroutines/about.md)): [Latest](../../../locales/fa/content/46/55/37d9d6e4133c1a48d5e933b407ab71eb305f.md)
+  - [`bcbce83503`](../../../locales/fa/content/bc/bc/e8350391eba9bc79493f20e6ada6e6389e6a.md)
 
 ### Type Extension (گسترش نوع)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/introduction.md)): [Latest](../../../locales/fa/content/76/e5/0ddd36a74cf922cbf7c6e990dceb1ff27d5e.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/about.md)): [Latest](../../../locales/fa/content/45/86/795918477e1c3698e0e60363bd1163584417.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/introduction.md)): [Latest](../../../locales/fa/content/37/54/e7d4997b260ecba7bf5c563a95d172e3a724.md)
+  - [`76e50ddd36`](../../../locales/fa/content/76/e5/0ddd36a74cf922cbf7c6e990dceb1ff27d5e.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-extension/about.md)): [Latest](../../../locales/fa/content/d4/d3/d792034215c730e9afb7692bf8074025b8e6.md)
+  - [`4586795918`](../../../locales/fa/content/45/86/795918477e1c3698e0e60363bd1163584417.md)
 
 ### Type-Bound Procedures (رویه‌ی وابسته به نوع)
 
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/fa/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)
-- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/about.md)): [Latest](../../../locales/fa/content/ed/42/d3d8e01df1d59abdee3aae1a6071196adb48.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/introduction.md)): [Latest](../../../locales/fa/content/64/ed/50b99039fb8b394bfbd7a43591c59e6c2d29.md)
+  - [`bf7d5af90f`](../../../locales/fa/content/bf/7d/5af90f9ddd56a7fdc347dc463d5bdee7a6a6.md)
+- `about.md` ([English](https://github.com/exercism/fortran/blob/main/concepts/type-bound-procedures/about.md)): [Latest](../../../locales/fa/content/3c/ad/c8cae8a85eba259afe6676a8106ea6d53ec1.md)
+  - [`ed42d3d8e0`](../../../locales/fa/content/ed/42/d3d8e01df1d59abdee3aae1a6071196adb48.md)
 
 ## Track docs
 
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/fortran/blob/main/docs/ABOUT.md)): [Latest](../../../locales/fa/content/9a/8e/49626f77deedc83ca6c59e2d6ca2bec7652a.md)
+  - [`79ac4c2a08`](../../../locales/fa/content/79/ac/4c2a08d84dfaa651abbf3159c569a709b859.md)
+  - [`e69de29bb2`](../../../locales/fa/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Installing Fortran locally (نصب محلی Fortran)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/fortran/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fa/content/b8/35/23dc35e5bc07da68b2c8aca93e58464ad027.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/fortran/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fa/content/9c/74/60fa9fcd729adc77d574c98a26f7dc829cc9.md)
+  - [`b83523dc35`](../../../locales/fa/content/b8/35/23dc35e5bc07da68b2c8aca93e58464ad027.md)
   - [`701d478b5a`](../../../locales/fa/content/70/1d/478b5a952b1b462a12da8237790f37e421f9.md)
   - [`fa4c85a0d3`](../../../locales/fa/content/fa/4c/85a0d341b4669226b45987d0b331831d3b78.md)
   - [`efd8fa7fd2`](../../../locales/fa/content/ef/d8/fa7fd241bebef7db3f8dd2ea384ac9e1f8ec.md)
+  - [`e69de29bb2`](../../../locales/fa/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### LEARNING.md
 
@@ -402,13 +500,18 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 
 ### Testing on the Fortran track (تست در مسیر Fortran)
 
-- `TESTS.md` ([English](https://github.com/exercism/fortran/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
+- `TESTS.md` ([English](https://github.com/exercism/fortran/blob/main/docs/TESTS.md)): [Latest](../../../locales/fa/content/2f/41/87cd23a46a9788d865df47b43bd2f65ee29b.md)
+  - [`05ca89da75`](../../../locales/fa/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
   - [`e09b62696c`](../../../locales/fa/content/e0/9b/62696c2d6288af5074bd4f1d57f20458bead.md)
   - [`6e8225d459`](../../../locales/fa/content/6e/82/25d4599bdf2599caabd4fb7fa584221ea3d8.md)
+  - [`8eca382864`](../../../locales/fa/content/8e/ca/382864b0b8b051ab9772e4b2f832ad4ebfac.md)
+  - [`e69de29bb2`](../../../locales/fa/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Useful Fortran resources (منابع مفید Fortran)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/fortran/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/fa/content/bd/c6/1a0e85df340d11a0d6b86db4298af2c8edb1.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/fortran/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/fa/content/de/7b/25b770db50b0104b99a414b590d955ab6286.md)
+  - [`bdc61a0e85`](../../../locales/fa/content/bd/c6/1a0e85df340d11a0d6b86db4298af2c8edb1.md)
+  - [`e69de29bb2`](../../../locales/fa/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ## Shared exercise docs
 

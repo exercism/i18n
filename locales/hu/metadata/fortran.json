@@ -114,7 +114,7 @@
   "exercise:protein-translation:source": "Tyler Long",
   "exercise:linked-list:blurb": "Valósíts meg egy kétszeresen láncolt listát.",
   "exercise:linked-list:source": "Klasszikus számítástudományi téma",
-  "track:blurb": "A Fortran az egyik legrégebbi, ma is használatban lévő programozási nyelv, legutóbbi szabványa 2018-ból származik. A Fortran neve a FORmula TRANslation rövidítéséből ered. A nagy teljesítményű numerikus számításokban ma is kiemelkedő szerepe van.",
+  "track:blurb": "A Fortran az egyik legrégebbi, ma is használatban lévő programozási nyelv, legutóbbi szabványa 2023-ból származik. A Fortran neve a FORmula TRANslation rövidítéséből ered. A nagy teljesítményű numerikus számításokban ma is kiemelkedő szerepe van.",
   "key_feature:scientific:title": "Tudományos számítástechnika",
   "key_feature:scientific:content": "A Fortrant széles körben használják a tudományos számítástechnikában és a mérnöki munkában.",
   "key_feature:cross-platform:content": "A Fortran hordozható, és szinte bármilyen platformon fut.",
