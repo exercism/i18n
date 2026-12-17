@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "ساحر متدرّب",
   "exercise:party-robot:name": "روبوت الحفلة",
   "exercise:magician-in-training:blurb": "تعرّف على المصفوفات القابلة للتخصيص من خلال مساعدة Elyse في جعل البطاقات تظهر وتختفي.",
-  "exercise:party-robot:blurb": "تعرّف على تنسيق السلاسل النصية من خلال برمجة روبوت حفلة ليرحّب بالضيوف ويرشدهم إلى مقاعدهم."
+  "exercise:party-robot:blurb": "تعرّف على تنسيق السلاسل النصية من خلال برمجة روبوت حفلة ليرحّب بالضيوف ويرشدهم إلى مقاعدهم.",
+  "exercise:exercism-matrix:name": "مصفوفة Exercism",
+  "exercise:bandwagoner:name": "Bandwagoner",
+  "exercise:exercism-matrix:blurb": "تعلّم عن المصفوفات متعددة الأبعاد من خلال صنع ملصقات لشعار Exercism.",
+  "exercise:bandwagoner:blurb": "تعلّم عن الأنواع المشتقة من خلال تتبّع فرق كرة السلة ومدربيها وإحصاءاتها."
 }

@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "جادوگر کارآموز",
   "exercise:party-robot:name": "ربات مهمانی",
   "exercise:magician-in-training:blurb": "با کمک به الیز در ظاهر و ناپدید کردن کارت‌ها، درباره‌ی آرایه‌های قابل تخصیص یاد بگیرید.",
-  "exercise:party-robot:blurb": "با برنامه‌نویسی یک ربات مهمانی برای خوش‌آمدگویی به مهمان‌ها و راهنمایی آن‌ها به صندلی‌هایشان، درباره‌ی قالب‌بندی رشته‌ها یاد بگیرید."
+  "exercise:party-robot:blurb": "با برنامه‌نویسی یک ربات مهمانی برای خوش‌آمدگویی به مهمان‌ها و راهنمایی آن‌ها به صندلی‌هایشان، درباره‌ی قالب‌بندی رشته‌ها یاد بگیرید.",
+  "exercise:exercism-matrix:name": "ماتریس Exercism",
+  "exercise:bandwagoner:name": "همراه موج",
+  "exercise:exercism-matrix:blurb": "برای آشنایی با آرایه‌های چندبعدی، از لوگوی Exercism برچسب بسازید.",
+  "exercise:bandwagoner:blurb": "برای آشنایی با نوع‌های مشتق‌شده، تیم‌های بسکتبال را به همراه مربیان و آمارشان پیگیری کنید."
 }

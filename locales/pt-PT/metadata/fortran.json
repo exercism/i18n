@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Mago em formação",
   "exercise:party-robot:name": "Robô de Festa",
   "exercise:magician-in-training:blurb": "Descobre como funcionam os arrays alocáveis enquanto ajudas a Elyse a fazer cartas aparecer e desaparecer.",
-  "exercise:party-robot:blurb": "Descobre como formatar strings ao programar um robô de festa que recebe os convidados e os acompanha até aos lugares."
+  "exercise:party-robot:blurb": "Descobre como formatar strings ao programar um robô de festa que recebe os convidados e os acompanha até aos lugares.",
+  "exercise:exercism-matrix:name": "Matriz do Exercism",
+  "exercise:bandwagoner:name": "Seguidor da moda",
+  "exercise:exercism-matrix:blurb": "Aprende sobre arrays multidimensionais ao fazer autocolantes com o logótipo do Exercism.",
+  "exercise:bandwagoner:blurb": "Aprende sobre tipos derivados ao acompanhar equipas de basquetebol, os seus treinadores e as suas estatísticas."
 }

@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "प्रशिक्षु जादूगर",
   "exercise:party-robot:name": "पार्टी रोबोट",
   "exercise:magician-in-training:blurb": "Elyse को कार्ड दिखाने और गायब करने में मदद करके एलोकेटेबल ऐरे के बारे में सीखिए।",
-  "exercise:party-robot:blurb": "मेहमानों का स्वागत करने और उन्हें उनकी सीट तक रास्ता दिखाने के लिए एक पार्टी रोबोट को प्रोग्राम करके स्ट्रिंग फॉर्मेटिंग के बारे में सीखिए।"
+  "exercise:party-robot:blurb": "मेहमानों का स्वागत करने और उन्हें उनकी सीट तक रास्ता दिखाने के लिए एक पार्टी रोबोट को प्रोग्राम करके स्ट्रिंग फॉर्मेटिंग के बारे में सीखिए।",
+  "exercise:exercism-matrix:name": "Exercism मैट्रिक्स",
+  "exercise:bandwagoner:name": "बैंडवैगनर",
+  "exercise:exercism-matrix:blurb": "Exercism के लोगो के स्टिकर बनाकर बहुआयामी ऐरे के बारे में जानिए।",
+  "exercise:bandwagoner:blurb": "बास्केटबॉल टीमों, उनके कोच और उनके आँकड़ों का हिसाब रखकर डेराइव्ड टाइप के बारे में जानिए।"
 }

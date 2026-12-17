@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Bűvésztanonc",
   "exercise:party-robot:name": "Partirobot",
   "exercise:magician-in-training:blurb": "Ismerd meg az allokálható tömböket, miközben segítesz Elyse-nek kártyákat megjeleníteni és eltüntetni.",
-  "exercise:party-robot:blurb": "Ismerd meg a stringek formázását azzal, hogy programozol egy partirobotot, amely köszönti a vendégeket, és elvezeti őket a helyükre."
+  "exercise:party-robot:blurb": "Ismerd meg a stringek formázását azzal, hogy programozol egy partirobotot, amely köszönti a vendégeket, és elvezeti őket a helyükre.",
+  "exercise:exercism-matrix:name": "Exercism mátrix",
+  "exercise:bandwagoner:name": "Trendlovag",
+  "exercise:exercism-matrix:blurb": "Ismerd meg a többdimenziós tömböket, miközben matricákat készítesz az Exercism logójából.",
+  "exercise:bandwagoner:blurb": "Ismerd meg a származtatott típusokat, miközben kosárlabdacsapatokat, azok edzőit és statisztikáit követed nyomon."
 }

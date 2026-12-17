@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Aprendiz de mago",
   "exercise:party-robot:name": "Robot de fiesta",
   "exercise:magician-in-training:blurb": "Aprende a usar arrays asignables ayudando a Elyse a hacer aparecer y desaparecer cartas.",
-  "exercise:party-robot:blurb": "Aprende a dar formato a strings programando un robot de fiesta que saluda a los invitados y les muestra dónde sentarse."
+  "exercise:party-robot:blurb": "Aprende a dar formato a strings programando un robot de fiesta que saluda a los invitados y les muestra dónde sentarse.",
+  "exercise:exercism-matrix:name": "Matriz de Exercism",
+  "exercise:bandwagoner:name": "Subido al carro",
+  "exercise:exercism-matrix:blurb": "Aprende sobre arrays multidimensionales haciendo pegatinas del logotipo de Exercism.",
+  "exercise:bandwagoner:blurb": "Aprende sobre los tipos derivados llevando un registro de equipos de baloncesto, sus entrenadores y sus estadísticas."
 }

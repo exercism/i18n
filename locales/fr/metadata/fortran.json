@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Apprenti magicien",
   "exercise:party-robot:name": "Robot de fête",
   "exercise:magician-in-training:blurb": "Découvre les tableaux allouables en aidant Elyse à faire apparaître et disparaître des cartes.",
-  "exercise:party-robot:blurb": "Découvre le formatage de _strings_ en programmant un robot de fête qui accueille les invités et les conduit à leur place."
+  "exercise:party-robot:blurb": "Découvre le formatage de _strings_ en programmant un robot de fête qui accueille les invités et les conduit à leur place.",
+  "exercise:exercism-matrix:name": "Matrice Exercism",
+  "exercise:bandwagoner:name": "Le suiveur",
+  "exercise:exercism-matrix:blurb": "Découvre les tableaux à plusieurs dimensions en fabriquant des autocollants du logo d'Exercism.",
+  "exercise:bandwagoner:blurb": "Découvre les types dérivés en gardant la trace d'équipes de basket, de leurs entraîneurs et de leurs statistiques."
 }

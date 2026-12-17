@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "見習い魔術師",
   "exercise:party-robot:name": "パーティーロボット",
   "exercise:magician-in-training:blurb": "エリーゼがカードを出したり消したりするのを手伝いながら、割付け可能配列について学びます。",
-  "exercise:party-robot:blurb": "ゲストを出迎えて席へ案内するパーティーロボットをプログラミングしながら、文字列の書式設定について学びます。"
+  "exercise:party-robot:blurb": "ゲストを出迎えて席へ案内するパーティーロボットをプログラミングしながら、文字列の書式設定について学びます。",
+  "exercise:exercism-matrix:name": "Exercismマトリックス",
+  "exercise:bandwagoner:name": "流行に乗る人",
+  "exercise:exercism-matrix:blurb": "Exercismのロゴのステッカーを作りながら、多次元配列について学びます。",
+  "exercise:bandwagoner:blurb": "バスケットボールのチームとそのコーチ、チームの成績を管理しながら、派生型について学びます。"
 }

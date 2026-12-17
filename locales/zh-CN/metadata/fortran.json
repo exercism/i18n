@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "见习魔术师",
   "exercise:party-robot:name": "派对机器人",
   "exercise:magician-in-training:blurb": "帮助 Elyse 让卡片出现又消失，从中学习可分配数组。",
-  "exercise:party-robot:blurb": "给派对机器人编程，让它迎接客人并把他们带到座位上，从中学习字符串格式化。"
+  "exercise:party-robot:blurb": "给派对机器人编程，让它迎接客人并把他们带到座位上，从中学习字符串格式化。",
+  "exercise:exercism-matrix:name": "Exercism 矩阵",
+  "exercise:bandwagoner:name": "跟风者",
+  "exercise:exercism-matrix:blurb": "制作 Exercism 标志的贴纸，了解多维数组。",
+  "exercise:bandwagoner:blurb": "通过记录篮球队、教练及其统计数据，了解派生类型。"
 }

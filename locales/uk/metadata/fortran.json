@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Маг-початківець",
   "exercise:party-robot:name": "Робот для вечірки",
   "exercise:magician-in-training:blurb": "Дізнаймося про виділювані масиви, допомагаючи Еліз змушувати картки зʼявлятися та зникати.",
-  "exercise:party-robot:blurb": "Дізнаймося про форматування рядків тексту (англ. string), програмуючи робота для вечірок, який вітає гостей і проводжає їх на місця."
+  "exercise:party-robot:blurb": "Дізнаймося про форматування рядків тексту (англ. string), програмуючи робота для вечірок, який вітає гостей і проводжає їх на місця.",
+  "exercise:exercism-matrix:name": "Матриця Exercism",
+  "exercise:bandwagoner:name": "Попутник",
+  "exercise:exercism-matrix:blurb": "Дізнайтеся про багатовимірні масиви, створюючи наліпки із логотипом Exercism.",
+  "exercise:bandwagoner:blurb": "Дізнайтеся про похідні типи, відстежуючи баскетбольні команди, їхніх тренерів та їхню статистику."
 }

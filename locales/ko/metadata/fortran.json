@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "수습 마법사",
   "exercise:party-robot:name": "파티 로봇",
   "exercise:magician-in-training:blurb": "Elyse를 도와 카드가 나타났다 사라지게 하면서 할당 가능한 배열에 대해 배워요.",
-  "exercise:party-robot:blurb": "손님을 맞이하고 자리로 안내하는 파티 로봇을 프로그래밍하면서 문자열 포맷팅에 대해 배워요."
+  "exercise:party-robot:blurb": "손님을 맞이하고 자리로 안내하는 파티 로봇을 프로그래밍하면서 문자열 포맷팅에 대해 배워요.",
+  "exercise:exercism-matrix:name": "Exercism 행렬",
+  "exercise:bandwagoner:name": "Bandwagoner",
+  "exercise:exercism-matrix:blurb": "Exercism 로고 스티커를 만들면서 다차원 배열에 대해 배워요.",
+  "exercise:bandwagoner:blurb": "농구팀과 감독, 팀 기록을 관리하면서 파생 타입에 대해 배워요."
 }

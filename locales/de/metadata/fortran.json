@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "Magier in Ausbildung",
   "exercise:party-robot:name": "Partyroboter",
   "exercise:magician-in-training:blurb": "Lerne etwas über allokierbare Arrays, indem du Elyse hilfst, Karten erscheinen und verschwinden zu lassen.",
-  "exercise:party-robot:blurb": "Lerne etwas über String-Formatierung, indem du einen Partyroboter programmierst, der Gäste begrüßt und ihnen ihre Plätze zeigt."
+  "exercise:party-robot:blurb": "Lerne etwas über String-Formatierung, indem du einen Partyroboter programmierst, der Gäste begrüßt und ihnen ihre Plätze zeigt.",
+  "exercise:exercism-matrix:name": "Exercism-Matrix",
+  "exercise:bandwagoner:name": "Mitläufer",
+  "exercise:exercism-matrix:blurb": "Lerne mehrdimensionale Arrays kennen, indem du Aufkleber mit dem Exercism-Logo anfertigst.",
+  "exercise:bandwagoner:blurb": "Lerne abgeleitete Datentypen kennen, indem du Basketballteams, ihre Trainer und ihre Statistiken verwaltest."
 }

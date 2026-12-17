@@ -265,6 +265,12 @@ This page is generated from [the index](../../json/zh-CN/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/58/22/bc3c462de19727f59d18e77ea3b18d55ab0c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/bd/6e/48bf290be7b0e6acfd84fe05e3d534c2f81e.md)
 
+### Bandwagoner (跟风者)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bandwagoner/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/6f/47/37b94f46ae4b8ae37d9ee2253c70ea88264e.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bandwagoner/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/57/89/9535331d139ad6822087bc4130adde98768e.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bandwagoner/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/16/1d/15a04d7865b7cd571c44e11a5e301130b973.md)
+
 ### Bird Watcher (观鸟者)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/45/2a/bd4d9befdfa4a44a7b1fae5571fb42213919.md)
@@ -294,6 +300,12 @@ This page is generated from [the index](../../json/zh-CN/fortran.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/9b/22/95510a0d13919b2bbe5006f147d70f4dcb16.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ec/41/1d2a741dc11c9b22dfc7277374ed80b5d4b4.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/0b/18/f41d9c42b2a4ae702c35b5fc7e1972c2f1a5.md)
+
+### Exercism Matrix (Exercism 矩阵)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/2b/4f/e388524a27d9abf6ec362476f141132135cf.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/f8/ad/ce001ddfacf021b3479082c1c557da128203.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/exercism-matrix/.docs/hints.md)): [Latest](../../../locales/zh-CN/content/9a/d6/cada3448c74f0a7ef71a6f75c52a577cac88.md)
 
 ### Interest is Interesting (利息很有趣)
 

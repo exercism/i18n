@@ -243,5 +243,9 @@
   "exercise:magician-in-training:name": "見習魔術師",
   "exercise:party-robot:name": "派對機器人",
   "exercise:magician-in-training:blurb": "透過幫 Elyse 讓卡片出現和消失，學習可配置陣列。",
-  "exercise:party-robot:blurb": "透過寫程式讓派對機器人向賓客打招呼並帶他們入座，學習字串格式化。"
+  "exercise:party-robot:blurb": "透過寫程式讓派對機器人向賓客打招呼並帶他們入座，學習字串格式化。",
+  "exercise:exercism-matrix:name": "Exercism 矩陣",
+  "exercise:bandwagoner:name": "跟風者",
+  "exercise:exercism-matrix:blurb": "透過製作 Exercism 標誌的貼紙，學習多維陣列。",
+  "exercise:bandwagoner:blurb": "透過記錄籃球隊、他們的教練和統計數據，學習衍生型別。"
 }
