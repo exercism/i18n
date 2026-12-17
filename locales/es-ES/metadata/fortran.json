@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "Cambio de divisas",
   "exercise:lasagna:blurb": "Aprende los conceptos básicos de Fortran cocinando una deliciosa lasaña.",
   "exercise:annalyns-infiltration:blurb": "Aprende sobre los valores lógicos escribiendo la lógica de una misión para un nuevo videojuego.",
-  "exercise:currency-exchange:blurb": "Aprende sobre los números escribiendo una calculadora de divisas para un viaje al extranjero."
+  "exercise:currency-exchange:blurb": "Aprende sobre los números escribiendo una calculadora de divisas para un viaje al extranjero.",
+  "exercise:cars-assemble:name": "¡Coches, ensamblad!",
+  "exercise:log-levels:name": "Niveles de registro",
+  "exercise:interest-is-interesting:name": "El interés es interesante",
+  "exercise:cars-assemble:blurb": "Aprende sobre los condicionales analizando la producción de una cadena de montaje.",
+  "exercise:log-levels:blurb": "Aprende sobre los strings procesando las líneas de un fichero de registro.",
+  "exercise:interest-is-interesting:blurb": "Aprende sobre los bucles calculando cómo crece una cuenta de ahorros con los intereses."
 }

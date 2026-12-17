@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "通貨交換",
   "exercise:lasagna:blurb": "おいしいラザニアを作りながら、Fortranの基本を学びましょう。",
   "exercise:annalyns-infiltration:blurb": "新しいビデオゲームのクエストロジックを書きながら、真偽値について学びましょう。",
-  "exercise:currency-exchange:blurb": "海外旅行で使う通貨計算機を作りながら、数値について学びましょう。"
+  "exercise:currency-exchange:blurb": "海外旅行で使う通貨計算機を作りながら、数値について学びましょう。",
+  "exercise:cars-assemble:name": "車を組み立てよう！",
+  "exercise:log-levels:name": "ログレベル",
+  "exercise:interest-is-interesting:name": "利息は面白い",
+  "exercise:cars-assemble:blurb": "組み立てラインの生産を分析しながら、条件分岐について学びましょう。",
+  "exercise:log-levels:blurb": "ログファイルの行を処理しながら、文字列について学びましょう。",
+  "exercise:interest-is-interesting:blurb": "預金口座が利息によってどのように増えていくかを計算しながら、ループについて学びましょう。"
 }

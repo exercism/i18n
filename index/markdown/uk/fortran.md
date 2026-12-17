@@ -265,17 +265,35 @@ This page is generated from [the index](../../json/uk/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/uk/content/58/22/bc3c462de19727f59d18e77ea3b18d55ab0c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/uk/content/bd/6e/48bf290be7b0e6acfd84fe05e3d534c2f81e.md)
 
+### Cars, Assemble! (Автомобілі, збираймося!)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/uk/content/69/54/89cecaff4e71d661c65e5dc53ed392a1844b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/uk/content/51/65/0b10db700ccddff56cb0d50da89fac9f17b8.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/uk/content/fd/f7/5c98613daf157871f815d069c794e7062c39.md)
+
 ### Currency Exchange (Обмін валют)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/instructions.md)): [Latest](../../../locales/uk/content/65/41/265b31e1dababe775f5fcbf3825df078e672.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/uk/content/6c/28/4b1036733684cf2efc4cb05e0411ddadfa9a.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/uk/content/67/ae/951713a5993ca621cf8ca39c8f0e02f8458c.md)
 
+### Interest is Interesting (Відсотки - це цікаво)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/interest-is-interesting/.docs/instructions.md)): [Latest](../../../locales/uk/content/9d/cd/4cda1431d3e9662258d4bef346c4193d6f06.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/interest-is-interesting/.docs/introduction.md)): [Latest](../../../locales/uk/content/11/a9/100d73f6bba1604837865e704eb6c0d5c4b7.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/interest-is-interesting/.docs/hints.md)): [Latest](../../../locales/uk/content/28/0b/b85844e511321d6b8c5011336e9488ebc67b.md)
+
 ### Lasagna (Лазанья)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/uk/content/f5/45/8665f48994b9ed699db81501edd0a15e0bde.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/uk/content/65/f1/86510a53b002d3876099f280938c0467de5b.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/uk/content/f2/3f/5c1431904f1947b1012871340f0ca9c7b715.md)
+
+### Log Levels (Рівні журналу)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/instructions.md)): [Latest](../../../locales/uk/content/a2/8b/a78bcd9bbc27eab53c0518ea98cdae6dd631.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/uk/content/ce/1e/0deb82fe0e0ddf2e3bbf35eadbf72ee4523c.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/uk/content/27/4e/73103bf2d16e8ec25389a74957ed871d856c.md)
 
 ## Concepts
 

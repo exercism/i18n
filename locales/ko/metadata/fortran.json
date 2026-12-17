@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "환전",
   "exercise:lasagna:blurb": "맛있는 라자냐를 만들어 보면서 Fortran의 기초를 배워요.",
   "exercise:annalyns-infiltration:blurb": "새 비디오 게임의 퀘스트 로직을 작성하면서 논리값에 대해 배워요.",
-  "exercise:currency-exchange:blurb": "해외여행을 위한 환율 계산기를 만들면서 숫자에 대해 배워요."
+  "exercise:currency-exchange:blurb": "해외여행을 위한 환율 계산기를 만들면서 숫자에 대해 배워요.",
+  "exercise:cars-assemble:name": "자동차, 조립하자!",
+  "exercise:log-levels:name": "로그 레벨",
+  "exercise:interest-is-interesting:name": "이자는 흥미로워요",
+  "exercise:cars-assemble:blurb": "조립 라인의 생산 과정을 분석하면서 조건문에 대해 배워요.",
+  "exercise:log-levels:blurb": "로그 파일의 줄을 처리하면서 문자열에 대해 배워요.",
+  "exercise:interest-is-interesting:blurb": "이자로 저축 계좌가 어떻게 불어나는지 계산하면서 루프에 대해 배워요."
 }

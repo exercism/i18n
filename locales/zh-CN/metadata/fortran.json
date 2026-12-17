@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "货币兑换",
   "exercise:lasagna:blurb": "通过烹饪美味的千层面，学习 Fortran 的基础知识。",
   "exercise:annalyns-infiltration:blurb": "通过为一个新的电子游戏编写任务逻辑，学习布尔值。",
-  "exercise:currency-exchange:blurb": "通过为出国旅行编写货币换算器，学习数字的用法。"
+  "exercise:currency-exchange:blurb": "通过为出国旅行编写货币换算器，学习数字的用法。",
+  "exercise:cars-assemble:name": "汽车，组装！",
+  "exercise:log-levels:name": "日志级别",
+  "exercise:interest-is-interesting:name": "利息很有趣",
+  "exercise:cars-assemble:blurb": "通过分析装配线的生产情况，了解条件判断。",
+  "exercise:log-levels:blurb": "通过处理日志文件中的行来学习字符串。",
+  "exercise:interest-is-interesting:blurb": "通过计算储蓄账户如何随利息增长来学习循环。"
 }

@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "Cambio valuta",
   "exercise:lasagna:blurb": "Impara le basi di Fortran cucinando una deliziosa lasagna.",
   "exercise:annalyns-infiltration:blurb": "Impara i valori logici scrivendo la logica di una missione per un nuovo videogioco.",
-  "exercise:currency-exchange:blurb": "Impara i numeri scrivendo un calcolatore di valute per un viaggio all'estero."
+  "exercise:currency-exchange:blurb": "Impara i numeri scrivendo un calcolatore di valute per un viaggio all'estero.",
+  "exercise:cars-assemble:name": "Auto, assemblatevi!",
+  "exercise:log-levels:name": "Livelli di log",
+  "exercise:interest-is-interesting:name": "L'interesse è interessante",
+  "exercise:cars-assemble:blurb": "Impara le strutture condizionali analizzando la produzione di una catena di montaggio.",
+  "exercise:log-levels:blurb": "Impara a usare le stringhe elaborando le righe di un file di log.",
+  "exercise:interest-is-interesting:blurb": "Impara a usare i cicli calcolando la crescita di un conto di risparmio con gli interessi."
 }

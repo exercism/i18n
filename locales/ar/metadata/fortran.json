@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "تبادل العملات",
   "exercise:lasagna:blurb": "تعلّم أساسيات Fortran من خلال طهي لازانيا لذيذة.",
   "exercise:annalyns-infiltration:blurb": "تعرّف على القيم المنطقية من خلال كتابة منطق المهمة للعبة فيديو جديدة.",
-  "exercise:currency-exchange:blurb": "تعرّف على الأعداد من خلال كتابة آلة حاسبة للعملات لرحلة إلى الخارج."
+  "exercise:currency-exchange:blurb": "تعرّف على الأعداد من خلال كتابة آلة حاسبة للعملات لرحلة إلى الخارج.",
+  "exercise:cars-assemble:name": "سيارات، تجمّعوا!",
+  "exercise:log-levels:name": "مستويات السجل",
+  "exercise:interest-is-interesting:name": "الفائدة مثيرة للاهتمام",
+  "exercise:cars-assemble:blurb": "تعرّف على الجمل الشرطية من خلال تحليل إنتاج خط تجميع.",
+  "exercise:log-levels:blurb": "تعلّم التعامل مع السلاسل النصية من خلال معالجة أسطر ملف سجل.",
+  "exercise:interest-is-interesting:blurb": "تعلّم الحلقات من خلال حساب كيفية نمو حساب التوفير بفائدة."
 }

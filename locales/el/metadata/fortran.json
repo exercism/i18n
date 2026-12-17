@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "Συνάλλαγμα",
   "exercise:lasagna:blurb": "Μάθε τα βασικά της Fortran φτιάχνοντας νόστιμα λαζάνια.",
   "exercise:annalyns-infiltration:blurb": "Μάθε για τις λογικές τιμές γράφοντας τη λογική της αποστολής για ένα νέο βιντεοπαιχνίδι.",
-  "exercise:currency-exchange:blurb": "Μάθε για τους αριθμούς φτιάχνοντας έναν υπολογιστή συναλλάγματος για ένα ταξίδι στο εξωτερικό."
+  "exercise:currency-exchange:blurb": "Μάθε για τους αριθμούς φτιάχνοντας έναν υπολογιστή συναλλάγματος για ένα ταξίδι στο εξωτερικό.",
+  "exercise:cars-assemble:name": "Αυτοκίνητα, συναρμολογηθείτε!",
+  "exercise:log-levels:name": "Επίπεδα καταγραφής",
+  "exercise:interest-is-interesting:name": "Ο τόκος έχει ενδιαφέρον",
+  "exercise:cars-assemble:blurb": "Μάθε για τις συνθήκες αναλύοντας την παραγωγή μιας γραμμής συναρμολόγησης.",
+  "exercise:log-levels:blurb": "Μάθε για τις συμβολοσειρές επεξεργαζόμενος γραμμές από ένα αρχείο καταγραφής.",
+  "exercise:interest-is-interesting:blurb": "Μάθε για τους βρόχους υπολογίζοντας πώς αυξάνεται ένας λογαριασμός ταμιευτηρίου με τόκο."
 }

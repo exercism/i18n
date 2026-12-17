@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "মুদ্রা বিনিময়",
   "exercise:lasagna:blurb": "মজাদার লাসানিয়া রান্না করে Fortran-এর মূল বিষয়গুলো শিখুন।",
   "exercise:annalyns-infiltration:blurb": "একটি নতুন ভিডিও গেমের কোয়েস্ট লজিক লিখে লজিক্যাল মান সম্পর্কে শিখুন।",
-  "exercise:currency-exchange:blurb": "বিদেশ ভ্রমণের জন্য একটি কারেন্সি ক্যালকুলেটর লিখে সংখ্যা সম্পর্কে শিখুন।"
+  "exercise:currency-exchange:blurb": "বিদেশ ভ্রমণের জন্য একটি কারেন্সি ক্যালকুলেটর লিখে সংখ্যা সম্পর্কে শিখুন।",
+  "exercise:cars-assemble:name": "গাড়ি, অ্যাসেম্বল!",
+  "exercise:log-levels:name": "লগ লেভেল",
+  "exercise:interest-is-interesting:name": "সুদ মজাদার",
+  "exercise:cars-assemble:blurb": "অ্যাসেম্বলি লাইনের উৎপাদন বিশ্লেষণ করে শর্ত সম্পর্কে জানুন।",
+  "exercise:log-levels:blurb": "একটি লগ ফাইলের লাইন প্রসেস করে স্ট্রিং সম্পর্কে শিখুন।",
+  "exercise:interest-is-interesting:blurb": "সুদের সাথে একটি সঞ্চয়ী হিসাব কীভাবে বাড়ে তা বের করে লুপ সম্পর্কে শিখুন।"
 }

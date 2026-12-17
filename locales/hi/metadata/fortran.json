@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "मुद्रा विनिमय",
   "exercise:lasagna:blurb": "स्वादिष्ट लसान्या बनाकर Fortran की बुनियादी बातें सीखिए।",
   "exercise:annalyns-infiltration:blurb": "एक नए वीडियो गेम के लिए क्वेस्ट का लॉजिक लिखकर बूलियन वैल्यू के बारे में सीखिए।",
-  "exercise:currency-exchange:blurb": "विदेश की यात्रा के लिए करेंसी कैलकुलेटर बनाकर संख्याओं के बारे में सीखिए।"
+  "exercise:currency-exchange:blurb": "विदेश की यात्रा के लिए करेंसी कैलकुलेटर बनाकर संख्याओं के बारे में सीखिए।",
+  "exercise:cars-assemble:name": "कारें, इकट्ठी हों!",
+  "exercise:log-levels:name": "लॉग लेवल",
+  "exercise:interest-is-interesting:name": "ब्याज दिलचस्प है",
+  "exercise:cars-assemble:blurb": "असेंबली लाइन के उत्पादन का विश्लेषण करके कंडीशनल के बारे में सीखिए।",
+  "exercise:log-levels:blurb": "लॉग फाइल की लाइनों को प्रोसेस करके स्ट्रिंग के बारे में सीखिए।",
+  "exercise:interest-is-interesting:blurb": "ब्याज लगने पर बचत खाता कैसे बढ़ता है, यह समझकर लूप के बारे में सीखिए।"
 }

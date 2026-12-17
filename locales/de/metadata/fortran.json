@@ -217,5 +217,11 @@
   "exercise:currency-exchange:name": "Währungsumtausch",
   "exercise:lasagna:blurb": "Lerne die Grundlagen von Fortran, indem du eine köstliche Lasagne kochst.",
   "exercise:annalyns-infiltration:blurb": "Lerne logische Werte kennen, indem du die Questlogik für ein neues Videospiel schreibst.",
-  "exercise:currency-exchange:blurb": "Lerne Zahlen kennen, indem du einen Währungsrechner für eine Reise ins Ausland schreibst."
+  "exercise:currency-exchange:blurb": "Lerne Zahlen kennen, indem du einen Währungsrechner für eine Reise ins Ausland schreibst.",
+  "exercise:cars-assemble:name": "Autos, montiert!",
+  "exercise:log-levels:name": "Log-Level",
+  "exercise:interest-is-interesting:name": "Zinsen sind interessant",
+  "exercise:cars-assemble:blurb": "Lerne bedingte Anweisungen kennen, indem du die Produktion am Fließband analysierst.",
+  "exercise:log-levels:blurb": "Lerne etwas über Strings, indem du Zeilen aus einer Logdatei verarbeitest.",
+  "exercise:interest-is-interesting:blurb": "Lerne etwas über Schleifen, indem du berechnest, wie ein Sparkonto mit Zinsen wächst."
 }
