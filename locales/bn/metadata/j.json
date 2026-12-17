@@ -179,5 +179,7 @@
   "exercise:word-count:source": "এটি একটি ক্লাসিক সহজ সমস্যা, তবে Go Tour-তে এটি দেখে আমাদের মনে পড়ে যায়।",
   "exercise:game-of-life:name": "কনওয়ের গেম অফ লাইফ",
   "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "ফুলের ক্ষেত",
+  "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।"
 }

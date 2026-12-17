@@ -179,5 +179,7 @@
   "exercise:word-count:source": "Dies ist ein klassisches Beispielproblem, aber wir wurden daran erinnert, als wir es in der Go-Tour sahen.",
   "exercise:game-of-life:name": "Conways Spiel des Lebens",
   "exercise:game-of-life:blurb": "Implementiere Conways Spiel des Lebens.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "Blumenfeld",
+  "exercise:flower-field:blurb": "Markiere alle Blumen in einem Garten."
 }

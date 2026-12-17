@@ -179,5 +179,7 @@
   "exercise:word-count:source": "Este es un problema clásico de juguete, pero lo recordamos al verlo en el Go Tour.",
   "exercise:game-of-life:name": "El juego de la vida de Conway",
   "exercise:game-of-life:blurb": "Implementa el juego de la vida de Conway.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "Campo de flores",
+  "exercise:flower-field:blurb": "Marca todas las flores de un jardín."
 }

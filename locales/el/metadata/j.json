@@ -179,5 +179,7 @@
   "exercise:word-count:source": "Αυτό είναι ένα κλασικό προβληματάκι, αλλά μας το θύμισε το Go Tour.",
   "exercise:game-of-life:name": "Το Παιχνίδι της Ζωής του Conway",
   "exercise:game-of-life:blurb": "Υλοποίησε το Παιχνίδι της Ζωής του Conway.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "Χωράφι με Λουλούδια",
+  "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο."
 }

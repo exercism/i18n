@@ -179,5 +179,7 @@
   "exercise:word-count:source": "這是個經典的玩具問題，但我們是在 Go Tour 中看到它才想起來的。",
   "exercise:game-of-life:name": "康威生命遊戲",
   "exercise:game-of-life:blurb": "實作康威生命遊戲。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "花田",
+  "exercise:flower-field:blurb": "標出花園裡所有的花。"
 }

@@ -179,5 +179,7 @@
   "exercise:word-count:source": "यह एक पुरानी, आसान-सी अभ्यास समस्या है, पर Go Tour में इसे देखकर हमें इसकी याद आई।",
   "exercise:game-of-life:name": "Conway's Game of Life",
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:flower-field:name": "फूलों का खेत",
+  "exercise:flower-field:blurb": "बगीचे के सभी फूलों को चिह्नित कीजिए।"
 }

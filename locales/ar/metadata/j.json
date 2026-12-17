@@ -179,5 +179,7 @@
   "exercise:word-count:source": "هذه مسألة تدريبية كلاسيكية، لكننا تذكّرناها عندما رأيناها في Go Tour.",
   "exercise:game-of-life:name": "لعبة الحياة لـ Conway",
   "exercise:game-of-life:blurb": "نفّذ لعبة الحياة لـ Conway.",
-  "exercise:game-of-life:source": "ويكيبيديا"
+  "exercise:game-of-life:source": "ويكيبيديا",
+  "exercise:flower-field:name": "حقل الأزهار",
+  "exercise:flower-field:blurb": "حدّد كل الأزهار في حديقة."
 }

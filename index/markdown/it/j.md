@@ -86,6 +86,11 @@ This page is generated from [the index](../../json/it/j.json) by `scripts/build-
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/it/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
   - [`49eaffd8bc`](../../../locales/it/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
+### Flower Field (Campo di fiori)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/flower-field/.docs/instructions.md)): [Latest](../../../locales/it/content/bb/da/e0c2cb1fa4a25852a885a02a4f42b9b677e7.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/flower-field/.docs/introduction.md)): [Latest](../../../locales/it/content/af/9b/6153617f87f5d4e8ce3ab55e4aa805a21a04.md)
+
 ### Food Chain (Catena alimentare)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/food-chain/.docs/instructions.md)): [Latest](../../../locales/it/content/12/58/20e321bd07292c3a17dc8b57a7a2cff09245.md)
