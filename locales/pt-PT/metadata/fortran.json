@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Os encantamentos da Elyse",
   "exercise:squeaky-clean:blurb": "Aprende sobre carateres limpando identificadores com nomes mal escolhidos.",
   "exercise:blackjack:blurb": "Aprende a usar o select case ao jogar o primeiro turno de um jogo de Blackjack.",
-  "exercise:elyses-enchantments:blurb": "Aprende sobre arrays ao ajudar a Elyse a praticar os truques de cartas dela."
+  "exercise:elyses-enchantments:blurb": "Aprende sobre arrays ao ajudar a Elyse a praticar os truques de cartas dela.",
+  "exercise:lasagna-master:name": "Mestre da lasanha",
+  "exercise:bird-watcher:name": "Observador de aves",
+  "exercise:lasagna-master:blurb": "Aprende sobre sub-rotinas ao planear as camadas, os ingredientes e as porções de uma lasanha.",
+  "exercise:bird-watcher:blurb": "Aprende sobre operações com arrays ao acompanhar quantos pássaros visitam o teu jardim."
 }

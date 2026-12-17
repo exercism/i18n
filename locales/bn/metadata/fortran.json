@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "এলিসের জাদু",
   "exercise:squeaky-clean:blurb": "খারাপভাবে নামকরণ করা আইডেন্টিফায়ার পরিষ্কার করে ক্যারেক্টার সম্পর্কে জানুন।",
   "exercise:blackjack:blurb": "Blackjack গেমের প্রথম পালা খেলে select case সম্পর্কে জানুন।",
-  "exercise:elyses-enchantments:blurb": "এলিসকে তাসের কৌশল অনুশীলন করতে সাহায্য করার মাধ্যমে অ্যারে সম্পর্কে জানুন।"
+  "exercise:elyses-enchantments:blurb": "এলিসকে তাসের কৌশল অনুশীলন করতে সাহায্য করার মাধ্যমে অ্যারে সম্পর্কে জানুন।",
+  "exercise:lasagna-master:name": "লাসাগনা মাস্টার",
+  "exercise:bird-watcher:name": "পাখি পর্যবেক্ষক",
+  "exercise:lasagna-master:blurb": "লাসাগনার স্তর, উপকরণ ও পরিমাণের পরিকল্পনা করে সাবরুটিন সম্পর্কে শিখুন।",
+  "exercise:bird-watcher:blurb": "আপনার বাগানে কত পাখি আসে তার হিসাব রেখে অ্যারের অপারেশন সম্পর্কে শিখুন।"
 }

@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "تعويذات إليز",
   "exercise:squeaky-clean:blurb": "تعرّف على المحارف من خلال تنظيف المعرّفات سيئة التسمية.",
   "exercise:blackjack:blurb": "تعرّف على `select case` من خلال لعب الجولة الأولى من لعبة بلاك جاك.",
-  "exercise:elyses-enchantments:blurb": "تعرّف على المصفوفات من خلال مساعدة إليز على التمرن على حيلها بالبطاقات."
+  "exercise:elyses-enchantments:blurb": "تعرّف على المصفوفات من خلال مساعدة إليز على التمرن على حيلها بالبطاقات.",
+  "exercise:lasagna-master:name": "خبير اللازانيا",
+  "exercise:bird-watcher:name": "مراقب الطيور",
+  "exercise:lasagna-master:blurb": "تعلّم الإجراءات الفرعية من خلال تخطيط طبقات اللازانيا ومكوّناتها وحصصها.",
+  "exercise:bird-watcher:blurb": "تعلّم عمليات المصفوفات من خلال تتبّع عدد الطيور التي تزور حديقتك."
 }

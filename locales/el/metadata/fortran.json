@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Τα μαγικά της Elyse",
   "exercise:squeaky-clean:blurb": "Μάθε για τους χαρακτήρες καθαρίζοντας κακώς ονομασμένους αναγνωριστικούς.",
   "exercise:blackjack:blurb": "Μάθε για το select case παίζοντας τον πρώτο γύρο ενός παιχνιδιού Blackjack.",
-  "exercise:elyses-enchantments:blurb": "Μάθε για τους πίνακες βοηθώντας την Elyse να εξασκηθεί στα κόλπα με τις κάρτες της."
+  "exercise:elyses-enchantments:blurb": "Μάθε για τους πίνακες βοηθώντας την Elyse να εξασκηθεί στα κόλπα με τις κάρτες της.",
+  "exercise:lasagna-master:name": "Μάστορας λαζάνιας",
+  "exercise:bird-watcher:name": "Παρατηρητής πουλιών",
+  "exercise:lasagna-master:blurb": "Μάθε για τις υπορουτίνες σχεδιάζοντας τις στρώσεις, τα υλικά και τις μερίδες για λαζάνια.",
+  "exercise:bird-watcher:blurb": "Μάθε για τις πράξεις σε πίνακες καταγράφοντας πόσα πουλιά επισκέπτονται τον κήπο σου."
 }

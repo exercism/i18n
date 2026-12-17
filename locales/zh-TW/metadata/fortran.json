@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "伊莉絲的魔法",
   "exercise:squeaky-clean:blurb": "透過清理命名不當的識別字，學習字元。",
   "exercise:blackjack:blurb": "實際玩二十一點的第一回合，從中學習 select case 的用法。",
-  "exercise:elyses-enchantments:blurb": "幫助 Elyse 練習她的紙牌魔術，從中學習陣列。"
+  "exercise:elyses-enchantments:blurb": "幫助 Elyse 練習她的紙牌魔術，從中學習陣列。",
+  "exercise:lasagna-master:name": "千層麵大師",
+  "exercise:bird-watcher:name": "賞鳥者",
+  "exercise:lasagna-master:blurb": "透過規劃千層麵的層數、食材與份量，學習副程式的用法。",
+  "exercise:bird-watcher:blurb": "透過記錄有多少鳥兒造訪你的花園，學習陣列的操作。"
 }

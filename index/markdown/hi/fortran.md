@@ -265,6 +265,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/hi/content/58/22/bc3c462de19727f59d18e77ea3b18d55ab0c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/hi/content/bd/6e/48bf290be7b0e6acfd84fe05e3d534c2f81e.md)
 
+### Bird Watcher (पक्षी दर्शक)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/hi/content/45/2a/bd4d9befdfa4a44a7b1fae5571fb42213919.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/hi/content/11/3e/e0dbd7be468032f383752fc99422879d21f2.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/hi/content/c3/29/387d46d52e505f4a46700a05dfcdd4878e40.md)
+
 ### Blackjack (ब्लैकजैक)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/instructions.md)): [Latest](../../../locales/hi/content/cc/85/07ad4b8a865bfd2d10ec8a6cc0294b072cdb.md)
@@ -300,6 +306,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/hi/content/f5/45/8665f48994b9ed699db81501edd0a15e0bde.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/hi/content/65/f1/86510a53b002d3876099f280938c0467de5b.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/hi/content/f2/3f/5c1431904f1947b1012871340f0ca9c7b715.md)
+
+### Lasagna Master (लज़ान्या मास्टर)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/instructions.md)): [Latest](../../../locales/hi/content/97/a0/de2e7c6c60eb9613801c9957cd4368a11211.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/hi/content/0c/88/5dfa9fe54df00864a550dedce17b44eb6c3e.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/hints.md)): [Latest](../../../locales/hi/content/b2/14/bddee8e01ae944063ae395050db7c6ea7610.md)
 
 ### Log Levels (लॉग लेवल)
 

@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Elyse varázslatai",
   "exercise:squeaky-clean:blurb": "Ismerd meg a karaktereket rosszul elnevezett azonosítók rendbetételével.",
   "exercise:blackjack:blurb": "Ismerd meg a select case szerkezetet úgy, hogy lejátszod egy blackjack-játszma első körét.",
-  "exercise:elyses-enchantments:blurb": "Segíts Elyse-nek kártyatrükkjei gyakorlásában, és közben ismerd meg a tömböket."
+  "exercise:elyses-enchantments:blurb": "Segíts Elyse-nek kártyatrükkjei gyakorlásában, és közben ismerd meg a tömböket.",
+  "exercise:lasagna-master:name": "Lasagne-mester",
+  "exercise:bird-watcher:name": "Madárfigyelő",
+  "exercise:lasagna-master:blurb": "Tanulj a szubrutinokról egy lasagne rétegeinek, hozzávalóinak és adagjainak megtervezésével.",
+  "exercise:bird-watcher:blurb": "Tanulj a tömbműveletekről, miközben azt követed, hány madár látogat el a kertedbe."
 }

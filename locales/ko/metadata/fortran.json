@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Elyse의 마법",
   "exercise:squeaky-clean:blurb": "엉망인 식별자 이름을 정리하면서 문자를 배워요.",
   "exercise:blackjack:blurb": "블랙잭 게임의 첫 턴을 플레이하면서 select case에 대해 배워요.",
-  "exercise:elyses-enchantments:blurb": "Elyse의 카드 마술 연습을 도와주면서 배열에 대해 배워요."
+  "exercise:elyses-enchantments:blurb": "Elyse의 카드 마술 연습을 도와주면서 배열에 대해 배워요.",
+  "exercise:lasagna-master:name": "라자냐 마스터",
+  "exercise:bird-watcher:name": "새 관찰자",
+  "exercise:lasagna-master:blurb": "라자냐의 층과 재료, 분량을 계획하면서 서브루틴을 배워요.",
+  "exercise:bird-watcher:blurb": "정원에 찾아오는 새가 몇 마리인지 세면서 배열 연산을 배워요."
 }

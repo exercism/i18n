@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Elyses Verzauberungen",
   "exercise:squeaky-clean:blurb": "Lerne Zeichen kennen, indem du schlecht benannte Bezeichner bereinigst.",
   "exercise:blackjack:blurb": "Lerne select case kennen, indem du den ersten Zug einer Runde Blackjack spielst.",
-  "exercise:elyses-enchantments:blurb": "Lerne Arrays kennen, indem du Elyse beim Üben ihrer Kartentricks hilfst."
+  "exercise:elyses-enchantments:blurb": "Lerne Arrays kennen, indem du Elyse beim Üben ihrer Kartentricks hilfst.",
+  "exercise:lasagna-master:name": "Lasagne-Meister",
+  "exercise:bird-watcher:name": "Vogelbeobachter",
+  "exercise:lasagna-master:blurb": "Lerne Unterprogramme kennen, indem du die Schichten, Zutaten und Portionen einer Lasagne planst.",
+  "exercise:bird-watcher:blurb": "Lerne Array-Operationen kennen, indem du den Überblick behältst, wie viele Vögel deinen Garten besuchen."
 }

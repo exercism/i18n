@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "एलीस के जादू",
   "exercise:squeaky-clean:blurb": "गलत नाम वाले आइडेंटिफायर साफ करके अक्षरों के बारे में सीखिए।",
   "exercise:blackjack:blurb": "ब्लैकजैक के खेल की पहली बारी खेलकर `select case` के बारे में सीखिए।",
-  "exercise:elyses-enchantments:blurb": "Elyse को उसके कार्ड के करतब का अभ्यास करने में मदद करके ऐरे के बारे में सीखिए।"
+  "exercise:elyses-enchantments:blurb": "Elyse को उसके कार्ड के करतब का अभ्यास करने में मदद करके ऐरे के बारे में सीखिए।",
+  "exercise:lasagna-master:name": "लज़ान्या मास्टर",
+  "exercise:bird-watcher:name": "पक्षी दर्शक",
+  "exercise:lasagna-master:blurb": "लज़ान्या की परतों, सामग्री और हिस्सों की योजना बनाकर सबरूटीन के बारे में सीखिए।",
+  "exercise:bird-watcher:blurb": "अपने बगीचे में आने वाले पक्षियों का हिसाब रखकर ऐरे ऑपरेशन के बारे में सीखिए।"
 }

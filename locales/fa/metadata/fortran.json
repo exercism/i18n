@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "افسون‌های الیز",
   "exercise:squeaky-clean:blurb": "با پاک‌سازی شناسه‌هایی با اسم‌های نامناسب، با نویسه‌ها آشنا شوید.",
   "exercise:blackjack:blurb": "با انجام دادن اولین دست از بازی بلک‌جک، درباره‌ی «select case» یاد بگیرید.",
-  "exercise:elyses-enchantments:blurb": "به الیز کمک کنید شعبده‌بازی‌های کارتی‌اش را تمرین کند و در این مسیر درباره‌ی «آرایه» یاد بگیرید."
+  "exercise:elyses-enchantments:blurb": "به الیز کمک کنید شعبده‌بازی‌های کارتی‌اش را تمرین کند و در این مسیر درباره‌ی «آرایه» یاد بگیرید.",
+  "exercise:lasagna-master:name": "استاد لازانیا",
+  "exercise:bird-watcher:name": "پرنده‌نگر",
+  "exercise:lasagna-master:blurb": "لایه‌ها، مواد اولیه و بخش‌های یک لازانیا را برنامه‌ریزی کنید و با «زیربرنامه» آشنا شوید.",
+  "exercise:bird-watcher:blurb": "تعداد پرنده‌هایی را که به باغ شما سر می‌زنند پیگیری کنید و با عملیات آرایه آشنا شوید."
 }

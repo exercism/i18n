@@ -229,5 +229,9 @@
   "exercise:elyses-enchantments:name": "Чари Еліз",
   "exercise:squeaky-clean:blurb": "Вивчаймо символи, виправляючи невдало названі ідентифікатори.",
   "exercise:blackjack:blurb": "Дізнаймося про оператор select case, зігравши перший хід у грі в блекджек.",
-  "exercise:elyses-enchantments:blurb": "Дізнаймося про масиви, допомагаючи Еліз відпрацьовувати карткові трюки."
+  "exercise:elyses-enchantments:blurb": "Дізнаймося про масиви, допомагаючи Еліз відпрацьовувати карткові трюки.",
+  "exercise:lasagna-master:name": "Майстер лазаньї",
+  "exercise:bird-watcher:name": "Спостерігач за птахами",
+  "exercise:lasagna-master:blurb": "Вивчаємо підпрограми: плануємо шари, інгредієнти та порції лазаньї.",
+  "exercise:bird-watcher:blurb": "Вивчаємо операції з масивами, відстежуючи, скільки птахів відвідує наш сад."
 }
