@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "লাসাগনা মাস্টার",
   "exercise:bird-watcher:name": "পাখি পর্যবেক্ষক",
   "exercise:lasagna-master:blurb": "লাসাগনার স্তর, উপকরণ ও পরিমাণের পরিকল্পনা করে সাবরুটিন সম্পর্কে শিখুন।",
-  "exercise:bird-watcher:blurb": "আপনার বাগানে কত পাখি আসে তার হিসাব রেখে অ্যারের অপারেশন সম্পর্কে শিখুন।"
+  "exercise:bird-watcher:blurb": "আপনার বাগানে কত পাখি আসে তার হিসাব রেখে অ্যারের অপারেশন সম্পর্কে শিখুন।",
+  "exercise:pipers-pie:name": "পাইপারের পাই",
+  "exercise:secrets:name": "গোপনীয়তা",
+  "exercise:tracking-turntable:name": "ট্র্যাকিং টার্নটেবল",
+  "exercise:secrets:blurb": "একটি গোপন বার্তা ডিক্রিপ্ট করে বিটওয়াইজ অপারেশন সম্পর্কে জানুন।",
+  "exercise:pipers-pie:blurb": "পাইপারকে তার নিখুঁত পাইয়ের জন্য π হিসাব করতে সাহায্য করে রিকার্সন শিখুন।",
+  "exercise:tracking-turntable:blurb": "এক ট্র্যাক থেকে আরেক ট্র্যাকে টার্নটেবলের নিডল সরিয়ে জটিল সংখ্যা সম্পর্কে জানুন।"
 }

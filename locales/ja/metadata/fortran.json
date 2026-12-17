@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "ラザニアの達人",
   "exercise:bird-watcher:name": "バードウォッチャー",
   "exercise:lasagna-master:blurb": "ラザニアの層や具材、取り分を計画しながら、サブルーチンについて学びます。",
-  "exercise:bird-watcher:blurb": "庭にやって来る鳥の数を記録しながら、配列の操作について学びます。"
+  "exercise:bird-watcher:blurb": "庭にやって来る鳥の数を記録しながら、配列の操作について学びます。",
+  "exercise:pipers-pie:name": "パイパーのパイ",
+  "exercise:secrets:name": "秘密",
+  "exercise:tracking-turntable:name": "ターンテーブルの追跡",
+  "exercise:secrets:blurb": "秘密のメッセージを解読しながら、ビット演算について学びましょう。",
+  "exercise:pipers-pie:blurb": "ピパーが完璧なパイを作るためにπを計算するのを手伝いながら、再帰について学びましょう。",
+  "exercise:tracking-turntable:blurb": "ターンテーブルの針を曲から曲へと動かしながら、複素数について学びましょう。"
 }

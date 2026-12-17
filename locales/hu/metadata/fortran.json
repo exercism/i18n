@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Lasagne-mester",
   "exercise:bird-watcher:name": "Madárfigyelő",
   "exercise:lasagna-master:blurb": "Tanulj a szubrutinokról egy lasagne rétegeinek, hozzávalóinak és adagjainak megtervezésével.",
-  "exercise:bird-watcher:blurb": "Tanulj a tömbműveletekről, miközben azt követed, hány madár látogat el a kertedbe."
+  "exercise:bird-watcher:blurb": "Tanulj a tömbműveletekről, miközben azt követed, hány madár látogat el a kertedbe.",
+  "exercise:pipers-pie:name": "Piper pitéje",
+  "exercise:secrets:name": "Titkok",
+  "exercise:tracking-turntable:name": "Lemezjátszó-követés",
+  "exercise:secrets:blurb": "Ismerd meg a bitműveleteket egy titkos üzenet visszafejtésével.",
+  "exercise:pipers-pie:blurb": "Ismerd meg a rekurziót, és segíts Pipernek kiszámítani a π-t a tökéletes pitéjéhez.",
+  "exercise:tracking-turntable:blurb": "Ismerd meg a komplex számokat, és mozgasd a lemezjátszó tűjét a sávok között."
 }

@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Μάστορας λαζάνιας",
   "exercise:bird-watcher:name": "Παρατηρητής πουλιών",
   "exercise:lasagna-master:blurb": "Μάθε για τις υπορουτίνες σχεδιάζοντας τις στρώσεις, τα υλικά και τις μερίδες για λαζάνια.",
-  "exercise:bird-watcher:blurb": "Μάθε για τις πράξεις σε πίνακες καταγράφοντας πόσα πουλιά επισκέπτονται τον κήπο σου."
+  "exercise:bird-watcher:blurb": "Μάθε για τις πράξεις σε πίνακες καταγράφοντας πόσα πουλιά επισκέπτονται τον κήπο σου.",
+  "exercise:pipers-pie:name": "Η πίτα της Piper",
+  "exercise:secrets:name": "Μυστικά",
+  "exercise:tracking-turntable:name": "Πικάπ παρακολούθησης",
+  "exercise:secrets:blurb": "Μάθε για τις πράξεις bitwise αποκρυπτογραφώντας ένα μυστικό μήνυμα.",
+  "exercise:pipers-pie:blurb": "Μάθε για την αναδρομή βοηθώντας την Piper να υπολογίσει το π για την τέλεια πίτα της.",
+  "exercise:tracking-turntable:blurb": "Μάθε για τους μιγαδικούς αριθμούς μετακινώντας τη βελόνα ενός πικάπ από κομμάτι σε κομμάτι."
 }

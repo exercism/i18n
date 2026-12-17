@@ -319,11 +319,29 @@ This page is generated from [the index](../../json/ja/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/ja/content/ce/1e/0deb82fe0e0ddf2e3bbf35eadbf72ee4523c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/ja/content/27/4e/73103bf2d16e8ec25389a74957ed871d856c.md)
 
+### Piper's Pie (パイパーのパイ)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/instructions.md)): [Latest](../../../locales/ja/content/e6/f4/d677c8483c82a86611c2286c01c68274ab45.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/introduction.md)): [Latest](../../../locales/ja/content/c1/3a/a598b246c712a0a0db337109ee49608e395e.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/hints.md)): [Latest](../../../locales/ja/content/88/92/69b5a0f6ccfcb46cf4a070e30562a3297990.md)
+
+### Secrets (秘密)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/secrets/.docs/instructions.md)): [Latest](../../../locales/ja/content/24/ec/bd90dc9482945b25d107f63698c2fc9ac9b8.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/secrets/.docs/introduction.md)): [Latest](../../../locales/ja/content/f7/e3/962cfa19557526ea13be70afe06f16d75e3a.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/secrets/.docs/hints.md)): [Latest](../../../locales/ja/content/a6/72/d727d60d1696a821d538895403ba171dff5e.md)
+
 ### Squeaky Clean (ピカピカ)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/instructions.md)): [Latest](../../../locales/ja/content/17/08/c243bfcde7a1e4631b541c4be20b302db14b.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/introduction.md)): [Latest](../../../locales/ja/content/49/b9/8de3f4c2067c0894ec269767608131a92813.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/hints.md)): [Latest](../../../locales/ja/content/a8/51/25b03247930f47f8b9bb19a21ffec6ee1eb8.md)
+
+### Tracking Turntable (ターンテーブルの追跡)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/instructions.md)): [Latest](../../../locales/ja/content/1f/82/401bbd4078ac38c13b9a1dcef8c6d7c6fc05.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/introduction.md)): [Latest](../../../locales/ja/content/83/a6/4966b3166b5d199d03163bffb11937f5a3fd.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/hints.md)): [Latest](../../../locales/ja/content/62/f0/4f1c3cb15bfaba67223e3e0f3198963f71b4.md)
 
 ## Concepts
 

@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Maestro de la lasaña",
   "exercise:bird-watcher:name": "Observador de pájaros",
   "exercise:lasagna-master:blurb": "Aprende sobre las subrutinas planificando las capas, los ingredientes y las porciones de una lasaña.",
-  "exercise:bird-watcher:blurb": "Aprende sobre las operaciones con arrays llevando la cuenta de cuántos pájaros visitan tu jardín."
+  "exercise:bird-watcher:blurb": "Aprende sobre las operaciones con arrays llevando la cuenta de cuántos pájaros visitan tu jardín.",
+  "exercise:pipers-pie:name": "La tarta de Piper",
+  "exercise:secrets:name": "Secretos",
+  "exercise:tracking-turntable:name": "Seguimiento de la tornamesa",
+  "exercise:secrets:blurb": "Aprende sobre las operaciones bit a bit descifrando un mensaje secreto.",
+  "exercise:pipers-pie:blurb": "Aprende sobre la recursión ayudando a Piper a calcular π para su tarta perfecta.",
+  "exercise:tracking-turntable:blurb": "Aprende sobre los números complejos moviendo la aguja de un tocadiscos entre pistas."
 }

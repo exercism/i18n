@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "लज़ान्या मास्टर",
   "exercise:bird-watcher:name": "पक्षी दर्शक",
   "exercise:lasagna-master:blurb": "लज़ान्या की परतों, सामग्री और हिस्सों की योजना बनाकर सबरूटीन के बारे में सीखिए।",
-  "exercise:bird-watcher:blurb": "अपने बगीचे में आने वाले पक्षियों का हिसाब रखकर ऐरे ऑपरेशन के बारे में सीखिए।"
+  "exercise:bird-watcher:blurb": "अपने बगीचे में आने वाले पक्षियों का हिसाब रखकर ऐरे ऑपरेशन के बारे में सीखिए।",
+  "exercise:pipers-pie:name": "पाइपर की पाई",
+  "exercise:secrets:name": "रहस्य",
+  "exercise:tracking-turntable:name": "ट्रैकिंग टर्नटेबल",
+  "exercise:secrets:blurb": "एक गुप्त संदेश को डिक्रिप्ट करके बिटवाइज़ ऑपरेशन के बारे में सीखिए।",
+  "exercise:pipers-pie:blurb": "पाइपर को उसकी बेहतरीन पाई के लिए π निकालने में मदद करके रिकर्शन के बारे में सीखिए।",
+  "exercise:tracking-turntable:blurb": "टर्नटेबल की सुई को ट्रैकों के बीच खिसकाकर सम्मिश्र संख्याओं के बारे में सीखिए।"
 }
