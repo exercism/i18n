@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Υλοποίησε το Παιχνίδι της Ζωής του Conway.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "Χωράφι με Λουλούδια",
-  "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο."
+  "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο.",
+  "exercise:alphametics:name": "Αλφαριθμητικά",
+  "exercise:alphametics:blurb": "Δεδομένου ενός αλφαριθμητικού γρίφου, βρες τη σωστή λύση."
 }

@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "Virágmező",
-  "exercise:flower-field:blurb": "Jelöld meg a kert összes virágát."
+  "exercise:flower-field:blurb": "Jelöld meg a kert összes virágát.",
+  "exercise:alphametics:name": "Alfametika",
+  "exercise:alphametics:blurb": "Adott egy alphametics rejtvény, keresd meg a helyes megoldást."
 }

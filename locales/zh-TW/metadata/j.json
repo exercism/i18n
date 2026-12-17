@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "實作康威生命遊戲。",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "花田",
-  "exercise:flower-field:blurb": "標出花園裡所有的花。"
+  "exercise:flower-field:blurb": "標出花園裡所有的花。",
+  "exercise:alphametics:name": "字母算術",
+  "exercise:alphametics:blurb": "給定一道字母算術謎題，找出正確解答。"
 }

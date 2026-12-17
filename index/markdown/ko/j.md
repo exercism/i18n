@@ -23,6 +23,10 @@ This page is generated from [the index](../../json/ko/j.json) by `scripts/build-
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/allergies/.docs/instructions.md)): [Latest](../../../locales/ko/content/da/f8/cfde214667c949800c801fafecaa053efa0e.md)
 - `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/allergies/.docs/instructions.append.md)): [Latest](../../../locales/ko/content/77/28/fd3b84f9bfaac46bcf1da2d55c405920b97a.md)
 
+### Alphametics (알파메틱스)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/alphametics/.docs/instructions.md)): [Latest](../../../locales/ko/content/ef/2c/bb4a71296cd830b1bc59eb7a63c9074e95a8.md)
+
 ### Anagram (애너그램)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/ko/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)

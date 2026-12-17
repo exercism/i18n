@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "फूलों का खेत",
-  "exercise:flower-field:blurb": "बगीचे के सभी फूलों को चिह्नित कीजिए।"
+  "exercise:flower-field:blurb": "बगीचे के सभी फूलों को चिह्नित कीजिए।",
+  "exercise:alphametics:name": "अल्फामेटिक्स",
+  "exercise:alphametics:blurb": "दी गई अल्फामेटिक्स पहेली का सही हल निकालिए।"
 }

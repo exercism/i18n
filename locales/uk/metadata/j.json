@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Реалізуйте гру життя Конвея.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "Квіткове поле",
-  "exercise:flower-field:blurb": "Позначте всі квіти в саду."
+  "exercise:flower-field:blurb": "Позначте всі квіти в саду.",
+  "exercise:alphametics:name": "Алфаметика",
+  "exercise:alphametics:blurb": "За заданою алфаметичною головоломкою знайдіть правильний розвʼязок."
 }

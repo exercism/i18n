@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "ফুলের ক্ষেত",
-  "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।"
+  "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।",
+  "exercise:alphametics:name": "অ্যালফামেটিকস",
+  "exercise:alphametics:blurb": "একটি অ্যালফামেটিকস ধাঁধা দেওয়া হলে সঠিক সমাধান খুঁজে বের করুন।"
 }

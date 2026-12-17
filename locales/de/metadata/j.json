@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Implementiere Conways Spiel des Lebens.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "Blumenfeld",
-  "exercise:flower-field:blurb": "Markiere alle Blumen in einem Garten."
+  "exercise:flower-field:blurb": "Markiere alle Blumen in einem Garten.",
+  "exercise:alphametics:name": "Alphametik",
+  "exercise:alphametics:blurb": "Finde die richtige Lösung für ein Alphametik-Rätsel."
 }

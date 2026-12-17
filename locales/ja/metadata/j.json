@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "花畑",
-  "exercise:flower-field:blurb": "庭にあるすべての花に印を付けます。"
+  "exercise:flower-field:blurb": "庭にあるすべての花に印を付けます。",
+  "exercise:alphametics:name": "アルファメティックス",
+  "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。"
 }

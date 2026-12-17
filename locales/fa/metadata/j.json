@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "بازی زندگی کانوی را پیاده‌سازی کنید.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "دشت گل",
-  "exercise:flower-field:blurb": "همه‌ی گل‌های یک باغ را علامت بزنید."
+  "exercise:flower-field:blurb": "همه‌ی گل‌های یک باغ را علامت بزنید.",
+  "exercise:alphametics:name": "آلفامتیک",
+  "exercise:alphametics:blurb": "پاسخ درست یک معمای آلفامتیک را پیدا کنید."
 }

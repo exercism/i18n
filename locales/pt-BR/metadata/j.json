@@ -181,5 +181,7 @@
   "exercise:game-of-life:blurb": "Implemente o Jogo da Vida de Conway.",
   "exercise:game-of-life:source": "Wikipedia",
   "exercise:flower-field:name": "Campo de flores",
-  "exercise:flower-field:blurb": "Marque todas as flores de um jardim."
+  "exercise:flower-field:blurb": "Marque todas as flores de um jardim.",
+  "exercise:alphametics:name": "Alphametics",
+  "exercise:alphametics:blurb": "Dado um quebra-cabeça de alphametics, encontre a solução correta."
 }
