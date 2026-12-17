@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "حقل الأزهار",
   "exercise:flower-field:blurb": "حدّد كل الأزهار في حديقة.",
   "exercise:alphametics:name": "Alphametics",
-  "exercise:alphametics:blurb": "بالنظر إلى لغز Alphametics، ابحث عن الحل الصحيح."
+  "exercise:alphametics:blurb": "بالنظر إلى لغز Alphametics، ابحث عن الحل الصحيح.",
+  "exercise:grains:name": "الحبوب",
+  "exercise:grains:blurb": "احسب عدد حبوب القمح على رقعة شطرنج حيث يتضاعف العدد في كل خانة.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive، التكليف 6"
 }

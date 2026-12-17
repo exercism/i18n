@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "花田",
   "exercise:flower-field:blurb": "標出花園裡所有的花。",
   "exercise:alphametics:name": "字母算術",
-  "exercise:alphametics:blurb": "給定一道字母算術謎題，找出正確解答。"
+  "exercise:alphametics:blurb": "給定一道字母算術謎題，找出正確解答。",
+  "exercise:grains:name": "麥粒",
+  "exercise:grains:blurb": "計算西洋棋盤上的麥粒總數，已知每一格的數量都是前一格的兩倍。",
+  "exercise:grains:source": "CodeRanch 的 Cattle Drive，作業 6"
 }

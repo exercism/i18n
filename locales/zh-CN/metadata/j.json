@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "花田",
   "exercise:flower-field:blurb": "标出花园里所有的花。",
   "exercise:alphametics:name": "字母算术",
-  "exercise:alphametics:blurb": "给定一道字母算术谜题，找出正确的答案。"
+  "exercise:alphametics:blurb": "给定一道字母算术谜题，找出正确的答案。",
+  "exercise:grains:name": "麦粒",
+  "exercise:grains:blurb": "计算棋盘上的麦粒总数，已知每个方格里的麦粒数都会翻倍。",
+  "exercise:grains:source": "The CodeRanch Cattle Drive 的第 6 次作业"
 }

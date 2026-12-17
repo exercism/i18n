@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "Campo di fiori",
   "exercise:flower-field:blurb": "Segna tutti i fiori di un giardino.",
   "exercise:alphametics:name": "Alfametica",
-  "exercise:alphametics:blurb": "Dato un puzzle di alfametica, trova la soluzione corretta."
+  "exercise:alphametics:blurb": "Dato un puzzle di alfametica, trova la soluzione corretta.",
+  "exercise:grains:name": "Chicchi di grano",
+  "exercise:grains:blurb": "Calcola il numero di chicchi di grano su una scacchiera, sapendo che il numero su ogni casella raddoppia.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
 }

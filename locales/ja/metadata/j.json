@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "花畑",
   "exercise:flower-field:blurb": "庭にあるすべての花に印を付けます。",
   "exercise:alphametics:name": "アルファメティックス",
-  "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。"
+  "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。",
+  "exercise:grains:name": "穀物",
+  "exercise:grains:blurb": "それぞれのマス目の数が2倍になっていくとして、チェス盤上の小麦の粒の数を計算します。",
+  "exercise:grains:source": "CodeRanchのCattle Drive、課題6"
 }

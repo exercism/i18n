@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "Campo de Flores",
   "exercise:flower-field:blurb": "Marca todas as flores de um jardim.",
   "exercise:alphametics:name": "Alfamética",
-  "exercise:alphametics:blurb": "Dado um quebra-cabeças de alfamética, encontra a solução correta."
+  "exercise:alphametics:blurb": "Dado um quebra-cabeças de alfamética, encontra a solução correta.",
+  "exercise:grains:name": "Grãos",
+  "exercise:grains:blurb": "Calcula o número de grãos de trigo num tabuleiro de xadrez, sabendo que o número de cada casa duplica.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Tarefa 6"
 }

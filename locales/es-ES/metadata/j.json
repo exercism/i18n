@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "Campo de flores",
   "exercise:flower-field:blurb": "Marca todas las flores de un jardín.",
   "exercise:alphametics:name": "Alfamética",
-  "exercise:alphametics:blurb": "Dado un puzle de alfamética, encuentra la solución correcta."
+  "exercise:alphametics:blurb": "Dado un puzle de alfamética, encuentra la solución correcta.",
+  "exercise:grains:name": "Granos",
+  "exercise:grains:blurb": "Calcula el número de granos de trigo que hay en un tablero de ajedrez sabiendo que la cantidad de cada casilla se duplica.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
 }

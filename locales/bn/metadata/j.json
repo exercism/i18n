@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "ফুলের ক্ষেত",
   "exercise:flower-field:blurb": "একটি বাগানের সব ফুল চিহ্নিত করুন।",
   "exercise:alphametics:name": "অ্যালফামেটিকস",
-  "exercise:alphametics:blurb": "একটি অ্যালফামেটিকস ধাঁধা দেওয়া হলে সঠিক সমাধান খুঁজে বের করুন।"
+  "exercise:alphametics:blurb": "একটি অ্যালফামেটিকস ধাঁধা দেওয়া হলে সঠিক সমাধান খুঁজে বের করুন।",
+  "exercise:grains:name": "দানা",
+  "exercise:grains:blurb": "দাবা বোর্ডের প্রতিটি ঘরের সংখ্যা দ্বিগুণ হয় ধরে নিয়ে বোর্ডে গমের দানার সংখ্যা গণনা করুন।",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, অ্যাসাইনমেন্ট ৬"
 }

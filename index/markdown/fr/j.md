@@ -104,6 +104,12 @@ This page is generated from [the index](../../json/fr/j.json) by `scripts/build-
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grade-school/.docs/instructions.md)): [Latest](../../../locales/fr/content/3c/b1/b5d5f90032e59b5992fb588aff1758812973.md)
   - [`9a63e398d8`](../../../locales/fr/content/9a/63/e398d858326d60e2f7f5660cc243c92a917c.md)
 
+### Grains
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/fr/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
+- `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grains/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/14/ba/9caca1c6b4f03507412b240b9b3fb1f65af9.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/fr/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
+
 ### Hamming
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/fr/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)

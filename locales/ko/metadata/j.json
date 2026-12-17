@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "꽃밭",
   "exercise:flower-field:blurb": "정원에 있는 꽃을 모두 표시해요.",
   "exercise:alphametics:name": "알파메틱스",
-  "exercise:alphametics:blurb": "알파메틱스 퍼즐이 주어지면 올바른 해답을 찾아요."
+  "exercise:alphametics:blurb": "알파메틱스 퍼즐이 주어지면 올바른 해답을 찾아요.",
+  "exercise:grains:name": "밀알",
+  "exercise:grains:blurb": "각 칸의 밀알 수가 두 배씩 늘어난다고 할 때, 체스판 위의 밀알 개수를 계산해요.",
+  "exercise:grains:source": "CodeRanch Cattle Drive, 과제 6"
 }

@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "دشت گل",
   "exercise:flower-field:blurb": "همه‌ی گل‌های یک باغ را علامت بزنید.",
   "exercise:alphametics:name": "آلفامتیک",
-  "exercise:alphametics:blurb": "پاسخ درست یک معمای آلفامتیک را پیدا کنید."
+  "exercise:alphametics:blurb": "پاسخ درست یک معمای آلفامتیک را پیدا کنید.",
+  "exercise:grains:name": "دانه",
+  "exercise:grains:blurb": "تعداد دانه‌های گندم روی صفحه‌ی شطرنج را محاسبه کنید، با این فرض که تعداد دانه‌ها در هر خانه دو برابر می‌شود.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive، تمرین ۶"
 }

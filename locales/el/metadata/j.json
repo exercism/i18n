@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "Χωράφι με Λουλούδια",
   "exercise:flower-field:blurb": "Σημείωσε όλα τα λουλούδια σε έναν κήπο.",
   "exercise:alphametics:name": "Αλφαριθμητικά",
-  "exercise:alphametics:blurb": "Δεδομένου ενός αλφαριθμητικού γρίφου, βρες τη σωστή λύση."
+  "exercise:alphametics:blurb": "Δεδομένου ενός αλφαριθμητικού γρίφου, βρες τη σωστή λύση.",
+  "exercise:grains:name": "Κόκκοι",
+  "exercise:grains:blurb": "Υπολόγισε τον αριθμό των κόκκων σιταριού σε μια σκακιέρα, δεδομένου ότι ο αριθμός σε κάθε τετράγωνο διπλασιάζεται.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, άσκηση 6"
 }

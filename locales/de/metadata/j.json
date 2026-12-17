@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "Blumenfeld",
   "exercise:flower-field:blurb": "Markiere alle Blumen in einem Garten.",
   "exercise:alphametics:name": "Alphametik",
-  "exercise:alphametics:blurb": "Finde die richtige Lösung für ein Alphametik-Rätsel."
+  "exercise:alphametics:blurb": "Finde die richtige Lösung für ein Alphametik-Rätsel.",
+  "exercise:grains:name": "Weizenkörner",
+  "exercise:grains:blurb": "Berechne die Anzahl der Weizenkörner auf einem Schachbrett, wenn sich die Anzahl auf jedem Feld verdoppelt.",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
 }

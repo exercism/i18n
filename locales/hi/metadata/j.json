@@ -183,5 +183,8 @@
   "exercise:flower-field:name": "फूलों का खेत",
   "exercise:flower-field:blurb": "बगीचे के सभी फूलों को चिह्नित कीजिए।",
   "exercise:alphametics:name": "अल्फामेटिक्स",
-  "exercise:alphametics:blurb": "दी गई अल्फामेटिक्स पहेली का सही हल निकालिए।"
+  "exercise:alphametics:blurb": "दी गई अल्फामेटिक्स पहेली का सही हल निकालिए।",
+  "exercise:grains:name": "दाने",
+  "exercise:grains:blurb": "शतरंज के बोर्ड पर गेहूँ के दानों की संख्या निकालिए, जहाँ हर खाने पर दानों की संख्या दोगुनी होती जाती है।",
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
 }
