@@ -278,7 +278,7 @@
   "exercise:circular-buffer:blurb": "Une structure de données qui utilise un unique tampon de taille fixe comme s'il était relié de bout en bout.",
   "exercise:circular-buffer:source": "Wikipedia",
   "exercise:flower-field:blurb": "Marque toutes les fleurs d'un jardin.",
-  "exercise:piecing-it-together:blurb": "Complète les détails manquants d'un puzzle à partir de données partielles",
+  "exercise:piecing-it-together:blurb": "Complète les détails manquants d'un puzzle à partir de données partielles.",
   "exercise:piecing-it-together:source": "atk venait de commencer un nouveau puzzle de 1000 pièces quand cette idée lui est venue",
   "exercise:rail-fence-cipher:blurb": "Implémente l'encodage et le décodage du chiffre des rails.",
   "exercise:rail-fence-cipher:source": "Wikipedia",
