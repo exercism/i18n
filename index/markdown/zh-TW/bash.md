@@ -11,34 +11,50 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Acronym (縮寫)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/acronym/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/13/3b/d2cbb78d186c92e5d2b8ca41cf13f77d6bea.md)
+  - [`c62fc3e85f`](../../../locales/zh-TW/content/c6/2f/c3e85f20b3f7051be5a6c6e791d4d5cbfb06.md)
+  - [`e0515b4d1d`](../../../locales/zh-TW/content/e0/51/5b4d1d8a82e331ca4a3439ce1494b58fee1e.md)
 
 ### Affine Cipher (仿射密碼)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
   - [`bc890882d3`](../../../locales/zh-TW/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
   - [`1603dbbce9`](../../../locales/zh-TW/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+  - [`f6329db936`](../../../locales/zh-TW/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
+  - [`4eff918de7`](../../../locales/zh-TW/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
+  - [`26ce153426`](../../../locales/zh-TW/content/26/ce/153426251557744f0889d195f08819fb3de0.md)
 
 ### All Your Base
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
+  - [`d5a2cde652`](../../../locales/zh-TW/content/d5/a2/cde652ec4ab8412a4c8840fd4bf06ded9c74.md)
+  - [`c39686f289`](../../../locales/zh-TW/content/c3/96/86f289b4ae515aa7ce99a580a9ce5d7e2691.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/all-your-base/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/68/aa/ffbed953c276623458752955558a09819203.md)
 
 ### Allergies (過敏)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/allergies/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/da/f8/cfde214667c949800c801fafecaa053efa0e.md)
+  - [`a139492096`](../../../locales/zh-TW/content/a1/39/4920968015ed9b99cd1280a31365802a30fb.md)
+  - [`b8bbd5a3f5`](../../../locales/zh-TW/content/b8/bb/d5a3f5a4a0cbef4c8e44f2403512e0635537.md)
 
 ### Anagram (變位詞)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
+  - [`a7298485b3`](../../../locales/zh-TW/content/a7/29/8485b3f6ab5fd93ed7426e9e5331dc514e72.md)
+  - [`7d1c8283ef`](../../../locales/zh-TW/content/7d/1c/8283ef9284e827fabb92d8ae88f0cc8428b1.md)
+  - [`2675b5836c`](../../../locales/zh-TW/content/26/75/b5836c3c348ac0abeb112ad3407ba3d9c42a.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
 
 ### Armstrong Numbers (阿姆斯壯數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/armstrong-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5e/56/bbe4656fc837237e9d778b2d0d614554330b.md)
+  - [`744cfbe7fa`](../../../locales/zh-TW/content/74/4c/fbe7fa6e8d7db86d4cce2225b270254314b4.md)
+  - [`452a996fb1`](../../../locales/zh-TW/content/45/2a/996fb189ac771da322205d53f532bb238d3e.md)
 
 ### Atbash Cipher (埃特巴什密碼)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
+  - [`21ca2ce0aa`](../../../locales/zh-TW/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
+  - [`2f712b1592`](../../../locales/zh-TW/content/2f/71/2b15926ce38b30169ef840510b3aa4a42741.md)
 
 ### Baffling Birthdays
 
@@ -48,15 +64,20 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Beer Song (啤酒之歌)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/beer-song/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e9/09/cfe3178483e343999cbb3bb192e397598735.md)
+  - [`57429d8ab0`](../../../locales/zh-TW/content/57/42/9d8ab010982b43b82d087cd34737ee1aab5e.md)
 
 ### Binary Search (二分搜尋)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/binary-search/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/12/f4/358ebcd8c63ffc623eca661c55da4419e410.md)
+  - [`aa1946cfb0`](../../../locales/zh-TW/content/aa/19/46cfb00d1e3e13a2aabdab66bab1f60ee9a2.md)
+  - [`d7f1c89922`](../../../locales/zh-TW/content/d7/f1/c89922934088e418948ab11d3339769909e5.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/binary-search/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/03/49/6599e75d565905a3ce892520576b7db35990.md)
 
 ### Bob
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/bob/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/bb/70/2f7bbe91ee7c4f8a095bff0bc6b9c090051b.md)
+  - [`7888c9b76f`](../../../locales/zh-TW/content/78/88/c9b76f43067ed26c9a38771cd8de1993c0f3.md)
+  - [`edddb1413d`](../../../locales/zh-TW/content/ed/dd/b1413dc631ad121f28584b30f6c0c8356552.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/bob/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ea/4a/80776b77fc8b547460b80cb4cdca084c0fa3.md)
 
 ### Bottle Song (瓶子之歌)
@@ -66,10 +87,13 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Bowling (保齡球)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/bowling/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/60/cc/ad1b612b070ce573c890c8945b3e20f7eeaf.md)
+  - [`be9b27faf0`](../../../locales/zh-TW/content/be/9b/27faf006042ade8cec6a577ebcec3d950302.md)
 
 ### Change (找零)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/change/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/58/87/f4cb6937d20d8dfc81f7fe369959cb0dd129.md)
+  - [`30fa567750`](../../../locales/zh-TW/content/30/fa/567750ef2666736095f166c3572ba2f331d0.md)
+  - [`59f4f4f90d`](../../../locales/zh-TW/content/59/f4/f4f90d9c8979add70bff19e13a721a5bdbaf.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/change/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/b4/f8/308a1b104c20cf45936c59c7b9deb2b67535.md)
 
 ### Clock (時鐘)
@@ -79,6 +103,8 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Collatz Conjecture (考拉茲猜想)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
+  - [`ba060483e4`](../../../locales/zh-TW/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
+  - [`f8c76e7f11`](../../../locales/zh-TW/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
   - [`c35bdeb67d`](../../../locales/zh-TW/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
@@ -91,34 +117,43 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
   - [`6c3826ee55`](../../../locales/zh-TW/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+  - [`41615f8190`](../../../locales/zh-TW/content/41/61/5f8190a887cf5283bff00688c0b2b0b4ba08.md)
 
 ### D&D Character (D&D 角色)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
   - [`e14e7949d6`](../../../locales/zh-TW/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+  - [`53d9f98517`](../../../locales/zh-TW/content/53/d9/f98517aa02758420eb9a0db12a78b0cdc39f.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (飛鏢)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/darts/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/65/18/201c77f96397a5b3e5e572de5a6778136ee0.md)
+  - [`7af7428a06`](../../../locales/zh-TW/content/7a/f7/428a06cca6212c95041c25f586b34397ecce.md)
+  - [`701777865e`](../../../locales/zh-TW/content/70/17/77865e7a610f3ad15a6dbf44fd186fcec00f.md)
 - `instructions.append.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/darts/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/ce/55/5262071d1e0748888f58b3f38bd9006512ea.md)
 
 ### Diamond (菱形)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/diamond/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/30/34/802feb201a5773f49c2fd798d81013934fcf.md)
+  - [`1de7016f09`](../../../locales/zh-TW/content/1d/e7/016f0959195e53d91d061caef34fb8d83c10.md)
 
 ### Difference of Squares (平方差)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/difference-of-squares/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/39/c3/8b5094a948fd87e8349a64d545ca847b3e89.md)
+  - [`c3999e86ab`](../../../locales/zh-TW/content/c3/99/9e86ab7c64a85c9e048f7b93e31aafe789e4.md)
 
 ### Diffie-Hellman
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/diffie-hellman/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/9f/1c/85e3125ae209e235fd85526a4384a180a0ff.md)
+  - [`589cbd19f3`](../../../locales/zh-TW/content/58/9c/bd19f3fd887b1f1ef165c7a4a2a99519616f.md)
 
 ### Eliud's Eggs (艾利烏的蛋)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+  - [`8198974809`](../../../locales/zh-TW/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
+  - [`49eaffd8bc`](../../../locales/zh-TW/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
 ### Error Handling (錯誤處理)
 
@@ -134,6 +169,7 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Food Chain (食物鏈)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/food-chain/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/12/58/20e321bd07292c3a17dc8b57a7a2cff09245.md)
+  - [`4d9c10b599`](../../../locales/zh-TW/content/4d/9c/10b599a49325bfb3d0baba2b35ed5cab8e41.md)
 
 ### Forth
 
@@ -142,12 +178,17 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Gigasecond (十億秒)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/gigasecond/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/1e/20/f0022e47d16c84030db24f4c83f00b60652d.md)
+  - [`41a057c44a`](../../../locales/zh-TW/content/41/a0/57c44a262e0e68c7f440ad8e154b519c7ab2.md)
+  - [`680870f3a8`](../../../locales/zh-TW/content/68/08/70f3a819b42543f8de62b1d8023bcd7e3db5.md)
 - `instructions.append.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/gigasecond/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/d0/6c/dc5d856d77e94b9203bf8a7ff68032f673ca.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/gigasecond/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/18/a3/dc2005835723646b6cd216c36ae4dfc7550f.md)
+  - [`74afaa994f`](../../../locales/zh-TW/content/74/af/aa994f34afe704b29f75e5f4fe617e86f422.md)
 
 ### Grains (麥粒)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
+  - [`df479fc0a1`](../../../locales/zh-TW/content/df/47/9fc0a174d105647e79d6c4dcaad6947b460c.md)
+  - [`05ee99760c`](../../../locales/zh-TW/content/05/ee/99760ce62aebf11d0659049f1f3fafa1631e.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 
 ### Grep
@@ -159,11 +200,16 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Hamming
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
+  - [`b9ae6efc51`](../../../locales/zh-TW/content/b9/ae/6efc516eb335d6f456561f89a8b6acc4c850.md)
+  - [`020fdd02d4`](../../../locales/zh-TW/content/02/0f/dd02d4e000f12cb26a9fc01f5670f4ffdbc5.md)
+  - [`56c5696de1`](../../../locales/zh-TW/content/56/c5/696de15a9846b0717c8ca54479fe15aa8672.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World (哈囉，世界)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
+  - [`0342bf0a4c`](../../../locales/zh-TW/content/03/42/bf0a4c5043afa739c8c5a61c1b98fb7ee529.md)
+  - [`6e08ebba53`](../../../locales/zh-TW/content/6e/08/ebba535b4523f69eaf89d50d387ff926daf0.md)
 - `instructions.append.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/76/d5/e76456bea656c4aa64b1f633846d3d80c3a2.md)
 
 ### House (房子)
@@ -179,29 +225,40 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### ISBN Verifier (ISBN 驗證器)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/isbn-verifier/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4a/02/44e5523ff60ecfaa72771545a75a25190617.md)
+  - [`7d6635edc1`](../../../locales/zh-TW/content/7d/66/35edc1fc206ef6fe6f68f489e5d33f2c864c.md)
 
 ### Isogram (字母不重複的單字)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/isogram/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/2e/8d/f851a99beccd161344d687e5b90ec194f954.md)
+  - [`5e48844762`](../../../locales/zh-TW/content/5e/48/8447629a9739b28d4f1c84eac60f5b14ab21.md)
+  - [`9cc5350b67`](../../../locales/zh-TW/content/9c/c5/350b673a32b76a817baa5f5a06512e083500.md)
 
 ### Kindergarten Garden (幼兒園花園)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/kindergarten-garden/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/6f/e1/1a58cec2888895b2a6ba323fc36010645b3e.md)
+  - [`472ee26f6c`](../../../locales/zh-TW/content/47/2e/e26f6c4e5faa69cc509105825a60bda494f5.md)
+  - [`ba89ff9b05`](../../../locales/zh-TW/content/ba/89/ff9b05f8644cdd33dd433cac3cf509191b96.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/kindergarten-garden/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/5a/d9/7d23eccdf15809e63df8ccf48471126095d0.md)
 
 ### Knapsack (背包問題)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/knapsack/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0e/bf/7914c5505c5fe376d5466c5c12dcff37f14c.md)
+  - [`3411db9886`](../../../locales/zh-TW/content/34/11/db9886a8b0e72f88fe4c4399fb965942a3d7.md)
+  - [`fadcee1b18`](../../../locales/zh-TW/content/fa/dc/ee1b18253288260e8501eb6e7119ea19682f.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/knapsack/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/9a/c9/df596b629552e1f89f828a734f99ebc769c7.md)
+  - [`9b2bed8b4e`](../../../locales/zh-TW/content/9b/2b/ed8b4e9bf51cbbdfcceee9d323749ee77e0e.md)
 
 ### Largest Series Product (最大連續乘積)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/largest-series-product/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f2/97/b57f7c48aed917ec935f39efc1cf15e62c1e.md)
+  - [`8ddbc6024a`](../../../locales/zh-TW/content/8d/db/c6024a83377d018c1e26a51fcdca8d1fcde5.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/largest-series-product/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/59/7b/b5fa15d6b877bfb4f31cc6aec2b3eb53ec8d.md)
 
 ### Leap (閏年)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/leap/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b1/4f/8565d61694d7c20d78e10f966bd3deaaf748.md)
+  - [`a83826b2e0`](../../../locales/zh-TW/content/a8/38/26b2e0e4310b3fab617e84c14fc4216f66ad.md)
+  - [`dc7b4e8164`](../../../locales/zh-TW/content/dc/7b/4e816417831a86db2f07c87bb2c33a5510b3.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/leap/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/4f/fd/2da594a51072cb08a32004b217c1c988cfdc.md)
 
 ### Line Up (排隊)
@@ -213,25 +270,40 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
   - [`ebc5dffed0`](../../../locales/zh-TW/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+  - [`d34533387a`](../../../locales/zh-TW/content/d3/45/33387ae1a822191db4199a37da27f6def5ed.md)
+  - [`b5b20ff20a`](../../../locales/zh-TW/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 - `instructions.append.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/list-ops/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/04/0d/f68ffce2a9ac3c61568e3cd4d0bccbe1c321.md)
 
 ### Luhn
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`df2e304a39`](../../../locales/zh-TW/content/df/2e/304a39b4b4be81dbfc5ae8127f004f9143fa.md)
+  - [`5bbf007b07`](../../../locales/zh-TW/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
+  - [`49934c1064`](../../../locales/zh-TW/content/49/93/4c10646b3753256c6a6290f2ad11a8ae11a4.md)
+  - [`8cbe791fc2`](../../../locales/zh-TW/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
+  - [`c7c7d3e0f1`](../../../locales/zh-TW/content/c7/c7/d3e0f1c36177c4e93db61f99a96e39932fe4.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+  - [`ec2bd709d2`](../../../locales/zh-TW/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
 ### Markdown
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/markdown/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b3/f3/044c66f1d886af7f5fb180da8b81bee9ad87.md)
+  - [`9b756d9917`](../../../locales/zh-TW/content/9b/75/6d9917b3e6a9b71cd7feed40b553809b06bb.md)
+  - [`4819b6c2ff`](../../../locales/zh-TW/content/48/19/b6c2ff4bc0b652a517d9c7d3997bf58f1648.md)
 
 ### Matching Brackets (括號配對)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+  - [`544daa968d`](../../../locales/zh-TW/content/54/4d/aa968da3579efcfdacd96b50218df6a34a79.md)
+  - [`364ecad213`](../../../locales/zh-TW/content/36/4e/cad2139d04809c743efb6284441aa12705f0.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
 
 ### Meetup (聚會)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+  - [`000de2fd12`](../../../locales/zh-TW/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
+  - [`0694ef583c`](../../../locales/zh-TW/content/06/94/ef583c25a6e902487b87600a129537eaa417.md)
+  - [`fe1a9c2a65`](../../../locales/zh-TW/content/fe/1a/9c2a65b2120b18b20148743fb02fc763ceef.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Minesweeper (踩地雷)
@@ -243,72 +315,103 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Nth Prime (第 n 個質數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/nth-prime/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/06/5e/323ab2ca1bcfdd97c52d8051605b4872f94a.md)
+  - [`30a75216fd`](../../../locales/zh-TW/content/30/a7/5216fd5395e4b31a69b3bf00c2e4d4acb189.md)
 
 ### Nucleotide Count (核苷酸計數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/nucleotide-count/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/54/8d/9ba5a5ee79a79fc4ff3e1d942c6c7f7c68af.md)
+  - [`cd08758943`](../../../locales/zh-TW/content/cd/08/7589436f87eb6352dc6a86b5bed2f0e3b804.md)
 
 ### OCR Numbers (OCR 數字)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
   - [`8a391ce4f6`](../../../locales/zh-TW/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+  - [`7beb257795`](../../../locales/zh-TW/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
+  - [`4086329bd8`](../../../locales/zh-TW/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Palindrome Products (迴文乘積)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
+  - [`fd9a441247`](../../../locales/zh-TW/content/fd/9a/441247b65a9a8604f6ef581df4b1054a1fad.md)
 
 ### Pangram (全字母句)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
+  - [`d5698bc2a2`](../../../locales/zh-TW/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
+  - [`de83d54eb6`](../../../locales/zh-TW/content/de/83/d54eb61c3d5590a303f56eb2ebd0c7a654bf.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
+  - [`d38fa341df`](../../../locales/zh-TW/content/d3/8f/a341dfabb9408653c7914552fbd5554c06c1.md)
 
 ### Pascal's Triangle (巴斯卡三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
   - [`0f58f00696`](../../../locales/zh-TW/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+  - [`f556785931`](../../../locales/zh-TW/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
+  - [`7109334fbd`](../../../locales/zh-TW/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
   - [`eab454e5a6`](../../../locales/zh-TW/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+  - [`60b8ec30dc`](../../../locales/zh-TW/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (完全數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)
+  - [`0dae8867ff`](../../../locales/zh-TW/content/0d/ae/8867ffd75755ec146cc21e722a8f85876fbf.md)
+  - [`144c9133e4`](../../../locales/zh-TW/content/14/4c/9133e45de7c49a649b8efef1f64c7d2d8c9c.md)
 
 ### Phone Number (電話號碼)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+  - [`62ba48e96f`](../../../locales/zh-TW/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
+  - [`6d3275cdf2`](../../../locales/zh-TW/content/6d/32/75cdf2b627b24897bc1ac32b3f26a6572016.md)
+  - [`6e36daefe7`](../../../locales/zh-TW/content/6e/36/daefe7c70ec2893761f126bbe7ba38cf6dd5.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
 ### Pig Latin (兒童黑話)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
   - [`a9645ac236`](../../../locales/zh-TW/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+  - [`6c843080d4`](../../../locales/zh-TW/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
+  - [`571708814c`](../../../locales/zh-TW/content/57/17/08814cdbb326b6cd36d08ed6dcc785e64038.md)
+  - [`c9de5ca186`](../../../locales/zh-TW/content/c9/de/5ca186500645c6ea0dacca87d2b69105d909.md)
+  - [`bcb1251176`](../../../locales/zh-TW/content/bc/b1/251176ccdadb7d13bda7dbd31d1ba73ed174.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Poker (撲克)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/poker/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/10/7c/d49d66b4b7af782f61584c8b5cd91f5d8737.md)
+  - [`492fc4c9e0`](../../../locales/zh-TW/content/49/2f/c4c9e002ac596695fcfa96c13f5c5d901695.md)
+  - [`6a38cf4bc7`](../../../locales/zh-TW/content/6a/38/cf4bc74b43a2e9a8975d0eaa1c30eb9275c0.md)
 
 ### Prime Factors (質因數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/prime-factors/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/25/2c/c8ee1853f4d7f7721273eee09e988a2f7421.md)
+  - [`b5cb1657e4`](../../../locales/zh-TW/content/b5/cb/1657e45734caef56ada170482865850ca6ff.md)
 
 ### Protein Translation (蛋白質轉譯)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`44880802c5`](../../../locales/zh-TW/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
+  - [`7dc34d2edf`](../../../locales/zh-TW/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
+  - [`d9b9054cf5`](../../../locales/zh-TW/content/d9/b9/054cf5ecfefeefea164587e4976dc875aa5c.md)
+  - [`c211345ed9`](../../../locales/zh-TW/content/c2/11/345ed984d09974f68e37fa0bec90b5e33371.md)
 
 ### Proverb (諺語)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/proverb/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f6/fb/859325f92dec6336d03d5e1f3bc3026b249f.md)
+  - [`cf3b4c8b28`](../../../locales/zh-TW/content/cf/3b/4c8b28385c9c840b0afd48dcbcba2e235dc4.md)
 
 ### Pythagorean Triplet (畢氏三元組)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pythagorean-triplet/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ce/d8/33d7a5b09a55ae68cc498c1997700bbcb45c.md)
+  - [`1c1a8aea61`](../../../locales/zh-TW/content/1c/1a/8aea61c3a2cdb8eb36a0f915a9e4fe5f49cd.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/pythagorean-triplet/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/34/53/c6ed48f511c52467f009f5483cd0664caea2.md)
 
 ### Queen Attack (皇后攻擊)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/queen-attack/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/97/f2/2a0aee13f74801df153121aeb04104f68dbd.md)
+  - [`dce0fc2985`](../../../locales/zh-TW/content/dc/e0/fc29850a9eb4abaf00fb38360afd4051b583.md)
+  - [`1f8e61a684`](../../../locales/zh-TW/content/1f/8e/61a6846ba510b02797720b721ce56dbb16be.md)
 
 ### Rail Fence Cipher (柵欄密碼)
 
@@ -317,12 +420,15 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Raindrops (雨滴)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
+  - [`fc61d36e99`](../../../locales/zh-TW/content/fc/61/d36e99be48d2d41ea1616c32e5938be9b46e.md)
+  - [`a78585df2e`](../../../locales/zh-TW/content/a7/85/85df2ee2ae3bc695a819846bd679eb4a1da2.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/raindrops/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ba/12/100f3b87d51b814910614974e4923fbe5a6e.md)
 
 ### Rational Numbers (有理數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
   - [`f64fc0f28e`](../../../locales/zh-TW/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+  - [`1a7d3f3bd1`](../../../locales/zh-TW/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### Rectangles (矩形)
 
@@ -344,31 +450,41 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Reverse String (反轉字串)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)
+  - [`039ee33ae5`](../../../locales/zh-TW/content/03/9e/e33ae5810838b279d60679d8f995ca286fb7.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/reverse-string/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/02/23/3e0755e8aa76ba1fa8d6f7f05ae17ff9cc70.md)
 
 ### RNA Transcription (RNA 轉錄)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rna-transcription/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4d/bf/d3a2719c7dc9a1096d8879e916cc1d55305a.md)
+  - [`36da381f5a`](../../../locales/zh-TW/content/36/da/381f5a7bdd5c45617d92fbd2cbd34d934cc1.md)
+  - [`851bdb49db`](../../../locales/zh-TW/content/85/1b/db49db7c0f111e9da7d9557fd62222323403.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rna-transcription/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/6b/3f/44b532d66665ff9c257ca28793f7e4bd1961.md)
 
 ### Robot Simulator (機器人模擬器)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/robot-simulator/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0a/c9/6ce0bdfd660ca416dd86b21f64517fa33eb9.md)
+  - [`83be50ccc5`](../../../locales/zh-TW/content/83/be/50ccc5b6774fdd06ee04f1f5857d0a0fa3e2.md)
 
 ### Roman Numerals (羅馬數字)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
   - [`50e2f5bf1c`](../../../locales/zh-TW/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+  - [`247ea0892e`](../../../locales/zh-TW/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
+  - [`bb7e909dbf`](../../../locales/zh-TW/content/bb/7e/909dbf2219e43649946f4e90b04fe7366972.md)
+  - [`ce25f205e9`](../../../locales/zh-TW/content/ce/25/f205e9bc94ea1f7ba4ed23b251e4c55503ae.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
   - [`6fd942fef3`](../../../locales/zh-TW/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (旋轉密碼)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/rotational-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4b/f6/4ca1d358d2d07e3c8c06c3b686e06170d73d.md)
+  - [`4dee51b355`](../../../locales/zh-TW/content/4d/ee/51b35555c8c6cfce5c83c8f4104e6938615b.md)
+  - [`dbf6276f37`](../../../locales/zh-TW/content/db/f6/276f379a116ae87268f3cbb1e8554aae2bfe.md)
 
 ### Run-Length Encoding (游程編碼)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/run-length-encoding/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fc/8c/e0569424400fd47414d998ffd7278103431f.md)
+  - [`95f7a9d69c`](../../../locales/zh-TW/content/95/f7/a9d69cf2a39fd35160e0fe8f709e137dabf1.md)
 
 ### Satellite (衛星)
 
@@ -383,56 +499,77 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Say (說出來)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/say/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/32/51/c519acefd3c98f5ecf6edf4cb11db4290468.md)
+  - [`ad3d347782`](../../../locales/zh-TW/content/ad/3d/347782e2cbdd3e40cdabde2b31c5bc18fc41.md)
+  - [`fb4a6dfb98`](../../../locales/zh-TW/content/fb/4a/6dfb9885d9bd844f1afda81cdd2f52734f76.md)
+  - [`727b0186db`](../../../locales/zh-TW/content/72/7b/0186db47215c97477a750fbeb6c39184b4d1.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/say/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ab/d2/2851ef7557171c636e876d5c7d19495f8421.md)
 
 ### Scrabble Score (Scrabble 分數)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/scrabble-score/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/73/8f/928c5b64a1453fe44d29b22efbf90479500b.md)
+  - [`3f986c947b`](../../../locales/zh-TW/content/3f/98/6c947be8f1bfe35755abf23a285f421b2505.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/scrabble-score/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/88/21/f240ba979311248c51b5cad4ab93c6ac5df1.md)
 
 ### Secret Handshake (祕密握手)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
   - [`d2120b9bf2`](../../../locales/zh-TW/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+  - [`77136cf0f7`](../../../locales/zh-TW/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (序列)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/series/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fd/97/a6706a66b377147ae91d1495db35a1b291e8.md)
+  - [`e32cc38c67`](../../../locales/zh-TW/content/e3/2c/c38c6764ad49533961b6d6da67243b53b08d.md)
+  - [`3f9d371fa2`](../../../locales/zh-TW/content/3f/9d/371fa25f8bc3ae8210d5a4eaf2db2becc997.md)
 
 ### Sieve (篩法)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
   - [`71292e1782`](../../../locales/zh-TW/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+  - [`085c0a57d9`](../../../locales/zh-TW/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
+  - [`3adf1d551b`](../../../locales/zh-TW/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
+  - [`c3c0abeb84`](../../../locales/zh-TW/content/c3/c0/abeb84024491c5b8aef17c5db4f6804932b8.md)
+  - [`7228737a24`](../../../locales/zh-TW/content/72/28/737a2439b2a6a230d70e284a81411628d01d.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (簡易加密法)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
   - [`afd0b57da9`](../../../locales/zh-TW/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+  - [`475af61828`](../../../locales/zh-TW/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 
 ### Space Age (太空時代)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
+  - [`fe938cc09e`](../../../locales/zh-TW/content/fe/93/8cc09e11c1849b32719ef1ac955c7d7aebd3.md)
+  - [`405a6dfb46`](../../../locales/zh-TW/content/40/5a/6dfb46ba4c3e7a2f1f544ee0e4b587b278a6.md)
+  - [`19cca8bf98`](../../../locales/zh-TW/content/19/cc/a8bf9823969b3a52cf1ea7af8539aa22371d.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
 ### Spiral Matrix (螺旋矩陣)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/spiral-matrix/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/01/e8/a77f808ebf669389df96d5a86ae06cc23f69.md)
+  - [`ba99e12c73`](../../../locales/zh-TW/content/ba/99/e12c731bf4221eef18777ed67a6d134cd2b9.md)
+  - [`af412dd835`](../../../locales/zh-TW/content/af/41/2dd8351763e85e1aa5a22be6482f35e3647e.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/spiral-matrix/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/25/c7/eb595aa020e15f2317920415f225d0ba476f.md)
 
 ### Square Root (平方根)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/square-root/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/d2/58/b86876e35a1553677ed6a7cb068f27cf1aba.md)
+  - [`e9905e9d41`](../../../locales/zh-TW/content/e9/90/5e9d416b2698b2edf9b48ed466c615327ea0.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/square-root/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/1d/69/2934f280a866528bcb54cd3044d7e8a5eeeb.md)
 
 ### Sublist (子陣列)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sublist/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/82/28/edc6ce2f1aa9fd7171fa9d482b1fb5a50a62.md)
+  - [`7535931afa`](../../../locales/zh-TW/content/75/35/931afa8b796876e734263f4fe75dee811b09.md)
+  - [`45c3b96486`](../../../locales/zh-TW/content/45/c3/b9648631f06eca33050f351cdd14f7a7f45f.md)
 
 ### Sum of Multiples (倍數之和)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sum-of-multiples/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/d6/9f/890e9d6a7e8ef9fa58d43d76032f689b8ff0.md)
+  - [`7b7ec006e2`](../../../locales/zh-TW/content/7b/7e/c006e2cff2feb8f047f1e1b3651e61f34c55.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/sum-of-multiples/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/69/ca/beed5abccbe7441644c24d20e0c23af51a79.md)
 
 ### Swift Scheduling (快速排程)
@@ -443,18 +580,23 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Tournament (錦標賽)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/tournament/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e5/ca/237385f14c43e5e706eb234dc2b46b193797.md)
+  - [`8831dd195e`](../../../locales/zh-TW/content/88/31/dd195eb5d5380a14dbfa56ca9f3ddca78f38.md)
 
 ### Transpose (轉置)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/transpose/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/60/33/af745f45f5dcedcd87af4c3a6d692c2a0640.md)
+  - [`c0e1d14a54`](../../../locales/zh-TW/content/c0/e1/d14a54136b55d5b5cb38812c95a4ab510b96.md)
 
 ### Triangle (三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+  - [`ac39008726`](../../../locales/zh-TW/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
+  - [`0a9c68e3b0`](../../../locales/zh-TW/content/0a/9c/68e3b09a420ce304a9dbe387bb2a04b73f48.md)
 
 ### Twelve Days (十二天)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/twelve-days/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/83/bb/6e1926b68a987d8c4d600996261f49281067.md)
+  - [`c54cd95fcf`](../../../locales/zh-TW/content/c5/4c/d95fcf83d44fb18a5c6c3cb95d84cd4913f6.md)
 
 ### Two Bucket (兩個水桶)
 
@@ -463,7 +605,11 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Two Fer
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)
+  - [`37aa75297e`](../../../locales/zh-TW/content/37/aa/75297ea593a8ba8215ab2fa075cb87fb6dc9.md)
+  - [`a9bb4a3cd3`](../../../locales/zh-TW/content/a9/bb/4a3cd3c7a813a1ece4e6d9fbeba9f43b1e61.md)
+  - [`bdd72bde11`](../../../locales/zh-TW/content/bd/d7/2bde111ad97d06e7b5f1d23f20cc3fc2990c.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/two-fer/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/59/47/a2230bd8a36f4e653ca80f726386df06ccee.md)
+  - [`8c124394aa`](../../../locales/zh-TW/content/8c/12/4394aacf423f3aba704a131aadeec3a98d12.md)
 
 ### Variable Length Quantity (可變長度數量)
 
@@ -477,11 +623,94 @@ This page is generated from [the index](../../json/zh-TW/bash.json) by `scripts/
 ### Wordy (文字題)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/wordy/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/aa/fb/9ee54bf49aa33e99af41ba55cbe6f4e1a784.md)
+  - [`0b9e67b6ca`](../../../locales/zh-TW/content/0b/9e/67b6ca8742da9dd0170882319a1daeac1d8d.md)
+  - [`f65b05acf5`](../../../locales/zh-TW/content/f6/5b/05acf509cbda2cd7ff1728fe8b3ed86be7a6.md)
 
 ### Yacht (快艇骰子)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/yacht/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/51/9b/7a68b876e58fc845cccc10ae1d28519db33a.md)
+  - [`163ba3792c`](../../../locales/zh-TW/content/16/3b/a3792c49228a00c86c979cab9d63e64c201c.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/practice/yacht/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/5b/54/1f5625ce0d5916f9545a824de17a55d433f1.md)
+
+## Concept exercises
+
+### Bird Watcher (賞鳥者)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/6f/cd/9bb4ff9fa0b8b16f088f6b535d4fc0187d25.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/48/98/927f2a01d4fb9cd849ea1935d75a9657ce3d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/33/50/4a9711c85c60c9329053e77f3f8b8bb208d9.md)
+
+### Card Games (紙牌遊戲)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
+
+### Cars Assemble (汽車組裝)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ed/80/fedfe35bf135e6bd09c5e810d618373caee7.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/74/02/9ca1a6a5e2ea26637776c24e8df48656840f.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/8e/e6/4f3b0c86b9bc75812e7460837fa7622b6c60.md)
+
+### Elyses Enchantments (Elyse 的魔法道具)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fe/a2/5d24def8d9fc38b60a768ad5a49b675e3555.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/09/1e/f9313d4c1c1482d095e581c287a92bbbaf9f.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/57/fa/bbb1614642067df86591a9ec11b4cc094f9a.md)
+
+### Ghost Gobble Arcade Game (幽靈大啖街機遊戲)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4d/90/97d870c1ad1cb86e1d3af5fa73ce0db3b9f4.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/0f/e6/a7d532657ec16199f565e162dbeafd6e5272.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/37/f7/e4cc2af0fc1a81a6163b9398502230829523.md)
+
+### Inventory Management (庫存管理)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
+
+### Lighthouse Logbook (燈塔航海日誌)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/51/15/08f01cfba0f43e0fae1c5343992b097b5e9d.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/dd/b5/10fe276c48ef09dc5b0d5528b930b7a94b7e.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lighthouse-logbook/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/85/0b/e0ed7a054858e54aad1fc93db1be10ee1279.md)
+
+### Log Analyzer (日誌分析器)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/02/ea/b1643550e351edcbd28c1221ecef13a959c5.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/7b/3d/095c161783033f53c6ce7a66ecca367d9328.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/log-analyzer/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/a1/a8/11b2bb0bcdd69d2cb6af0ccfa7bebefae11c.md)
+
+### Lucian's Luscious Lasagna (盧西恩的美味千層麵)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f9/58/92a18de4c3bcb3576986178dabd694262817.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/91/b2/89ff253a15ff49c633bcd37b06f2381edac9.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/99/0e/ee2592090d669cf78bace7b772d8e04b678f.md)
+
+### Messy Downloads (凌亂的下載)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/36/d9/2147d38b73c75e678695b430749788f3ca54.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/23/da/5b4f41599471830b6e3e7df14758979f635a.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/5a/db/9b991594a73b0f3b227609bd338fe9d990c7.md)
+
+### Party Invitations (派對邀請)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/a9/7c/15e790c69897acaa5aa9f7370637ce63cf86.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/54/01/de298707f632bb65b27131dff385bb9c92c6.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/08/e8/f688ffe6fce79800a4db205b3850325f00f2.md)
+
+### Shopping (購物)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/bd/5e/fb3fb3da6c5c32b12a63bf80369beaac4cfa.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/b9/00/c0c09596c6a0014079d8770044e8eecfce39.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/e5/96/8df315a9d3dd80a0ac348526350d382e8582.md)
+
+### Vehicle Purchase (購買車輛)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/80/a7/0050b0f4719997b36b9b6b1e1c2f9ffffa10.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/6e/d7/b2dcc856603bab75a7818c584d4678772329.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/b0/51/d1451b7351a8c785c6807af76369ca17513c.md)
 
 ## Concepts
 
