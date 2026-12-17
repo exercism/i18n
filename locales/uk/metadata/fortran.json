@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "Відсотки - це цікаво",
   "exercise:cars-assemble:blurb": "Дізнайтеся про умовні конструкції, аналізуючи роботу складальної лінії.",
   "exercise:log-levels:blurb": "Вивчаємо рядки тексту (англ. string), обробляючи рядки з файлу журналу.",
-  "exercise:interest-is-interesting:blurb": "Вивчаємо цикли, обчислюючи, як зростає ощадний рахунок із відсотками."
+  "exercise:interest-is-interesting:blurb": "Вивчаємо цикли, обчислюючи, як зростає ощадний рахунок із відсотками.",
+  "exercise:squeaky-clean:name": "Бездоганно чисто",
+  "exercise:blackjack:name": "Блекджек",
+  "exercise:elyses-enchantments:name": "Чари Еліз",
+  "exercise:squeaky-clean:blurb": "Вивчаймо символи, виправляючи невдало названі ідентифікатори.",
+  "exercise:blackjack:blurb": "Дізнаймося про оператор select case, зігравши перший хід у грі в блекджек.",
+  "exercise:elyses-enchantments:blurb": "Дізнаймося про масиви, допомагаючи Еліз відпрацьовувати карткові трюки."
 }

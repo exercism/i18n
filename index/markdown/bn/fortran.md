@@ -265,6 +265,12 @@ This page is generated from [the index](../../json/bn/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/introduction.md)): [Latest](../../../locales/bn/content/58/22/bc3c462de19727f59d18e77ea3b18d55ab0c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/annalyns-infiltration/.docs/hints.md)): [Latest](../../../locales/bn/content/bd/6e/48bf290be7b0e6acfd84fe05e3d534c2f81e.md)
 
+### Blackjack (ব্ল্যাকজ্যাক)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/instructions.md)): [Latest](../../../locales/bn/content/cc/85/07ad4b8a865bfd2d10ec8a6cc0294b072cdb.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/introduction.md)): [Latest](../../../locales/bn/content/c9/8d/4fb471fd308affad7ffd4fe07eac75ba8f8d.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/bn/content/a9/bd/0f3f592c10f77cfc73be8251fbd9b868a195.md)
+
 ### Cars, Assemble! (গাড়ি, অ্যাসেম্বল!)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/bn/content/69/54/89cecaff4e71d661c65e5dc53ed392a1844b.md)
@@ -276,6 +282,12 @@ This page is generated from [the index](../../json/bn/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/instructions.md)): [Latest](../../../locales/bn/content/65/41/265b31e1dababe775f5fcbf3825df078e672.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/bn/content/6c/28/4b1036733684cf2efc4cb05e0411ddadfa9a.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/bn/content/67/ae/951713a5993ca621cf8ca39c8f0e02f8458c.md)
+
+### Elyse's Enchantments (এলিসের জাদু)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/bn/content/9b/22/95510a0d13919b2bbe5006f147d70f4dcb16.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/introduction.md)): [Latest](../../../locales/bn/content/ec/41/1d2a741dc11c9b22dfc7277374ed80b5d4b4.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/hints.md)): [Latest](../../../locales/bn/content/0b/18/f41d9c42b2a4ae702c35b5fc7e1972c2f1a5.md)
 
 ### Interest is Interesting (সুদ মজাদার)
 
@@ -294,6 +306,12 @@ This page is generated from [the index](../../json/bn/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/instructions.md)): [Latest](../../../locales/bn/content/a2/8b/a78bcd9bbc27eab53c0518ea98cdae6dd631.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/bn/content/ce/1e/0deb82fe0e0ddf2e3bbf35eadbf72ee4523c.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/bn/content/27/4e/73103bf2d16e8ec25389a74957ed871d856c.md)
+
+### Squeaky Clean (ঝকঝকে পরিষ্কার)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/instructions.md)): [Latest](../../../locales/bn/content/17/08/c243bfcde7a1e4631b541c4be20b302db14b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/introduction.md)): [Latest](../../../locales/bn/content/49/b9/8de3f4c2067c0894ec269767608131a92813.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/squeaky-clean/.docs/hints.md)): [Latest](../../../locales/bn/content/a8/51/25b03247930f47f8b9bb19a21ffec6ee1eb8.md)
 
 ## Concepts
 

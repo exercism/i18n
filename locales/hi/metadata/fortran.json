@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "ब्याज दिलचस्प है",
   "exercise:cars-assemble:blurb": "असेंबली लाइन के उत्पादन का विश्लेषण करके कंडीशनल के बारे में सीखिए।",
   "exercise:log-levels:blurb": "लॉग फाइल की लाइनों को प्रोसेस करके स्ट्रिंग के बारे में सीखिए।",
-  "exercise:interest-is-interesting:blurb": "ब्याज लगने पर बचत खाता कैसे बढ़ता है, यह समझकर लूप के बारे में सीखिए।"
+  "exercise:interest-is-interesting:blurb": "ब्याज लगने पर बचत खाता कैसे बढ़ता है, यह समझकर लूप के बारे में सीखिए।",
+  "exercise:squeaky-clean:name": "एकदम साफ़",
+  "exercise:blackjack:name": "ब्लैकजैक",
+  "exercise:elyses-enchantments:name": "एलीस के जादू",
+  "exercise:squeaky-clean:blurb": "गलत नाम वाले आइडेंटिफायर साफ करके अक्षरों के बारे में सीखिए।",
+  "exercise:blackjack:blurb": "ब्लैकजैक के खेल की पहली बारी खेलकर `select case` के बारे में सीखिए।",
+  "exercise:elyses-enchantments:blurb": "Elyse को उसके कार्ड के करतब का अभ्यास करने में मदद करके ऐरे के बारे में सीखिए।"
 }

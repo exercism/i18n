@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "Zinsen sind interessant",
   "exercise:cars-assemble:blurb": "Lerne bedingte Anweisungen kennen, indem du die Produktion am Fließband analysierst.",
   "exercise:log-levels:blurb": "Lerne etwas über Strings, indem du Zeilen aus einer Logdatei verarbeitest.",
-  "exercise:interest-is-interesting:blurb": "Lerne etwas über Schleifen, indem du berechnest, wie ein Sparkonto mit Zinsen wächst."
+  "exercise:interest-is-interesting:blurb": "Lerne etwas über Schleifen, indem du berechnest, wie ein Sparkonto mit Zinsen wächst.",
+  "exercise:squeaky-clean:name": "Blitzsauber",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Elyses Verzauberungen",
+  "exercise:squeaky-clean:blurb": "Lerne Zeichen kennen, indem du schlecht benannte Bezeichner bereinigst.",
+  "exercise:blackjack:blurb": "Lerne select case kennen, indem du den ersten Zug einer Runde Blackjack spielst.",
+  "exercise:elyses-enchantments:blurb": "Lerne Arrays kennen, indem du Elyse beim Üben ihrer Kartentricks hilfst."
 }

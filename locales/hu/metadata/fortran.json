@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "A kamat érdekes",
   "exercise:cars-assemble:blurb": "Ismerd meg a feltételes elágazásokat egy futószalag termelésének elemzésével.",
   "exercise:log-levels:blurb": "Ismerd meg a stringeket egy naplófájl sorainak feldolgozásával.",
-  "exercise:interest-is-interesting:blurb": "Ismerd meg a ciklusokat úgy, hogy kiszámolod, hogyan gyarapszik egy megtakarítási számla a kamatok révén."
+  "exercise:interest-is-interesting:blurb": "Ismerd meg a ciklusokat úgy, hogy kiszámolod, hogyan gyarapszik egy megtakarítási számla a kamatok révén.",
+  "exercise:squeaky-clean:name": "Patyolat tiszta",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Elyse varázslatai",
+  "exercise:squeaky-clean:blurb": "Ismerd meg a karaktereket rosszul elnevezett azonosítók rendbetételével.",
+  "exercise:blackjack:blurb": "Ismerd meg a select case szerkezetet úgy, hogy lejátszod egy blackjack-játszma első körét.",
+  "exercise:elyses-enchantments:blurb": "Segíts Elyse-nek kártyatrükkjei gyakorlásában, és közben ismerd meg a tömböket."
 }

@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "L'intérêt est intéressant",
   "exercise:cars-assemble:blurb": "Découvre les conditions en analysant la production d’une chaîne de montage.",
   "exercise:log-levels:blurb": "Découvre les _strings_ en traitant les lignes d'un fichier de logs.",
-  "exercise:interest-is-interesting:blurb": "Découvre les boucles en calculant comment un compte d'épargne augmente avec les intérêts."
+  "exercise:interest-is-interesting:blurb": "Découvre les boucles en calculant comment un compte d'épargne augmente avec les intérêts.",
+  "exercise:squeaky-clean:name": "Propre comme un sou neuf",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Les enchantements d'Elyse",
+  "exercise:squeaky-clean:blurb": "Découvre les caractères en nettoyant des identifiants mal nommés.",
+  "exercise:blackjack:blurb": "Découvre l'instruction `select case` en jouant le premier tour d'une partie de blackjack.",
+  "exercise:elyses-enchantments:blurb": "Découvre les tableaux en aidant Elyse à s'entraîner à ses tours de cartes."
 }

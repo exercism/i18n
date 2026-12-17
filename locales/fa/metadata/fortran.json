@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "بهره جالب است",
   "exercise:cars-assemble:blurb": "با تحلیل تولید یک خط مونتاژ، با دستورهای شرطی آشنا شوید.",
   "exercise:log-levels:blurb": "با پردازش خطوط یک فایل لاگ، درباره‌ی رشته‌ها یاد بگیرید.",
-  "exercise:interest-is-interesting:blurb": "با محاسبه‌ی رشد یک حساب پس‌انداز در اثر سود، درباره‌ی حلقه‌ها یاد بگیرید."
+  "exercise:interest-is-interesting:blurb": "با محاسبه‌ی رشد یک حساب پس‌انداز در اثر سود، درباره‌ی حلقه‌ها یاد بگیرید.",
+  "exercise:squeaky-clean:name": "تمیز و برق‌زده",
+  "exercise:blackjack:name": "بلک‌جک",
+  "exercise:elyses-enchantments:name": "افسون‌های الیز",
+  "exercise:squeaky-clean:blurb": "با پاک‌سازی شناسه‌هایی با اسم‌های نامناسب، با نویسه‌ها آشنا شوید.",
+  "exercise:blackjack:blurb": "با انجام دادن اولین دست از بازی بلک‌جک، درباره‌ی «select case» یاد بگیرید.",
+  "exercise:elyses-enchantments:blurb": "به الیز کمک کنید شعبده‌بازی‌های کارتی‌اش را تمرین کند و در این مسیر درباره‌ی «آرایه» یاد بگیرید."
 }

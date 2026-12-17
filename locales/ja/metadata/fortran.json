@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "利息は面白い",
   "exercise:cars-assemble:blurb": "組み立てラインの生産を分析しながら、条件分岐について学びましょう。",
   "exercise:log-levels:blurb": "ログファイルの行を処理しながら、文字列について学びましょう。",
-  "exercise:interest-is-interesting:blurb": "預金口座が利息によってどのように増えていくかを計算しながら、ループについて学びましょう。"
+  "exercise:interest-is-interesting:blurb": "預金口座が利息によってどのように増えていくかを計算しながら、ループについて学びましょう。",
+  "exercise:squeaky-clean:name": "ピカピカ",
+  "exercise:blackjack:name": "ブラックジャック",
+  "exercise:elyses-enchantments:name": "Elyseの魔法",
+  "exercise:squeaky-clean:blurb": "不適切な名前の識別子を整理しながら、文字について学びましょう。",
+  "exercise:blackjack:blurb": "ブラックジャックの最初のターンをプレイしながら、`select case`について学びましょう。",
+  "exercise:elyses-enchantments:blurb": "エリーズのカードトリックの練習を手伝いながら、配列について学びましょう。"
 }

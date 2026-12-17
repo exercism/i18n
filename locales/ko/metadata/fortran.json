@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "이자는 흥미로워요",
   "exercise:cars-assemble:blurb": "조립 라인의 생산 과정을 분석하면서 조건문에 대해 배워요.",
   "exercise:log-levels:blurb": "로그 파일의 줄을 처리하면서 문자열에 대해 배워요.",
-  "exercise:interest-is-interesting:blurb": "이자로 저축 계좌가 어떻게 불어나는지 계산하면서 루프에 대해 배워요."
+  "exercise:interest-is-interesting:blurb": "이자로 저축 계좌가 어떻게 불어나는지 계산하면서 루프에 대해 배워요.",
+  "exercise:squeaky-clean:name": "반짝반짝 깨끗이",
+  "exercise:blackjack:name": "블랙잭",
+  "exercise:elyses-enchantments:name": "Elyse의 마법",
+  "exercise:squeaky-clean:blurb": "엉망인 식별자 이름을 정리하면서 문자를 배워요.",
+  "exercise:blackjack:blurb": "블랙잭 게임의 첫 턴을 플레이하면서 select case에 대해 배워요.",
+  "exercise:elyses-enchantments:blurb": "Elyse의 카드 마술 연습을 도와주면서 배열에 대해 배워요."
 }

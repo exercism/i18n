@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "সুদ মজাদার",
   "exercise:cars-assemble:blurb": "অ্যাসেম্বলি লাইনের উৎপাদন বিশ্লেষণ করে শর্ত সম্পর্কে জানুন।",
   "exercise:log-levels:blurb": "একটি লগ ফাইলের লাইন প্রসেস করে স্ট্রিং সম্পর্কে শিখুন।",
-  "exercise:interest-is-interesting:blurb": "সুদের সাথে একটি সঞ্চয়ী হিসাব কীভাবে বাড়ে তা বের করে লুপ সম্পর্কে শিখুন।"
+  "exercise:interest-is-interesting:blurb": "সুদের সাথে একটি সঞ্চয়ী হিসাব কীভাবে বাড়ে তা বের করে লুপ সম্পর্কে শিখুন।",
+  "exercise:squeaky-clean:name": "ঝকঝকে পরিষ্কার",
+  "exercise:blackjack:name": "ব্ল্যাকজ্যাক",
+  "exercise:elyses-enchantments:name": "এলিসের জাদু",
+  "exercise:squeaky-clean:blurb": "খারাপভাবে নামকরণ করা আইডেন্টিফায়ার পরিষ্কার করে ক্যারেক্টার সম্পর্কে জানুন।",
+  "exercise:blackjack:blurb": "Blackjack গেমের প্রথম পালা খেলে select case সম্পর্কে জানুন।",
+  "exercise:elyses-enchantments:blurb": "এলিসকে তাসের কৌশল অনুশীলন করতে সাহায্য করার মাধ্যমে অ্যারে সম্পর্কে জানুন।"
 }

@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "利息真有趣",
   "exercise:cars-assemble:blurb": "透過分析裝配線的生產過程來認識條件判斷。",
   "exercise:log-levels:blurb": "透過處理日誌檔案中的每一行，認識字串。",
-  "exercise:interest-is-interesting:blurb": "透過計算儲蓄帳戶如何隨著利息成長，認識迴圈。"
+  "exercise:interest-is-interesting:blurb": "透過計算儲蓄帳戶如何隨著利息成長，認識迴圈。",
+  "exercise:squeaky-clean:name": "一乾二淨",
+  "exercise:blackjack:name": "二十一點",
+  "exercise:elyses-enchantments:name": "伊莉絲的魔法",
+  "exercise:squeaky-clean:blurb": "透過清理命名不當的識別字，學習字元。",
+  "exercise:blackjack:blurb": "實際玩二十一點的第一回合，從中學習 select case 的用法。",
+  "exercise:elyses-enchantments:blurb": "幫助 Elyse 練習她的紙牌魔術，從中學習陣列。"
 }

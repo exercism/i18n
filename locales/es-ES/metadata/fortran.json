@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "El interés es interesante",
   "exercise:cars-assemble:blurb": "Aprende sobre los condicionales analizando la producción de una cadena de montaje.",
   "exercise:log-levels:blurb": "Aprende sobre los strings procesando las líneas de un fichero de registro.",
-  "exercise:interest-is-interesting:blurb": "Aprende sobre los bucles calculando cómo crece una cuenta de ahorros con los intereses."
+  "exercise:interest-is-interesting:blurb": "Aprende sobre los bucles calculando cómo crece una cuenta de ahorros con los intereses.",
+  "exercise:squeaky-clean:name": "Impecable",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Los encantamientos de Elyse",
+  "exercise:squeaky-clean:blurb": "Aprende sobre los caracteres limpiando identificadores con nombres incorrectos.",
+  "exercise:blackjack:blurb": "Aprende a usar select case jugando el primer turno de una partida de Blackjack.",
+  "exercise:elyses-enchantments:blurb": "Aprende sobre los arrays ayudando a Elyse a practicar sus trucos de cartas."
 }

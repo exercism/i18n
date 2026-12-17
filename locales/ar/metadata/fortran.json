@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "الفائدة مثيرة للاهتمام",
   "exercise:cars-assemble:blurb": "تعرّف على الجمل الشرطية من خلال تحليل إنتاج خط تجميع.",
   "exercise:log-levels:blurb": "تعلّم التعامل مع السلاسل النصية من خلال معالجة أسطر ملف سجل.",
-  "exercise:interest-is-interesting:blurb": "تعلّم الحلقات من خلال حساب كيفية نمو حساب التوفير بفائدة."
+  "exercise:interest-is-interesting:blurb": "تعلّم الحلقات من خلال حساب كيفية نمو حساب التوفير بفائدة.",
+  "exercise:squeaky-clean:name": "نظيف تمامًا",
+  "exercise:blackjack:name": "بلاك جاك",
+  "exercise:elyses-enchantments:name": "تعويذات إليز",
+  "exercise:squeaky-clean:blurb": "تعرّف على المحارف من خلال تنظيف المعرّفات سيئة التسمية.",
+  "exercise:blackjack:blurb": "تعرّف على `select case` من خلال لعب الجولة الأولى من لعبة بلاك جاك.",
+  "exercise:elyses-enchantments:blurb": "تعرّف على المصفوفات من خلال مساعدة إليز على التمرن على حيلها بالبطاقات."
 }

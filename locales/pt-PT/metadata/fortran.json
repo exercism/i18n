@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "Os juros são interessantes",
   "exercise:cars-assemble:blurb": "Aprende sobre condicionais ao analisar a produção de uma linha de montagem.",
   "exercise:log-levels:blurb": "Aprende sobre strings ao processar linhas de um ficheiro de registo.",
-  "exercise:interest-is-interesting:blurb": "Aprende sobre ciclos ao calcular como cresce uma conta poupança com juros."
+  "exercise:interest-is-interesting:blurb": "Aprende sobre ciclos ao calcular como cresce uma conta poupança com juros.",
+  "exercise:squeaky-clean:name": "Limpinho",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Os encantamentos da Elyse",
+  "exercise:squeaky-clean:blurb": "Aprende sobre carateres limpando identificadores com nomes mal escolhidos.",
+  "exercise:blackjack:blurb": "Aprende a usar o select case ao jogar o primeiro turno de um jogo de Blackjack.",
+  "exercise:elyses-enchantments:blurb": "Aprende sobre arrays ao ajudar a Elyse a praticar os truques de cartas dela."
 }

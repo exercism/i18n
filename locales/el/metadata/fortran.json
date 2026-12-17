@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "Ο τόκος έχει ενδιαφέρον",
   "exercise:cars-assemble:blurb": "Μάθε για τις συνθήκες αναλύοντας την παραγωγή μιας γραμμής συναρμολόγησης.",
   "exercise:log-levels:blurb": "Μάθε για τις συμβολοσειρές επεξεργαζόμενος γραμμές από ένα αρχείο καταγραφής.",
-  "exercise:interest-is-interesting:blurb": "Μάθε για τους βρόχους υπολογίζοντας πώς αυξάνεται ένας λογαριασμός ταμιευτηρίου με τόκο."
+  "exercise:interest-is-interesting:blurb": "Μάθε για τους βρόχους υπολογίζοντας πώς αυξάνεται ένας λογαριασμός ταμιευτηρίου με τόκο.",
+  "exercise:squeaky-clean:name": "Πεντακάθαρος",
+  "exercise:blackjack:name": "Blackjack",
+  "exercise:elyses-enchantments:name": "Τα μαγικά της Elyse",
+  "exercise:squeaky-clean:blurb": "Μάθε για τους χαρακτήρες καθαρίζοντας κακώς ονομασμένους αναγνωριστικούς.",
+  "exercise:blackjack:blurb": "Μάθε για το select case παίζοντας τον πρώτο γύρο ενός παιχνιδιού Blackjack.",
+  "exercise:elyses-enchantments:blurb": "Μάθε για τους πίνακες βοηθώντας την Elyse να εξασκηθεί στα κόλπα με τις κάρτες της."
 }

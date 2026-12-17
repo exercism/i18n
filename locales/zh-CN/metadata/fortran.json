@@ -223,5 +223,11 @@
   "exercise:interest-is-interesting:name": "利息很有趣",
   "exercise:cars-assemble:blurb": "通过分析装配线的生产情况，了解条件判断。",
   "exercise:log-levels:blurb": "通过处理日志文件中的行来学习字符串。",
-  "exercise:interest-is-interesting:blurb": "通过计算储蓄账户如何随利息增长来学习循环。"
+  "exercise:interest-is-interesting:blurb": "通过计算储蓄账户如何随利息增长来学习循环。",
+  "exercise:squeaky-clean:name": "一尘不染",
+  "exercise:blackjack:name": "二十一点",
+  "exercise:elyses-enchantments:name": "Elyse 的魔法",
+  "exercise:squeaky-clean:blurb": "通过清理命名糟糕的标识符，学习字符。",
+  "exercise:blackjack:blurb": "通过玩一局二十一点的第一回合，学习`select case`。",
+  "exercise:elyses-enchantments:blurb": "帮助 Elyse 练习她的纸牌魔术，学习数组。"
 }
