@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "استاد لازانیا",
   "exercise:bird-watcher:name": "پرنده‌نگر",
   "exercise:lasagna-master:blurb": "لایه‌ها، مواد اولیه و بخش‌های یک لازانیا را برنامه‌ریزی کنید و با «زیربرنامه» آشنا شوید.",
-  "exercise:bird-watcher:blurb": "تعداد پرنده‌هایی را که به باغ شما سر می‌زنند پیگیری کنید و با عملیات آرایه آشنا شوید."
+  "exercise:bird-watcher:blurb": "تعداد پرنده‌هایی را که به باغ شما سر می‌زنند پیگیری کنید و با عملیات آرایه آشنا شوید.",
+  "exercise:pipers-pie:name": "پای پایپر",
+  "exercise:secrets:name": "رازها",
+  "exercise:tracking-turntable:name": "میز گردان ردیاب",
+  "exercise:secrets:blurb": "با رمزگشایی یک پیام محرمانه، با عملیات بیتی آشنا شوید.",
+  "exercise:pipers-pie:blurb": "برای آشنایی با «بازگشت»، به Piper در محاسبه‌ی π برای پای بی‌نقصش کمک کنید.",
+  "exercise:tracking-turntable:blurb": "برای آشنایی با «اعداد مختلط»، سوزن صفحه‌گردان را بین ترک‌ها جابه‌جا کنید."
 }

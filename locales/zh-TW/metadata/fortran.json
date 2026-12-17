@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "千層麵大師",
   "exercise:bird-watcher:name": "賞鳥者",
   "exercise:lasagna-master:blurb": "透過規劃千層麵的層數、食材與份量，學習副程式的用法。",
-  "exercise:bird-watcher:blurb": "透過記錄有多少鳥兒造訪你的花園，學習陣列的操作。"
+  "exercise:bird-watcher:blurb": "透過記錄有多少鳥兒造訪你的花園，學習陣列的操作。",
+  "exercise:pipers-pie:name": "Piper 的派",
+  "exercise:secrets:name": "祕密",
+  "exercise:tracking-turntable:name": "追蹤轉盤",
+  "exercise:secrets:blurb": "透過解密一則秘密訊息，學習位元運算。",
+  "exercise:pipers-pie:blurb": "幫 Piper 計算她完美派所需的 π，從中學習遞迴。",
+  "exercise:tracking-turntable:blurb": "透過把唱盤的唱針移到不同曲目之間，學習複數。"
 }

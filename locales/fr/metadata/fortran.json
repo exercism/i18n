@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Maître de la lasagne",
   "exercise:bird-watcher:name": "Observateur d'oiseaux",
   "exercise:lasagna-master:blurb": "Apprends à utiliser les sous-programmes en planifiant les couches, les ingrédients et les portions d'une lasagne.",
-  "exercise:bird-watcher:blurb": "Apprends les opérations sur les tableaux en comptant les oiseaux qui visitent ton jardin."
+  "exercise:bird-watcher:blurb": "Apprends les opérations sur les tableaux en comptant les oiseaux qui visitent ton jardin.",
+  "exercise:pipers-pie:name": "La tarte de Piper",
+  "exercise:secrets:name": "Secrets",
+  "exercise:tracking-turntable:name": "Platine de suivi",
+  "exercise:secrets:blurb": "Découvre les opérations bit à bit en déchiffrant un message secret.",
+  "exercise:pipers-pie:blurb": "Découvre la récursivité en aidant Piper à calculer π pour sa tarte parfaite.",
+  "exercise:tracking-turntable:blurb": "Découvre les nombres complexes en déplaçant l'aiguille d'une platine entre les pistes."
 }

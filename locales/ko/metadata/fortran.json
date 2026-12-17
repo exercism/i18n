@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "라자냐 마스터",
   "exercise:bird-watcher:name": "새 관찰자",
   "exercise:lasagna-master:blurb": "라자냐의 층과 재료, 분량을 계획하면서 서브루틴을 배워요.",
-  "exercise:bird-watcher:blurb": "정원에 찾아오는 새가 몇 마리인지 세면서 배열 연산을 배워요."
+  "exercise:bird-watcher:blurb": "정원에 찾아오는 새가 몇 마리인지 세면서 배열 연산을 배워요.",
+  "exercise:pipers-pie:name": "Piper의 파이",
+  "exercise:secrets:name": "비밀",
+  "exercise:tracking-turntable:name": "턴테이블 추적",
+  "exercise:secrets:blurb": "비밀 메시지를 해독하면서 비트 연산을 배워요.",
+  "exercise:pipers-pie:blurb": "완벽한 파이를 만들기 위해 π를 계산하는 파이퍼를 도우면서 재귀에 대해 배워요.",
+  "exercise:tracking-turntable:blurb": "턴테이블의 바늘을 트랙 사이로 옮기면서 복소수에 대해 배워요."
 }

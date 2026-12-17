@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "千层面大师",
   "exercise:bird-watcher:name": "观鸟者",
   "exercise:lasagna-master:blurb": "通过规划千层面的层数、食材和份数，学习子程序。",
-  "exercise:bird-watcher:blurb": "通过记录来访你花园的鸟的数量，学习数组操作。"
+  "exercise:bird-watcher:blurb": "通过记录来访你花园的鸟的数量，学习数组操作。",
+  "exercise:pipers-pie:name": "派珀的馅饼",
+  "exercise:secrets:name": "秘密",
+  "exercise:tracking-turntable:name": "追踪转盘",
+  "exercise:secrets:blurb": "通过解密一条秘密消息，学习位运算。",
+  "exercise:pipers-pie:blurb": "帮 Piper 为她的完美馅饼算出 π，以此学习递归。",
+  "exercise:tracking-turntable:blurb": "通过拨动唱机的唱针切换音轨，学习复数。"
 }

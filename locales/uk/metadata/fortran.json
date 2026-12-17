@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Майстер лазаньї",
   "exercise:bird-watcher:name": "Спостерігач за птахами",
   "exercise:lasagna-master:blurb": "Вивчаємо підпрограми: плануємо шари, інгредієнти та порції лазаньї.",
-  "exercise:bird-watcher:blurb": "Вивчаємо операції з масивами, відстежуючи, скільки птахів відвідує наш сад."
+  "exercise:bird-watcher:blurb": "Вивчаємо операції з масивами, відстежуючи, скільки птахів відвідує наш сад.",
+  "exercise:pipers-pie:name": "Пиріг Пайпер",
+  "exercise:secrets:name": "Секрети",
+  "exercise:tracking-turntable:name": "Відстеження на поворотному колі",
+  "exercise:secrets:blurb": "Вивчаймо побітові операції, розшифровуючи секретне повідомлення.",
+  "exercise:pipers-pie:blurb": "Дізнайтеся про рекурсію, допомагаючи Пайпер обчислювати π для її ідеального пирога.",
+  "exercise:tracking-turntable:blurb": "Дізнайтеся про комплексні числа, пересуваючи голку програвача між доріжками."
 }

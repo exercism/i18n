@@ -233,5 +233,11 @@
   "exercise:lasagna-master:name": "Lasagne-Meister",
   "exercise:bird-watcher:name": "Vogelbeobachter",
   "exercise:lasagna-master:blurb": "Lerne Unterprogramme kennen, indem du die Schichten, Zutaten und Portionen einer Lasagne planst.",
-  "exercise:bird-watcher:blurb": "Lerne Array-Operationen kennen, indem du den Überblick behältst, wie viele Vögel deinen Garten besuchen."
+  "exercise:bird-watcher:blurb": "Lerne Array-Operationen kennen, indem du den Überblick behältst, wie viele Vögel deinen Garten besuchen.",
+  "exercise:pipers-pie:name": "Pipers Pastete",
+  "exercise:secrets:name": "Geheimnisse",
+  "exercise:tracking-turntable:name": "Drehscheiben-Tracking",
+  "exercise:secrets:blurb": "Lerne bitweise Operationen kennen, indem du eine geheime Nachricht entschlüsselst.",
+  "exercise:pipers-pie:blurb": "Lerne etwas über Rekursion, indem du Piper hilfst, π für ihren perfekten Kuchen zu berechnen.",
+  "exercise:tracking-turntable:blurb": "Lerne etwas über komplexe Zahlen, indem du die Nadel eines Plattenspielers zwischen den Titeln bewegst."
 }
