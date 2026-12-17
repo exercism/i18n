@@ -689,6 +689,7 @@
     "components/forum/composer/composer-target.ts:heading.edit": "f4f517e40c8717ba2bac0fe9633e849a17ed1ead",
     "components/forum/composer/composer-target.ts:heading.newThread": "432297a84fbcd406220c9d43c2dd0ffc9019186c",
     "components/forum/composer/composer-target.ts:heading.reply": "ff6eeb8004218fe484834777c71899e43c9937a1",
+    "components/forum/composer/composer-target.ts:heading.replyToThread": "252f975bbd890bec0e5b349d91fccf32ea49685b",
     "components/forum/composer/composer-target.ts:problems.emptyEdit": "668141ed5d107804f8c6f9eb9911d3ce81bc8e45",
     "components/forum/composer/composer-target.ts:problems.emptyPost": "8107beeb6adbb949a2e0575fe40930fa6b8f849b",
     "components/forum/composer/composer-target.ts:problems.loggedOut": "0479ffbd827be87fb6338966703076a7da3833f6",

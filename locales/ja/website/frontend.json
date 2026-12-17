@@ -2773,7 +2773,8 @@
     "problems.stillUploading": "画像のアップロードが完了するまでお待ちください。",
     "problems.loggedOut": "ログアウトされています。投稿をコピーしてから、ログインしてやり直してください。",
     "problems.publishFailed": "投稿を公開できませんでした。内容は残っているので、もう一度お試しください。",
-    "problems.saveFailed": "変更を保存できませんでした。内容は残っているので、もう一度お試しください。"
+    "problems.saveFailed": "変更を保存できませんでした。内容は残っているので、もう一度お試しください。",
+    "heading.replyToThread": "このスレッドに返信"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "キャンセル",

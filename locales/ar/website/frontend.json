@@ -3128,7 +3128,8 @@
     "problems.stillUploading": "انتظر حتى يكتمل رفع صورك.",
     "problems.loggedOut": "تم تسجيل خروجك. انسخ منشورك، ثم سجّل الدخول وحاول مرة أخرى.",
     "problems.publishFailed": "لم نتمكن من نشر منشورك. ما زال هنا، لذا يُرجى المحاولة مرة أخرى.",
-    "problems.saveFailed": "لم نتمكن من حفظ تغييراتك. ما زالت هنا، لذا يُرجى المحاولة مرة أخرى."
+    "problems.saveFailed": "لم نتمكن من حفظ تغييراتك. ما زالت هنا، لذا يُرجى المحاولة مرة أخرى.",
+    "heading.replyToThread": "الرد على هذا الموضوع"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "إلغاء",

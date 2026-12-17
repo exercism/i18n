@@ -2844,7 +2844,8 @@
     "problems.stillUploading": "Warte, bis deine Bilder fertig hochgeladen sind.",
     "problems.loggedOut": "Du wurdest abgemeldet. Kopiere deinen Beitrag, melde dich an und versuche es noch einmal.",
     "problems.publishFailed": "Wir konnten deinen Beitrag nicht veröffentlichen. Er ist noch da, versuche es bitte noch einmal.",
-    "problems.saveFailed": "Wir konnten deine Änderungen nicht speichern. Sie sind noch da, versuche es bitte noch einmal."
+    "problems.saveFailed": "Wir konnten deine Änderungen nicht speichern. Sie sind noch da, versuche es bitte noch einmal.",
+    "heading.replyToThread": "Auf diesen Thread antworten"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Abbrechen",

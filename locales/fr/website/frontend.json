@@ -2923,7 +2923,8 @@
     "problems.stillUploading": "Attends que tes images soient entièrement téléversées.",
     "problems.loggedOut": "Tu as été déconnecté. Copie ton message, puis reconnecte-toi et réessaie.",
     "problems.publishFailed": "Impossible de publier ton message. Il est toujours là, alors réessaie.",
-    "problems.saveFailed": "Impossible d'enregistrer tes modifications. Elles sont toujours là, alors réessaie."
+    "problems.saveFailed": "Impossible d'enregistrer tes modifications. Elles sont toujours là, alors réessaie.",
+    "heading.replyToThread": "Répondre à ce fil de discussion"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Annuler",

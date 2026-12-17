@@ -2915,7 +2915,8 @@
     "problems.stillUploading": "Espera a que tus imágenes terminen de subirse.",
     "problems.loggedOut": "Se cerró tu sesión. Copia tu publicación, luego inicia sesión y vuelve a intentarlo.",
     "problems.publishFailed": "No pudimos publicar tu publicación. Tu publicación sigue aquí, así que inténtalo de nuevo.",
-    "problems.saveFailed": "No pudimos guardar tus cambios. Siguen aquí, así que inténtalo de nuevo."
+    "problems.saveFailed": "No pudimos guardar tus cambios. Siguen aquí, así que inténtalo de nuevo.",
+    "heading.replyToThread": "Responder a este hilo"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Cancelar",

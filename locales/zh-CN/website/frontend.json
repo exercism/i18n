@@ -2773,7 +2773,8 @@
     "problems.stillUploading": "请等待图片上传完成。",
     "problems.loggedOut": "你已退出登录。请复制你的帖子，然后重新登录再试一次。",
     "problems.publishFailed": "我们无法发布你的帖子。内容仍在这里，请重试。",
-    "problems.saveFailed": "我们无法保存你的更改。内容仍在这里，请重试。"
+    "problems.saveFailed": "我们无法保存你的更改。内容仍在这里，请重试。",
+    "heading.replyToThread": "回复这个帖子"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "取消",

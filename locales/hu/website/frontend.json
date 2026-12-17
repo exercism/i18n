@@ -2863,7 +2863,8 @@
     "problems.stillUploading": "Várd meg, amíg a képek feltöltődnek.",
     "problems.loggedOut": "Kijelentkeztél. Másold ki a hozzászólásod, jelentkezz be, és próbáld újra.",
     "problems.publishFailed": "Nem sikerült közzétennünk a hozzászólásod. Még mindig itt van, ezért próbáld újra.",
-    "problems.saveFailed": "Nem sikerült elmentenünk a módosításaid. Még mindig itt vannak, ezért próbáld újra."
+    "problems.saveFailed": "Nem sikerült elmentenünk a módosításaid. Még mindig itt vannak, ezért próbáld újra.",
+    "heading.replyToThread": "Válasz a témában"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Mégse",

@@ -2773,7 +2773,8 @@
     "problems.stillUploading": "請等圖片上傳完成。",
     "problems.loggedOut": "你已被登出。請複製你的貼文，然後登入並再試一次。",
     "problems.publishFailed": "我們無法發佈你的貼文。內容還在這裡，請再試一次。",
-    "problems.saveFailed": "我們無法儲存你的變更。內容還在這裡，請再試一次。"
+    "problems.saveFailed": "我們無法儲存你的變更。內容還在這裡，請再試一次。",
+    "heading.replyToThread": "回覆這個討論串"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "取消",

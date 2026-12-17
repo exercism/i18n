@@ -2915,7 +2915,8 @@
     "problems.stillUploading": "Aspetta che le immagini finiscano di caricarsi.",
     "problems.loggedOut": "Sei stato disconnesso. Copia il tuo post, poi accedi di nuovo e riprova.",
     "problems.publishFailed": "Non siamo riusciti a pubblicare il tuo post. È ancora qui, quindi riprova.",
-    "problems.saveFailed": "Non siamo riusciti a salvare le modifiche. Sono ancora qui, quindi riprova."
+    "problems.saveFailed": "Non siamo riusciti a salvare le modifiche. Sono ancora qui, quindi riprova.",
+    "heading.replyToThread": "Rispondi a questa discussione"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Annulla",

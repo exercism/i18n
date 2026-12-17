@@ -2925,7 +2925,8 @@
     "problems.stillUploading": "Aguarde o envio das suas imagens terminar.",
     "problems.loggedOut": "Você foi desconectado. Copie seu post, faça login e tente novamente.",
     "problems.publishFailed": "Não conseguimos publicar seu post. Ele continua aqui, então tente novamente.",
-    "problems.saveFailed": "Não conseguimos salvar suas alterações. Elas continuam aqui, então tente novamente."
+    "problems.saveFailed": "Não conseguimos salvar suas alterações. Elas continuam aqui, então tente novamente.",
+    "heading.replyToThread": "Responder a este tópico"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "Cancelar",

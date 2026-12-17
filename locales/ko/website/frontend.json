@@ -2773,7 +2773,8 @@
     "problems.stillUploading": "이미지 업로드가 끝날 때까지 기다려 주세요.",
     "problems.loggedOut": "로그아웃되었어요. 게시물을 복사한 뒤 다시 로그인하고 시도해 주세요.",
     "problems.publishFailed": "게시물을 게시하지 못했어요. 게시물은 그대로 남아 있으니 다시 시도해 주세요.",
-    "problems.saveFailed": "변경사항을 저장하지 못했어요. 변경사항은 그대로 남아 있으니 다시 시도해 주세요."
+    "problems.saveFailed": "변경사항을 저장하지 못했어요. 변경사항은 그대로 남아 있으니 다시 시도해 주세요.",
+    "heading.replyToThread": "이 스레드에 답글 달기"
   },
   "components/forum/composer/Composer.tsx": {
     "cancel": "취소",
