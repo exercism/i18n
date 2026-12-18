@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Ismerd meg a tömbmaszkokat, miközben Elyse kártyapaklijainak elemzésében segítesz.",
   "exercise:robot-revolution:blurb": "Ismerd meg a lineáris algebrát egy robot tájolásával, forgatásával és mozgatásával.",
   "exercise:hyperia-forex:name": "Hyperia Forex",
-  "exercise:hyperia-forex:blurb": "Tanuld meg az operátor-túlterhelést úgy, hogy egy második valutát vezetsz be Hyperia bankjába."
+  "exercise:hyperia-forex:blurb": "Tanuld meg az operátor-túlterhelést úgy, hogy egy második valutát vezetsz be Hyperia bankjába.",
+  "exercise:hyperinflation-hits-hyperia:name": "A hiperinfláció eléri Hyperiát",
+  "exercise:captains-log:name": "Kapitányi napló",
+  "exercise:hyperinflation-hits-hyperia:blurb": "Ismerd meg a kind fogalmát, miközben lépést tartasz a hiperinflációval Hyperia központi bankjában.",
+  "exercise:captains-log:blurb": "Ismerd meg a véletlenszerűséget azzal, hogy véletlenszerű adatokat generálsz a kapitány naplójába."
 }

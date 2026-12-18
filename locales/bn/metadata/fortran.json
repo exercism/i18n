@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Elyse-কে তার কার্ডের স্তূপ বিশ্লেষণ করতে সাহায্য করে অ্যারে মাস্ক সম্পর্কে জানুন।",
   "exercise:robot-revolution:blurb": "রোবটের দিক নির্ধারণ, ঘোরানো ও সরানোর মাধ্যমে রৈখিক বীজগণিত সম্পর্কে জানুন।",
   "exercise:hyperia-forex:name": "হাইপেরিয়া ফরেক্স",
-  "exercise:hyperia-forex:blurb": "হাইপেরিয়ার ব্যাংকে একটি দ্বিতীয় মুদ্রা যোগ করে অপারেটর ওভারলোডিং সম্পর্কে জানুন।"
+  "exercise:hyperia-forex:blurb": "হাইপেরিয়ার ব্যাংকে একটি দ্বিতীয় মুদ্রা যোগ করে অপারেটর ওভারলোডিং সম্পর্কে জানুন।",
+  "exercise:hyperinflation-hits-hyperia:name": "হাইপেরিয়ায় অতিমুদ্রাস্ফীতির আঘাত",
+  "exercise:captains-log:name": "ক্যাপ্টেনের লগ",
+  "exercise:hyperinflation-hits-hyperia:blurb": "হাইপেরিয়ার কেন্দ্রীয় ব্যাংকে হাইপারইনফ্লেশনের সাথে তাল মিলিয়ে কাইন্ড সম্পর্কে জানুন।",
+  "exercise:captains-log:blurb": "ক্যাপ্টেনের লগের জন্য র্যান্ডম ডেটা তৈরি করে র‍্যান্ডমনেস সম্পর্কে জানুন।"
 }

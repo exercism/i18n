@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Дізнайтеся про маски масивів, допомагаючи Еліз аналізувати її стоси карток.",
   "exercise:robot-revolution:blurb": "Дізнайтеся про лінійну алгебру, орієнтуючи, обертаючи та переміщуючи робота.",
   "exercise:hyperia-forex:name": "Гіперія Форекс",
-  "exercise:hyperia-forex:blurb": "Дізнаймося про перевантаження операторів, додавши до банку Гіперії другу валюту."
+  "exercise:hyperia-forex:blurb": "Дізнаймося про перевантаження операторів, додавши до банку Гіперії другу валюту.",
+  "exercise:hyperinflation-hits-hyperia:name": "Гіперінфляція вдарила по Гіперії",
+  "exercise:captains-log:name": "Капітанський журнал",
+  "exercise:hyperinflation-hits-hyperia:blurb": "Дізнаймося про види, стежачи за гіперінфляцією в центральному банку Hyperia.",
+  "exercise:captains-log:blurb": "Дізнаймося про випадковість, генеруючи випадкові дані для журналу капітана."
 }

@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Elyse가 카드 더미를 분석하는 일을 도우며 배열 마스크에 대해 배워요.",
   "exercise:robot-revolution:blurb": "로봇의 방향을 잡고 회전하고 이동시키며 선형 대수학에 대해 배워요.",
   "exercise:hyperia-forex:name": "하이페리아 외환 거래",
-  "exercise:hyperia-forex:blurb": "Hyperia 은행에 두 번째 통화를 도입하면서 연산자 오버로딩을 배워요."
+  "exercise:hyperia-forex:blurb": "Hyperia 은행에 두 번째 통화를 도입하면서 연산자 오버로딩을 배워요.",
+  "exercise:hyperinflation-hits-hyperia:name": "하이페리아를 덮친 초인플레이션",
+  "exercise:captains-log:name": "선장의 일지",
+  "exercise:hyperinflation-hits-hyperia:blurb": "하이페리아 중앙은행에서 벌어지는 초인플레이션을 따라가며 kind 개념을 배워요.",
+  "exercise:captains-log:blurb": "선장 일지에 기록할 무작위 데이터를 만들며 무작위성을 배워요."
 }

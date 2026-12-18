@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "エリーズがカードの山を分析するのを手伝いながら、配列のマスクについて学びましょう。",
   "exercise:robot-revolution:blurb": "ロボットの向きを変えたり、回転させたり、動かしたりしながら、線形代数について学びましょう。",
   "exercise:hyperia-forex:name": "ハイペリアの外国為替",
-  "exercise:hyperia-forex:blurb": "Hyperiaの銀行に2つ目の通貨を導入することで、演算子のオーバーロードについて学びましょう。"
+  "exercise:hyperia-forex:blurb": "Hyperiaの銀行に2つ目の通貨を導入することで、演算子のオーバーロードについて学びましょう。",
+  "exercise:hyperinflation-hits-hyperia:name": "ハイペリアを襲うハイパーインフレ",
+  "exercise:captains-log:name": "船長日誌",
+  "exercise:hyperinflation-hits-hyperia:blurb": "ハイペリア中央銀行のハイパーインフレを追いかけながら、種別について学びます。",
+  "exercise:captains-log:blurb": "船長の日誌に載せるランダムなデータを作りながら、乱数について学びます。"
 }

@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Lerne Array-Masken kennen, indem du Elyse beim Analysieren ihrer Kartenstapel hilfst.",
   "exercise:robot-revolution:blurb": "Lerne die lineare Algebra kennen, indem du einen Roboter ausrichtest, drehst und bewegst.",
   "exercise:hyperia-forex:name": "Hyperia Forex",
-  "exercise:hyperia-forex:blurb": "Lerne das Überladen von Operatoren kennen, indem du eine zweite Währung in die Bank von Hyperia einführst."
+  "exercise:hyperia-forex:blurb": "Lerne das Überladen von Operatoren kennen, indem du eine zweite Währung in die Bank von Hyperia einführst.",
+  "exercise:hyperinflation-hits-hyperia:name": "Hyperinflation trifft Hyperia",
+  "exercise:captains-log:name": "Logbuch des Kapitäns",
+  "exercise:hyperinflation-hits-hyperia:blurb": "Lerne Kinds kennen, indem du bei der Hyperinflation in der Zentralbank von Hyperia Schritt hältst.",
+  "exercise:captains-log:blurb": "Lerne etwas über Zufall, indem du zufällige Daten für das Logbuch des Kapitäns erzeugst."
 }

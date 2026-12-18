@@ -283,6 +283,12 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/introduction.md)): [Latest](../../../locales/el/content/c9/8d/4fb471fd308affad7ffd4fe07eac75ba8f8d.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/el/content/a9/bd/0f3f592c10f77cfc73be8251fbd9b868a195.md)
 
+### Captain's Log (Το ημερολόγιο του καπετάνιου)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/instructions.md)): [Latest](../../../locales/el/content/ba/8b/1619954b2ea1b84a55827bfdb2a9161a018b.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/introduction.md)): [Latest](../../../locales/el/content/1f/65/c7c635bd6e633e22066e63490aeea6e7b9d5.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/hints.md)): [Latest](../../../locales/el/content/d4/db/9fd9aa778cdda4401f855b43b1e40c1b41df.md)
+
 ### Cars, Assemble! (Αυτοκίνητα, συναρμολογηθείτε!)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/el/content/69/54/89cecaff4e71d661c65e5dc53ed392a1844b.md)
@@ -336,6 +342,12 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/instructions.md)): [Latest](../../../locales/el/content/e8/b5/e76c268f9d3e7b51e7828123b97a727fd9a0.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/introduction.md)): [Latest](../../../locales/el/content/5c/e6/d38a9aed8b24bec99295a32714b4f47944a6.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/hints.md)): [Latest](../../../locales/el/content/0c/b1/0a9420d746a8514d11cff5c0bf97f40f8229.md)
+
+### Hyperinflation Hits Hyperia (Ο υπερπληθωρισμός χτυπά τη Hyperia)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/instructions.md)): [Latest](../../../locales/el/content/5a/c8/331a8fbb9097c8e9b5ec39b693fcf21718db.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/introduction.md)): [Latest](../../../locales/el/content/42/08/14705be1a128daadc0a86757d854e35815b4.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/hints.md)): [Latest](../../../locales/el/content/3d/6f/607dd6488f42c85e50496835e130ba93ab0d.md)
 
 ### Interest is Interesting (Ο τόκος έχει ενδιαφέρον)
 

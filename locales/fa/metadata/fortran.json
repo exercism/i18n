@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "با کمک به الیز در تحلیل دسته‌های کارتش، درباره‌ی ماسک‌های آرایه یاد بگیرید.",
   "exercise:robot-revolution:blurb": "با جهت‌دهی، چرخاندن و حرکت دادن یک ربات، درباره‌ی جبر خطی یاد بگیرید.",
   "exercise:hyperia-forex:name": "فارکس هایپریا",
-  "exercise:hyperia-forex:blurb": "با معرفی ارز دومی به بانک هایپریا، با بارگذاری عملگرها آشنا شوید."
+  "exercise:hyperia-forex:blurb": "با معرفی ارز دومی به بانک هایپریا، با بارگذاری عملگرها آشنا شوید.",
+  "exercise:hyperinflation-hits-hyperia:name": "ابرق تورم به هایپریا می‌رسد",
+  "exercise:captains-log:name": "دفترچه‌ی ناخدا",
+  "exercise:hyperinflation-hits-hyperia:blurb": "با همگام شدن با ابرتورم در بانک مرکزی هایپریا، کار با `kind` را یاد بگیرید.",
+  "exercise:captains-log:blurb": "با تولید داده‌های تصادفی برای دفترچه‌ی کاپیتان، مفهوم تصادفی بودن را یاد بگیرید."
 }

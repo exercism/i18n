@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "透過協助 Elyse 分析她的卡牌堆，學習陣列遮罩。",
   "exercise:robot-revolution:blurb": "透過設定方向、旋轉與移動機器人，學習線性代數。",
   "exercise:hyperia-forex:name": "Hyperia 外匯",
-  "exercise:hyperia-forex:blurb": "透過為 Hyperia 銀行新增第二種貨幣，學習運算子多載。"
+  "exercise:hyperia-forex:blurb": "透過為 Hyperia 銀行新增第二種貨幣，學習運算子多載。",
+  "exercise:hyperinflation-hits-hyperia:name": "惡性通膨席捲 Hyperia",
+  "exercise:captains-log:name": "艦長日誌",
+  "exercise:hyperinflation-hits-hyperia:blurb": "跟著 Hyperia 中央銀行的惡性通貨膨脹，學習 kind 的用法。",
+  "exercise:captains-log:blurb": "為艦長的日誌產生隨機資料，從中認識隨機性。"
 }

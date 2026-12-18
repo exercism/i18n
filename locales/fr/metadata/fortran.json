@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Découvre les masques de tableaux en aidant Elyse à analyser ses piles de cartes.",
   "exercise:robot-revolution:blurb": "Découvre l'algèbre linéaire en orientant, en faisant tourner et en déplaçant un robot.",
   "exercise:hyperia-forex:name": "Hyperia Forex",
-  "exercise:hyperia-forex:blurb": "Découvre la surcharge d'opérateurs en ajoutant une seconde monnaie à la banque d'Hyperia."
+  "exercise:hyperia-forex:blurb": "Découvre la surcharge d'opérateurs en ajoutant une seconde monnaie à la banque d'Hyperia.",
+  "exercise:hyperinflation-hits-hyperia:name": "L'hyperinflation frappe Hyperia",
+  "exercise:captains-log:name": "Journal de bord",
+  "exercise:hyperinflation-hits-hyperia:blurb": "Découvre les _kinds_ en suivant l'hyperinflation à la banque centrale d'Hyperia.",
+  "exercise:captains-log:blurb": "Découvre l'aléatoire en générant des données aléatoires pour le journal de bord du capitaine."
 }

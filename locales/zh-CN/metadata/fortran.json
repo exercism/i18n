@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "通过帮助 Elyse 分析她的几叠卡片，学习数组掩码。",
   "exercise:robot-revolution:blurb": "通过给机器人定向、旋转并移动它，学习线性代数。",
   "exercise:hyperia-forex:name": "Hyperia 外汇",
-  "exercise:hyperia-forex:blurb": "通过为 Hyperia 的银行引入第二种货币，学习运算符重载。"
+  "exercise:hyperia-forex:blurb": "通过为 Hyperia 的银行引入第二种货币，学习运算符重载。",
+  "exercise:hyperinflation-hits-hyperia:name": "恶性通货膨胀席卷 Hyperia",
+  "exercise:captains-log:name": "船长日志",
+  "exercise:hyperinflation-hits-hyperia:blurb": "通过跟进 Hyperia 中央银行的恶性通货膨胀，了解 kind 的概念。",
+  "exercise:captains-log:blurb": "通过为船长的日志生成随机数据，了解随机性。"
 }

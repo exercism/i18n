@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "تعرّف على أقنعة المصفوفات من خلال مساعدة Elyse في تحليل أكوام بطاقاتها.",
   "exercise:robot-revolution:blurb": "تعرّف على الجبر الخطي من خلال توجيه روبوت وتدويره وتحريكه.",
   "exercise:hyperia-forex:name": "Hyperia للصرف الأجنبي",
-  "exercise:hyperia-forex:blurb": "تعرّف على التحميل الزائد للعوامل من خلال إدخال عملة ثانية إلى بنك Hyperia."
+  "exercise:hyperia-forex:blurb": "تعرّف على التحميل الزائد للعوامل من خلال إدخال عملة ثانية إلى بنك Hyperia.",
+  "exercise:hyperinflation-hits-hyperia:name": "التضخم المفرط يضرب Hyperia",
+  "exercise:captains-log:name": "سجل القبطان",
+  "exercise:hyperinflation-hits-hyperia:blurb": "تعرّف على أنواع `kind` من خلال متابعة التضخم المفرط في البنك المركزي في Hyperia.",
+  "exercise:captains-log:blurb": "تعرّف على العشوائية من خلال توليد بيانات عشوائية لسجل القبطان."
 }

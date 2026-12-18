@@ -261,5 +261,9 @@
   "exercise:elyses-analytic-enchantments:blurb": "Aprende sobre las máscaras de array mientras ayudas a Elyse a analizar sus montones de cartas.",
   "exercise:robot-revolution:blurb": "Aprende sobre álgebra lineal orientando, rotando y moviendo un robot.",
   "exercise:hyperia-forex:name": "Hyperia Forex",
-  "exercise:hyperia-forex:blurb": "Aprende sobre la sobrecarga de operadores al introducir una segunda moneda en el banco de Hyperia."
+  "exercise:hyperia-forex:blurb": "Aprende sobre la sobrecarga de operadores al introducir una segunda moneda en el banco de Hyperia.",
+  "exercise:hyperinflation-hits-hyperia:name": "La hiperinflación golpea a Hyperia",
+  "exercise:captains-log:name": "Bitácora del capitán",
+  "exercise:hyperinflation-hits-hyperia:blurb": "Aprende sobre los tipos mientras sigues el ritmo de la hiperinflación en el banco central de Hyperia.",
+  "exercise:captains-log:blurb": "Aprende sobre la aleatoriedad generando datos aleatorios para la bitácora del capitán."
 }
