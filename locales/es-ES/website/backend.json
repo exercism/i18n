@@ -2830,7 +2830,7 @@
       "1": "Ahora apareces en nuestra página de colaboradores. ¡Gracias por contribuir a Exercism!\n"
     },
     "automated_feedback_added": {
-      "1": "Se han añadido nuevos comentarios a la iteración (#%{iteration_idx}) de tu solución de <strong>%{exercise_title}</strong> en <strong>%{track_title}</strong>. Te %{emphasis}recomendamos echarles un vistazo.\n"
+      "1": "Se han añadido nuevos comentarios a la iteración (#%{iteration_idx}) de tu solución de <strong>%{exercise_title}</strong> en <strong>%{track_title}</strong>. Te recomendamos echarles un vistazo.\n"
     },
     "onboarding_community": {
       "1": "La comunidad es el corazón de Exercism. Únete a nuestro foro y a nuestro servidor de Discord, disfruta de nuestros canales de YouTube y Twitch y recibe mentoría. Más información…\n"
@@ -4438,7 +4438,7 @@
     "automated_feedback_added": {
       "title": "Hay nuevos comentarios automáticos disponibles",
       "subject": "Hay nuevos comentarios sobre tu solución de %{exercise_title} en el track %{track_title}",
-      "body_markdown": "Hola %{user_handle},\n\nSe han añadido nuevos comentarios a la iteración (n.º %{iteration_idx}) de tu solución de %{exercise_title} en el track %{track_title}. Te %{emphasis}recomendamos echarle un vistazo y ver cómo puedes mejorar tu solución.\n\nIr a la iteración: %{iteration_url}\n"
+      "body_markdown": "Hola %{user_handle},\n\nSe han añadido nuevos comentarios a la iteración (n.º %{iteration_idx}) de tu solución de %{exercise_title} en el track %{track_title}. ¡Te recomendamos echarle un vistazo y ver cómo puedes mejorar tu solución!\n\nIr a la iteración: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Te hemos ascendido a Exercism Lifetime Insiders",
