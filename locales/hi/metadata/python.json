@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "गाय को बचाइए",
   "exercise:save-the-cow:blurb": "शब्द का अनुमान लगाने वाला खेल बनाइए।",
   "exercise:micro-blog:blurb": "एक इनपुट स्ट्रिंग दी गई है; उसे 5 अक्षरों तक छोटा कीजिए।",
-  "exercise:micro-blog:name": "माइक्रोब्लॉग"
+  "exercise:micro-blog:name": "माइक्रोब्लॉग",
+  "exercise:reverse-string-unicode-style:name": "Unicode शैली में स्ट्रिंग उलटिए",
+  "exercise:reverse-string-unicode-style:blurb": "दी गई Unicode स्ट्रिंग या वाक्यांश को उलटिए।"
 }

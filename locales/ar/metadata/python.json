@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "أنقذ البقرة",
   "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات.",
   "exercise:micro-blog:blurb": "بمعطى سلسلة نصية مُدخلة، اختصرها إلى 5 أحرف.",
-  "exercise:micro-blog:name": "مدونة مصغّرة"
+  "exercise:micro-blog:name": "مدونة مصغّرة",
+  "exercise:reverse-string-unicode-style:name": "عكس سلسلة نصية بأسلوب Unicode",
+  "exercise:reverse-string-unicode-style:blurb": "اعكس سلسلة نصية معطاة بترميز Unicode أو عبارة."
 }

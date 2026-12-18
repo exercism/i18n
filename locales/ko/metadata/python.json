@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "소를 구해요",
   "exercise:save-the-cow:blurb": "단어 맞히기 게임을 구현해요.",
   "exercise:micro-blog:blurb": "입력 문자열이 주어졌을 때, 5글자로 잘라요.",
-  "exercise:micro-blog:name": "마이크로블로그"
+  "exercise:micro-blog:name": "마이크로블로그",
+  "exercise:reverse-string-unicode-style:name": "유니코드 방식 문자열 뒤집기",
+  "exercise:reverse-string-unicode-style:blurb": "주어진 유니코드 문자열이나 구절을 뒤집어요."
 }

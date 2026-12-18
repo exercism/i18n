@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "Salve a vaca",
   "exercise:save-the-cow:blurb": "Implemente um jogo de adivinhação de palavras.",
   "exercise:micro-blog:blurb": "Dada uma string de entrada, trunque-a para 5 caracteres.",
-  "exercise:micro-blog:name": "Microblog"
+  "exercise:micro-blog:name": "Microblog",
+  "exercise:reverse-string-unicode-style:name": "Inverter string no estilo Unicode",
+  "exercise:reverse-string-unicode-style:blurb": "Inverta uma string ou frase Unicode fornecida."
 }

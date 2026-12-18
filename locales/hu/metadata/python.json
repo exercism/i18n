@@ -605,5 +605,7 @@
   "exercise:save-the-cow:name": "Mentsd meg a tehenet",
   "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot.",
   "exercise:micro-blog:blurb": "Egy bemeneti string alapján vágd le 5 karakterre.",
-  "exercise:micro-blog:name": "Mikroblog"
+  "exercise:micro-blog:name": "Mikroblog",
+  "exercise:reverse-string-unicode-style:name": "String megfordítása Unicode stílusban",
+  "exercise:reverse-string-unicode-style:blurb": "Fordítsd meg az adott Unicode stringet vagy kifejezést."
 }

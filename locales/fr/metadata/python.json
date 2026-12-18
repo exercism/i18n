@@ -605,5 +605,7 @@
   "exercise:save-the-cow:name": "Sauve la vache",
   "exercise:save-the-cow:blurb": "Implémenter un jeu de devinettes de mots.",
   "exercise:micro-blog:blurb": "Étant donné une chaîne de caractères en entrée, tronque-la à 5 caractères.",
-  "exercise:micro-blog:name": "Microblog"
+  "exercise:micro-blog:name": "Microblog",
+  "exercise:reverse-string-unicode-style:name": "Inverse une chaîne de caractères Unicode",
+  "exercise:reverse-string-unicode-style:blurb": "Inverse une chaîne de caractères Unicode ou une phrase donnée."
 }

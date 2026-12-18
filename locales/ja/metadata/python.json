@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "牛を救え",
   "exercise:save-the-cow:blurb": "単語当てゲームを実装します。",
   "exercise:micro-blog:blurb": "入力文字列が与えられたとき、それを5文字に切り詰めます。",
-  "exercise:micro-blog:name": "マイクロブログ"
+  "exercise:micro-blog:name": "マイクロブログ",
+  "exercise:reverse-string-unicode-style:name": "Unicode対応の文字列を逆にする",
+  "exercise:reverse-string-unicode-style:blurb": "与えられたUnicodeの文字列やフレーズを逆にします。"
 }

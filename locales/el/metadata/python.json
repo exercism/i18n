@@ -605,5 +605,7 @@
   "exercise:save-the-cow:name": "Σώσε την αγελάδα",
   "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων.",
   "exercise:micro-blog:blurb": "Με δεδομένη μια συμβολοσειρά εισόδου, περιόρισέ τη σε 5 χαρακτήρες.",
-  "exercise:micro-blog:name": "Μικροϊστολόγιο"
+  "exercise:micro-blog:name": "Μικροϊστολόγιο",
+  "exercise:reverse-string-unicode-style:name": "Αντιστροφή συμβολοσειράς σε στυλ Unicode",
+  "exercise:reverse-string-unicode-style:blurb": "Αντιστρέψε μια συμβολοσειρά ή φράση Unicode που σου δίνεται."
 }

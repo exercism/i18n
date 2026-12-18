@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "拯救奶牛",
   "exercise:save-the-cow:blurb": "实现一个猜词游戏。",
   "exercise:micro-blog:blurb": "给定一个输入字符串，把它截断为 5 个字符。",
-  "exercise:micro-blog:name": "微博"
+  "exercise:micro-blog:name": "微博",
+  "exercise:reverse-string-unicode-style:name": "Unicode 风格字符串反转",
+  "exercise:reverse-string-unicode-style:blurb": "反转给定的 Unicode 字符串或短语。"
 }

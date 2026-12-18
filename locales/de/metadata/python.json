@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "Rette die Kuh",
   "exercise:save-the-cow:blurb": "Implementiere ein Wortratespiel.",
   "exercise:micro-blog:blurb": "Kürze einen Eingabe-String auf 5 Zeichen.",
-  "exercise:micro-blog:name": "Mikroblog"
+  "exercise:micro-blog:name": "Mikroblog",
+  "exercise:reverse-string-unicode-style:name": "String umkehren im Unicode-Stil",
+  "exercise:reverse-string-unicode-style:blurb": "Kehre einen gegebenen Unicode-String oder eine Zeichenfolge um."
 }

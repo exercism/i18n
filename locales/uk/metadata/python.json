@@ -605,5 +605,7 @@
   "exercise:save-the-cow:name": "Врятуйте корову",
   "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів.",
   "exercise:micro-blog:blurb": "Дано вхідний рядок тексту (англ. string); обріжте його до 5 символів.",
-  "exercise:micro-blog:name": "Мікроблог"
+  "exercise:micro-blog:name": "Мікроблог",
+  "exercise:reverse-string-unicode-style:name": "Розвернути рядок у стилі Unicode",
+  "exercise:reverse-string-unicode-style:blurb": "Розверніть заданий рядок тексту Unicode (англ. string) або фразу."
 }

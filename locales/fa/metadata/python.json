@@ -599,5 +599,7 @@
   "exercise:save-the-cow:name": "گاو را نجات دهید",
   "exercise:save-the-cow:blurb": "یک بازی حدس کلمه پیاده‌سازی کنید.",
   "exercise:micro-blog:blurb": "با داشتن یک رشته‌ی ورودی، آن را به ۵ نویسه کوتاه کنید.",
-  "exercise:micro-blog:name": "میکروبلاگ"
+  "exercise:micro-blog:name": "میکروبلاگ",
+  "exercise:reverse-string-unicode-style:name": "معکوس کردن رشته به سبک یونیکد",
+  "exercise:reverse-string-unicode-style:blurb": "یک رشته یا عبارت یونیکد داده‌شده را معکوس کنید."
 }
