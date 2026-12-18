@@ -21,7 +21,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Affine Cipher (Affin-rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/bc/89/0882d3e2305a80a44c7d921bc9bf6be0cf8f.md)
+  - [`1603dbbce9`](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/hu/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
 
 ### All Your Base
@@ -93,7 +94,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Book Store (Könyvesbolt)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
   - [`8ec0a7ba20`](../../../locales/hu/content/8e/c0/a7ba2047a1aa18316d20bf7164b160db7cb2.md)
 
 ### Bottle Song (Üvegdal)
@@ -125,7 +127,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplex számok)
 
@@ -147,7 +150,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### D&D Character (D&D-karakter)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/hu/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/hu/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/hu/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/dnd-character/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/36/ab/9773a5c20c1bfa14db56be8d293e203b95d7.md)
 - `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/hu/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
@@ -300,7 +304,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### List Ops (Listaműveletek)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
   - [`b5b20ff20a`](../../../locales/hu/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 
 ### Luhn
@@ -351,7 +356,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### OCR Numbers (OCR-számok)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
   - [`7beb257795`](../../../locales/hu/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
   - [`4086329bd8`](../../../locales/hu/content/40/86/329bd80259175d519e6b5ddbab0c829a876a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/ocr-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/e8/53/dcc5e43a18a1690ae24361430dc5593d6d09.md)
@@ -380,10 +386,12 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/hu/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/hu/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (Tökéletes számok)
@@ -400,7 +408,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Pig Latin (Malaclatin)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
   - [`6c843080d4`](../../../locales/hu/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
 - `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/hu/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
@@ -460,7 +469,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (String megfordítása)
 
@@ -486,8 +496,10 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -537,13 +549,15 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (Egyszerű rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/ruby/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/hu/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
   - [`475af61828`](../../../locales/hu/content/47/5a/f61828f2d53e65f912b0f0cb94b26702daee.md)
 
 ### Simple Linked List (Egyszerű láncolt lista)
@@ -871,7 +885,8 @@ This page is generated from [the index](../../json/hu/ruby.json) by `scripts/bui
 
 ### How to learn Ruby (Hogyan tanulj meg Ruby-t?)
 
-- `LEARNING.md` ([English](https://github.com/exercism/ruby/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/d3/9b/6ec1a45a4a20e54f902ad03cb4d3206abf7c.md)
+- `LEARNING.md` ([English](https://github.com/exercism/ruby/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hu/content/98/a7/af24b16babc0bd79029819c496136aa54dee.md)
+  - [`d39b6ec1a4`](../../../locales/hu/content/d3/9b/6ec1a45a4a20e54f902ad03cb4d3206abf7c.md)
   - [`b1b5a7ad36`](../../../locales/hu/content/b1/b5/a7ad363bb709e51787374d146778b11f9250.md)
   - [`71f79f31c5`](../../../locales/hu/content/71/f7/9f31c56678a6de5d1604925d645a11572e75.md)
 
