@@ -3695,7 +3695,7 @@
       "1": "Τώρα εμφανίζεσαι στη σελίδα Συνεισφερόντων μας. Ευχαριστούμε που συνεισφέρεις στο Exercism!\n"
     },
     "automated_feedback_added": {
-      "1": "Προστέθηκε νέα ανατροφοδότηση στην εκδοχή (#%{iteration_idx}) της λύσης σου στην άσκηση <strong>%{exercise_title}</strong> στη διαδρομή <strong>%{track_title}</strong>. Σου %{emphasis}συνιστούμε να ρίξεις μια ματιά.\n"
+      "1": "Προστέθηκε νέα ανατροφοδότηση στην εκδοχή (#%{iteration_idx}) της λύσης σου στην άσκηση <strong>%{exercise_title}</strong> στη διαδρομή <strong>%{track_title}</strong>. Σου συνιστούμε να ρίξεις μια ματιά.\n"
     },
     "onboarding_community": {
       "1": "Η κοινότητα βρίσκεται στην καρδιά του Exercism. Γίνε μέλος στο φόρουμ και στον διακομιστή Discord μας, απόλαυσε τα κανάλια μας στο YouTube και στο Twitch και λάβε καθοδήγηση. Μάθε περισσότερα…\n"
@@ -4068,7 +4068,7 @@
     "automated_feedback_added": {
       "title": "Υπάρχει νέα αυτοματοποιημένη ανατροφοδότηση",
       "subject": "Υπάρχει νέα ανατροφοδότηση για τη λύση σου στο %{track_title}/%{exercise_title}",
-      "body_markdown": "Γεια σου %{user_handle},\n\nΠροστέθηκε νέα ανατροφοδότηση στην επανάληψη (#%{iteration_idx}) της λύσης σου στην άσκηση %{exercise_title} στο track %{track_title}. Σου %{emphasis}συνιστούμε να ρίξεις μια ματιά και να δεις πώς μπορείς να βελτιώσεις τη λύση σου!\n\nΠήγαινε στην επανάληψη: %{iteration_url}\n"
+      "body_markdown": "Γεια σου %{user_handle},\n\nΠροστέθηκε νέα ανατροφοδότηση στην επανάληψη (#%{iteration_idx}) της λύσης σου στην άσκηση %{exercise_title} στο track %{track_title}. Σου συνιστούμε να ρίξεις μια ματιά και να δεις πώς μπορείς να βελτιώσεις τη λύση σου!\n\nΠήγαινε στην επανάληψη: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Αναβαθμίστηκες σε Exercism Lifetime Insiders",

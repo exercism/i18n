@@ -4175,7 +4175,7 @@
       "1": "你现在出现在我们的贡献者页面上了。感谢你为 Exercism 做出贡献！\n"
     },
     "automated_feedback_added": {
-      "1": "你在<strong>%{track_title}</strong>中的<strong>%{exercise_title}</strong>解答的迭代（#%{iteration_idx}）收到了新反馈。我们%{emphasis}建议你去看一看。\n"
+      "1": "你在<strong>%{track_title}</strong>中的<strong>%{exercise_title}</strong>解答的迭代（#%{iteration_idx}）收到了新反馈。我们建议你去看一看。\n"
     },
     "onboarding_community": {
       "1": "社区是 Exercism 的核心。加入我们的论坛和 Discord 服务器，关注我们的 YouTube 和 Twitch 频道，还可以获得导师指导。了解更多……\n"
@@ -4324,7 +4324,7 @@
     "automated_feedback_added": {
       "title": "有新的自动反馈",
       "subject": "你在 %{track_title}/%{exercise_title} 提交的解答有了新反馈",
-      "body_markdown": "你好 %{user_handle}，\n\n你在 %{track_title} 赛道上对 %{exercise_title} 提交的解答的最新一次迭代（#%{iteration_idx}）收到了新反馈。我们 %{emphasis}建议你去看一看，想想怎么改进自己的解答！\n\n前往这次迭代：%{iteration_url}\n"
+      "body_markdown": "你好 %{user_handle}，\n\n你在 %{track_title} 赛道上对 %{exercise_title} 提交的解答的最新一次迭代（#%{iteration_idx}）收到了新反馈。我们建议你去看一看，想想怎么改进自己的解答！\n\n前往这次迭代：%{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "你已升级为 Exercism 终身 Insiders 会员",

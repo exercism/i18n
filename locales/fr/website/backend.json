@@ -2570,7 +2570,7 @@
       "1": "Tu figures désormais sur notre page des contributeurs. Merci de contribuer à Exercism !\n"
     },
     "automated_feedback_added": {
-      "1": "Un nouveau retour a été ajouté à l'itération (n°%{iteration_idx}) de ta solution pour <strong>%{exercise_title}</strong> dans le parcours <strong>%{track_title}</strong>. Nous %{emphasis}recommandons d'y jeter un œil.\n"
+      "1": "Un nouveau retour a été ajouté à l'itération (n°%{iteration_idx}) de ta solution pour <strong>%{exercise_title}</strong> dans le parcours <strong>%{track_title}</strong>. Nous te recommandons d'y jeter un œil.\n"
     },
     "onboarding_community": {
       "1": "La communauté est au cœur d'Exercism. Rejoins notre forum et notre serveur Discord, profite de nos chaînes YouTube et Twitch, et fais-toi mentorer. En savoir plus…\n"
@@ -4349,7 +4349,7 @@
     "automated_feedback_added": {
       "title": "De nouveaux retours automatisés sont disponibles",
       "subject": "Il y a de nouveaux retours sur ta solution de %{track_title}/%{exercise_title}",
-      "body_markdown": "Bonjour %{user_handle},\n\nDe nouveaux retours ont été ajoutés à l'itération (n°%{iteration_idx}) de ta solution de %{exercise_title} sur le parcours %{track_title}. Nous te %{emphasis}conseillons d'y jeter un œil pour voir comment améliorer ta solution !\n\nAccéder à l'itération : %{iteration_url}\n"
+      "body_markdown": "Bonjour %{user_handle},\n\nDe nouveaux retours ont été ajoutés à l'itération (n°%{iteration_idx}) de ta solution de %{exercise_title} sur le parcours %{track_title}. Nous te conseillons d'y jeter un œil pour voir comment améliorer ta solution !\n\nAccéder à l'itération : %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Tu es désormais membre à vie d'Exercism Insiders",
