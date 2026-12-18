@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "A hiperinfláció eléri Hyperiát",
   "exercise:captains-log:name": "Kapitányi napló",
   "exercise:hyperinflation-hits-hyperia:blurb": "Ismerd meg a kind fogalmát, miközben lépést tartasz a hiperinflációval Hyperia központi bankjában.",
-  "exercise:captains-log:blurb": "Ismerd meg a véletlenszerűséget azzal, hogy véletlenszerű adatokat generálsz a kapitány naplójába."
+  "exercise:captains-log:blurb": "Ismerd meg a véletlenszerűséget azzal, hogy véletlenszerű adatokat generálsz a kapitány naplójába.",
+  "exercise:wizards-and-warriors:name": "Varázslók és harcosok",
+  "exercise:election-day:name": "Választás napja",
+  "exercise:wizards-and-warriors:blurb": "Ismerd meg a típuskiterjesztést egy szerepjáték varázslóinak és harcosainak modellezésével.",
+  "exercise:election-day:blurb": "Ismerd meg a mutatókat egy iskolai választás szavazatainak megszámlálásával."
 }

@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "Ο υπερπληθωρισμός χτυπά τη Hyperia",
   "exercise:captains-log:name": "Το ημερολόγιο του καπετάνιου",
   "exercise:hyperinflation-hits-hyperia:blurb": "Μάθε για τα είδη παρακολουθώντας τον υπερπληθωρισμό στην κεντρική τράπεζα της Hyperia.",
-  "exercise:captains-log:blurb": "Μάθε για την τυχαιότητα δημιουργώντας τυχαία δεδομένα για το ημερολόγιο του καπετάνιου."
+  "exercise:captains-log:blurb": "Μάθε για την τυχαιότητα δημιουργώντας τυχαία δεδομένα για το ημερολόγιο του καπετάνιου.",
+  "exercise:wizards-and-warriors:name": "Μάγοι και πολεμιστές",
+  "exercise:election-day:name": "Ημέρα των Εκλογών",
+  "exercise:wizards-and-warriors:blurb": "Μάθε για την επέκταση τύπων μοντελοποιώντας τους μάγους και τους πολεμιστές ενός παιχνιδιού ρόλων.",
+  "exercise:election-day:blurb": "Μάθε για τους δείκτες μετρώντας τις ψήφους σε σχολικές εκλογές."
 }

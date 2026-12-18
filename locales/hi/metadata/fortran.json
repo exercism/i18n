@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "हाइपेरिया में अतिमुद्रास्फीति",
   "exercise:captains-log:name": "कप्तान का लॉग",
   "exercise:hyperinflation-hits-hyperia:blurb": "हाइपेरिया के केंद्रीय बैंक में अति मुद्रास्फीति के साथ तालमेल बनाए रखते हुए काइंड के बारे में सीखिए।",
-  "exercise:captains-log:blurb": "कप्तान के लॉग के लिए यादृच्छिक डेटा बनाते हुए यादृच्छिकता के बारे में सीखिए।"
+  "exercise:captains-log:blurb": "कप्तान के लॉग के लिए यादृच्छिक डेटा बनाते हुए यादृच्छिकता के बारे में सीखिए।",
+  "exercise:wizards-and-warriors:name": "जादूगर और योद्धा",
+  "exercise:election-day:name": "चुनाव का दिन",
+  "exercise:wizards-and-warriors:blurb": "रोल-प्लेइंग गेम के जादूगरों और योद्धाओं का मॉडल बनाकर टाइप एक्सटेंशन के बारे में सीखिए।",
+  "exercise:election-day:blurb": "स्कूल के चुनाव में वोटों की गिनती करके पॉइंटर के बारे में सीखिए।"
 }

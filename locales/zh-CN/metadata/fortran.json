@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "恶性通货膨胀席卷 Hyperia",
   "exercise:captains-log:name": "船长日志",
   "exercise:hyperinflation-hits-hyperia:blurb": "通过跟进 Hyperia 中央银行的恶性通货膨胀，了解 kind 的概念。",
-  "exercise:captains-log:blurb": "通过为船长的日志生成随机数据，了解随机性。"
+  "exercise:captains-log:blurb": "通过为船长的日志生成随机数据，了解随机性。",
+  "exercise:wizards-and-warriors:name": "巫师与战士",
+  "exercise:election-day:name": "选举日",
+  "exercise:wizards-and-warriors:blurb": "通过为角色扮演游戏中的巫师和战士建模，学习类型扩展。",
+  "exercise:election-day:blurb": "通过统计学校选举中的选票，学习指针。"
 }

@@ -307,6 +307,12 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/el/content/6c/28/4b1036733684cf2efc4cb05e0411ddadfa9a.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/el/content/67/ae/951713a5993ca621cf8ca39c8f0e02f8458c.md)
 
+### Election Day (Ημέρα των Εκλογών)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/election-day/.docs/instructions.md)): [Latest](../../../locales/el/content/04/87/ff637ea2bab778eadb94d9035f0522b1b7c9.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/election-day/.docs/introduction.md)): [Latest](../../../locales/el/content/9e/bc/cde872ff17e175c74e9ae1a56e979f4f55b1.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/election-day/.docs/hints.md)): [Latest](../../../locales/el/content/72/69/6169bd47b1809f653885eb5b510162cce561.md)
+
 ### Ellen's Alien Game (Το εξωγήινο παιχνίδι της Ellen)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/instructions.md)): [Latest](../../../locales/el/content/dc/3b/c93c8d23590992fbd56f68ee0d3a03a31448.md)
@@ -420,6 +426,12 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/instructions.md)): [Latest](../../../locales/el/content/1f/82/401bbd4078ac38c13b9a1dcef8c6d7c6fc05.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/introduction.md)): [Latest](../../../locales/el/content/83/a6/4966b3166b5d199d03163bffb11937f5a3fd.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/tracking-turntable/.docs/hints.md)): [Latest](../../../locales/el/content/62/f0/4f1c3cb15bfaba67223e3e0f3198963f71b4.md)
+
+### Wizards and Warriors (Μάγοι και πολεμιστές)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/wizards-and-warriors/.docs/instructions.md)): [Latest](../../../locales/el/content/61/5f/05e98c17a5ad978ff175a436c810b630be9a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/wizards-and-warriors/.docs/introduction.md)): [Latest](../../../locales/el/content/9d/7f/a628f21aeb0498700b78c29b4f2f35de3885.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/wizards-and-warriors/.docs/hints.md)): [Latest](../../../locales/el/content/3d/c9/1054f3d55b813e49ba036a9ae4872c505342.md)
 
 ## Concepts
 

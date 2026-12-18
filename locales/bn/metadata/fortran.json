@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "হাইপেরিয়ায় অতিমুদ্রাস্ফীতির আঘাত",
   "exercise:captains-log:name": "ক্যাপ্টেনের লগ",
   "exercise:hyperinflation-hits-hyperia:blurb": "হাইপেরিয়ার কেন্দ্রীয় ব্যাংকে হাইপারইনফ্লেশনের সাথে তাল মিলিয়ে কাইন্ড সম্পর্কে জানুন।",
-  "exercise:captains-log:blurb": "ক্যাপ্টেনের লগের জন্য র্যান্ডম ডেটা তৈরি করে র‍্যান্ডমনেস সম্পর্কে জানুন।"
+  "exercise:captains-log:blurb": "ক্যাপ্টেনের লগের জন্য র্যান্ডম ডেটা তৈরি করে র‍্যান্ডমনেস সম্পর্কে জানুন।",
+  "exercise:wizards-and-warriors:name": "উইজার্ড ও যোদ্ধা",
+  "exercise:election-day:name": "নির্বাচনের দিন",
+  "exercise:wizards-and-warriors:blurb": "রোল-প্লেয়িং গেমের জাদুকর ও যোদ্ধাদের মডেল করে টাইপ এক্সটেনশন সম্পর্কে জানুন।",
+  "exercise:election-day:blurb": "স্কুল নির্বাচনে ভোট গণনা করে পয়েন্টার সম্পর্কে জানুন।"
 }

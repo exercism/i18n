@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "ハイペリアを襲うハイパーインフレ",
   "exercise:captains-log:name": "船長日誌",
   "exercise:hyperinflation-hits-hyperia:blurb": "ハイペリア中央銀行のハイパーインフレを追いかけながら、種別について学びます。",
-  "exercise:captains-log:blurb": "船長の日誌に載せるランダムなデータを作りながら、乱数について学びます。"
+  "exercise:captains-log:blurb": "船長の日誌に載せるランダムなデータを作りながら、乱数について学びます。",
+  "exercise:wizards-and-warriors:name": "魔法使いと戦士",
+  "exercise:election-day:name": "選挙の日",
+  "exercise:wizards-and-warriors:blurb": "ロールプレイングゲームの魔法使いと戦士をモデル化して、型拡張について学びましょう。",
+  "exercise:election-day:blurb": "学校の選挙で票を数えて、ポインターについて学びましょう。"
 }

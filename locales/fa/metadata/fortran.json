@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "ابرق تورم به هایپریا می‌رسد",
   "exercise:captains-log:name": "دفترچه‌ی ناخدا",
   "exercise:hyperinflation-hits-hyperia:blurb": "با همگام شدن با ابرتورم در بانک مرکزی هایپریا، کار با `kind` را یاد بگیرید.",
-  "exercise:captains-log:blurb": "با تولید داده‌های تصادفی برای دفترچه‌ی کاپیتان، مفهوم تصادفی بودن را یاد بگیرید."
+  "exercise:captains-log:blurb": "با تولید داده‌های تصادفی برای دفترچه‌ی کاپیتان، مفهوم تصادفی بودن را یاد بگیرید.",
+  "exercise:wizards-and-warriors:name": "جادوگران و جنگجویان",
+  "exercise:election-day:name": "روز انتخابات",
+  "exercise:wizards-and-warriors:blurb": "با مدل‌سازی جادوگران و جنگاوران یک بازی نقش‌آفرینی، درباره‌ی گسترش نوع یاد بگیرید.",
+  "exercise:election-day:blurb": "با شمارش آرا در انتخابات یک مدرسه، درباره‌ی اشاره‌گرها یاد بگیرید."
 }

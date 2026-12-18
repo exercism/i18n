@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "하이페리아를 덮친 초인플레이션",
   "exercise:captains-log:name": "선장의 일지",
   "exercise:hyperinflation-hits-hyperia:blurb": "하이페리아 중앙은행에서 벌어지는 초인플레이션을 따라가며 kind 개념을 배워요.",
-  "exercise:captains-log:blurb": "선장 일지에 기록할 무작위 데이터를 만들며 무작위성을 배워요."
+  "exercise:captains-log:blurb": "선장 일지에 기록할 무작위 데이터를 만들며 무작위성을 배워요.",
+  "exercise:wizards-and-warriors:name": "마법사와 전사",
+  "exercise:election-day:name": "선거일",
+  "exercise:wizards-and-warriors:blurb": "롤플레잉 게임의 마법사와 전사를 모델링하며 타입 확장에 대해 배워요.",
+  "exercise:election-day:blurb": "학교 선거에서 투표 수를 세며 포인터에 대해 배워요."
 }

@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "التضخم المفرط يضرب Hyperia",
   "exercise:captains-log:name": "سجل القبطان",
   "exercise:hyperinflation-hits-hyperia:blurb": "تعرّف على أنواع `kind` من خلال متابعة التضخم المفرط في البنك المركزي في Hyperia.",
-  "exercise:captains-log:blurb": "تعرّف على العشوائية من خلال توليد بيانات عشوائية لسجل القبطان."
+  "exercise:captains-log:blurb": "تعرّف على العشوائية من خلال توليد بيانات عشوائية لسجل القبطان.",
+  "exercise:wizards-and-warriors:name": "السحرة والمحاربون",
+  "exercise:election-day:name": "يوم الانتخابات",
+  "exercise:wizards-and-warriors:blurb": "تعلّم توسيع الأنواع من خلال نمذجة السحرة والمحاربين في لعبة تقمص أدوار.",
+  "exercise:election-day:blurb": "تعلّم المؤشرات من خلال عدّ الأصوات في انتخابات مدرسية."
 }

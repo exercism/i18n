@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "A hiperinflação atinge a Hyperia",
   "exercise:captains-log:name": "Diário de bordo do capitão",
   "exercise:hyperinflation-hits-hyperia:blurb": "Aprende sobre tipos acompanhando a hiperinflação no banco central de Hyperia.",
-  "exercise:captains-log:blurb": "Aprende sobre aleatoriedade gerando dados aleatórios para o diário do capitão."
+  "exercise:captains-log:blurb": "Aprende sobre aleatoriedade gerando dados aleatórios para o diário do capitão.",
+  "exercise:wizards-and-warriors:name": "Feiticeiros e guerreiros",
+  "exercise:election-day:name": "Dia de eleições",
+  "exercise:wizards-and-warriors:blurb": "Aprende sobre extensão de tipos ao modelar os magos e guerreiros de um jogo de interpretação de papéis.",
+  "exercise:election-day:blurb": "Aprende sobre apontadores ao contar os votos numa eleição escolar."
 }

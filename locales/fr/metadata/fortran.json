@@ -265,5 +265,9 @@
   "exercise:hyperinflation-hits-hyperia:name": "L'hyperinflation frappe Hyperia",
   "exercise:captains-log:name": "Journal de bord",
   "exercise:hyperinflation-hits-hyperia:blurb": "Découvre les _kinds_ en suivant l'hyperinflation à la banque centrale d'Hyperia.",
-  "exercise:captains-log:blurb": "Découvre l'aléatoire en générant des données aléatoires pour le journal de bord du capitaine."
+  "exercise:captains-log:blurb": "Découvre l'aléatoire en générant des données aléatoires pour le journal de bord du capitaine.",
+  "exercise:wizards-and-warriors:name": "Sorciers et guerriers",
+  "exercise:election-day:name": "Jour d'élection",
+  "exercise:wizards-and-warriors:blurb": "Découvre l'extension de type en modélisant les sorciers et les guerriers d'un jeu de rôle.",
+  "exercise:election-day:blurb": "Découvre les pointeurs en comptant les votes d'une élection scolaire."
 }
