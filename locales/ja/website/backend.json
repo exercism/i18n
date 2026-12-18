@@ -3585,7 +3585,7 @@
       "1": "Contributorsページに表示されるようになりました。Exercismに貢献してくださり、ありがとうございます！\n"
     },
     "automated_feedback_added": {
-      "1": "<strong>%{track_title}</strong>の<strong>%{exercise_title}</strong>の解答のイテレーション（#%{iteration_idx}）に新しいフィードバックが追加されました。%{emphasis}確認することをおすすめします。\n"
+      "1": "<strong>%{track_title}</strong>の<strong>%{exercise_title}</strong>の解答のイテレーション（#%{iteration_idx}）に新しいフィードバックが追加されました。確認することをおすすめします。\n"
     },
     "onboarding_community": {
       "1": "Exercismの中心にあるのはコミュニティです。フォーラムとDiscordサーバーに参加し、YouTubeとTwitchのチャンネルを楽しみ、メンタリングを受けましょう。詳しくはこちら…\n"
@@ -4358,7 +4358,7 @@
     "automated_feedback_added": {
       "title": "新しい自動フィードバックが届きました",
       "subject": "%{track_title}/%{exercise_title}の解答に新しいフィードバックが届きました",
-      "body_markdown": "%{user_handle}さん、こんにちは。\n\n%{track_title}トラックの%{exercise_title}に対する解答のイテレーション（#%{iteration_idx}）に、新しいフィードバックが追加されました。ぜひ目を通して、解答をどう改善できるか見てみることを%{emphasis}おすすめします！\n\nイテレーションを見る：%{iteration_url}\n"
+      "body_markdown": "%{user_handle}さん、こんにちは。\n\n%{track_title}トラックの%{exercise_title}に対する解答のイテレーション（#%{iteration_idx}）に、新しいフィードバックが追加されました。ぜひ目を通して、解答をどう改善できるか見てみることをおすすめします！\n\nイテレーションを見る：%{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Exercism Lifetime Insidersにアップグレードされました",

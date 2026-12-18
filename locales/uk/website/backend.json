@@ -3529,7 +3529,7 @@
       "1": "Тепер ваше імʼя можна побачити на нашій сторінці дописувачів. Дякуємо за внесок в Exercism!\n"
     },
     "automated_feedback_added": {
-      "1": "До ітерації (#%{iteration_idx}) рішення вправи <strong>%{exercise_title}</strong> на треку <strong>%{track_title}</strong> додано новий відгук. Ми %{emphasis}радимо зазирнути.\n"
+      "1": "До ітерації (#%{iteration_idx}) рішення вправи <strong>%{exercise_title}</strong> на треку <strong>%{track_title}</strong> додано новий відгук. Ми радимо зазирнути.\n"
     },
     "onboarding_community": {
       "1": "Спільнота є серцем Exercism. Долучайтеся до нашого форуму та сервера Discord, дивіться наші канали на YouTube і Twitch та отримуйте наставництво. Дізнатися більше…\n"
@@ -4175,7 +4175,7 @@
     "automated_feedback_added": {
       "title": "Доступний новий автоматичний відгук",
       "subject": "Новий відгук до рішення: %{track_title}/%{exercise_title}",
-      "body_markdown": "Вітаю, %{user_handle}!\n\nДо ітерації (#%{iteration_idx}) рішення вправи %{exercise_title} на треку %{track_title} додано новий відгук. Ми %{emphasis}радимо зазирнути й подивитися, як можна покращити рішення!\n\nПерейти до ітерації: %{iteration_url}\n"
+      "body_markdown": "Вітаю, %{user_handle}!\n\nДо ітерації (#%{iteration_idx}) рішення вправи %{exercise_title} на треку %{track_title} додано новий відгук. Ми радимо зазирнути й подивитися, як можна покращити рішення!\n\nПерейти до ітерації: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Статус оновлено до Exercism Lifetime Insiders",
