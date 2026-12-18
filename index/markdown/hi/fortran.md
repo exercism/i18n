@@ -283,6 +283,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/introduction.md)): [Latest](../../../locales/hi/content/c9/8d/4fb471fd308affad7ffd4fe07eac75ba8f8d.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/hi/content/a9/bd/0f3f592c10f77cfc73be8251fbd9b868a195.md)
 
+### Captain's Log
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/instructions.md)): missing
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/introduction.md)): [Latest](../../../locales/hi/content/1f/65/c7c635bd6e633e22066e63490aeea6e7b9d5.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/hints.md)): missing
+
 ### Cars, Assemble! (कारें, इकट्ठी हों!)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/cars-assemble/.docs/instructions.md)): [Latest](../../../locales/hi/content/69/54/89cecaff4e71d661c65e5dc53ed392a1844b.md)
@@ -324,6 +330,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/instructions.md)): [Latest](../../../locales/hi/content/04/6e/097eee6e17e3576bf69b5f1e803105c4dc20.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/introduction.md)): [Latest](../../../locales/hi/content/57/60/eb3dd2b6dd0ac3fd3ab807e898fe6ebceb42.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/hints.md)): [Latest](../../../locales/hi/content/bc/2a/f053d9a84a760fbced67bf3a61f93abfd63f.md)
+
+### Hyperinflation Hits Hyperia
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/instructions.md)): missing
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/introduction.md)): missing
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/hints.md)): missing
 
 ### Interest is Interesting (ब्याज दिलचस्प है)
 
