@@ -830,7 +830,8 @@ This page is generated from [the index](../../json/uk/bash.json) by `scripts/bui
 
 ### Debugging with \`bats\` (Налагодження з \`bats\`)
 
-- `DEBUGGING.md` ([English](https://github.com/exercism/bash/blob/main/docs/DEBUGGING.md)): [Latest](../../../locales/uk/content/be/9b/ae24e2c26c4fd95e305ef663a9ae84a6f0b0.md)
+- `DEBUGGING.md` ([English](https://github.com/exercism/bash/blob/main/docs/DEBUGGING.md)): [Latest](../../../locales/uk/content/f4/88/aa742fbd96866c350bdd41af6808d07af8d9.md)
+  - [`be9bae24e2`](../../../locales/uk/content/be/9b/ae24e2c26c4fd95e305ef663a9ae84a6f0b0.md)
 
 ### Debugging with \`bats\` (Налагодження з \`bats\`)
 
