@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Перетворення координат",
   "exercise:factory-sensors:name": "Датчики на фабриці",
   "exercise:coordinate-transformation:blurb": "Дізнаймося про чисті й елементальні функції, переміщуючи точки на карті та змінюючи їхній розмір.",
-  "exercise:factory-sensors:blurb": "Дізнаймося, як повідомляти про помилки, відстежуючи вологість і температуру машин на заводі."
+  "exercise:factory-sensors:blurb": "Дізнаймося, як повідомляти про помилки, відстежуючи вологість і температуру машин на заводі.",
+  "exercise:lillys-lasagna-leftovers:name": "Залишки лазаньї Ліллі",
+  "exercise:ellens-alien-game:name": "Гра Еллен з прибульцями",
+  "exercise:lillys-lasagna-leftovers:blurb": "Дізнайтеся про необовʼязкові та іменовані аргументи, допомагаючи Ліллі приготувати лазанью та поділитися залишками.",
+  "exercise:ellens-alien-game:blurb": "Дізнайтеся про процедури, привʼязані до типу, програмуючи прибульців у грі Еллен."
 }

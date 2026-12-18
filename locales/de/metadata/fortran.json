@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Koordinatentransformation",
   "exercise:factory-sensors:name": "Fabriksensoren",
   "exercise:coordinate-transformation:blurb": "Lerne reine und elementare Funktionen kennen, indem du Punkte auf einer Karte verschiebst und ihre Größe änderst.",
-  "exercise:factory-sensors:blurb": "Lerne, wie du Fehler meldest, indem du die Luftfeuchtigkeit und die Temperatur von Maschinen in einer Fabrik überwachst."
+  "exercise:factory-sensors:blurb": "Lerne, wie du Fehler meldest, indem du die Luftfeuchtigkeit und die Temperatur von Maschinen in einer Fabrik überwachst.",
+  "exercise:lillys-lasagna-leftovers:name": "Lillys Lasagnereste",
+  "exercise:ellens-alien-game:name": "Ellens Alien-Spiel",
+  "exercise:lillys-lasagna-leftovers:blurb": "Lerne optionale Argumente und Schlüsselwortargumente kennen, indem du Lilly beim Kochen von Lasagne hilfst und die Reste teilst.",
+  "exercise:ellens-alien-game:blurb": "Lerne typgebundene Prozeduren kennen, indem du die Aliens in Ellens Spiel programmierst."
 }

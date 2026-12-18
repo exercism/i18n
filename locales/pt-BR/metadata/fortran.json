@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Transformação de coordenadas",
   "exercise:factory-sensors:name": "Sensores de fábrica",
   "exercise:coordinate-transformation:blurb": "Aprenda sobre funções puras e elementais movendo e redimensionando pontos em um mapa.",
-  "exercise:factory-sensors:blurb": "Aprenda a reportar erros monitorando a umidade e a temperatura das máquinas em uma fábrica."
+  "exercise:factory-sensors:blurb": "Aprenda a reportar erros monitorando a umidade e a temperatura das máquinas em uma fábrica.",
+  "exercise:lillys-lasagna-leftovers:name": "As sobras da lasanha da Lilly",
+  "exercise:ellens-alien-game:name": "O jogo alienígena da Ellen",
+  "exercise:lillys-lasagna-leftovers:blurb": "Aprenda sobre argumentos opcionais e argumentos nomeados ajudando a Lilly a cozinhar lasanha e compartilhar as sobras.",
+  "exercise:ellens-alien-game:blurb": "Aprenda sobre procedimentos vinculados a tipos programando os alienígenas do jogo da Ellen."
 }

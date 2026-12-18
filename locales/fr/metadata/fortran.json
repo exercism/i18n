@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Transformation de coordonnées",
   "exercise:factory-sensors:name": "Capteurs d'usine",
   "exercise:coordinate-transformation:blurb": "Découvre les fonctions pures et élémentaires en déplaçant et en redimensionnant des points sur une carte.",
-  "exercise:factory-sensors:blurb": "Découvre comment signaler des erreurs en surveillant l'humidité et la température des machines d'une usine."
+  "exercise:factory-sensors:blurb": "Découvre comment signaler des erreurs en surveillant l'humidité et la température des machines d'une usine.",
+  "exercise:lillys-lasagna-leftovers:name": "Les restes de lasagnes de Lilly",
+  "exercise:ellens-alien-game:name": "Le jeu d'extraterrestres d'Ellen",
+  "exercise:lillys-lasagna-leftovers:blurb": "Découvre les arguments optionnels et les arguments nommés en aidant Lilly à cuisiner des lasagnes et à partager les restes.",
+  "exercise:ellens-alien-game:blurb": "Découvre les procédures liées au type en programmant les extraterrestres du jeu d’Ellen."
 }

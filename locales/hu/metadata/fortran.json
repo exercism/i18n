@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Koordináta-transzformáció",
   "exercise:factory-sensors:name": "Gyári érzékelők",
   "exercise:coordinate-transformation:blurb": "Ismerd meg a tiszta és elemi függvényeket úgy, hogy pontokat mozgatsz és méretezel át egy térképen.",
-  "exercise:factory-sensors:blurb": "Ismerd meg a hibák jelzését úgy, hogy egy gyár gépeinek páratartalmát és hőmérsékletét figyeled."
+  "exercise:factory-sensors:blurb": "Ismerd meg a hibák jelzését úgy, hogy egy gyár gépeinek páratartalmát és hőmérsékletét figyeled.",
+  "exercise:lillys-lasagna-leftovers:name": "Lilly lasagnamaradéka",
+  "exercise:ellens-alien-game:name": "Ellen űrlényjátéka",
+  "exercise:lillys-lasagna-leftovers:blurb": "Ismerd meg az opcionális és kulcsszavas argumentumokat, miközben segítesz Lillynek lasagnét főzni és szétosztani a maradékot.",
+  "exercise:ellens-alien-game:blurb": "Ismerd meg a típushoz kötött eljárásokat, miközben Ellen játékának űrlényeit programozod."
 }

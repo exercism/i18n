@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "निर्देशांक रूपांतरण",
   "exercise:factory-sensors:name": "फैक्ट्री सेंसर",
   "exercise:coordinate-transformation:blurb": "नक्शे पर बिंदुओं को खिसकाकर और उनका आकार बदलकर प्योर और एलिमेंटल फंक्शन के बारे में सीखिए।",
-  "exercise:factory-sensors:blurb": "फैक्ट्री की मशीनों की नमी और तापमान पर नज़र रखकर एरर की जानकारी देना सीखिए।"
+  "exercise:factory-sensors:blurb": "फैक्ट्री की मशीनों की नमी और तापमान पर नज़र रखकर एरर की जानकारी देना सीखिए।",
+  "exercise:lillys-lasagna-leftovers:name": "लिली की लसान्या का बचा हुआ खाना",
+  "exercise:ellens-alien-game:name": "एलेन का एलियन गेम",
+  "exercise:lillys-lasagna-leftovers:blurb": "Lilly को लसग्ना बनाने और बचा हुआ खाना बाँटने में मदद करके वैकल्पिक और कीवर्ड आर्गुमेंट के बारे में सीखिए।",
+  "exercise:ellens-alien-game:blurb": "Ellen के गेम में एलियन के लिए प्रोग्राम लिखकर टाइप-बाउंड प्रोसीज़र के बारे में सीखिए।"
 }

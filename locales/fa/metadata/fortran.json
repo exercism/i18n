@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "تبدیل مختصات",
   "exercise:factory-sensors:name": "حس‌گرهای کارخانه",
   "exercise:coordinate-transformation:blurb": "با جابه‌جایی و تغییر اندازه‌ی نقطه‌ها روی یک نقشه، توابع خالص و عنصری را یاد بگیرید.",
-  "exercise:factory-sensors:blurb": "با پایش رطوبت و دمای ماشین‌های یک کارخانه، نحوه‌ی گزارش خطاها را یاد بگیرید."
+  "exercise:factory-sensors:blurb": "با پایش رطوبت و دمای ماشین‌های یک کارخانه، نحوه‌ی گزارش خطاها را یاد بگیرید.",
+  "exercise:lillys-lasagna-leftovers:name": "باقی‌مانده‌ی لازانیای لی‌لی",
+  "exercise:ellens-alien-game:name": "بازی موجود فضایی الن",
+  "exercise:lillys-lasagna-leftovers:blurb": "با کمک به لیلی در پختن لازانیا و تقسیم باقی‌مانده‌ها، درباره‌ی آرگومان‌های اختیاری و کلیدواژه‌ای یاد بگیرید.",
+  "exercise:ellens-alien-game:blurb": "با برنامه‌نویسی موجودات فضایی در بازی الن، درباره‌ی رویه‌های مقید به نوع یاد بگیرید."
 }

@@ -301,6 +301,12 @@ This page is generated from [the index](../../json/es-ES/fortran.json) by `scrip
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/6c/28/4b1036733684cf2efc4cb05e0411ddadfa9a.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/currency-exchange/.docs/hints.md)): [Latest](../../../locales/es-ES/content/67/ae/951713a5993ca621cf8ca39c8f0e02f8458c.md)
 
+### Ellen's Alien Game (El juego de alienígenas de Ellen)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/dc/3b/c93c8d23590992fbd56f68ee0d3a03a31448.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c9/dd/4a81496ec561cc946db872ddb9f1225d0571.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/hints.md)): [Latest](../../../locales/es-ES/content/ef/6b/712f254e2e2512f6be0dee11a198bf42d8fa.md)
+
 ### Elyse's Enchantments (Los encantamientos de Elyse)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/9b/22/95510a0d13919b2bbe5006f147d70f4dcb16.md)
@@ -336,6 +342,12 @@ This page is generated from [the index](../../json/es-ES/fortran.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/97/a0/de2e7c6c60eb9613801c9957cd4368a11211.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/0c/88/5dfa9fe54df00864a550dedce17b44eb6c3e.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lasagna-master/.docs/hints.md)): [Latest](../../../locales/es-ES/content/b2/14/bddee8e01ae944063ae395050db7c6ea7610.md)
+
+### Lilly's Lasagna Leftovers (Las sobras de la lasaña de Lilly)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lillys-lasagna-leftovers/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/eb/3e/a986ffe7740c303ce90de4fc218096a1788a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lillys-lasagna-leftovers/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/7d/21/2e8c274a7256967aea672b952b7b242fef18.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/lillys-lasagna-leftovers/.docs/hints.md)): [Latest](../../../locales/es-ES/content/05/8b/5005423c7595c9c46aa34e4c5ad3185220fa.md)
 
 ### Log Levels (Niveles de registro)
 

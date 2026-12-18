@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "座標変換",
   "exercise:factory-sensors:name": "工場のセンサー",
   "exercise:coordinate-transformation:blurb": "地図上の点を移動させたり大きさを変えたりしながら、純粋関数と要素別関数について学びましょう。",
-  "exercise:factory-sensors:blurb": "工場の機械の湿度と温度を監視しながら、エラーを報告する方法について学びましょう。"
+  "exercise:factory-sensors:blurb": "工場の機械の湿度と温度を監視しながら、エラーを報告する方法について学びましょう。",
+  "exercise:lillys-lasagna-leftovers:name": "リリーのラザニアの残り",
+  "exercise:ellens-alien-game:name": "エレンの宇宙人ゲーム",
+  "exercise:lillys-lasagna-leftovers:blurb": "Lillyがラザニアを作って残り物を分け合うのを手伝いながら、オプション引数とキーワード引数について学びましょう。",
+  "exercise:ellens-alien-game:blurb": "Ellenのゲームに登場するエイリアンをプログラムしながら、型束縛手続きについて学びましょう。"
 }

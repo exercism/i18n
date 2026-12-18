@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "座標轉換",
   "exercise:factory-sensors:name": "工廠感測器",
   "exercise:coordinate-transformation:blurb": "透過在地圖上移動與調整點的大小，學習純函式和逐元素函式。",
-  "exercise:factory-sensors:blurb": "透過監控工廠機器的濕度和溫度，學習如何回報錯誤。"
+  "exercise:factory-sensors:blurb": "透過監控工廠機器的濕度和溫度，學習如何回報錯誤。",
+  "exercise:lillys-lasagna-leftovers:name": "莉莉的千層麵剩菜",
+  "exercise:ellens-alien-game:name": "Ellen 的外星人遊戲",
+  "exercise:lillys-lasagna-leftovers:blurb": "透過協助 Lilly 煮千層麵並分享剩下的部分，學習選擇性引數與關鍵字引數。",
+  "exercise:ellens-alien-game:blurb": "透過為 Ellen 遊戲中的外星人撰寫程式，學習型別繫結程序。"
 }

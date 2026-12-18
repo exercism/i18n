@@ -251,5 +251,9 @@
   "exercise:coordinate-transformation:name": "Μετασχηματισμός συντεταγμένων",
   "exercise:factory-sensors:name": "Αισθητήρες Εργοστασίου",
   "exercise:coordinate-transformation:blurb": "Μάθε για τις καθαρές και στοιχειώδεις συναρτήσεις μετακινώντας και αλλάζοντας το μέγεθος σημείων σε έναν χάρτη.",
-  "exercise:factory-sensors:blurb": "Μάθε για την αναφορά σφαλμάτων παρακολουθώντας την υγρασία και τη θερμοκρασία μηχανημάτων σε ένα εργοστάσιο."
+  "exercise:factory-sensors:blurb": "Μάθε για την αναφορά σφαλμάτων παρακολουθώντας την υγρασία και τη θερμοκρασία μηχανημάτων σε ένα εργοστάσιο.",
+  "exercise:lillys-lasagna-leftovers:name": "Τα περισσεύματα από τα λαζάνια της Lilly",
+  "exercise:ellens-alien-game:name": "Το εξωγήινο παιχνίδι της Ellen",
+  "exercise:lillys-lasagna-leftovers:blurb": "Μάθε για τα προαιρετικά ορίσματα και τα ορίσματα με λέξη-κλειδί βοηθώντας τη Lilly να μαγειρέψει λαζάνια και να μοιραστεί τα αποφάγια.",
+  "exercise:ellens-alien-game:blurb": "Μάθε για τις διαδικασίες δεσμευμένες σε τύπο προγραμματίζοντας τους εξωγήινους στο παιχνίδι της Ellen."
 }
