@@ -956,7 +956,7 @@
       "1": "Mostantól szerepelsz a közreműködői oldalunkon. Köszönjük, hogy hozzájárulsz az Exercism-höz!\n"
     },
     "automated_feedback_added": {
-      "1": "Új visszajelzés érkezett a(z) <strong>%{track_title}</strong> kurzus <strong>%{exercise_title}</strong> feladatához írt megoldásod #%{iteration_idx}. iterációjához. %{emphasis}Javasoljuk, hogy vess rá egy pillantást.\n"
+      "1": "Új visszajelzés érkezett a(z) <strong>%{exercise_title}</strong> feladatra a(z) <strong>%{track_title}</strong> kurzuson adott megoldásod #%{iteration_idx}. iterációjához. Javasoljuk, hogy vess rá egy pillantást.\n"
     },
     "onboarding_community": {
       "1": "A közösség az Exercism szíve. Csatlakozz a fórumunkhoz és a Discord-szerverünkhöz, élvezd a YouTube- és Twitch-csatornáinkat, és kérj mentorálást. Tudj meg többet…\n"
@@ -4017,7 +4017,7 @@
       "subject": "%{student_handle} lezárta a(z) %{track_title}/%{exercise_title} feladatról szóló beszélgetésedet"
     },
     "automated_feedback_added": {
-      "body_markdown": "Szia %{user_handle},\n\nÚj visszajelzés érkezett a(z) %{exercise_title} feladatra a(z) %{track_title} kurzuson adott megoldásod iterációjához (#%{iteration_idx}). Azt %{emphasis}javasoljuk, hogy vess egy pillantást rá, és nézd meg, hogyan javíthatod a megoldásodat!\n\nUgrás az iterációra: %{iteration_url}\n",
+      "body_markdown": "Szia %{user_handle},\n\nÚj visszajelzés érkezett a(z) %{exercise_title} feladatra a(z) %{track_title} kurzuson adott megoldásod iterációjához (#%{iteration_idx}). Azt javasoljuk, hogy vess egy pillantást rá, és nézd meg, hogyan javíthatod a megoldásodat!\n\nUgrás az iterációra: %{iteration_url}\n",
       "title": "Új automatikus visszajelzés érhető el",
       "subject": "Új visszajelzés érkezett a(z) %{track_title}/%{exercise_title} feladatra beküldött megoldásodra"
     },

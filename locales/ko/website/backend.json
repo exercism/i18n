@@ -3727,7 +3727,7 @@
       "1": "이제 기여자 페이지에 표시되었어요. Exercism에 기여해 주셔서 감사해요!\n"
     },
     "automated_feedback_added": {
-      "1": "<strong>%{track_title}</strong>의 <strong>%{exercise_title}</strong> 풀이에 대한 이터레이션(#%{iteration_idx})에 새 피드백이 추가되었어요. %{emphasis}한번 확인해 보시길 권해요.\n"
+      "1": "<strong>%{track_title}</strong>의 <strong>%{exercise_title}</strong> 풀이에 대한 이터레이션(#%{iteration_idx})에 새 피드백이 추가되었어요. 한번 확인해 보시길 권해요.\n"
     },
     "onboarding_community": {
       "1": "Exercism의 중심에는 커뮤니티가 있어요. 포럼과 Discord 서버에 참여하고, YouTube와 Twitch 채널을 즐기고, 멘토링도 받아봐요. 더 알아보기…\n"
@@ -4110,7 +4110,7 @@
     "automated_feedback_added": {
       "title": "새로운 자동 피드백이 도착했어요",
       "subject": "%{track_title}/%{exercise_title} 풀이에 새로운 피드백이 있어요",
-      "body_markdown": "안녕하세요 %{user_handle}님,\n\n%{track_title} 트랙의 %{exercise_title} 풀이 중 #%{iteration_idx}번째 제출물에 새로운 피드백이 추가되었어요. 한번 살펴보고 풀이를 어떻게 개선할 수 있을지 확인해 보시길 %{emphasis}추천해요!\n\n제출물 보러 가기: %{iteration_url}\n"
+      "body_markdown": "안녕하세요 %{user_handle}님,\n\n%{track_title} 트랙의 %{exercise_title} 풀이 중 #%{iteration_idx}번째 제출물에 새로운 피드백이 추가되었어요. 한번 살펴보고 풀이를 어떻게 개선할 수 있을지 확인해 보시길 추천해요!\n\n제출물 보러 가기: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Exercism Lifetime Insiders로 업그레이드되었어요",

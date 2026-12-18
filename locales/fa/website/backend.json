@@ -1734,7 +1734,7 @@
       "1": "اکنون در صفحه‌ی مشارکت‌کنندگان ما دیده می‌شوید. از مشارکت شما در Exercism سپاسگزاریم!\n"
     },
     "automated_feedback_added": {
-      "1": "بازخورد تازه‌ای به نسخه‌ی (#%{iteration_idx}) راه‌حل شما برای <strong>%{exercise_title}</strong> در <strong>%{track_title}</strong> افزوده شد. %{emphasis}توصیه می‌کنیم نگاهی به آن بیندازید.\n"
+      "1": "بازخورد تازه‌ای به نسخه‌ی (#%{iteration_idx}) راه‌حل شما برای <strong>%{exercise_title}</strong> در <strong>%{track_title}</strong> افزوده شد. توصیه می‌کنیم نگاهی به آن بیندازید.\n"
     },
     "onboarding_community": {
       "1": "جامعه در قلب Exercism است. به انجمن و سرور Discord ما بپیوندید، از کانال‌های YouTube و Twitch ما لذت ببرید و از مربی‌گری بهره‌مند شوید. بیشتر بدانید…\n"
@@ -4131,7 +4131,7 @@
     "automated_feedback_added": {
       "title": "بازخورد خودکار تازه‌ای در دسترس است",
       "subject": "بازخورد تازه‌ای روی راه‌حل شما برای %{track_title}/%{exercise_title} هست",
-      "body_markdown": "سلام %{user_handle}،\n\nبازخورد تازه‌ای به نسخه‌ی (#%{iteration_idx}) راه‌حل شما برای %{exercise_title} در مسیر %{track_title} اضافه شده است. %{emphasis}توصیه می‌کنیم نگاهی بیندازید و ببینید چطور می‌توانید راه‌حل خود را بهتر کنید!\n\nرفتن به این نسخه: %{iteration_url}\n"
+      "body_markdown": "سلام %{user_handle}،\n\nبازخورد تازه‌ای به نسخه‌ی (#%{iteration_idx}) راه‌حل شما برای %{exercise_title} در مسیر %{track_title} اضافه شده است. توصیه می‌کنیم نگاهی بیندازید و ببینید چطور می‌توانید راه‌حل خود را بهتر کنید!\n\nرفتن به این نسخه: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "شما به Exercism Lifetime Insiders ارتقا یافته‌اید",

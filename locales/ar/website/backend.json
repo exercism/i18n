@@ -1560,7 +1560,7 @@
       "1": "أنت الآن تظهر على صفحة المساهمين لدينا. شكرًا لمساهمتك في Exercism!\n"
     },
     "automated_feedback_added": {
-      "1": "أُضيفت ملاحظات جديدة إلى النسخة (#%{iteration_idx}) من حلّك لتمرين <strong>%{exercise_title}</strong> في <strong>%{track_title}</strong>. نحن %{emphasis}نوصي بإلقاء نظرة.\n"
+      "1": "أُضيفت ملاحظات جديدة إلى النسخة (#%{iteration_idx}) من حلّك لتمرين <strong>%{exercise_title}</strong> في <strong>%{track_title}</strong>. نحن نوصي بإلقاء نظرة.\n"
     },
     "onboarding_community": {
       "1": "المجتمع هو قلب Exercism. انضم إلى منتدانا وخادم Discord، واستمتع بقنواتنا على YouTube وTwitch، واحصل على الإرشاد. اعرف المزيد…\n"
@@ -4659,7 +4659,7 @@
     "automated_feedback_added": {
       "title": "تتوفر ملاحظات آلية جديدة",
       "subject": "هناك ملاحظات جديدة على حلّك لتمرين %{exercise_title} على مسار %{track_title}",
-      "body_markdown": "مرحبًا %{user_handle}،\n\nأُضيفت ملاحظات جديدة إلى النسخة (#%{iteration_idx}) من حلّك لتمرين %{exercise_title} على مسار %{track_title}. نحن %{emphasis}نوصي بإلقاء نظرة ومعرفة كيف يمكنك تحسين حلّك!\n\nانتقل إلى النسخة: %{iteration_url}\n"
+      "body_markdown": "مرحبًا %{user_handle}،\n\nأُضيفت ملاحظات جديدة إلى النسخة (#%{iteration_idx}) من حلّك لتمرين %{exercise_title} على مسار %{track_title}. نحن نوصي بإلقاء نظرة ومعرفة كيف يمكنك تحسين حلّك!\n\nانتقل إلى النسخة: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "لقد تمت ترقيتك إلى عضوية Exercism Lifetime Insiders",

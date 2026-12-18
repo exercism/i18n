@@ -2499,7 +2499,7 @@
       "1": "আপনি এখন আমাদের কন্ট্রিবিউটর পেজে দেখা যাচ্ছেন। Exercism-এ অবদান রাখার জন্য ধন্যবাদ!\n"
     },
     "automated_feedback_added": {
-      "1": "<strong>%{track_title}</strong> ট্র্যাকে আপনার <strong>%{exercise_title}</strong> অনুশীলনীর সমাধানের (#%{iteration_idx}) ইটারেশনে নতুন ফিডব্যাক যোগ করা হয়েছে। আমরা একবার দেখে নেওয়ার %{emphasis}সুপারিশ করছি।\n"
+      "1": "<strong>%{track_title}</strong> ট্র্যাকে আপনার <strong>%{exercise_title}</strong> অনুশীলনীর সমাধানের (#%{iteration_idx}) ইটারেশনে নতুন ফিডব্যাক যোগ করা হয়েছে। আমরা একবার দেখে নেওয়ার সুপারিশ করছি।\n"
     },
     "onboarding_community": {
       "1": "Exercism-এর প্রাণ হলো কমিউনিটি। আমাদের ফোরাম ও Discord সার্ভারে যোগ দিন, আমাদের YouTube ও Twitch চ্যানেল উপভোগ করুন, এবং মেন্টরিং পান। আরও জানুন…\n"
@@ -4216,7 +4216,7 @@
     "automated_feedback_added": {
       "title": "নতুন স্বয়ংক্রিয় ফিডব্যাক এসেছে",
       "subject": "%{track_title} ট্র্যাকের %{exercise_title} অনুশীলনীর আপনার সমাধানে নতুন ফিডব্যাক এসেছে",
-      "body_markdown": "হাই %{user_handle},\n\n%{track_title} ট্র্যাকের %{exercise_title} অনুশীলনীর আপনার সমাধানের ইটারেশনে (#%{iteration_idx}) নতুন ফিডব্যাক যোগ করা হয়েছে। আমরা %{emphasis}আপনার সমাধানটি একবার দেখে নিয়ে আরও উন্নত করার উপায় ভেবে দেখার পরামর্শ দিই!\n\nইটারেশনে যান: %{iteration_url}\n"
+      "body_markdown": "হাই %{user_handle},\n\n%{track_title} ট্র্যাকের %{exercise_title} অনুশীলনীর আপনার সমাধানের ইটারেশনে (#%{iteration_idx}) নতুন ফিডব্যাক যোগ করা হয়েছে। আমরা আপনার সমাধানটি একবার দেখে নিয়ে আরও উন্নত করার উপায় ভেবে দেখার পরামর্শ দিই!\n\nইটারেশনে যান: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "আপনাকে Exercism Lifetime Insiders-এ আপগ্রেড করা হয়েছে",

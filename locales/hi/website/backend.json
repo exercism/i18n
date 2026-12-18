@@ -2870,7 +2870,7 @@
       "1": "अब आप हमारे योगदानकर्ता पेज पर दिखाई देते हैं। Exercism में योगदान देने के लिए धन्यवाद!\n"
     },
     "automated_feedback_added": {
-      "1": "<strong>%{track_title}</strong> में <strong>%{exercise_title}</strong> के आपके हल के इटरेशन (#%{iteration_idx}) पर नया फीडबैक जोड़ा गया है। हम %{emphasis}इसे एक बार देखने की सलाह देंगे।\n"
+      "1": "<strong>%{track_title}</strong> में <strong>%{exercise_title}</strong> के आपके हल के इटरेशन (#%{iteration_idx}) पर नया फीडबैक जोड़ा गया है। हम इसे एक बार देखने की सलाह देंगे।\n"
     },
     "onboarding_community": {
       "1": "Exercism के केंद्र में कम्युनिटी है। हमारे फोरम और Discord सर्वर से जुड़िए, हमारे YouTube और Twitch चैनलों का आनंद लीजिए, और मेंटरिंग पाइए। और जानिए…\n"
@@ -4450,7 +4450,7 @@
     "automated_feedback_added": {
       "title": "नया ऑटोमेटेड फीडबैक उपलब्ध है",
       "subject": "%{track_title}/%{exercise_title} के आपके हल पर नया फीडबैक आया है",
-      "body_markdown": "नमस्ते %{user_handle},\n\n%{track_title} ट्रैक पर %{exercise_title} के आपके हल के इटरेशन (#%{iteration_idx}) में नया फीडबैक जोड़ा गया है। हम %{emphasis}सलाह देते हैं कि आप इसे एक बार देखिए और समझिए कि अपने हल को कैसे बेहतर बना सकते हैं!\n\nइटरेशन पर जाइए: %{iteration_url}\n"
+      "body_markdown": "नमस्ते %{user_handle},\n\n%{track_title} ट्रैक पर %{exercise_title} के आपके हल के इटरेशन (#%{iteration_idx}) में नया फीडबैक जोड़ा गया है। हम सलाह देते हैं कि आप इसे एक बार देखिए और समझिए कि अपने हल को कैसे बेहतर बना सकते हैं!\n\nइटरेशन पर जाइए: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "आपको Exercism Lifetime Insiders में अपग्रेड कर दिया गया है",

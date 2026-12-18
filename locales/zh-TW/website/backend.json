@@ -4019,7 +4019,7 @@
       "1": "你現在已經出現在我們的貢獻者頁面上。感謝你為 Exercism 貢獻！\n"
     },
     "automated_feedback_added": {
-      "1": "你對<strong>%{track_title}</strong>中<strong>%{exercise_title}</strong>解答的新疊代（#%{iteration_idx}）收到了新的回饋。我們 %{emphasis}建議你去看一看。\n"
+      "1": "你對<strong>%{track_title}</strong>中<strong>%{exercise_title}</strong>解答的新疊代（#%{iteration_idx}）收到了新的回饋。我們建議你去看一看。\n"
     },
     "onboarding_community": {
       "1": "社群是 Exercism 的核心。加入我們的論壇和 Discord 伺服器，享受我們的 YouTube 和 Twitch 頻道，並接受引導。了解更多…\n"
@@ -4344,7 +4344,7 @@
     "automated_feedback_added": {
       "title": "有新的自動化回饋",
       "subject": "你在 %{track_title}/%{exercise_title} 的解答有新的回饋",
-      "body_markdown": "嗨，%{user_handle}：\n\n你在 %{track_title} 學習軌道上 %{exercise_title} 的解答，其疊代（#%{iteration_idx}）有新的回饋。我們%{emphasis}建議你來看看，想想怎麼改善你的解答！\n\n前往該疊代：%{iteration_url}\n"
+      "body_markdown": "嗨，%{user_handle}：\n\n你在 %{track_title} 學習軌道上 %{exercise_title} 的解答，其疊代（#%{iteration_idx}）有新的回饋。我們建議你來看看，想想怎麼改善你的解答！\n\n前往該疊代：%{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "你已升級為 Exercism 終身 Insiders 會員",
