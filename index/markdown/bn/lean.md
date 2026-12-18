@@ -488,34 +488,288 @@ This page is generated from [the index](../../json/bn/lean.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/zebra-puzzle/.docs/instructions.md)): [Latest](../../../locales/bn/content/ae/dc/e9b25e7ed65c8f05d32cdae4cbd12adbb245.md)
 - `introduction.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/zebra-puzzle/.docs/introduction.md)): [Latest](../../../locales/bn/content/bb/ca/a6fd203b1287d74439822b072473408e4799.md)
 
+## Concepts
+
+### Arrays (অ্যারে)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/bn/content/4e/2c/cd0fd3e9005476bbb03d4cb3f293cf6470cb.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/bn/content/37/80/92373f3ea155523473586f0a685964c907f6.md)
+
+### Basics (মৌলিক বিষয়)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/basics/introduction.md)): [Latest](../../../locales/bn/content/95/5d/41d68779a3987ef3e53460a34431e2a66ee8.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/basics/about.md)): [Latest](../../../locales/bn/content/fe/7f/13973e6ded572c4a6696fd4fb052bfcd5a72.md)
+
+### Bitwise Operations (বিটওয়াইজ অপারেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/bitwise-operations/introduction.md)): [Latest](../../../locales/bn/content/c5/e8/eb6e0a0195a0e240d02b6c50985d30f2c00c.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/bitwise-operations/about.md)): [Latest](../../../locales/bn/content/34/bc/3c9ab3ef230177d558ba26a08a6901687f7f.md)
+
+### Booleans (বুলিয়ান)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/booleans/introduction.md)): [Latest](../../../locales/bn/content/3d/a7/124a10c3e21fed6c6c8832d22f98191e17c9.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/booleans/about.md)): [Latest](../../../locales/bn/content/83/42/be0f961ee82137da8f7be92e61b718b5c7e3.md)
+
+### Characters (ক্যারেক্টার)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/chars/introduction.md)): [Latest](../../../locales/bn/content/c3/cc/1f90fced8827074de782378409c630524959.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/chars/about.md)): [Latest](../../../locales/bn/content/8e/f5/8648a264b7ba45be13822a366bcb36477d2f.md)
+
+### Coercions (কোয়ার্সন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/coercions/introduction.md)): [Latest](../../../locales/bn/content/19/2c/d5ee16a3deb2c9bb72ead7640ea2aa36b2ab.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/coercions/about.md)): [Latest](../../../locales/bn/content/10/b0/969a75b9341224901851f32009d2d5b891bc.md)
+
+### Conditionals (কন্ডিশনাল)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/bn/content/ac/fc/64ad5c7f90c9e8b7a70bf0b99224b75001cf.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/bn/content/2c/17/4ab2bcb9b575a2e0c1feeaeff7485c5f0f7d.md)
+
+### Default and Named Arguments (ডিফল্ট ও নেমড আর্গুমেন্ট)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/function-arguments/introduction.md)): [Latest](../../../locales/bn/content/47/60/88401c743093fc195b9ff70ce234d961be28.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/function-arguments/about.md)): [Latest](../../../locales/bn/content/4d/a0/edf27ea9d730f403cdde23ebf6cd783bcf2b.md)
+
+### Dependent Types (ডিপেন্ডেন্ট টাইপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/dependent-types/introduction.md)): [Latest](../../../locales/bn/content/e6/89/de89b8ed2c516dc91ab8b2fd7c541234830c.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/dependent-types/about.md)): [Latest](../../../locales/bn/content/cd/47/73f53a02b38b0a06bf869ef8cb1933e0becf.md)
+
+### Deriving (ডিরাইভিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/deriving/introduction.md)): [Latest](../../../locales/bn/content/15/b5/d1bf440409f3695228db87a7fa97f8c5fdce.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/deriving/about.md)): [Latest](../../../locales/bn/content/1f/f4/49f1ed8f4f6b4b9100a4c8eb41311fa6c8ea.md)
+
+### Do Notation (ডু নোটেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/do-notation/introduction.md)): [Latest](../../../locales/bn/content/d3/b5/d9e49199719bca96db9b4e101ce1b263177b.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/do-notation/about.md)): [Latest](../../../locales/bn/content/d0/59/350ce369092468090ad8c27526d34c88ba9a.md)
+
+### Enumerations (এনামারেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/enumerations/introduction.md)): [Latest](../../../locales/bn/content/93/16/f7e62fd19a5156f6f1df6729c1b28221cf9b.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/enumerations/about.md)): [Latest](../../../locales/bn/content/83/ff/f0429b620bb6a17f241191c6412ac5a1bf46.md)
+
+### Errors in IO (IO-তে এরর)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/io-errors/introduction.md)): [Latest](../../../locales/bn/content/7c/8c/dcfdb2e5a5adc4c23606b87a50d9a74473e1.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/io-errors/about.md)): [Latest](../../../locales/bn/content/fe/62/3dee6a7003c5cf9b4205425e7056cb673d43.md)
+
+### Except (এক্সেপ্ট)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/except/introduction.md)): [Latest](../../../locales/bn/content/05/85/e9314a920c0a12254d84acaea8fab1a74cd0.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/except/about.md)): [Latest](../../../locales/bn/content/a7/b4/f1e41da013d628153914db77245b9016926e.md)
+
+### Fixed-Width Integers (ফিক্সড-উইডথ ইন্টিজার)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/fixed-width-integers/introduction.md)): [Latest](../../../locales/bn/content/6a/5b/dda8b808faf12f684e9ed99cbc3533ea4a74.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/fixed-width-integers/about.md)): [Latest](../../../locales/bn/content/4e/ea/f3fec514871a3426e3390422e101f749729e.md)
+
+### Floating-Point Numbers (ফ্লোটিং পয়েন্ট সংখ্যা)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/floats/introduction.md)): [Latest](../../../locales/bn/content/03/bb/d28f00822965f352042ee0f212492dd6026f.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/floats/about.md)): [Latest](../../../locales/bn/content/b0/ab/5258c7a5036e4e5b836a3b277d05e91e5898.md)
+
+### Generics (জেনেরিকস)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/generics/introduction.md)): [Latest](../../../locales/bn/content/ff/40/a2bfede36e92b5ce1c56df9c90722d272d43.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/generics/about.md)): [Latest](../../../locales/bn/content/da/be/84de24ce51da528562e049aea39add8783b2.md)
+
+### Hash Maps (হ্যাশ ম্যাপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/hash-maps/introduction.md)): [Latest](../../../locales/bn/content/b2/c6/613fced8fd41191c4533dbaefa8f8a6bb80a.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/hash-maps/about.md)): [Latest](../../../locales/bn/content/8f/e2/29bb5046e43ffa3db7715759482fc87f2159.md)
+
+### Higher-Order Functions (হায়ার-অর্ডার ফাংশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/higher-order-functions/introduction.md)): [Latest](../../../locales/bn/content/23/ab/a03e2238cd1ee78ae156b9f8a671e66b09f2.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/higher-order-functions/about.md)): [Latest](../../../locales/bn/content/74/53/2de8f4bbe00cf9f0da6df89358f24613514c.md)
+
+### Inductive Types (ইন্ডাক্টিভ টাইপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/inductive-types/introduction.md)): [Latest](../../../locales/bn/content/1d/8e/adce908961e19be479aaf3f7f79812b4dd3a.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/inductive-types/about.md)): [Latest](../../../locales/bn/content/50/96/1c98845add8e2c6ea9878fabfa21d39380bb.md)
+
+### Input and Output (ইনপুট ও আউটপুট)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/io/introduction.md)): [Latest](../../../locales/bn/content/6b/ad/e738d1ffe56bb30dfc90be4848927db3e1eb.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/io/about.md)): [Latest](../../../locales/bn/content/59/cb/09d6733cde3034797289539fc390aa4e1a7e.md)
+
+### List Functions (লিস্ট ফাংশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/list-functions/introduction.md)): [Latest](../../../locales/bn/content/6d/08/7c76f1ea27d30afa54e45969c4317ccb5ce9.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/list-functions/about.md)): [Latest](../../../locales/bn/content/f5/10/d7b254efe5cb5c15207ca28547976ad0a4d5.md)
+
+### Lists (অ্যারে)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/bn/content/1e/87/08da984d5de106efc5a1e20501e28aadbd35.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/lists/about.md)): [Latest](../../../locales/bn/content/c0/07/f577ff2f12517d3da8c24ef1121f20762e87.md)
+
+### Local Definitions (লোকাল ডেফিনিশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/local-definitions/introduction.md)): [Latest](../../../locales/bn/content/df/0c/8468aeddd39702ef5f3b2cca08294ea8069a.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/local-definitions/about.md)): [Latest](../../../locales/bn/content/b0/b4/92a92af6d9f376067a69e2e9ae09123947ac.md)
+
+### Loops (লুপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/loops/introduction.md)): [Latest](../../../locales/bn/content/03/51/7e35f534597305914396bacbc2bfee6ab007.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/loops/about.md)): [Latest](../../../locales/bn/content/4b/4a/5bfc68d6c417eca9ce1be16ee7c3fcaeade3.md)
+
+### Macros (ম্যাক্রো)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/macros/introduction.md)): [Latest](../../../locales/bn/content/32/fc/fb644fe31e99d1f5eefe43b1ae884edb7023.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/macros/about.md)): [Latest](../../../locales/bn/content/8c/c8/b2fda7ca484b912aad416928c98282ae57b3.md)
+
+### Monad Transformers (মোনাড ট্রান্সফরমার)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/monad-transformers/introduction.md)): [Latest](../../../locales/bn/content/4a/bb/3a12f5f56eecba0b51cb83d6b683bf18bed7.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/monad-transformers/about.md)): [Latest](../../../locales/bn/content/74/e7/9a4130d07c89d484d9569b52c02cf4d198a8.md)
+
+### Monads (মোনাড)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/monads/introduction.md)): [Latest](../../../locales/bn/content/20/7d/c6dcc729c4bafba27df0cdfa658c7084106d.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/monads/about.md)): [Latest](../../../locales/bn/content/0e/da/dd8df3ec2fadc06c71c6607e8ea7af47521a.md)
+
+### Namespaces and Dot Notation (নেমস্পেস ও ডট নোটেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/namespaces/introduction.md)): [Latest](../../../locales/bn/content/ac/4d/c228de20abdfed16bceb622b0298b3ced696.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/namespaces/about.md)): [Latest](../../../locales/bn/content/28/8f/4d2e4dca114379d9bb1d7d3350af9ca3c3d2.md)
+
+### Notation (নোটেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/notation/introduction.md)): [Latest](../../../locales/bn/content/02/98/d0ee39c287474dcd1c922d82df00fdbf1a0e.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/notation/about.md)): [Latest](../../../locales/bn/content/07/0a/ce1ddb43b64a918e045a0fef8cd49d399326.md)
+
+### Numbers (সংখ্যা)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/numbers/introduction.md)): [Latest](../../../locales/bn/content/66/db/3d35e178bdeef270c0e459344d48d1951473.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/numbers/about.md)): [Latest](../../../locales/bn/content/93/48/60ab0f2e7c0d6228249840a568957bcb6ff0.md)
+
+### Operator Overloading (অপারেটর ওভারলোডিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/operator-overloading/introduction.md)): [Latest](../../../locales/bn/content/49/9d/9fed7d494fa389b1b4f604eec05d37c2ac4e.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/operator-overloading/about.md)): [Latest](../../../locales/bn/content/69/ac/c562fd248c7184da06cd7c2bda790cdd3e5e.md)
+
+### Option (অপশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/option/introduction.md)): [Latest](../../../locales/bn/content/c9/cf/a79d552fcb837237842cda0e8bc6bd2176d6.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/option/about.md)): [Latest](../../../locales/bn/content/8c/50/3e2c92e0e4d02cf095aa40f67686561de74e.md)
+
+### Ordering (অর্ডারিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/ordering/introduction.md)): [Latest](../../../locales/bn/content/a2/af/a6bf1e6d227a17cc60fdb9548272150ed33a.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/ordering/about.md)): [Latest](../../../locales/bn/content/3a/36/3c1950ff4f730c241a91f53ace4376cbf756.md)
+
+### Pattern Matching (প্যাটার্ন ম্যাচিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/pattern-matching/introduction.md)): [Latest](../../../locales/bn/content/c3/44/eeb6c0af849b16fdf08982687fde5b176725.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/pattern-matching/about.md)): [Latest](../../../locales/bn/content/75/64/6c623d59cd5d7a17c1dbff185365b635fd37.md)
+
+### Pipelines and Composition (পাইপলাইন ও কম্পোজিশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/function-composition/introduction.md)): [Latest](../../../locales/bn/content/1c/22/4883c54fdeb00737d2b475094768c62bdc88.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/function-composition/about.md)): [Latest](../../../locales/bn/content/85/99/87b098702a4a2a71e1ce1849a584728a2300.md)
+
+### Propositions and Proofs (প্রপোজিশন ও প্রুফ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/propositions/introduction.md)): [Latest](../../../locales/bn/content/1a/c9/f8ad1d1c78b418d2ac41b2bf8ad54c66f1e6.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/propositions/about.md)): [Latest](../../../locales/bn/content/fd/42/9ebda00222d894c8e7ed37cd9e88a7700e05.md)
+
+### Recursion (রিকার্সন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/recursion/introduction.md)): [Latest](../../../locales/bn/content/4d/56/c8519a69895a89985eb170e8286d891500bf.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/recursion/about.md)): [Latest](../../../locales/bn/content/f7/58/94d019334efc533bdbaaa986237da195392c.md)
+
+### Recursive Types (রিকার্সিভ টাইপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/recursive-types/introduction.md)): [Latest](../../../locales/bn/content/63/cc/8b6ea9a079e1a8b827bd8cab31305108f65b.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/recursive-types/about.md)): [Latest](../../../locales/bn/content/85/97/72114224915ab2e2553a9d2792e6643032e0.md)
+
+### State (স্টেট)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/state/introduction.md)): [Latest](../../../locales/bn/content/10/80/85d6818fea47514c76f6b30f97ead7c770bb.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/state/about.md)): [Latest](../../../locales/bn/content/58/32/09858f40a0654f0986932f1d186888297231.md)
+
+### String Processing (স্ট্রিং প্রসেসিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/string-processing/introduction.md)): [Latest](../../../locales/bn/content/07/ec/e329cd586dbd19194eed303f064fda78ba48.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/string-processing/about.md)): [Latest](../../../locales/bn/content/c9/5f/1e77cb81f83f4d22f86532b1e3a22e60a15b.md)
+
+### Strings (স্ট্রিং)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/bn/content/60/af/3b479d7a8a050bfb592291f7beeb314ba99d.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/strings/about.md)): [Latest](../../../locales/bn/content/2a/10/0b285f7c801f34224db4c48ee1e98a63fa00.md)
+
+### Structures (স্ট্রাকচার)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/structures/introduction.md)): [Latest](../../../locales/bn/content/f3/fa/ccd23ca19be1e014ec182dddde9612ff3b28.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/structures/about.md)): [Latest](../../../locales/bn/content/e1/04/f0b4eabc02c098219a28a33e62d6bd597f69.md)
+
+### Subtypes (সাবটাইপ)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/subtypes/introduction.md)): [Latest](../../../locales/bn/content/79/26/d79c328d6fc5266a27f33005333b6a1e790e.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/subtypes/about.md)): [Latest](../../../locales/bn/content/cd/ff/242f74f3f89fba6d4061f63c308d9b6e47c1.md)
+
+### Tactics (ট্যাকটিক)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tactics/introduction.md)): [Latest](../../../locales/bn/content/52/45/ab441c410ece98b4ee70754c9b33b72713d8.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tactics/about.md)): [Latest](../../../locales/bn/content/53/db/1b886b73d151aa77b0b1a67c9583c80fe2e2.md)
+
+### Tail Recursion (টেইল রিকার্শন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tail-recursion/introduction.md)): [Latest](../../../locales/bn/content/78/fd/06168053a8b7b31f6ab21eb1cfde5882dcd7.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tail-recursion/about.md)): [Latest](../../../locales/bn/content/50/29/2c78fef27c50c4653770ab1a8e41c65e9ae1.md)
+
+### Termination (টার্মিনেশন)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/termination/introduction.md)): [Latest](../../../locales/bn/content/f4/15/275c3e634acc1d801f2ac9b80dc116e4644c.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/termination/about.md)): [Latest](../../../locales/bn/content/f1/d1/ca89f9ab70f90e8d1662994e7248c7beda4c.md)
+
+### Tuples (টাপল)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tuples/introduction.md)): [Latest](../../../locales/bn/content/ea/a1/6452174078ef68305a64411e010987358bd7.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/tuples/about.md)): [Latest](../../../locales/bn/content/a0/31/6c3ca13d6d2059acf4f13e2f08fa9778df75.md)
+
+### Type Classes (টাইপ ক্লাস)
+
+- `introduction.md` ([English](https://github.com/exercism/lean/blob/main/concepts/type-classes/introduction.md)): [Latest](../../../locales/bn/content/05/d9/adf6e41614d0dba2a23ec1ea02e4f7a28dd6.md)
+- `about.md` ([English](https://github.com/exercism/lean/blob/main/concepts/type-classes/about.md)): [Latest](../../../locales/bn/content/c8/c9/6251a319c77b6d80034ddda2142a409f5303.md)
+
 ## Track docs
 
 ### ABOUT.md
 
 - `ABOUT.md` ([English](https://github.com/exercism/lean/blob/main/docs/ABOUT.md)): [Latest](../../../locales/bn/content/03/26/d364b28970a33ff7e95c59d5638c29c72c9c.md)
+  - [`9864ed0030`](../../../locales/bn/content/98/64/ed00303fd196319f4058cddc6994eaed0a14.md)
 
 ### How to learn Lean (Lean শেখার উপায়)
 
 - `LEARNING.md` ([English](https://github.com/exercism/lean/blob/main/docs/LEARNING.md)): [Latest](../../../locales/bn/content/6d/f2/b8f0f795edc615c0547539c68a321e3f1101.md)
+  - [`b14434dc01`](../../../locales/bn/content/b1/44/34dc01362de2abac1b97d0cc6b759d3a2c8b.md)
 
 ### Installing Lean locally (নিজের মেশিনে Lean ইনস্টল করা)
 
 - `INSTALLATION.md` ([English](https://github.com/exercism/lean/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/74/20/985f1d4c04b7bf49fc83745e7ce6f4770f3b.md)
+  - [`cd6ce8521d`](../../../locales/bn/content/cd/6c/e8521d1baba7dc72cdaf56a8a9eb3cb23882.md)
 
 ### Testing on the Lean track (Lean ট্র্যাকে টেস্ট করা)
 
 - `TESTS.md` ([English](https://github.com/exercism/lean/blob/main/docs/TESTS.md)): [Latest](../../../locales/bn/content/b2/3f/d9a3d92668e3b69296735e5acc4dd0365b48.md)
+  - [`bec9502b89`](../../../locales/bn/content/be/c9/502b8987111c0315223e21e299485767937f.md)
 
 ### Useful Lean resources (উপকারী Lean রিসোর্স)
 
 - `RESOURCES.md` ([English](https://github.com/exercism/lean/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/bn/content/13/a5/65f4d03f4a008a492b92e94f7d7f95d6b256.md)
+  - [`9811f04604`](../../../locales/bn/content/98/11/f0460410a89cfc315937e9d39dc64e17f016.md)
 
 ## Shared exercise docs
 
 ### help.md
 
 - `help.md` ([English](https://github.com/exercism/lean/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/bn/content/ad/c7/df76c966d7cc653119d10fa70c3f68aae1fd.md)
+  - [`45aa2d6411`](../../../locales/bn/content/45/aa/2d6411fe5d62666ad52d0981ca77f05503cd.md)
 
 ### tests.md
 
 - `tests.md` ([English](https://github.com/exercism/lean/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/bn/content/aa/2f/4be5839f1de86b480c1109e4fd55254f81cd.md)
+  - [`1f197bf7fc`](../../../locales/bn/content/1f/19/7bf7fc362ce77b023b134ec9d0b7d18a16e0.md)
