@@ -127,13 +127,14 @@ id, shared by every track with byte-identical English.
   legitimately identical.
 - **`scripts/lib/content-types.mjs` holds every path pattern.** A type is a pattern within a
   kind of repo, so one entry covers all eighty tracks.
-- **A `wip` exercise's files are not required either.** The registry matches
+- **The files of a `wip` exercise or concept are not required either.** The registry matches
   `exercises/practice/two-fer/.docs/instructions.md` by path and opens no config, so it cannot
-  tell a finished exercise from a half-written one. `wipExerciseDirs`
+  tell a finished exercise from a half-written one. `wipDirs`
   (`scripts/lib/source-repos.mjs`) reads the track's own `config.json` at the ref being
   processed, next to `isActiveTrack` and for the same reasons, and
   `translatableFiles(kind, entries, read)` leaves those directories out. The same `status`
-  rule decides this and the metadata catalog below, so a wip exercise is absent from both.
+  rule decides this and the metadata catalog below, so a wip exercise or concept is absent from both.
+  When an entry stops being `wip`, its files are required even if they are unchanged.
   A caller that passes no `read` gets every matched file, which is what
   `scripts/english-changes.mjs` does: it sees a PR's file list and no tree, so it cannot ask
   the config, and requiring the file costs one translation nobody reads where the other
@@ -182,13 +183,14 @@ the extraction, the keys and the reasoning.
   `tags` (codes; the words come from `Track::TAGS` in the website's Ruby). Only exercises and
   concepts listed in the track's `config.json` are included, because the website syncs
   nothing else.
-- **A `wip` exercise is left out.** A track's `config.json` gives an exercise entry a `status`
+- **A `wip` exercise or concept is left out.** A track's `config.json` gives an exercise entry a `status`
   of `active`, `beta`, `deprecated` or `wip`, or none at all. Only `wip` is excluded, because
   the website shows nobody a work-in-progress exercise. A `beta` exercise is live and a
   `deprecated` one is still served to everyone who has already started it, so both are
-  required like any other. Concept entries carry no `status` and are all required. The rule is
-  `isWipExercise` in `scripts/lib/source-repos.mjs`, and it covers the exercise's `.docs/*.md`
-  files too (see "A `wip` exercise's files" above).
+  required like any other.
+  A concept entry may have the same `status`, and only `wip` leaves the concept out.
+  This lets a track merge a draft syllabus without translating unfinished text.
+  The rule is `isWip` in `scripts/lib/source-repos.mjs`, and it covers the entry's content files too (see "The files of a `wip` exercise or concept" above).
 - **English lives in the source repo**, so `validate` checks `metadata/ruby.json` against
   English only when `--content-repos` names a checkout called `ruby`. Otherwise the catalog is
   shape-checked and reported as `unv` (unverified), never `ok`. CI fetches each repo that some

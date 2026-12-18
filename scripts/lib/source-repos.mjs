@@ -14,10 +14,10 @@
 //
 // Two things a track says about itself are read from its own config.json and
 // live here rather than in the registry: whether the track is still active, and
-// which of its exercises are unfinished. The registry maps a path to a content
-// type and opens no config, so a caller that can read the repo asks here, and a
-// caller that cannot (a PR file list, one file on its own) requires the text
-// anyway.
+// which of its exercises and concepts are unfinished. The registry maps a path
+// to a content type and opens no config, so a caller that can read the repo
+// asks here, and a caller that cannot (a PR file list, one file on its own)
+// requires the text anyway.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -86,36 +86,37 @@ export function isActiveTrack(entries, read) {
 }
 
 /**
- * Whether a track's config.json entry says the exercise is unfinished.
+ * Whether a track's config.json entry says the exercise or concept is unfinished.
  *
- * `status` is absent on most entries and is otherwise "active", "beta",
+ * `status` is absent on most exercises and is otherwise "active", "beta",
  * "deprecated" or "wip" (all 123 track repos, 2026-09-24). Only "wip" is
  * excluded. A beta exercise is live on the website, and a deprecated one is
  * still served to everyone who has already started it, so skipping either would
  * leave a reader in English with nothing reporting it. A wip exercise is not
  * shown to anyone, and exercism/pony's config.json holds one called "test"
  * whose two keys gated every PR in this repo once uk became a production
- * target.
+ * target. A concept may be "wip" too, so that a track can merge a draft
+ * syllabus without translating unfinished text.
  *
  * Excluding only this one value is the safe side: a status nobody here has seen
  * is included, which costs one translation, where a wrong exclusion costs a
  * reader English text.
  */
-export const isWipExercise = (exercise) => exercise?.status === "wip";
+export const isWip = (entry) => entry?.status === "wip";
 
 /**
- * The exercise directories a track's config.json marks `wip`, as
- * `exercises/<concept|practice>/<slug>`.
+ * The directories a track's config.json marks `wip`, as
+ * `exercises/<concept|practice>/<slug>` and `concepts/<slug>`.
  *
- * The exercise's own files say nothing about this: `.docs/instructions.md`
- * looks the same whether the exercise is live or half-written, and the registry
+ * The files themselves say nothing about this: `.docs/instructions.md` looks
+ * the same whether the exercise is live or half-written, and the registry
  * (content-types.mjs) matches it by path and opens no config. So the track's
  * config.json is the only place the answer exists, and this reads it from the
  * tree at the ref being processed, next to `isActiveTrack` and for the same
  * reasons.
  *
  * A config.json that is missing, unreadable or unparseable marks nothing as
- * wip. The caller then requires an unfinished exercise's files, which costs one
+ * wip. The caller then requires the unfinished files, which costs one
  * translation, where guessing the other way would leave a reader in English
  * with nothing reporting it.
  *
@@ -123,7 +124,7 @@ export const isWipExercise = (exercise) => exercise?.status === "wip";
  * @param {(entries) => {path,id,text}[]} read  reads blobs as text
  * @returns {Set<string>}
  */
-export function wipExerciseDirs(entries, read) {
+export function wipDirs(entries, read) {
   const dirs = new Set();
   const config = entries.find((entry) => entry.path === "config.json");
   if (!config) return dirs;
@@ -133,11 +134,13 @@ export function wipExerciseDirs(entries, read) {
   } catch {
     return dirs;
   }
-  for (const type of ["concept", "practice"]) {
-    for (const exercise of parsed?.exercises?.[type] ?? []) {
-      if (isWipExercise(exercise) && typeof exercise.slug === "string" && exercise.slug !== "") dirs.add(`exercises/${type}/${exercise.slug}`);
+  const addWip = (parent, list) => {
+    for (const entry of list ?? []) {
+      if (isWip(entry) && typeof entry.slug === "string" && entry.slug !== "") dirs.add(`${parent}/${entry.slug}`);
     }
-  }
+  };
+  for (const type of ["concept", "practice"]) addWip(`exercises/${type}`, parsed?.exercises?.[type]);
+  addWip("concepts", parsed?.concepts);
   return dirs;
 }
 
@@ -157,7 +160,7 @@ const TRACK_ABOUT = "docs/ABOUT.md";
  * in the set, and the listed paths join it.
  *
  * A docs/config.json that is missing or unparseable, or has no `docs` list,
- * gives null, as an unreadable config.json does for `wipExerciseDirs`. The
+ * gives null, as an unreadable config.json does for `wipDirs`. The
  * website would then serve nothing but ABOUT.md, so requiring every doc costs a
  * few translations nobody reads. Guessing the other way when the read itself
  * failed (a half-fetched repo, a blob that did not arrive) would quietly drop
@@ -183,7 +186,7 @@ export function servedTrackDocsFrom(text) {
 
 /**
  * `servedTrackDocsFrom` for a tree, reading docs/config.json at the ref being
- * processed, as `wipExerciseDirs` reads config.json.
+ * processed, as `wipDirs` reads config.json.
  *
  * @param {{path,id}[]} entries  the repo's tree (`git ls-tree`)
  * @param {(entries) => {path,id,text}[]} read  reads blobs as text

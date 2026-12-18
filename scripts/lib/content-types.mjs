@@ -120,7 +120,7 @@ export const CONTENT_TYPES = {
     // that can read the tree drops those: `servedTrackDocs`
     // (scripts/lib/source-repos.mjs) keeps ABOUT.md and the `path`s listed in
     // docs/config.json, and scripts/lib/completeness.mjs `translatableFiles`
-    // applies it, as it does for `wip` exercises.
+    // applies it, as it does for `wip` exercises and concepts.
     label: "track docs",
     kind: "track",
     unit: "file",
