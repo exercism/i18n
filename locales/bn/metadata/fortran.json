@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "এলিসের বিশ্লেষণী জাদু",
   "exercise:robot-revolution:name": "রোবট বিপ্লব",
   "exercise:elyses-analytic-enchantments:blurb": "Elyse-কে তার কার্ডের স্তূপ বিশ্লেষণ করতে সাহায্য করে অ্যারে মাস্ক সম্পর্কে জানুন।",
-  "exercise:robot-revolution:blurb": "রোবটের দিক নির্ধারণ, ঘোরানো ও সরানোর মাধ্যমে রৈখিক বীজগণিত সম্পর্কে জানুন।"
+  "exercise:robot-revolution:blurb": "রোবটের দিক নির্ধারণ, ঘোরানো ও সরানোর মাধ্যমে রৈখিক বীজগণিত সম্পর্কে জানুন।",
+  "exercise:hyperia-forex:name": "হাইপেরিয়া ফরেক্স",
+  "exercise:hyperia-forex:blurb": "হাইপেরিয়ার ব্যাংকে একটি দ্বিতীয় মুদ্রা যোগ করে অপারেটর ওভারলোডিং সম্পর্কে জানুন।"
 }

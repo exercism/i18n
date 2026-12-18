@@ -323,6 +323,12 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/introduction.md)): [Latest](../../../locales/hu/content/57/60/eb3dd2b6dd0ac3fd3ab807e898fe6ebceb42.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/hints.md)): [Latest](../../../locales/hu/content/bc/2a/f053d9a84a760fbced67bf3a61f93abfd63f.md)
 
+### Hyperia Forex
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/instructions.md)): [Latest](../../../locales/hu/content/e8/b5/e76c268f9d3e7b51e7828123b97a727fd9a0.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/introduction.md)): [Latest](../../../locales/hu/content/5c/e6/d38a9aed8b24bec99295a32714b4f47944a6.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/hints.md)): [Latest](../../../locales/hu/content/0c/b1/0a9420d746a8514d11cff5c0bf97f40f8229.md)
+
 ### Interest is Interesting (A kamat érdekes)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/interest-is-interesting/.docs/instructions.md)): [Latest](../../../locales/hu/content/9d/cd/4cda1431d3e9662258d4bef346c4193d6f06.md)

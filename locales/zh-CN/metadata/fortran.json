@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "Elyse 的分析魔法",
   "exercise:robot-revolution:name": "机器人革命",
   "exercise:elyses-analytic-enchantments:blurb": "通过帮助 Elyse 分析她的几叠卡片，学习数组掩码。",
-  "exercise:robot-revolution:blurb": "通过给机器人定向、旋转并移动它，学习线性代数。"
+  "exercise:robot-revolution:blurb": "通过给机器人定向、旋转并移动它，学习线性代数。",
+  "exercise:hyperia-forex:name": "Hyperia 外汇",
+  "exercise:hyperia-forex:blurb": "通过为 Hyperia 的银行引入第二种货币，学习运算符重载。"
 }

@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "Os encantamentos analíticos da Elyse",
   "exercise:robot-revolution:name": "Revolução dos robôs",
   "exercise:elyses-analytic-enchantments:blurb": "Aprende sobre máscaras de array enquanto ajudas a Elyse a analisar as suas pilhas de cartas.",
-  "exercise:robot-revolution:blurb": "Aprende sobre álgebra linear ao orientar, rodar e mover um robô."
+  "exercise:robot-revolution:blurb": "Aprende sobre álgebra linear ao orientar, rodar e mover um robô.",
+  "exercise:hyperia-forex:name": "Hyperia Forex",
+  "exercise:hyperia-forex:blurb": "Aprende o que é a sobrecarga de operadores ao introduzir uma segunda moeda no banco de Hyperia."
 }

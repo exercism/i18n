@@ -285,9 +285,7 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 
 ### Captain's Log
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/instructions.md)): missing
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/introduction.md)): [Latest](../../../locales/hi/content/1f/65/c7c635bd6e633e22066e63490aeea6e7b9d5.md)
-- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/captains-log/.docs/hints.md)): missing
 
 ### Cars, Assemble! (कारें, इकट्ठी हों!)
 
@@ -337,11 +335,11 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/introduction.md)): [Latest](../../../locales/hi/content/57/60/eb3dd2b6dd0ac3fd3ab807e898fe6ebceb42.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/factory-sensors/.docs/hints.md)): [Latest](../../../locales/hi/content/bc/2a/f053d9a84a760fbced67bf3a61f93abfd63f.md)
 
-### Hyperinflation Hits Hyperia
+### Hyperia Forex (हाइपेरिया फॉरेक्स)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/instructions.md)): missing
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/introduction.md)): missing
-- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperinflation-hits-hyperia/.docs/hints.md)): missing
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/instructions.md)): [Latest](../../../locales/hi/content/e8/b5/e76c268f9d3e7b51e7828123b97a727fd9a0.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/introduction.md)): [Latest](../../../locales/hi/content/5c/e6/d38a9aed8b24bec99295a32714b4f47944a6.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/hyperia-forex/.docs/hints.md)): [Latest](../../../locales/hi/content/0c/b1/0a9420d746a8514d11cff5c0bf97f40f8229.md)
 
 ### Interest is Interesting (ब्याज दिलचस्प है)
 

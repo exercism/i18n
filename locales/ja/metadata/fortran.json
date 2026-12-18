@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "Elyseの分析魔法",
   "exercise:robot-revolution:name": "ロボット革命",
   "exercise:elyses-analytic-enchantments:blurb": "エリーズがカードの山を分析するのを手伝いながら、配列のマスクについて学びましょう。",
-  "exercise:robot-revolution:blurb": "ロボットの向きを変えたり、回転させたり、動かしたりしながら、線形代数について学びましょう。"
+  "exercise:robot-revolution:blurb": "ロボットの向きを変えたり、回転させたり、動かしたりしながら、線形代数について学びましょう。",
+  "exercise:hyperia-forex:name": "ハイペリアの外国為替",
+  "exercise:hyperia-forex:blurb": "Hyperiaの銀行に2つ目の通貨を導入することで、演算子のオーバーロードについて学びましょう。"
 }

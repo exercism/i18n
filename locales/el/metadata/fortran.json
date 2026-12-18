@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "Τα αναλυτικά ξόρκια της Elyse",
   "exercise:robot-revolution:name": "Επανάσταση των ρομπότ",
   "exercise:elyses-analytic-enchantments:blurb": "Μάθε για τις μάσκες πινάκων βοηθώντας την Elyse να αναλύσει τις στοίβες καρτών της.",
-  "exercise:robot-revolution:blurb": "Μάθε για τη γραμμική άλγεβρα προσανατολίζοντας, περιστρέφοντας και μετακινώντας ένα ρομπότ."
+  "exercise:robot-revolution:blurb": "Μάθε για τη γραμμική άλγεβρα προσανατολίζοντας, περιστρέφοντας και μετακινώντας ένα ρομπότ.",
+  "exercise:hyperia-forex:name": "Hyperia Forex",
+  "exercise:hyperia-forex:blurb": "Μάθε για την υπερφόρτωση τελεστών εισάγοντας ένα δεύτερο νόμισμα στην τράπεζα της Hyperia."
 }

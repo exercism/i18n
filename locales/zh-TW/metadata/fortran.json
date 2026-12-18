@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "伊莉絲的分析魔法",
   "exercise:robot-revolution:name": "機器人革命",
   "exercise:elyses-analytic-enchantments:blurb": "透過協助 Elyse 分析她的卡牌堆，學習陣列遮罩。",
-  "exercise:robot-revolution:blurb": "透過設定方向、旋轉與移動機器人，學習線性代數。"
+  "exercise:robot-revolution:blurb": "透過設定方向、旋轉與移動機器人，學習線性代數。",
+  "exercise:hyperia-forex:name": "Hyperia 外匯",
+  "exercise:hyperia-forex:blurb": "透過為 Hyperia 銀行新增第二種貨幣，學習運算子多載。"
 }

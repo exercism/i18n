@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "افسون‌های تحلیلی الیز",
   "exercise:robot-revolution:name": "انقلاب ربات‌ها",
   "exercise:elyses-analytic-enchantments:blurb": "با کمک به الیز در تحلیل دسته‌های کارتش، درباره‌ی ماسک‌های آرایه یاد بگیرید.",
-  "exercise:robot-revolution:blurb": "با جهت‌دهی، چرخاندن و حرکت دادن یک ربات، درباره‌ی جبر خطی یاد بگیرید."
+  "exercise:robot-revolution:blurb": "با جهت‌دهی، چرخاندن و حرکت دادن یک ربات، درباره‌ی جبر خطی یاد بگیرید.",
+  "exercise:hyperia-forex:name": "فارکس هایپریا",
+  "exercise:hyperia-forex:blurb": "با معرفی ارز دومی به بانک هایپریا، با بارگذاری عملگرها آشنا شوید."
 }

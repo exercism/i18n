@@ -259,5 +259,7 @@
   "exercise:elyses-analytic-enchantments:name": "Аналітичні чари Еліз",
   "exercise:robot-revolution:name": "Революція роботів",
   "exercise:elyses-analytic-enchantments:blurb": "Дізнайтеся про маски масивів, допомагаючи Еліз аналізувати її стоси карток.",
-  "exercise:robot-revolution:blurb": "Дізнайтеся про лінійну алгебру, орієнтуючи, обертаючи та переміщуючи робота."
+  "exercise:robot-revolution:blurb": "Дізнайтеся про лінійну алгебру, орієнтуючи, обертаючи та переміщуючи робота.",
+  "exercise:hyperia-forex:name": "Гіперія Форекс",
+  "exercise:hyperia-forex:blurb": "Дізнаймося про перевантаження операторів, додавши до банку Гіперії другу валюту."
 }
