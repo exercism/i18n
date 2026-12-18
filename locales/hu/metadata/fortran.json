@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Lilly lasagnamaradéka",
   "exercise:ellens-alien-game:name": "Ellen űrlényjátéka",
   "exercise:lillys-lasagna-leftovers:blurb": "Ismerd meg az opcionális és kulcsszavas argumentumokat, miközben segítesz Lillynek lasagnét főzni és szétosztani a maradékot.",
-  "exercise:ellens-alien-game:blurb": "Ismerd meg a típushoz kötött eljárásokat, miközben Ellen játékának űrlényeit programozod."
+  "exercise:ellens-alien-game:blurb": "Ismerd meg a típushoz kötött eljárásokat, miközben Ellen játékának űrlényeit programozod.",
+  "exercise:elyses-analytic-enchantments:name": "Elyse analitikus varázslatai",
+  "exercise:robot-revolution:name": "Robotforradalom",
+  "exercise:elyses-analytic-enchantments:blurb": "Ismerd meg a tömbmaszkokat, miközben Elyse kártyapaklijainak elemzésében segítesz.",
+  "exercise:robot-revolution:blurb": "Ismerd meg a lineáris algebrát egy robot tájolásával, forgatásával és mozgatásával."
 }

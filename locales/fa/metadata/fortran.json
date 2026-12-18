@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "باقی‌مانده‌ی لازانیای لی‌لی",
   "exercise:ellens-alien-game:name": "بازی موجود فضایی الن",
   "exercise:lillys-lasagna-leftovers:blurb": "با کمک به لیلی در پختن لازانیا و تقسیم باقی‌مانده‌ها، درباره‌ی آرگومان‌های اختیاری و کلیدواژه‌ای یاد بگیرید.",
-  "exercise:ellens-alien-game:blurb": "با برنامه‌نویسی موجودات فضایی در بازی الن، درباره‌ی رویه‌های مقید به نوع یاد بگیرید."
+  "exercise:ellens-alien-game:blurb": "با برنامه‌نویسی موجودات فضایی در بازی الن، درباره‌ی رویه‌های مقید به نوع یاد بگیرید.",
+  "exercise:elyses-analytic-enchantments:name": "افسون‌های تحلیلی الیز",
+  "exercise:robot-revolution:name": "انقلاب ربات‌ها",
+  "exercise:elyses-analytic-enchantments:blurb": "با کمک به الیز در تحلیل دسته‌های کارتش، درباره‌ی ماسک‌های آرایه یاد بگیرید.",
+  "exercise:robot-revolution:blurb": "با جهت‌دهی، چرخاندن و حرکت دادن یک ربات، درباره‌ی جبر خطی یاد بگیرید."
 }

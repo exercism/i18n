@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "莉莉的千層麵剩菜",
   "exercise:ellens-alien-game:name": "Ellen 的外星人遊戲",
   "exercise:lillys-lasagna-leftovers:blurb": "透過協助 Lilly 煮千層麵並分享剩下的部分，學習選擇性引數與關鍵字引數。",
-  "exercise:ellens-alien-game:blurb": "透過為 Ellen 遊戲中的外星人撰寫程式，學習型別繫結程序。"
+  "exercise:ellens-alien-game:blurb": "透過為 Ellen 遊戲中的外星人撰寫程式，學習型別繫結程序。",
+  "exercise:elyses-analytic-enchantments:name": "伊莉絲的分析魔法",
+  "exercise:robot-revolution:name": "機器人革命",
+  "exercise:elyses-analytic-enchantments:blurb": "透過協助 Elyse 分析她的卡牌堆，學習陣列遮罩。",
+  "exercise:robot-revolution:blurb": "透過設定方向、旋轉與移動機器人，學習線性代數。"
 }

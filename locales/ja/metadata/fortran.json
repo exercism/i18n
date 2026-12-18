@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "リリーのラザニアの残り",
   "exercise:ellens-alien-game:name": "エレンの宇宙人ゲーム",
   "exercise:lillys-lasagna-leftovers:blurb": "Lillyがラザニアを作って残り物を分け合うのを手伝いながら、オプション引数とキーワード引数について学びましょう。",
-  "exercise:ellens-alien-game:blurb": "Ellenのゲームに登場するエイリアンをプログラムしながら、型束縛手続きについて学びましょう。"
+  "exercise:ellens-alien-game:blurb": "Ellenのゲームに登場するエイリアンをプログラムしながら、型束縛手続きについて学びましょう。",
+  "exercise:elyses-analytic-enchantments:name": "Elyseの分析魔法",
+  "exercise:robot-revolution:name": "ロボット革命",
+  "exercise:elyses-analytic-enchantments:blurb": "エリーズがカードの山を分析するのを手伝いながら、配列のマスクについて学びましょう。",
+  "exercise:robot-revolution:blurb": "ロボットの向きを変えたり、回転させたり、動かしたりしながら、線形代数について学びましょう。"
 }

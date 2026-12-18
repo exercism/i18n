@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Залишки лазаньї Ліллі",
   "exercise:ellens-alien-game:name": "Гра Еллен з прибульцями",
   "exercise:lillys-lasagna-leftovers:blurb": "Дізнайтеся про необовʼязкові та іменовані аргументи, допомагаючи Ліллі приготувати лазанью та поділитися залишками.",
-  "exercise:ellens-alien-game:blurb": "Дізнайтеся про процедури, привʼязані до типу, програмуючи прибульців у грі Еллен."
+  "exercise:ellens-alien-game:blurb": "Дізнайтеся про процедури, привʼязані до типу, програмуючи прибульців у грі Еллен.",
+  "exercise:elyses-analytic-enchantments:name": "Аналітичні чари Еліз",
+  "exercise:robot-revolution:name": "Революція роботів",
+  "exercise:elyses-analytic-enchantments:blurb": "Дізнайтеся про маски масивів, допомагаючи Еліз аналізувати її стоси карток.",
+  "exercise:robot-revolution:blurb": "Дізнайтеся про лінійну алгебру, орієнтуючи, обертаючи та переміщуючи робота."
 }

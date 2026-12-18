@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Lilly 的千层面剩菜",
   "exercise:ellens-alien-game:name": "Ellen 的外星人游戏",
   "exercise:lillys-lasagna-leftovers:blurb": "通过帮助 Lilly 做千层面并分享剩下的千层面，了解可选实参和关键字实参。",
-  "exercise:ellens-alien-game:blurb": "通过为 Ellen 游戏中的外星人编程，了解类型绑定过程。"
+  "exercise:ellens-alien-game:blurb": "通过为 Ellen 游戏中的外星人编程，了解类型绑定过程。",
+  "exercise:elyses-analytic-enchantments:name": "Elyse 的分析魔法",
+  "exercise:robot-revolution:name": "机器人革命",
+  "exercise:elyses-analytic-enchantments:blurb": "通过帮助 Elyse 分析她的几叠卡片，学习数组掩码。",
+  "exercise:robot-revolution:blurb": "通过给机器人定向、旋转并移动它，学习线性代数。"
 }

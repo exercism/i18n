@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Las sobras de la lasaña de Lilly",
   "exercise:ellens-alien-game:name": "El juego de aliens de Ellen",
   "exercise:lillys-lasagna-leftovers:blurb": "Aprende sobre los argumentos opcionales y los argumentos con palabra clave mientras ayudas a Lilly a cocinar lasaña y a compartir las sobras.",
-  "exercise:ellens-alien-game:blurb": "Aprende sobre los procedimientos vinculados a tipos programando a los alienígenas del juego de Ellen."
+  "exercise:ellens-alien-game:blurb": "Aprende sobre los procedimientos vinculados a tipos programando a los alienígenas del juego de Ellen.",
+  "exercise:elyses-analytic-enchantments:name": "Los encantamientos analíticos de Elyse",
+  "exercise:robot-revolution:name": "Revolución de robots",
+  "exercise:elyses-analytic-enchantments:blurb": "Aprende sobre las máscaras de array mientras ayudas a Elyse a analizar sus montones de cartas.",
+  "exercise:robot-revolution:blurb": "Aprende sobre álgebra lineal orientando, rotando y moviendo un robot."
 }

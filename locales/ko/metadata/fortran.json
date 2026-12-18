@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Lilly의 남은 라자냐",
   "exercise:ellens-alien-game:name": "Ellen의 외계인 게임",
   "exercise:lillys-lasagna-leftovers:blurb": "릴리가 라자냐를 요리하고 남은 음식을 나눌 수 있도록 도우면서 선택적 인자와 키워드 인자에 대해 배워요.",
-  "exercise:ellens-alien-game:blurb": "엘렌의 게임에 나오는 외계인을 프로그래밍하면서 타입 바운드 프로시저에 대해 배워요."
+  "exercise:ellens-alien-game:blurb": "엘렌의 게임에 나오는 외계인을 프로그래밍하면서 타입 바운드 프로시저에 대해 배워요.",
+  "exercise:elyses-analytic-enchantments:name": "Elyse의 분석 마법",
+  "exercise:robot-revolution:name": "로봇 혁명",
+  "exercise:elyses-analytic-enchantments:blurb": "Elyse가 카드 더미를 분석하는 일을 도우며 배열 마스크에 대해 배워요.",
+  "exercise:robot-revolution:blurb": "로봇의 방향을 잡고 회전하고 이동시키며 선형 대수학에 대해 배워요."
 }

@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Τα περισσεύματα από τα λαζάνια της Lilly",
   "exercise:ellens-alien-game:name": "Το εξωγήινο παιχνίδι της Ellen",
   "exercise:lillys-lasagna-leftovers:blurb": "Μάθε για τα προαιρετικά ορίσματα και τα ορίσματα με λέξη-κλειδί βοηθώντας τη Lilly να μαγειρέψει λαζάνια και να μοιραστεί τα αποφάγια.",
-  "exercise:ellens-alien-game:blurb": "Μάθε για τις διαδικασίες δεσμευμένες σε τύπο προγραμματίζοντας τους εξωγήινους στο παιχνίδι της Ellen."
+  "exercise:ellens-alien-game:blurb": "Μάθε για τις διαδικασίες δεσμευμένες σε τύπο προγραμματίζοντας τους εξωγήινους στο παιχνίδι της Ellen.",
+  "exercise:elyses-analytic-enchantments:name": "Τα αναλυτικά ξόρκια της Elyse",
+  "exercise:robot-revolution:name": "Επανάσταση των ρομπότ",
+  "exercise:elyses-analytic-enchantments:blurb": "Μάθε για τις μάσκες πινάκων βοηθώντας την Elyse να αναλύσει τις στοίβες καρτών της.",
+  "exercise:robot-revolution:blurb": "Μάθε για τη γραμμική άλγεβρα προσανατολίζοντας, περιστρέφοντας και μετακινώντας ένα ρομπότ."
 }

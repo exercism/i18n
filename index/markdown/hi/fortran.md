@@ -313,6 +313,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/introduction.md)): [Latest](../../../locales/hi/content/c9/dd/4a81496ec561cc946db872ddb9f1225d0571.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/ellens-alien-game/.docs/hints.md)): [Latest](../../../locales/hi/content/ef/6b/712f254e2e2512f6be0dee11a198bf42d8fa.md)
 
+### Elyse's Analytic Enchantments (एलीस के विश्लेषणात्मक जादू)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-analytic-enchantments/.docs/instructions.md)): [Latest](../../../locales/hi/content/df/fc/2c49f5a70b81d50ba85724eab4d668302d50.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-analytic-enchantments/.docs/introduction.md)): [Latest](../../../locales/hi/content/b7/9b/2ff87d41dfcecaaba9dca9b0033b83b67ce6.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-analytic-enchantments/.docs/hints.md)): [Latest](../../../locales/hi/content/da/e1/4ae1150b9884a152448957a565c3b49d85c6.md)
+
 ### Elyse's Enchantments (एलीस के जादू)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/hi/content/9b/22/95510a0d13919b2bbe5006f147d70f4dcb16.md)
@@ -384,6 +390,12 @@ This page is generated from [the index](../../json/hi/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/instructions.md)): [Latest](../../../locales/hi/content/e6/f4/d677c8483c82a86611c2286c01c68274ab45.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/introduction.md)): [Latest](../../../locales/hi/content/c1/3a/a598b246c712a0a0db337109ee49608e395e.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/pipers-pie/.docs/hints.md)): [Latest](../../../locales/hi/content/88/92/69b5a0f6ccfcb46cf4a070e30562a3297990.md)
+
+### Robot Revolution (रोबोट क्रांति)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/instructions.md)): [Latest](../../../locales/hi/content/88/bb/113087172c6b3859c7ddf58d0778a1474957.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/introduction.md)): [Latest](../../../locales/hi/content/d9/09/8e9dc8f476da4dbfd496cea93596797ee02d.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/hints.md)): [Latest](../../../locales/hi/content/e4/55/1b61378fdb6404cde43b05d711e9d13c784a.md)
 
 ### Secrets (रहस्य)
 

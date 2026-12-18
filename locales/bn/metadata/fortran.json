@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "লিলির লাসানিয়ার বাকি অংশ",
   "exercise:ellens-alien-game:name": "এলেনের এলিয়েন গেম",
   "exercise:lillys-lasagna-leftovers:blurb": "লিলিকে লাসাগনা রান্না করতে এবং বেঁচে যাওয়া খাবার ভাগ করে নিতে সাহায্য করার মাধ্যমে ঐচ্ছিক ও কিওয়ার্ড আর্গুমেন্ট সম্পর্কে শিখুন।",
-  "exercise:ellens-alien-game:blurb": "এলেনের গেমের এলিয়েনগুলোকে প্রোগ্রাম করে টাইপ-বাউন্ড প্রসিডিউর সম্পর্কে শিখুন।"
+  "exercise:ellens-alien-game:blurb": "এলেনের গেমের এলিয়েনগুলোকে প্রোগ্রাম করে টাইপ-বাউন্ড প্রসিডিউর সম্পর্কে শিখুন।",
+  "exercise:elyses-analytic-enchantments:name": "এলিসের বিশ্লেষণী জাদু",
+  "exercise:robot-revolution:name": "রোবট বিপ্লব",
+  "exercise:elyses-analytic-enchantments:blurb": "Elyse-কে তার কার্ডের স্তূপ বিশ্লেষণ করতে সাহায্য করে অ্যারে মাস্ক সম্পর্কে জানুন।",
+  "exercise:robot-revolution:blurb": "রোবটের দিক নির্ধারণ, ঘোরানো ও সরানোর মাধ্যমে রৈখিক বীজগণিত সম্পর্কে জানুন।"
 }

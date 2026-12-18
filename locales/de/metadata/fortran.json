@@ -255,5 +255,9 @@
   "exercise:lillys-lasagna-leftovers:name": "Lillys Lasagnereste",
   "exercise:ellens-alien-game:name": "Ellens Alien-Spiel",
   "exercise:lillys-lasagna-leftovers:blurb": "Lerne optionale Argumente und Schlüsselwortargumente kennen, indem du Lilly beim Kochen von Lasagne hilfst und die Reste teilst.",
-  "exercise:ellens-alien-game:blurb": "Lerne typgebundene Prozeduren kennen, indem du die Aliens in Ellens Spiel programmierst."
+  "exercise:ellens-alien-game:blurb": "Lerne typgebundene Prozeduren kennen, indem du die Aliens in Ellens Spiel programmierst.",
+  "exercise:elyses-analytic-enchantments:name": "Elyses analytische Verzauberungen",
+  "exercise:robot-revolution:name": "Roboterrevolution",
+  "exercise:elyses-analytic-enchantments:blurb": "Lerne Array-Masken kennen, indem du Elyse beim Analysieren ihrer Kartenstapel hilfst.",
+  "exercise:robot-revolution:blurb": "Lerne die lineare Algebra kennen, indem du einen Roboter ausrichtest, drehst und bewegst."
 }
