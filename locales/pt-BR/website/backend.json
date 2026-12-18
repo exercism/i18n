@@ -3375,7 +3375,7 @@
       "1": "Agora você aparece na nossa página de Contribuidores. Agradecemos por contribuir com o Exercism!\n"
     },
     "automated_feedback_added": {
-      "1": "Um novo feedback foi adicionado à iteração (#%{iteration_idx}) da sua solução para <strong>%{exercise_title}</strong> em <strong>%{track_title}</strong>. Nós %{emphasis}recomendamos dar uma olhada.\n"
+      "1": "Um novo feedback foi adicionado à iteração (#%{iteration_idx}) da sua solução para <strong>%{exercise_title}</strong> em <strong>%{track_title}</strong>. Recomendamos dar uma olhada.\n"
     },
     "onboarding_community": {
       "1": "A comunidade está no coração do Exercism. Participe do nosso fórum e do servidor do Discord, curta nossos canais no YouTube e na Twitch e receba mentoria. Saiba mais…\n"
@@ -4448,7 +4448,7 @@
     "automated_feedback_added": {
       "title": "Novo feedback automático está disponível",
       "subject": "Há novo feedback sobre sua solução em %{track_title}/%{exercise_title}",
-      "body_markdown": "Olá %{user_handle},\n\nNovo feedback foi adicionado à iteração (#%{iteration_idx}) da sua solução do exercício %{exercise_title} na trilha %{track_title}. Nós %{emphasis}recomendamos dar uma olhada e ver como você pode melhorar sua solução!\n\nIr para a iteração: %{iteration_url}\n"
+      "body_markdown": "Olá %{user_handle},\n\nUm novo feedback foi adicionado à iteração (#%{iteration_idx}) da sua solução do exercício %{exercise_title} na trilha %{track_title}. Recomendamos dar uma olhada e ver como você pode melhorar sua solução!\n\nIr para a iteração: %{iteration_url}\n"
     },
     "upgraded_to_lifetime_insiders": {
       "subject": "Sua assinatura do Exercism Insiders agora é vitalícia",
