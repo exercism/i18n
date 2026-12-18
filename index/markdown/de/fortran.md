@@ -405,7 +405,8 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 
 ### Robot Revolution (Roboterrevolution)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/instructions.md)): [Latest](../../../locales/de/content/88/bb/113087172c6b3859c7ddf58d0778a1474957.md)
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/instructions.md)): [Latest](../../../locales/de/content/25/7b/6497eb8ebb262572efee8c4f3538d8ee647b.md)
+  - [`88bb113087`](../../../locales/de/content/88/bb/113087172c6b3859c7ddf58d0778a1474957.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/introduction.md)): [Latest](../../../locales/de/content/d9/09/8e9dc8f476da4dbfd496cea93596797ee02d.md)
 - `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/concept/robot-revolution/.docs/hints.md)): [Latest](../../../locales/de/content/e4/55/1b61378fdb6404cde43b05d711e9d13c784a.md)
 
