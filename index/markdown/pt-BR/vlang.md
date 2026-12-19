@@ -18,7 +18,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Affine Cipher (Cifra afim)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/pt-BR/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 - `instructions.append.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/affine-cipher/.docs/instructions.append.md)): [Latest](../../../locales/pt-BR/content/0f/9b/d83ff47ed365b4367a46f3adde33fe7deeef.md)
 
 ### All Your Base
@@ -64,7 +65,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Book Store (Livraria)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/pt-BR/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Bottle Song (Canção das garrafas)
 
@@ -90,7 +92,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 ### Collatz Conjecture (Conjectura de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/pt-BR/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Números complexos)
 
@@ -107,7 +110,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Crypto Square (Quadrado criptográfico)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/pt-BR/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Conjunto personalizado)
 
@@ -187,7 +191,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Intergalactic Transmission (Transmissão Intergaláctica)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/pt-BR/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 
 ### ISBN Verifier (Verificador de ISBN)
@@ -200,7 +205,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Killer Sudoku Helper (Auxiliar de Killer Sudoku)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/pt-BR/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
 
 ### Kindergarten Garden (Jardim de Infância)
 
@@ -235,7 +241,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### List Ops (Operações com Listas)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/pt-BR/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -275,7 +282,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### OCR Numbers (Números OCR)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/pt-BR/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
 ### Palindrome Products (Produtos Palíndromos)
@@ -293,8 +301,10 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Pascal's Triangle (Triângulo de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/pt-BR/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/pt-BR/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Números Perfeitos)
 
@@ -312,7 +322,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/pt-BR/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (Fatores primos)
@@ -347,7 +358,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Rational Numbers (Números racionais)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/pt-BR/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### Rectangles (Retângulos)
 
@@ -368,11 +380,13 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Resistor Color Tolerance (Tolerância de cores de resistores)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+  - [`f47950f014`](../../../locales/pt-BR/content/f4/79/50f0140496ad1b9a967379766d8a7583b002.md)
 
 ### Resistor Color Trio (Trio de cores do resistor)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/pt-BR/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (String invertida)
 
@@ -394,8 +408,10 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/pt-BR/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/pt-BR/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifra rotacional)
 
@@ -412,7 +428,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Satellite (Satélite)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/pt-BR/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Save the Cow (Salve a vaca)
 
@@ -431,7 +448,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Secret Handshake (Aperto de mão secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/pt-BR/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Séries)
@@ -440,7 +458,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Sieve (Crivo)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/pt-BR/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/pt-BR/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Linked List (Lista encadeada simples)
@@ -470,7 +489,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### State of Tic-Tac-Toe (Estado do jogo da velha)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/pt-BR/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
 ### Strain (Filtragem)
 
@@ -503,8 +523,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Two Bucket (Dois baldes)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/two-bucket/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/9e/9a/eefb4a0299193106852a0ee9370f1e506403.md)
-  - [`30d779aa92`](../../../locales/pt-BR/content/30/d7/79aa9225cde761d6e21a3b8cae231d24e087.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/two-bucket/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/30/d7/79aa9225cde761d6e21a3b8cae231d24e087.md)
+  - [`9e9aeefb4a`](../../../locales/pt-BR/content/9e/9a/eefb4a0299193106852a0ee9370f1e506403.md)
 
 ### Two-Fer
 
@@ -522,7 +542,8 @@ This page is generated from [the index](../../json/pt-BR/vlang.json) by `scripts
 
 ### Word Search (Caça-palavras)
 
-- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
+- `instructions.md` ([English](https://github.com/exercism/vlang/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+  - [`e2d08aa9ee`](../../../locales/pt-BR/content/e2/d0/8aa9ee69577bf769e135959240c632c5614b.md)
 
 ### Wordy
 
