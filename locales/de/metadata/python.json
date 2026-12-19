@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "Kürze einen Eingabe-String auf 5 Zeichen.",
   "exercise:micro-blog:name": "Mikroblog",
   "exercise:reverse-string-unicode-style:name": "String umkehren im Unicode-Stil",
-  "exercise:reverse-string-unicode-style:blurb": "Kehre einen gegebenen Unicode-String oder eine Zeichenfolge um."
+  "exercise:reverse-string-unicode-style:blurb": "Kehre einen gegebenen Unicode-String oder eine Zeichenfolge um.",
+  "exercise:prism:name": "Prisma",
+  "exercise:prism:blurb": "Berechne den Weg eines Lasers durch brechende Prismen.",
+  "exercise:prism:source": "FraSanga"
 }

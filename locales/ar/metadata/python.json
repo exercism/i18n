@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "بمعطى سلسلة نصية مُدخلة، اختصرها إلى 5 أحرف.",
   "exercise:micro-blog:name": "مدونة مصغّرة",
   "exercise:reverse-string-unicode-style:name": "عكس سلسلة نصية بأسلوب Unicode",
-  "exercise:reverse-string-unicode-style:blurb": "اعكس سلسلة نصية معطاة بترميز Unicode أو عبارة."
+  "exercise:reverse-string-unicode-style:blurb": "اعكس سلسلة نصية معطاة بترميز Unicode أو عبارة.",
+  "exercise:prism:name": "المنشور",
+  "exercise:prism:blurb": "احسب مسار شعاع ليزر عبر مناشير كاسرة للضوء.",
+  "exercise:prism:source": "FraSanga"
 }

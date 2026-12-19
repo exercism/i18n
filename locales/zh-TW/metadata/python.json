@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "給定一個輸入字串，將其截斷為 5 個字元。",
   "exercise:micro-blog:name": "微網誌",
   "exercise:reverse-string-unicode-style:name": "Unicode 風格的字串反轉",
-  "exercise:reverse-string-unicode-style:blurb": "反轉指定的 Unicode 字串或詞句。"
+  "exercise:reverse-string-unicode-style:blurb": "反轉指定的 Unicode 字串或詞句。",
+  "exercise:prism:name": "稜鏡",
+  "exercise:prism:blurb": "計算雷射光穿過折射稜鏡的路徑。",
+  "exercise:prism:source": "FraSanga"
 }

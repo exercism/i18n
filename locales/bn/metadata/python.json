@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "একটি ইনপুট স্ট্রিং দেওয়া হলে, তা ৫টি ক্যারেক্টারে ছেঁটে দিন।",
   "exercise:micro-blog:name": "মাইক্রোব্লগ",
   "exercise:reverse-string-unicode-style:name": "ইউনিকোড স্টাইলে স্ট্রিং উল্টানো",
-  "exercise:reverse-string-unicode-style:blurb": "প্রদত্ত একটি ইউনিকোড স্ট্রিং বা বাক্যাংশ উল্টে দিন।"
+  "exercise:reverse-string-unicode-style:blurb": "প্রদত্ত একটি ইউনিকোড স্ট্রিং বা বাক্যাংশ উল্টে দিন।",
+  "exercise:prism:name": "প্রিজম",
+  "exercise:prism:blurb": "প্রতিসারক প্রিজমের মধ্য দিয়ে একটি লেজারের পথ গণনা করুন।",
+  "exercise:prism:source": "FraSanga"
 }

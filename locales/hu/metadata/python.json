@@ -607,5 +607,8 @@
   "exercise:micro-blog:blurb": "Egy bemeneti string alapján vágd le 5 karakterre.",
   "exercise:micro-blog:name": "Mikroblog",
   "exercise:reverse-string-unicode-style:name": "String megfordítása Unicode stílusban",
-  "exercise:reverse-string-unicode-style:blurb": "Fordítsd meg az adott Unicode stringet vagy kifejezést."
+  "exercise:reverse-string-unicode-style:blurb": "Fordítsd meg az adott Unicode stringet vagy kifejezést.",
+  "exercise:prism:name": "Prizma",
+  "exercise:prism:blurb": "Számítsd ki a lézer útját fénytörő prizmákon keresztül.",
+  "exercise:prism:source": "FraSanga"
 }

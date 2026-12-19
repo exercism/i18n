@@ -607,5 +607,8 @@
   "exercise:micro-blog:blurb": "Με δεδομένη μια συμβολοσειρά εισόδου, περιόρισέ τη σε 5 χαρακτήρες.",
   "exercise:micro-blog:name": "Μικροϊστολόγιο",
   "exercise:reverse-string-unicode-style:name": "Αντιστροφή συμβολοσειράς σε στυλ Unicode",
-  "exercise:reverse-string-unicode-style:blurb": "Αντιστρέψε μια συμβολοσειρά ή φράση Unicode που σου δίνεται."
+  "exercise:reverse-string-unicode-style:blurb": "Αντιστρέψε μια συμβολοσειρά ή φράση Unicode που σου δίνεται.",
+  "exercise:prism:name": "Πρίσμα",
+  "exercise:prism:blurb": "Υπολόγισε τη διαδρομή μιας ακτίνας λέιζερ μέσα από διαθλαστικά πρίσματα.",
+  "exercise:prism:source": "FraSanga"
 }

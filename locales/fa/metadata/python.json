@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "با داشتن یک رشته‌ی ورودی، آن را به ۵ نویسه کوتاه کنید.",
   "exercise:micro-blog:name": "میکروبلاگ",
   "exercise:reverse-string-unicode-style:name": "معکوس کردن رشته به سبک یونیکد",
-  "exercise:reverse-string-unicode-style:blurb": "یک رشته یا عبارت یونیکد داده‌شده را معکوس کنید."
+  "exercise:reverse-string-unicode-style:blurb": "یک رشته یا عبارت یونیکد داده‌شده را معکوس کنید.",
+  "exercise:prism:name": "منشور",
+  "exercise:prism:blurb": "مسیر پرتو لیزر را از میان منشورهای شکست‌دهنده محاسبه کنید.",
+  "exercise:prism:source": "FraSanga"
 }

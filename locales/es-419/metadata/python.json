@@ -601,5 +601,8 @@
   "exercise:micro-blog:blurb": "Dado un string como argumento, trúncalo a 5 caracteres.",
   "exercise:micro-blog:name": "Microblog",
   "exercise:reverse-string-unicode-style:name": "Invertir string al estilo Unicode",
-  "exercise:reverse-string-unicode-style:blurb": "Invierte un string o frase Unicode dado."
+  "exercise:reverse-string-unicode-style:blurb": "Invierte un string o frase Unicode dado.",
+  "exercise:prism:name": "Prisma",
+  "exercise:prism:blurb": "Calcula la trayectoria de un láser a través de prismas refractivos.",
+  "exercise:prism:source": "FraSanga"
 }
