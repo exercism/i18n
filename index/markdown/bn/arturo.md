@@ -61,8 +61,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 ### Collatz Conjecture (কোলাটজ অনুমান)
 
 - `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/bn/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/bn/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
-  - [`c35bdeb67d`](../../../locales/bn/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/bn/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+  - [`4009942af0`](../../../locales/bn/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
 
 ### Conway's Game of Life (কনওয়ের গেম অফ লাইফ)
 
@@ -71,8 +71,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### D&D Character (D&D ক্যারেক্টার)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/bn/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
-  - [`e14e7949d6`](../../../locales/bn/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/bn/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+  - [`058037575c`](../../../locales/bn/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
 - `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/bn/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (ডার্টস)
@@ -209,10 +209,10 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Pascal's Triangle (প্যাসকেলের ত্রিভুজ)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/bn/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
-  - [`0f58f00696`](../../../locales/bn/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/bn/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
-  - [`eab454e5a6`](../../../locales/bn/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/bn/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+  - [`4fa8855382`](../../../locales/bn/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/bn/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+  - [`c2bc6f5d21`](../../../locales/bn/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
 
 ### Perfect Numbers (নিখুঁত সংখ্যা)
 
@@ -225,8 +225,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Pig Latin (পিগ ল্যাটিন)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/bn/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
-  - [`a9645ac236`](../../../locales/bn/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/bn/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+  - [`4ee60a75d1`](../../../locales/bn/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
 - `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/bn/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (মৌলিক গুণনীয়ক)
@@ -284,11 +284,11 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Roman Numerals (রোমান সংখ্যা)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/bn/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
-  - [`50e2f5bf1c`](../../../locales/bn/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/bn/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+  - [`fe28f4d99a`](../../../locales/bn/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
 - `instructions.append.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/roman-numerals/.docs/instructions.append.md)): [Latest](../../../locales/bn/content/fb/26/dd6a3eddb4ba7cadb90a37d6b73d09f9e05e.md)
-- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/bn/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
-  - [`6fd942fef3`](../../../locales/bn/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/bn/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+  - [`06f484fe38`](../../../locales/bn/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
 
 ### Rotational Cipher (রোটেশনাল সাইফার)
 
@@ -305,8 +305,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Secret Handshake (গোপন হ্যান্ডশেক)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/bn/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
-  - [`d2120b9bf2`](../../../locales/bn/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/bn/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+  - [`5a2b229d46`](../../../locales/bn/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
 - `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/bn/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (সিরিজ)
@@ -315,8 +315,8 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Sieve (চালনি)
 
-- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
-  - [`71292e1782`](../../../locales/bn/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/bn/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+  - [`4b0f47d4fa`](../../../locales/bn/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
 - `introduction.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/bn/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Space Age (মহাকাশ যুগ)
@@ -396,12 +396,13 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### Installing Arturo locally (স্থানীয়ভাবে আর্টুরো ইনস্টল করা)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
-  - [`659b2c078a`](../../../locales/bn/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/arturo/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/bn/content/65/9b/2c078a4bd8a487ce4c2f9ecd934f01959f0f.md)
+  - [`99b6505602`](../../../locales/bn/content/99/b6/50560267708e62150853af6be1fce4ba09ea.md)
 
 ### Testing on the Arturo track (আর্টুরো ট্র্যাকে টেস্টিং)
 
-- `TESTS.md` ([English](https://github.com/exercism/arturo/blob/main/docs/TESTS.md)): [Latest](../../../locales/bn/content/5d/df/1df351e4d1867b7ef8d94ca7227a2b84dd19.md)
+- `TESTS.md` ([English](https://github.com/exercism/arturo/blob/main/docs/TESTS.md)): [Latest](../../../locales/bn/content/a7/f9/c4556b7218cddafb25942c52d593a58c72e4.md)
+  - [`5ddf1df351`](../../../locales/bn/content/5d/df/1df351e4d1867b7ef8d94ca7227a2b84dd19.md)
 
 ### Useful Arturo resources (আর্টুরোর প্রয়োজনীয় রিসোর্স)
 
@@ -415,4 +416,5 @@ This page is generated from [the index](../../json/bn/arturo.json) by `scripts/b
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/bn/content/5d/df/1df351e4d1867b7ef8d94ca7227a2b84dd19.md)
+- `tests.md` ([English](https://github.com/exercism/arturo/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/bn/content/a7/f9/c4556b7218cddafb25942c52d593a58c72e4.md)
+  - [`5ddf1df351`](../../../locales/bn/content/5d/df/1df351e4d1867b7ef8d94ca7227a2b84dd19.md)
