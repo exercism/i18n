@@ -201,11 +201,6 @@ await test("a wip exercise is not translatable English; every other status is", 
   // The queue reads the track's config.json on its own, so it has to agree.
   assert.ok(!("exercise:wip:name" in fileCopy("track-metadata", "config.json", JSON.stringify(config))));
 
-  // A concept entry has no status in any track repo, so every one is required.
-  const concepts = { ...TRACK_CONFIG, exercises: { concept: [], practice: [] }, concepts: [{ uuid: "c1", slug: "strings", name: "Strings", status: "wip" }] };
-  const conceptFiles = { "config.json": JSON.stringify(concepts), "concepts/strings/.meta/config.json": JSON.stringify({ blurb: "About strings." }) };
-  assert.equal(buildMetadataEnglish("track", asTree(conceptFiles), asReader(conceptFiles)).catalog["concept:strings:name"], "Strings");
-
   // The same exercises' whole files, which the registry matches by path.
   const withDocs = { ...files };
   for (const status of Object.keys(statuses)) withDocs[`exercises/practice/${status}/.docs/instructions.md`] = `# ${statuses[status]}\n`;
@@ -226,6 +221,35 @@ await test("a wip exercise is not translatable English; every other status is", 
   const finished = { ...withDocs, "config.json": JSON.stringify({ ...config, exercises: { concept: [], practice: entries.map((entry) => (entry.slug === "wip" ? { ...entry, status: "active" } : entry)) } }) };
   const required = requiredContent("track", asTree(finished), tree, { read: asReader(finished), baseRead: read });
   assert.deepEqual(required.map((file) => file.path), ["exercises/practice/wip/.docs/instructions.md"]);
+});
+
+await test("a wip concept is not translatable English; every other concept is", () => {
+  const filesWith = (statuses) => {
+    const concepts = Object.entries(statuses).map(([slug, status]) => ({ uuid: `c-${slug}`, slug, name: `Name of ${slug}`, ...(status ? { status } : {}) }));
+    const files = { "config.json": JSON.stringify({ ...TRACK_CONFIG, exercises: { concept: [], practice: [] }, concepts }) };
+    for (const slug of Object.keys(statuses)) {
+      files[`concepts/${slug}/.meta/config.json`] = JSON.stringify({ blurb: `Blurb for ${slug}.` });
+      files[`concepts/${slug}/about.md`] = `# About ${slug}\n`;
+      files[`concepts/${slug}/introduction.md`] = `# Introducing ${slug}\n`;
+    }
+    return files;
+  };
+  const conceptKeys = (catalog) => Object.keys(catalog).filter((key) => key.startsWith("concept:")).sort();
+  const draft = filesWith({ strings: null, loops: "active", sets: "wip" });
+  const { catalog } = buildMetadataEnglish("track", asTree(draft), asReader(draft));
+  assert.deepEqual(conceptKeys(catalog), ["concept:loops:blurb", "concept:loops:name", "concept:strings:blurb", "concept:strings:name"]);
+  assert.deepEqual(conceptKeys(fileCopy("track-metadata", "config.json", draft["config.json"])), ["concept:loops:name", "concept:strings:name"]);
+
+  const paths = (found) => found.map((file) => file.path).sort();
+  const live = ["concepts/loops/about.md", "concepts/loops/introduction.md", "concepts/strings/about.md", "concepts/strings/introduction.md"];
+  assert.deepEqual(paths(translatableFiles("track", asTree(draft), asReader(draft))), live);
+
+  // A concept that leaves wip requires its unchanged files and metadata.
+  const finished = filesWith({ strings: null, loops: "active", sets: null });
+  const required = requiredContent("track", asTree(finished), asTree(draft), { read: asReader(finished), baseRead: asReader(draft) });
+  assert.deepEqual(paths(required), ["concepts/sets/about.md", "concepts/sets/introduction.md"]);
+  const after = buildMetadataEnglish("track", asTree(finished), asReader(finished)).catalog;
+  assert.deepEqual(requiredUnits("metadata", after, catalog).map((unit) => unit.id).sort(), ["concept:sets:blurb", "concept:sets:name"]);
 });
 
 await test("a track doc is translatable only if the website serves it: ABOUT.md or a path in docs/config.json", () => {

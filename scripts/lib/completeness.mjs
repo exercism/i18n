@@ -21,7 +21,7 @@
 // use; see source-repo-workflows/README.md.
 
 import { CONTENT_TYPES, contentRelativePath, typeForPath, typesForKind } from "./content-types.mjs";
-import { servedTrackDocs, wipExerciseDirs } from "./source-repos.mjs";
+import { servedTrackDocs, wipDirs } from "./source-repos.mjs";
 import { englishUnits, targetEntries, unitHash } from "./catalogs.mjs";
 import { requiredCategories } from "./plurals.mjs";
 
@@ -30,15 +30,15 @@ const extensionOf = (file) => {
   return dot === -1 ? "" : file.slice(dot);
 };
 
-const EXERCISE_DIR = /^(exercises\/(?:practice|concept)\/[^/]+)\//;
+const ENTRY_DIR = /^(exercises\/(?:practice|concept)\/[^/]+|concepts\/[^/]+)\//;
 
 /**
  * The translatable files of one repo kind among some tree entries.
  *
  * The registry matches a path and opens no config, so it cannot tell a live
- * exercise from an unfinished one, or a track doc the website serves from one
- * it never shows. `read` is what lets this leave both out: with it, the track's
- * own config.json decides which exercises are `wip` (the same exercises whose
+ * exercise or concept from an unfinished one, or a track doc the website serves
+ * from one it never shows. `read` is what lets this leave both out: with it, the
+ * track's own config.json decides which entries are `wip` (the same ones whose
  * names and blurbs scripts/lib/metadata.mjs already leaves out of the catalog),
  * and its docs/config.json decides which docs are served (`servedTrackDocs`).
  * Both files must be among `entries`. Without `read`, every matched file is
@@ -58,13 +58,13 @@ const EXERCISE_DIR = /^(exercises\/(?:practice|concept)\/[^/]+)\//;
  */
 export function translatableFiles(kind, entries, read = null, { servedDocs = undefined } = {}) {
   const track = kind === "track";
-  const wip = read && track ? wipExerciseDirs(entries, read) : null;
+  const wip = read && track ? wipDirs(entries, read) : null;
   const served = !track ? null : servedDocs !== undefined ? servedDocs : read ? servedTrackDocs(entries, read) : null;
   const out = [];
   for (const entry of entries) {
     const type = typeForPath(kind, entry.path);
     if (!type) continue;
-    if (wip?.has(EXERCISE_DIR.exec(entry.path)?.[1])) continue;
+    if (wip?.has(ENTRY_DIR.exec(entry.path)?.[1])) continue;
     if (type === "track-docs" && served && !served.has(entry.path)) continue;
     out.push({ type, path: entry.path, id: entry.id, extension: extensionOf(entry.path) });
   }
@@ -86,9 +86,9 @@ export function metadataFiles(kind, entries) {
  * identical instructions were already translated.
  *
  * `read` and `baseRead` read blobs at each of the two refs, and each side's
- * config.json decides which of that side's exercises are `wip`, as each side's
+ * config.json decides which of that side's entries are `wip`, as each side's
  * docs/config.json decides which docs are served. Both sides are read, so an
- * exercise that leaves `wip` in this change requires its files, and so does a
+ * entry that leaves `wip` in this change requires its files, and so does a
  * doc that docs/config.json starts listing, even if the file itself is
  * unchanged: neither was required at the base, and nobody has translated them.
  */

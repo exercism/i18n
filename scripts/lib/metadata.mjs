@@ -59,9 +59,9 @@
 //                                "wip": the website does not show it and nobody
 //                                can read it, so its copy is not English anyone
 //                                is waiting for. Every other status is included.
-//                                `isWipExercise` in source-repos.mjs is the rule,
+//                                `isWip` in source-repos.mjs is the rule,
 //                                shared with the content half.
-//     concepts[].name         -> concepts.name
+//     concepts[].name         -> concepts.name. Not a "wip" entry either.
 //     Not `language`: it becomes tracks.title, and "Ruby" is a proper name.
 //     Not `tags`: they are codes ("paradigm/functional"). The words a user reads
 //       come from Track::TAGS in the website's own Ruby, which is website copy.
@@ -97,7 +97,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { LOCALES_DIR, fail } from "./constants.mjs";
-import { isWipExercise } from "./source-repos.mjs";
+import { isWip } from "./source-repos.mjs";
 
 export const METADATA_KIND = "metadata";
 export const METADATA_TYPE_ID = "metadata";
@@ -209,13 +209,14 @@ function extractTrack(byPath, read, notes) {
   for (const type of ["concept", "practice"]) {
     for (const exercise of config.exercises?.[type] ?? []) {
       if (!slugOk(exercise?.slug, notes, "config.json exercises")) continue;
-      if (isWipExercise(exercise)) continue;
+      if (isWip(exercise)) continue;
       put(catalog, `exercise:${exercise.slug}:name`, exercise.name);
       wanted.push({ file: `exercises/${type}/${exercise.slug}/.meta/config.json`, prefix: `exercise:${exercise.slug}`, fields: ["blurb", "source"] });
     }
   }
   for (const concept of config.concepts ?? []) {
     if (!slugOk(concept?.slug, notes, "config.json concepts")) continue;
+    if (isWip(concept)) continue;
     put(catalog, `concept:${concept.slug}:name`, concept.name);
     wanted.push({ file: `concepts/${concept.slug}/.meta/config.json`, prefix: `concept:${concept.slug}`, fields: ["blurb"] });
   }
