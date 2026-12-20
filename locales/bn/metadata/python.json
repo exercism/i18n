@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "প্রদত্ত একটি ইউনিকোড স্ট্রিং বা বাক্যাংশ উল্টে দিন।",
   "exercise:prism:name": "প্রিজম",
   "exercise:prism:blurb": "প্রতিসারক প্রিজমের মধ্য দিয়ে একটি লেজারের পথ গণনা করুন।",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "রেজিস্টর কালার টলারেন্স",
+  "exercise:resistor-color-tolerance:blurb": "বিভিন্ন ব্যান্ডযুক্ত রেজিস্টরে ব্যবহৃত রঙের কোডকে মানুষের পড়ার উপযোগী লেবেলে রূপান্তর করুন।",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

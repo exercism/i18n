@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "Kehre einen gegebenen Unicode-String oder eine Zeichenfolge um.",
   "exercise:prism:name": "Prisma",
   "exercise:prism:blurb": "Berechne den Weg eines Lasers durch brechende Prismen.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "Farbtoleranz von Widerständen",
+  "exercise:resistor-color-tolerance:blurb": "Wandle Farbcodes, wie sie bei Widerständen mit unterschiedlichen Ringen verwendet werden, in eine für Menschen lesbare Bezeichnung um.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

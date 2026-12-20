@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "اعكس سلسلة نصية معطاة بترميز Unicode أو عبارة.",
   "exercise:prism:name": "المنشور",
   "exercise:prism:blurb": "احسب مسار شعاع ليزر عبر مناشير كاسرة للضوء.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "سماحية ألوان المقاومة",
+  "exercise:resistor-color-tolerance:blurb": "حوّل أكواد الألوان المستخدمة في المقاومات ذات الأشرطة المختلفة إلى تسمية يمكن للبشر قراءتها.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

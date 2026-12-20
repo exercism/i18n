@@ -514,6 +514,11 @@ This page is generated from [the index](../../json/el/python.json) by `scripts/b
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-expert/.docs/instructions.md)): [Latest](../../../locales/el/content/7a/de/62f3a4ef1ecfa77010b06803d718281fa596.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-expert/.docs/introduction.md)): [Latest](../../../locales/el/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
 
+### Resistor Color Tolerance (Ανοχή Χρώματος Αντίστασης)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/el/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/introduction.md)): [Latest](../../../locales/el/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
+
 ### Resistor Color Trio (Τρία χρώματα αντίστασης)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/el/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)

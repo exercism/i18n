@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "주어진 유니코드 문자열이나 구절을 뒤집어요.",
   "exercise:prism:name": "프리즘",
   "exercise:prism:blurb": "굴절 프리즘을 통과하는 레이저의 경로를 계산해요.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "저항 색 허용 오차",
+  "exercise:resistor-color-tolerance:blurb": "여러 띠가 있는 저항기에 사용되는 색상 코드를 사람이 읽을 수 있는 레이블로 변환해요.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

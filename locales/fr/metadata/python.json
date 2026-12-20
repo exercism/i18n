@@ -610,5 +610,8 @@
   "exercise:reverse-string-unicode-style:blurb": "Inverse une chaîne de caractères Unicode ou une phrase donnée.",
   "exercise:prism:name": "Prisme",
   "exercise:prism:blurb": "Calcule le trajet d'un laser à travers des prismes réfractifs.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "Tolérance des couleurs de résistance",
+  "exercise:resistor-color-tolerance:blurb": "Convertis les codes couleur utilisés sur les résistances à plusieurs bandes en une étiquette lisible par un humain.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

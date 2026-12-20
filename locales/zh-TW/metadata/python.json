@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "反轉指定的 Unicode 字串或詞句。",
   "exercise:prism:name": "稜鏡",
   "exercise:prism:blurb": "計算雷射光穿過折射稜鏡的路徑。",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "電阻色碼容差",
+  "exercise:resistor-color-tolerance:blurb": "將電阻器上不同色帶所用的色碼轉換成人類可讀的標籤。",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

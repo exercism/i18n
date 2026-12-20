@@ -610,5 +610,8 @@
   "exercise:reverse-string-unicode-style:blurb": "Розверніть заданий рядок тексту Unicode (англ. string) або фразу.",
   "exercise:prism:name": "Призма",
   "exercise:prism:blurb": "Обчислити шлях лазера крізь заломлювальні призми.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "Кольоровий допуск резистора",
+  "exercise:resistor-color-tolerance:blurb": "Перетворіть кольорові коди, які використовують на резисторах із різною кількістю смуг, у зрозумілу для людини позначку.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

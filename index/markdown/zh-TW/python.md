@@ -514,6 +514,11 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-expert/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/7a/de/62f3a4ef1ecfa77010b06803d718281fa596.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-expert/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
 
+### Resistor Color Tolerance (電阻色碼容差)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
+
 ### Resistor Color Trio (電阻色碼三色環)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)

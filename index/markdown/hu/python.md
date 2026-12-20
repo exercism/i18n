@@ -605,6 +605,11 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-expert/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
   - [`fd9e05efc4`](../../../locales/hu/content/fd/9e/05efc4d93b8df536a5d2f92f8109f32ecd2c.md)
 
+### Resistor Color Tolerance (Ellenállás színtűrése)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-tolerance/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/8f/112afd4f6c408fb430028c04399a6be58ad1.md)
+
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)

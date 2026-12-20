@@ -604,5 +604,8 @@
   "exercise:reverse-string-unicode-style:blurb": "Invierte un string o una frase Unicode dados.",
   "exercise:prism:name": "Prisma",
   "exercise:prism:blurb": "Calcula la trayectoria de un láser a través de prismas refractantes.",
-  "exercise:prism:source": "FraSanga"
+  "exercise:prism:source": "FraSanga",
+  "exercise:resistor-color-tolerance:name": "Tolerancia de color de la resistencia",
+  "exercise:resistor-color-tolerance:blurb": "Convierte los códigos de color que se usan en las resistencias con distintas bandas en una etiqueta legible para las personas.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }
