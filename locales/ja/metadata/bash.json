@@ -359,5 +359,7 @@
   "exercise:log-analyzer:blurb": "Webサービスのログファイルを調査しながら、パイプラインとコマンドリストについて学びます。",
   "exercise:ghost-gobble-arcade-game:blurb": "アーケードゲームのルールを書きながら、関数について学びます。",
   "exercise:lighthouse-logbook:blurb": "灯台のログブックを付けながら、リダイレクトについて学びます。",
-  "exercise:party-invitations:blurb": "パーティーの招待状を書きながら、ヒアドキュメントとヒアストリングについて学びます。"
+  "exercise:party-invitations:blurb": "パーティーの招待状を書きながら、ヒアドキュメントとヒアストリングについて学びます。",
+  "concept:getopts:name": "getoptsによるオプション解析",
+  "concept:getopts:blurb": "getopts組み込みコマンドを使うと、bashスクリプトや関数で短い形式のコマンドラインオプションと引数を確実に解析できます。"
 }

@@ -359,5 +359,7 @@
   "exercise:log-analyzer:blurb": "تعلّم عن خطوط الأنابيب وقوائم الأوامر أثناء فحص ملف سجل خدمة ويب.",
   "exercise:ghost-gobble-arcade-game:blurb": "تعلّم عن الدوال أثناء كتابة قواعد لعبة أركيد.",
   "exercise:lighthouse-logbook:blurb": "تعلّم عن إعادة التوجيه أثناء تدوين سجل منارة.",
-  "exercise:party-invitations:blurb": "تعلّم عن مستندات here والسلاسل النصية here أثناء كتابة دعوات الحفلة."
+  "exercise:party-invitations:blurb": "تعلّم عن مستندات here والسلاسل النصية here أثناء كتابة دعوات الحفلة.",
+  "concept:getopts:name": "تحليل الخيارات باستخدام getopts",
+  "concept:getopts:blurb": "حلّل خيارات سطر الأوامر القصيرة ووسائطه بشكل موثوق في سكربتات bash ودوالها باستخدام الأمر المدمج getopts."
 }

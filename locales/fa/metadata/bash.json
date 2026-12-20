@@ -359,5 +359,7 @@
   "exercise:log-analyzer:blurb": "در حین بررسی فایل لاگ یک وب‌سرویس، درباره‌ی خط لوله‌ها و فهرست‌های دستور یاد بگیرید.",
   "exercise:ghost-gobble-arcade-game:blurb": "در حین نوشتن قوانین یک بازی آرکید، درباره‌ی توابع یاد بگیرید.",
   "exercise:lighthouse-logbook:blurb": "در حین نگهداری دفترچه‌ی لاگ یک فانوس دریایی، درباره‌ی تغییر مسیر خروجی یاد بگیرید.",
-  "exercise:party-invitations:blurb": "در حین نوشتن دعوت‌نامه‌های مهمانی، درباره‌ی here documentها و here stringها یاد بگیرید."
+  "exercise:party-invitations:blurb": "در حین نوشتن دعوت‌نامه‌های مهمانی، درباره‌ی here documentها و here stringها یاد بگیرید.",
+  "concept:getopts:name": "تجزیه‌ی گزینه‌ها با `getopts`",
+  "concept:getopts:blurb": "با استفاده از دستور درون‌ساخت `getopts`، گزینه‌ها و آرگومان‌های کوتاه خط فرمان را در اسکریپت‌ها و توابع bash به‌شکل مطمئن تجزیه کنید."
 }

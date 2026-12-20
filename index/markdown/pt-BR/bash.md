@@ -783,6 +783,11 @@ This page is generated from [the index](../../json/pt-BR/bash.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/pt-BR/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/pt-BR/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 
+### Option Parsing with getopts (Análise de opções com getopts)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/introduction.md)): [Latest](../../../locales/pt-BR/content/02/9c/d63f8023b438f931f136b74c23f6ae2a9c74.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/about.md)): [Latest](../../../locales/pt-BR/content/db/76/d52a7fa850463663065ee393d5f03089b74f.md)
+
 ### Pipelines and Command Lists (Pipelines e listas de comandos)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/introduction.md)): [Latest](../../../locales/pt-BR/content/b9/d1/c9402863b5e7739a37ec960493108fb61cd9.md)

@@ -359,5 +359,7 @@
   "exercise:log-analyzer:blurb": "調查網路服務日誌檔的同時，學習管線與指令清單。",
   "exercise:ghost-gobble-arcade-game:blurb": "撰寫街機遊戲規則的同時，學習函式。",
   "exercise:lighthouse-logbook:blurb": "記錄燈塔日誌的同時，學習重新導向。",
-  "exercise:party-invitations:blurb": "撰寫派對邀請函的同時，學習 here document 和 here string。"
+  "exercise:party-invitations:blurb": "撰寫派對邀請函的同時，學習 here document 和 here string。",
+  "concept:getopts:name": "使用 getopts 解析選項",
+  "concept:getopts:blurb": "在 bash 腳本與函式中，使用 getopts 內建指令可靠地解析短的命令列選項與引數。"
 }

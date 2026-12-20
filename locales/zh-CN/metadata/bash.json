@@ -359,5 +359,7 @@
   "exercise:log-analyzer:blurb": "在排查某个 Web 服务的日志文件时，了解管道和命令列表。",
   "exercise:ghost-gobble-arcade-game:blurb": "在编写街机游戏规则的同时，了解函数。",
   "exercise:lighthouse-logbook:blurb": "在记录灯塔日志簿的同时，了解重定向。",
-  "exercise:party-invitations:blurb": "在写派对邀请函的同时，了解 here document 和 here string。"
+  "exercise:party-invitations:blurb": "在写派对邀请函的同时，了解 here document 和 here string。",
+  "concept:getopts:name": "使用 getopts 解析选项",
+  "concept:getopts:blurb": "在 bash 脚本和函数中使用 getopts 内置命令，可靠地解析短命令行选项和参数。"
 }

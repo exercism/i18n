@@ -362,5 +362,7 @@
   "exercise:log-analyzer:blurb": "Apprends les pipelines et les listes de commandes tout en enquêtant sur le fichier journal d'un service web.",
   "exercise:ghost-gobble-arcade-game:blurb": "Apprends les fonctions tout en écrivant les règles d'un jeu d'arcade.",
   "exercise:lighthouse-logbook:blurb": "Apprends la redirection tout en tenant le journal de bord d'un phare.",
-  "exercise:party-invitations:blurb": "Apprends les _here documents_ et les _here strings_ tout en écrivant des invitations de fête."
+  "exercise:party-invitations:blurb": "Apprends les _here documents_ et les _here strings_ tout en écrivant des invitations de fête.",
+  "concept:getopts:name": "Analyse des options avec `getopts`",
+  "concept:getopts:blurb": "Analyse de manière fiable les options courtes et les arguments de la ligne de commande dans les scripts et les fonctions bash grâce à la commande intégrée `getopts`."
 }

@@ -362,5 +362,7 @@
   "exercise:log-analyzer:blurb": "Вивчаємо конвеєри та списки команд, досліджуючи файл журналу вебсервісу.",
   "exercise:ghost-gobble-arcade-game:blurb": "Вивчаємо функції, пишучи правила аркадної гри.",
   "exercise:lighthouse-logbook:blurb": "Вивчаємо перенаправлення, ведучи журнал маяка.",
-  "exercise:party-invitations:blurb": "Вивчаємо here-документи та here-рядки, пишучи запрошення на вечірку."
+  "exercise:party-invitations:blurb": "Вивчаємо here-документи та here-рядки, пишучи запрошення на вечірку.",
+  "concept:getopts:name": "Розбір опцій за допомогою getopts",
+  "concept:getopts:blurb": "Надійно розбираємо короткі опції та аргументи командного рядка в сценаріях і функціях bash за допомогою вбудованої команди getopts."
 }

@@ -783,6 +783,11 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 
+### Option Parsing with getopts (getopts के साथ ऑप्शन पार्सिंग)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/introduction.md)): [Latest](../../../locales/hi/content/02/9c/d63f8023b438f931f136b74c23f6ae2a9c74.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/about.md)): [Latest](../../../locales/hi/content/db/76/d52a7fa850463663065ee393d5f03089b74f.md)
+
 ### Pipelines and Command Lists (पाइपलाइन और कमांड सूची)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/introduction.md)): [Latest](../../../locales/hi/content/b9/d1/c9402863b5e7739a37ec960493108fb61cd9.md)

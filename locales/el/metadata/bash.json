@@ -362,5 +362,7 @@
   "exercise:log-analyzer:blurb": "Μάθε για τα pipelines και τις λίστες εντολών, ερευνώντας το αρχείο καταγραφής μιας υπηρεσίας web.",
   "exercise:ghost-gobble-arcade-game:blurb": "Μάθε για τις συναρτήσεις, γράφοντας τους κανόνες ενός παιχνιδιού arcade.",
   "exercise:lighthouse-logbook:blurb": "Μάθε για την ανακατεύθυνση, κρατώντας το ημερολόγιο ενός φάρου.",
-  "exercise:party-invitations:blurb": "Μάθε για τα here documents και τα here strings, γράφοντας προσκλήσεις για πάρτι."
+  "exercise:party-invitations:blurb": "Μάθε για τα here documents και τα here strings, γράφοντας προσκλήσεις για πάρτι.",
+  "concept:getopts:name": "Ανάλυση επιλογών με το getopts",
+  "concept:getopts:blurb": "Ανάλυσε με αξιοπιστία σύντομες επιλογές και ορίσματα γραμμής εντολών σε σενάρια και συναρτήσεις bash, χρησιμοποιώντας την ενσωματωμένη εντολή getopts."
 }

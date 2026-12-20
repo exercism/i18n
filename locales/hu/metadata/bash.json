@@ -362,5 +362,7 @@
   "exercise:log-analyzer:blurb": "Ismerd meg a pipeline-okat és a parancslistákat, miközben egy webes szolgáltatás naplófájlját vizsgálod.",
   "exercise:ghost-gobble-arcade-game:blurb": "Ismerd meg a függvényeket, miközben egy játéktermi játék szabályait írod meg.",
   "exercise:lighthouse-logbook:blurb": "Ismerd meg az átirányítást, miközben egy világítótorony naplóját vezeted.",
-  "exercise:party-invitations:blurb": "Ismerd meg a here documenteket és a here stringeket, miközben parti meghívókat írsz."
+  "exercise:party-invitations:blurb": "Ismerd meg a here documenteket és a here stringeket, miközben parti meghívókat írsz.",
+  "concept:getopts:name": "Opciók feldolgozása a getopts segítségével",
+  "concept:getopts:blurb": "A getopts beépített paranccsal megbízhatóan dolgozd fel a rövid parancssori opciókat és argumentumokat bash-szkriptekben és függvényekben."
 }
