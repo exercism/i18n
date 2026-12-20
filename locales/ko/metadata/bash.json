@@ -361,5 +361,7 @@
   "exercise:lighthouse-logbook:blurb": "등대 일지를 기록하면서 리다이렉션에 대해 배워요.",
   "exercise:party-invitations:blurb": "파티 초대장을 쓰면서 히어 도큐먼트와 히어 스트링에 대해 배워요.",
   "concept:getopts:name": "getopts로 옵션 파싱하기",
-  "concept:getopts:blurb": "getopts 빌트인을 사용해 bash 스크립트와 함수에서 짧은 명령줄 옵션과 인자를 안정적으로 파싱해요."
+  "concept:getopts:blurb": "getopts 빌트인을 사용해 bash 스크립트와 함수에서 짧은 명령줄 옵션과 인자를 안정적으로 파싱해요.",
+  "exercise:coffee-order:name": "커피 주문",
+  "exercise:coffee-order:blurb": "getopts로 짧은 옵션, 인자, 오류, 도움말 텍스트를 파싱하는 카페 주문 CLI 스크립트를 만들어요."
 }

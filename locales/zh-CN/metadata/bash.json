@@ -361,5 +361,7 @@
   "exercise:lighthouse-logbook:blurb": "在记录灯塔日志簿的同时，了解重定向。",
   "exercise:party-invitations:blurb": "在写派对邀请函的同时，了解 here document 和 here string。",
   "concept:getopts:name": "使用 getopts 解析选项",
-  "concept:getopts:blurb": "在 bash 脚本和函数中使用 getopts 内置命令，可靠地解析短命令行选项和参数。"
+  "concept:getopts:blurb": "在 bash 脚本和函数中使用 getopts 内置命令，可靠地解析短命令行选项和参数。",
+  "exercise:coffee-order:name": "咖啡订单",
+  "exercise:coffee-order:blurb": "编写一个咖啡馆点单 CLI 脚本，使用 getopts 解析短选项、参数、错误和帮助文本。"
 }

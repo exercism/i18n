@@ -361,5 +361,7 @@
   "exercise:lighthouse-logbook:blurb": "Lerne etwas über Umleitungen, während du das Logbuch eines Leuchtturms führst.",
   "exercise:party-invitations:blurb": "Lerne etwas über Here-Dokumente und Here-Strings, während du Party-Einladungen schreibst.",
   "concept:getopts:name": "Optionsanalyse mit getopts",
-  "concept:getopts:blurb": "Werte kurze Kommandozeilenoptionen und Argumente in Bash-Skripten und -Funktionen zuverlässig mit dem Builtin getopts aus."
+  "concept:getopts:blurb": "Werte kurze Kommandozeilenoptionen und Argumente in Bash-Skripten und -Funktionen zuverlässig mit dem Builtin getopts aus.",
+  "exercise:coffee-order:name": "Kaffeebestellung",
+  "exercise:coffee-order:blurb": "Schreibe ein Kommandozeilen-Skript für eine Kaffeebestellung, das mit getopts kurze Optionen, Argumente, Fehler und Hilfetext auswertet."
 }

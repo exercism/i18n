@@ -361,5 +361,7 @@
   "exercise:lighthouse-logbook:blurb": "Aprende sobre redirecionamento enquanto manténs o diário de bordo de um farol.",
   "exercise:party-invitations:blurb": "Aprende sobre here documents e here strings enquanto escreves convites de festa.",
   "concept:getopts:name": "Análise de opções com getopts",
-  "concept:getopts:blurb": "Analisa opções curtas e argumentos da linha de comandos de forma fiável em scripts e funções bash, usando o builtin getopts."
+  "concept:getopts:blurb": "Analisa opções curtas e argumentos da linha de comandos de forma fiável em scripts e funções bash, usando o builtin getopts.",
+  "exercise:coffee-order:name": "Pedido de Café",
+  "exercise:coffee-order:blurb": "Cria um script CLI para fazer pedidos de café, interpretando opções curtas, argumentos, erros e texto de ajuda com getopts."
 }

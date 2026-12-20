@@ -361,5 +361,7 @@
   "exercise:lighthouse-logbook:blurb": "記錄燈塔日誌的同時，學習重新導向。",
   "exercise:party-invitations:blurb": "撰寫派對邀請函的同時，學習 here document 和 here string。",
   "concept:getopts:name": "使用 getopts 解析選項",
-  "concept:getopts:blurb": "在 bash 腳本與函式中，使用 getopts 內建指令可靠地解析短的命令列選項與引數。"
+  "concept:getopts:blurb": "在 bash 腳本與函式中，使用 getopts 內建指令可靠地解析短的命令列選項與引數。",
+  "exercise:coffee-order:name": "咖啡點單",
+  "exercise:coffee-order:blurb": "使用 getopts 解析短選項、引數、錯誤與說明文字，寫出一個咖啡廳點單的 CLI 腳本。"
 }

@@ -364,5 +364,7 @@
   "exercise:lighthouse-logbook:blurb": "Ismerd meg az átirányítást, miközben egy világítótorony naplóját vezeted.",
   "exercise:party-invitations:blurb": "Ismerd meg a here documenteket és a here stringeket, miközben parti meghívókat írsz.",
   "concept:getopts:name": "Opciók feldolgozása a getopts segítségével",
-  "concept:getopts:blurb": "A getopts beépített paranccsal megbízhatóan dolgozd fel a rövid parancssori opciókat és argumentumokat bash-szkriptekben és függvényekben."
+  "concept:getopts:blurb": "A getopts beépített paranccsal megbízhatóan dolgozd fel a rövid parancssori opciókat és argumentumokat bash-szkriptekben és függvényekben.",
+  "exercise:coffee-order:name": "Kávérendelés",
+  "exercise:coffee-order:blurb": "Készíts egy kávézói rendeléseket kezelő parancssori szkriptet, amely a getopts segítségével dolgozza fel a rövid opciókat, az argumentumokat, a hibákat és a súgószöveget."
 }

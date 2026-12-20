@@ -595,6 +595,12 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/introduction.md)): [Latest](../../../locales/hu/content/74/02/9ca1a6a5e2ea26637776c24e8df48656840f.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/cars-assemble/.docs/hints.md)): [Latest](../../../locales/hu/content/8e/e6/4f3b0c86b9bc75812e7460837fa7622b6c60.md)
 
+### Coffee Order (Kávérendelés)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/coffee-order/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/a1/2fad15ce70936182ef178fac310ee5fa9b8d.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/coffee-order/.docs/introduction.md)): [Latest](../../../locales/hu/content/b7/ed/e0983b55f1dfd1365a931ea0ca1ec73d9e67.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/coffee-order/.docs/hints.md)): [Latest](../../../locales/hu/content/d3/a1/3012e690852af0b16ed72487c8331c2d8b99.md)
+
 ### Elyses Enchantments (Elyse varázslatai)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/elyses-enchantments/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/a2/5d24def8d9fc38b60a768ad5a49b675e3555.md)
