@@ -235,5 +235,8 @@
   "doc:tests:title": "ARM64 어셈블리 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 ARM64 어셈블리 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 ARM64 어셈블리 자료",
-  "doc:resources:blurb": "ARM64 어셈블리를 익히는 데 도움이 되는 유용한 자료 모음"
+  "doc:resources:blurb": "ARM64 어셈블리를 익히는 데 도움이 되는 유용한 자료 모음",
+  "exercise:baffling-birthdays:name": "놀라운 생일",
+  "exercise:baffling-birthdays:blurb": "생일 역설의 확률을 추정해요.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

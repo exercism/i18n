@@ -235,5 +235,8 @@
   "doc:tests:title": "تست کردن در مسیر ARM64 Assembly",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های ARM64 Assembly خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید ARM64 Assembly",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به شما در تسلط بر ARM64 Assembly"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به شما در تسلط بر ARM64 Assembly",
+  "exercise:baffling-birthdays:name": "تولدهای گیج‌کننده",
+  "exercise:baffling-birthdays:blurb": "احتمال‌های پارادوکس تولد را تخمین بزنید.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

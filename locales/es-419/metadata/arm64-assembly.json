@@ -235,5 +235,8 @@
   "doc:tests:title": "Cómo probar en el track de ARM64 Assembly",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de ARM64 Assembly en Exercism",
   "doc:resources:title": "Recursos útiles de ARM64 Assembly",
-  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar ARM64 Assembly"
+  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar ARM64 Assembly",
+  "exercise:baffling-birthdays:name": "Cumpleaños desconcertantes",
+  "exercise:baffling-birthdays:blurb": "Estima las probabilidades de la paradoja del cumpleaños.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

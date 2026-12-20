@@ -235,5 +235,8 @@
   "doc:tests:title": "Tesztelés az ARM64 assembly kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld az ARM64 assembly feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos ARM64 assembly források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani az ARM64 assemblyt"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani az ARM64 assemblyt",
+  "exercise:baffling-birthdays:name": "Meghökkentő születésnapok",
+  "exercise:baffling-birthdays:blurb": "Becsüld meg a születésnapi paradoxon valószínűségeit.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

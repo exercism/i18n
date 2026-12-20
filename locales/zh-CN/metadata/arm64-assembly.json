@@ -235,5 +235,8 @@
   "doc:tests:title": "在 ARM64 汇编学习路径上测试",
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 ARM64 汇编练习",
   "doc:resources:title": "实用的 ARM64 汇编资源",
-  "doc:resources:blurb": "帮助你精通 ARM64 汇编的实用资源合集"
+  "doc:resources:blurb": "帮助你精通 ARM64 汇编的实用资源合集",
+  "exercise:baffling-birthdays:name": "令人困惑的生日",
+  "exercise:baffling-birthdays:blurb": "估算生日悖论的概率。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

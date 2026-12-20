@@ -235,5 +235,8 @@
   "doc:tests:title": "Δοκιμές στο track ARM64 Assembly",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε ARM64 Assembly στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για το ARM64 Assembly",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις το ARM64 Assembly"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις το ARM64 Assembly",
+  "exercise:baffling-birthdays:name": "Μπερδεμένα Γενέθλια",
+  "exercise:baffling-birthdays:blurb": "Εκτίμησε τις πιθανότητες του παράδοξου των γενεθλίων.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

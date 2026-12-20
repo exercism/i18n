@@ -235,5 +235,8 @@
   "doc:tests:title": "ARM64アセンブリトラックでのテスト",
   "doc:tests:blurb": "ExercismでARM64アセンブリの演習をテストする方法を学びましょう",
   "doc:resources:title": "ARM64アセンブリの役立つリソース",
-  "doc:resources:blurb": "ARM64アセンブリをマスターするのに役立つリソース集"
+  "doc:resources:blurb": "ARM64アセンブリをマスターするのに役立つリソース集",
+  "exercise:baffling-birthdays:name": "不可解な誕生日",
+  "exercise:baffling-birthdays:blurb": "誕生日のパラドックスの確率を推定してください。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

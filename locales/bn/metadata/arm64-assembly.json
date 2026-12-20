@@ -235,5 +235,8 @@
   "doc:tests:title": "ARM64 Assembly ট্র্যাক-এ টেস্ট করা",
   "doc:tests:blurb": "Exercism-এ আপনার ARM64 Assembly অনুশীলনীগুলো টেস্ট করার পদ্ধতি জানুন",
   "doc:resources:title": "কাজের ARM64 Assembly রিসোর্স",
-  "doc:resources:blurb": "ARM64 Assembly-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "ARM64 Assembly-এ দক্ষতা অর্জনে সহায়ক দরকারি রিসোর্সের একটি সংগ্রহ",
+  "exercise:baffling-birthdays:name": "হতবুদ্ধিকর জন্মদিন",
+  "exercise:baffling-birthdays:blurb": "জন্মদিন প্যারাডক্সের সম্ভাব্যতা অনুমান করুন।",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

@@ -235,5 +235,8 @@
   "doc:tests:title": "ARM64 Assembly ट्रैक पर टेस्ट कीजिए",
   "doc:tests:blurb": "Exercism पर अपने ARM64 Assembly अभ्यासों को टेस्ट करना सीखिए।",
   "doc:resources:title": "ARM64 Assembly के लिए उपयोगी संसाधन",
-  "doc:resources:blurb": "ARM64 Assembly में महारत हासिल करने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह।"
+  "doc:resources:blurb": "ARM64 Assembly में महारत हासिल करने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह।",
+  "exercise:baffling-birthdays:name": "चौंकाने वाले जन्मदिन",
+  "exercise:baffling-birthdays:blurb": "जन्मदिन विरोधाभास की प्रायिकताओं का अनुमान लगाइए।",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

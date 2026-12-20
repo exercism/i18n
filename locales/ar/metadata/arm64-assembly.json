@@ -235,5 +235,8 @@
   "doc:tests:title": "الاختبار في مسار ARM64 Assembly",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين ARM64 Assembly الخاصة بك على Exercism",
   "doc:resources:title": "مصادر مفيدة عن ARM64 Assembly",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان ARM64 Assembly"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان ARM64 Assembly",
+  "exercise:baffling-birthdays:name": "أعياد ميلاد محيّرة",
+  "exercise:baffling-birthdays:blurb": "قدّر احتمالات مفارقة أعياد الميلاد.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

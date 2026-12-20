@@ -235,5 +235,8 @@
   "doc:tests:title": "Тестування на треку асемблера ARM64",
   "doc:tests:blurb": "Дізнаймося, як тестувати свої вправи з асемблера ARM64 на Exercism",
   "doc:resources:title": "Корисні ресурси для асемблера ARM64",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати асемблер ARM64"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати асемблер ARM64",
+  "exercise:baffling-birthdays:name": "Незбагненні дні народження",
+  "exercise:baffling-birthdays:blurb": "Оцініть імовірності парадоксу днів народження.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }
