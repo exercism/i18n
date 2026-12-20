@@ -59,6 +59,11 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
   - [`21ca2ce0aa`](../../../locales/hu/content/21/ca/2ce0aa806b97f21182196eebe554c4b984ef.md)
   - [`2f712b1592`](../../../locales/hu/content/2f/71/2b15926ce38b30169ef840510b3aa4a42741.md)
 
+### Baffling Birthdays (Meghökkentő születésnapok)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/baffling-birthdays/.docs/instructions.md)): [Latest](../../../locales/hu/content/a0/1e/c86796ac6bc6e2873dca01003a8e5f02ee32.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/baffling-birthdays/.docs/introduction.md)): [Latest](../../../locales/hu/content/97/da/bd1e6cfffbcb4a20748b3b328e8cbc284b98.md)
+
 ### Bank Account (Bankszámla)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/bank-account/.docs/instructions.md)): [Latest](../../../locales/hu/content/73/98/fbea1882dcf62be8957af20bc28779a93cbd.md)

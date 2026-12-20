@@ -613,5 +613,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "Tolérance des couleurs de résistance",
   "exercise:resistor-color-tolerance:blurb": "Convertis les codes couleur utilisés sur les résistances à plusieurs bandes en une étiquette lisible par un humain.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "Anniversaires déroutants",
+  "exercise:baffling-birthdays:blurb": "Estime les probabilités du paradoxe des anniversaires.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

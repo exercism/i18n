@@ -613,5 +613,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "Кольоровий допуск резистора",
   "exercise:resistor-color-tolerance:blurb": "Перетворіть кольорові коди, які використовують на резисторах із різною кількістю смуг, у зрозумілу для людини позначку.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "Незбагненні дні народження",
+  "exercise:baffling-birthdays:blurb": "Оцініть імовірності парадоксу днів народження.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

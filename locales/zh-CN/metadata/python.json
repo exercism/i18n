@@ -607,5 +607,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "电阻色环容差",
   "exercise:resistor-color-tolerance:blurb": "把电阻上不同色环所用的色码转换成人类可读的标签。",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "令人困惑的生日",
+  "exercise:baffling-birthdays:blurb": "估算生日悖论的概率。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

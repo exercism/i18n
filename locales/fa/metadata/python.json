@@ -607,5 +607,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "تلورانس رنگ مقاومت",
   "exercise:resistor-color-tolerance:blurb": "کدهای رنگی به‌کاررفته روی مقاومت‌هایی با نوارهای مختلف را به برچسبی خوانا برای انسان تبدیل کنید.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "تولدهای گیج‌کننده",
+  "exercise:baffling-birthdays:blurb": "احتمال‌های پارادوکس تولد را تخمین بزنید.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

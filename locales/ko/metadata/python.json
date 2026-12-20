@@ -607,5 +607,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "저항 색 허용 오차",
   "exercise:resistor-color-tolerance:blurb": "여러 띠가 있는 저항기에 사용되는 색상 코드를 사람이 읽을 수 있는 레이블로 변환해요.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "놀라운 생일",
+  "exercise:baffling-birthdays:blurb": "생일 역설의 확률을 추정해요.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

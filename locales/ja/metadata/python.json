@@ -607,5 +607,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "抵抗器のカラーコードの許容差",
   "exercise:resistor-color-tolerance:blurb": "異なるバンドを持つ抵抗器で使われるカラーコードを、人が読めるラベルに変換します。",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "不可解な誕生日",
+  "exercise:baffling-birthdays:blurb": "誕生日のパラドックスの確率を推定してください。",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

@@ -613,5 +613,8 @@
   "exercise:prism:source": "FraSanga",
   "exercise:resistor-color-tolerance:name": "Ellenállás színtűrése",
   "exercise:resistor-color-tolerance:blurb": "Alakítsd át az ellenállásokon különböző sávokkal használt színkódokat ember számára olvasható címkévé.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:baffling-birthdays:name": "Meghökkentő születésnapok",
+  "exercise:baffling-birthdays:blurb": "Becsüld meg a születésnapi paradoxon valószínűségeit.",
+  "exercise:baffling-birthdays:source": "Erik Schierboom"
 }

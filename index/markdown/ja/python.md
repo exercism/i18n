@@ -50,6 +50,11 @@ This page is generated from [the index](../../json/ja/python.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/atbash-cipher/.docs/instructions.md)): [Latest](../../../locales/ja/content/1e/76/27b1e5989878f0f1bf735feb1300de7a2664.md)
 
+### Baffling Birthdays (不可解な誕生日)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/baffling-birthdays/.docs/instructions.md)): [Latest](../../../locales/ja/content/a0/1e/c86796ac6bc6e2873dca01003a8e5f02ee32.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/baffling-birthdays/.docs/introduction.md)): [Latest](../../../locales/ja/content/97/da/bd1e6cfffbcb4a20748b3b328e8cbc284b98.md)
+
 ### Bank Account (銀行口座)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/bank-account/.docs/instructions.md)): [Latest](../../../locales/ja/content/73/98/fbea1882dcf62be8957af20bc28779a93cbd.md)
