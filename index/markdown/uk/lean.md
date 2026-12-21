@@ -85,7 +85,8 @@ This page is generated from [the index](../../json/uk/lean.json) by `scripts/bui
 ### Clock (Годинник)
 
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/clock/.docs/instructions.md)): [Latest](../../../locales/uk/content/a1/ef/c7890dd49a17770c5fa8a18f3ccc636a80e3.md)
-- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/clock/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/58/54/0a98800554dd79d98975f91d6b0e7df214e6.md)
+- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/clock/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/93/df/13677e81cd9dc0c6d770e8125ff1f2fe44ab.md)
+  - [`58540a9880`](../../../locales/uk/content/58/54/0a98800554dd79d98975f91d6b0e7df214e6.md)
 
 ### Collatz Conjecture (Гіпотеза Коллатца)
 
@@ -143,7 +144,8 @@ This page is generated from [the index](../../json/uk/lean.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/dot-dsl/.docs/instructions.md)): [Latest](../../../locales/uk/content/23/6b/a6d103dede4c17bf3573e43a3f46936be179.md)
   - [`5e65ebef94`](../../../locales/uk/content/5e/65/ebef9436c86ec75a54714ffddc6da381c8ac.md)
-- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/8f/48/6d5106e3a12207534332a5e7dc59f42aa3db.md)
+- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/dot-dsl/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/a7/b7/e533e8984fbc390965afbec8d5442c524fdf.md)
+  - [`8f486d5106`](../../../locales/uk/content/8f/48/6d5106e3a12207534332a5e7dc59f42aa3db.md)
 
 ### Eliud's Eggs (Яйця Еліуда)
 
@@ -296,7 +298,8 @@ This page is generated from [the index](../../json/uk/lean.json) by `scripts/bui
 ### Perfect Numbers (Досконалі числа)
 
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/uk/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)
-- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/perfect-numbers/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/9d/ba/7e5e2f905460729252db3ed8cd5836dbc1d3.md)
+- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/perfect-numbers/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/95/43/74a8a5023f3efc095a9695cb3396a76cc1df.md)
+  - [`9dba7e5e2f`](../../../locales/uk/content/9d/ba/7e5e2f905460729252db3ed8cd5836dbc1d3.md)
 
 ### Phone Number (Номер телефону)
 
@@ -359,13 +362,15 @@ This page is generated from [the index](../../json/uk/lean.json) by `scripts/bui
 
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
   - [`1ac5cf5e9f`](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
-- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/4e/af/b262787a12bbd378c1356b14ba7a8170133e.md)
+- `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/8f/46/be4dd0fdf9c2e70b9673281ef854fa321c72.md)
+  - [`4eafb26278`](../../../locales/uk/content/4e/af/b262787a12bbd378c1356b14ba7a8170133e.md)
 
 ### Reverse List (Обернений список)
 
 - `instructions.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/reverse-list/.docs/instructions.md)): [Latest](../../../locales/uk/content/a3/3d/e524d6108a320e7f00c2713479a265480539.md)
 - `instructions.append.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/reverse-list/.docs/instructions.append.md)): [Latest](../../../locales/uk/content/96/7f/3eb40f0dc0999cdb39998a03337c7680c23d.md)
-- `hints.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/reverse-list/.docs/hints.md)): [Latest](../../../locales/uk/content/69/6d/cd1dd82a8808679612f2a7f0737523f82edc.md)
+- `hints.md` ([English](https://github.com/exercism/lean/blob/main/exercises/practice/reverse-list/.docs/hints.md)): [Latest](../../../locales/uk/content/d0/75/09fcc55e164bf13c63a4289cf205c82501b6.md)
+  - [`696dcd1dd8`](../../../locales/uk/content/69/6d/cd1dd82a8808679612f2a7f0737523f82edc.md)
 
 ### Reverse String (Перевернутий рядок)
 
