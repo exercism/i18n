@@ -67,7 +67,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Book Store (Könyvesbolt)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/book-store/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/57/95/2731ce75886b9cf1dea599f24aaeae653484.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/book-store/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
@@ -89,7 +90,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/aa/37/7b710211678b3be19d32d6fe775a10c756c4.md)
-- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/collatz-conjecture/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
 ### Conway's Game of Life (Conway életjátéka)
@@ -101,7 +103,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Crypto Square (Kriptonégyzet)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/crypto-square/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/1e/66/ce6349cc2543f70c0e9d31ee85910395ceb2.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/crypto-square/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
@@ -280,7 +283,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### OCR Numbers (OCR-számok)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/ocr-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/f5/0a/abcba32e4bc91dcc17fba24754f30f3cafd3.md)
 - `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/hu/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/ocr-numbers/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
@@ -293,7 +297,7 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/octal/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/e8/83/40a6ec1749005f85ef9995e04d4ef81b88c4.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/octal/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pangram/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/aa/8d/f8d2e1286cf088abc6ca2c16d8f883a38e7e.md)
@@ -302,9 +306,11 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/81/2c/18ab900663c104b0078be9fade56374c297e.md)
-- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/hu/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pascals-triangle/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
@@ -324,7 +330,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Pig Latin (Malaclatin)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/hu/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/hu/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
   - [`6c843080d4`](../../../locales/hu/content/6c/84/3080d445871fafbf2768deef48fbab032142.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pig-latin/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/5d/0e/40d13296c2f7095e9ef354ceae471af2fa2e.md)
 - `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/hu/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
@@ -379,7 +386,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/85/15/abbd0d0ebd4ff190e11daeae0759d42ddd76.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/resistor-color-trio/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
@@ -400,9 +408,11 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/ac/c5/15a12a09cfca0ab5393aacf0122f470bdfac.md)
-- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/roman-numerals/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
@@ -420,7 +430,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/secret-handshake/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/36/02/5adec82ee9c207e0ab0b7a89219e7e9713f4.md)
 - `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/secret-handshake/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
@@ -433,7 +444,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/sieve/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/12/0a/7d364dd4422c9cf649a9452e393d8485960c.md)
 - `introduction.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
@@ -462,7 +474,8 @@ This page is generated from [the index](../../json/hu/mips.json) by `scripts/bui
 
 ### State of Tic-Tac-Toe (Az amőba állása)
 
-- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `instructions.append.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/2f/94/daf028fc90d8fd4e315263fedee6916871e9.md)
 - `hints.md` ([English](https://github.com/exercism/mips/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/hints.md)): [Latest](../../../locales/hu/content/52/d6/5b0b624b4946462bf74face5944fd237f444.md)
 
