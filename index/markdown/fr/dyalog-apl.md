@@ -158,7 +158,8 @@ This page is generated from [the index](../../json/fr/dyalog-apl.json) by `scrip
 ### Hello World
 
 - `instructions.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/fr/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
-- `instructions.append.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/b2/36/f02b6168d821c66909ecfc32d7348f946572.md)
+- `instructions.append.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/cc/4c/739cfc8dd79feb07d1126d661f7919420edb.md)
+  - [`b236f02b61`](../../../locales/fr/content/b2/36/f02b6168d821c66909ecfc32d7348f946572.md)
 
 ### High Scores (Meilleurs scores)
 
@@ -492,7 +493,8 @@ This page is generated from [the index](../../json/fr/dyalog-apl.json) by `scrip
 
 ### help.md
 
-- `help.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/fr/content/d8/20/f421b9bf5caaeabdb92aa0f3f7a1d85af95b.md)
+- `help.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/fr/content/33/b5/3ea402c6fe7ed0513db9932af65d1fcaaec6.md)
+  - [`d820f421b9`](../../../locales/fr/content/d8/20/f421b9bf5caaeabdb92aa0f3f7a1d85af95b.md)
   - [`45aa2d6411`](../../../locales/fr/content/45/aa/2d6411fe5d62666ad52d0981ca77f05503cd.md)
 
 ### tests.md
