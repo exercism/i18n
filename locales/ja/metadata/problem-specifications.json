@@ -194,7 +194,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "ISBN検証",
   "exercise:isbn-verifier:blurb": "与えられた文字列が有効なISBN-10かどうかを判定します。",
-  "exercise:isbn-verifier:source": "文字列を数値に変換することと、身近な実例を使った基本的な処理を題材にしています。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "アイソグラム",
   "exercise:isogram:blurb": "あるフレーズがアイソグラム（同じ文字を繰り返さない単語）かどうかを判定します。",
   "exercise:killer-sudoku-helper:title": "キラー数独ヘルパー",

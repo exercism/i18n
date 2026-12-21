@@ -314,7 +314,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "مُدقّق ISBN",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "الأيزوغرام",
   "exercise:isogram:blurb": "حدّد ما إذا كانت عبارة ما إيزوغرامًا، أي كلمة بلا حروف مكررة.",
   "exercise:killer-sudoku-helper:title": "مساعد Killer Sudoku",

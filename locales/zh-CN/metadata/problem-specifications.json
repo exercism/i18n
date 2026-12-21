@@ -394,7 +394,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "ISBN 校验器",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "无重复字母词",
   "exercise:isogram:blurb": "判断一个短语是否是无重复字母词，也就是不含重复字母的词。",
   "exercise:killer-sudoku-helper:title": "杀手数独助手",

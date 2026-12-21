@@ -274,7 +274,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "ISBN सत्यापनकर्ता",
   "exercise:isbn-verifier:blurb": "जाँचिए कि दी गई स्ट्रिंग एक मान्य ISBN-10 संख्या है या नहीं।",
-  "exercise:isbn-verifier:source": "एक स्ट्रिंग को संख्या में बदलना और जाने-पहचाने वास्तविक दुनिया के उदाहरण का उपयोग करके कुछ बुनियादी प्रोसेसिंग।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "आइसोग्राम",
   "exercise:isogram:blurb": "पता कीजिए कि कोई वाक्यांश आइसोग्राम है या नहीं, यानी ऐसा शब्द जिसमें कोई अक्षर दोहराया न गया हो।",
   "exercise:killer-sudoku-helper:title": "किलर सुडोकू सहायक",

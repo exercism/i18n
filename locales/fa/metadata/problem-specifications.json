@@ -394,7 +394,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "اعتبارسنج ISBN",
   "exercise:isbn-verifier:blurb": "بررسی کنید که آیا رشته‌ی داده‌شده یک شماره‌ی معتبر ISBN-10 است یا نه.",
-  "exercise:isbn-verifier:source": "تبدیل یک رشته به عدد و مقداری پردازش ساده، با بهره‌گیری از یک مثال ملموس از دنیای واقعی.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "ایزوگرام",
   "exercise:isogram:blurb": "مشخص کنید که آیا یک عبارت ایزوگرام است یا نه، یعنی کلمه‌ای که هیچ حرف تکراری ندارد.",
   "exercise:killer-sudoku-helper:title": "کمک‌کننده‌ی سودوکوی قاتل",

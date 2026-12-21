@@ -314,7 +314,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "ISBN 驗證器",
   "exercise:isbn-verifier:blurb": "檢查給定的字串是否為有效的 ISBN-10 號碼。",
-  "exercise:isbn-verifier:source": "將字串轉換成數字，並透過一個貼近現實生活的例子進行一些基本處理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "字母不重複的單字",
   "exercise:isogram:blurb": "判斷一個詞組是否為字母不重複的單字，也就是沒有重複字母的單字。",
   "exercise:killer-sudoku-helper:title": "殺手數獨助手",

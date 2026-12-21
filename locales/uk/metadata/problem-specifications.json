@@ -354,7 +354,7 @@
   "exercise:intergalactic-transmission:source": "Ка Го",
   "exercise:isbn-verifier:title": "Перевірка ISBN",
   "exercise:isbn-verifier:blurb": "Перевірте, чи поданий рядок тексту є коректним номером ISBN-10.",
-  "exercise:isbn-verifier:source": "Перетворення рядка тексту в число та деяке базове опрацювання на зрозумілому прикладі з реального життя.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "Ізограма",
   "exercise:isogram:blurb": "Визначте, чи є фраза ізограмою, тобто словом, у якому жодна літера не повторюється.",
   "exercise:killer-sudoku-helper:title": "Помічник для Killer Sudoku",

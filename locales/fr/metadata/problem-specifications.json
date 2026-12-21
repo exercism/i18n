@@ -314,7 +314,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "Vérificateur d'ISBN",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:title": "Isogramme",
   "exercise:isogram:blurb": "Déterminer si une phrase est un isogramme, un mot où aucune lettre ne se répète.",
   "exercise:killer-sudoku-helper:title": "Assistant de Killer Sudoku",

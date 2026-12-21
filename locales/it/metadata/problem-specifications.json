@@ -154,7 +154,7 @@
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "exercise:isbn-verifier:title": "Verificatore ISBN",
   "exercise:isbn-verifier:blurb": "Verifica se una stringa data è un numero ISBN-10 valido.",
-  "exercise:isbn-verifier:source": "Convertire una stringa in un numero e un po' di elaborazione di base, usando un esempio concreto del mondo reale.",
+  "exercise:isbn-verifier:source": "ISBN su Wikipedia",
   "exercise:isogram:title": "Isogramma",
   "exercise:isogram:blurb": "Determina se una frase è un isogramma, una parola senza lettere ripetute.",
   "exercise:killer-sudoku-helper:title": "Assistente per il Killer Sudoku",
