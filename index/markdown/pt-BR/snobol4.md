@@ -131,7 +131,8 @@ This page is generated from [the index](../../json/pt-BR/snobol4.json) by `scrip
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/snobol4/blob/main/docs/ABOUT.md)): [Latest](../../../locales/pt-BR/content/7e/ab/3101da288d30f75aa1e222c25226a2ccab94.md)
+- `ABOUT.md` ([English](https://github.com/exercism/snobol4/blob/main/docs/ABOUT.md)): [Latest](../../../locales/pt-BR/content/b1/4e/62d8c642debe6e6fca1d0f9b1c937abe0652.md)
+  - [`7eab3101da`](../../../locales/pt-BR/content/7e/ab/3101da288d30f75aa1e222c25226a2ccab94.md)
   - [`9864ed0030`](../../../locales/pt-BR/content/98/64/ed00303fd196319f4058cddc6994eaed0a14.md)
 
 ### How to learn SNOBOL4 (Como aprender SNOBOL4)

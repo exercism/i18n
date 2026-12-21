@@ -32,7 +32,7 @@
     "exercises/practice/wordy": {"en":"Wordy","hu":"Szószátyár"}
   },
   "paths": {
-    "docs/ABOUT.md": ["7eab3101da288d30f75aa1e222c25226a2ccab94"],
+    "docs/ABOUT.md": ["b14e62d8c642debe6e6fca1d0f9b1c937abe0652","7eab3101da288d30f75aa1e222c25226a2ccab94"],
     "docs/INSTALLATION.md": ["43e9458382e3dead03f5f212da3186d671014d1a"],
     "docs/LEARNING.md": ["c8cd93738c09994211f3995c9608c4b00fe8ec52"],
     "docs/RESOURCES.md": ["b4f2cce41d92cf7bad424674e09c02f6d870b2d8"],
