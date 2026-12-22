@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Дізнаймося про вказівники на прикладі підрахунку голосів на шкільних виборах.",
   "exercise:affine-cipher:name": "Афінний шифр",
   "exercise:affine-cipher:blurb": "Створіть реалізацію афінного шифру, стародавнього алгоритму шифрування з Близького Сходу.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Решта",
+  "exercise:change:blurb": "Правильно визначте решту, яку потрібно видати, використавши найменшу кількість монет.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

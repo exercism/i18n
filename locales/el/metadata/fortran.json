@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Μάθε για τους δείκτες μετρώντας τις ψήφους σε σχολικές εκλογές.",
   "exercise:affine-cipher:name": "Κρυπτογράφημα Affine",
   "exercise:affine-cipher:blurb": "Δημιούργησε μια υλοποίηση του κρυπτογραφήματος Affine, ενός αρχαίου αλγορίθμου κρυπτογράφησης από τη Μέση Ανατολή.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Ρέστα",
+  "exercise:change:blurb": "Υπολόγισε σωστά τα ρέστα που πρέπει να δοθούν χρησιμοποιώντας τον μικρότερο αριθμό κερμάτων.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

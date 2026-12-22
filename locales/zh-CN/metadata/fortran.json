@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "通过统计学校选举中的选票，学习指针。",
   "exercise:affine-cipher:name": "仿射密码",
   "exercise:affine-cipher:blurb": "实现仿射密码，这是一种起源于中东的古老加密算法。",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "找零",
+  "exercise:change:blurb": "用最少数量的硬币，正确算出应该找的零钱。",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

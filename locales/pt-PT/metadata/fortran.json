@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Aprende sobre apontadores ao contar os votos numa eleição escolar.",
   "exercise:affine-cipher:name": "Cifra afim",
   "exercise:affine-cipher:blurb": "Cria uma implementação da cifra afim, um antigo algoritmo de encriptação do Médio Oriente.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Troco",
+  "exercise:change:blurb": "Determina corretamente o troco a dar usando o menor número de moedas.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Aprende sobre los punteros contando los votos en una elección escolar.",
   "exercise:affine-cipher:name": "Cifrado afín",
   "exercise:affine-cipher:blurb": "Crea una implementación del cifrado afín, un antiguo algoritmo de cifrado de Medio Oriente.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Cambio",
+  "exercise:change:blurb": "Determina correctamente el cambio que se debe dar usando la menor cantidad de monedas.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

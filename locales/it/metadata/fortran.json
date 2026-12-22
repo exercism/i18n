@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Impara i puntatori contando i voti in un'elezione scolastica.",
   "exercise:affine-cipher:name": "Cifrario affine",
   "exercise:affine-cipher:blurb": "Crea un'implementazione del cifrario affine, un antico algoritmo di cifratura proveniente dal Medio Oriente.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Resto",
+  "exercise:change:blurb": "Determina correttamente il resto da dare usando il minor numero di monete.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

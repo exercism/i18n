@@ -49,6 +49,12 @@ This page is generated from [the index](../../json/pt-PT/fortran.json) by `scrip
   - [`edddb1413d`](../../../locales/pt-PT/content/ed/dd/b1413dc631ad121f28584b30f6c0c8356552.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/bob/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/ea/4a/80776b77fc8b547460b80cb4cdca084c0fa3.md)
 
+### Change (Troco)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/change/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/58/87/f4cb6937d20d8dfc81f7fe369959cb0dd129.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/change/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/94/34/3a04d8f936aa166ef6ee6b94a3b0b4bbf4d6.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/change/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/b4/f8/308a1b104c20cf45936c59c7b9deb2b67535.md)
+
 ### Collatz Conjecture (Conjetura de Collatz)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)

@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Découvre les pointeurs en comptant les votes d'une élection scolaire.",
   "exercise:affine-cipher:name": "Chiffrement affine",
   "exercise:affine-cipher:blurb": "Crée une implémentation du chiffrement affine, un ancien algorithme de chiffrement venu du Moyen-Orient.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Rendu de monnaie",
+  "exercise:change:blurb": "Détermine correctement la monnaie à rendre en utilisant le moins de pièces possible.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

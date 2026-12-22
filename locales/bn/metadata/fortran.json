@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "স্কুল নির্বাচনে ভোট গণনা করে পয়েন্টার সম্পর্কে জানুন।",
   "exercise:affine-cipher:name": "অ্যাফাইন সাইফার",
   "exercise:affine-cipher:blurb": "মধ্যপ্রাচ্যের প্রাচীন এনক্রিপশন অ্যালগরিদম অ্যাফাইন সাইফারের একটি ইমপ্লিমেন্টেশন তৈরি করুন।",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "খুচরা",
+  "exercise:change:blurb": "সবচেয়ে কম সংখ্যক কয়েন ব্যবহার করে কত খুচরা টাকা ফেরত দিতে হবে তা সঠিকভাবে নির্ধারণ করুন।",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

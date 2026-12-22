@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "透過計算學校選舉的選票，學習指標。",
   "exercise:affine-cipher:name": "仿射密碼",
   "exercise:affine-cipher:blurb": "實作仿射密碼，一種源自中東的古老加密演算法。",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "找零",
+  "exercise:change:blurb": "以最少的硬幣數量，正確算出應找回的零錢。",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "تعلّم المؤشرات من خلال عدّ الأصوات في انتخابات مدرسية.",
   "exercise:affine-cipher:name": "الشفرة الأفينية",
   "exercise:affine-cipher:blurb": "أنشئ تطبيقًا للشفرة الأفينية، وهي خوارزمية تشفير قديمة من الشرق الأوسط.",
-  "exercise:affine-cipher:source": "ويكيبيديا"
+  "exercise:affine-cipher:source": "ويكيبيديا",
+  "exercise:change:name": "الباقي",
+  "exercise:change:blurb": "حدّد الباقي الواجب إرجاعه باستخدام أقل عدد ممكن من العملات.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

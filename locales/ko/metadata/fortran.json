@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "학교 선거에서 투표 수를 세며 포인터에 대해 배워요.",
   "exercise:affine-cipher:name": "아핀 암호",
   "exercise:affine-cipher:blurb": "중동에서 만들어진 고대 암호화 알고리즘인 아핀 암호를 구현해요.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "거스름돈",
+  "exercise:change:blurb": "가장 적은 수의 동전으로 거스름돈을 정확히 계산해요.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

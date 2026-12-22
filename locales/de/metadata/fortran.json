@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "Lerne Zeiger kennen, indem du die Stimmen bei einer Schulwahl auszählst.",
   "exercise:affine-cipher:name": "Affine Chiffre",
   "exercise:affine-cipher:blurb": "Erstelle eine Implementierung der Affinen Chiffre, eines alten Verschlüsselungsalgorithmus aus dem Nahen Osten.",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "Wechselgeld",
+  "exercise:change:blurb": "Bestimme das herauszugebende Wechselgeld korrekt mit der kleinsten Anzahl an Münzen.",
+  "exercise:change:source": "Software Craftsmanship – Coin Change Kata"
 }

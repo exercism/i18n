@@ -272,5 +272,8 @@
   "exercise:election-day:blurb": "学校の選挙で票を数えて、ポインターについて学びましょう。",
   "exercise:affine-cipher:name": "アフィン暗号",
   "exercise:affine-cipher:blurb": "中東で生まれた古代の暗号アルゴリズム、アフィン暗号を実装してください。",
-  "exercise:affine-cipher:source": "Wikipedia"
+  "exercise:affine-cipher:source": "Wikipedia",
+  "exercise:change:name": "お釣り",
+  "exercise:change:blurb": "最も少ない枚数の硬貨で、渡すべきお釣りを正しく求めます。",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }
