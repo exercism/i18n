@@ -24,6 +24,7 @@ This page is generated from [the index](../../json/it/sml.json) by `scripts/buil
 ### All Your Base
 
 - `instructions.md` ([English](https://github.com/exercism/sml/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/it/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
+- `instructions.append.md` ([English](https://github.com/exercism/sml/blob/main/exercises/practice/all-your-base/.docs/instructions.append.md)): [Latest](../../../locales/it/content/7c/38/aed8e7eacfd390872301763b4b053cdd162c.md)
 - `introduction.md` ([English](https://github.com/exercism/sml/blob/main/exercises/practice/all-your-base/.docs/introduction.md)): [Latest](../../../locales/it/content/68/aa/ffbed953c276623458752955558a09819203.md)
 
 ### Allergies (Allergie)
