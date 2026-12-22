@@ -251,5 +251,8 @@
   "doc:tests:title": "Tesztelés az Arturo-kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan tesztelheted az Arturo-feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos Arturo-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani az Arturót"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani az Arturót",
+  "exercise:split-second-stopwatch:name": "Törtmásodperces stopperóra",
+  "exercise:split-second-stopwatch:blurb": "Kövesd nyomon az időt egy digitális stopperórával.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

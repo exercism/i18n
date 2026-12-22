@@ -251,5 +251,8 @@
   "doc:tests:title": "آزمایش کردن در مسیر Arturo",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های Arturo خود را در Exercism آزمایش کنید",
   "doc:resources:title": "منابع مفید برای Arturo",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید که به شما کمک می‌کند بر Arturo مسلط شوید"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید که به شما کمک می‌کند بر Arturo مسلط شوید",
+  "exercise:split-second-stopwatch:name": "کرنومتر دقیق",
+  "exercise:split-second-stopwatch:blurb": "زمان را با یک کرنومتر دیجیتال پیگیری کنید.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

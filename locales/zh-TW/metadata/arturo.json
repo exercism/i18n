@@ -251,5 +251,8 @@
   "doc:tests:title": "在 Arturo 軌道上測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 Arturo 練習",
   "doc:resources:title": "實用的 Arturo 資源",
-  "doc:resources:blurb": "一系列實用資源，幫助你精通 Arturo"
+  "doc:resources:blurb": "一系列實用資源，幫助你精通 Arturo",
+  "exercise:split-second-stopwatch:name": "分秒計時碼表",
+  "exercise:split-second-stopwatch:blurb": "用數位碼表記錄時間。",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

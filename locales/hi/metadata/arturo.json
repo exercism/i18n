@@ -251,5 +251,8 @@
   "doc:tests:title": "Arturo ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Arturo अभ्यासों का टेस्ट करना सीखिए",
   "doc:resources:title": "Arturo के उपयोगी संसाधन",
-  "doc:resources:blurb": "Arturo में महारत हासिल करने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह"
+  "doc:resources:blurb": "Arturo में महारत हासिल करने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह",
+  "exercise:split-second-stopwatch:name": "स्प्लिट-सेकंड स्टॉपवॉच",
+  "exercise:split-second-stopwatch:blurb": "एक डिजिटल स्टॉपवॉच की मदद से समय का हिसाब रखिए।",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

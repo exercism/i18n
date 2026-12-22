@@ -251,5 +251,8 @@
   "doc:tests:title": "Testar no percurso de Arturo",
   "doc:tests:blurb": "Aprende a testar os teus exercícios de Arturo no Exercism",
   "doc:resources:title": "Recursos úteis sobre Arturo",
-  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudarem a dominar o Arturo"
+  "doc:resources:blurb": "Uma coleção de recursos úteis para te ajudarem a dominar o Arturo",
+  "exercise:split-second-stopwatch:name": "Cronómetro de tempos parciais",
+  "exercise:split-second-stopwatch:blurb": "Acompanha o tempo através de um cronómetro digital.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

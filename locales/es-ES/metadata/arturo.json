@@ -251,5 +251,8 @@
   "doc:tests:title": "Probar en el track de Arturo",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de Arturo en Exercism",
   "doc:resources:title": "Recursos útiles de Arturo",
-  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Arturo"
+  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Arturo",
+  "exercise:split-second-stopwatch:name": "Cronómetro de precisión",
+  "exercise:split-second-stopwatch:blurb": "Lleva un registro del tiempo con un cronómetro digital.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

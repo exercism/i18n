@@ -251,5 +251,8 @@
   "doc:tests:title": "Testen im Arturo-Track",
   "doc:tests:blurb": "Lerne, wie du deine Arturo-Übungen auf Exercism testest",
   "doc:resources:title": "Nützliche Arturo-Ressourcen",
-  "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Arturo meistern kannst"
+  "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Arturo meistern kannst",
+  "exercise:split-second-stopwatch:name": "Stoppuhr mit Sekundenbruchteilen",
+  "exercise:split-second-stopwatch:blurb": "Behalte die Zeit mit einer digitalen Stoppuhr im Blick.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

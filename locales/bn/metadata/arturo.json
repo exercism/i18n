@@ -251,5 +251,8 @@
   "doc:tests:title": "আর্টুরো ট্র্যাকে টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার আর্টুরো অনুশীলনীগুলো কীভাবে টেস্ট করবেন তা শিখুন",
   "doc:resources:title": "আর্টুরোর প্রয়োজনীয় রিসোর্স",
-  "doc:resources:blurb": "আর্টুরোয় দক্ষ হয়ে উঠতে সহায়ক রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "আর্টুরোয় দক্ষ হয়ে উঠতে সহায়ক রিসোর্সের একটি সংগ্রহ",
+  "exercise:split-second-stopwatch:name": "স্প্লিট-সেকেন্ড স্টপওয়াচ",
+  "exercise:split-second-stopwatch:blurb": "একটি ডিজিটাল স্টপওয়াচের মাধ্যমে সময়ের হিসাব রাখুন।",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

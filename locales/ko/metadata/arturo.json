@@ -251,5 +251,8 @@
   "doc:tests:title": "Arturo 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Arturo 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 Arturo 자료",
-  "doc:resources:blurb": "Arturo를 마스터하는 데 도움이 되는 유용한 자료 모음이에요"
+  "doc:resources:blurb": "Arturo를 마스터하는 데 도움이 되는 유용한 자료 모음이에요",
+  "exercise:split-second-stopwatch:name": "정밀 스톱워치",
+  "exercise:split-second-stopwatch:blurb": "디지털 스톱워치로 시간을 기록해요.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

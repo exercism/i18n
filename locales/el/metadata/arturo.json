@@ -251,5 +251,8 @@
   "doc:tests:title": "Δοκιμές στη διαδρομή Arturo",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε Arturo στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για την Arturo",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις την Arturo"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις την Arturo",
+  "exercise:split-second-stopwatch:name": "Χρονόμετρο ακριβείας",
+  "exercise:split-second-stopwatch:blurb": "Παρακολούθησε τον χρόνο μέσω ενός ψηφιακού χρονομέτρου.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

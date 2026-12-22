@@ -251,5 +251,8 @@
   "doc:tests:title": "الاختبار في مسار Arturo",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين Arturo على Exercism",
   "doc:resources:title": "مصادر مفيدة عن Arturo",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Arturo"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Arturo",
+  "exercise:split-second-stopwatch:name": "ساعة الإيقاف اللحظية",
+  "exercise:split-second-stopwatch:blurb": "تتبّع الوقت عبر ساعة إيقاف رقمية.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

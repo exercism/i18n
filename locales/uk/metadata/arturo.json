@@ -251,5 +251,8 @@
   "doc:tests:title": "Тестування на треку Arturo",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з Arturo на Exercism",
   "doc:resources:title": "Корисні ресурси для Arturo",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Arturo"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Arturo",
+  "exercise:split-second-stopwatch:name": "Секундомір із проміжними часами",
+  "exercise:split-second-stopwatch:blurb": "Стежте за часом за допомогою цифрового секундоміра.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }
