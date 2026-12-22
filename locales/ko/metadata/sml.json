@@ -287,5 +287,8 @@
   "doc:tests:title": "Standard ML 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Standard ML 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 Standard ML 자료",
-  "doc:resources:blurb": "Standard ML을 마스터하는 데 도움이 되는 유용한 자료 모음"
+  "doc:resources:blurb": "Standard ML을 마스터하는 데 도움이 되는 유용한 자료 모음",
+  "exercise:change:name": "거스름돈",
+  "exercise:change:blurb": "가장 적은 수의 동전으로 거스름돈을 정확히 계산해요.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

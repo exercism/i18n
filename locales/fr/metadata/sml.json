@@ -287,5 +287,8 @@
   "doc:tests:title": "Teste sur le parcours Standard ML",
   "doc:tests:blurb": "Apprends à tester tes exercices Standard ML sur Exercism",
   "doc:resources:title": "Ressources utiles pour Standard ML",
-  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser Standard ML"
+  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser Standard ML",
+  "exercise:change:name": "Rendu de monnaie",
+  "exercise:change:blurb": "Détermine correctement la monnaie à rendre en utilisant le moins de pièces possible.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

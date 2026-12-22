@@ -287,5 +287,8 @@
   "doc:tests:title": "آزمایش در مسیر Standard ML",
   "doc:tests:blurb": "بیاموزید چگونه تمرین‌های Standard ML خود را در Exercism آزمایش کنید",
   "doc:resources:title": "منابع مفید Standard ML",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Standard ML"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Standard ML",
+  "exercise:change:name": "پول خرد",
+  "exercise:change:blurb": "پول خردی را که باید با کمترین تعداد سکه پرداخت شود، به‌درستی تعیین کنید.",
+  "exercise:change:source": "Software Craftsmanship - کاتای Coin Change"
 }

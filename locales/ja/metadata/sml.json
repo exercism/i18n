@@ -287,5 +287,8 @@
   "doc:tests:title": "Standard MLトラックでのテスト",
   "doc:tests:blurb": "ExercismでStandard MLの演習をテストする方法を学びましょう",
   "doc:resources:title": "役に立つStandard MLのリソース",
-  "doc:resources:blurb": "Standard MLの習得に役立つリソース集"
+  "doc:resources:blurb": "Standard MLの習得に役立つリソース集",
+  "exercise:change:name": "お釣り",
+  "exercise:change:blurb": "最も少ない枚数の硬貨で、渡すべきお釣りを正しく求めます。",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

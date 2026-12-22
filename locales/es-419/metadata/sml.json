@@ -287,5 +287,8 @@
   "doc:tests:title": "Cómo hacer pruebas en el track de Standard ML",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de Standard ML en Exercism",
   "doc:resources:title": "Recursos útiles de Standard ML",
-  "doc:resources:blurb": "Una colección de recursos útiles para que domines Standard ML"
+  "doc:resources:blurb": "Una colección de recursos útiles para que domines Standard ML",
+  "exercise:change:name": "Cambio",
+  "exercise:change:blurb": "Determina correctamente el cambio que se debe dar usando la menor cantidad de monedas.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

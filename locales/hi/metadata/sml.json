@@ -287,5 +287,8 @@
   "doc:tests:title": "Standard ML ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Standard ML अभ्यास कैसे टेस्ट करें, यह सीखिए।",
   "doc:resources:title": "उपयोगी Standard ML संसाधन",
-  "doc:resources:blurb": "Standard ML में अच्छी पकड़ बनाने में मदद के लिए उपयोगी संसाधनों का संग्रह।"
+  "doc:resources:blurb": "Standard ML में अच्छी पकड़ बनाने में मदद के लिए उपयोगी संसाधनों का संग्रह।",
+  "exercise:change:name": "खुल्ले",
+  "exercise:change:blurb": "सबसे कम सिक्कों का उपयोग करके दिए जाने वाले खुल्ले पैसे सही-सही निकालिए।",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

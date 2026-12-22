@@ -287,5 +287,8 @@
   "doc:tests:title": "Testen im Standard-ML-Track",
   "doc:tests:blurb": "Lerne, wie du deine Standard-ML-Übungen auf Exercism testest",
   "doc:resources:title": "Nützliche Ressourcen zu Standard ML",
-  "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Standard ML meistern kannst"
+  "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Standard ML meistern kannst",
+  "exercise:change:name": "Wechselgeld",
+  "exercise:change:blurb": "Bestimme das herauszugebende Wechselgeld korrekt mit der kleinsten Anzahl an Münzen.",
+  "exercise:change:source": "Software Craftsmanship – Coin Change Kata"
 }

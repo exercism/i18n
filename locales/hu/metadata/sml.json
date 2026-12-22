@@ -287,5 +287,8 @@
   "doc:tests:title": "Tesztelés a Standard ML kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan tesztelheted a Standard ML feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos források a Standard ML-hez",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Standard ML-t"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Standard ML-t",
+  "exercise:change:name": "Pénzváltás",
+  "exercise:change:blurb": "Határozd meg helyesen a visszajáró összeget a lehető legkevesebb érmével.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

@@ -287,5 +287,8 @@
   "doc:tests:title": "الاختبار في مسار Standard ML",
   "doc:tests:blurb": "تعلّم كيفية اختبار تمارين Standard ML الخاصة بك على Exercism",
   "doc:resources:title": "مصادر مفيدة لـ Standard ML",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Standard ML"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Standard ML",
+  "exercise:change:name": "الباقي",
+  "exercise:change:blurb": "حدّد الباقي الواجب إرجاعه باستخدام أقل عدد ممكن من العملات.",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

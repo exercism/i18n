@@ -287,5 +287,8 @@
   "doc:tests:title": "Standard ML ট্র্যাকে টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Standard ML অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা শিখুন",
   "doc:resources:title": "উপকারী Standard ML রিসোর্স",
-  "doc:resources:blurb": "Standard ML-এ দক্ষতা অর্জনে সহায়ক উপকারী রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "Standard ML-এ দক্ষতা অর্জনে সহায়ক উপকারী রিসোর্সের একটি সংগ্রহ",
+  "exercise:change:name": "খুচরা",
+  "exercise:change:blurb": "সবচেয়ে কম সংখ্যক কয়েন ব্যবহার করে কত খুচরা টাকা ফেরত দিতে হবে তা সঠিকভাবে নির্ধারণ করুন।",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }

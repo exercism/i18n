@@ -287,5 +287,8 @@
   "doc:tests:title": "Standard ML 的测试",
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Standard ML 练习",
   "doc:resources:title": "实用的 Standard ML 资源",
-  "doc:resources:blurb": "帮助你精通 Standard ML 的资源合集"
+  "doc:resources:blurb": "帮助你精通 Standard ML 的资源合集",
+  "exercise:change:name": "找零",
+  "exercise:change:blurb": "用最少数量的硬币，正确算出应该找的零钱。",
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
 }
