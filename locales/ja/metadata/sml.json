@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "二分探索アルゴリズムを実装してください。",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "与えられた文字列が有効なISBN-10かどうかを判定します。",
-  "exercise:isbn-verifier:source": "文字列を数値に変換することと、身近な実例を使った基本的な処理を題材にしています。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "あるフレーズがアイソグラム（同じ文字を繰り返さない単語）かどうかを判定します。",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "図が与えられたとき、幼稚園のクラスのそれぞれの子どもがどの植物を担当するのかを判定します。",

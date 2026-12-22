@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "نفّذ خوارزمية بحث ثنائي.",
   "exercise:binary-search:source": "ويكيبيديا",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "حدّد ما إذا كانت عبارة ما إيزوغرامًا، أي كلمة بلا حروف مكررة.",
   "exercise:isogram:source": "ويكيبيديا",
   "exercise:kindergarten-garden:blurb": "بمعلومية مخطط، حدّد النباتات التي يكون كل طفل في صف الروضة مسؤولًا عنها.",

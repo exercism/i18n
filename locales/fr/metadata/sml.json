@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "Implémente un algorithme de recherche binaire.",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "Déterminer si une phrase est un isogramme, un mot où aucune lettre ne se répète.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "À partir d'un diagramme, déterminer quelles plantes chaque enfant de la classe de maternelle doit entretenir.",

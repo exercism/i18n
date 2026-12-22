@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "একটি বাইনারি সার্চ অ্যালগরিদম ইমপ্লিমেন্ট করুন।",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "প্রদত্ত স্ট্রিংটি একটি বৈধ ISBN-10 নম্বর কি না তা যাচাই করুন।",
-  "exercise:isbn-verifier:source": "একটি স্ট্রিংকে সংখ্যায় রূপান্তর এবং বাস্তব জগতের একটি পরিচিত উদাহরণ ব্যবহার করে কিছু মৌলিক প্রক্রিয়াকরণ।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "একটি বাক্যাংশ আইসোগ্রাম কি না তা নির্ধারণ করুন, অর্থাৎ এমন একটি শব্দ যাতে কোনো অক্ষর পুনরাবৃত্তি হয় না।",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "একটি ডায়াগ্রাম দেওয়া থাকলে, কিংডারগার্টেন ক্লাসের প্রতিটি শিশু কোন কোন গাছের দায়িত্বে আছে তা নির্ধারণ করুন।",

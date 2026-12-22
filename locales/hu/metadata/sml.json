@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "Valósítsd meg a bináris keresés algoritmusát.",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "Ellenőrizd, hogy egy adott string érvényes ISBN-10 szám-e.",
-  "exercise:isbn-verifier:source": "Egy string számmá alakítása és némi alapvető feldolgozás egy hétköznapi, könnyen átérezhető példán keresztül.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "Állapítsd meg, hogy egy kifejezés izogram-e, azaz olyan szó-e, amelyben egyetlen betű sem ismétlődik.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "Egy ábra alapján állapítsd meg, hogy az óvodai csoport melyik gyermeke melyik növényért felelős.",

@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "Implementa un algoritmo di ricerca binaria.",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "Verifica se una stringa data è un numero ISBN-10 valido.",
-  "exercise:isbn-verifier:source": "Convertire una stringa in un numero e un po' di elaborazione di base, usando un esempio concreto del mondo reale.",
+  "exercise:isbn-verifier:source": "ISBN su Wikipedia",
   "exercise:isogram:blurb": "Determina se una frase è un isogramma, una parola senza lettere ripetute.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "Dato un diagramma, determina di quali piante è responsabile ogni bambino della classe della scuola materna.",

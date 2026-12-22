@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "बाइनरी सर्च एल्गोरिदम लागू कीजिए।",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "जाँचिए कि दी गई स्ट्रिंग एक मान्य ISBN-10 संख्या है या नहीं।",
-  "exercise:isbn-verifier:source": "एक स्ट्रिंग को संख्या में बदलना और जाने-पहचाने वास्तविक दुनिया के उदाहरण का उपयोग करके कुछ बुनियादी प्रोसेसिंग।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "पता कीजिए कि कोई वाक्यांश आइसोग्राम है या नहीं, यानी ऐसा शब्द जिसमें कोई अक्षर दोहराया न गया हो।",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "एक आरेख दिया गया हो, तो पता कीजिए कि किंडरगार्टन कक्षा का हर बच्चा किन पौधों के लिए ज़िम्मेदार है।",

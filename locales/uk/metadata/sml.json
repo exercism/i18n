@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "Реалізуйте алгоритм двійкового пошуку.",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "Перевірте, чи поданий рядок тексту є коректним номером ISBN-10.",
-  "exercise:isbn-verifier:source": "Перетворення рядка тексту в число та деяке базове опрацювання на зрозумілому прикладі з реального життя.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "Визначте, чи є фраза ізограмою, тобто словом, у якому жодна літера не повторюється.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "За поданою схемою визначте, за які рослини відповідає кожна дитина в групі дитячого садка.",

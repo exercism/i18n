@@ -155,7 +155,7 @@
   "exercise:binary-search:blurb": "实现二分查找算法。",
   "exercise:binary-search:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "判断一个短语是否是无重复字母词，也就是不含重复字母的词。",
   "exercise:isogram:source": "Wikipedia",
   "exercise:kindergarten-garden:blurb": "给定一张示意图，判断幼儿园班级里的每个孩子负责哪些植物。",
