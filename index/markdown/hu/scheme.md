@@ -321,7 +321,9 @@ This page is generated from [the index](../../json/hu/scheme.json) by `scripts/b
 
 ### Robot Name (Robotnév)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.md)): [Latest](../../../locales/hu/content/a0/07/9a341e851558be3406d8914849a68280f062.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.md)): [Latest](../../../locales/hu/content/fc/a3/a41aeccc9ce1e2839ec947ffcf8e6ef8e2bb.md)
+  - [`a0079a341e`](../../../locales/hu/content/a0/07/9a341e851558be3406d8914849a68280f062.md)
+- `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/16/2c/b5cb760797de219a53a27c89e4b3da56fad3.md)
 
 ### Roman Numerals (Római számok)
 

@@ -330,7 +330,9 @@ This page is generated from [the index](../../json/pt-BR/scheme.json) by `script
 
 ### Robot Name (Nome do robô)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/a0/07/9a341e851558be3406d8914849a68280f062.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.md)): [Latest](../../../locales/pt-BR/content/fc/a3/a41aeccc9ce1e2839ec947ffcf8e6ef8e2bb.md)
+  - [`a0079a341e`](../../../locales/pt-BR/content/a0/07/9a341e851558be3406d8914849a68280f062.md)
+- `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/robot-name/.docs/instructions.append.md)): [Latest](../../../locales/pt-BR/content/16/2c/b5cb760797de219a53a27c89e4b3da56fad3.md)
 
 ### Roman Numerals (Números romanos)
 
