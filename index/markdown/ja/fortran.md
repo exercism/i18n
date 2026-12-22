@@ -182,6 +182,12 @@ This page is generated from [the index](../../json/ja/fortran.json) by `scripts/
   - [`44880802c5`](../../../locales/ja/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
   - [`7dc34d2edf`](../../../locales/ja/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
 
+### Pythagorean Triplet (ピタゴラスの三つ組)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/pythagorean-triplet/.docs/instructions.md)): [Latest](../../../locales/ja/content/ce/d8/33d7a5b09a55ae68cc498c1997700bbcb45c.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/pythagorean-triplet/.docs/instructions.append.md)): [Latest](../../../locales/ja/content/25/49/06c2f694367a8edd7a6d088f02050df05ffa.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/pythagorean-triplet/.docs/introduction.md)): [Latest](../../../locales/ja/content/34/53/c6ed48f511c52467f009f5483cd0664caea2.md)
+
 ### Queen Attack (クイーンの攻撃)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/queen-attack/.docs/instructions.md)): [Latest](../../../locales/ja/content/97/f2/2a0aee13f74801df153121aeb04104f68dbd.md)

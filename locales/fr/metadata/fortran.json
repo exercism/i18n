@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "Rendu de monnaie",
   "exercise:change:blurb": "Détermine correctement la monnaie à rendre en utilisant le moins de pièces possible.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "Triplet pythagoricien",
+  "exercise:pythagorean-triplet:blurb": "Étant donné un entier N, trouve tous les triplets pythagoriciens tels que a + b + c = N.",
+  "exercise:pythagorean-triplet:source": "Une variante du problème 9 de Project Euler"
 }

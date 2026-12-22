@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "거스름돈",
   "exercise:change:blurb": "가장 적은 수의 동전으로 거스름돈을 정확히 계산해요.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "피타고라스 삼조",
+  "exercise:pythagorean-triplet:blurb": "정수 N이 주어졌을 때, a + b + c = N을 만족하는 모든 피타고라스 삼조를 찾아요.",
+  "exercise:pythagorean-triplet:source": "Project Euler의 9번 문제를 변형한 것이에요."
 }

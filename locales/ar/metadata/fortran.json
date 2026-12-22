@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "ويكيبيديا",
   "exercise:change:name": "الباقي",
   "exercise:change:blurb": "حدّد الباقي الواجب إرجاعه باستخدام أقل عدد ممكن من العملات.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "ثلاثي فيثاغورس",
+  "exercise:pythagorean-triplet:blurb": "بمعلومية عدد صحيح N، أوجد كل ثلاثيات فيثاغورس التي تحقق a + b + c = N.",
+  "exercise:pythagorean-triplet:source": "تنويعة على المسألة 9 من Project Euler"
 }

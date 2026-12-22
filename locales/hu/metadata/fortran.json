@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "Pénzváltás",
   "exercise:change:blurb": "Határozd meg helyesen a visszajáró összeget a lehető legkevesebb érmével.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "Pitagoraszi számhármas",
+  "exercise:pythagorean-triplet:blurb": "Adott egy N egész szám, keresd meg az összes pitagoraszi számhármast, amelyre a + b + c = N.",
+  "exercise:pythagorean-triplet:source": "A Project Euler 9. feladatának egy változata"
 }

@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "Ρέστα",
   "exercise:change:blurb": "Υπολόγισε σωστά τα ρέστα που πρέπει να δοθούν χρησιμοποιώντας τον μικρότερο αριθμό κερμάτων.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "Πυθαγόρεια τριάδα",
+  "exercise:pythagorean-triplet:blurb": "Δεδομένου ενός ακέραιου N, βρες όλες τις πυθαγόρειες τριάδες για τις οποίες a + b + c = N.",
+  "exercise:pythagorean-triplet:source": "Μια παραλλαγή του προβλήματος 9 από το Project Euler"
 }

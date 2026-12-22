@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "找零",
   "exercise:change:blurb": "用最少数量的硬币，正确算出应该找的零钱。",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "毕达哥拉斯三元组",
+  "exercise:pythagorean-triplet:blurb": "给定整数 N，找出所有满足 a + b + c = N 的毕达哥拉斯三元组。",
+  "exercise:pythagorean-triplet:source": "Project Euler 第 9 题的变体"
 }

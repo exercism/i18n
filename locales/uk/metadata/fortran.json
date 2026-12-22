@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "Решта",
   "exercise:change:blurb": "Правильно визначте решту, яку потрібно видати, використавши найменшу кількість монет.",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "Піфагорова трійка",
+  "exercise:pythagorean-triplet:blurb": "Дано ціле число N: знайти всі піфагорові трійки, для яких a + b + c = N.",
+  "exercise:pythagorean-triplet:source": "Варіація задачі 9 з Project Euler"
 }

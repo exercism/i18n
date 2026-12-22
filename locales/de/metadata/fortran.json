@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "Wechselgeld",
   "exercise:change:blurb": "Bestimme das herauszugebende Wechselgeld korrekt mit der kleinsten Anzahl an Münzen.",
-  "exercise:change:source": "Software Craftsmanship – Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship – Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "Pythagoreisches Tripel",
+  "exercise:pythagorean-triplet:blurb": "Finde zu einer gegebenen Ganzzahl N alle pythagoreischen Tripel, für die a + b + c = N gilt.",
+  "exercise:pythagorean-triplet:source": "Eine Variation von Problem 9 aus Project Euler"
 }

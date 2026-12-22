@@ -275,5 +275,8 @@
   "exercise:affine-cipher:source": "Wikipedia",
   "exercise:change:name": "খুচরা",
   "exercise:change:blurb": "সবচেয়ে কম সংখ্যক কয়েন ব্যবহার করে কত খুচরা টাকা ফেরত দিতে হবে তা সঠিকভাবে নির্ধারণ করুন।",
-  "exercise:change:source": "Software Craftsmanship - Coin Change Kata"
+  "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
+  "exercise:pythagorean-triplet:name": "পিথাগোরীয় ত্রয়ী",
+  "exercise:pythagorean-triplet:blurb": "একটি পূর্ণসংখ্যা N দেওয়া থাকলে, যেসব পিথাগোরীয় ত্রয়ীর জন্য a + b + c = N, সেগুলো খুঁজে বের করুন।",
+  "exercise:pythagorean-triplet:source": "Project Euler-এর Problem 9-এর একটি ভিন্ন রূপ"
 }
