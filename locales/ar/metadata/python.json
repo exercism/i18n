@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "أعياد ميلاد محيّرة",
   "exercise:baffling-birthdays:blurb": "قدّر احتمالات مفارقة أعياد الميلاد.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "ساعة الإيقاف اللحظية",
+  "exercise:split-second-stopwatch:blurb": "تتبّع الوقت عبر ساعة إيقاف رقمية.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

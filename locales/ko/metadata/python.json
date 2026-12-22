@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "놀라운 생일",
   "exercise:baffling-birthdays:blurb": "생일 역설의 확률을 추정해요.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "정밀 스톱워치",
+  "exercise:split-second-stopwatch:blurb": "디지털 스톱워치로 시간을 기록해요.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

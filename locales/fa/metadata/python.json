@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "تولدهای گیج‌کننده",
   "exercise:baffling-birthdays:blurb": "احتمال‌های پارادوکس تولد را تخمین بزنید.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "کرنومتر دقیق",
+  "exercise:split-second-stopwatch:blurb": "زمان را با یک کرنومتر دیجیتال پیگیری کنید.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

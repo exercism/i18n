@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "令人困惑的生日",
   "exercise:baffling-birthdays:blurb": "估算生日悖论的概率。",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "分段计时秒表",
+  "exercise:split-second-stopwatch:blurb": "通过数字秒表记录时间。",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

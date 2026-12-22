@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "Compleanni sconcertanti",
   "exercise:baffling-birthdays:blurb": "Stima le probabilità del paradosso del compleanno.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "Cronometro di precisione",
+  "exercise:split-second-stopwatch:blurb": "Tieni traccia del tempo con un cronometro digitale.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

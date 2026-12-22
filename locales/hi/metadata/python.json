@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "चौंकाने वाले जन्मदिन",
   "exercise:baffling-birthdays:blurb": "जन्मदिन विरोधाभास की प्रायिकताओं का अनुमान लगाइए।",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "स्प्लिट-सेकंड स्टॉपवॉच",
+  "exercise:split-second-stopwatch:blurb": "एक डिजिटल स्टॉपवॉच की मदद से समय का हिसाब रखिए।",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

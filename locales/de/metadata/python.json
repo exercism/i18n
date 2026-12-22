@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "Verblüffende Geburtstage",
   "exercise:baffling-birthdays:blurb": "Schätze die Wahrscheinlichkeiten des Geburtstagsparadoxons.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "Stoppuhr mit Sekundenbruchteilen",
+  "exercise:split-second-stopwatch:blurb": "Behalte die Zeit mit einer digitalen Stoppuhr im Blick.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

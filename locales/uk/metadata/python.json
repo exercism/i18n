@@ -616,5 +616,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "Незбагненні дні народження",
   "exercise:baffling-birthdays:blurb": "Оцініть імовірності парадоксу днів народження.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "Секундомір із проміжними часами",
+  "exercise:split-second-stopwatch:blurb": "Стежте за часом за допомогою цифрового секундоміра.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

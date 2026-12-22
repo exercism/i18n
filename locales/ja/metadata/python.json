@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "不可解な誕生日",
   "exercise:baffling-birthdays:blurb": "誕生日のパラドックスの確率を推定してください。",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "一瞬のストップウォッチ",
+  "exercise:split-second-stopwatch:blurb": "デジタルストップウォッチで時間を記録します。",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

@@ -610,5 +610,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "হতবুদ্ধিকর জন্মদিন",
   "exercise:baffling-birthdays:blurb": "জন্মদিন প্যারাডক্সের সম্ভাব্যতা অনুমান করুন।",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "স্প্লিট-সেকেন্ড স্টপওয়াচ",
+  "exercise:split-second-stopwatch:blurb": "একটি ডিজিটাল স্টপওয়াচের মাধ্যমে সময়ের হিসাব রাখুন।",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }

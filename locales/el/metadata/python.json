@@ -616,5 +616,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:baffling-birthdays:name": "Μπερδεμένα Γενέθλια",
   "exercise:baffling-birthdays:blurb": "Εκτίμησε τις πιθανότητες του παράδοξου των γενεθλίων.",
-  "exercise:baffling-birthdays:source": "Erik Schierboom"
+  "exercise:baffling-birthdays:source": "Erik Schierboom",
+  "exercise:split-second-stopwatch:name": "Χρονόμετρο ακριβείας",
+  "exercise:split-second-stopwatch:blurb": "Παρακολούθησε τον χρόνο μέσω ενός ψηφιακού χρονομέτρου.",
+  "exercise:split-second-stopwatch:source": "Erik Schierboom"
 }
