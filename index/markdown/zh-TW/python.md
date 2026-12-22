@@ -659,7 +659,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 ### Split-Second Stopwatch (分秒計時碼表)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/split-second-stopwatch/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/30/bd/c988dadd9ef5da03ac87eb44f49313c5d84d.md)
-- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/split-second-stopwatch/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/34/b4/463a5ebfee54a62d6dcd3f6d178971a06549.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/split-second-stopwatch/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/01/30/912c60223eebae94ca7ffac787fe6b0759dd.md)
+  - [`34b4463a5e`](../../../locales/zh-TW/content/34/b4/463a5ebfee54a62d6dcd3f6d178971a06549.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/split-second-stopwatch/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/a8/43/2247712455ffa459dffa8fc411000905b0ed.md)
 
 ### Square Root (平方根)
