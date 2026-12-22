@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Sorciers et guerriers",
   "exercise:election-day:name": "Jour d'élection",
   "exercise:wizards-and-warriors:blurb": "Découvre l'extension de type en modélisant les sorciers et les guerriers d'un jeu de rôle.",
-  "exercise:election-day:blurb": "Découvre les pointeurs en comptant les votes d'une élection scolaire."
+  "exercise:election-day:blurb": "Découvre les pointeurs en comptant les votes d'une élection scolaire.",
+  "exercise:affine-cipher:name": "Chiffrement affine",
+  "exercise:affine-cipher:blurb": "Crée une implémentation du chiffrement affine, un ancien algorithme de chiffrement venu du Moyen-Orient.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

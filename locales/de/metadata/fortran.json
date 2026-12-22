@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Zauberer und Krieger",
   "exercise:election-day:name": "Wahltag",
   "exercise:wizards-and-warriors:blurb": "Lerne, wie du Typen erweiterst, indem du die Zauberer und Krieger eines Rollenspiels modellierst.",
-  "exercise:election-day:blurb": "Lerne Zeiger kennen, indem du die Stimmen bei einer Schulwahl auszählst."
+  "exercise:election-day:blurb": "Lerne Zeiger kennen, indem du die Stimmen bei einer Schulwahl auszählst.",
+  "exercise:affine-cipher:name": "Affine Chiffre",
+  "exercise:affine-cipher:blurb": "Erstelle eine Implementierung der Affinen Chiffre, eines alten Verschlüsselungsalgorithmus aus dem Nahen Osten.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Чарівники та воїни",
   "exercise:election-day:name": "День виборів",
   "exercise:wizards-and-warriors:blurb": "Дізнаймося про розширення типу на прикладі моделювання чарівників і воїнів із рольової гри.",
-  "exercise:election-day:blurb": "Дізнаймося про вказівники на прикладі підрахунку голосів на шкільних виборах."
+  "exercise:election-day:blurb": "Дізнаймося про вказівники на прикладі підрахунку голосів на шкільних виборах.",
+  "exercise:affine-cipher:name": "Афінний шифр",
+  "exercise:affine-cipher:blurb": "Створіть реалізацію афінного шифру, стародавнього алгоритму шифрування з Близького Сходу.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

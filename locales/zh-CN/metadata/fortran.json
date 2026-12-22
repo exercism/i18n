@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "巫师与战士",
   "exercise:election-day:name": "选举日",
   "exercise:wizards-and-warriors:blurb": "通过为角色扮演游戏中的巫师和战士建模，学习类型扩展。",
-  "exercise:election-day:blurb": "通过统计学校选举中的选票，学习指针。"
+  "exercise:election-day:blurb": "通过统计学校选举中的选票，学习指针。",
+  "exercise:affine-cipher:name": "仿射密码",
+  "exercise:affine-cipher:blurb": "实现仿射密码，这是一种起源于中东的古老加密算法。",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

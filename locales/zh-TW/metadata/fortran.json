@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "巫師與戰士",
   "exercise:election-day:name": "選舉日",
   "exercise:wizards-and-warriors:blurb": "透過為角色扮演遊戲中的巫師與戰士建立模型，學習型別擴充。",
-  "exercise:election-day:blurb": "透過計算學校選舉的選票，學習指標。"
+  "exercise:election-day:blurb": "透過計算學校選舉的選票，學習指標。",
+  "exercise:affine-cipher:name": "仿射密碼",
+  "exercise:affine-cipher:blurb": "實作仿射密碼，一種源自中東的古老加密演算法。",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

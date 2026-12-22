@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Maghi e guerrieri",
   "exercise:election-day:name": "Giorno delle elezioni",
   "exercise:wizards-and-warriors:blurb": "Impara l'estensione dei tipi modellando i maghi e i guerrieri di un gioco di ruolo.",
-  "exercise:election-day:blurb": "Impara i puntatori contando i voti in un'elezione scolastica."
+  "exercise:election-day:blurb": "Impara i puntatori contando i voti in un'elezione scolastica.",
+  "exercise:affine-cipher:name": "Cifrario affine",
+  "exercise:affine-cipher:blurb": "Crea un'implementazione del cifrario affine, un antico algoritmo di cifratura proveniente dal Medio Oriente.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

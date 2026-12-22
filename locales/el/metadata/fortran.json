@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Μάγοι και πολεμιστές",
   "exercise:election-day:name": "Ημέρα των Εκλογών",
   "exercise:wizards-and-warriors:blurb": "Μάθε για την επέκταση τύπων μοντελοποιώντας τους μάγους και τους πολεμιστές ενός παιχνιδιού ρόλων.",
-  "exercise:election-day:blurb": "Μάθε για τους δείκτες μετρώντας τις ψήφους σε σχολικές εκλογές."
+  "exercise:election-day:blurb": "Μάθε για τους δείκτες μετρώντας τις ψήφους σε σχολικές εκλογές.",
+  "exercise:affine-cipher:name": "Κρυπτογράφημα Affine",
+  "exercise:affine-cipher:blurb": "Δημιούργησε μια υλοποίηση του κρυπτογραφήματος Affine, ενός αρχαίου αλγορίθμου κρυπτογράφησης από τη Μέση Ανατολή.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

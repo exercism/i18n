@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "السحرة والمحاربون",
   "exercise:election-day:name": "يوم الانتخابات",
   "exercise:wizards-and-warriors:blurb": "تعلّم توسيع الأنواع من خلال نمذجة السحرة والمحاربين في لعبة تقمص أدوار.",
-  "exercise:election-day:blurb": "تعلّم المؤشرات من خلال عدّ الأصوات في انتخابات مدرسية."
+  "exercise:election-day:blurb": "تعلّم المؤشرات من خلال عدّ الأصوات في انتخابات مدرسية.",
+  "exercise:affine-cipher:name": "الشفرة الأفينية",
+  "exercise:affine-cipher:blurb": "أنشئ تطبيقًا للشفرة الأفينية، وهي خوارزمية تشفير قديمة من الشرق الأوسط.",
+  "exercise:affine-cipher:source": "ويكيبيديا"
 }

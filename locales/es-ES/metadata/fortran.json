@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Magos y guerreros",
   "exercise:election-day:name": "Día de las elecciones",
   "exercise:wizards-and-warriors:blurb": "Aprende sobre la extensión de tipos modelando los magos y guerreros de un juego de rol.",
-  "exercise:election-day:blurb": "Aprende sobre los punteros contando los votos en unas elecciones escolares."
+  "exercise:election-day:blurb": "Aprende sobre los punteros contando los votos en unas elecciones escolares.",
+  "exercise:affine-cipher:name": "Cifrado afín",
+  "exercise:affine-cipher:blurb": "Crea una implementación del cifrado afín, un antiguo algoritmo de cifrado de Oriente Medio.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

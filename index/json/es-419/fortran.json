@@ -66,6 +66,7 @@
     "exercises/concept/tracking-turntable": {"en":"Tracking Turntable","es-419":"Tornamesa de seguimiento"},
     "exercises/concept/wizards-and-warriors": {"en":"Wizards and Warriors","es-419":"Magos y guerreros"},
     "exercises/practice/acronym": {"en":"Acronym","es-419":"Acrónimo"},
+    "exercises/practice/affine-cipher": {"en":"Affine Cipher","es-419":"Cifrado afín"},
     "exercises/practice/all-your-base": {"en":"All Your Base","es-419":"All Your Base"},
     "exercises/practice/allergies": {"en":"Allergies","es-419":"Alergias"},
     "exercises/practice/anagram": {"en":"Anagram","es-419":"Anagrama"},
@@ -268,6 +269,8 @@
     "exercises/concept/wizards-and-warriors/.docs/instructions.md": ["615f05e98c17a5ad978ff175a436c810b630be9a"],
     "exercises/concept/wizards-and-warriors/.docs/introduction.md": ["9d7fa628f21aeb0498700b78c29b4f2f35de3885"],
     "exercises/practice/acronym/.docs/instructions.md": ["133bd2cbb78d186c92e5d2b8ca41cf13f77d6bea","e0515b4d1d8a82e331ca4a3439ce1494b58fee1e"],
+    "exercises/practice/affine-cipher/.docs/instructions.append.md": ["f86c681a490601188e7c90497189a8baaa423c07"],
+    "exercises/practice/affine-cipher/.docs/instructions.md": ["0b48c1ac28ba81c281b253b590e2ef66925c1470"],
     "exercises/practice/all-your-base/.docs/instructions.md": ["1b688b6915eb31f5ee6c3b67d2803024a353806e"],
     "exercises/practice/all-your-base/.docs/introduction.md": ["68aaffbed953c276623458752955558a09819203"],
     "exercises/practice/allergies/.docs/instructions.md": ["daf8cfde214667c949800c801fafecaa053efa0e","b8bbd5a3f5a4a0cbef4c8e44f2403512e0635537"],
@@ -344,7 +347,7 @@
     "exercises/practice/yacht/.docs/instructions.md": ["519b7a68b876e58fc845cccc10ae1d28519db33a"],
     "exercises/practice/yacht/.docs/introduction.md": ["5b541f5625ce0d5916f9545a824de17a55d433f1"],
     "exercises/shared/.docs/help.md": ["61d1b9d695f3beb0f63e4efc506e5b9bf98746ce"],
-    "exercises/shared/.docs/tests.md": ["05ca89da756d0ca3c2c03f1a414724fd514785b5","5fc50417d4e7886da1ac6412d50d039fdf24b3da","8eca382864b0b8b051ab9772e4b2f832ad4ebfac"]
+    "exercises/shared/.docs/tests.md": ["2f4187cd23a46a9788d865df47b43bd2f65ee29b","05ca89da756d0ca3c2c03f1a414724fd514785b5","5fc50417d4e7886da1ac6412d50d039fdf24b3da","8eca382864b0b8b051ab9772e4b2f832ad4ebfac"]
   },
   "repo": "fortran"
 }

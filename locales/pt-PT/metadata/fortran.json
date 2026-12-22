@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "Feiticeiros e guerreiros",
   "exercise:election-day:name": "Dia de eleições",
   "exercise:wizards-and-warriors:blurb": "Aprende sobre extensão de tipos ao modelar os magos e guerreiros de um jogo de interpretação de papéis.",
-  "exercise:election-day:blurb": "Aprende sobre apontadores ao contar os votos numa eleição escolar."
+  "exercise:election-day:blurb": "Aprende sobre apontadores ao contar os votos numa eleição escolar.",
+  "exercise:affine-cipher:name": "Cifra afim",
+  "exercise:affine-cipher:blurb": "Cria uma implementação da cifra afim, um antigo algoritmo de encriptação do Médio Oriente.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

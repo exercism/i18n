@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "जादूगर और योद्धा",
   "exercise:election-day:name": "चुनाव का दिन",
   "exercise:wizards-and-warriors:blurb": "रोल-प्लेइंग गेम के जादूगरों और योद्धाओं का मॉडल बनाकर टाइप एक्सटेंशन के बारे में सीखिए।",
-  "exercise:election-day:blurb": "स्कूल के चुनाव में वोटों की गिनती करके पॉइंटर के बारे में सीखिए।"
+  "exercise:election-day:blurb": "स्कूल के चुनाव में वोटों की गिनती करके पॉइंटर के बारे में सीखिए।",
+  "exercise:affine-cipher:name": "Affine सिफर",
+  "exercise:affine-cipher:blurb": "Affine सिफर का कार्यान्वयन बनाइए। यह मध्य पूर्व का एक प्राचीन एन्क्रिप्शन एल्गोरिदम है।",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

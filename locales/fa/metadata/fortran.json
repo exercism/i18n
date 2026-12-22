@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "جادوگران و جنگجویان",
   "exercise:election-day:name": "روز انتخابات",
   "exercise:wizards-and-warriors:blurb": "با مدل‌سازی جادوگران و جنگاوران یک بازی نقش‌آفرینی، درباره‌ی گسترش نوع یاد بگیرید.",
-  "exercise:election-day:blurb": "با شمارش آرا در انتخابات یک مدرسه، درباره‌ی اشاره‌گرها یاد بگیرید."
+  "exercise:election-day:blurb": "با شمارش آرا در انتخابات یک مدرسه، درباره‌ی اشاره‌گرها یاد بگیرید.",
+  "exercise:affine-cipher:name": "رمز افاین",
+  "exercise:affine-cipher:blurb": "پیاده‌سازی‌ای از رمز افاین، یک الگوریتم رمزنگاری باستانی از خاورمیانه، بسازید.",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

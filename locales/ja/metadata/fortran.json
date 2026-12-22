@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "魔法使いと戦士",
   "exercise:election-day:name": "選挙の日",
   "exercise:wizards-and-warriors:blurb": "ロールプレイングゲームの魔法使いと戦士をモデル化して、型拡張について学びましょう。",
-  "exercise:election-day:blurb": "学校の選挙で票を数えて、ポインターについて学びましょう。"
+  "exercise:election-day:blurb": "学校の選挙で票を数えて、ポインターについて学びましょう。",
+  "exercise:affine-cipher:name": "アフィン暗号",
+  "exercise:affine-cipher:blurb": "中東で生まれた古代の暗号アルゴリズム、アフィン暗号を実装してください。",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

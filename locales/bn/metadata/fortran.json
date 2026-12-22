@@ -269,5 +269,8 @@
   "exercise:wizards-and-warriors:name": "উইজার্ড ও যোদ্ধা",
   "exercise:election-day:name": "নির্বাচনের দিন",
   "exercise:wizards-and-warriors:blurb": "রোল-প্লেয়িং গেমের জাদুকর ও যোদ্ধাদের মডেল করে টাইপ এক্সটেনশন সম্পর্কে জানুন।",
-  "exercise:election-day:blurb": "স্কুল নির্বাচনে ভোট গণনা করে পয়েন্টার সম্পর্কে জানুন।"
+  "exercise:election-day:blurb": "স্কুল নির্বাচনে ভোট গণনা করে পয়েন্টার সম্পর্কে জানুন।",
+  "exercise:affine-cipher:name": "অ্যাফাইন সাইফার",
+  "exercise:affine-cipher:blurb": "মধ্যপ্রাচ্যের প্রাচীন এনক্রিপশন অ্যালগরিদম অ্যাফাইন সাইফারের একটি ইমপ্লিমেন্টেশন তৈরি করুন।",
+  "exercise:affine-cipher:source": "Wikipedia"
 }

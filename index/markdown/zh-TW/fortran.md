@@ -13,6 +13,11 @@ This page is generated from [the index](../../json/zh-TW/fortran.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/acronym/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/13/3b/d2cbb78d186c92e5d2b8ca41cf13f77d6bea.md)
   - [`e0515b4d1d`](../../../locales/zh-TW/content/e0/51/5b4d1d8a82e331ca4a3439ce1494b58fee1e.md)
 
+### Affine Cipher (仿射密碼)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/affine-cipher/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/f8/6c/681a490601188e7c90497189a8baaa423c07.md)
+
 ### All Your Base
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
@@ -698,6 +703,7 @@ This page is generated from [the index](../../json/zh-TW/fortran.json) by `scrip
 
 ### tests.md
 
-- `tests.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/zh-TW/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
+- `tests.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/shared/.docs/tests.md)): [Latest](../../../locales/zh-TW/content/2f/41/87cd23a46a9788d865df47b43bd2f65ee29b.md)
+  - [`05ca89da75`](../../../locales/zh-TW/content/05/ca/89da756d0ca3c2c03f1a414724fd514785b5.md)
   - [`5fc50417d4`](../../../locales/zh-TW/content/5f/c5/0417d4e7886da1ac6412d50d039fdf24b3da.md)
   - [`8eca382864`](../../../locales/zh-TW/content/8e/ca/382864b0b8b051ab9772e4b2f832ad4ebfac.md)
