@@ -363,5 +363,7 @@
   "concept:getopts:name": "使用 getopts 解析選項",
   "concept:getopts:blurb": "在 bash 腳本與函式中，使用 getopts 內建指令可靠地解析短的命令列選項與引數。",
   "exercise:coffee-order:name": "咖啡點單",
-  "exercise:coffee-order:blurb": "使用 getopts 解析短選項、引數、錯誤與說明文字，寫出一個咖啡廳點單的 CLI 腳本。"
+  "exercise:coffee-order:blurb": "使用 getopts 解析短選項、引數、錯誤與說明文字，寫出一個咖啡廳點單的 CLI 腳本。",
+  "concept:set:name": "set 與嚴格模式",
+  "concept:set:blurb": "使用 set 內建指令控制 bash shell 的行為，涵蓋除錯、萬用字元展開、檔案安全、互動式編輯與嚴格模式。"
 }

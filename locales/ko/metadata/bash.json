@@ -363,5 +363,7 @@
   "concept:getopts:name": "getopts로 옵션 파싱하기",
   "concept:getopts:blurb": "getopts 빌트인을 사용해 bash 스크립트와 함수에서 짧은 명령줄 옵션과 인자를 안정적으로 파싱해요.",
   "exercise:coffee-order:name": "커피 주문",
-  "exercise:coffee-order:blurb": "getopts로 짧은 옵션, 인자, 오류, 도움말 텍스트를 파싱하는 카페 주문 CLI 스크립트를 만들어요."
+  "exercise:coffee-order:blurb": "getopts로 짧은 옵션, 인자, 오류, 도움말 텍스트를 파싱하는 카페 주문 CLI 스크립트를 만들어요.",
+  "concept:set:name": "set과 엄격 모드",
+  "concept:set:blurb": "set 내장 명령으로 디버깅, 와일드카드 확장, 파일 안전성, 대화형 편집, 엄격 모드를 위한 bash 셸 동작을 제어해요."
 }

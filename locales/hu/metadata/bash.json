@@ -366,5 +366,7 @@
   "concept:getopts:name": "Opciók feldolgozása a getopts segítségével",
   "concept:getopts:blurb": "A getopts beépített paranccsal megbízhatóan dolgozd fel a rövid parancssori opciókat és argumentumokat bash-szkriptekben és függvényekben.",
   "exercise:coffee-order:name": "Kávérendelés",
-  "exercise:coffee-order:blurb": "Készíts egy kávézói rendeléseket kezelő parancssori szkriptet, amely a getopts segítségével dolgozza fel a rövid opciókat, az argumentumokat, a hibákat és a súgószöveget."
+  "exercise:coffee-order:blurb": "Készíts egy kávézói rendeléseket kezelő parancssori szkriptet, amely a getopts segítségével dolgozza fel a rövid opciókat, az argumentumokat, a hibákat és a súgószöveget.",
+  "concept:set:name": "A set és a szigorú mód",
+  "concept:set:blurb": "A set beépített paranccsal szabályozhatod a bash shell viselkedését hibakereséshez, fájlnév-kiterjesztéshez, a fájlok biztonságához, az interaktív szerkesztéshez és a szigorú módhoz."
 }

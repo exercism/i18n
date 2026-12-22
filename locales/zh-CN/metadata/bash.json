@@ -363,5 +363,7 @@
   "concept:getopts:name": "使用 getopts 解析选项",
   "concept:getopts:blurb": "在 bash 脚本和函数中使用 getopts 内置命令，可靠地解析短命令行选项和参数。",
   "exercise:coffee-order:name": "咖啡订单",
-  "exercise:coffee-order:blurb": "编写一个咖啡馆点单 CLI 脚本，使用 getopts 解析短选项、参数、错误和帮助文本。"
+  "exercise:coffee-order:blurb": "编写一个咖啡馆点单 CLI 脚本，使用 getopts 解析短选项、参数、错误和帮助文本。",
+  "concept:set:name": "set 与严格模式",
+  "concept:set:blurb": "使用 set 内建命令，控制 bash shell 在调试、通配符展开、文件安全、交互式编辑和严格模式等方面的行为。"
 }

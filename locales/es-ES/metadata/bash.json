@@ -363,5 +363,7 @@
   "concept:getopts:name": "Análisis de opciones con getopts",
   "concept:getopts:blurb": "Analiza de forma fiable las opciones cortas y los argumentos de la línea de comandos en scripts y funciones de bash mediante la orden interna getopts.",
   "exercise:coffee-order:name": "Pedido de café",
-  "exercise:coffee-order:blurb": "Crea un script de CLI para pedidos de café que analice las opciones cortas, los argumentos, los errores y el texto de ayuda con getopts."
+  "exercise:coffee-order:blurb": "Crea un script de CLI para pedidos de café que analice las opciones cortas, los argumentos, los errores y el texto de ayuda con getopts.",
+  "concept:set:name": "set y modo estricto",
+  "concept:set:blurb": "Controla el comportamiento del shell de bash para la depuración, el globbing, la seguridad de archivos, la edición interactiva y el modo estricto usando el comando interno set."
 }

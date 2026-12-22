@@ -808,6 +808,11 @@ This page is generated from [the index](../../json/pt-BR/bash.json) by `scripts/
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/about.md)): [Latest](../../../locales/pt-BR/content/ae/34/70367488b0dcaeea1ea304bbdc34a0183cfb.md)
   - [`b9fa5248b6`](../../../locales/pt-BR/content/b9/fa/5248b6dbe10a040e52e5de0725794ea93a8f.md)
 
+### set and Strict Mode (set e modo estrito)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/introduction.md)): [Latest](../../../locales/pt-BR/content/7b/a9/3e1ed8aa1dce6995593b024e7df6305a8a3d.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/about.md)): [Latest](../../../locales/pt-BR/content/d2/53/9364c3d01b3a42836c007cb77cefec59113d.md)
+
 ### The Importance of Quoting (A importância das aspas)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/pt-BR/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)

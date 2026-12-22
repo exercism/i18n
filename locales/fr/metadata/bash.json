@@ -366,5 +366,7 @@
   "concept:getopts:name": "Analyse des options avec `getopts`",
   "concept:getopts:blurb": "Analyse de manière fiable les options courtes et les arguments de la ligne de commande dans les scripts et les fonctions bash grâce à la commande intégrée `getopts`.",
   "exercise:coffee-order:name": "Commande de café",
-  "exercise:coffee-order:blurb": "Crée un script en ligne de commande pour une commande de café, en analysant les options courtes, les arguments, les erreurs et le texte d'aide avec getopts."
+  "exercise:coffee-order:blurb": "Crée un script en ligne de commande pour une commande de café, en analysant les options courtes, les arguments, les erreurs et le texte d'aide avec getopts.",
+  "concept:set:name": "set et le mode strict",
+  "concept:set:blurb": "Contrôle le comportement du shell Bash pour le débogage, l'expansion de motifs, la sécurité des fichiers, l'édition interactive et le mode strict grâce à la commande intégrée set."
 }

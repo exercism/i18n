@@ -363,5 +363,7 @@
   "concept:getopts:name": "Optionsanalyse mit getopts",
   "concept:getopts:blurb": "Werte kurze Kommandozeilenoptionen und Argumente in Bash-Skripten und -Funktionen zuverlässig mit dem Builtin getopts aus.",
   "exercise:coffee-order:name": "Kaffeebestellung",
-  "exercise:coffee-order:blurb": "Schreibe ein Kommandozeilen-Skript für eine Kaffeebestellung, das mit getopts kurze Optionen, Argumente, Fehler und Hilfetext auswertet."
+  "exercise:coffee-order:blurb": "Schreibe ein Kommandozeilen-Skript für eine Kaffeebestellung, das mit getopts kurze Optionen, Argumente, Fehler und Hilfetext auswertet.",
+  "concept:set:name": "set und Strict Mode",
+  "concept:set:blurb": "Steuere mit dem set-Builtin das Verhalten der Bash-Shell für Debugging, Globbing, Dateisicherheit, interaktives Editieren und den Strict Mode."
 }

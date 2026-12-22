@@ -808,6 +808,11 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/redirection/about.md)): [Latest](../../../locales/hi/content/ae/34/70367488b0dcaeea1ea304bbdc34a0183cfb.md)
   - [`b9fa5248b6`](../../../locales/hi/content/b9/fa/5248b6dbe10a040e52e5de0725794ea93a8f.md)
 
+### set and Strict Mode (set और स्ट्रिक्ट मोड)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/introduction.md)): [Latest](../../../locales/hi/content/7b/a9/3e1ed8aa1dce6995593b024e7df6305a8a3d.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/about.md)): [Latest](../../../locales/hi/content/d2/53/9364c3d01b3a42836c007cb77cefec59113d.md)
+
 ### The Importance of Quoting (कोटिंग का महत्व)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/quoting/introduction.md)): [Latest](../../../locales/hi/content/af/61/e4498352f598cdb6d4721bb6f0b226cd18b8.md)
