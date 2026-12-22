@@ -164,7 +164,7 @@
     "exercises/practice/grains/.docs/introduction.md": ["0df4f46f726cabcd99719756067e04d6832e52a8"],
     "exercises/practice/hamming/.docs/instructions.md": ["8f47a179e01a680d8d8311f0a54ba239c9982431"],
     "exercises/practice/hamming/.docs/introduction.md": ["8419bf479e5ef43be61485408c3758b2c7bd16da"],
-    "exercises/practice/hello-world/.docs/instructions.append.md": ["cc4c739cfc8dd79feb07d1126d661f7919420edb","b236f02b6168d821c66909ecfc32d7348f946572"],
+    "exercises/practice/hello-world/.docs/instructions.append.md": ["61da0c827bb9f4761cf3b31d62101dd6c18fb503","cc4c739cfc8dd79feb07d1126d661f7919420edb","b236f02b6168d821c66909ecfc32d7348f946572"],
     "exercises/practice/hello-world/.docs/instructions.md": ["c9570e48a9765b083b274c356cbb997754706318"],
     "exercises/practice/high-scores/.docs/instructions.md": ["55802488c7445ae5d2470884c62771105b998b19"],
     "exercises/practice/house/.docs/instructions.md": ["88928c5fa22b95a2e911e44cb398811b860de52a"],
@@ -266,7 +266,7 @@
     "exercises/practice/yacht/.docs/introduction.md": ["5b541f5625ce0d5916f9545a824de17a55d433f1"],
     "exercises/practice/zebra-puzzle/.docs/instructions.md": ["aedce9b25e7ed65c8f05d32cdae4cbd12adbb245"],
     "exercises/practice/zebra-puzzle/.docs/introduction.md": ["bbcaa6fd203b1287d74439822b072473408e4799"],
-    "exercises/shared/.docs/help.md": ["33b53ea402c6fe7ed0513db9932af65d1fcaaec6","d820f421b9bf5caaeabdb92aa0f3f7a1d85af95b","45aa2d6411fe5d62666ad52d0981ca77f05503cd"],
+    "exercises/shared/.docs/help.md": ["2cf43bc1479f87be788b41401f524a4479094ebb","33b53ea402c6fe7ed0513db9932af65d1fcaaec6","d820f421b9bf5caaeabdb92aa0f3f7a1d85af95b","45aa2d6411fe5d62666ad52d0981ca77f05503cd"],
     "exercises/shared/.docs/tests.md": ["dfe2f51ee030bac9e0d0239555010b498148124b","1f197bf7fc362ce77b023b134ec9d0b7d18a16e0"]
   },
   "repo": "dyalog-apl"

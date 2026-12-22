@@ -158,7 +158,8 @@ This page is generated from [the index](../../json/hu/dyalog-apl.json) by `scrip
 ### Hello World (Helló, világ!)
 
 - `instructions.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.md)): [Latest](../../../locales/hu/content/c9/57/0e48a9765b083b274c356cbb997754706318.md)
-- `instructions.append.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/cc/4c/739cfc8dd79feb07d1126d661f7919420edb.md)
+- `instructions.append.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/practice/hello-world/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/61/da/0c827bb9f4761cf3b31d62101dd6c18fb503.md)
+  - [`cc4c739cfc`](../../../locales/hu/content/cc/4c/739cfc8dd79feb07d1126d661f7919420edb.md)
   - [`b236f02b61`](../../../locales/hu/content/b2/36/f02b6168d821c66909ecfc32d7348f946572.md)
 
 ### High Scores (Legjobb pontszámok)
@@ -488,7 +489,8 @@ This page is generated from [the index](../../json/hu/dyalog-apl.json) by `scrip
 
 ### help.md
 
-- `help.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/hu/content/33/b5/3ea402c6fe7ed0513db9932af65d1fcaaec6.md)
+- `help.md` ([English](https://github.com/exercism/dyalog-apl/blob/main/exercises/shared/.docs/help.md)): [Latest](../../../locales/hu/content/2c/f4/3bc1479f87be788b41401f524a4479094ebb.md)
+  - [`33b53ea402`](../../../locales/hu/content/33/b5/3ea402c6fe7ed0513db9932af65d1fcaaec6.md)
   - [`d820f421b9`](../../../locales/hu/content/d8/20/f421b9bf5caaeabdb92aa0f3f7a1d85af95b.md)
 
 ### tests.md
