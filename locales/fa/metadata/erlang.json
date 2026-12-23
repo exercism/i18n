@@ -264,5 +264,8 @@
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های Erlang خود را در Exercism Test کنید",
   "exercise:game-of-life:name": "بازی زندگی کانوی",
   "exercise:game-of-life:blurb": "بازی زندگی کانوی را پیاده‌سازی کنید.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "شخصیت D&D",
+  "exercise:dnd-character:blurb": "شخصیت‌های Dungeons & Dragons را به‌صورت تصادفی بسازید.",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }

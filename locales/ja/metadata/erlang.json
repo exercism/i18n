@@ -264,5 +264,8 @@
   "doc:tests:blurb": "ExercismでErlangの演習をテストする方法を学びます。",
   "exercise:game-of-life:name": "コンウェイのライフゲーム",
   "exercise:game-of-life:blurb": "コンウェイのライフゲームを実装します。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "D&Dのキャラクター",
+  "exercise:dnd-character:blurb": "ダンジョンズ&ドラゴンズのキャラクターをランダムに生成します。",
+  "exercise:dnd-character:source": "Simon Shine、Erik Schierboom"
 }

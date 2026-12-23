@@ -98,6 +98,11 @@ This page is generated from [the index](../../json/ko/erlang.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/custom-set/.docs/instructions.md)): [Latest](../../../locales/ko/content/33/b9/0e28d7f87328d24652822d4424354b2590a1.md)
 
+### D&D Character (D&D 캐릭터)
+
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ko/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/ko/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
+
 ### Darts (다트)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/darts/.docs/instructions.md)): [Latest](../../../locales/ko/content/65/18/201c77f96397a5b3e5e572de5a6778136ee0.md)

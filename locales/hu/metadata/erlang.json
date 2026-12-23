@@ -264,5 +264,8 @@
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld az Erlang-feladataidat az Exercism-ön.",
   "exercise:game-of-life:name": "Conway életjátéka",
   "exercise:game-of-life:blurb": "Valósítsd meg Conway életjátékát.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "D&D-karakter",
+  "exercise:dnd-character:blurb": "Generálj véletlenszerűen Dungeons & Dragons-karaktereket.",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }

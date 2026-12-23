@@ -264,5 +264,8 @@
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Erlang 练习",
   "exercise:game-of-life:name": "康威生命游戏",
   "exercise:game-of-life:blurb": "实现康威生命游戏。",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "D&D 角色",
+  "exercise:dnd-character:blurb": "随机生成《龙与地下城》角色。",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }

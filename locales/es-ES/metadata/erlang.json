@@ -264,5 +264,8 @@
   "doc:tests:blurb": "Aprende a probar tus ejercicios de Erlang en Exercism",
   "exercise:game-of-life:name": "El juego de la vida de Conway",
   "exercise:game-of-life:blurb": "Implementa el juego de la vida de Conway.",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "Personaje de D&D",
+  "exercise:dnd-character:blurb": "Genera aleatoriamente personajes de Dungeons & Dragons.",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }

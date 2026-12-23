@@ -264,5 +264,8 @@
   "doc:tests:blurb": "Exercism-এ আপনার Erlang অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা জানুন",
   "exercise:game-of-life:name": "কনওয়ের গেম অফ লাইফ",
   "exercise:game-of-life:blurb": "কনওয়ের গেম অফ লাইফ বাস্তবায়ন করুন।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "D&D ক্যারেক্টার",
+  "exercise:dnd-character:blurb": "এলোমেলোভাবে Dungeons & Dragons ক্যারেক্টার তৈরি করুন।",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }

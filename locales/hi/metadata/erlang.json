@@ -264,5 +264,8 @@
   "doc:tests:blurb": "Exercism पर अपने Erlang अभ्यासों को टेस्ट करना सीखिए।",
   "exercise:game-of-life:name": "Conway's Game of Life",
   "exercise:game-of-life:blurb": "Conway's Game of Life लागू कीजिए।",
-  "exercise:game-of-life:source": "Wikipedia"
+  "exercise:game-of-life:source": "Wikipedia",
+  "exercise:dnd-character:name": "D&D पात्र",
+  "exercise:dnd-character:blurb": "Dungeons & Dragons के पात्र बेतरतीब ढंग से बनाइए।",
+  "exercise:dnd-character:source": "Simon Shine, Erik Schierboom"
 }
