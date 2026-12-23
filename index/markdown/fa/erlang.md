@@ -78,7 +78,8 @@ This page is generated from [the index](../../json/fa/erlang.json) by `scripts/b
 ### Complex Numbers (عدد مختلط)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/fa/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/cb/66/99fe7acfd199453fbcb2b473efe65ef31158.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/53/3a/e8c05b0b424f153f96c56290083b77d9e527.md)
+  - [`cb6699fe7a`](../../../locales/fa/content/cb/66/99fe7acfd199453fbcb2b473efe65ef31158.md)
 
 ### Connect (اتصال)
 
@@ -151,7 +152,8 @@ This page is generated from [the index](../../json/fa/erlang.json) by `scripts/b
 ### Hamming
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/fa/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/e5/0b/4e99f40565b6399fd41d01262d3be8adf99c.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/95/9d/5ac1fa6897697b7555edd39963d1fa646c38.md)
+  - [`e50b4e99f4`](../../../locales/fa/content/e5/0b/4e99f40565b6399fd41d01262d3be8adf99c.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/fa/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World (سلام دنیا)
@@ -300,7 +302,8 @@ This page is generated from [the index](../../json/fa/erlang.json) by `scripts/b
 ### Robot Simulator (شبیه‌ساز ربات)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.md)): [Latest](../../../locales/fa/content/0a/c9/6ce0bdfd660ca416dd86b21f64517fa33eb9.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/c7/d8/e12b20f9b326f3a4d13e3f5dfc319300bb0e.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.append.md)): [Latest](../../../locales/fa/content/40/1e/074ce30dc28adcdcaa4b92b6b3c43e4f880d.md)
+  - [`c7d8e12b20`](../../../locales/fa/content/c7/d8/e12b20f9b326f3a4d13e3f5dfc319300bb0e.md)
 
 ### Roman Numerals (اعداد رومی)
 
@@ -416,11 +419,13 @@ This page is generated from [the index](../../json/fa/erlang.json) by `scripts/b
 
 ### How to learn Erlang (چگونه Erlang را یاد بگیریم)
 
-- `LEARNING.md` ([English](https://github.com/exercism/erlang/blob/main/docs/LEARNING.md)): [Latest](../../../locales/fa/content/96/75/d22be9ed9ccb7d9238bff46b14e6029a4827.md)
+- `LEARNING.md` ([English](https://github.com/exercism/erlang/blob/main/docs/LEARNING.md)): [Latest](../../../locales/fa/content/0b/b8/76838a052963433e94391d56ad4356dc1c2e.md)
+  - [`9675d22be9`](../../../locales/fa/content/96/75/d22be9ed9ccb7d9238bff46b14e6029a4827.md)
 
 ### Installing Erlang locally (نصب Erlang به‌صورت محلی)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/erlang/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fa/content/37/07/0ebe415de0316bab15ffec3bf27f3f2ce4c6.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/erlang/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/fa/content/e3/a0/6a5a9cec54fd3aba6f006059c13096c45ca5.md)
+  - [`37070ebe41`](../../../locales/fa/content/37/07/0ebe415de0316bab15ffec3bf27f3f2ce4c6.md)
 
 ### RESOURCES.md
 

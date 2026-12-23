@@ -78,7 +78,8 @@ This page is generated from [the index](../../json/hi/erlang.json) by `scripts/b
 ### Complex Numbers (सम्मिश्र संख्याएँ)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.md)): [Latest](../../../locales/hi/content/2b/8a/7a49d824f84448eda21c4281ab2c8213d03a.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/cb/66/99fe7acfd199453fbcb2b473efe65ef31158.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/complex-numbers/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/53/3a/e8c05b0b424f153f96c56290083b77d9e527.md)
+  - [`cb6699fe7a`](../../../locales/hi/content/cb/66/99fe7acfd199453fbcb2b473efe65ef31158.md)
 
 ### Connect (कनेक्ट)
 
@@ -151,7 +152,8 @@ This page is generated from [the index](../../json/hi/erlang.json) by `scripts/b
 ### Hamming
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.md)): [Latest](../../../locales/hi/content/8f/47/a179e01a680d8d8311f0a54ba239c9982431.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/e5/0b/4e99f40565b6399fd41d01262d3be8adf99c.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/95/9d/5ac1fa6897697b7555edd39963d1fa646c38.md)
+  - [`e50b4e99f4`](../../../locales/hi/content/e5/0b/4e99f40565b6399fd41d01262d3be8adf99c.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/hamming/.docs/introduction.md)): [Latest](../../../locales/hi/content/84/19/bf479e5ef43be61485408c3758b2c7bd16da.md)
 
 ### Hello World (हैलो वर्ल्ड)
@@ -300,7 +302,8 @@ This page is generated from [the index](../../json/hi/erlang.json) by `scripts/b
 ### Robot Simulator (रोबोट सिम्युलेटर)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.md)): [Latest](../../../locales/hi/content/0a/c9/6ce0bdfd660ca416dd86b21f64517fa33eb9.md)
-- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/c7/d8/e12b20f9b326f3a4d13e3f5dfc319300bb0e.md)
+- `instructions.append.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/robot-simulator/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/40/1e/074ce30dc28adcdcaa4b92b6b3c43e4f880d.md)
+  - [`c7d8e12b20`](../../../locales/hi/content/c7/d8/e12b20f9b326f3a4d13e3f5dfc319300bb0e.md)
 
 ### Roman Numerals (रोमन अंक)
 
@@ -416,11 +419,13 @@ This page is generated from [the index](../../json/hi/erlang.json) by `scripts/b
 
 ### How to learn Erlang (Erlang कैसे सीखें)
 
-- `LEARNING.md` ([English](https://github.com/exercism/erlang/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hi/content/96/75/d22be9ed9ccb7d9238bff46b14e6029a4827.md)
+- `LEARNING.md` ([English](https://github.com/exercism/erlang/blob/main/docs/LEARNING.md)): [Latest](../../../locales/hi/content/0b/b8/76838a052963433e94391d56ad4356dc1c2e.md)
+  - [`9675d22be9`](../../../locales/hi/content/96/75/d22be9ed9ccb7d9238bff46b14e6029a4827.md)
 
 ### Installing Erlang locally (Erlang को अपने कंप्यूटर पर इंस्टॉल करना)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/erlang/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hi/content/37/07/0ebe415de0316bab15ffec3bf27f3f2ce4c6.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/erlang/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/hi/content/e3/a0/6a5a9cec54fd3aba6f006059c13096c45ca5.md)
+  - [`37070ebe41`](../../../locales/hi/content/37/07/0ebe415de0316bab15ffec3bf27f3f2ce4c6.md)
 
 ### RESOURCES.md
 
