@@ -191,7 +191,7 @@
   "exercise:high-scores:blurb": "Gérer la liste des meilleurs scores d'un joueur.",
   "exercise:high-scores:source": "Hommage au jeu d'arcade des années 80 Frogger.",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:largest-series-product:blurb": "Étant donné une chaîne de chiffres, calcule le plus grand produit d'une sous-chaîne contiguë de n chiffres.",
   "exercise:largest-series-product:source": "Une variation du problème 8 de Project Euler",
   "exercise:luhn:blurb": "Étant donné un nombre, détermine s'il est valide ou non selon la formule de Luhn.",

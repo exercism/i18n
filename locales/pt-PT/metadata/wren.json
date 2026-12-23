@@ -191,7 +191,7 @@
   "exercise:high-scores:blurb": "Gere a lista de melhores pontuações de um jogador.",
   "exercise:high-scores:source": "Uma homenagem ao jogo de arcada Frogger, dos anos oitenta",
   "exercise:isbn-verifier:blurb": "Verifica se uma determinada string é um número ISBN-10 válido.",
-  "exercise:isbn-verifier:source": "Converter uma string num número e fazer algum processamento básico, recorrendo a um exemplo do mundo real com que te identificas.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:largest-series-product:blurb": "Dada uma string de algarismos, calcula o maior produto de uma substring contígua de algarismos de comprimento n.",
   "exercise:largest-series-product:source": "Uma variação do Problema 8 do Project Euler",
   "exercise:luhn:blurb": "Dado um número, determina se é válido de acordo com a fórmula de Luhn.",

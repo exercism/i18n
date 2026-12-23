@@ -191,7 +191,7 @@
   "exercise:high-scores:blurb": "Administra la lista de puntajes altos de un jugador.",
   "exercise:high-scores:source": "Tributo al juego de arcade Frogger de los años ochenta",
   "exercise:isbn-verifier:blurb": "Verifica si un string dado es un número ISBN-10 válido.",
-  "exercise:isbn-verifier:source": "Convertir un string en un número y hacer un procesamiento básico usando un ejemplo cercano del mundo real.",
+  "exercise:isbn-verifier:source": "ISBN en Wikipedia",
   "exercise:largest-series-product:blurb": "Dado un string de dígitos, calcula el mayor producto de una subcadena contigua de dígitos de longitud n.",
   "exercise:largest-series-product:source": "Una variación del Problema 8 de Project Euler",
   "exercise:luhn:blurb": "Dado un número, determina si es válido según la fórmula de Luhn.",

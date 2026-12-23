@@ -191,7 +191,7 @@
   "exercise:high-scores:blurb": "أدر قائمة أعلى النتائج للاعب.",
   "exercise:high-scores:source": "تحية إلى لعبة الأركيد Frogger من الثمانينيات",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:largest-series-product:blurb": "بمعطى سلسلة نصية من الأرقام، احسب أكبر جداء لمقطع متجاور من الأرقام طوله n.",
   "exercise:largest-series-product:source": "تنويعة على المسألة 8 في Project Euler",
   "exercise:luhn:blurb": "بمعطى عدد، حدّد ما إذا كان صالحًا وفق صيغة Luhn.",
