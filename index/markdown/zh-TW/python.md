@@ -359,7 +359,8 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 ### Microblog (微網誌)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/micro-blog/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/d6/c6/cf65613fcc07cf362aaaf2031f7414380d0d.md)
-- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/micro-blog/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/c4/8e/bf33078698db134d8f0ae60bc803ea912b9d.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/micro-blog/.docs/instructions.append.md)): [Latest](../../../locales/zh-TW/content/85/07/59a30eeedf874a3a55ee1fcdf81a2f21c068.md)
+  - [`c48ebf3307`](../../../locales/zh-TW/content/c4/8e/bf33078698db134d8f0ae60bc803ea912b9d.md)
   - [`eac73e6fed`](../../../locales/zh-TW/content/ea/c7/3e6fed9ff8236a32ac836914dce39acffbf1.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/micro-blog/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/e5/5d/a2a9ea296b654fecd8f646ecb5ce54d65c67.md)
   - [`e44dd969aa`](../../../locales/zh-TW/content/e4/4d/d969aaed029e9da7a963b443cdb284dffe1b.md)
