@@ -810,8 +810,10 @@ This page is generated from [the index](../../json/ko/bash.json) by `scripts/bui
 
 ### set and Strict Mode (set과 엄격 모드)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/introduction.md)): [Latest](../../../locales/ko/content/7b/a9/3e1ed8aa1dce6995593b024e7df6305a8a3d.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/about.md)): [Latest](../../../locales/ko/content/d2/53/9364c3d01b3a42836c007cb77cefec59113d.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/introduction.md)): [Latest](../../../locales/ko/content/02/c1/c4cc42da5b9fae1b1ba35697995b0ca28a98.md)
+  - [`7ba93e1ed8`](../../../locales/ko/content/7b/a9/3e1ed8aa1dce6995593b024e7df6305a8a3d.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/about.md)): [Latest](../../../locales/ko/content/fc/09/dd865dcf5840cec5292a5d4ac8af074377f7.md)
+  - [`d2539364c3`](../../../locales/ko/content/d2/53/9364c3d01b3a42836c007cb77cefec59113d.md)
 
 ### The Importance of Quoting (따옴표의 중요성)
 
