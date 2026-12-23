@@ -240,7 +240,8 @@ This page is generated from [the index](../../json/es-419/docs.json) by `scripts
 
 ### config.json
 
-- `config-json.md` ([English](https://github.com/exercism/docs/blob/main/building/tracks/config-json.md)): [Latest](../../../locales/es-419/content/c4/a2/af4b95f98d50844de04f71f9c99b4e74af85.md)
+- `config-json.md` ([English](https://github.com/exercism/docs/blob/main/building/tracks/config-json.md)): [Latest](../../../locales/es-419/content/ce/a9/1fb458faa8e708b899558ec3ef3916683a59.md)
+  - [`c4a2af4b95`](../../../locales/es-419/content/c4/a2/af4b95f98d50844de04f71f9c99b4e74af85.md)
   - [`104508e5ed`](../../../locales/es-419/content/10/45/08e5ed472525bab198f051e51fac62dfceb3.md)
 
 ### Configlet
@@ -257,7 +258,8 @@ This page is generated from [the index](../../json/es-419/docs.json) by `scripts
 
 ### configlet lint
 
-- `lint.md` ([English](https://github.com/exercism/docs/blob/main/building/configlet/lint.md)): [Latest](../../../locales/es-419/content/14/dd/002a7d34ace898402182151ab3305ce81bc0.md)
+- `lint.md` ([English](https://github.com/exercism/docs/blob/main/building/configlet/lint.md)): [Latest](../../../locales/es-419/content/d6/4e/c9286033b61c421d3dccc3ae9e00f3510c02.md)
+  - [`14dd002a7d`](../../../locales/es-419/content/14/dd/002a7d34ace898402182151ab3305ce81bc0.md)
   - [`9d40393ef2`](../../../locales/es-419/content/9d/40/393ef2679972172c1ad00dd86a02f64c0e38.md)
 
 ### configlet sync
