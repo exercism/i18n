@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Eine Variation von Problem 9 aus Project Euler",
   "exercise:crypto-square:name": "Krypto-Quadrat",
   "exercise:crypto-square:blurb": "Implementiere die klassische Methode zum Verfassen geheimer Nachrichten, den Quadratcode.",
-  "exercise:crypto-square:source": "Programmierübungsaufgaben von J Dalbey"
+  "exercise:crypto-square:source": "Programmierübungsaufgaben von J Dalbey",
+  "exercise:resistor-color:name": "Widerstandsfarben",
+  "exercise:resistor-color:blurb": "Wandle die Farbe eines Widerstandsrings in ihren Zahlenwert um.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

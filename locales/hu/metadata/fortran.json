@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "A Project Euler 9. feladatának egy változata",
   "exercise:crypto-square:name": "Kriptonégyzet",
   "exercise:crypto-square:blurb": "Valósítsd meg a titkos üzenetek összeállításának klasszikus módszerét, amelyet négyzetkódnak neveznek.",
-  "exercise:crypto-square:source": "J Dalbey Programming Practice feladatai"
+  "exercise:crypto-square:source": "J Dalbey Programming Practice feladatai",
+  "exercise:resistor-color:name": "Ellenállás színkódja",
+  "exercise:resistor-color:blurb": "Alakítsd át egy ellenállássáv színét számszerű megfelelőjévé.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

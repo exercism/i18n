@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "گونه‌ای از مسئله‌ی ۹ در Project Euler",
   "exercise:crypto-square:name": "مربع رمزنگاری",
   "exercise:crypto-square:blurb": "روش کلاسیک ساختن پیام‌های محرمانه که «رمز مربعی» نامیده می‌شود را پیاده‌سازی کنید.",
-  "exercise:crypto-square:source": "مسائل Programming Practice از J Dalbey"
+  "exercise:crypto-square:source": "مسائل Programming Practice از J Dalbey",
+  "exercise:resistor-color:name": "رنگ مقاومت",
+  "exercise:resistor-color:blurb": "رنگ یک نوار مقاومت را به نمایش عددی آن تبدیل کنید.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Варіація задачі 9 з Project Euler",
   "exercise:crypto-square:name": "Криптографічний квадрат",
   "exercise:crypto-square:blurb": "Реалізуйте класичний метод побудови таємних повідомлень, відомий як квадратний код.",
-  "exercise:crypto-square:source": "Задачі з Programming Practice від J Dalbey"
+  "exercise:crypto-square:source": "Задачі з Programming Practice від J Dalbey",
+  "exercise:resistor-color:name": "Кольори резистора",
+  "exercise:resistor-color:blurb": "Перетворіть колір смуги резистора на його числове представлення.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

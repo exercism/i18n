@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Μια παραλλαγή του προβλήματος 9 από το Project Euler",
   "exercise:crypto-square:name": "Κρυπτογραφικό τετράγωνο",
   "exercise:crypto-square:blurb": "Υλοποίησε την κλασική μέθοδο σύνθεσης μυστικών μηνυμάτων που ονομάζεται τετράγωνος κώδικας.",
-  "exercise:crypto-square:source": "Οι ασκήσεις Programming Practice του J Dalbey"
+  "exercise:crypto-square:source": "Οι ασκήσεις Programming Practice του J Dalbey",
+  "exercise:resistor-color:name": "Χρώματα αντίστασης",
+  "exercise:resistor-color:blurb": "Μετέτρεψε το χρώμα μιας λωρίδας αντίστασης στην αριθμητική του αναπαράσταση.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

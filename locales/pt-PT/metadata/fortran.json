@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Uma variação do Problema 9 do Project Euler",
   "exercise:crypto-square:name": "Cifra Quadrada",
   "exercise:crypto-square:blurb": "Implementa o método clássico para compor mensagens secretas, chamado cifra quadrada.",
-  "exercise:crypto-square:source": "Programming Practice problems de J Dalbey"
+  "exercise:crypto-square:source": "Programming Practice problems de J Dalbey",
+  "exercise:resistor-color:name": "Cor de resistência",
+  "exercise:resistor-color:blurb": "Converte a cor de uma faixa de resistência na sua representação numérica.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

@@ -210,6 +210,10 @@ This page is generated from [the index](../../json/it/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/it/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/it/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
+### Resistor Color (Colori della resistenza)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color/.docs/instructions.md)): [Latest](../../../locales/it/content/01/25/e718b455321a3e635d6ca42fc400e1be0d44.md)
+
 ### Reverse String (Inverti una stringa)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/it/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)

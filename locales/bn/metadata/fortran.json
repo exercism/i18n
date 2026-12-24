@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Project Euler-এর Problem 9-এর একটি ভিন্ন রূপ",
   "exercise:crypto-square:name": "ক্রিপ্টো স্কয়ার",
   "exercise:crypto-square:blurb": "স্কয়ার কোড নামে পরিচিত গোপন বার্তা তৈরি করার ক্লাসিক পদ্ধতি ইমপ্লিমেন্ট করুন।",
-  "exercise:crypto-square:source": "J Dalbey-এর Programming Practice সমস্যাগুলো"
+  "exercise:crypto-square:source": "J Dalbey-এর Programming Practice সমস্যাগুলো",
+  "exercise:resistor-color:name": "রেজিস্টর কালার",
+  "exercise:resistor-color:blurb": "রেজিস্টরের একটি ব্যান্ডের রংকে তার সংখ্যাগত রূপে রূপান্তর করুন।",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

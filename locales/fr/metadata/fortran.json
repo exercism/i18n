@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Une variante du problème 9 de Project Euler",
   "exercise:crypto-square:name": "Carré cryptographique",
   "exercise:crypto-square:blurb": "Implémente la méthode classique pour composer des messages secrets appelée code carré.",
-  "exercise:crypto-square:source": "Les problèmes de Programming Practice de J Dalbey"
+  "exercise:crypto-square:source": "Les problèmes de Programming Practice de J Dalbey",
+  "exercise:resistor-color:name": "Couleur de résistance",
+  "exercise:resistor-color:blurb": "Convertir la couleur d'une bande de résistance en sa représentation numérique.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "تنويعة على المسألة 9 من Project Euler",
   "exercise:crypto-square:name": "المربع المشفّر",
   "exercise:crypto-square:blurb": "نفّذ الطريقة الكلاسيكية لتأليف الرسائل السرية التي تُعرف بالمربع المشفّر.",
-  "exercise:crypto-square:source": "مسائل Programming Practice لـ J Dalbey"
+  "exercise:crypto-square:source": "مسائل Programming Practice لـ J Dalbey",
+  "exercise:resistor-color:name": "ألوان المقاومة",
+  "exercise:resistor-color:blurb": "حوّل لون شريط المقاومة إلى تمثيله العددي.",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

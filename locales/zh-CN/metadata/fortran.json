@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Project Euler 第 9 题的变体",
   "exercise:crypto-square:name": "密码方阵",
   "exercise:crypto-square:blurb": "实现这种叫作方阵密码的经典密文编写方法。",
-  "exercise:crypto-square:source": "J Dalbey 的 Programming Practice 习题"
+  "exercise:crypto-square:source": "J Dalbey 的 Programming Practice 习题",
+  "exercise:resistor-color:name": "电阻色环",
+  "exercise:resistor-color:blurb": "把电阻色环的颜色转换成对应的数字表示。",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }

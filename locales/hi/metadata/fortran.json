@@ -281,5 +281,8 @@
   "exercise:pythagorean-triplet:source": "Project Euler की समस्या 9 का एक रूपांतर",
   "exercise:crypto-square:name": "क्रिप्टो स्क्वायर",
   "exercise:crypto-square:blurb": "गुप्त संदेश बनाने का क्लासिक तरीका, जिसे स्क्वायर कोड कहते हैं, लागू कीजिए।",
-  "exercise:crypto-square:source": "J Dalbey की प्रोग्रामिंग अभ्यास की समस्याएँ"
+  "exercise:crypto-square:source": "J Dalbey की प्रोग्रामिंग अभ्यास की समस्याएँ",
+  "exercise:resistor-color:name": "प्रतिरोधक रंग",
+  "exercise:resistor-color:blurb": "प्रतिरोधक की पट्टी के रंग को उसके संख्यात्मक रूप में बदलिए।",
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
 }
