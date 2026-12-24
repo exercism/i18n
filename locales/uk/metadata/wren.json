@@ -367,5 +367,7 @@
   "doc:tests:title": "Тестування на треку Wren",
   "doc:tests:blurb": "Як тестувати свої вправи з Wren на Exercism",
   "doc:resources:title": "Корисні ресурси для Wren",
-  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Wren"
+  "doc:resources:blurb": "Добірка корисних ресурсів, які допоможуть опанувати Wren",
+  "exercise:alphametics:name": "Алфаметика",
+  "exercise:alphametics:blurb": "За заданою алфаметичною головоломкою знайдіть правильний розвʼязок."
 }

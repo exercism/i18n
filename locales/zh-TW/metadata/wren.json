@@ -367,5 +367,7 @@
   "doc:tests:title": "在 Wren 軌道上測試",
   "doc:tests:blurb": "了解如何在 Exercism 上測試你的 Wren 練習",
   "doc:resources:title": "實用的 Wren 資源",
-  "doc:resources:blurb": "一系列實用資源，幫助你精通 Wren"
+  "doc:resources:blurb": "一系列實用資源，幫助你精通 Wren",
+  "exercise:alphametics:name": "字母算術",
+  "exercise:alphametics:blurb": "給定一道字母算術謎題，找出正確解答。"
 }

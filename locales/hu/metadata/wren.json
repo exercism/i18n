@@ -367,5 +367,7 @@
   "doc:tests:title": "Tesztelés a Wren-kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Wren-feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos Wren-források",
-  "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek elsajátítani a Wrent"
+  "doc:resources:blurb": "Válogatás hasznos forrásokból, amelyek segítenek elsajátítani a Wrent",
+  "exercise:alphametics:name": "Alfametika",
+  "exercise:alphametics:blurb": "Adott egy alphametics rejtvény, keresd meg a helyes megoldást."
 }

@@ -367,5 +367,7 @@
   "doc:tests:title": "Δοκιμές στο track της Wren",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου στη Wren στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη Wren",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη Wren"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων που θα σε βοηθήσουν να κατακτήσεις τη Wren",
+  "exercise:alphametics:name": "Αλφαριθμητικά",
+  "exercise:alphametics:blurb": "Δεδομένου ενός αλφαριθμητικού γρίφου, βρες τη σωστή λύση."
 }

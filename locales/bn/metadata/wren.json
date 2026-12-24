@@ -367,5 +367,7 @@
   "doc:tests:title": "Wren track-এ টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Wren অনুশীলনীগুলো কীভাবে টেস্ট করবেন, তা জানুন",
   "doc:resources:title": "কাজের Wren রিসোর্স",
-  "doc:resources:blurb": "Wren-এ দক্ষ হয়ে উঠতে সহায়ক কাজের রিসোর্সের একটি সংগ্রহ"
+  "doc:resources:blurb": "Wren-এ দক্ষ হয়ে উঠতে সহায়ক কাজের রিসোর্সের একটি সংগ্রহ",
+  "exercise:alphametics:name": "অ্যালফামেটিকস",
+  "exercise:alphametics:blurb": "একটি অ্যালফামেটিকস ধাঁধা দেওয়া হলে সঠিক সমাধান খুঁজে বের করুন।"
 }

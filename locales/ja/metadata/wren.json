@@ -367,5 +367,7 @@
   "doc:tests:title": "Wrenトラックでのテスト",
   "doc:tests:blurb": "ExercismでWrenの演習をテストする方法を学びましょう",
   "doc:resources:title": "役に立つWrenのリソース",
-  "doc:resources:blurb": "Wrenをマスターするのに役立つリソースのまとめ"
+  "doc:resources:blurb": "Wrenをマスターするのに役立つリソースのまとめ",
+  "exercise:alphametics:name": "アルファメティックス",
+  "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。"
 }

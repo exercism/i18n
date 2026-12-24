@@ -367,5 +367,7 @@
   "doc:tests:title": "تست در مسیر Wren",
   "doc:tests:blurb": "بیاموزید چگونه تمرین‌های Wren خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید Wren",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Wren"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای کمک به تسلط شما بر Wren",
+  "exercise:alphametics:name": "آلفامتیک",
+  "exercise:alphametics:blurb": "پاسخ درست یک معمای آلفامتیک را پیدا کنید."
 }

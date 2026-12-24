@@ -367,5 +367,7 @@
   "doc:tests:title": "Teste sur le parcours Wren",
   "doc:tests:blurb": "Découvre comment tester tes exercices Wren sur Exercism",
   "doc:resources:title": "Ressources utiles pour Wren",
-  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser Wren"
+  "doc:resources:blurb": "Une sélection de ressources utiles pour t'aider à maîtriser Wren",
+  "exercise:alphametics:name": "Alphamétique",
+  "exercise:alphametics:blurb": "Étant donné une énigme alphamétique, trouve la solution correcte."
 }

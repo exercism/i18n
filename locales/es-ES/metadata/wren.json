@@ -367,5 +367,7 @@
   "doc:tests:title": "Pruebas en el track de Wren",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de Wren en Exercism",
   "doc:resources:title": "Recursos útiles de Wren",
-  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Wren"
+  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Wren",
+  "exercise:alphametics:name": "Alfamética",
+  "exercise:alphametics:blurb": "Dado un puzle de alfamética, encuentra la solución correcta."
 }

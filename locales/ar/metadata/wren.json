@@ -367,5 +367,7 @@
   "doc:tests:title": "الاختبار في مسار Wren",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين Wren على Exercism",
   "doc:resources:title": "مصادر مفيدة عن Wren",
-  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Wren"
+  "doc:resources:blurb": "مجموعة من المصادر المفيدة لمساعدتك على إتقان Wren",
+  "exercise:alphametics:name": "Alphametics",
+  "exercise:alphametics:blurb": "بالنظر إلى لغز Alphametics، ابحث عن الحل الصحيح."
 }
