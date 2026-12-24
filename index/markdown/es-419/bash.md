@@ -715,7 +715,8 @@ This page is generated from [the index](../../json/es-419/bash.json) by `scripts
 ### Vehicle Purchase (Compra de un vehículo)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/instructions.md)): [Latest](../../../locales/es-419/content/80/a7/0050b0f4719997b36b9b6b1e1c2f9ffffa10.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/introduction.md)): [Latest](../../../locales/es-419/content/6e/d7/b2dcc856603bab75a7818c584d4678772329.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/introduction.md)): [Latest](../../../locales/es-419/content/1f/f0/dcedd453600128db4ad27f990d464b6b4aee.md)
+  - [`6ed7b2dcc8`](../../../locales/es-419/content/6e/d7/b2dcc856603bab75a7818c584d4678772329.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/hints.md)): [Latest](../../../locales/es-419/content/b0/51/d1451b7351a8c785c6807af76369ca17513c.md)
 
 ## Concepts
@@ -758,10 +759,12 @@ This page is generated from [the index](../../json/es-419/bash.json) by `scripts
 
 ### Conditionals (Condicionales)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/introduction.md)): [Latest](../../../locales/es-419/content/fe/52/e3214c4348f41a37f5a8173e6d955655c2dd.md)
+  - [`77bd1898fb`](../../../locales/es-419/content/77/bd/1898fb9f6840981d874dff20530212dd0792.md)
   - [`4e415de5c2`](../../../locales/es-419/content/4e/41/5de5c203c9318c284962d6485e9a832df580.md)
   - [`d9ee6549b6`](../../../locales/es-419/content/d9/ee/6549b6a8bfcaaba8e64bd8721b48927a19fa.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/conditionals/about.md)): [Latest](../../../locales/es-419/content/6c/cc/739e6cb8e6dc8302d7d4449d700285b6dc0e.md)
+  - [`3f3d64ab05`](../../../locales/es-419/content/3f/3d/64ab05cb651c4291e33ebe1e6842311d63ee.md)
   - [`98b1bdce35`](../../../locales/es-419/content/98/b1/bdce35e3fe84b86f41c7b1257a690c6f6795.md)
   - [`24ba758e67`](../../../locales/es-419/content/24/ba/758e671323d9f9fcd205644352fa3d10b690.md)
 
