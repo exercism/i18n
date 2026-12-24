@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "Τρία χρώματα αντίστασης",
   "exercise:resistor-color-trio:blurb": "Μετέτρεψε χρωματικούς κώδικες, όπως αυτούς που χρησιμοποιούνται στις αντιστάσεις, σε μια ετικέτα αναγνώσιμη από άνθρωπο.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "Σπειροειδής πίνακας",
+  "exercise:spiral-matrix:blurb": "Με δεδομένο το μέγεθος, επέστρεψε έναν τετράγωνο πίνακα αριθμών σε σπειροειδή σειρά.",
+  "exercise:spiral-matrix:source": "Η πρόκληση #320 [Easy] Spiral Ascension του r/dailyprogrammer στο Reddit."
 }

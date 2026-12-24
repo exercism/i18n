@@ -265,6 +265,11 @@ This page is generated from [the index](../../json/zh-CN/fortran.json) by `scrip
   - [`19cca8bf98`](../../../locales/zh-CN/content/19/cc/a8bf9823969b3a52cf1ea7af8539aa22371d.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/space-age/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/01/4d/78857c784d435eefd1b428aab209c2f2d7b1.md)
 
+### Spiral Matrix (螺旋矩阵)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/spiral-matrix/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/01/e8/a77f808ebf669389df96d5a86ae06cc23f69.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/spiral-matrix/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/25/c7/eb595aa020e15f2317920415f225d0ba476f.md)
+
 ### Sum of Multiples (倍数之和)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sum-of-multiples/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/d6/9f/890e9d6a7e8ef9fa58d43d76032f689b8ff0.md)

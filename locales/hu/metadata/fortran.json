@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "Ellenállás színkódja: trió",
   "exercise:resistor-color-trio:blurb": "Alakítsd át az ellenállásokon használt színkódokat ember által olvasható címkévé.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "Spirálmátrix",
+  "exercise:spiral-matrix:blurb": "Adott a méret; add vissza a számok négyzetes mátrixát spirális sorrendben.",
+  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer #320. kihívás [Easy] Spiral Ascension."
 }

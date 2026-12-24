@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "রেজিস্টর কালার ট্রিও",
   "exercise:resistor-color-trio:blurb": "রেজিস্টরে যেভাবে ব্যবহৃত হয়, সেই কালার কোডগুলোকে মানুষের পড়ার উপযোগী একটি লেবেলে রূপান্তর করুন।",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "সর্পিল ম্যাট্রিক্স",
+  "exercise:spiral-matrix:blurb": "আকার দেওয়া থাকলে সর্পিল ক্রমে সংখ্যার একটি বর্গ ম্যাট্রিক্স রিটার্ন করুন।",
+  "exercise:spiral-matrix:source": "Reddit-এর r/dailyprogrammer চ্যালেঞ্জ #320 [Easy] Spiral Ascension."
 }

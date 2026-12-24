@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "Widerstandsfarben-Trio",
   "exercise:resistor-color-trio:blurb": "Wandle Farbcodes, wie sie auf Widerständen verwendet werden, in eine für Menschen lesbare Bezeichnung um.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "Spiralmatrix",
+  "exercise:spiral-matrix:blurb": "Gib für eine gegebene Größe eine quadratische Matrix aus Zahlen in Spiralreihenfolge zurück.",
+  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer challenge #320 [Easy] Spiral Ascension."
 }

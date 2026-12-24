@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "电阻色环三重奏",
   "exercise:resistor-color-trio:blurb": "把电阻上使用的色码转换成人类可读的标签。",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "螺旋矩阵",
+  "exercise:spiral-matrix:blurb": "给定大小，返回一个按螺旋顺序排列的数字方阵。",
+  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer 挑战 #320 [Easy] Spiral Ascension。"
 }

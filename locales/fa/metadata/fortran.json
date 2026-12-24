@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "رنگ مقاومت سه‌گانه",
   "exercise:resistor-color-trio:blurb": "کدهای رنگی مورد استفاده در مقاومت‌ها را به یک برچسب خوانا تبدیل کنید.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "ماتریس مارپیچ",
+  "exercise:spiral-matrix:blurb": "با گرفتن اندازه، یک ماتریس مربعی از اعداد را به ترتیب مارپیچ برگردانید.",
+  "exercise:spiral-matrix:source": "چالش شماره‌ی ۳۲۰ [آسان] Spiral Ascension در Reddit r/dailyprogrammer."
 }

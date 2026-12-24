@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "ثلاثي ألوان المقاومة",
   "exercise:resistor-color-trio:blurb": "حوّل رموز الألوان المستخدمة في المقاومات إلى تسمية يسهل على الإنسان قراءتها.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "المصفوفة الحلزونية",
+  "exercise:spiral-matrix:blurb": "بمعلومية الحجم، أرجِع مصفوفة مربعة من الأعداد بترتيب حلزوني.",
+  "exercise:spiral-matrix:source": "تحدي r/dailyprogrammer على Reddit رقم #320 [Easy] Spiral Ascension."
 }

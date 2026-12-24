@@ -290,5 +290,8 @@
   "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-trio:name": "Trio di colori della resistenza",
   "exercise:resistor-color-trio:blurb": "Converti i codici colore usati sulle resistenze in un'etichetta leggibile.",
-  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
+  "exercise:spiral-matrix:name": "Matrice a spirale",
+  "exercise:spiral-matrix:blurb": "Data la dimensione, restituisci una matrice quadrata di numeri in ordine a spirale.",
+  "exercise:spiral-matrix:source": "La sfida #320 [Easy] Spiral Ascension di Reddit r/dailyprogrammer."
 }
