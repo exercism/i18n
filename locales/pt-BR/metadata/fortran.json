@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "Dupla de cores do resistor",
   "exercise:resistor-color-duo:blurb": "Converta códigos de cores, como os usados em resistores, em um valor numérico.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "Trio de cores do resistor",
+  "exercise:resistor-color-trio:blurb": "Converta códigos de cores, como os usados em resistores, em um rótulo legível para humanos.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

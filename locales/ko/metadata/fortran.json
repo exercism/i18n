@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "저항 색상 듀오",
   "exercise:resistor-color-duo:blurb": "저항기에 사용되는 색상 코드를 숫자 값으로 변환해요.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "저항 색상 트리오",
+  "exercise:resistor-color-trio:blurb": "저항기에 사용되는 색상 코드를 사람이 읽을 수 있는 레이블로 변환해요.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

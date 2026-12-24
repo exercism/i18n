@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "Ellenállás színkódja: duó",
   "exercise:resistor-color-duo:blurb": "Alakítsd át az ellenállásokon használt színkódokat számszerű értékké.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "Ellenállás színkódja: trió",
+  "exercise:resistor-color-trio:blurb": "Alakítsd át az ellenállásokon használt színkódokat ember által olvasható címkévé.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

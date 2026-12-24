@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "ثنائي ألوان المقاومة",
   "exercise:resistor-color-duo:blurb": "حوّل رموز الألوان المستخدمة في المقاومات إلى قيمة عددية.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "ثلاثي ألوان المقاومة",
+  "exercise:resistor-color-trio:blurb": "حوّل رموز الألوان المستخدمة في المقاومات إلى تسمية يسهل على الإنسان قراءتها.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "प्रतिरोधक रंग जोड़ी",
   "exercise:resistor-color-duo:blurb": "प्रतिरोधकों पर इस्तेमाल होने वाले रंग कोड को संख्यात्मक वैल्यू में बदलिए।",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "प्रतिरोधक रंग तिकड़ी",
+  "exercise:resistor-color-trio:blurb": "प्रतिरोधकों पर इस्तेमाल होने वाले रंग कोड को पढ़ने लायक लेबल में बदलिए।",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

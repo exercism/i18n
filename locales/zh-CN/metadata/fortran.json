@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "电阻色环二重奏",
   "exercise:resistor-color-duo:blurb": "把电阻上使用的色码转换成数值。",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "电阻色环三重奏",
+  "exercise:resistor-color-trio:blurb": "把电阻上使用的色码转换成人类可读的标签。",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

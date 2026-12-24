@@ -218,6 +218,11 @@ This page is generated from [the index](../../json/fa/fortran.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color-duo/.docs/instructions.md)): [Latest](../../../locales/fa/content/4a/e6/94da025b329a9e51e07c741aa41925253b1a.md)
 
+### Resistor Color Trio (رنگ مقاومت سه‌گانه)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/fa/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+- `hints.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color-trio/.docs/hints.md)): [Latest](../../../locales/fa/content/d3/8e/efe451eebcdf9bf3db8a09b0949f00bb5934.md)
+
 ### Reverse String (معکوس‌کردن رشته)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/fa/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)

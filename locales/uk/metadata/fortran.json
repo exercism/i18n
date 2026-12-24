@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "Дуо кольорів резистора",
   "exercise:resistor-color-duo:blurb": "Перетворіть кольорові коди, які використовуються на резисторах, на числове значення.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "Тріо кольорів резистора",
+  "exercise:resistor-color-trio:blurb": "Перетворіть кольорові коди, які використовуються на резисторах, на зрозумілу для людини позначку.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

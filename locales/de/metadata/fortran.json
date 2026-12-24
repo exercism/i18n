@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "Widerstandsfarben-Duo",
   "exercise:resistor-color-duo:blurb": "Wandle Farbcodes, wie sie auf Widerständen verwendet werden, in einen Zahlenwert um.",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "Widerstandsfarben-Trio",
+  "exercise:resistor-color-trio:blurb": "Wandle Farbcodes, wie sie auf Widerständen verwendet werden, in eine für Menschen lesbare Bezeichnung um.",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }

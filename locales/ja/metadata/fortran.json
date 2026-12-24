@@ -287,5 +287,8 @@
   "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
   "exercise:resistor-color-duo:name": "抵抗器カラーデュオ",
   "exercise:resistor-color-duo:blurb": "抵抗器で使われるカラーコードを数値に変換します。",
-  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-trio:name": "抵抗器カラートリオ",
+  "exercise:resistor-color-trio:blurb": "抵抗器で使われるカラーコードを、人が読めるラベルに変換します。",
+  "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom"
 }
