@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "ピタゴラスの三つ組",
   "exercise:pythagorean-triplet:blurb": "整数Nが与えられたとき、a + b + c = Nを満たすピタゴラスの三つ組をすべて求めます。",
-  "exercise:pythagorean-triplet:source": "Project EulerのProblem 9のバリエーションです。"
+  "exercise:pythagorean-triplet:source": "Project EulerのProblem 9のバリエーションです。",
+  "exercise:crypto-square:name": "スクエア暗号",
+  "exercise:crypto-square:blurb": "スクエア暗号と呼ばれる、秘密のメッセージを組み立てる古典的な方法を実装します。",
+  "exercise:crypto-square:source": "J DalbeyのProgramming Practiceの問題集"
 }

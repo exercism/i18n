@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "पाइथागोरस त्रिक",
   "exercise:pythagorean-triplet:blurb": "पूर्णांक N दिया है; ऐसे सभी पाइथागोरस त्रिक खोजिए जिनके लिए a + b + c = N हो।",
-  "exercise:pythagorean-triplet:source": "Project Euler की समस्या 9 का एक रूपांतर"
+  "exercise:pythagorean-triplet:source": "Project Euler की समस्या 9 का एक रूपांतर",
+  "exercise:crypto-square:name": "क्रिप्टो स्क्वायर",
+  "exercise:crypto-square:blurb": "गुप्त संदेश बनाने का क्लासिक तरीका, जिसे स्क्वायर कोड कहते हैं, लागू कीजिए।",
+  "exercise:crypto-square:source": "J Dalbey की प्रोग्रामिंग अभ्यास की समस्याएँ"
 }

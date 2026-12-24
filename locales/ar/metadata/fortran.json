@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "ثلاثي فيثاغورس",
   "exercise:pythagorean-triplet:blurb": "بمعلومية عدد صحيح N، أوجد كل ثلاثيات فيثاغورس التي تحقق a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "تنويعة على المسألة 9 من Project Euler"
+  "exercise:pythagorean-triplet:source": "تنويعة على المسألة 9 من Project Euler",
+  "exercise:crypto-square:name": "المربع المشفّر",
+  "exercise:crypto-square:blurb": "نفّذ الطريقة الكلاسيكية لتأليف الرسائل السرية التي تُعرف بالمربع المشفّر.",
+  "exercise:crypto-square:source": "مسائل Programming Practice لـ J Dalbey"
 }

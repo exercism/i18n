@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Pitagoraszi számhármas",
   "exercise:pythagorean-triplet:blurb": "Adott egy N egész szám, keresd meg az összes pitagoraszi számhármast, amelyre a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "A Project Euler 9. feladatának egy változata"
+  "exercise:pythagorean-triplet:source": "A Project Euler 9. feladatának egy változata",
+  "exercise:crypto-square:name": "Kriptonégyzet",
+  "exercise:crypto-square:blurb": "Valósítsd meg a titkos üzenetek összeállításának klasszikus módszerét, amelyet négyzetkódnak neveznek.",
+  "exercise:crypto-square:source": "J Dalbey Programming Practice feladatai"
 }

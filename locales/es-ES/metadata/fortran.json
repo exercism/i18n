@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Terna pitagórica",
   "exercise:pythagorean-triplet:blurb": "Dado un número entero N, encuentra todas las ternas pitagóricas para las que a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "Una variación del problema 9 de Project Euler"
+  "exercise:pythagorean-triplet:source": "Una variación del problema 9 de Project Euler",
+  "exercise:crypto-square:name": "Cuadrado criptográfico",
+  "exercise:crypto-square:blurb": "Implementa el método clásico para componer mensajes secretos llamado código cuadrado.",
+  "exercise:crypto-square:source": "Problemas de práctica de programación de J Dalbey"
 }

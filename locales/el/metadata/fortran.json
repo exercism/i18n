@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Πυθαγόρεια τριάδα",
   "exercise:pythagorean-triplet:blurb": "Δεδομένου ενός ακέραιου N, βρες όλες τις πυθαγόρειες τριάδες για τις οποίες a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "Μια παραλλαγή του προβλήματος 9 από το Project Euler"
+  "exercise:pythagorean-triplet:source": "Μια παραλλαγή του προβλήματος 9 από το Project Euler",
+  "exercise:crypto-square:name": "Κρυπτογραφικό τετράγωνο",
+  "exercise:crypto-square:blurb": "Υλοποίησε την κλασική μέθοδο σύνθεσης μυστικών μηνυμάτων που ονομάζεται τετράγωνος κώδικας.",
+  "exercise:crypto-square:source": "Οι ασκήσεις Programming Practice του J Dalbey"
 }

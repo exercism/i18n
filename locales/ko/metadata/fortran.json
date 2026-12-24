@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "피타고라스 삼조",
   "exercise:pythagorean-triplet:blurb": "정수 N이 주어졌을 때, a + b + c = N을 만족하는 모든 피타고라스 삼조를 찾아요.",
-  "exercise:pythagorean-triplet:source": "Project Euler의 9번 문제를 변형한 것이에요."
+  "exercise:pythagorean-triplet:source": "Project Euler의 9번 문제를 변형한 것이에요.",
+  "exercise:crypto-square:name": "암호 사각형",
+  "exercise:crypto-square:blurb": "정사각형 암호라고 불리는, 비밀 메시지를 만드는 고전적인 방법을 구현해요.",
+  "exercise:crypto-square:source": "J Dalbey의 Programming Practice problems"
 }

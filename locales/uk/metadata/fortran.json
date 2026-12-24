@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Піфагорова трійка",
   "exercise:pythagorean-triplet:blurb": "Дано ціле число N: знайти всі піфагорові трійки, для яких a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "Варіація задачі 9 з Project Euler"
+  "exercise:pythagorean-triplet:source": "Варіація задачі 9 з Project Euler",
+  "exercise:crypto-square:name": "Криптографічний квадрат",
+  "exercise:crypto-square:blurb": "Реалізуйте класичний метод побудови таємних повідомлень, відомий як квадратний код.",
+  "exercise:crypto-square:source": "Задачі з Programming Practice від J Dalbey"
 }

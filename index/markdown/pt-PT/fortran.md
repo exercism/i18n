@@ -67,6 +67,11 @@ This page is generated from [the index](../../json/pt-PT/fortran.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/game-of-life/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/49/53/1406489df7cb6954979f2bf223729a268e22.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/game-of-life/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/23/47/b936e442ec74936e574d83b9e845d8068f33.md)
 
+### Crypto Square (Cifra Quadrada)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/crypto-square/.docs/instructions.append.md)): [Latest](../../../locales/pt-PT/content/ab/6c/346d4ae7a65a85d2e51717e242b7fb60068c.md)
+
 ### Darts (Dardos)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/darts/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/65/18/201c77f96397a5b3e5e572de5a6778136ee0.md)

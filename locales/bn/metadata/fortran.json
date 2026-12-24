@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "পিথাগোরীয় ত্রয়ী",
   "exercise:pythagorean-triplet:blurb": "একটি পূর্ণসংখ্যা N দেওয়া থাকলে, যেসব পিথাগোরীয় ত্রয়ীর জন্য a + b + c = N, সেগুলো খুঁজে বের করুন।",
-  "exercise:pythagorean-triplet:source": "Project Euler-এর Problem 9-এর একটি ভিন্ন রূপ"
+  "exercise:pythagorean-triplet:source": "Project Euler-এর Problem 9-এর একটি ভিন্ন রূপ",
+  "exercise:crypto-square:name": "ক্রিপ্টো স্কয়ার",
+  "exercise:crypto-square:blurb": "স্কয়ার কোড নামে পরিচিত গোপন বার্তা তৈরি করার ক্লাসিক পদ্ধতি ইমপ্লিমেন্ট করুন।",
+  "exercise:crypto-square:source": "J Dalbey-এর Programming Practice সমস্যাগুলো"
 }

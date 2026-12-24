@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Triplet pythagoricien",
   "exercise:pythagorean-triplet:blurb": "Étant donné un entier N, trouve tous les triplets pythagoriciens tels que a + b + c = N.",
-  "exercise:pythagorean-triplet:source": "Une variante du problème 9 de Project Euler"
+  "exercise:pythagorean-triplet:source": "Une variante du problème 9 de Project Euler",
+  "exercise:crypto-square:name": "Carré cryptographique",
+  "exercise:crypto-square:blurb": "Implémente la méthode classique pour composer des messages secrets appelée code carré.",
+  "exercise:crypto-square:source": "Les problèmes de Programming Practice de J Dalbey"
 }

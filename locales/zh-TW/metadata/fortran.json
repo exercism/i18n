@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - Coin Change Kata",
   "exercise:pythagorean-triplet:name": "畢氏三元組",
   "exercise:pythagorean-triplet:blurb": "給定整數 N，找出所有滿足 a + b + c = N 的畢氏三元組。",
-  "exercise:pythagorean-triplet:source": "Project Euler 第 9 題的變體。"
+  "exercise:pythagorean-triplet:source": "Project Euler 第 9 題的變體。",
+  "exercise:crypto-square:name": "加密方陣",
+  "exercise:crypto-square:blurb": "實作這種稱為方陣密碼、用來撰寫秘密訊息的經典方法。",
+  "exercise:crypto-square:source": "J Dalbey's Programming Practice problems"
 }

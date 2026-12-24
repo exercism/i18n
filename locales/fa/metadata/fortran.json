@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship - کاتای Coin Change",
   "exercise:pythagorean-triplet:name": "سه‌گانه‌ی فیثاغورسی",
   "exercise:pythagorean-triplet:blurb": "با داشتن عدد صحیح N، همه‌ی سه‌گانه‌های فیثاغورسی را بیابید که در آن‌ها a + b + c = N باشد.",
-  "exercise:pythagorean-triplet:source": "گونه‌ای از مسئله‌ی ۹ در Project Euler"
+  "exercise:pythagorean-triplet:source": "گونه‌ای از مسئله‌ی ۹ در Project Euler",
+  "exercise:crypto-square:name": "مربع رمزنگاری",
+  "exercise:crypto-square:blurb": "روش کلاسیک ساختن پیام‌های محرمانه که «رمز مربعی» نامیده می‌شود را پیاده‌سازی کنید.",
+  "exercise:crypto-square:source": "مسائل Programming Practice از J Dalbey"
 }

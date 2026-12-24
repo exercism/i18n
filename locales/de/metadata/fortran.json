@@ -278,5 +278,8 @@
   "exercise:change:source": "Software Craftsmanship – Coin Change Kata",
   "exercise:pythagorean-triplet:name": "Pythagoreisches Tripel",
   "exercise:pythagorean-triplet:blurb": "Finde zu einer gegebenen Ganzzahl N alle pythagoreischen Tripel, für die a + b + c = N gilt.",
-  "exercise:pythagorean-triplet:source": "Eine Variation von Problem 9 aus Project Euler"
+  "exercise:pythagorean-triplet:source": "Eine Variation von Problem 9 aus Project Euler",
+  "exercise:crypto-square:name": "Krypto-Quadrat",
+  "exercise:crypto-square:blurb": "Implementiere die klassische Methode zum Verfassen geheimer Nachrichten, den Quadratcode.",
+  "exercise:crypto-square:source": "Programmierübungsaufgaben von J Dalbey"
 }
