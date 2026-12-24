@@ -566,9 +566,11 @@ This page is generated from [the index](../../json/pt-PT/scheme.json) by `script
 
 ### Problematic Probabilities (Probabilidades problemáticas)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/a7/c0/3cedaf008ece3a57968cbdeccf8fa87496b9.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/5e/42/364e2b24989edaf9b3dd80759ab9f99ea7b1.md)
+  - [`a7c03cedaf`](../../../locales/pt-PT/content/a7/c0/3cedaf008ece3a57968cbdeccf8fa87496b9.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/03/67/8116869fec05644f1b40ebd561aabba815d1.md)
-- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/b5/62/96507a4bfdbf5b6a71e2a03613ca33af9c95.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/problematic-probabilities/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/17/b2/58e0400d0eecc44fb9ca4dd2e70f2304154f.md)
+  - [`b56296507a`](../../../locales/pt-PT/content/b5/62/96507a4bfdbf5b6a71e2a03613ca33af9c95.md)
 
 ### Reporting for Duty (Pronto para o serviço)
 
