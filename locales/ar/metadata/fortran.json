@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "مسائل Programming Practice لـ J Dalbey",
   "exercise:resistor-color:name": "ألوان المقاومة",
   "exercise:resistor-color:blurb": "حوّل لون شريط المقاومة إلى تمثيله العددي.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "ثنائي ألوان المقاومة",
+  "exercise:resistor-color-duo:blurb": "حوّل رموز الألوان المستخدمة في المقاومات إلى قيمة عددية.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

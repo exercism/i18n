@@ -214,6 +214,10 @@ This page is generated from [the index](../../json/pt-PT/fortran.json) by `scrip
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/01/25/e718b455321a3e635d6ca42fc400e1be0d44.md)
 
+### Resistor Color Duo (Duo de cores de resistência)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/resistor-color-duo/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/4a/e6/94da025b329a9e51e07c741aa41925253b1a.md)
+
 ### Reverse String (String invertida)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/reverse-string/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/0f/f4/198e46ef06331339f8a44292d7e287bdeeec.md)

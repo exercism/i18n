@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "Problemas de Programming Practice, de J Dalbey",
   "exercise:resistor-color:name": "Cores do resistor",
   "exercise:resistor-color:blurb": "Converta a cor de uma faixa do resistor em sua representação numérica.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "Dupla de cores do resistor",
+  "exercise:resistor-color-duo:blurb": "Converta códigos de cores, como os usados em resistores, em um valor numérico.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

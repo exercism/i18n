@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "Οι ασκήσεις Programming Practice του J Dalbey",
   "exercise:resistor-color:name": "Χρώματα αντίστασης",
   "exercise:resistor-color:blurb": "Μετέτρεψε το χρώμα μιας λωρίδας αντίστασης στην αριθμητική του αναπαράσταση.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "Δύο χρώματα αντίστασης",
+  "exercise:resistor-color-duo:blurb": "Μετέτρεψε χρωματικούς κώδικες, όπως αυτούς που χρησιμοποιούνται στις αντιστάσεις, σε μια αριθμητική τιμή.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "Задачі з Programming Practice від J Dalbey",
   "exercise:resistor-color:name": "Кольори резистора",
   "exercise:resistor-color:blurb": "Перетворіть колір смуги резистора на його числове представлення.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "Дуо кольорів резистора",
+  "exercise:resistor-color-duo:blurb": "Перетворіть кольорові коди, які використовуються на резисторах, на числове значення.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "Les problèmes de Programming Practice de J Dalbey",
   "exercise:resistor-color:name": "Couleur de résistance",
   "exercise:resistor-color:blurb": "Convertir la couleur d'une bande de résistance en sa représentation numérique.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "Duo de couleurs de résistance",
+  "exercise:resistor-color-duo:blurb": "Convertir les codes couleur utilisés sur les résistances en une valeur numérique.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

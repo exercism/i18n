@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "J Dalbey's Programming Practice problems",
   "exercise:resistor-color:name": "電阻色碼",
   "exercise:resistor-color:blurb": "將電阻色環的顏色轉換成對應的數值。",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "電阻色碼雙色環",
+  "exercise:resistor-color-duo:blurb": "將電阻上使用的色碼轉換成數值。",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

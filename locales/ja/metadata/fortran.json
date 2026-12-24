@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "J DalbeyのProgramming Practiceの問題集",
   "exercise:resistor-color:name": "抵抗器カラー",
   "exercise:resistor-color:blurb": "抵抗器のバンドの色を、対応する数値に変換します。",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "抵抗器カラーデュオ",
+  "exercise:resistor-color-duo:blurb": "抵抗器で使われるカラーコードを数値に変換します。",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

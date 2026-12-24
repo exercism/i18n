@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "J Dalbey-এর Programming Practice সমস্যাগুলো",
   "exercise:resistor-color:name": "রেজিস্টর কালার",
   "exercise:resistor-color:blurb": "রেজিস্টরের একটি ব্যান্ডের রংকে তার সংখ্যাগত রূপে রূপান্তর করুন।",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "রেজিস্টর কালার ডুও",
+  "exercise:resistor-color-duo:blurb": "রেজিস্টরে যেভাবে ব্যবহৃত হয়, সেই কালার কোডগুলোকে একটি সংখ্যাগত মানে রূপান্তর করুন।",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }

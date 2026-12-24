@@ -284,5 +284,8 @@
   "exercise:crypto-square:source": "Programmierübungsaufgaben von J Dalbey",
   "exercise:resistor-color:name": "Widerstandsfarben",
   "exercise:resistor-color:blurb": "Wandle die Farbe eines Widerstandsrings in ihren Zahlenwert um.",
-  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom"
+  "exercise:resistor-color:source": "Maud de Vries, Erik Schierboom",
+  "exercise:resistor-color-duo:name": "Widerstandsfarben-Duo",
+  "exercise:resistor-color-duo:blurb": "Wandle Farbcodes, wie sie auf Widerständen verwendet werden, in einen Zahlenwert um.",
+  "exercise:resistor-color-duo:source": "Maud de Vries, Erik Schierboom"
 }
