@@ -344,7 +344,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Secret Handshake (Таємне рукостискання)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/uk/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/uk/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/uk/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/uk/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Послідовність)
@@ -446,7 +447,8 @@ This page is generated from [the index](../../json/uk/vimscript.json) by `script
 
 ### Testing on the Vim script track (Тестування на треку Vim script)
 
-- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/uk/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
+- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/uk/content/ca/40/6c4d570d7a343e2d11b866020ae93f715654.md)
+  - [`893552673e`](../../../locales/uk/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
 
 ### Useful Vim script resources (Корисні ресурси з Vim script)
 

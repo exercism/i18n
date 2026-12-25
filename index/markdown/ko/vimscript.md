@@ -344,7 +344,8 @@ This page is generated from [the index](../../json/ko/vimscript.json) by `script
 
 ### Secret Handshake (비밀 악수)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ko/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ko/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/ko/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/ko/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (수열)
@@ -446,7 +447,8 @@ This page is generated from [the index](../../json/ko/vimscript.json) by `script
 
 ### Testing on the Vim script track (Vim script 트랙에서 테스트하기)
 
-- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/ko/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
+- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/ko/content/ca/40/6c4d570d7a343e2d11b866020ae93f715654.md)
+  - [`893552673e`](../../../locales/ko/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
 
 ### Useful Vim script resources (유용한 Vim script 자료)
 

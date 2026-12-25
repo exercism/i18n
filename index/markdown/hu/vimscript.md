@@ -373,7 +373,8 @@ This page is generated from [the index](../../json/hu/vimscript.json) by `script
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/vimscript/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Sorozat)
@@ -483,7 +484,8 @@ This page is generated from [the index](../../json/hu/vimscript.json) by `script
 
 ### Testing on the Vim script track (Tesztelés a Vim script kurzuson)
 
-- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
+- `TESTS.md` ([English](https://github.com/exercism/vimscript/blob/main/docs/TESTS.md)): [Latest](../../../locales/hu/content/ca/40/6c4d570d7a343e2d11b866020ae93f715654.md)
+  - [`893552673e`](../../../locales/hu/content/89/35/52673e3aadc90aa22a3927128e25412be313.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### Useful Vim script resources (Hasznos Vim script források)
