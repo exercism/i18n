@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "Recepció a mászóteremben",
   "concept:durations-and-periods:name": "Időtartamok és periódusok",
   "exercise:gym-front-desk:blurb": "Ismerd meg az időtartamokat és a periódusokat úgy, hogy egy mászóterem recepcióján a tagok kérdéseire válaszolsz.",
-  "concept:durations-and-periods:blurb": "Ábrázolj időmennyiségeket a Java dátumalapú `Period` és időalapú `Duration` osztályaival."
+  "concept:durations-and-periods:blurb": "Ábrázolj időmennyiségeket a Java dátumalapú `Period` és időalapú `Duration` osztályaival.",
+  "exercise:save-the-cow:name": "Mentsd meg a tehenet",
+  "exercise:save-the-cow:blurb": "Valósíts meg egy szókitaláló játékot."
 }

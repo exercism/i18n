@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "Ресепшн спортзалу",
   "concept:durations-and-periods:name": "Тривалості та періоди",
   "exercise:gym-front-desk:blurb": "Дізнайтеся про тривалості та періоди, відповідаючи на запитання членів клубу на ресепшні скеледрому.",
-  "concept:durations-and-periods:blurb": "Представляйте проміжки часу класами Java `Period` для дат і `Duration` для часу."
+  "concept:durations-and-periods:blurb": "Представляйте проміжки часу класами Java `Period` для дат і `Duration` для часу.",
+  "exercise:save-the-cow:name": "Врятуйте корову",
+  "exercise:save-the-cow:blurb": "Реалізуйте гру з угадування слів."
 }

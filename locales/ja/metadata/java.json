@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "ジムの受付",
   "concept:durations-and-periods:name": "期間と時間",
   "exercise:gym-front-desk:blurb": "クライミングジムの受付で会員の質問に答えながら、期間と時間について学びましょう。",
-  "concept:durations-and-periods:blurb": "Javaの日付ベースの`Period`クラスと時間ベースの`Duration`クラスを使って、時間の長さを表します。"
+  "concept:durations-and-periods:blurb": "Javaの日付ベースの`Period`クラスと時間ベースの`Duration`クラスを使って、時間の長さを表します。",
+  "exercise:save-the-cow:name": "牛を救え",
+  "exercise:save-the-cow:blurb": "単語当てゲームを実装します。"
 }

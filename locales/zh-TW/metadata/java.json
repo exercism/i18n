@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "健身房櫃檯",
   "concept:durations-and-periods:name": "Duration 與 Period",
   "exercise:gym-front-desk:blurb": "在攀岩館櫃檯回答會員的問題，了解 Duration 與 Period。",
-  "concept:durations-and-periods:blurb": "用 Java 以日期為基礎的`Period`類別和以時間為基礎的`Duration`類別來表示時間長度。"
+  "concept:durations-and-periods:blurb": "用 Java 以日期為基礎的`Period`類別和以時間為基礎的`Duration`類別來表示時間長度。",
+  "exercise:save-the-cow:name": "拯救乳牛",
+  "exercise:save-the-cow:blurb": "實作一個猜字遊戲。"
 }

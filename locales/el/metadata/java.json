@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "Ρεσεψιόν γυμναστηρίου",
   "concept:durations-and-periods:name": "Διάρκειες και Περίοδοι",
   "exercise:gym-front-desk:blurb": "Μάθε για τις διάρκειες και τις περιόδους απαντώντας στις ερωτήσεις των μελών στη ρεσεψιόν ενός γυμναστηρίου αναρρίχησης.",
-  "concept:durations-and-periods:blurb": "Αναπαράστησε ποσά χρόνου με τις κλάσεις `Period` και `Duration` της Java, για ημερομηνίες και ώρες αντίστοιχα."
+  "concept:durations-and-periods:blurb": "Αναπαράστησε ποσά χρόνου με τις κλάσεις `Period` και `Duration` της Java, για ημερομηνίες και ώρες αντίστοιχα.",
+  "exercise:save-the-cow:name": "Σώσε την αγελάδα",
+  "exercise:save-the-cow:blurb": "Υλοποίησε ένα παιχνίδι μαντέματος λέξεων."
 }

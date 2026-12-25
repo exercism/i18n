@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "Empfang in der Kletterhalle",
   "concept:durations-and-periods:name": "Zeitdauern und Zeiträume",
   "exercise:gym-front-desk:blurb": "Lerne Zeitdauern und Zeiträume kennen, indem du am Empfang einer Kletterhalle die Fragen der Mitglieder beantwortest.",
-  "concept:durations-and-periods:blurb": "Stelle Zeitangaben mit den datumsbasierten `Period`- und den zeitbasierten `Duration`-Klassen von Java dar."
+  "concept:durations-and-periods:blurb": "Stelle Zeitangaben mit den datumsbasierten `Period`- und den zeitbasierten `Duration`-Klassen von Java dar.",
+  "exercise:save-the-cow:name": "Rette die Kuh",
+  "exercise:save-the-cow:blurb": "Implementiere ein Wortratespiel."
 }

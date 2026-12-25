@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "مكتب استقبال الصالة الرياضية",
   "concept:durations-and-periods:name": "المدد والفترات",
   "exercise:gym-front-desk:blurb": "تعلّم عن المدد والفترات بالإجابة عن أسئلة الأعضاء في مكتب استقبال صالة تسلّق.",
-  "concept:durations-and-periods:blurb": "مثّل مقادير الوقت باستخدام صنفَي `Period` المعتمد على التواريخ و`Duration` المعتمد على الوقت في Java."
+  "concept:durations-and-periods:blurb": "مثّل مقادير الوقت باستخدام صنفَي `Period` المعتمد على التواريخ و`Duration` المعتمد على الوقت في Java.",
+  "exercise:save-the-cow:name": "أنقذ البقرة",
+  "exercise:save-the-cow:blurb": "نفّذ لعبة تخمين الكلمات."
 }

@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "Reception della palestra",
   "concept:durations-and-periods:name": "Duration e Period",
   "exercise:gym-front-desk:blurb": "Impara a gestire durate e periodi rispondendo alle domande dei soci alla reception di una palestra di arrampicata.",
-  "concept:durations-and-periods:blurb": "Rappresenta quantità di tempo con le classi `Period` e `Duration` di Java, la prima basata sulle date e la seconda sul tempo."
+  "concept:durations-and-periods:blurb": "Rappresenta quantità di tempo con le classi `Period` e `Duration` di Java, la prima basata sulle date e la seconda sul tempo.",
+  "exercise:save-the-cow:name": "Salva la mucca",
+  "exercise:save-the-cow:blurb": "Implementa un gioco di indovinelli di parole."
 }

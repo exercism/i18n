@@ -531,5 +531,7 @@
   "exercise:gym-front-desk:name": "L'accueil de la salle d'escalade",
   "concept:durations-and-periods:name": "Durées et périodes",
   "exercise:gym-front-desk:blurb": "Découvre les durées et les périodes en répondant aux questions des adhérents à l'accueil d'une salle d'escalade.",
-  "concept:durations-and-periods:blurb": "Représente des quantités de temps avec les classes `Period` (pour les dates) et `Duration` (pour les heures) de Java."
+  "concept:durations-and-periods:blurb": "Représente des quantités de temps avec les classes `Period` (pour les dates) et `Duration` (pour les heures) de Java.",
+  "exercise:save-the-cow:name": "Sauve la vache",
+  "exercise:save-the-cow:blurb": "Implémenter un jeu de devinettes de mots."
 }
