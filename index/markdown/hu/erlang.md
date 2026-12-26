@@ -64,7 +64,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Book Store (Könyvesbolt)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
   - [`8ec0a7ba20`](../../../locales/hu/content/8e/c0/a7ba2047a1aa18316d20bf7164b160db7cb2.md)
 
 ### Change (Pénzváltás)
@@ -87,7 +88,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplex számok)
 
@@ -107,7 +109,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Crypto Square (Kriptonégyzet)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
   - [`41615f8190`](../../../locales/hu/content/41/61/5f8190a887cf5283bff00688c0b2b0b4ba08.md)
 
 ### Custom Set (Saját halmaz)
@@ -143,8 +146,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 ### Eliud's Eggs (Eliud tojásai)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/hu/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/hu/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
-  - [`2b2e5c43d8`](../../../locales/hu/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/hu/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+  - [`8198974809`](../../../locales/hu/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
 
 ### ETL
 
@@ -222,17 +225,18 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### List Ops (Listaműveletek)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/hu/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/hu/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
   - [`b5b20ff20a`](../../../locales/hu/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 
 ### Luhn
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/hu/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
-  - [`7702c6bbb5`](../../../locales/hu/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/hu/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`5bbf007b07`](../../../locales/hu/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
   - [`8cbe791fc2`](../../../locales/hu/content/8c/be/791fc23118f7b852fd0072136884cfea81e3.md)
   - [`c7c7d3e0f1`](../../../locales/hu/content/c7/c7/d3e0f1c36177c4e93db61f99a96e39932fe4.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/hu/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
-  - [`dee48006ed`](../../../locales/hu/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/hu/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+  - [`ec2bd709d2`](../../../locales/hu/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
 ### Matching Brackets (Zárójelpárosítás)
 
@@ -243,8 +247,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Meetup (Találkozó)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/hu/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
-  - [`8b1bda5eb4`](../../../locales/hu/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/hu/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+  - [`000de2fd12`](../../../locales/hu/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/hu/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Minesweeper (Aknakereső)
@@ -280,10 +284,12 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/hu/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/hu/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (Tökéletes számok)
@@ -293,8 +299,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Phone Number (Telefonszám)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/hu/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
-  - [`5d4d3739f4`](../../../locales/hu/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/hu/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+  - [`62ba48e96f`](../../../locales/hu/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
   - [`6e36daefe7`](../../../locales/hu/content/6e/36/daefe7c70ec2893761f126bbe7ba38cf6dd5.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/hu/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
@@ -310,8 +316,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Protein Translation (Fehérjetranszláció)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/hu/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
-  - [`35c953b11f`](../../../locales/hu/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`44880802c5`](../../../locales/hu/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
   - [`7dc34d2edf`](../../../locales/hu/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
   - [`c211345ed9`](../../../locales/hu/content/c2/11/345ed984d09974f68e37fa0bec90b5e33371.md)
 
@@ -337,7 +343,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Rational Numbers (Racionális számok)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/hu/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### Resistor Color (Ellenállás színkódja)
@@ -368,8 +375,10 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -390,7 +399,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Satellite (Műhold)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/hu/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/hu/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Scrabble Score (Scrabble-pontszám)
 
@@ -399,7 +409,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
   - [`77136cf0f7`](../../../locales/hu/content/77/13/6cf0f7baee68c7abcae571479994df203134.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
@@ -410,7 +421,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
@@ -459,8 +471,8 @@ This page is generated from [the index](../../json/hu/erlang.json) by `scripts/b
 
 ### Triangle (Háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
-  - [`e9b053dcd3`](../../../locales/hu/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+  - [`ac39008726`](../../../locales/hu/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
   - [`0a9c68e3b0`](../../../locales/hu/content/0a/9c/68e3b09a420ce304a9dbe387bb2a04b73f48.md)
 
 ### Two Fer

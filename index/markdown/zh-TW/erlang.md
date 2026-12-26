@@ -55,7 +55,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Book Store (書店)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/zh-TW/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Change (找零)
 
@@ -73,7 +74,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 ### Collatz Conjecture (考拉茲猜想)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/zh-TW/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (複數)
 
@@ -92,7 +94,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Crypto Square (加密方陣)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/zh-TW/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (自訂集合)
 
@@ -123,8 +126,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 ### Eliud's Eggs (艾利烏的蛋)
 
 - `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/b0/c2/df593c0c15f1f94dfc13bddacffd6b0f5ddc.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
-  - [`2b2e5c43d8`](../../../locales/zh-TW/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
+  - [`8198974809`](../../../locales/zh-TW/content/81/98/97480992a58c8ef61fa5c9277d107f57424f.md)
 
 ### ETL
 
@@ -190,14 +193,15 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### List Ops (陣列操作)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/zh-TW/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
-  - [`7702c6bbb5`](../../../locales/zh-TW/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
-  - [`dee48006ed`](../../../locales/zh-TW/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/77/02/c6bbb5f849683e3074163e48ce1154ad2957.md)
+  - [`5bbf007b07`](../../../locales/zh-TW/content/5b/bf/007b0754c7a7337b17cfe3923c978b323bd1.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
+  - [`ec2bd709d2`](../../../locales/zh-TW/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
 ### Matching Brackets (括號配對)
 
@@ -206,8 +210,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Meetup (聚會)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
-  - [`8b1bda5eb4`](../../../locales/zh-TW/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/8b/1b/da5eb4c26f8eaa3fc25d659cc05589b6f127.md)
+  - [`000de2fd12`](../../../locales/zh-TW/content/00/0d/e2fd127be27c80571538cdcbbef5de8761f1.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/meetup/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/29/17/0ef1fda6839c4c8b51f1fd0af663ab860023.md)
 
 ### Minesweeper (踩地雷)
@@ -238,8 +242,10 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Pascal's Triangle (巴斯卡三角形)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/zh-TW/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/zh-TW/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (完全數)
 
@@ -247,8 +253,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Phone Number (電話號碼)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
-  - [`5d4d3739f4`](../../../locales/zh-TW/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5d/4d/3739f4563d3f7781a1524df13f11cc8fbc71.md)
+  - [`62ba48e96f`](../../../locales/zh-TW/content/62/ba/48e96fd2a47445a74ab075c7ef7198601815.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
 ### Poker (撲克)
@@ -261,8 +267,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Protein Translation (蛋白質轉譯)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
-  - [`35c953b11f`](../../../locales/zh-TW/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
+  - [`44880802c5`](../../../locales/zh-TW/content/44/88/0802c578d25f9638fab6a6bc1389ef45dd65.md)
 
 ### Pythagorean Triplet (畢氏三元組)
 
@@ -284,7 +290,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Rational Numbers (有理數)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/zh-TW/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### Resistor Color (電阻色碼)
 
@@ -312,8 +319,10 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Roman Numerals (羅馬數字)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/zh-TW/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/zh-TW/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (旋轉密碼)
 
@@ -330,7 +339,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Satellite (衛星)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/satellite/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/99/ba/aed0ecdac2a4d4af2803b65a3e9cb86f2ba3.md)
+  - [`fbbf14f439`](../../../locales/zh-TW/content/fb/bf/14f439558fa6451f8ebfac7253e0c9e12189.md)
 
 ### Scrabble Score (Scrabble 分數)
 
@@ -339,7 +349,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Secret Handshake (祕密握手)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/zh-TW/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (序列)
@@ -348,7 +359,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Sieve (篩法)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/zh-TW/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Linked List (簡易鏈結串列)
@@ -390,8 +402,8 @@ This page is generated from [the index](../../json/zh-TW/erlang.json) by `script
 
 ### Triangle (三角形)
 
-- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
-  - [`e9b053dcd3`](../../../locales/zh-TW/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+- `instructions.md` ([English](https://github.com/exercism/erlang/blob/main/exercises/practice/triangle/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/e9/b0/53dcd344e85179041c10dcd48406d735b2f9.md)
+  - [`ac39008726`](../../../locales/zh-TW/content/ac/39/008726d5472b99e1aee556219eadca7fc49d.md)
 
 ### Two Fer
 
