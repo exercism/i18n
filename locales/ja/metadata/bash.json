@@ -367,5 +367,7 @@
   "concept:set:name": "setとstrictモード",
   "concept:set:blurb": "set組み込みコマンドを使って、デバッグ、グロブ展開、ファイルの安全性、対話的な編集、strictモードといったbashシェルの動作を制御します。",
   "concept:io-continued:name": "I/Oの続き",
-  "concept:io-continued:blurb": "コマンド置換でコマンドの出力を取り込み、プロセス置換でコマンドをファイルのように使います。"
+  "concept:io-continued:blurb": "コマンド置換でコマンドの出力を取り込み、プロセス置換でコマンドをファイルのように使います。",
+  "exercise:safe-notes:name": "安全なメモ",
+  "exercise:safe-notes:blurb": "bashのsetオプション（-C、-f、set --、-x、$-、-e、-o pipefailなど）を一つずつ練習します。"
 }

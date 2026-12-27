@@ -367,5 +367,7 @@
   "concept:set:name": "set 与严格模式",
   "concept:set:blurb": "使用 set 内建命令，控制 bash shell 在调试、通配符展开、文件安全、交互式编辑和严格模式等方面的行为。",
   "concept:io-continued:name": "输入输出（续）",
-  "concept:io-continued:blurb": "用命令替换捕获命令的输出，并通过进程替换把命令当作文件来使用。"
+  "concept:io-continued:blurb": "用命令替换捕获命令的输出，并通过进程替换把命令当作文件来使用。",
+  "exercise:safe-notes:name": "安全笔记",
+  "exercise:safe-notes:blurb": "练习各个 bash 设置选项，包括 -C、-f、set --、-x、$-、-e 和 -o pipefail。"
 }

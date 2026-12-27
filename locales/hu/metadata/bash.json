@@ -370,5 +370,7 @@
   "concept:set:name": "A set és a szigorú mód",
   "concept:set:blurb": "A set beépített paranccsal szabályozhatod a bash shell viselkedését hibakereséshez, fájlnév-kiterjesztéshez, a fájlok biztonságához, az interaktív szerkesztéshez és a szigorú módhoz.",
   "concept:io-continued:name": "I/O folytatás",
-  "concept:io-continued:blurb": "Kapd el a parancsok kimenetét parancs-helyettesítéssel, és használj parancsokat fájlként folyamat-helyettesítéssel."
+  "concept:io-continued:blurb": "Kapd el a parancsok kimenetét parancs-helyettesítéssel, és használj parancsokat fájlként folyamat-helyettesítéssel.",
+  "exercise:safe-notes:name": "Biztonságos jegyzetek",
+  "exercise:safe-notes:blurb": "Gyakorold a bash set beállítási opcióit, köztük a -C, -f, set --, -x, $-, -e és -o pipefail opciót."
 }

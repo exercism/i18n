@@ -370,5 +370,7 @@
   "concept:set:name": "set et le mode strict",
   "concept:set:blurb": "Contrôle le comportement du shell Bash pour le débogage, l'expansion de motifs, la sécurité des fichiers, l'édition interactive et le mode strict grâce à la commande intégrée set.",
   "concept:io-continued:name": "Entrées/sorties (suite)",
-  "concept:io-continued:blurb": "Capture la sortie d'une commande avec la substitution de commande, et utilise des commandes comme des fichiers avec la substitution de processus."
+  "concept:io-continued:blurb": "Capture la sortie d'une commande avec la substitution de commande, et utilise des commandes comme des fichiers avec la substitution de processus.",
+  "exercise:safe-notes:name": "Notes sécurisées",
+  "exercise:safe-notes:blurb": "Entraîne-toi sur les options de set en bash prises une à une : -C, -f, set --, -x, $-, -e et -o pipefail."
 }

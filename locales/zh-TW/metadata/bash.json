@@ -367,5 +367,7 @@
   "concept:set:name": "set 與嚴格模式",
   "concept:set:blurb": "使用 set 內建指令控制 bash shell 的行為，涵蓋除錯、萬用字元展開、檔案安全、互動式編輯與嚴格模式。",
   "concept:io-continued:name": "I/O 續篇",
-  "concept:io-continued:blurb": "用命令替換擷取指令的輸出，並用行程替換把指令當成檔案來使用。"
+  "concept:io-continued:blurb": "用命令替換擷取指令的輸出，並用行程替換把指令當成檔案來使用。",
+  "exercise:safe-notes:name": "安全筆記",
+  "exercise:safe-notes:blurb": "練習使用個別的 bash set 選項，包括 -C、-f、set --、-x、$-、-e 與 -o pipefail。"
 }

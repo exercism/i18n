@@ -367,5 +367,7 @@
   "concept:set:name": "set e modo estrito",
   "concept:set:blurb": "Controla o comportamento da shell bash para depuração, globbing, segurança de ficheiros, edição interativa e modo estrito, usando o builtin set.",
   "concept:io-continued:name": "I/O: continuação",
-  "concept:io-continued:blurb": "Captura a saída de comandos com substituição de comandos e usa comandos como ficheiros com substituição de processos."
+  "concept:io-continued:blurb": "Captura a saída de comandos com substituição de comandos e usa comandos como ficheiros com substituição de processos.",
+  "exercise:safe-notes:name": "Notas Seguras",
+  "exercise:safe-notes:blurb": "Pratica opções individuais do comando set do bash, incluindo -C, -f, set --, -x, $-, -e e -o pipefail."
 }

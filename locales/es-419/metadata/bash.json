@@ -367,5 +367,7 @@
   "concept:set:name": "set y modo estricto",
   "concept:set:blurb": "Controla el comportamiento del shell de bash para depurar, expandir comodines, proteger archivos, editar de forma interactiva y aplicar el modo estricto con el comando interno `set`.",
   "concept:io-continued:name": "Entrada/salida (continuación)",
-  "concept:io-continued:blurb": "Captura la salida de un comando con sustitución de comandos y usa comandos como archivos con sustitución de procesos."
+  "concept:io-continued:blurb": "Captura la salida de un comando con sustitución de comandos y usa comandos como archivos con sustitución de procesos.",
+  "exercise:safe-notes:name": "Notas seguras",
+  "exercise:safe-notes:blurb": "Practica las opciones individuales de set de bash, como -C, -f, set --, -x, $-, -e y -o pipefail."
 }

@@ -367,5 +367,7 @@
   "concept:set:name": "set과 엄격 모드",
   "concept:set:blurb": "set 내장 명령으로 디버깅, 와일드카드 확장, 파일 안전성, 대화형 편집, 엄격 모드를 위한 bash 셸 동작을 제어해요.",
   "concept:io-continued:name": "I/O 계속하기",
-  "concept:io-continued:blurb": "명령 치환으로 명령의 출력을 가져오고, 프로세스 치환으로 명령을 파일처럼 사용해요."
+  "concept:io-continued:blurb": "명령 치환으로 명령의 출력을 가져오고, 프로세스 치환으로 명령을 파일처럼 사용해요.",
+  "exercise:safe-notes:name": "안전한 메모",
+  "exercise:safe-notes:blurb": "-C, -f, set --, -x, $-, -e, -o pipefail을 포함한 개별 bash set 옵션을 연습해요."
 }

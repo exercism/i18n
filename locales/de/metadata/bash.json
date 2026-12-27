@@ -367,5 +367,7 @@
   "concept:set:name": "set und Strict Mode",
   "concept:set:blurb": "Steuere mit dem set-Builtin das Verhalten der Bash-Shell für Debugging, Globbing, Dateisicherheit, interaktives Editieren und den Strict Mode.",
   "concept:io-continued:name": "E/A fortgesetzt",
-  "concept:io-continued:blurb": "Erfasse die Ausgabe von Befehlen mit Kommandosubstitution und nutze Befehle mit Prozesssubstitution wie Dateien."
+  "concept:io-continued:blurb": "Erfasse die Ausgabe von Befehlen mit Kommandosubstitution und nutze Befehle mit Prozesssubstitution wie Dateien.",
+  "exercise:safe-notes:name": "Sichere Notizen",
+  "exercise:safe-notes:blurb": "Übe einzelne set-Optionen von Bash, darunter -C, -f, set --, -x, $-, -e und -o pipefail."
 }
