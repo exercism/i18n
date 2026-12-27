@@ -672,9 +672,12 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### Inventory Management (Gestión de inventario)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
-- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/es-ES/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/04/ab/fbf309d1d213c92d1e32370df4da46d31b66.md)
+  - [`08a2c1d09a`](../../../locales/es-ES/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/c0/cd/cf66ce66a5962f6bdd2ad7718ca1ddae9415.md)
+  - [`895ce78bdc`](../../../locales/es-ES/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/es-ES/content/bc/ba/fbfd5a8990cc243a9acd3d90f437fdb48374.md)
+  - [`d840a31166`](../../../locales/es-ES/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
 
 ### Lighthouse Logbook (Cuaderno de bitácora del faro)
 
@@ -743,9 +746,11 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### Associative Arrays (Arrays asociativos)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/es-ES/content/3b/63/85d32905d825da945488d7a8919c807ac514.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/es-ES/content/0b/f9/b2f013326c1635a47fd1bb386fb40cf51f43.md)
+  - [`3b6385d329`](../../../locales/es-ES/content/3b/63/85d32905d825da945488d7a8919c807ac514.md)
   - [`8b1ddcd0d9`](../../../locales/es-ES/content/8b/1d/dcd0d9918670771059d60c1d2dc4771cbab8.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/es-ES/content/7b/93/31a1c6a0a2fc55d244dd61fea2581f805b27.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/es-ES/content/6d/4b/354e0cc635af653e0c8d8bdb9b4b6192cfa6.md)
+  - [`7b9331a1c6`](../../../locales/es-ES/content/7b/93/31a1c6a0a2fc55d244dd61fea2581f805b27.md)
   - [`dacbbbccec`](../../../locales/es-ES/content/da/cb/bbccec1269f5b14ab87d2bdef95353a49696.md)
 
 ### Commands and Arguments (Comandos y argumentos)
