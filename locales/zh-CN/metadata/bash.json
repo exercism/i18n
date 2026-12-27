@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "咖啡订单",
   "exercise:coffee-order:blurb": "编写一个咖啡馆点单 CLI 脚本，使用 getopts 解析短选项、参数、错误和帮助文本。",
   "concept:set:name": "set 与严格模式",
-  "concept:set:blurb": "使用 set 内建命令，控制 bash shell 在调试、通配符展开、文件安全、交互式编辑和严格模式等方面的行为。"
+  "concept:set:blurb": "使用 set 内建命令，控制 bash shell 在调试、通配符展开、文件安全、交互式编辑和严格模式等方面的行为。",
+  "concept:io-continued:name": "输入输出（续）",
+  "concept:io-continued:blurb": "用命令替换捕获命令的输出，并通过进程替换把命令当作文件来使用。"
 }

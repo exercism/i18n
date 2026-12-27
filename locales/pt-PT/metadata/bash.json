@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "Pedido de Café",
   "exercise:coffee-order:blurb": "Cria um script CLI para fazer pedidos de café, interpretando opções curtas, argumentos, erros e texto de ajuda com getopts.",
   "concept:set:name": "set e modo estrito",
-  "concept:set:blurb": "Controla o comportamento da shell bash para depuração, globbing, segurança de ficheiros, edição interativa e modo estrito, usando o builtin set."
+  "concept:set:blurb": "Controla o comportamento da shell bash para depuração, globbing, segurança de ficheiros, edição interativa e modo estrito, usando o builtin set.",
+  "concept:io-continued:name": "I/O: continuação",
+  "concept:io-continued:blurb": "Captura a saída de comandos com substituição de comandos e usa comandos como ficheiros com substituição de processos."
 }

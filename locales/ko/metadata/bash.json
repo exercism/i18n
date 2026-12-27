@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "커피 주문",
   "exercise:coffee-order:blurb": "getopts로 짧은 옵션, 인자, 오류, 도움말 텍스트를 파싱하는 카페 주문 CLI 스크립트를 만들어요.",
   "concept:set:name": "set과 엄격 모드",
-  "concept:set:blurb": "set 내장 명령으로 디버깅, 와일드카드 확장, 파일 안전성, 대화형 편집, 엄격 모드를 위한 bash 셸 동작을 제어해요."
+  "concept:set:blurb": "set 내장 명령으로 디버깅, 와일드카드 확장, 파일 안전성, 대화형 편집, 엄격 모드를 위한 bash 셸 동작을 제어해요.",
+  "concept:io-continued:name": "I/O 계속하기",
+  "concept:io-continued:blurb": "명령 치환으로 명령의 출력을 가져오고, 프로세스 치환으로 명령을 파일처럼 사용해요."
 }

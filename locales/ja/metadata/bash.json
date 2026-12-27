@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "コーヒーの注文",
   "exercise:coffee-order:blurb": "getoptsを使ってショートオプション、引数、エラー、ヘルプテキストを解析するカフェ注文のCLIスクリプトを作成しましょう。",
   "concept:set:name": "setとstrictモード",
-  "concept:set:blurb": "set組み込みコマンドを使って、デバッグ、グロブ展開、ファイルの安全性、対話的な編集、strictモードといったbashシェルの動作を制御します。"
+  "concept:set:blurb": "set組み込みコマンドを使って、デバッグ、グロブ展開、ファイルの安全性、対話的な編集、strictモードといったbashシェルの動作を制御します。",
+  "concept:io-continued:name": "I/Oの続き",
+  "concept:io-continued:blurb": "コマンド置換でコマンドの出力を取り込み、プロセス置換でコマンドをファイルのように使います。"
 }

@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "咖啡點單",
   "exercise:coffee-order:blurb": "使用 getopts 解析短選項、引數、錯誤與說明文字，寫出一個咖啡廳點單的 CLI 腳本。",
   "concept:set:name": "set 與嚴格模式",
-  "concept:set:blurb": "使用 set 內建指令控制 bash shell 的行為，涵蓋除錯、萬用字元展開、檔案安全、互動式編輯與嚴格模式。"
+  "concept:set:blurb": "使用 set 內建指令控制 bash shell 的行為，涵蓋除錯、萬用字元展開、檔案安全、互動式編輯與嚴格模式。",
+  "concept:io-continued:name": "I/O 續篇",
+  "concept:io-continued:blurb": "用命令替換擷取指令的輸出，並用行程替換把指令當成檔案來使用。"
 }

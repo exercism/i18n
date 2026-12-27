@@ -780,6 +780,11 @@ This page is generated from [the index](../../json/zh-CN/bash.json) by `scripts/
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/heredocs/about.md)): [Latest](../../../locales/zh-CN/content/cf/a0/1dbcf4918bf54e60ab4d2079bffa7ce9fedb.md)
   - [`b64141bb0c`](../../../locales/zh-CN/content/b6/41/41bb0cdd7398570a3c178f5e049ef8cc4040.md)
 
+### I/O Continued (输入输出（续）)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/io-continued/introduction.md)): [Latest](../../../locales/zh-CN/content/ae/50/3761e7a046613d53b3eae988590d99cc975c.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/io-continued/about.md)): [Latest](../../../locales/zh-CN/content/6e/4b/a95f8c273b53cebba214761a9e8dd66cc3ca.md)
+
 ### Looping (循环)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/looping/introduction.md)): [Latest](../../../locales/zh-CN/content/b3/af/2eac2db3eaf35535ff11b6a26403cd474015.md)

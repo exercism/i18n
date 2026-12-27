@@ -368,5 +368,7 @@
   "exercise:coffee-order:name": "Commande de café",
   "exercise:coffee-order:blurb": "Crée un script en ligne de commande pour une commande de café, en analysant les options courtes, les arguments, les erreurs et le texte d'aide avec getopts.",
   "concept:set:name": "set et le mode strict",
-  "concept:set:blurb": "Contrôle le comportement du shell Bash pour le débogage, l'expansion de motifs, la sécurité des fichiers, l'édition interactive et le mode strict grâce à la commande intégrée set."
+  "concept:set:blurb": "Contrôle le comportement du shell Bash pour le débogage, l'expansion de motifs, la sécurité des fichiers, l'édition interactive et le mode strict grâce à la commande intégrée set.",
+  "concept:io-continued:name": "Entrées/sorties (suite)",
+  "concept:io-continued:blurb": "Capture la sortie d'une commande avec la substitution de commande, et utilise des commandes comme des fichiers avec la substitution de processus."
 }

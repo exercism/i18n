@@ -365,5 +365,7 @@
   "exercise:coffee-order:name": "Ordine di caffè",
   "exercise:coffee-order:blurb": "Crea uno script CLI per gli ordini di un bar analizzando opzioni brevi, argomenti, errori e testo di aiuto con getopts.",
   "concept:set:name": "set e la modalità strict",
-  "concept:set:blurb": "Controlla il comportamento della shell bash per il debug, l'espansione dei glob, la sicurezza dei file, la modifica interattiva e la modalità strict usando il builtin set."
+  "concept:set:blurb": "Controlla il comportamento della shell bash per il debug, l'espansione dei glob, la sicurezza dei file, la modifica interattiva e la modalità strict usando il builtin set.",
+  "concept:io-continued:name": "I/O, seconda parte",
+  "concept:io-continued:blurb": "Cattura l'output di un comando con la sostituzione di comando; usa poi i comandi come file con la sostituzione di processo."
 }
