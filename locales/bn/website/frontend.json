@@ -2850,7 +2850,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "বাতিল করুন",
     "placeholder": "মার্কডাউনে লিখুন। ছবি আপলোড করতে সেগুলো পেস্ট করুন বা ড্রপ করুন, এবং কাউকে মেনশন করতে @ টাইপ করুন।",
-    "markdownHint": "ফরম্যাটিংয়ের জন্য Markdown ব্যবহার করা হয়। <guide>গাইডটি দেখুন</guide>"
+    "markdownHint": "ফরম্যাটিংয়ের জন্য Markdown ব্যবহার করা হয়। <guide>গাইডটি দেখুন</guide>",
+    "minimise": "ছোট করুন"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "একটি তারিখ যোগ করুন",
@@ -3394,7 +3395,8 @@
     "discardEdit.title": "এই পোস্টে আপনার পরিবর্তনগুলো বাতিল করবেন?",
     "discardEdit.description": "এই পোস্টে আপনার পরিবর্তনগুলো হারিয়ে যাবে।",
     "discardEdit.button": "পরিবর্তনগুলো বাতিল করুন",
-    "discardEdit.eyebrow": "এই থ্রেডে {{number}} নম্বর পোস্ট"
+    "discardEdit.eyebrow": "এই থ্রেডে {{number}} নম্বর পোস্ট",
+    "maximise": "বড় করুন"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "ব্রেডক্রাম্ব"

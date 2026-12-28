@@ -2779,7 +2779,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "취소",
     "placeholder": "마크다운으로 작성해요. 이미지를 붙여넣거나 끌어다 놓으면 업로드되고, @를 입력해 다른 사람을 멘션할 수 있어요.",
-    "markdownHint": "서식은 Markdown으로 작성해요. <guide>가이드 보기</guide>"
+    "markdownHint": "서식은 Markdown으로 작성해요. <guide>가이드 보기</guide>",
+    "minimise": "최소화"
   },
   "components/forum/post/PostModerationNote.tsx": {
     "approveFailed": "{{handle}} 님을 승인하지 못했어요. 다시 시도해 주세요.",
@@ -2997,7 +2998,8 @@
     "discardEdit.title": "변경 사항을 버릴까요?",
     "discardEdit.description": "이 게시물에 적용한 변경 사항이 사라져요.",
     "discardEdit.button": "변경 사항 버리기",
-    "discardEdit.eyebrow": "이 스레드의 {{number}}번 게시물"
+    "discardEdit.eyebrow": "이 스레드의 {{number}}번 게시물",
+    "maximise": "최대화"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "이동 경로"

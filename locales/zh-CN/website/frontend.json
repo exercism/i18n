@@ -2779,7 +2779,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "取消",
     "placeholder": "使用 markdown 写作。粘贴或拖入图片即可上传，输入 @ 可以提及某人。",
-    "markdownHint": "使用 Markdown 进行格式化。<guide>查看指南</guide>"
+    "markdownHint": "使用 Markdown 进行格式化。<guide>查看指南</guide>",
+    "minimise": "最小化"
   },
   "pages/Moderation/Users/Index.tsx": {
     "recentActions.user": "用户",
@@ -3397,7 +3398,8 @@
     "discardEdit.title": "放弃你的修改？",
     "discardEdit.description": "你对这篇帖子的修改将会丢失。",
     "discardEdit.button": "放弃修改",
-    "discardEdit.eyebrow": "本主题中的第 {{number}} 帖"
+    "discardEdit.eyebrow": "本主题中的第 {{number}} 帖",
+    "maximise": "最大化"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "面包屑"

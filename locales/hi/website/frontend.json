@@ -2850,7 +2850,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "रद्द करें",
     "placeholder": "मार्कडाउन में लिखिए। इमेज अपलोड करने के लिए उन्हें पेस्ट या ड्रॉप कीजिए, और किसी को मेंशन करने के लिए @ टाइप कीजिए।",
-    "markdownHint": "फॉर्मेटिंग के लिए Markdown का उपयोग होता है। <guide>गाइड देखें</guide>"
+    "markdownHint": "फॉर्मेटिंग के लिए Markdown का उपयोग होता है। <guide>गाइड देखें</guide>",
+    "minimise": "छोटा करें"
   },
   "pages/Moderation/Users/Index.tsx": {
     "recentActions.user": "उपयोगकर्ता",
@@ -3068,7 +3069,8 @@
     "discardEdit.title": "अपने बदलाव हटा दें?",
     "discardEdit.description": "इस पोस्ट में आपके बदलाव खो जाएँगे।",
     "discardEdit.button": "बदलाव हटाएँ",
-    "discardEdit.eyebrow": "इस थ्रेड में पोस्ट {{number}}"
+    "discardEdit.eyebrow": "इस थ्रेड में पोस्ट {{number}}",
+    "maximise": "बड़ा करें"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "ब्रेडक्रम्ब"

@@ -2921,7 +2921,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Cancelar",
     "placeholder": "Escreve em markdown. Cola ou arrasta imagens para as carregares e escreve @ para mencionar alguém.",
-    "markdownHint": "A formatação usa Markdown. <guide>Consulta o guia</guide>"
+    "markdownHint": "A formatação usa Markdown. <guide>Consulta o guia</guide>",
+    "minimise": "Minimizar"
   },
   "pages/Moderation/Users/Index.tsx": {
     "recentActions.user": "Utilizador",
@@ -3419,7 +3420,8 @@
     "discardEdit.title": "Descartar as tuas alterações?",
     "discardEdit.description": "As tuas alterações a esta publicação vão perder-se.",
     "discardEdit.button": "Descartar alterações",
-    "discardEdit.eyebrow": "Publicação {{number}} neste tópico"
+    "discardEdit.eyebrow": "Publicação {{number}} neste tópico",
+    "maximise": "Maximizar"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Navegação estrutural"

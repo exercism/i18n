@@ -3002,7 +3002,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Скасувати",
     "placeholder": "Пишіть у markdown. Вставте або перетягніть зображення, щоб їх завантажити, а щоб згадати когось, наберіть @.",
-    "markdownHint": "Форматування використовує Markdown. <guide>Перегляньте посібник</guide>"
+    "markdownHint": "Форматування використовує Markdown. <guide>Перегляньте посібник</guide>",
+    "minimise": "Згорнути"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "Вставити дату",
@@ -3418,7 +3419,8 @@
     "discardEdit.title": "Відхилити зміни?",
     "discardEdit.description": "Зміни в цьому дописі буде втрачено.",
     "discardEdit.button": "Відхилити зміни",
-    "discardEdit.eyebrow": "Допис {{number}} у цій темі"
+    "discardEdit.eyebrow": "Допис {{number}} у цій темі",
+    "maximise": "Розгорнути"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Навігаційний шлях"

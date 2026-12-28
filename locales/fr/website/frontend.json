@@ -2929,7 +2929,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Annuler",
     "placeholder": "Écris en markdown. Colle ou dépose des images pour les téléverser, et tape @ pour mentionner quelqu'un.",
-    "markdownHint": "La mise en forme utilise Markdown. <guide>Consulte le guide</guide>"
+    "markdownHint": "La mise en forme utilise Markdown. <guide>Consulte le guide</guide>",
+    "minimise": "Réduire"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "Insérer une date",
@@ -3009,7 +3010,8 @@
     "discardEdit.title": "Abandonner tes modifications ?",
     "discardEdit.description": "Tes modifications de ce message seront perdues.",
     "discardEdit.button": "Abandonner les modifications",
-    "discardEdit.eyebrow": "Message {{number}} dans ce fil"
+    "discardEdit.eyebrow": "Message {{number}} dans ce fil",
+    "maximise": "Agrandir"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Fil d'Ariane"

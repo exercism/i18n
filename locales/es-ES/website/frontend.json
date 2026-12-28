@@ -2921,7 +2921,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Cancelar",
     "placeholder": "Escribe en markdown. Pega o suelta imágenes para subirlas y escribe @ para mencionar a alguien.",
-    "markdownHint": "El formato usa Markdown. <guide>Consulta la guía</guide>"
+    "markdownHint": "El formato usa Markdown. <guide>Consulta la guía</guide>",
+    "minimise": "Minimizar"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "Insertar una fecha",
@@ -3549,7 +3550,8 @@
     "discardEdit.title": "¿Descartar los cambios?",
     "discardEdit.description": "Se perderán los cambios en esta publicación.",
     "discardEdit.button": "Descartar cambios",
-    "discardEdit.eyebrow": "Publicación {{number}} en este hilo"
+    "discardEdit.eyebrow": "Publicación {{number}} en este hilo",
+    "maximise": "Maximizar"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Ruta de navegación"

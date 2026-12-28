@@ -2850,7 +2850,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "لغو",
     "placeholder": "با markdown بنویسید. برای بارگذاری، تصاویر را جای‌گذاری یا رها کنید و برای اشاره به کسی @ را تایپ کنید.",
-    "markdownHint": "قالب‌بندی با Markdown انجام می‌شود. <guide>راهنما را ببینید</guide>"
+    "markdownHint": "قالب‌بندی با Markdown انجام می‌شود. <guide>راهنما را ببینید</guide>",
+    "minimise": "کوچک کردن"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "درج تاریخ",
@@ -3368,7 +3369,8 @@
     "discardEdit.title": "تغییراتتان دور ریخته شود؟",
     "discardEdit.description": "تغییراتتان در این پست از دست می‌رود.",
     "discardEdit.button": "دور ریختن تغییرات",
-    "discardEdit.eyebrow": "پست {{number}} در این موضوع"
+    "discardEdit.eyebrow": "پست {{number}} در این موضوع",
+    "maximise": "بزرگ کردن"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "مسیر راهبری"

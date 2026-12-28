@@ -3134,7 +3134,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "إلغاء",
     "placeholder": "اكتب باستخدام markdown. الصق الصور أو أفلتها لرفعها، واكتب @ للإشارة إلى شخص ما.",
-    "markdownHint": "يستخدم التنسيق لغة Markdown. <guide>اطّلع على الدليل</guide>"
+    "markdownHint": "يستخدم التنسيق لغة Markdown. <guide>اطّلع على الدليل</guide>",
+    "minimise": "تصغير"
   },
   "components/forum/composer/DatePicker.tsx": {
     "insertDate": "أدرج تاريخًا",
@@ -3412,7 +3413,8 @@
     "discardEdit.title": "هل تريد تجاهل تغييراتك؟",
     "discardEdit.description": "ستفقد تغييراتك على هذا المنشور.",
     "discardEdit.button": "تجاهل التغييرات",
-    "discardEdit.eyebrow": "المنشور {{number}} في هذا الموضوع"
+    "discardEdit.eyebrow": "المنشور {{number}} في هذا الموضوع",
+    "maximise": "تكبير"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "مسار التنقل"

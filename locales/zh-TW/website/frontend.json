@@ -2779,7 +2779,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "取消",
     "placeholder": "使用 markdown 撰寫。貼上或拖放圖片即可上傳，輸入 @ 就能標註某人。",
-    "markdownHint": "格式使用 Markdown。<guide>查看指南</guide>"
+    "markdownHint": "格式使用 Markdown。<guide>查看指南</guide>",
+    "minimise": "最小化"
   },
   "components/forum/threads/CategoryWatchToggle.tsx": {
     "category.watching": "關注分類",
@@ -3440,7 +3441,8 @@
     "discardEdit.title": "要捨棄你的變更嗎？",
     "discardEdit.description": "你對這篇貼文所做的變更將會遺失。",
     "discardEdit.button": "捨棄變更",
-    "discardEdit.eyebrow": "討論串中的第 {{number}} 則貼文"
+    "discardEdit.eyebrow": "討論串中的第 {{number}} 則貼文",
+    "maximise": "最大化"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "麵包屑"

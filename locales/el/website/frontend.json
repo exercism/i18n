@@ -2856,7 +2856,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Άκυρο",
     "placeholder": "Γράψε σε markdown. Επικόλλησε ή σύρε εικόνες για να τις ανεβάσεις και πληκτρολόγησε @ για να αναφέρεις κάποιον.",
-    "markdownHint": "Η μορφοποίηση γίνεται με Markdown. <guide>Δες τον οδηγό</guide>"
+    "markdownHint": "Η μορφοποίηση γίνεται με Markdown. <guide>Δες τον οδηγό</guide>",
+    "minimise": "Ελαχιστοποίηση"
   },
   "components/forum/thread/ModeratorControls.tsx": {
     "movePosts": "Μετακίνηση δημοσιεύσεων",
@@ -3577,7 +3578,8 @@
     "discardEdit.title": "Απόρριψη των αλλαγών σου;",
     "discardEdit.description": "Οι αλλαγές σου σε αυτήν την ανάρτηση θα χαθούν.",
     "discardEdit.button": "Απόρριψη αλλαγών",
-    "discardEdit.eyebrow": "Ανάρτηση {{number}} σε αυτό το νήμα"
+    "discardEdit.eyebrow": "Ανάρτηση {{number}} σε αυτό το νήμα",
+    "maximise": "Μεγιστοποίηση"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Διαδρομή πλοήγησης"

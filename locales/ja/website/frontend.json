@@ -2779,7 +2779,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "キャンセル",
     "placeholder": "markdownで書けます。画像を貼り付けるかドロップするとアップロードされ、@を入力すると相手をメンションできます。",
-    "markdownHint": "書式の設定にはMarkdownを使います。<guide>ガイドを見る</guide>"
+    "markdownHint": "書式の設定にはMarkdownを使います。<guide>ガイドを見る</guide>",
+    "minimise": "最小化"
   },
   "pages/Moderation/Users/Index.tsx": {
     "recentActions.user": "ユーザー",
@@ -2922,7 +2923,8 @@
     "discardEdit.title": "この投稿への変更を破棄しますか？",
     "discardEdit.description": "この投稿への変更は失われます。",
     "discardEdit.button": "変更を破棄",
-    "discardEdit.eyebrow": "このスレッドの投稿{{number}}"
+    "discardEdit.eyebrow": "このスレッドの投稿{{number}}",
+    "maximise": "最大化"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "パンくずリスト"

@@ -2850,7 +2850,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Abbrechen",
     "placeholder": "Schreib in Markdown. Füge Bilder ein oder zieh sie hinein, um sie hochzuladen, und tippe @, um jemanden zu erwähnen.",
-    "markdownHint": "Die Formatierung nutzt Markdown. <guide>Schau in die Anleitung</guide>"
+    "markdownHint": "Die Formatierung nutzt Markdown. <guide>Schau in die Anleitung</guide>",
+    "minimise": "Minimieren"
   },
   "components/forum/threads/ThreadList.tsx": {
     "activity": "Aktivität",
@@ -3305,7 +3306,8 @@
     "discardEdit.title": "Deine Änderungen verwerfen?",
     "discardEdit.description": "Deine Änderungen an diesem Beitrag gehen verloren.",
     "discardEdit.button": "Änderungen verwerfen",
-    "discardEdit.eyebrow": "Beitrag {{number}} in diesem Thread"
+    "discardEdit.eyebrow": "Beitrag {{number}} in diesem Thread",
+    "maximise": "Maximieren"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Breadcrumb-Navigation"

@@ -2869,7 +2869,8 @@
   "components/forum/composer/Composer.tsx": {
     "cancel": "Mégse",
     "placeholder": "Markdownban írj. Illeszd be vagy húzd ide a képeket a feltöltéshez, és gépelj @-ot, ha meg akarsz említeni valakit.",
-    "markdownHint": "A formázás Markdownt használ. <guide>Nézd meg az útmutatót</guide>"
+    "markdownHint": "A formázás Markdownt használ. <guide>Nézd meg az útmutatót</guide>",
+    "minimise": "Minimalizálás"
   },
   "components/forum/thread/ModeratorControls.tsx": {
     "movePosts": "Hozzászólások áthelyezése",
@@ -3200,7 +3201,8 @@
     "discardEdit.title": "Elveted a módosításaidat?",
     "discardEdit.description": "A hozzászóláshoz tett módosításaid elvesznek.",
     "discardEdit.button": "Módosítások elvetése",
-    "discardEdit.eyebrow": "{{number}}. hozzászólás ebben a témában"
+    "discardEdit.eyebrow": "{{number}}. hozzászólás ebben a témában",
+    "maximise": "Maximalizálás"
   },
   "components/forum/layout/Breadcrumbs.tsx": {
     "breadcrumb": "Morzsamenü"
