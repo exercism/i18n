@@ -613,8 +613,10 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 ### Tracks on Tracks on Tracks
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/instructions.md)): [Latest](../../../locales/es-419/content/4d/74/1cea8c6ebf7672994d3af30aa98a83704f30.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/introduction.md)): [Latest](../../../locales/es-419/content/ff/be/cd63a0ab30b963bd94fbba7ef0ba79767ff5.md)
-- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/hints.md)): [Latest](../../../locales/es-419/content/82/25/21a9d79c3e4790873d51d51e0a8aa73ba357.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/introduction.md)): [Latest](../../../locales/es-419/content/d3/90/bf85ee2e92d8899dbae04b1226738094b467.md)
+  - [`ffbecd63a0`](../../../locales/es-419/content/ff/be/cd63a0ab30b963bd94fbba7ef0ba79767ff5.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/tracks-on-tracks-on-tracks/.docs/hints.md)): [Latest](../../../locales/es-419/content/c7/4d/baf7e0eb950d0e30561a32c8e76c8b25020a.md)
+  - [`822521a9d7`](../../../locales/es-419/content/82/25/21a9d79c3e4790873d51d51e0a8aa73ba357.md)
 
 ## Concepts
 
@@ -685,7 +687,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Lists (Listas)
 
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-419/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/es-419/content/5c/99/f8bfce32fe9a2420393b9b432e4d74dc1f8a.md)
+  - [`97f1d5b417`](../../../locales/es-419/content/97/f1/d5b417a0e4b7e29897ba18f5fd3aaeb5e350.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lists/about.md)): [Latest](../../../locales/es-419/content/6e/6d/3fa097a7fe2f92d7350701e88592bcd5e22e.md)
   - [`6f61ee6b0f`](../../../locales/es-419/content/6f/61/ee6b0f2cd098e67f5e7eaa3fbdd8acf8952b.md)
 
