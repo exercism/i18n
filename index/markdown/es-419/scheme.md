@@ -20,7 +20,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Affine Cipher (Cifrado afín)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/es-419/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/es-419/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/es-419/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
   - [`f6329db936`](../../../locales/es-419/content/f6/32/9db93698c3acd110ab970d9db0221e13ceb4.md)
   - [`4eff918de7`](../../../locales/es-419/content/4e/ff/918de78a6802897690f4044259301d140dfa.md)
   - [`26ce153426`](../../../locales/es-419/content/26/ce/153426251557744f0889d195f08819fb3de0.md)
@@ -71,7 +72,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Book Store (Librería)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/es-419/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/es-419/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/es-419/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Change (Cambio)
 
@@ -86,7 +88,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
   - [`ba060483e4`](../../../locales/es-419/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/es-419/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.append.md)): [Latest](../../../locales/es-419/content/01/c1/a71a61e83ceb076601ad03431f447fe9ad4f.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-419/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/es-419/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/es-419/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Connect (Conecta)
 
@@ -100,7 +103,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Crypto Square (Cuadrado criptográfico)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/es-419/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/es-419/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/es-419/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Darts (Dardos)
 
@@ -170,7 +174,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Intergalactic Transmission (Transmisión intergaláctica)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/es-419/content/54/97/088176af7a635f7378966725130623109749.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/es-419/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+  - [`5497088176`](../../../locales/es-419/content/54/97/088176af7a635f7378966725130623109749.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/es-419/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
 
 ### ISBN Verifier (Verificador de ISBN)
@@ -215,7 +220,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### List Ops (Operaciones con arrays)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-419/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/es-419/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/es-419/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
   - [`b5b20ff20a`](../../../locales/es-419/content/b5/b2/0ff20a2012f9680c917abae1e2869d5ab2f3.md)
 
 ### Luhn
@@ -259,10 +265,12 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Pascal's Triangle (Triángulo de Pascal)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-419/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/es-419/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/es-419/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/es-419/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
   - [`7109334fbd`](../../../locales/es-419/content/71/09/334fbdec440cec98d7570f54536a39d7e7d8.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-419/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/es-419/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/es-419/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
   - [`60b8ec30dc`](../../../locales/es-419/content/60/b8/ec30dc8dc60f313c8ec911007aed15c3df45.md)
 
 ### Perfect Numbers (Números perfectos)
@@ -279,7 +287,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/es-419/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/es-419/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/es-419/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/es-419/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Prime Factors (Factores primos)
@@ -336,10 +345,12 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Roman Numerals (Números romanos)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-419/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/es-419/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/es-419/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
   - [`247ea0892e`](../../../locales/es-419/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
   - [`ce25f205e9`](../../../locales/es-419/content/ce/25/f205e9bc94ea1f7ba4ed23b251e4c55503ae.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-419/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/es-419/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/es-419/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Cifrado rotacional)
 
@@ -363,7 +374,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Secret Handshake (Apretón de manos secreto)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-419/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/es-419/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/es-419/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/es-419/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series
@@ -372,7 +384,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### Sieve (Criba)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-419/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/es-419/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/es-419/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/es-419/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
   - [`3adf1d551b`](../../../locales/es-419/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
   - [`7228737a24`](../../../locales/es-419/content/72/28/737a2439b2a6a230d70e284a81411628d01d.md)
@@ -391,7 +404,8 @@ This page is generated from [the index](../../json/es-419/scheme.json) by `scrip
 
 ### State of Tic-Tac-Toe (Estado del tres en línea)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/es-419/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/es-419/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/es-419/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 - `instructions.append.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/es-419/content/b3/45/e427f5dab4f1cdfd3948a07b1fe786110365.md)
 
 ### Strain (Filtrado)
