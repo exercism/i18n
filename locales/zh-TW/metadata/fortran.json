@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipedia 上的替換式密碼。",
   "exercise:state-of-tic-tac-toe:name": "井字遊戲的狀態",
   "exercise:state-of-tic-tac-toe:blurb": "判斷一場井字遊戲的遊戲狀態。",
-  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 為 Exercism Research Experiment 的 Julia track 所建立。"
+  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 為 Exercism Research Experiment 的 Julia track 所建立。",
+  "exercise:matching-brackets:name": "括號配對",
+  "exercise:matching-brackets:blurb": "確認所有的括號與大括號都能配對。",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

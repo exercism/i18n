@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "شيفرة استبدالية في Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "حالة تيك تاك تو",
   "exercise:state-of-tic-tac-toe:blurb": "حدّد حالة اللعب لمباراة في تيك تاك تو.",
-  "exercise:state-of-tic-tac-toe:source": "أنشأه Sascha Mann لمسارج Julia في Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "أنشأه Sascha Mann لمسارج Julia في Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "الأقواس المتطابقة",
+  "exercise:matching-brackets:blurb": "تأكد من تطابق كل الأقواس والأقواس المعقوفة.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

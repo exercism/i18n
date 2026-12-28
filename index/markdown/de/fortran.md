@@ -155,6 +155,11 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/de/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
   - [`ec2bd709d2`](../../../locales/de/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
+### Matching Brackets (Passende Klammern)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/de/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/de/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
+
 ### Matrix
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matrix/.docs/instructions.md)): [Latest](../../../locales/de/content/da/de/a8acb59fba30ed9676608619dd52a12c6826.md)

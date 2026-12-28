@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipedia पर प्रतिस्थापन सिफर",
   "exercise:state-of-tic-tac-toe:name": "टिक-टैक-टो की स्थिति",
   "exercise:state-of-tic-tac-toe:blurb": "टिक-टैक-टो के एक मैच की खेल-स्थिति तय कीजिए।",
-  "exercise:state-of-tic-tac-toe:source": "Sascha Mann द्वारा Exercism Research Experiment के Julia ट्रैक के लिए बनाया गया।"
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann द्वारा Exercism Research Experiment के Julia ट्रैक के लिए बनाया गया।",
+  "exercise:matching-brackets:name": "ब्रैकेट का मिलान",
+  "exercise:matching-brackets:blurb": "ध्यान रखिए कि सारे ब्रैकेट और ब्रेस आपस में मेल खाएँ।",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

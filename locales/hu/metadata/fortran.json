@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Substitution Cipher a Wikipédián",
   "exercise:state-of-tic-tac-toe:name": "Az amőba állása",
   "exercise:state-of-tic-tac-toe:blurb": "Határozd meg egy amőbajátszma állapotát.",
-  "exercise:state-of-tic-tac-toe:source": "Sascha Mann készítette az Exercism Research Experiment Julia kurzusa számára."
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann készítette az Exercism Research Experiment Julia kurzusa számára.",
+  "exercise:matching-brackets:name": "Zárójelpárosítás",
+  "exercise:matching-brackets:blurb": "Ügyelj rá, hogy minden zárójel és kapcsos zárójel párosuljon.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

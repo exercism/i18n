@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Chiffrement par substitution sur Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "État du morpion",
   "exercise:state-of-tic-tac-toe:blurb": "Détermine l'état d'une partie de morpion.",
-  "exercise:state-of-tic-tac-toe:source": "Créé par Sascha Mann pour le parcours Julia de l'Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "Créé par Sascha Mann pour le parcours Julia de l'Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "Parenthèses équilibrées",
+  "exercise:matching-brackets:blurb": "Vérifie que toutes les parenthèses et les accolades correspondent.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

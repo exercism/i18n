@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Cifrado por sustitución en Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "Estado del tres en línea",
   "exercise:state-of-tic-tac-toe:blurb": "Determina el estado del juego de una partida de tres en línea.",
-  "exercise:state-of-tic-tac-toe:source": "Creado por Sascha Mann para el track de Julia del Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "Creado por Sascha Mann para el track de Julia del Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "Paréntesis balanceados",
+  "exercise:matching-brackets:blurb": "Asegúrate de que los paréntesis y las llaves coincidan.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

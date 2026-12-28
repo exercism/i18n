@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Κρυπτοσύστημα αντικατάστασης στη Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "Κατάσταση της τρίλιζας",
   "exercise:state-of-tic-tac-toe:blurb": "Προσδιόρισε την κατάσταση του παιχνιδιού σε έναν αγώνα τρίλιζας.",
-  "exercise:state-of-tic-tac-toe:source": "Δημιουργήθηκε από τον Sascha Mann για το track Julia του Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "Δημιουργήθηκε από τον Sascha Mann για το track Julia του Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "Αντιστοίχιση αγκυλών",
+  "exercise:matching-brackets:blurb": "Βεβαιώσου ότι οι αγκύλες και τα άγκιστρα ταιριάζουν όλα.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

@@ -155,6 +155,11 @@ This page is generated from [the index](../../json/el/fortran.json) by `scripts/
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/luhn/.docs/introduction.md)): [Latest](../../../locales/el/content/de/e4/8006eddee9458a5414ddc96c4b9d2fc9109f.md)
   - [`ec2bd709d2`](../../../locales/el/content/ec/2b/d709d2bb2cbfbbcdf3bf6d4e6b6f4a8bf3cd.md)
 
+### Matching Brackets (Αντιστοίχιση αγκυλών)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matching-brackets/.docs/instructions.md)): [Latest](../../../locales/el/content/ea/17/0842326b8639a4d921462397a601ec5c9f4c.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matching-brackets/.docs/introduction.md)): [Latest](../../../locales/el/content/06/18/221b21efeaba2463792b44635639e410ddd8.md)
+
 ### Matrix (Πίνακας)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/matrix/.docs/instructions.md)): [Latest](../../../locales/el/content/da/de/a8acb59fba30ed9676608619dd52a12c6826.md)

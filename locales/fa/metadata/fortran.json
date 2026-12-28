@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "رمز جانشینی در Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "وضعیت بازی دوز",
   "exercise:state-of-tic-tac-toe:blurb": "وضعیت بازی را در یک دست از بازی دوز تعیین کنید.",
-  "exercise:state-of-tic-tac-toe:source": "ساخته‌ی Sascha Mann برای مسیر Julia در Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "ساخته‌ی Sascha Mann برای مسیر Julia در Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "تطبیق پرانتزها",
+  "exercise:matching-brackets:blurb": "مطمئن شوید که پرانتزها و آکولادها همه با هم جفت می‌شوند.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

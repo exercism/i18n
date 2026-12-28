@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipedia 上的替换密码",
   "exercise:state-of-tic-tac-toe:name": "井字棋的状态",
   "exercise:state-of-tic-tac-toe:blurb": "判断一局井字棋的游戏状态。",
-  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 为 Exercism 研究实验的 Julia 赛道创建。"
+  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 为 Exercism 研究实验的 Julia 赛道创建。",
+  "exercise:matching-brackets:name": "匹配括号",
+  "exercise:matching-brackets:blurb": "确保括号和大括号都能正确匹配。",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

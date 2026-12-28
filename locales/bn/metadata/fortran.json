@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipedia-তে প্রতিস্থাপন সাইফার।",
   "exercise:state-of-tic-tac-toe:name": "টিক-ট্যাক-টোর অবস্থা",
   "exercise:state-of-tic-tac-toe:blurb": "একটি টিক-ট্যাক-টো ম্যাচের গেম অবস্থা নির্ধারণ করুন।",
-  "exercise:state-of-tic-tac-toe:source": "Sascha Mann তৈরি করেছেন Exercism Research Experiment-এর Julia ট্র্যাকের জন্য।"
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann তৈরি করেছেন Exercism Research Experiment-এর Julia ট্র্যাকের জন্য।",
+  "exercise:matching-brackets:name": "বন্ধনী মেলানো",
+  "exercise:matching-brackets:blurb": "বন্ধনী ও ব্রেস সব ঠিকঠাক মিলছে কি না, তা নিশ্চিত করুন।",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

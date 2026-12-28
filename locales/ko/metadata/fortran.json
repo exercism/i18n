@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipedia의 치환 암호",
   "exercise:state-of-tic-tac-toe:name": "틱택토의 상태",
   "exercise:state-of-tic-tac-toe:blurb": "틱택토 한 판의 게임 상태를 판별해요.",
-  "exercise:state-of-tic-tac-toe:source": "Sascha Mann이 Exercism Research Experiment의 Julia 트랙을 위해 만들었어요."
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann이 Exercism Research Experiment의 Julia 트랙을 위해 만들었어요.",
+  "exercise:matching-brackets:name": "괄호 짝 맞추기",
+  "exercise:matching-brackets:blurb": "괄호와 중괄호가 모두 짝을 이루도록 해요.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

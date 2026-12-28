@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Cifra de substituição na Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "Estado do jogo da velha",
   "exercise:state-of-tic-tac-toe:blurb": "Determine o estado de uma partida de jogo da velha.",
-  "exercise:state-of-tic-tac-toe:source": "Criado por Sascha Mann para a trilha de Julia do Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "Criado por Sascha Mann para a trilha de Julia do Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "Brackets Correspondentes",
+  "exercise:matching-brackets:blurb": "Certifique-se de que todos os brackets e chaves formem pares.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

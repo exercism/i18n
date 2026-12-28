@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Wikipediaの換字式暗号",
   "exercise:state-of-tic-tac-toe:name": "三目並べの状態",
   "exercise:state-of-tic-tac-toe:blurb": "三目並べの対局の状態を判定します。",
-  "exercise:state-of-tic-tac-toe:source": "Sascha MannがExercism Research ExperimentのJuliaトラックのために作成しました。"
+  "exercise:state-of-tic-tac-toe:source": "Sascha MannがExercism Research ExperimentのJuliaトラックのために作成しました。",
+  "exercise:matching-brackets:name": "括弧の対応",
+  "exercise:matching-brackets:blurb": "括弧と波括弧がすべて対応しているか確認します。",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }

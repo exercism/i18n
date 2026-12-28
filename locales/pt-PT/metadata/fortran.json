@@ -301,5 +301,8 @@
   "exercise:simple-cipher:source": "Cifra de substituição na Wikipedia",
   "exercise:state-of-tic-tac-toe:name": "Estado do jogo do galo",
   "exercise:state-of-tic-tac-toe:blurb": "Determina o estado de um jogo do galo.",
-  "exercise:state-of-tic-tac-toe:source": "Criado por Sascha Mann para o percurso Julia do Exercism Research Experiment."
+  "exercise:state-of-tic-tac-toe:source": "Criado por Sascha Mann para o percurso Julia do Exercism Research Experiment.",
+  "exercise:matching-brackets:name": "Parênteses correspondentes",
+  "exercise:matching-brackets:blurb": "Certifica-te de que os parênteses e as chavetas correspondem todos.",
+  "exercise:matching-brackets:source": "Ginna Baker"
 }
