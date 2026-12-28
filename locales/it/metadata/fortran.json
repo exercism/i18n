@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Conta i rettangoli in un diagramma ASCII.",
   "exercise:simple-cipher:name": "Cifrario semplice",
   "exercise:simple-cipher:blurb": "Implementa il cifrario di Vigenère, un semplice cifrario a sostituzione.",
-  "exercise:simple-cipher:source": "Cifrario a sostituzione su Wikipedia"
+  "exercise:simple-cipher:source": "Cifrario a sostituzione su Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Stato del tris",
+  "exercise:state-of-tic-tac-toe:blurb": "Determina lo stato di gioco di una partita a tris.",
+  "exercise:state-of-tic-tac-toe:source": "Creato da Sascha Mann per il track Julia dell'Exercism Research Experiment."
 }

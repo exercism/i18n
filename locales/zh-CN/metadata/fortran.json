@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。",
   "exercise:simple-cipher:name": "简单密码",
   "exercise:simple-cipher:blurb": "实现维吉尼亚密码，一种简单的替换密码。",
-  "exercise:simple-cipher:source": "Wikipedia 上的替换密码"
+  "exercise:simple-cipher:source": "Wikipedia 上的替换密码",
+  "exercise:state-of-tic-tac-toe:name": "井字棋的状态",
+  "exercise:state-of-tic-tac-toe:blurb": "判断一局井字棋的游戏状态。",
+  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 为 Exercism 研究实验的 Julia 赛道创建。"
 }

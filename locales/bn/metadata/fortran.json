@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "একটি ASCII ডায়াগ্রামে আয়তক্ষেত্রগুলো গণনা করুন।",
   "exercise:simple-cipher:name": "সরল সাইফার",
   "exercise:simple-cipher:blurb": "ভিজেনের সাইফার বাস্তবায়ন করুন, যা একটি সরল প্রতিস্থাপন সাইফার।",
-  "exercise:simple-cipher:source": "Wikipedia-তে প্রতিস্থাপন সাইফার।"
+  "exercise:simple-cipher:source": "Wikipedia-তে প্রতিস্থাপন সাইফার।",
+  "exercise:state-of-tic-tac-toe:name": "টিক-ট্যাক-টোর অবস্থা",
+  "exercise:state-of-tic-tac-toe:blurb": "একটি টিক-ট্যাক-টো ম্যাচের গেম অবস্থা নির্ধারণ করুন।",
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann তৈরি করেছেন Exercism Research Experiment-এর Julia ট্র্যাকের জন্য।"
 }

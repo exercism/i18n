@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "ASCIIの図の中にある長方形を数えます。",
   "exercise:simple-cipher:name": "単純な暗号",
   "exercise:simple-cipher:blurb": "単純な換字式暗号であるヴィジュネル暗号を実装します。",
-  "exercise:simple-cipher:source": "Wikipediaの換字式暗号"
+  "exercise:simple-cipher:source": "Wikipediaの換字式暗号",
+  "exercise:state-of-tic-tac-toe:name": "三目並べの状態",
+  "exercise:state-of-tic-tac-toe:blurb": "三目並べの対局の状態を判定します。",
+  "exercise:state-of-tic-tac-toe:source": "Sascha MannがExercism Research ExperimentのJuliaトラックのために作成しました。"
 }

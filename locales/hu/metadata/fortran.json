@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Számold meg a téglalapokat egy ASCII-ábrában.",
   "exercise:simple-cipher:name": "Egyszerű rejtjel",
   "exercise:simple-cipher:blurb": "Valósítsd meg a Vigenère-rejtjelet, egy egyszerű helyettesítő rejtjelet.",
-  "exercise:simple-cipher:source": "Substitution Cipher a Wikipédián"
+  "exercise:simple-cipher:source": "Substitution Cipher a Wikipédián",
+  "exercise:state-of-tic-tac-toe:name": "Az amőba állása",
+  "exercise:state-of-tic-tac-toe:blurb": "Határozd meg egy amőbajátszma állapotát.",
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann készítette az Exercism Research Experiment Julia kurzusa számára."
 }

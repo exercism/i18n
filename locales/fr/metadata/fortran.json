@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Compte les rectangles dans un diagramme ASCII.",
   "exercise:simple-cipher:name": "Chiffrement simple",
   "exercise:simple-cipher:blurb": "Implémente le chiffrement de Vigenère, un chiffrement par substitution simple.",
-  "exercise:simple-cipher:source": "Chiffrement par substitution sur Wikipedia"
+  "exercise:simple-cipher:source": "Chiffrement par substitution sur Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "État du morpion",
+  "exercise:state-of-tic-tac-toe:blurb": "Détermine l'état d'une partie de morpion.",
+  "exercise:state-of-tic-tac-toe:source": "Créé par Sascha Mann pour le parcours Julia de l'Exercism Research Experiment."
 }

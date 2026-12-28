@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "एक ASCII आरेख में आयत गिनिए।",
   "exercise:simple-cipher:name": "सरल सिफर",
   "exercise:simple-cipher:blurb": "Vigenère सिफर लागू कीजिए, जो एक सरल प्रतिस्थापन सिफर है।",
-  "exercise:simple-cipher:source": "Wikipedia पर प्रतिस्थापन सिफर"
+  "exercise:simple-cipher:source": "Wikipedia पर प्रतिस्थापन सिफर",
+  "exercise:state-of-tic-tac-toe:name": "टिक-टैक-टो की स्थिति",
+  "exercise:state-of-tic-tac-toe:blurb": "टिक-टैक-टो के एक मैच की खेल-स्थिति तय कीजिए।",
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann द्वारा Exercism Research Experiment के Julia ट्रैक के लिए बनाया गया।"
 }

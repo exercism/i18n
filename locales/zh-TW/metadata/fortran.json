@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "計算 ASCII 圖形中的矩形數量。",
   "exercise:simple-cipher:name": "簡易加密法",
   "exercise:simple-cipher:blurb": "實作維吉尼亞密碼，一種簡單的替換式密碼。",
-  "exercise:simple-cipher:source": "Wikipedia 上的替換式密碼。"
+  "exercise:simple-cipher:source": "Wikipedia 上的替換式密碼。",
+  "exercise:state-of-tic-tac-toe:name": "井字遊戲的狀態",
+  "exercise:state-of-tic-tac-toe:blurb": "判斷一場井字遊戲的遊戲狀態。",
+  "exercise:state-of-tic-tac-toe:source": "由 Sascha Mann 為 Exercism Research Experiment 的 Julia track 所建立。"
 }

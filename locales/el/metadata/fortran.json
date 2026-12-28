@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Μέτρησε τα ορθογώνια σε ένα διάγραμμα ASCII.",
   "exercise:simple-cipher:name": "Απλό κρυπτοσύστημα",
   "exercise:simple-cipher:blurb": "Υλοποίησε το κρυπτοσύστημα Vigenère, ένα απλό κρυπτοσύστημα αντικατάστασης.",
-  "exercise:simple-cipher:source": "Κρυπτοσύστημα αντικατάστασης στη Wikipedia"
+  "exercise:simple-cipher:source": "Κρυπτοσύστημα αντικατάστασης στη Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Κατάσταση της τρίλιζας",
+  "exercise:state-of-tic-tac-toe:blurb": "Προσδιόρισε την κατάσταση του παιχνιδιού σε έναν αγώνα τρίλιζας.",
+  "exercise:state-of-tic-tac-toe:source": "Δημιουργήθηκε από τον Sascha Mann για το track Julia του Exercism Research Experiment."
 }

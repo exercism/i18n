@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Cuenta los rectángulos en un diagrama ASCII.",
   "exercise:simple-cipher:name": "Cifrado simple",
   "exercise:simple-cipher:blurb": "Implementa el cifrado de Vigenère, un cifrado de sustitución simple.",
-  "exercise:simple-cipher:source": "Cifrado por sustitución en Wikipedia"
+  "exercise:simple-cipher:source": "Cifrado por sustitución en Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Estado del tres en raya",
+  "exercise:state-of-tic-tac-toe:blurb": "Determina el estado de juego de una partida de tres en raya.",
+  "exercise:state-of-tic-tac-toe:source": "Creado por Sascha Mann para el track de Julia del Exercism Research Experiment."
 }

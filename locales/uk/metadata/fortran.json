@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Порахувати прямокутники на ASCII-діаграмі.",
   "exercise:simple-cipher:name": "Простий шифр",
   "exercise:simple-cipher:blurb": "Реалізуйте шифр Віженера, простий шифр підстановки.",
-  "exercise:simple-cipher:source": "Шифр підстановки у Wikipedia"
+  "exercise:simple-cipher:source": "Шифр підстановки у Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Стан гри у хрестики-нулики",
+  "exercise:state-of-tic-tac-toe:blurb": "Визначте стан партії у хрестики-нулики.",
+  "exercise:state-of-tic-tac-toe:source": "Створено Sascha Mann для треку Julia в межах Exercism Research Experiment."
 }

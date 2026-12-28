@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Conte os retângulos em um diagrama ASCII.",
   "exercise:simple-cipher:name": "Cifra simples",
   "exercise:simple-cipher:blurb": "Implemente a cifra de Vigenère, uma cifra de substituição simples.",
-  "exercise:simple-cipher:source": "Cifra de substituição na Wikipedia"
+  "exercise:simple-cipher:source": "Cifra de substituição na Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Estado do jogo da velha",
+  "exercise:state-of-tic-tac-toe:blurb": "Determine o estado de uma partida de jogo da velha.",
+  "exercise:state-of-tic-tac-toe:source": "Criado por Sascha Mann para a trilha de Julia do Exercism Research Experiment."
 }

@@ -279,6 +279,11 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/spiral-matrix/.docs/instructions.md)): [Latest](../../../locales/de/content/01/e8/a77f808ebf669389df96d5a86ae06cc23f69.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/spiral-matrix/.docs/introduction.md)): [Latest](../../../locales/de/content/25/c7/eb595aa020e15f2317920415f225d0ba476f.md)
 
+### State of Tic-Tac-Toe (Zustand von Tic-Tac-Toe)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/de/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.append.md)): [Latest](../../../locales/de/content/d5/10/31a98e03833d78f46728b559c40eb3569be1.md)
+
 ### Sum of Multiples (Summe der Vielfachen)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sum-of-multiples/.docs/instructions.md)): [Latest](../../../locales/de/content/d6/9f/890e9d6a7e8ef9fa58d43d76032f689b8ff0.md)

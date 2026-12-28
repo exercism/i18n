@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "Zähle die Rechtecke in einem ASCII-Diagramm.",
   "exercise:simple-cipher:name": "Einfache Chiffre",
   "exercise:simple-cipher:blurb": "Implementiere die Vigenère-Chiffre, eine einfache Substitutionschiffre.",
-  "exercise:simple-cipher:source": "Substitutionschiffre bei Wikipedia"
+  "exercise:simple-cipher:source": "Substitutionschiffre bei Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "Zustand von Tic-Tac-Toe",
+  "exercise:state-of-tic-tac-toe:blurb": "Bestimme den Spielzustand einer Partie Tic-Tac-Toe.",
+  "exercise:state-of-tic-tac-toe:source": "Erstellt von Sascha Mann für den Julia-Track des Exercism Research Experiment."
 }

@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "ASCII 다이어그램에 있는 직사각형의 개수를 세요.",
   "exercise:simple-cipher:name": "간단한 암호",
   "exercise:simple-cipher:blurb": "간단한 치환 암호인 비즈네르 암호를 구현해요.",
-  "exercise:simple-cipher:source": "Wikipedia의 치환 암호"
+  "exercise:simple-cipher:source": "Wikipedia의 치환 암호",
+  "exercise:state-of-tic-tac-toe:name": "틱택토의 상태",
+  "exercise:state-of-tic-tac-toe:blurb": "틱택토 한 판의 게임 상태를 판별해요.",
+  "exercise:state-of-tic-tac-toe:source": "Sascha Mann이 Exercism Research Experiment의 Julia 트랙을 위해 만들었어요."
 }

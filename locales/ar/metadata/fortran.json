@@ -298,5 +298,8 @@
   "exercise:rectangles:blurb": "عُدّ المستطيلات في مخطط ASCII.",
   "exercise:simple-cipher:name": "الشيفرة البسيطة",
   "exercise:simple-cipher:blurb": "نفّذ شيفرة فيجنير، وهي شيفرة استبدالية بسيطة.",
-  "exercise:simple-cipher:source": "شيفرة استبدالية في Wikipedia"
+  "exercise:simple-cipher:source": "شيفرة استبدالية في Wikipedia",
+  "exercise:state-of-tic-tac-toe:name": "حالة تيك تاك تو",
+  "exercise:state-of-tic-tac-toe:blurb": "حدّد حالة اللعب لمباراة في تيك تاك تو.",
+  "exercise:state-of-tic-tac-toe:source": "أنشأه Sascha Mann لمسارج Julia في Exercism Research Experiment."
 }
