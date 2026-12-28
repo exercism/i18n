@@ -295,5 +295,8 @@
   "exercise:spiral-matrix:blurb": "Με δεδομένο το μέγεθος, επέστρεψε έναν τετράγωνο πίνακα αριθμών σε σπειροειδή σειρά.",
   "exercise:spiral-matrix:source": "Η πρόκληση #320 [Easy] Spiral Ascension του r/dailyprogrammer στο Reddit.",
   "exercise:rectangles:name": "Ορθογώνια",
-  "exercise:rectangles:blurb": "Μέτρησε τα ορθογώνια σε ένα διάγραμμα ASCII."
+  "exercise:rectangles:blurb": "Μέτρησε τα ορθογώνια σε ένα διάγραμμα ASCII.",
+  "exercise:simple-cipher:name": "Απλό κρυπτοσύστημα",
+  "exercise:simple-cipher:blurb": "Υλοποίησε το κρυπτοσύστημα Vigenère, ένα απλό κρυπτοσύστημα αντικατάστασης.",
+  "exercise:simple-cipher:source": "Κρυπτοσύστημα αντικατάστασης στη Wikipedia"
 }

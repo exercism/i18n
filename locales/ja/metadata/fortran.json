@@ -295,5 +295,8 @@
   "exercise:spiral-matrix:blurb": "大きさが与えられたとき、数値を螺旋状に並べた正方行列を返します。",
   "exercise:spiral-matrix:source": "Redditのr/dailyprogrammerチャレンジ#320 [Easy] Spiral Ascension",
   "exercise:rectangles:name": "長方形",
-  "exercise:rectangles:blurb": "ASCIIの図の中にある長方形を数えます。"
+  "exercise:rectangles:blurb": "ASCIIの図の中にある長方形を数えます。",
+  "exercise:simple-cipher:name": "単純な暗号",
+  "exercise:simple-cipher:blurb": "単純な換字式暗号であるヴィジュネル暗号を実装します。",
+  "exercise:simple-cipher:source": "Wikipediaの換字式暗号"
 }

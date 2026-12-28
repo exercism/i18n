@@ -263,6 +263,11 @@ This page is generated from [the index](../../json/ko/fortran.json) by `scripts/
   - [`3adf1d551b`](../../../locales/ko/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/ko/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
+### Simple Cipher (간단한 암호)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ko/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/simple-cipher/.docs/instructions.append.md)): [Latest](../../../locales/ko/content/49/5e/2512c965c50f71ae611e949f8a7d533a4890.md)
+
 ### Space Age (우주 시대)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/ko/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)

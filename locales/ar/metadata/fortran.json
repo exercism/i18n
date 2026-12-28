@@ -295,5 +295,8 @@
   "exercise:spiral-matrix:blurb": "بمعلومية الحجم، أرجِع مصفوفة مربعة من الأعداد بترتيب حلزوني.",
   "exercise:spiral-matrix:source": "تحدي r/dailyprogrammer على Reddit رقم #320 [Easy] Spiral Ascension.",
   "exercise:rectangles:name": "المستطيلات",
-  "exercise:rectangles:blurb": "عُدّ المستطيلات في مخطط ASCII."
+  "exercise:rectangles:blurb": "عُدّ المستطيلات في مخطط ASCII.",
+  "exercise:simple-cipher:name": "الشيفرة البسيطة",
+  "exercise:simple-cipher:blurb": "نفّذ شيفرة فيجنير، وهي شيفرة استبدالية بسيطة.",
+  "exercise:simple-cipher:source": "شيفرة استبدالية في Wikipedia"
 }

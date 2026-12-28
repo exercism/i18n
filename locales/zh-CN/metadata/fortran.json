@@ -295,5 +295,8 @@
   "exercise:spiral-matrix:blurb": "给定大小，返回一个按螺旋顺序排列的数字方阵。",
   "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer 挑战 #320 [Easy] Spiral Ascension。",
   "exercise:rectangles:name": "矩形",
-  "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。"
+  "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。",
+  "exercise:simple-cipher:name": "简单密码",
+  "exercise:simple-cipher:blurb": "实现维吉尼亚密码，一种简单的替换密码。",
+  "exercise:simple-cipher:source": "Wikipedia 上的替换密码"
 }

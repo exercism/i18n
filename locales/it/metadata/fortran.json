@@ -295,5 +295,8 @@
   "exercise:spiral-matrix:blurb": "Data la dimensione, restituisci una matrice quadrata di numeri in ordine a spirale.",
   "exercise:spiral-matrix:source": "La sfida #320 [Easy] Spiral Ascension di Reddit r/dailyprogrammer.",
   "exercise:rectangles:name": "Rettangoli",
-  "exercise:rectangles:blurb": "Conta i rettangoli in un diagramma ASCII."
+  "exercise:rectangles:blurb": "Conta i rettangoli in un diagramma ASCII.",
+  "exercise:simple-cipher:name": "Cifrario semplice",
+  "exercise:simple-cipher:blurb": "Implementa il cifrario di Vigenère, un semplice cifrario a sostituzione.",
+  "exercise:simple-cipher:source": "Cifrario a sostituzione su Wikipedia"
 }

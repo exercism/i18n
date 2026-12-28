@@ -257,6 +257,11 @@ This page is generated from [the index](../../json/hu/fortran.json) by `scripts/
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
+### Simple Cipher (Egyszerű rejtjel)
+
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/simple-cipher/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/49/5e/2512c965c50f71ae611e949f8a7d533a4890.md)
+
 ### Space Age (Űrkorszak)
 
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/space-age/.docs/instructions.md)): [Latest](../../../locales/hu/content/f2/3b/5e2c1fee01d8283d5399594d9324bd35e2f4.md)
