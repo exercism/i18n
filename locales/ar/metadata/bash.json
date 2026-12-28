@@ -369,5 +369,7 @@
   "concept:io-continued:name": "الإدخال/الإخراج: الجزء الثاني",
   "concept:io-continued:blurb": "التقط مخرجات الأمر باستخدام استبدال الأوامر، واستخدم الأوامر كملفات عبر استبدال العمليات.",
   "exercise:safe-notes:name": "ملاحظات آمنة",
-  "exercise:safe-notes:blurb": "تدرّب على خيارات bash الفردية لـ set، بما في ذلك -C و -f و set -- و -x و $- و -e و -o pipefail."
+  "exercise:safe-notes:blurb": "تدرّب على خيارات bash الفردية لـ set، بما في ذلك -C و -f و set -- و -x و $- و -e و -o pipefail.",
+  "concept:parameter-expansion:name": "توسيع المعاملات",
+  "concept:parameter-expansion:blurb": "اقتصاص القيم واستبدالها وتقطيعها وتزويدها بقيم افتراضية أثناء توسيع bash للمتغير."
 }

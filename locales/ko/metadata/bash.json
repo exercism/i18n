@@ -369,5 +369,7 @@
   "concept:io-continued:name": "I/O 계속하기",
   "concept:io-continued:blurb": "명령 치환으로 명령의 출력을 가져오고, 프로세스 치환으로 명령을 파일처럼 사용해요.",
   "exercise:safe-notes:name": "안전한 메모",
-  "exercise:safe-notes:blurb": "-C, -f, set --, -x, $-, -e, -o pipefail을 포함한 개별 bash set 옵션을 연습해요."
+  "exercise:safe-notes:blurb": "-C, -f, set --, -x, $-, -e, -o pipefail을 포함한 개별 bash set 옵션을 연습해요.",
+  "concept:parameter-expansion:name": "매개변수 확장",
+  "concept:parameter-expansion:blurb": "bash가 변수를 확장할 때 값을 다듬거나 바꾸고, 일부를 잘라내거나 기본값을 지정할 수 있어요."
 }

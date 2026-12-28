@@ -372,5 +372,7 @@
   "concept:io-continued:name": "Введення-виведення: продовження",
   "concept:io-continued:blurb": "Захопіть вивід команди за допомогою підстановки команд і використовуйте команди як файли за допомогою підстановки процесів.",
   "exercise:safe-notes:name": "Безпечні нотатки",
-  "exercise:safe-notes:blurb": "Попрактикуйте окремі опції set у bash, зокрема -C, -f, set --, -x, $-, -e та -o pipefail."
+  "exercise:safe-notes:blurb": "Попрактикуйте окремі опції set у bash, зокрема -C, -f, set --, -x, $-, -e та -o pipefail.",
+  "concept:parameter-expansion:name": "Розгортання параметрів",
+  "concept:parameter-expansion:blurb": "Обрізати, замінювати, вирізати та задавати типові значення, коли bash розгортає змінну."
 }

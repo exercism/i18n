@@ -372,5 +372,7 @@
   "concept:io-continued:name": "I/O folytatás",
   "concept:io-continued:blurb": "Kapd el a parancsok kimenetét parancs-helyettesítéssel, és használj parancsokat fájlként folyamat-helyettesítéssel.",
   "exercise:safe-notes:name": "Biztonságos jegyzetek",
-  "exercise:safe-notes:blurb": "Gyakorold a bash set beállítási opcióit, köztük a -C, -f, set --, -x, $-, -e és -o pipefail opciót."
+  "exercise:safe-notes:blurb": "Gyakorold a bash set beállítási opcióit, köztük a -C, -f, set --, -x, $-, -e és -o pipefail opciót.",
+  "concept:parameter-expansion:name": "Paraméterkifejtés",
+  "concept:parameter-expansion:blurb": "A változó kifejtésekor az értékeket levághatod, lecserélheted, feldarabolhatod, vagy alapértelmezett értéket adhatsz meg nekik."
 }

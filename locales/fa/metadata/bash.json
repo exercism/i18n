@@ -369,5 +369,7 @@
   "concept:io-continued:name": "ورودی و خروجی (ادامه)",
   "concept:io-continued:blurb": "خروجی دستور را با جایگزینی دستور ثبت کنید و از دستورها مانند فایل با جایگزینی فرایند استفاده کنید.",
   "exercise:safe-notes:name": "یادداشت‌های ایمن",
-  "exercise:safe-notes:blurb": "گزینه‌های تک‌تک `set` در `bash` را تمرین کنید، از جمله `-C`، `-f`، `set --`، `-x`، `$-`، `-e` و `-o pipefail`."
+  "exercise:safe-notes:blurb": "گزینه‌های تک‌تک `set` در `bash` را تمرین کنید، از جمله `-C`، `-f`، `set --`، `-x`، `$-`، `-e` و `-o pipefail`.",
+  "concept:parameter-expansion:name": "گسترش پارامتر",
+  "concept:parameter-expansion:blurb": "همان‌طور که bash یک متغیر را گسترش می‌دهد، مقادیر را کوتاه کنید، جایگزین کنید، ببُرید و برایشان مقدار پیش‌فرض تعیین کنید."
 }

@@ -369,5 +369,7 @@
   "concept:io-continued:name": "I/O 續篇",
   "concept:io-continued:blurb": "用命令替換擷取指令的輸出，並用行程替換把指令當成檔案來使用。",
   "exercise:safe-notes:name": "安全筆記",
-  "exercise:safe-notes:blurb": "練習使用個別的 bash set 選項，包括 -C、-f、set --、-x、$-、-e 與 -o pipefail。"
+  "exercise:safe-notes:blurb": "練習使用個別的 bash set 選項，包括 -C、-f、set --、-x、$-、-e 與 -o pipefail。",
+  "concept:parameter-expansion:name": "參數展開",
+  "concept:parameter-expansion:blurb": "在 bash 展開變數時，對值進行修剪、取代、擷取片段，並提供預設值。"
 }

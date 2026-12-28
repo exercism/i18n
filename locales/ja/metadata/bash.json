@@ -369,5 +369,7 @@
   "concept:io-continued:name": "I/Oの続き",
   "concept:io-continued:blurb": "コマンド置換でコマンドの出力を取り込み、プロセス置換でコマンドをファイルのように使います。",
   "exercise:safe-notes:name": "安全なメモ",
-  "exercise:safe-notes:blurb": "bashのsetオプション（-C、-f、set --、-x、$-、-e、-o pipefailなど）を一つずつ練習します。"
+  "exercise:safe-notes:blurb": "bashのsetオプション（-C、-f、set --、-x、$-、-e、-o pipefailなど）を一つずつ練習します。",
+  "concept:parameter-expansion:name": "パラメータ展開",
+  "concept:parameter-expansion:blurb": "bashが変数を展開するときに、値のトリムや置換、切り出し、デフォルト値の指定ができます。"
 }

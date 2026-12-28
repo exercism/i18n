@@ -369,5 +369,7 @@
   "concept:io-continued:name": "输入输出（续）",
   "concept:io-continued:blurb": "用命令替换捕获命令的输出，并通过进程替换把命令当作文件来使用。",
   "exercise:safe-notes:name": "安全笔记",
-  "exercise:safe-notes:blurb": "练习各个 bash 设置选项，包括 -C、-f、set --、-x、$-、-e 和 -o pipefail。"
+  "exercise:safe-notes:blurb": "练习各个 bash 设置选项，包括 -C、-f、set --、-x、$-、-e 和 -o pipefail。",
+  "concept:parameter-expansion:name": "参数展开",
+  "concept:parameter-expansion:blurb": "在 bash 展开变量时，对值进行裁剪、替换、切片以及提供默认值。"
 }

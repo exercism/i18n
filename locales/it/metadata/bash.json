@@ -369,5 +369,7 @@
   "concept:io-continued:name": "I/O, seconda parte",
   "concept:io-continued:blurb": "Cattura l'output di un comando con la sostituzione di comando; usa poi i comandi come file con la sostituzione di processo.",
   "exercise:safe-notes:name": "Appunti sicuri",
-  "exercise:safe-notes:blurb": "Esercitati con le singole opzioni di `set` di bash, tra cui `-C`, `-f`, `set --`, `-x`, `$-`, `-e` e `-o pipefail`."
+  "exercise:safe-notes:blurb": "Esercitati con le singole opzioni di `set` di bash, tra cui `-C`, `-f`, `set --`, `-x`, `$-`, `-e` e `-o pipefail`.",
+  "concept:parameter-expansion:name": "Espansione dei parametri",
+  "concept:parameter-expansion:blurb": "Ritaglia, sostituisci, estrai porzioni e imposta valori predefiniti mentre bash espande una variabile."
 }

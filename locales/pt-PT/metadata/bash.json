@@ -369,5 +369,7 @@
   "concept:io-continued:name": "I/O: continuação",
   "concept:io-continued:blurb": "Captura a saída de comandos com substituição de comandos e usa comandos como ficheiros com substituição de processos.",
   "exercise:safe-notes:name": "Notas Seguras",
-  "exercise:safe-notes:blurb": "Pratica opções individuais do comando set do bash, incluindo -C, -f, set --, -x, $-, -e e -o pipefail."
+  "exercise:safe-notes:blurb": "Pratica opções individuais do comando set do bash, incluindo -C, -f, set --, -x, $-, -e e -o pipefail.",
+  "concept:parameter-expansion:name": "Expansão de Parâmetros",
+  "concept:parameter-expansion:blurb": "Apara, substitui, corta e define valores por omissão enquanto o bash expande uma variável."
 }

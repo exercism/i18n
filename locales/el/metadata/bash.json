@@ -372,5 +372,7 @@
   "concept:io-continued:name": "Είσοδος/έξοδος (συνέχεια)",
   "concept:io-continued:blurb": "Κατέγραψε την έξοδο μιας εντολής με αντικατάσταση εντολής και χρησιμοποίησε εντολές ως αρχεία με αντικατάσταση διεργασίας.",
   "exercise:safe-notes:name": "Ασφαλείς σημειώσεις",
-  "exercise:safe-notes:blurb": "Εξασκήσου σε μεμονωμένες επιλογές set του bash, όπως -C, -f, set --, -x, $-, -e και -o pipefail."
+  "exercise:safe-notes:blurb": "Εξασκήσου σε μεμονωμένες επιλογές set του bash, όπως -C, -f, set --, -x, $-, -e και -o pipefail.",
+  "concept:parameter-expansion:name": "Επέκταση παραμέτρων",
+  "concept:parameter-expansion:blurb": "Κόψε, αντικατέστησε, τεμάχισε και όρισε προεπιλογές για τιμές καθώς το bash επεκτείνει μια μεταβλητή."
 }

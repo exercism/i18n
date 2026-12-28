@@ -369,5 +369,7 @@
   "concept:io-continued:name": "E/A fortgesetzt",
   "concept:io-continued:blurb": "Erfasse die Ausgabe von Befehlen mit Kommandosubstitution und nutze Befehle mit Prozesssubstitution wie Dateien.",
   "exercise:safe-notes:name": "Sichere Notizen",
-  "exercise:safe-notes:blurb": "Übe einzelne set-Optionen von Bash, darunter -C, -f, set --, -x, $-, -e und -o pipefail."
+  "exercise:safe-notes:blurb": "Übe einzelne set-Optionen von Bash, darunter -C, -f, set --, -x, $-, -e und -o pipefail.",
+  "concept:parameter-expansion:name": "Parameterexpansion",
+  "concept:parameter-expansion:blurb": "Kürze, ersetze und schneide Werte zurecht und lege Standardwerte fest, während bash eine Variable expandiert."
 }

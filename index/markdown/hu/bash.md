@@ -615,12 +615,12 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Inventory Management (Készletkezelés)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/hu/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
-  - [`04abfbf309`](../../../locales/hu/content/04/ab/fbf309d1d213c92d1e32370df4da46d31b66.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/hu/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
-  - [`c0cdcf66ce`](../../../locales/hu/content/c0/cd/cf66ce66a5962f6bdd2ad7718ca1ddae9415.md)
-- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/hu/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
-  - [`bcbafbfd5a`](../../../locales/hu/content/bc/ba/fbfd5a8990cc243a9acd3d90f437fdb48374.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/instructions.md)): [Latest](../../../locales/hu/content/04/ab/fbf309d1d213c92d1e32370df4da46d31b66.md)
+  - [`08a2c1d09a`](../../../locales/hu/content/08/a2/c1d09a82b1a2478d4c0ace11f0ee01749177.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/introduction.md)): [Latest](../../../locales/hu/content/c0/cd/cf66ce66a5962f6bdd2ad7718ca1ddae9415.md)
+  - [`895ce78bdc`](../../../locales/hu/content/89/5c/e78bdce4e7afbdffd99c867052a7e947e3ff.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/inventory-management/.docs/hints.md)): [Latest](../../../locales/hu/content/bc/ba/fbfd5a8990cc243a9acd3d90f437fdb48374.md)
+  - [`d840a31166`](../../../locales/hu/content/d8/40/a31166f75c7bd2a88799c7d1dc05183e7f39.md)
 
 ### Lighthouse Logbook (Világítótorony-napló)
 
@@ -637,7 +637,8 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 ### Lucian's Luscious Lasagna (Lucian ínycsiklandó lasagnéja)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/instructions.md)): [Latest](../../../locales/hu/content/f9/58/92a18de4c3bcb3576986178dabd694262817.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/hu/content/91/b2/89ff253a15ff49c633bcd37b06f2381edac9.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/introduction.md)): [Latest](../../../locales/hu/content/25/a1/ec598cf887c4d56d7ede06bc6fd004246be6.md)
+  - [`91b289ff25`](../../../locales/hu/content/91/b2/89ff253a15ff49c633bcd37b06f2381edac9.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/lasagna/.docs/hints.md)): [Latest](../../../locales/hu/content/99/0e/ee2592090d669cf78bace7b772d8e04b678f.md)
 
 ### Messy Downloads (Rendetlen letöltések)
@@ -695,11 +696,11 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Associative Arrays (Asszociatív tömbök)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/hu/content/3b/63/85d32905d825da945488d7a8919c807ac514.md)
-  - [`0bf9b2f013`](../../../locales/hu/content/0b/f9/b2f013326c1635a47fd1bb386fb40cf51f43.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/introduction.md)): [Latest](../../../locales/hu/content/0b/f9/b2f013326c1635a47fd1bb386fb40cf51f43.md)
+  - [`3b6385d329`](../../../locales/hu/content/3b/63/85d32905d825da945488d7a8919c807ac514.md)
   - [`8b1ddcd0d9`](../../../locales/hu/content/8b/1d/dcd0d9918670771059d60c1d2dc4771cbab8.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/hu/content/7b/93/31a1c6a0a2fc55d244dd61fea2581f805b27.md)
-  - [`6d4b354e0c`](../../../locales/hu/content/6d/4b/354e0cc635af653e0c8d8bdb9b4b6192cfa6.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/associative-arrays/about.md)): [Latest](../../../locales/hu/content/6d/4b/354e0cc635af653e0c8d8bdb9b4b6192cfa6.md)
+  - [`7b9331a1c6`](../../../locales/hu/content/7b/93/31a1c6a0a2fc55d244dd61fea2581f805b27.md)
   - [`dacbbbccec`](../../../locales/hu/content/da/cb/bbccec1269f5b14ab87d2bdef95353a49696.md)
 
 ### Commands and Arguments (Parancsok és argumentumok)
@@ -756,6 +757,11 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/introduction.md)): [Latest](../../../locales/hu/content/02/9c/d63f8023b438f931f136b74c23f6ae2a9c74.md)
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/getopts/about.md)): [Latest](../../../locales/hu/content/db/76/d52a7fa850463663065ee393d5f03089b74f.md)
 
+### Parameter Expansion (Paraméterkifejtés)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/parameter-expansion/introduction.md)): [Latest](../../../locales/hu/content/56/b4/a41b01660ce898322513f7201fab9b93f439.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/parameter-expansion/about.md)): [Latest](../../../locales/hu/content/2b/28/29d22901e8f6a378dbbf1bc58876d2394e86.md)
+
 ### Pipelines and Command Lists (Csővezetékek és parancslisták)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/pipelines/introduction.md)): [Latest](../../../locales/hu/content/b9/d1/c9402863b5e7739a37ec960493108fb61cd9.md)
@@ -787,11 +793,13 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
 
 ### Variables (Változók)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hu/content/0e/55/21a09e2c1e4be82fc412deb60ee4adf819fb.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hu/content/34/bb/023e31fa0c314dc6d92edd182efb1b9b93c6.md)
+  - [`0e5521a09e`](../../../locales/hu/content/0e/55/21a09e2c1e4be82fc412deb60ee4adf819fb.md)
   - [`1b6df8bb36`](../../../locales/hu/content/1b/6d/f8bb366c43bcd6bc71c0b257d4d249ce0302.md)
   - [`cbee49f8fc`](../../../locales/hu/content/cb/ee/49f8fcdec514c9a6e9a9da9bb62fe57d3227.md)
   - [`13534020cf`](../../../locales/hu/content/13/53/4020cf6a96ae175b4ed3ad320f0de90af9d3.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hu/content/92/29/42aa5d9e6316790a273a006150c578a18506.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/about.md)): [Latest](../../../locales/hu/content/e6/d4/60b1e44dc04c86c781403048b416821bc722.md)
+  - [`922942aa5d`](../../../locales/hu/content/92/29/42aa5d9e6316790a273a006150c578a18506.md)
   - [`d8adc90868`](../../../locales/hu/content/d8/ad/c90868b579e79ee7ee387cb42e410368eb00.md)
   - [`7979678489`](../../../locales/hu/content/79/79/6784894df6a66cca7c23e76fc71f441d7cbd.md)
   - [`ed1d8962d5`](../../../locales/hu/content/ed/1d/8962d5ed9c44a37c7abf2e90ad2c87744f26.md)
