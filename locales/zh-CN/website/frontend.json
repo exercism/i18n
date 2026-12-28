@@ -3571,7 +3571,8 @@
     "shortcuts.firstUnread": "跳到第一条未读帖子",
     "shortcuts.nextThread": "下一个主题",
     "shortcuts.previousThread": "上一个主题",
-    "shortcuts.backToReply": "返回你正在写的回复"
+    "shortcuts.backToReply": "返回你正在写的回复",
+    "shortcuts.showNew": "显示新的和更新的帖子"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "{{formattedCount}} 个新发布或更新的主题帖",

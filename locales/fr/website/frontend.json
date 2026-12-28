@@ -3757,7 +3757,8 @@
     "shortcuts.firstUnread": "Va au premier message non lu",
     "shortcuts.nextThread": "Fil suivant",
     "shortcuts.previousThread": "Fil précédent",
-    "shortcuts.backToReply": "Reviens à la réponse que tu es en train d'écrire"
+    "shortcuts.backToReply": "Reviens à la réponse que tu es en train d'écrire",
+    "shortcuts.showNew": "Afficher les nouveaux sujets et les sujets mis à jour"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} nouveau fil ou fil mis à jour",

@@ -3749,7 +3749,8 @@
     "shortcuts.firstUnread": "Vai para a primeira publicação não lida",
     "shortcuts.nextThread": "Tópico seguinte",
     "shortcuts.previousThread": "Tópico anterior",
-    "shortcuts.backToReply": "Volta à resposta que estás a escrever"
+    "shortcuts.backToReply": "Volta à resposta que estás a escrever",
+    "shortcuts.showNew": "Mostrar tópicos novos e atualizados"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} tópico novo ou atualizado",

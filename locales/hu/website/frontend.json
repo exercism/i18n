@@ -3679,7 +3679,8 @@
     "shortcuts.firstUnread": "Ugrás az első olvasatlan hozzászóláshoz",
     "shortcuts.nextThread": "Következő témaszál",
     "shortcuts.previousThread": "Előző témaszál",
-    "shortcuts.backToReply": "Vissza az éppen írt válaszodhoz"
+    "shortcuts.backToReply": "Vissza az éppen írt válaszodhoz",
+    "shortcuts.showNew": "Az új és frissített témák megjelenítése"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} új vagy frissített téma",

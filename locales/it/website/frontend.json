@@ -3749,7 +3749,8 @@
     "shortcuts.firstUnread": "Vai al primo post non letto",
     "shortcuts.nextThread": "Discussione successiva",
     "shortcuts.previousThread": "Discussione precedente",
-    "shortcuts.backToReply": "Torna alla risposta che stai scrivendo"
+    "shortcuts.backToReply": "Torna alla risposta che stai scrivendo",
+    "shortcuts.showNew": "Mostra le discussioni nuove e aggiornate"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} discussione nuova o aggiornata",

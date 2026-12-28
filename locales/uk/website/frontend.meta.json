@@ -743,6 +743,7 @@
     "components/forum/layout/ShortcutsModal.tsx:shortcuts.replyToThread": "a521e265ee8ded5d0936cd9a9661dbb9fa9e2e11",
     "components/forum/layout/ShortcutsModal.tsx:shortcuts.search": "7356d9c7f5bacef57f00047e5c971b1badfd2858",
     "components/forum/layout/ShortcutsModal.tsx:shortcuts.select": "0693d27761a2bcb294d74c5b5a2bada3eabb4a78",
+    "components/forum/layout/ShortcutsModal.tsx:shortcuts.showNew": "e128b4eadaa8ce39d624d5872754702101a9428e",
     "components/forum/layout/ShortcutsModal.tsx:shortcuts.top": "d0e1f94baca8bb6558cdcefbbff1b7e43c8d2f15",
     "components/forum/layout/ShortcutsModal.tsx:shortcuts.unread": "41b9d83bbff644f1a9b9b75a48d153d5a174ceb0",
     "components/forum/layout/ShortcutsModal.tsx:title": "27ed8a4cf055224b3f1f7f73b89166eec84769e1",

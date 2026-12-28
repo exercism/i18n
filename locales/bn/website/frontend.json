@@ -3660,7 +3660,8 @@
     "shortcuts.firstUnread": "প্রথম অপঠিত পোস্টে যান",
     "shortcuts.nextThread": "পরবর্তী থ্রেড",
     "shortcuts.previousThread": "পূর্ববর্তী থ্রেড",
-    "shortcuts.backToReply": "আপনি যে রিপ্লাই লিখছেন সেখানে ফিরে যান"
+    "shortcuts.backToReply": "আপনি যে রিপ্লাই লিখছেন সেখানে ফিরে যান",
+    "shortcuts.showNew": "নতুন ও আপডেট হওয়া থ্রেড দেখুন"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}}টি নতুন বা আপডেট হওয়া থ্রেড",

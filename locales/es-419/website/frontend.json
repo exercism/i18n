@@ -3749,7 +3749,8 @@
     "shortcuts.firstUnread": "Ir a la primera publicación sin leer",
     "shortcuts.nextThread": "Siguiente hilo",
     "shortcuts.previousThread": "Hilo anterior",
-    "shortcuts.backToReply": "Volver a la respuesta que estás escribiendo"
+    "shortcuts.backToReply": "Volver a la respuesta que estás escribiendo",
+    "shortcuts.showNew": "Mostrar hilos nuevos y actualizados"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} hilo nuevo o actualizado",

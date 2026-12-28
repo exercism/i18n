@@ -3660,7 +3660,8 @@
     "shortcuts.firstUnread": "Zum ersten ungelesenen Beitrag springen",
     "shortcuts.nextThread": "Nächster Thread",
     "shortcuts.previousThread": "Vorheriger Thread",
-    "shortcuts.backToReply": "Zurück zur Antwort, die du gerade schreibst"
+    "shortcuts.backToReply": "Zurück zur Antwort, die du gerade schreibst",
+    "shortcuts.showNew": "Neue und aktualisierte Threads anzeigen"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} neuer oder aktualisierter Thread",

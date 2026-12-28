@@ -3571,7 +3571,8 @@
     "shortcuts.firstUnread": "前往第一則未讀貼文",
     "shortcuts.nextThread": "下一個討論串",
     "shortcuts.previousThread": "上一個討論串",
-    "shortcuts.backToReply": "回到你正在撰寫的回覆"
+    "shortcuts.backToReply": "回到你正在撰寫的回覆",
+    "shortcuts.showNew": "顯示新的與已更新的討論串"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "{{formattedCount}} 個新增或更新的討論串",

@@ -3571,7 +3571,8 @@
     "shortcuts.firstUnread": "最初の未読投稿へ移動",
     "shortcuts.nextThread": "次のスレッド",
     "shortcuts.previousThread": "前のスレッド",
-    "shortcuts.backToReply": "作成中の返信に戻る"
+    "shortcuts.backToReply": "作成中の返信に戻る",
+    "shortcuts.showNew": "新着・更新スレッドを表示"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_other": "新規または更新されたスレッドが{{formattedCount}}件",

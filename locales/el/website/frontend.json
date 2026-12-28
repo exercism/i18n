@@ -3666,7 +3666,8 @@
     "shortcuts.firstUnread": "Πήγαινε στην πρώτη μη αναγνωσμένη δημοσίευση",
     "shortcuts.nextThread": "Επόμενο νήμα",
     "shortcuts.previousThread": "Προηγούμενο νήμα",
-    "shortcuts.backToReply": "Επέστρεψε στην απάντηση που γράφεις"
+    "shortcuts.backToReply": "Επέστρεψε στην απάντηση που γράφεις",
+    "shortcuts.showNew": "Εμφάνιση νέων και ενημερωμένων θεμάτων"
   },
   "components/forum/threads/ThreadListChangedBar.tsx": {
     "changedThreads_one": "{{formattedCount}} νέο ή ενημερωμένο νήμα",
