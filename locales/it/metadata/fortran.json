@@ -60,7 +60,7 @@
   "exercise:hamming:blurb": "Calcola la distanza di Hamming tra due filamenti di DNA.",
   "exercise:hamming:source": "Il problema Calculating Point Mutations su Rosalind",
   "exercise:isbn-verifier:blurb": "Verifica se una stringa data è un numero ISBN-10 valido.",
-  "exercise:isbn-verifier:source": "Convertire una stringa in un numero e un po' di elaborazione di base, usando un esempio concreto del mondo reale.",
+  "exercise:isbn-verifier:source": "ISBN su Wikipedia",
   "exercise:isogram:blurb": "Determina se una frase è un isogramma, una parola senza lettere ripetute.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:luhn:blurb": "Dato un numero, determina se è valido o no secondo la formula di Luhn.",

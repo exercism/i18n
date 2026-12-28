@@ -60,7 +60,7 @@
   "exercise:hamming:blurb": "Calculer la distance de Hamming entre deux brins d'ADN.",
   "exercise:hamming:source": "Le problème Calculating Point Mutations sur Rosalind.",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "Déterminer si une phrase est un isogramme, un mot où aucune lettre ne se répète.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:luhn:blurb": "Étant donné un nombre, détermine s'il est valide ou non selon la formule de Luhn.",

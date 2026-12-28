@@ -60,7 +60,8 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/de/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/de/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/de/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/de/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/de/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/de/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (Conways Spiel des Lebens)
 
@@ -212,7 +213,8 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 
 ### Rational Numbers (Rationale Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/de/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
   - [`1a7d3f3bd1`](../../../locales/de/content/1a/7d/3f3bd18f803d0718ca85ae68a3b6a1104b78.md)
 
 ### Rectangles (Rechtecke)
@@ -246,9 +248,11 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 
 ### Roman Numerals (Römische Zahlen)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/de/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/de/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
   - [`247ea0892e`](../../../locales/de/content/24/7e/a0892e00a5568fc62d11c9f3e9a0e84c8cdb.md)
-- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/de/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/de/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Saddle Points (Sattelpunkte)
 
@@ -258,12 +262,14 @@ This page is generated from [the index](../../json/de/fortran.json) by `scripts/
 
 ### Secret-Handshake (Geheimer Handschlag)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/de/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/de/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Sieve (Sieb)
 
-- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/de/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/de/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
   - [`3adf1d551b`](../../../locales/de/content/3a/df/1d551be96439551de01ce42c13d39c3a4915.md)
 - `introduction.md` ([English](https://github.com/exercism/fortran/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/de/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)

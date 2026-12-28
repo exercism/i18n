@@ -60,7 +60,7 @@
   "exercise:hamming:blurb": "Számítsd ki két DNS-szál Hamming-távolságát.",
   "exercise:hamming:source": "A Calculating Point Mutations feladat a Rosalind oldalon",
   "exercise:isbn-verifier:blurb": "Ellenőrizd, hogy egy adott string érvényes ISBN-10 szám-e.",
-  "exercise:isbn-verifier:source": "Egy string számmá alakítása és némi alapvető feldolgozás egy hétköznapi, könnyen átérezhető példán keresztül.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "Állapítsd meg, hogy egy kifejezés izogram-e, azaz olyan szó-e, amelyben egyetlen betű sem ismétlődik.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:luhn:blurb": "Adott egy szám; állapítsd meg, hogy érvényes-e a Luhn-formula szerint.",

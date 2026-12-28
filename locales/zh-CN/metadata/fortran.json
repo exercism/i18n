@@ -60,7 +60,7 @@
   "exercise:hamming:blurb": "计算两条 DNA 链之间的汉明距离。",
   "exercise:hamming:source": "Rosalind 上的 The Calculating Point Mutations 问题",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:isogram:blurb": "判断一个短语是否是无重复字母词，也就是不含重复字母的词。",
   "exercise:isogram:source": "Wikipedia",
   "exercise:luhn:blurb": "给定一个数字，判断它是否符合 Luhn 公式。",
