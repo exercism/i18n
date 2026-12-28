@@ -557,9 +557,12 @@ This page is generated from [the index](../../json/zh-TW/scheme.json) by `script
 
 ### Mario's Marvellous Lasagna (馬利歐的美味千層麵)
 
-- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/06/e0/5a6e5f73355047f26edfc0300d2e62049728.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/22/41/ac644449495f3d08e7e8229ba20a8f81d30e.md)
-- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/76/19/1ca4a520bddbe7083f4ce767a7e840184d95.md)
+- `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/instructions.md)): [Latest](../../../locales/zh-TW/content/91/db/54519efcef28321af3d0c6a821ef37da9b15.md)
+  - [`06e05a6e5f`](../../../locales/zh-TW/content/06/e0/5a6e5f73355047f26edfc0300d2e62049728.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/introduction.md)): [Latest](../../../locales/zh-TW/content/98/3a/06348938f7b2ccb38915f6ffee1b23a7d09c.md)
+  - [`2241ac6444`](../../../locales/zh-TW/content/22/41/ac644449495f3d08e7e8229ba20a8f81d30e.md)
+- `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/marios-marvellous-lasagna/.docs/hints.md)): [Latest](../../../locales/zh-TW/content/e4/4b/f2c469920ae05ab31f61a3851e50895e1829.md)
+  - [`76191ca4a5`](../../../locales/zh-TW/content/76/19/1ca4a520bddbe7083f4ce767a7e840184d95.md)
 
 ### Ordering Ordeal (排序試煉)
 
@@ -685,7 +688,8 @@ This page is generated from [the index](../../json/zh-TW/scheme.json) by `script
 
 ### Let
 
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/introduction.md)): [Latest](../../../locales/zh-TW/content/2e/97/79027dfc63286074904bc0c1ca254e2dcfa8.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/introduction.md)): [Latest](../../../locales/zh-TW/content/e2/82/6178fb9a5c656e8f259036cf93b5a4ab23e0.md)
+  - [`2e9779027d`](../../../locales/zh-TW/content/2e/97/79027dfc63286074904bc0c1ca254e2dcfa8.md)
 - `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/let/about.md)): [Latest](../../../locales/zh-TW/content/73/f5/b0e9203f0bbce4327a063161683727bf54b5.md)
 
 ### Lists (清單)
