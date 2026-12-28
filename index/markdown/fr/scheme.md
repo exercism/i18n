@@ -503,7 +503,8 @@ This page is generated from [the index](../../json/fr/scheme.json) by `scripts/b
 ### Coordinate Transformation (Transformation de coordonnées)
 
 - `instructions.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/instructions.md)): [Latest](../../../locales/fr/content/44/f8/784a5352ab81d441dbeea2f3484bdb03893e.md)
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/introduction.md)): [Latest](../../../locales/fr/content/df/f0/8a6c621d0cafcf1598d1e3b44077d466c76d.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/introduction.md)): [Latest](../../../locales/fr/content/a9/98/30fd105f2165c626fbfe0f5816aa1b8af059.md)
+  - [`dff08a6c62`](../../../locales/fr/content/df/f0/8a6c621d0cafcf1598d1e3b44077d466c76d.md)
 - `hints.md` ([English](https://github.com/exercism/scheme/blob/main/exercises/concept/coordinate-transformation/.docs/hints.md)): [Latest](../../../locales/fr/content/90/8d/bee53b709cef36a3ca3f3a4fdb64e2c6ba94.md)
 
 ### Currency Exchange (Échange de devises)
@@ -676,8 +677,10 @@ This page is generated from [the index](../../json/fr/scheme.json) by `scripts/b
 
 ### Lambda
 
-- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/introduction.md)): [Latest](../../../locales/fr/content/ad/35/52b81ca751072fc25fda235e50601212a5ed.md)
-- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/about.md)): [Latest](../../../locales/fr/content/17/6b/7c93aee93a4a5aab5c6333d6195646e35f1f.md)
+- `introduction.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/introduction.md)): [Latest](../../../locales/fr/content/41/ae/96f5e17a355fe1fc3cc682ef02388fad46ce.md)
+  - [`ad3552b81c`](../../../locales/fr/content/ad/35/52b81ca751072fc25fda235e50601212a5ed.md)
+- `about.md` ([English](https://github.com/exercism/scheme/blob/main/concepts/lambda/about.md)): [Latest](../../../locales/fr/content/b5/c0/295d9f058d07de27ad924758b8aeceb1496a.md)
+  - [`176b7c93ae`](../../../locales/fr/content/17/6b/7c93aee93a4a5aab5c6333d6195646e35f1f.md)
   - [`5119c2e9bd`](../../../locales/fr/content/51/19/c2e9bd40208bab3c695acdd244ca26e860c4.md)
 
 ### Let
