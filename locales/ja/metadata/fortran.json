@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "螺旋行列",
   "exercise:spiral-matrix:blurb": "大きさが与えられたとき、数値を螺旋状に並べた正方行列を返します。",
-  "exercise:spiral-matrix:source": "Redditのr/dailyprogrammerチャレンジ#320 [Easy] Spiral Ascension"
+  "exercise:spiral-matrix:source": "Redditのr/dailyprogrammerチャレンジ#320 [Easy] Spiral Ascension",
+  "exercise:rectangles:name": "長方形",
+  "exercise:rectangles:blurb": "ASCIIの図の中にある長方形を数えます。"
 }

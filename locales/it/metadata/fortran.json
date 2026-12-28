@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "Matrice a spirale",
   "exercise:spiral-matrix:blurb": "Data la dimensione, restituisci una matrice quadrata di numeri in ordine a spirale.",
-  "exercise:spiral-matrix:source": "La sfida #320 [Easy] Spiral Ascension di Reddit r/dailyprogrammer."
+  "exercise:spiral-matrix:source": "La sfida #320 [Easy] Spiral Ascension di Reddit r/dailyprogrammer.",
+  "exercise:rectangles:name": "Rettangoli",
+  "exercise:rectangles:blurb": "Conta i rettangoli in un diagramma ASCII."
 }

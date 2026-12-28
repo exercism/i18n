@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "Σπειροειδής πίνακας",
   "exercise:spiral-matrix:blurb": "Με δεδομένο το μέγεθος, επέστρεψε έναν τετράγωνο πίνακα αριθμών σε σπειροειδή σειρά.",
-  "exercise:spiral-matrix:source": "Η πρόκληση #320 [Easy] Spiral Ascension του r/dailyprogrammer στο Reddit."
+  "exercise:spiral-matrix:source": "Η πρόκληση #320 [Easy] Spiral Ascension του r/dailyprogrammer στο Reddit.",
+  "exercise:rectangles:name": "Ορθογώνια",
+  "exercise:rectangles:blurb": "Μέτρησε τα ορθογώνια σε ένα διάγραμμα ASCII."
 }

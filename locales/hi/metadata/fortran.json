@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "सर्पिल मैट्रिक्स",
   "exercise:spiral-matrix:blurb": "आकार दिया गया है; संख्याओं का एक वर्गाकार मैट्रिक्स सर्पिल क्रम में लौटाइए।",
-  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer चैलेंज #320 [Easy] Spiral Ascension."
+  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer चैलेंज #320 [Easy] Spiral Ascension.",
+  "exercise:rectangles:name": "आयत",
+  "exercise:rectangles:blurb": "एक ASCII आरेख में आयत गिनिए।"
 }

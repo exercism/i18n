@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "ماتریس مارپیچ",
   "exercise:spiral-matrix:blurb": "با گرفتن اندازه، یک ماتریس مربعی از اعداد را به ترتیب مارپیچ برگردانید.",
-  "exercise:spiral-matrix:source": "چالش شماره‌ی ۳۲۰ [آسان] Spiral Ascension در Reddit r/dailyprogrammer."
+  "exercise:spiral-matrix:source": "چالش شماره‌ی ۳۲۰ [آسان] Spiral Ascension در Reddit r/dailyprogrammer.",
+  "exercise:rectangles:name": "مستطیل‌ها",
+  "exercise:rectangles:blurb": "مستطیل‌های یک نمودار ASCII را بشمارید."
 }

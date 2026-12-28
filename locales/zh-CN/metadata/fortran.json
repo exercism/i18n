@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "螺旋矩阵",
   "exercise:spiral-matrix:blurb": "给定大小，返回一个按螺旋顺序排列的数字方阵。",
-  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer 挑战 #320 [Easy] Spiral Ascension。"
+  "exercise:spiral-matrix:source": "Reddit r/dailyprogrammer 挑战 #320 [Easy] Spiral Ascension。",
+  "exercise:rectangles:name": "矩形",
+  "exercise:rectangles:blurb": "统计 ASCII 图中的矩形数量。"
 }

@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "Спіральна матриця",
   "exercise:spiral-matrix:blurb": "Дано розмір, поверніть квадратну матрицю чисел у спіральному порядку.",
-  "exercise:spiral-matrix:source": "Завдання #320 [Easy] Spiral Ascension у r/dailyprogrammer на Reddit."
+  "exercise:spiral-matrix:source": "Завдання #320 [Easy] Spiral Ascension у r/dailyprogrammer на Reddit.",
+  "exercise:rectangles:name": "Прямокутники",
+  "exercise:rectangles:blurb": "Порахувати прямокутники на ASCII-діаграмі."
 }

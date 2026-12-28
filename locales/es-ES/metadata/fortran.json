@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "Matriz en espiral",
   "exercise:spiral-matrix:blurb": "Dado un tamaño, devuelve una matriz cuadrada de números en orden espiral.",
-  "exercise:spiral-matrix:source": "Reto #320 [Easy] Spiral Ascension de r/dailyprogrammer en Reddit."
+  "exercise:spiral-matrix:source": "Reto #320 [Easy] Spiral Ascension de r/dailyprogrammer en Reddit.",
+  "exercise:rectangles:name": "Rectángulos",
+  "exercise:rectangles:blurb": "Cuenta los rectángulos en un diagrama ASCII."
 }

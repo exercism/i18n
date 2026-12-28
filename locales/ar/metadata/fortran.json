@@ -293,5 +293,7 @@
   "exercise:resistor-color-trio:source": "Maud de Vries, Erik Schierboom",
   "exercise:spiral-matrix:name": "المصفوفة الحلزونية",
   "exercise:spiral-matrix:blurb": "بمعلومية الحجم، أرجِع مصفوفة مربعة من الأعداد بترتيب حلزوني.",
-  "exercise:spiral-matrix:source": "تحدي r/dailyprogrammer على Reddit رقم #320 [Easy] Spiral Ascension."
+  "exercise:spiral-matrix:source": "تحدي r/dailyprogrammer على Reddit رقم #320 [Easy] Spiral Ascension.",
+  "exercise:rectangles:name": "المستطيلات",
+  "exercise:rectangles:blurb": "عُدّ المستطيلات في مخطط ASCII."
 }
