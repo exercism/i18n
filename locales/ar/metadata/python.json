@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "ساعة الإيقاف اللحظية",
   "exercise:split-second-stopwatch:blurb": "تتبّع الوقت عبر ساعة إيقاف رقمية.",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "الإرسال بين المجرات",
+  "exercise:intergalactic-transmission:blurb": "أضف بتّات التكافؤ إلى رسالة بغرض الإرسال.",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

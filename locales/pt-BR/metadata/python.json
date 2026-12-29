@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "Cronômetro de fração de segundo",
   "exercise:split-second-stopwatch:blurb": "Acompanhe a passagem do tempo com um cronômetro digital.",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "Transmissão Intergaláctica",
+  "exercise:intergalactic-transmission:blurb": "Adicione bits de paridade a uma mensagem para transmissão.",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

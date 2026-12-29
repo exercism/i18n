@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "정밀 스톱워치",
   "exercise:split-second-stopwatch:blurb": "디지털 스톱워치로 시간을 기록해요.",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "은하 간 전송",
+  "exercise:intergalactic-transmission:blurb": "전송을 위해 메시지에 패리티 비트를 추가해요.",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

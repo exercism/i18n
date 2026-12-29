@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "स्प्लिट-सेकंड स्टॉपवॉच",
   "exercise:split-second-stopwatch:blurb": "एक डिजिटल स्टॉपवॉच की मदद से समय का हिसाब रखिए।",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "अंतरागांगिक संचरण",
+  "exercise:intergalactic-transmission:blurb": "संचरण के लिए किसी संदेश में पैरिटी बिट जोड़िए",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

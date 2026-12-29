@@ -619,5 +619,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "Χρονόμετρο ακριβείας",
   "exercise:split-second-stopwatch:blurb": "Παρακολούθησε τον χρόνο μέσω ενός ψηφιακού χρονομέτρου.",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "Διαγαλαξιακή Μετάδοση",
+  "exercise:intergalactic-transmission:blurb": "Πρόσθεσε bits ισοτιμίας σε ένα μήνυμα για μετάδοση.",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

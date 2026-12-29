@@ -276,6 +276,13 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/house/.docs/instructions.md)): [Latest](../../../locales/hi/content/88/92/8c5fa22b95a2e911e44cb398811b860de52a.md)
 
+### Intergalactic Transmission (अंतरागांगिक संचरण)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.md)): [Latest](../../../locales/hi/content/45/86/36c6bc24500b6db784ccfd143799a0a3c7af.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/intergalactic-transmission/.docs/instructions.append.md)): [Latest](../../../locales/hi/content/b1/aa/5402d53939d3f4c61d3549d9c0a40fcf5ba9.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/intergalactic-transmission/.docs/introduction.md)): [Latest](../../../locales/hi/content/f1/9d/ffbead7bcf8578a86e3311749fead73f9a93.md)
+- `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/intergalactic-transmission/.docs/hints.md)): [Latest](../../../locales/hi/content/84/e1/142026ad365cd9a6b1558ea72638984d23b8.md)
+
 ### ISBN Verifier (ISBN सत्यापनकर्ता)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/isbn-verifier/.docs/instructions.md)): [Latest](../../../locales/hi/content/4a/02/44e5523ff60ecfaa72771545a75a25190617.md)

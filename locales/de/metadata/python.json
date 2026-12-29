@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "Stoppuhr mit Sekundenbruchteilen",
   "exercise:split-second-stopwatch:blurb": "Behalte die Zeit mit einer digitalen Stoppuhr im Blick.",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "Intergalaktische Übertragung",
+  "exercise:intergalactic-transmission:blurb": "Füge einer Nachricht Paritätsbits für die Übertragung hinzu.",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }

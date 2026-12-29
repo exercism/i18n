@@ -613,5 +613,8 @@
   "exercise:baffling-birthdays:source": "Erik Schierboom",
   "exercise:split-second-stopwatch:name": "分秒計時碼表",
   "exercise:split-second-stopwatch:blurb": "用數位碼表記錄時間。",
-  "exercise:split-second-stopwatch:source": "Erik Schierboom"
+  "exercise:split-second-stopwatch:source": "Erik Schierboom",
+  "exercise:intergalactic-transmission:name": "星際傳輸",
+  "exercise:intergalactic-transmission:blurb": "為訊息加入同位位元以供傳輸。",
+  "exercise:intergalactic-transmission:source": "Kah Goh"
 }
