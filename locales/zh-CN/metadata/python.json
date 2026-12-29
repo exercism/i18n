@@ -616,5 +616,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "星际传输",
   "exercise:intergalactic-transmission:blurb": "为待传输的消息添加奇偶校验位。",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "拼凑起来",
+  "exercise:piecing-it-together:blurb": "根据不完整的数据补全拼图中缺失的细节。",
+  "exercise:piecing-it-together:source": "atk 刚开始拼另一幅 1000 片的拼图时，冒出了这个想法"
 }

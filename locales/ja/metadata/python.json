@@ -616,5 +616,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "銀河間通信",
   "exercise:intergalactic-transmission:blurb": "送信するメッセージにパリティビットを追加します。",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "パズルを組み立てる",
+  "exercise:piecing-it-together:blurb": "一部のデータから、欠けているジグソーパズルの情報を補います。",
+  "exercise:piecing-it-together:source": "atkが新たに1000ピースのジグソーパズルを始めたとき、このアイデアが浮かびました。"
 }

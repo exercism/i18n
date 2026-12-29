@@ -622,5 +622,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "Intergalaktikus átvitel",
   "exercise:intergalactic-transmission:blurb": "Adj paritásbiteket egy üzenethez az átvitelhez.",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "Kirakjuk a képet",
+  "exercise:piecing-it-together:blurb": "Pótold a hiányzó kirakósrészleteket részleges adatok alapján.",
+  "exercise:piecing-it-together:source": "atk épp elkezdett egy újabb 1000 darabos kirakóst, amikor eszébe jutott ez az ötlet"
 }

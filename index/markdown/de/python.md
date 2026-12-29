@@ -436,6 +436,12 @@ This page is generated from [the index](../../json/de/python.json) by `scripts/b
 - `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/phone-number/.docs/instructions.append.md)): [Latest](../../../locales/de/content/66/2c/8c8762e8fe911e6432cbce1593de1d6bb3a9.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/phone-number/.docs/introduction.md)): [Latest](../../../locales/de/content/c4/14/2c5af7289f74bf05d04c4563e2968a639cd2.md)
 
+### Piecing It Together (Puzzleteile zusammensetzen)
+
+- `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/instructions.md)): [Latest](../../../locales/de/content/9e/05/8e8c9f4a162a1ab2296698d8db1fb0b23f1c.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/instructions.append.md)): [Latest](../../../locales/de/content/bb/23/363a119dcfdea4e79339b8a079459ef4313f.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/introduction.md)): [Latest](../../../locales/de/content/2f/a2/0f6c5c0ac43ce432b6f518b599d7d4c473f6.md)
+
 ### Pig Latin
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/de/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)

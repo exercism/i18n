@@ -622,5 +622,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "Διαγαλαξιακή Μετάδοση",
   "exercise:intergalactic-transmission:blurb": "Πρόσθεσε bits ισοτιμίας σε ένα μήνυμα για μετάδοση.",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "Ενώνοντας τα κομμάτια",
+  "exercise:piecing-it-together:blurb": "Συμπλήρωσε τις λεπτομέρειες που λείπουν σε ένα παζλ με κομμάτια, με βάση μερικά δεδομένα.",
+  "exercise:piecing-it-together:source": "Ο atk μόλις ξεκίνησε ακόμα ένα παζλ 1000 κομματιών, όταν του ήρθε αυτή η ιδέα"
 }

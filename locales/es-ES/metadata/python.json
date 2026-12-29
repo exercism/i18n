@@ -616,5 +616,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "Transmisión intergaláctica",
   "exercise:intergalactic-transmission:blurb": "Añade bits de paridad a un mensaje para su transmisión.",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "Encajando las piezas",
+  "exercise:piecing-it-together:blurb": "Rellena los detalles que faltan de un puzle a partir de datos parciales.",
+  "exercise:piecing-it-together:source": "a atk se le ocurrió esta idea justo cuando empezaba otro puzle de 1000 piezas"
 }

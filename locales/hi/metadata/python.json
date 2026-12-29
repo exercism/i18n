@@ -616,5 +616,8 @@
   "exercise:split-second-stopwatch:source": "Erik Schierboom",
   "exercise:intergalactic-transmission:name": "अंतरागांगिक संचरण",
   "exercise:intergalactic-transmission:blurb": "संचरण के लिए किसी संदेश में पैरिटी बिट जोड़िए",
-  "exercise:intergalactic-transmission:source": "Kah Goh"
+  "exercise:intergalactic-transmission:source": "Kah Goh",
+  "exercise:piecing-it-together:name": "टुकड़ों को जोड़िए",
+  "exercise:piecing-it-together:blurb": "आंशिक डेटा से जिगसॉ पहेली की छूटी हुई जानकारियाँ भरिए",
+  "exercise:piecing-it-together:source": "जब atk ने अभी-अभी एक और 1000 टुकड़ों वाली जिगसॉ पहेली शुरू की थी, तभी उन्हें यह विचार आया"
 }
