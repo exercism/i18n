@@ -156,7 +156,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Diffie-Hellman
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/diffie-hellman/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/9f/1c/85e3125ae209e235fd85526a4384a180a0ff.md)
-- `instructions.append.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/diffie-hellman/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/16/81/da252bef3d5d66f7417469aa73f3450f9f8d.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/diffie-hellman/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/76/bc/d049f00c0254dc9063faeb850ecec33426ce.md)
+  - [`1681da252b`](../../../locales/es-ES/content/16/81/da252bef3d5d66f7417469aa73f3450f9f8d.md)
 
 ### Dominoes (Dominó)
 
@@ -212,7 +213,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Grains (Granos)
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/grains/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/f5/b7/52a81754e88e6e41120237c7d3b24d150e58.md)
-- `instructions.append.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/grains/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/7c/92/a7b5c6bb970ef2acd1013ef0abfd76ea4a85.md)
+- `instructions.append.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/grains/.docs/instructions.append.md)): [Latest](../../../locales/es-ES/content/6d/69/b4178f092fe083530bb084540737438b98d0.md)
+  - [`7c92a7b5c6`](../../../locales/es-ES/content/7c/92/a7b5c6bb970ef2acd1013ef0abfd76ea4a85.md)
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/practice/grains/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/0d/f4/f46f726cabcd99719756067e04d6832e52a8.md)
 
 ### Grep
@@ -662,13 +664,15 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/bird-watcher/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/9a/59/b5d57c0944eb78fa2bf69d4e1d48244438e9.md)
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/bird-watcher/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/cc/43/860f36583ff8c59e5dbfebc5b28d823876b4.md)
-- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/es-ES/content/78/02/d696e30c249fafa06289ac979168c1be3961.md)
+- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/bird-watcher/.docs/hints.md)): [Latest](../../../locales/es-ES/content/f8/e8/97f18fcd9f6e25ae4dd3a74a0f6388e46a1f.md)
+  - [`7802d696e3`](../../../locales/es-ES/content/78/02/d696e30c249fafa06289ac979168c1be3961.md)
 
 ### Booking up for Beauty (Reservas para el salón de belleza)
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/booking-up-for-beauty/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/d5/57/129644c6ec9aaba0f2b6d18c7678fd1c13e5.md)
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/booking-up-for-beauty/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/2f/45/fac81e41fe05fc354ba0bfd6ceaf3232b511.md)
-- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/es-ES/content/2e/eb/f7fe19f3707fd123bc5bb517fab7752e621f.md)
+- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/booking-up-for-beauty/.docs/hints.md)): [Latest](../../../locales/es-ES/content/40/1d/b3349c8138624f793dc144c5b411faed5716.md)
+  - [`2eebf7fe19`](../../../locales/es-ES/content/2e/eb/f7fe19f3707fd123bc5bb517fab7752e621f.md)
 
 ### Cars, Assemble! (¡Coches, ensamblad!)
 
@@ -699,7 +703,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/log-levels/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/a7/ea/92919d601537cf422d72d5a495d1888d0a2a.md)
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/log-levels/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/01/e4/70dc0b51c4b1cc3a61f61e78207a80a2fd90.md)
-- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/es-ES/content/5d/0b/3dc81a0f1bd141f6395a81d3fdada430b4b6.md)
+- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/log-levels/.docs/hints.md)): [Latest](../../../locales/es-ES/content/a7/83/77b8da34711f4d402fd35dab9ed183d69923.md)
+  - [`5d0b3dc81a`](../../../locales/es-ES/content/5d/0b/3dc81a0f1bd141f6395a81d3fdada430b4b6.md)
 
 ### Lucian's Luscious Lasagna (La deliciosa lasaña de Lucian)
 
@@ -735,7 +740,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 
 - `instructions.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/06/53/fcd1315d4f35c2c2a0ff58ce357a6e36aa12.md)
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/a9/89/f246c48d174bdc4aa4ac9d0b702471af2e70.md)
-- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/hints.md)): [Latest](../../../locales/es-ES/content/2c/37/c44422dd79bffbb417c40629ac2c2b89f92b.md)
+- `hints.md` ([English](https://github.com/exercism/fsharp/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/hints.md)): [Latest](../../../locales/es-ES/content/c6/9e/09c005fc328014433fee641eda47bfa74164.md)
+  - [`2c37c44422`](../../../locales/es-ES/content/2c/37/c44422dd79bffbb417c40629ac2c2b89f92b.md)
 
 ### Tracks on Tracks on Tracks (Pistas sobre pistas sobre pistas)
 
@@ -754,7 +760,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Arrays
 
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/arrays/introduction.md)): [Latest](../../../locales/es-ES/content/90/1e/fa2ec78833602e617f801150b12f800fd4b9.md)
-- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/es-ES/content/54/64/5f4c85265911b7910be975c48bfc0d529b7b.md)
+- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/arrays/about.md)): [Latest](../../../locales/es-ES/content/c7/69/da0a7c26c81959c459d2464d86e1b46e44cb.md)
+  - [`54645f4c85`](../../../locales/es-ES/content/54/64/5f4c85265911b7910be975c48bfc0d529b7b.md)
 
 ### Basics (Fundamentos)
 
@@ -769,7 +776,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Chars (Caracteres)
 
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/chars/introduction.md)): [Latest](../../../locales/es-ES/content/1c/69/dca4910a9522e0cdaab98ae441156ec0472c.md)
-- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/chars/about.md)): [Latest](../../../locales/es-ES/content/55/29/0fc40c18e0f42953fcd4bc7ddf8187e83dcd.md)
+- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/chars/about.md)): [Latest](../../../locales/es-ES/content/63/ec/a16a9d4a484734d7c1a3134c67b92707fd1b.md)
+  - [`55290fc40c`](../../../locales/es-ES/content/55/29/0fc40c18e0f42953fcd4bc7ddf8187e83dcd.md)
 
 ### Classes (Clases)
 
@@ -779,7 +787,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Datetimes (Fechas y horas)
 
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/datetimes/introduction.md)): [Latest](../../../locales/es-ES/content/be/bd/91521ab85055d07510e751a5f3dcc8c5d96b.md)
-- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/datetimes/about.md)): [Latest](../../../locales/es-ES/content/c3/5a/589dae53f4aa22e053afb135b02597ecd71e.md)
+- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/datetimes/about.md)): [Latest](../../../locales/es-ES/content/a4/6b/9342d65027d9132ba82f93ee85f51e083a76.md)
+  - [`c35a589dae`](../../../locales/es-ES/content/c3/5a/589dae53f4aa22e053afb135b02597ecd71e.md)
 
 ### Discriminated Unions (Uniones discriminadas)
 
@@ -844,7 +853,8 @@ This page is generated from [the index](../../json/es-ES/fsharp.json) by `script
 ### Strings
 
 - `introduction.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/es-ES/content/27/e1/d6c02d57fc0ea76a6243892b7e090f953de3.md)
-- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-ES/content/29/5f/56b47d8d5952f67a6f4b03cba16b156bcc61.md)
+- `about.md` ([English](https://github.com/exercism/fsharp/blob/main/concepts/strings/about.md)): [Latest](../../../locales/es-ES/content/36/49/3bfda883b971fc3d5893fe116d3a7141ef64.md)
+  - [`295f56b47d`](../../../locales/es-ES/content/29/5f/56b47d8d5952f67a6f4b03cba16b156bcc61.md)
 
 ### Tuples (Tuplas)
 
