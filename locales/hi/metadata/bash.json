@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "सुरक्षित नोट्स",
   "exercise:safe-notes:blurb": "bash के अलग-अलग सेट विकल्पों का अभ्यास कीजिए, जिनमें -C, -f, set --, -x, $-, -e और -o pipefail शामिल हैं।",
   "concept:parameter-expansion:name": "पैरामीटर एक्सपैंशन",
-  "concept:parameter-expansion:blurb": "जब bash किसी वेरिएबल का विस्तार करता है, तब उसकी वैल्यू को छाँटना, बदलना, स्लाइस करना और उसके लिए डिफॉल्ट देना।"
+  "concept:parameter-expansion:blurb": "जब bash किसी वेरिएबल का विस्तार करता है, तब उसकी वैल्यू को छाँटना, बदलना, स्लाइस करना और उसके लिए डिफॉल्ट देना।",
+  "exercise:museum-audit:name": "संग्रहालय की जाँच",
+  "exercise:museum-audit:blurb": "कमांड सब्स्टिट्यूशन और प्रोसेस सब्स्टिट्यूशन की मदद से संग्रहालय की प्रदर्शित वस्तुओं की जाँच कीजिए।"
 }

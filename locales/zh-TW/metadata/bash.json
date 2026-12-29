@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "安全筆記",
   "exercise:safe-notes:blurb": "練習使用個別的 bash set 選項，包括 -C、-f、set --、-x、$-、-e 與 -o pipefail。",
   "concept:parameter-expansion:name": "參數展開",
-  "concept:parameter-expansion:blurb": "在 bash 展開變數時，對值進行修剪、取代、擷取片段，並提供預設值。"
+  "concept:parameter-expansion:blurb": "在 bash 展開變數時，對值進行修剪、取代、擷取片段，並提供預設值。",
+  "exercise:museum-audit:name": "博物館稽核",
+  "exercise:museum-audit:blurb": "使用指令替換與行程替換來稽核博物館的展覽。"
 }

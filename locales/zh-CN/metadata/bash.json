@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "安全笔记",
   "exercise:safe-notes:blurb": "练习各个 bash 设置选项，包括 -C、-f、set --、-x、$-、-e 和 -o pipefail。",
   "concept:parameter-expansion:name": "参数展开",
-  "concept:parameter-expansion:blurb": "在 bash 展开变量时，对值进行裁剪、替换、切片以及提供默认值。"
+  "concept:parameter-expansion:blurb": "在 bash 展开变量时，对值进行裁剪、替换、切片以及提供默认值。",
+  "exercise:museum-audit:name": "博物馆审计",
+  "exercise:museum-audit:blurb": "用命令替换和进程替换审查博物馆的展品。"
 }

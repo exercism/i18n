@@ -374,5 +374,7 @@
   "exercise:safe-notes:name": "Notes sécurisées",
   "exercise:safe-notes:blurb": "Entraîne-toi sur les options de set en bash prises une à une : -C, -f, set --, -x, $-, -e et -o pipefail.",
   "concept:parameter-expansion:name": "Expansion des paramètres",
-  "concept:parameter-expansion:blurb": "Rogner, remplacer, découper et fournir des valeurs par défaut lors de l'expansion d'une variable par bash."
+  "concept:parameter-expansion:blurb": "Rogner, remplacer, découper et fournir des valeurs par défaut lors de l'expansion d'une variable par bash.",
+  "exercise:museum-audit:name": "Audit du musée",
+  "exercise:museum-audit:blurb": "Audite les expositions d'un musée avec la substitution de commande et la substitution de processus."
 }

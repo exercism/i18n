@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "یادداشت‌های ایمن",
   "exercise:safe-notes:blurb": "گزینه‌های تک‌تک `set` در `bash` را تمرین کنید، از جمله `-C`، `-f`، `set --`، `-x`، `$-`، `-e` و `-o pipefail`.",
   "concept:parameter-expansion:name": "گسترش پارامتر",
-  "concept:parameter-expansion:blurb": "همان‌طور که bash یک متغیر را گسترش می‌دهد، مقادیر را کوتاه کنید، جایگزین کنید، ببُرید و برایشان مقدار پیش‌فرض تعیین کنید."
+  "concept:parameter-expansion:blurb": "همان‌طور که bash یک متغیر را گسترش می‌دهد، مقادیر را کوتاه کنید، جایگزین کنید، ببُرید و برایشان مقدار پیش‌فرض تعیین کنید.",
+  "exercise:museum-audit:name": "بازرسی موزه",
+  "exercise:museum-audit:blurb": "نمایشگاه‌های یک موزه را با جایگزینی دستور و جایگزینی فرایند بازرسی کنید."
 }

@@ -374,5 +374,7 @@
   "exercise:safe-notes:name": "Biztonságos jegyzetek",
   "exercise:safe-notes:blurb": "Gyakorold a bash set beállítási opcióit, köztük a -C, -f, set --, -x, $-, -e és -o pipefail opciót.",
   "concept:parameter-expansion:name": "Paraméterkifejtés",
-  "concept:parameter-expansion:blurb": "A változó kifejtésekor az értékeket levághatod, lecserélheted, feldarabolhatod, vagy alapértelmezett értéket adhatsz meg nekik."
+  "concept:parameter-expansion:blurb": "A változó kifejtésekor az értékeket levághatod, lecserélheted, feldarabolhatod, vagy alapértelmezett értéket adhatsz meg nekik.",
+  "exercise:museum-audit:name": "Múzeumi audit",
+  "exercise:museum-audit:blurb": "Ellenőrizd egy múzeum kiállításait parancshelyettesítéssel és folyamathelyettesítéssel."
 }

@@ -704,6 +704,12 @@ This page is generated from [the index](../../json/fr/bash.json) by `scripts/bui
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/introduction.md)): [Latest](../../../locales/fr/content/23/da/5b4f41599471830b6e3e7df14758979f635a.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/messy-downloads/.docs/hints.md)): [Latest](../../../locales/fr/content/5a/db/9b991594a73b0f3b227609bd338fe9d990c7.md)
 
+### Museum Audit (Audit du musée)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/museum-audit/.docs/instructions.md)): [Latest](../../../locales/fr/content/f0/9f/8b9cade6784dc06f5220b95b340001dd27b7.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/museum-audit/.docs/introduction.md)): [Latest](../../../locales/fr/content/32/13/e613bfad0864ff74ec97de04bc0373ef118c.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/museum-audit/.docs/hints.md)): [Latest](../../../locales/fr/content/3c/f1/eec97d5b63740712da547ffb9d84853710cb.md)
+
 ### Party Invitations (Invitations de fête)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/party-invitations/.docs/instructions.md)): [Latest](../../../locales/fr/content/a9/7c/15e790c69897acaa5aa9f7370637ce63cf86.md)

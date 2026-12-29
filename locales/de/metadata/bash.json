@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "Sichere Notizen",
   "exercise:safe-notes:blurb": "Übe einzelne set-Optionen von Bash, darunter -C, -f, set --, -x, $-, -e und -o pipefail.",
   "concept:parameter-expansion:name": "Parameterexpansion",
-  "concept:parameter-expansion:blurb": "Kürze, ersetze und schneide Werte zurecht und lege Standardwerte fest, während bash eine Variable expandiert."
+  "concept:parameter-expansion:blurb": "Kürze, ersetze und schneide Werte zurecht und lege Standardwerte fest, während bash eine Variable expandiert.",
+  "exercise:museum-audit:name": "Museumsprüfung",
+  "exercise:museum-audit:blurb": "Überprüfe die Ausstellungsstücke eines Museums mit Befehlsersetzung und Prozessersetzung."
 }

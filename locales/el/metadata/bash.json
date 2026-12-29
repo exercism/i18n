@@ -374,5 +374,7 @@
   "exercise:safe-notes:name": "Ασφαλείς σημειώσεις",
   "exercise:safe-notes:blurb": "Εξασκήσου σε μεμονωμένες επιλογές set του bash, όπως -C, -f, set --, -x, $-, -e και -o pipefail.",
   "concept:parameter-expansion:name": "Επέκταση παραμέτρων",
-  "concept:parameter-expansion:blurb": "Κόψε, αντικατέστησε, τεμάχισε και όρισε προεπιλογές για τιμές καθώς το bash επεκτείνει μια μεταβλητή."
+  "concept:parameter-expansion:blurb": "Κόψε, αντικατέστησε, τεμάχισε και όρισε προεπιλογές για τιμές καθώς το bash επεκτείνει μια μεταβλητή.",
+  "exercise:museum-audit:name": "Έλεγχος μουσείου",
+  "exercise:museum-audit:blurb": "Έλεγξε τα εκθέματα ενός μουσείου με αντικατάσταση εντολής και αντικατάσταση διεργασίας."
 }

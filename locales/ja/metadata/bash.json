@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "安全なメモ",
   "exercise:safe-notes:blurb": "bashのsetオプション（-C、-f、set --、-x、$-、-e、-o pipefailなど）を一つずつ練習します。",
   "concept:parameter-expansion:name": "パラメータ展開",
-  "concept:parameter-expansion:blurb": "bashが変数を展開するときに、値のトリムや置換、切り出し、デフォルト値の指定ができます。"
+  "concept:parameter-expansion:blurb": "bashが変数を展開するときに、値のトリムや置換、切り出し、デフォルト値の指定ができます。",
+  "exercise:museum-audit:name": "博物館の監査",
+  "exercise:museum-audit:blurb": "コマンド置換とプロセス置換を使って、博物館の展示物を監査します。"
 }

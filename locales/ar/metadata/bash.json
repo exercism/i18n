@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "ملاحظات آمنة",
   "exercise:safe-notes:blurb": "تدرّب على خيارات bash الفردية لـ set، بما في ذلك -C و -f و set -- و -x و $- و -e و -o pipefail.",
   "concept:parameter-expansion:name": "توسيع المعاملات",
-  "concept:parameter-expansion:blurb": "اقتصاص القيم واستبدالها وتقطيعها وتزويدها بقيم افتراضية أثناء توسيع bash للمتغير."
+  "concept:parameter-expansion:blurb": "اقتصاص القيم واستبدالها وتقطيعها وتزويدها بقيم افتراضية أثناء توسيع bash للمتغير.",
+  "exercise:museum-audit:name": "تدقيق المتحف",
+  "exercise:museum-audit:blurb": "دقّق في معروضات متحف باستخدام استبدال الأوامر واستبدال العمليات."
 }

@@ -374,5 +374,7 @@
   "exercise:safe-notes:name": "Безпечні нотатки",
   "exercise:safe-notes:blurb": "Попрактикуйте окремі опції set у bash, зокрема -C, -f, set --, -x, $-, -e та -o pipefail.",
   "concept:parameter-expansion:name": "Розгортання параметрів",
-  "concept:parameter-expansion:blurb": "Обрізати, замінювати, вирізати та задавати типові значення, коли bash розгортає змінну."
+  "concept:parameter-expansion:blurb": "Обрізати, замінювати, вирізати та задавати типові значення, коли bash розгортає змінну.",
+  "exercise:museum-audit:name": "Аудит музею",
+  "exercise:museum-audit:blurb": "Проведіть аудит експонатів музею за допомогою підстановки команд і підстановки процесів."
 }

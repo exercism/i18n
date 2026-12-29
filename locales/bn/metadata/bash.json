@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "নিরাপদ নোট",
   "exercise:safe-notes:blurb": "-C, -f, set --, -x, $-, -e এবং -o pipefail সহ আলাদা আলাদা bash set অপশন অনুশীলন করুন।",
   "concept:parameter-expansion:name": "প্যারামিটার এক্সপানশন",
-  "concept:parameter-expansion:blurb": "bash যখন একটি ভ্যারিয়েবল এক্সপান্ড করে, তখন মানগুলো ছাঁটাই করা, প্রতিস্থাপন করা, স্লাইস করা এবং ডিফল্ট দেওয়া যায়।"
+  "concept:parameter-expansion:blurb": "bash যখন একটি ভ্যারিয়েবল এক্সপান্ড করে, তখন মানগুলো ছাঁটাই করা, প্রতিস্থাপন করা, স্লাইস করা এবং ডিফল্ট দেওয়া যায়।",
+  "exercise:museum-audit:name": "মিউজিয়াম অডিট",
+  "exercise:museum-audit:blurb": "কমান্ড সাবস্টিটিউশন ও প্রসেস সাবস্টিটিউশন ব্যবহার করে একটি মিউজিয়ামের প্রদর্শনী অডিট করুন।"
 }

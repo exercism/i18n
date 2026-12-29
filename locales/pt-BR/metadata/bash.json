@@ -371,5 +371,7 @@
   "exercise:safe-notes:name": "Notas seguras",
   "exercise:safe-notes:blurb": "Pratique opções individuais do comando set do bash, incluindo -C, -f, set --, -x, $-, -e e -o pipefail.",
   "concept:parameter-expansion:name": "Expansão de parâmetros",
-  "concept:parameter-expansion:blurb": "Apare, substitua, fatie e forneça valores padrão para valores conforme o bash expande uma variável."
+  "concept:parameter-expansion:blurb": "Apare, substitua, fatie e forneça valores padrão para valores conforme o bash expande uma variável.",
+  "exercise:museum-audit:name": "Auditoria de Museu",
+  "exercise:museum-audit:blurb": "Audite as exposições de um museu com substituição de comando e substituição de processo."
 }
