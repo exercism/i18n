@@ -439,7 +439,8 @@ This page is generated from [the index](../../json/fr/python.json) by `scripts/b
 ### Piecing It Together (Assemble les pièces)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/instructions.md)): [Latest](../../../locales/fr/content/9e/05/8e8c9f4a162a1ab2296698d8db1fb0b23f1c.md)
-- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/bb/23/363a119dcfdea4e79339b8a079459ef4313f.md)
+- `instructions.append.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/instructions.append.md)): [Latest](../../../locales/fr/content/51/59/4f93ecacb49e9015035fb96fffedb68ebabc.md)
+  - [`bb23363a11`](../../../locales/fr/content/bb/23/363a119dcfdea4e79339b8a079459ef4313f.md)
 - `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/practice/piecing-it-together/.docs/introduction.md)): [Latest](../../../locales/fr/content/2f/a2/0f6c5c0ac43ce432b6f518b599d7d4c473f6.md)
 
 ### Pig Latin
