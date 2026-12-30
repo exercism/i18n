@@ -548,7 +548,8 @@ This page is generated from [the index](../../json/it/x86-64-assembly.json) by `
 
 ### Black Jack
 
-- `instructions.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/exercises/concept/black-jack/.docs/instructions.md)): [Latest](../../../locales/it/content/09/6b/b90a6ef06c1e449a804be2a5cc858ec5bb11.md)
+- `instructions.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/exercises/concept/black-jack/.docs/instructions.md)): [Latest](../../../locales/it/content/95/2c/f3de7446034a6d3bcea3283d1ecb42d32f62.md)
+  - [`096bb90a6e`](../../../locales/it/content/09/6b/b90a6ef06c1e449a804be2a5cc858ec5bb11.md)
 - `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/exercises/concept/black-jack/.docs/introduction.md)): [Latest](../../../locales/it/content/15/c9/44c01175585d193409ab5c62e05a420abc46.md)
 - `hints.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/exercises/concept/black-jack/.docs/hints.md)): [Latest](../../../locales/it/content/47/ca/c45d36a14772c30bca854633c3f65c792c31.md)
 
