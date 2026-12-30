@@ -260,5 +260,8 @@
   "doc:tests:title": "الاختبار في مسار Futhark",
   "doc:tests:blurb": "تعرّف على كيفية اختبار تمارين Futhark الخاصة بك على Exercism",
   "doc:resources:title": "موارد Futhark المفيدة",
-  "doc:resources:blurb": "مجموعة من الموارد المفيدة لمساعدتك على إتقان Futhark"
+  "doc:resources:blurb": "مجموعة من الموارد المفيدة لمساعدتك على إتقان Futhark",
+  "exercise:palindrome-products:name": "حاصلات ضرب متناظرة",
+  "exercise:palindrome-products:blurb": "اكتشف حاصلات الضرب المتناظرة ضمن نطاق معطى.",
+  "exercise:palindrome-products:source": "المسألة 4 في Project Euler"
 }

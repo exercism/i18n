@@ -260,5 +260,8 @@
   "doc:tests:title": "Testare nella traccia Futhark",
   "doc:tests:blurb": "Scopri come testare i tuoi esercizi di Futhark su Exercism",
   "doc:resources:title": "Risorse utili su Futhark",
-  "doc:resources:blurb": "Una raccolta di risorse utili per padroneggiare Futhark"
+  "doc:resources:blurb": "Una raccolta di risorse utili per padroneggiare Futhark",
+  "exercise:palindrome-products:name": "Prodotti palindromi",
+  "exercise:palindrome-products:blurb": "Individua i prodotti palindromi in un intervallo dato.",
+  "exercise:palindrome-products:source": "Problema 4 di Project Euler"
 }

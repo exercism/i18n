@@ -260,5 +260,8 @@
   "doc:tests:title": "Тестування на треку Futhark",
   "doc:tests:blurb": "Дізнайтеся, як тестувати свої вправи з Futhark на Exercism",
   "doc:resources:title": "Корисні ресурси для Futhark",
-  "doc:resources:blurb": "Добірка корисних ресурсів для опанування Futhark"
+  "doc:resources:blurb": "Добірка корисних ресурсів для опанування Futhark",
+  "exercise:palindrome-products:name": "Паліндромні добутки",
+  "exercise:palindrome-products:blurb": "Знайдіть паліндромні добутки в заданому діапазоні.",
+  "exercise:palindrome-products:source": "Задача 4 з Project Euler"
 }

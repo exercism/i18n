@@ -260,5 +260,8 @@
   "doc:tests:title": "Tesztelés a Futhark kurzuson",
   "doc:tests:blurb": "Tanuld meg, hogyan teszteld a Futhark-feladataidat az Exercism-ön",
   "doc:resources:title": "Hasznos Futhark-források",
-  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Futharkot"
+  "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Futharkot",
+  "exercise:palindrome-products:name": "Palindrom szorzatok",
+  "exercise:palindrome-products:blurb": "Keresd meg a palindrom szorzatokat egy adott tartományban.",
+  "exercise:palindrome-products:source": "A Project Euler 4. feladata"
 }

@@ -260,5 +260,8 @@
   "doc:tests:title": "Futhark 트랙에서 테스트하기",
   "doc:tests:blurb": "Exercism에서 Futhark 연습 문제를 테스트하는 방법을 알아봐요",
   "doc:resources:title": "유용한 Futhark 자료",
-  "doc:resources:blurb": "Futhark를 익히는 데 도움이 되는 유용한 자료 모음이에요"
+  "doc:resources:blurb": "Futhark를 익히는 데 도움이 되는 유용한 자료 모음이에요",
+  "exercise:palindrome-products:name": "회문 곱",
+  "exercise:palindrome-products:blurb": "주어진 범위에서 회문이 되는 곱을 찾아내요.",
+  "exercise:palindrome-products:source": "Project Euler의 Problem 4"
 }

@@ -260,5 +260,8 @@
   "doc:tests:title": "Futhark ট্র্যাকে টেস্টিং",
   "doc:tests:blurb": "Exercism-এ আপনার Futhark অনুশীলনীগুলো কীভাবে টেস্ট করবেন তা শিখুন",
   "doc:resources:title": "কাজের Futhark রিসোর্স",
-  "doc:resources:blurb": "Futhark-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের সংগ্রহ"
+  "doc:resources:blurb": "Futhark-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের সংগ্রহ",
+  "exercise:palindrome-products:name": "প্যালিনড্রোম গুণফল",
+  "exercise:palindrome-products:blurb": "প্রদত্ত একটি পরিসরে প্যালিনড্রোম গুণফল শনাক্ত করুন।",
+  "exercise:palindrome-products:source": "Project Euler-এর Problem 4।"
 }

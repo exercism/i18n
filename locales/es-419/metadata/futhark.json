@@ -260,5 +260,8 @@
   "doc:tests:title": "Cómo probar en la pista de Futhark",
   "doc:tests:blurb": "Aprende a probar tus ejercicios de Futhark en Exercism",
   "doc:resources:title": "Recursos útiles de Futhark",
-  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Futhark"
+  "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Futhark",
+  "exercise:palindrome-products:name": "Productos palíndromos",
+  "exercise:palindrome-products:blurb": "Detecta productos palíndromos en un rango dado.",
+  "exercise:palindrome-products:source": "Problema 4 de Project Euler"
 }

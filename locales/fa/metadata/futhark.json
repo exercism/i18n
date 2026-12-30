@@ -260,5 +260,8 @@
   "doc:tests:title": "تست در مسیر Futhark",
   "doc:tests:blurb": "بیاموزید چطور تمرین‌های Futhark خود را در Exercism تست کنید",
   "doc:resources:title": "منابع مفید Futhark",
-  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای تسلط بر Futhark"
+  "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای تسلط بر Futhark",
+  "exercise:palindrome-products:name": "حاصل‌ضرب‌های پالیندروم",
+  "exercise:palindrome-products:blurb": "حاصل‌ضرب‌های پالیندروم را در یک بازه‌ی داده‌شده تشخیص دهید.",
+  "exercise:palindrome-products:source": "مسئله‌ی ۴ در Project Euler"
 }

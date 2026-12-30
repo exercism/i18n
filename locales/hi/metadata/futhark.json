@@ -260,5 +260,8 @@
   "doc:tests:title": "Futhark ट्रैक पर टेस्टिंग",
   "doc:tests:blurb": "Exercism पर अपने Futhark अभ्यासों की जाँच करना सीखिए।",
   "doc:resources:title": "उपयोगी Futhark संसाधन",
-  "doc:resources:blurb": "Futhark अच्छी तरह सीख लेने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह।"
+  "doc:resources:blurb": "Futhark अच्छी तरह सीख लेने में आपकी मदद करने वाले उपयोगी संसाधनों का संग्रह।",
+  "exercise:palindrome-products:name": "पैलिंड्रोम गुणनफल",
+  "exercise:palindrome-products:blurb": "दी गई रेंज में पैलिंड्रोम गुणनफल ढूँढिए।",
+  "exercise:palindrome-products:source": "Project Euler पर Problem 4"
 }

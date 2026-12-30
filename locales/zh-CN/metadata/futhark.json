@@ -260,5 +260,8 @@
   "doc:tests:title": "Futhark 练习的测试",
   "doc:tests:blurb": "了解如何在 Exercism 上测试你的 Futhark 练习",
   "doc:resources:title": "实用的 Futhark 资源",
-  "doc:resources:blurb": "一组实用资源，帮助你精通 Futhark"
+  "doc:resources:blurb": "一组实用资源，帮助你精通 Futhark",
+  "exercise:palindrome-products:name": "回文乘积",
+  "exercise:palindrome-products:blurb": "在给定范围内找出回文乘积。",
+  "exercise:palindrome-products:source": "Project Euler 第 4 题"
 }

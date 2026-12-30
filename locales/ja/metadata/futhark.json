@@ -260,5 +260,8 @@
   "doc:tests:title": "Futharkトラックでのテスト",
   "doc:tests:blurb": "ExercismでFutharkの演習をテストする方法を学びましょう",
   "doc:resources:title": "Futharkの役立つリソース",
-  "doc:resources:blurb": "Futharkをマスターするのに役立つリソースをまとめました"
+  "doc:resources:blurb": "Futharkをマスターするのに役立つリソースをまとめました",
+  "exercise:palindrome-products:name": "回文の積",
+  "exercise:palindrome-products:blurb": "与えられた範囲の中から、回文になる積を見つけます。",
+  "exercise:palindrome-products:source": "Project EulerのProblem 4"
 }

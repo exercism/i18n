@@ -198,6 +198,10 @@ This page is generated from [the index](../../json/de/futhark.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/de/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
 - `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/de/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
+### Palindrome Products (Palindromprodukte)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/palindrome-products/.docs/instructions.md)): [Latest](../../../locales/de/content/aa/c6/6521ce736be8ce737ea709a5b1eed507cbb8.md)
+
 ### Pangram
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/de/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)

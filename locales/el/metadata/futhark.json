@@ -260,5 +260,8 @@
   "doc:tests:title": "Δοκιμές στη διαδρομή Futhark",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις Futhark σου στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη Futhark",
-  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη Futhark"
+  "doc:resources:blurb": "Μια συλλογή χρήσιμων πόρων για να σε βοηθήσουν να κατακτήσεις τη Futhark",
+  "exercise:palindrome-products:name": "Παλίνδρομα γινόμενα",
+  "exercise:palindrome-products:blurb": "Εντόπισε παλίνδρομα γινόμενα σε ένα δεδομένο εύρος.",
+  "exercise:palindrome-products:source": "Το πρόβλημα 4 στο Project Euler"
 }
