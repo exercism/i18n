@@ -642,12 +642,12 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 ### Card Games (ताश के खेल)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/hi/content/63/23/9d3da4afb68ef7a4a5b5868f0ccfe1fbf874.md)
-  - [`b805a52a2a`](../../../locales/hi/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/hi/content/80/52/1dc864d05527991ccb2cc3448c536a6bbdea.md)
-  - [`43f1916f9c`](../../../locales/hi/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
-- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/hi/content/c4/40/c142c6b46ebbb36075ed4a3d090fc6ca727a.md)
-  - [`c6b77a52c7`](../../../locales/hi/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/hi/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
+  - [`63239d3da4`](../../../locales/hi/content/63/23/9d3da4afb68ef7a4a5b5868f0ccfe1fbf874.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/hi/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
+  - [`80521dc864`](../../../locales/hi/content/80/52/1dc864d05527991ccb2cc3448c536a6bbdea.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/hi/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
+  - [`c440c142c6`](../../../locales/hi/content/c4/40/c142c6b46ebbb36075ed4a3d090fc6ca727a.md)
 
 ### Cars Assemble (कार असेंबल कीजिए)
 
@@ -815,10 +815,10 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
 
 ### More about Arrays (ऐरे के बारे में और जानकारी)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/hi/content/cf/03/5b72995c68eb784dd858fc9e47258a1c1174.md)
-  - [`45f8a1105c`](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/hi/content/c7/6f/5c0c77bba80fb293043698c2915979d87ce9.md)
-  - [`45f8a1105c`](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+  - [`cf035b7299`](../../../locales/hi/content/cf/03/5b72995c68eb784dd858fc9e47258a1c1174.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/hi/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+  - [`c76f5c0c77`](../../../locales/hi/content/c7/6f/5c0c77bba80fb293043698c2915979d87ce9.md)
 
 ### Option Parsing with getopts (getopts के साथ ऑप्शन पार्सिंग)
 
@@ -850,6 +850,11 @@ This page is generated from [the index](../../json/hi/bash.json) by `scripts/bui
   - [`7ba93e1ed8`](../../../locales/hi/content/7b/a9/3e1ed8aa1dce6995593b024e7df6305a8a3d.md)
 - `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/set/about.md)): [Latest](../../../locales/hi/content/fc/09/dd865dcf5840cec5292a5d4ac8af074377f7.md)
   - [`d2539364c3`](../../../locales/hi/content/d2/53/9364c3d01b3a42836c007cb77cefec59113d.md)
+
+### The Environment (पर्यावरण)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/environment/introduction.md)): [Latest](../../../locales/hi/content/15/45/3f40964bde8cd32905fda1fa48977b906408.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/environment/about.md)): [Latest](../../../locales/hi/content/fc/4d/ac9dae4e2dafd17774e480442d3cb4c92325.md)
 
 ### The Importance of Quoting (कोटिंग का महत्व)
 

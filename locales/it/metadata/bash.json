@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "Espansione dei parametri",
   "concept:parameter-expansion:blurb": "Ritaglia, sostituisci, estrai porzioni e imposta valori predefiniti mentre bash espande una variabile.",
   "exercise:museum-audit:name": "Audit del museo",
-  "exercise:museum-audit:blurb": "Verifica le esposizioni di un museo con la sostituzione di comandi e la sostituzione di processi."
+  "exercise:museum-audit:blurb": "Verifica le esposizioni di un museo con la sostituzione di comandi e la sostituzione di processi.",
+  "concept:environment:name": "L'ambiente",
+  "concept:environment:blurb": "Passa impostazioni ad altri programmi con le variabili d'ambiente e scopri cosa eredita un processo figlio."
 }

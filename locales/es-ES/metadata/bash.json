@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "Expansión de parámetros",
   "concept:parameter-expansion:blurb": "Recorta, sustituye, extrae fragmentos y asigna valores predeterminados a los valores a medida que bash expande una variable.",
   "exercise:museum-audit:name": "Auditoría del museo",
-  "exercise:museum-audit:blurb": "Audita las exposiciones de un museo con sustitución de comandos y sustitución de procesos."
+  "exercise:museum-audit:blurb": "Audita las exposiciones de un museo con sustitución de comandos y sustitución de procesos.",
+  "concept:environment:name": "El entorno",
+  "concept:environment:blurb": "Pasa ajustes a otros programas con variables de entorno y entiende qué hereda un proceso hijo."
 }

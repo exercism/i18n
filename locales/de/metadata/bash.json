@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "Parameterexpansion",
   "concept:parameter-expansion:blurb": "Kürze, ersetze und schneide Werte zurecht und lege Standardwerte fest, während bash eine Variable expandiert.",
   "exercise:museum-audit:name": "Museumsprüfung",
-  "exercise:museum-audit:blurb": "Überprüfe die Ausstellungsstücke eines Museums mit Befehlsersetzung und Prozessersetzung."
+  "exercise:museum-audit:blurb": "Überprüfe die Ausstellungsstücke eines Museums mit Befehlsersetzung und Prozessersetzung.",
+  "concept:environment:name": "Die Umgebung",
+  "concept:environment:blurb": "Übergib Einstellungen über Umgebungsvariablen an andere Programme und verstehe, was ein Kindprozess erbt."
 }

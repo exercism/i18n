@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "توسيع المعاملات",
   "concept:parameter-expansion:blurb": "اقتصاص القيم واستبدالها وتقطيعها وتزويدها بقيم افتراضية أثناء توسيع bash للمتغير.",
   "exercise:museum-audit:name": "تدقيق المتحف",
-  "exercise:museum-audit:blurb": "دقّق في معروضات متحف باستخدام استبدال الأوامر واستبدال العمليات."
+  "exercise:museum-audit:blurb": "دقّق في معروضات متحف باستخدام استبدال الأوامر واستبدال العمليات.",
+  "concept:environment:name": "البيئة",
+  "concept:environment:blurb": "مرّر الإعدادات إلى البرامج الأخرى عبر متغيرات البيئة، وافهم ما ترثه العملية الابنة."
 }

@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "گسترش پارامتر",
   "concept:parameter-expansion:blurb": "همان‌طور که bash یک متغیر را گسترش می‌دهد، مقادیر را کوتاه کنید، جایگزین کنید، ببُرید و برایشان مقدار پیش‌فرض تعیین کنید.",
   "exercise:museum-audit:name": "بازرسی موزه",
-  "exercise:museum-audit:blurb": "نمایشگاه‌های یک موزه را با جایگزینی دستور و جایگزینی فرایند بازرسی کنید."
+  "exercise:museum-audit:blurb": "نمایشگاه‌های یک موزه را با جایگزینی دستور و جایگزینی فرایند بازرسی کنید.",
+  "concept:environment:name": "محیط",
+  "concept:environment:blurb": "تنظیمات را با متغیرهای محیطی به برنامه‌های دیگر منتقل کنید و بفهمید که فرایند فرزند چه چیزی را به ارث می‌برد."
 }

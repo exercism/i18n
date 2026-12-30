@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "参数展开",
   "concept:parameter-expansion:blurb": "在 bash 展开变量时，对值进行裁剪、替换、切片以及提供默认值。",
   "exercise:museum-audit:name": "博物馆审计",
-  "exercise:museum-audit:blurb": "用命令替换和进程替换审查博物馆的展品。"
+  "exercise:museum-audit:blurb": "用命令替换和进程替换审查博物馆的展品。",
+  "concept:environment:name": "环境",
+  "concept:environment:blurb": "通过环境变量把设置传递给其他程序，并理解子进程会继承哪些内容。"
 }

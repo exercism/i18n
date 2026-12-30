@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "パラメータ展開",
   "concept:parameter-expansion:blurb": "bashが変数を展開するときに、値のトリムや置換、切り出し、デフォルト値の指定ができます。",
   "exercise:museum-audit:name": "博物館の監査",
-  "exercise:museum-audit:blurb": "コマンド置換とプロセス置換を使って、博物館の展示物を監査します。"
+  "exercise:museum-audit:blurb": "コマンド置換とプロセス置換を使って、博物館の展示物を監査します。",
+  "concept:environment:name": "環境",
+  "concept:environment:blurb": "環境変数を使ってほかのプログラムに設定を渡し、子プロセスが何を引き継ぐのかを理解しましょう。"
 }

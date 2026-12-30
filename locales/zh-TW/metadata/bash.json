@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "參數展開",
   "concept:parameter-expansion:blurb": "在 bash 展開變數時，對值進行修剪、取代、擷取片段，並提供預設值。",
   "exercise:museum-audit:name": "博物館稽核",
-  "exercise:museum-audit:blurb": "使用指令替換與行程替換來稽核博物館的展覽。"
+  "exercise:museum-audit:blurb": "使用指令替換與行程替換來稽核博物館的展覽。",
+  "concept:environment:name": "環境",
+  "concept:environment:blurb": "使用環境變數將設定傳遞給其他程式，並了解子行程會繼承哪些設定。"
 }

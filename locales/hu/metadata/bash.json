@@ -376,5 +376,7 @@
   "concept:parameter-expansion:name": "Paraméterkifejtés",
   "concept:parameter-expansion:blurb": "A változó kifejtésekor az értékeket levághatod, lecserélheted, feldarabolhatod, vagy alapértelmezett értéket adhatsz meg nekik.",
   "exercise:museum-audit:name": "Múzeumi audit",
-  "exercise:museum-audit:blurb": "Ellenőrizd egy múzeum kiállításait parancshelyettesítéssel és folyamathelyettesítéssel."
+  "exercise:museum-audit:blurb": "Ellenőrizd egy múzeum kiállításait parancshelyettesítéssel és folyamathelyettesítéssel.",
+  "concept:environment:name": "A környezet",
+  "concept:environment:blurb": "Környezeti változókkal adj át beállításokat más programoknak, és értsd meg, mit örököl egy gyermekfolyamat."
 }

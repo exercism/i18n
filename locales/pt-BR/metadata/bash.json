@@ -373,5 +373,7 @@
   "concept:parameter-expansion:name": "Expansão de parâmetros",
   "concept:parameter-expansion:blurb": "Apare, substitua, fatie e forneça valores padrão para valores conforme o bash expande uma variável.",
   "exercise:museum-audit:name": "Auditoria de Museu",
-  "exercise:museum-audit:blurb": "Audite as exposições de um museu com substituição de comando e substituição de processo."
+  "exercise:museum-audit:blurb": "Audite as exposições de um museu com substituição de comando e substituição de processo.",
+  "concept:environment:name": "O ambiente",
+  "concept:environment:blurb": "Passe configurações para outros programas com variáveis de ambiente e entenda o que um processo filho herda."
 }

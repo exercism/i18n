@@ -376,5 +376,7 @@
   "concept:parameter-expansion:name": "Expansion des paramètres",
   "concept:parameter-expansion:blurb": "Rogner, remplacer, découper et fournir des valeurs par défaut lors de l'expansion d'une variable par bash.",
   "exercise:museum-audit:name": "Audit du musée",
-  "exercise:museum-audit:blurb": "Audite les expositions d'un musée avec la substitution de commande et la substitution de processus."
+  "exercise:museum-audit:blurb": "Audite les expositions d'un musée avec la substitution de commande et la substitution de processus.",
+  "concept:environment:name": "L'environnement",
+  "concept:environment:blurb": "Transmets des paramètres à d'autres programmes avec des variables d'environnement, et comprends ce dont hérite un processus enfant."
 }
