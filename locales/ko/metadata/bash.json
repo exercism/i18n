@@ -353,7 +353,7 @@
   "exercise:vehicle-purchase:blurb": "다음 차량 구매를 준비하면서 조건문에 대해 배워요.",
   "exercise:bird-watcher:blurb": "정원을 찾아오는 새를 세면서 루프에 대해 배워요.",
   "exercise:elyses-enchantments:blurb": "엘리스가 카드 마술을 연습하도록 도우면서 배열에 대해 배워요.",
-  "exercise:card-games:blurb": "엘리스가 카드 게임을 하는 것을 도우면서 배열을 합치고, 잘라 내고, 함수에 전달하는 방법 등 Bash 배열을 더 자세히 배워요.",
+  "exercise:card-games:blurb": "엘리스가 카드 게임을 하도록 도우면서 배열을 합치고, 나누고, 잘라 내고, 함수에 전달하는 방법 등 Bash 배열을 더 자세히 배워요.",
   "exercise:inventory-management:blurb": "작업장 재고를 관리하면서 Bash 연관 배열에 대해 배워요.",
   "exercise:cars-assemble:blurb": "자동차 조립 라인의 생산을 분석하면서 산술 연산에 대해 배워요.",
   "exercise:log-analyzer:blurb": "웹 서비스의 로그 파일을 조사하면서 파이프라인과 명령 목록에 대해 배워요.",

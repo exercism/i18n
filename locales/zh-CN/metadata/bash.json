@@ -353,7 +353,7 @@
   "exercise:vehicle-purchase:blurb": "在为下一次购车做准备的同时，了解条件语句。",
   "exercise:bird-watcher:blurb": "在数来你花园的鸟儿的同时，了解循环。",
   "exercise:elyses-enchantments:blurb": "在帮助 Elyse 练习纸牌魔术的同时，了解数组。",
-  "exercise:card-games:blurb": "在帮助 Elyse 玩纸牌游戏的同时，进一步了解 bash 数组：拼接、切片，以及把数组传给函数。",
+  "exercise:card-games:blurb": "在帮助 Elyse 玩纸牌游戏的同时，进一步了解 bash 数组：拼接、拆分、切片，以及把数组传给函数。",
   "exercise:inventory-management:blurb": "在管理工作坊库存的同时，了解 Bash 关联数组。",
   "exercise:cars-assemble:blurb": "在分析汽车装配线产量的同时，了解算术运算。",
   "exercise:log-analyzer:blurb": "在排查某个 Web 服务的日志文件时，了解管道和命令列表。",

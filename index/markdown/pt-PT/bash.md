@@ -642,9 +642,12 @@ This page is generated from [the index](../../json/pt-PT/bash.json) by `scripts/
 
 ### Card Games (Jogos de cartas)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
-- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/63/23/9d3da4afb68ef7a4a5b5868f0ccfe1fbf874.md)
+  - [`b805a52a2a`](../../../locales/pt-PT/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/80/52/1dc864d05527991ccb2cc3448c536a6bbdea.md)
+  - [`43f1916f9c`](../../../locales/pt-PT/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/c4/40/c142c6b46ebbb36075ed4a3d090fc6ca727a.md)
+  - [`c6b77a52c7`](../../../locales/pt-PT/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
 
 ### Cars Assemble (Montagem de automóveis)
 
@@ -812,8 +815,10 @@ This page is generated from [the index](../../json/pt-PT/bash.json) by `scripts/
 
 ### More about Arrays (Mais sobre arrays)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/pt-PT/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/pt-PT/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/pt-PT/content/cf/03/5b72995c68eb784dd858fc9e47258a1c1174.md)
+  - [`45f8a1105c`](../../../locales/pt-PT/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/pt-PT/content/c7/6f/5c0c77bba80fb293043698c2915979d87ce9.md)
+  - [`45f8a1105c`](../../../locales/pt-PT/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 
 ### Option Parsing with getopts (Análise de opções com getopts)
 

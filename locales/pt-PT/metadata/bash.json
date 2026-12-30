@@ -353,7 +353,7 @@
   "exercise:vehicle-purchase:blurb": "Aprende sobre condicionais enquanto te preparas para a tua próxima compra de um veículo.",
   "exercise:bird-watcher:blurb": "Aprende sobre ciclos enquanto contas os pássaros que visitam o teu jardim.",
   "exercise:elyses-enchantments:blurb": "Aprende sobre arrays enquanto ajudas a Elyse a praticar os truques de cartas dela.",
-  "exercise:card-games:blurb": "Aprende mais sobre arrays em bash (juntar, cortar e passar arrays a funções) enquanto ajudas a Elyse a jogar às cartas.",
+  "exercise:card-games:blurb": "Aprende mais sobre arrays em bash (juntar, dividir, fatiar e passar arrays a funções) enquanto ajudas a Elyse a jogar às cartas.",
   "exercise:inventory-management:blurb": "Aprende sobre arrays associativos em Bash enquanto geres o inventário de uma oficina.",
   "exercise:cars-assemble:blurb": "Aprende sobre aritmética enquanto analisas a produção de uma linha de montagem de automóveis.",
   "exercise:log-analyzer:blurb": "Aprende sobre pipelines e listas de comandos enquanto investigas o ficheiro de registo de um serviço web.",

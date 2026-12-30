@@ -356,7 +356,7 @@
   "exercise:vehicle-purchase:blurb": "Apprends les structures conditionnelles tout en préparant ton prochain achat de véhicule.",
   "exercise:bird-watcher:blurb": "Apprends les boucles tout en comptant les oiseaux qui visitent ton jardin.",
   "exercise:elyses-enchantments:blurb": "Apprends les tableaux tout en aidant Elyse à répéter ses tours de cartes.",
-  "exercise:card-games:blurb": "Approfondis les tableaux bash (leur concaténation, leur découpage et leur passage à des fonctions) tout en aidant Elyse à jouer aux cartes.",
+  "exercise:card-games:blurb": "Approfondis les tableaux bash (leur concaténation, leur fractionnement, leur découpage en tranches et leur passage à des fonctions) tout en aidant Elyse à jouer aux cartes.",
   "exercise:inventory-management:blurb": "Apprends les tableaux associatifs Bash tout en gérant l'inventaire d'un atelier.",
   "exercise:cars-assemble:blurb": "Apprends l'arithmétique tout en analysant la production d'une chaîne de montage automobile.",
   "exercise:log-analyzer:blurb": "Apprends les pipelines et les listes de commandes tout en enquêtant sur le fichier journal d'un service web.",

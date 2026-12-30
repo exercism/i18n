@@ -356,7 +356,7 @@
   "exercise:vehicle-purchase:blurb": "Ismerd meg az elágazásokat, miközben a következő járművásárlásodra készülsz.",
   "exercise:bird-watcher:blurb": "Ismerd meg a ciklusokat, miközben a kertedbe látogató madarakat számolod.",
   "exercise:elyses-enchantments:blurb": "Ismerd meg a tömböket, miközben segítesz Elyse-nek kártyatrükkjei gyakorlásában.",
-  "exercise:card-games:blurb": "Tanulj többet a bash tömbjeiről (összefűzés, szeletelés és tömbök átadása függvényeknek), miközben segítesz Elyse-nek kártyajátékokat játszani.",
+  "exercise:card-games:blurb": "Tanulj többet a bash tömbjeiről (összefűzés, szétválasztás, szeletelés és tömbök átadása függvényeknek), miközben segítesz Elyse-nek kártyajátékokat játszani.",
   "exercise:inventory-management:blurb": "Ismerd meg a bash asszociatív tömbjeit, miközben egy műhely leltárát kezeled.",
   "exercise:cars-assemble:blurb": "Ismerd meg az aritmetikát, miközben egy autó összeszerelő sor termelését elemzed.",
   "exercise:log-analyzer:blurb": "Ismerd meg a pipeline-okat és a parancslistákat, miközben egy webes szolgáltatás naplófájlját vizsgálod.",

@@ -353,7 +353,7 @@
   "exercise:vehicle-purchase:blurb": "在準備購買下一輛車的同時，學習條件判斷。",
   "exercise:bird-watcher:blurb": "在計算造訪花園的鳥兒數量時，學習迴圈。",
   "exercise:elyses-enchantments:blurb": "協助 Elyse 練習紙牌魔術的同時，學習陣列。",
-  "exercise:card-games:blurb": "協助 Elyse 玩紙牌遊戲的同時，進一步了解 bash 陣列：合併、切片，以及將陣列傳給函式。",
+  "exercise:card-games:blurb": "協助 Elyse 玩紙牌遊戲的同時，進一步了解 bash 陣列：合併、分割、切片，以及將陣列傳給函式。",
   "exercise:inventory-management:blurb": "管理工作坊庫存的同時，學習 Bash 關聯式陣列。",
   "exercise:cars-assemble:blurb": "分析汽車組裝線產量的同時，學習算術。",
   "exercise:log-analyzer:blurb": "調查網路服務日誌檔的同時，學習管線與指令清單。",
