@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "با داشتن اسم دانش‌آموزان همراه با پایه‌ای که در آن هستند، فهرستی برای مدرسه بسازید.",
   "exercise:grade-school:source": "یک جلسه‌ی برنامه‌نویسی دونفره با Phil Battos در gSchool",
   "exercise:isbn-verifier:blurb": "بررسی کنید که آیا رشته‌ی داده‌شده یک شماره‌ی معتبر ISBN-10 است یا نه.",
-  "exercise:isbn-verifier:source": "تبدیل یک رشته به عدد و مقداری پردازش ساده، با بهره‌گیری از یک مثال ملموس از دنیای واقعی.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "یک لیست پیوندی دوطرفه پیاده‌سازی کنید.",
   "exercise:linked-list:source": "موضوعی کلاسیک در علوم کامپیوتر",
   "exercise:luhn:blurb": "با داشتن یک عدد، مشخص کنید که آیا بر پایه‌ی فرمول Luhn معتبر است یا نه.",

@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "بمعلومية أسماء الطلاب والصف الذي يدرسون فيه، أنشئ قائمة بأسماء طلاب المدرسة.",
   "exercise:grade-school:source": "جلسة برمجة ثنائية مع Phil Battos في gSchool",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "نفّذ قائمة مترابطة مزدوجة.",
   "exercise:linked-list:source": "موضوع كلاسيكي في علوم الحاسوب",
   "exercise:luhn:blurb": "بمعطى عدد، حدّد ما إذا كان صالحًا وفق صيغة Luhn.",

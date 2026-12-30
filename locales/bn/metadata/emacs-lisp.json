@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "শিক্ষার্থীদের নাম ও তাদের শ্রেণি দিয়ে স্কুলের একটি তালিকা তৈরি করুন।",
   "exercise:grade-school:source": "gSchool-এ Phil Battos-এর সাথে একটি পেয়ারিং সেশন",
   "exercise:isbn-verifier:blurb": "প্রদত্ত স্ট্রিংটি একটি বৈধ ISBN-10 নম্বর কি না তা যাচাই করুন।",
-  "exercise:isbn-verifier:source": "একটি স্ট্রিংকে সংখ্যায় রূপান্তর এবং বাস্তব জগতের একটি পরিচিত উদাহরণ ব্যবহার করে কিছু মৌলিক প্রক্রিয়াকরণ।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "একটি ডাবলি লিংকড লিস্ট বাস্তবায়ন করুন।",
   "exercise:linked-list:source": "কম্পিউটার সায়েন্সের একটি চিরায়ত বিষয়",
   "exercise:luhn:blurb": "একটি সংখ্যা দেওয়া হলে Luhn ফর্মুলা অনুযায়ী তা বৈধ কি না, তা নির্ণয় করুন।",

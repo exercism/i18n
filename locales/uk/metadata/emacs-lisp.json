@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "За іменами учнів та класами, у яких вони навчаються, складіть список учнів школи.",
   "exercise:grade-school:source": "Сеанс парного програмування з Філом Баттосом у gSchool",
   "exercise:isbn-verifier:blurb": "Перевірте, чи поданий рядок тексту є коректним номером ISBN-10.",
-  "exercise:isbn-verifier:source": "Перетворення рядка тексту в число та деяке базове опрацювання на зрозумілому прикладі з реального життя.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "Реалізуйте двобічно звʼязаний список.",
   "exercise:linked-list:source": "Класична тема з інформатики",
   "exercise:luhn:blurb": "Дано число; визначте, чи воно чинне за формулою Луна.",

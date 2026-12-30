@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "Dados os nomes dos alunos e o ano que frequentam, cria um registo para a escola.",
   "exercise:grade-school:source": "Uma sessão de programação em par com Phil Battos na gSchool",
   "exercise:isbn-verifier:blurb": "Verifica se uma determinada string é um número ISBN-10 válido.",
-  "exercise:isbn-verifier:source": "Converter uma string num número e fazer algum processamento básico, recorrendo a um exemplo do mundo real com que te identificas.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "Implementa uma lista duplamente ligada.",
   "exercise:linked-list:source": "Tópico clássico da informática",
   "exercise:luhn:blurb": "Dado um número, determina se é válido de acordo com a fórmula de Luhn.",

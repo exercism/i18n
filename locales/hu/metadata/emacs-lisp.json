@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "A tanulók nevének és évfolyamának ismeretében készíts névsort az iskola számára.",
   "exercise:grade-school:source": "Egy páros programozási foglalkozás Phil Battos-szal a gSchool-ban",
   "exercise:isbn-verifier:blurb": "Ellenőrizd, hogy egy adott string érvényes ISBN-10 szám-e.",
-  "exercise:isbn-verifier:source": "Egy string számmá alakítása és némi alapvető feldolgozás egy hétköznapi, könnyen átérezhető példán keresztül.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "Valósíts meg egy kétszeresen láncolt listát.",
   "exercise:linked-list:source": "Klasszikus számítástudományi téma",
   "exercise:luhn:blurb": "Adott egy szám; állapítsd meg, hogy érvényes-e a Luhn-formula szerint.",

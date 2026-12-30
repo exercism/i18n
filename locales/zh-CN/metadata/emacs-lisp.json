@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "给定学生的姓名和所在年级，为学校创建一份学生名册。",
   "exercise:grade-school:source": "与 Phil Battos 在 gSchool 的一次结对编程",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "实现一个双向链表。",
   "exercise:linked-list:source": "经典的计算机科学主题",
   "exercise:luhn:blurb": "给定一个数字，判断它是否符合 Luhn 公式。",

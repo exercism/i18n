@@ -242,7 +242,7 @@
   "exercise:grade-school:blurb": "Erstelle aus den Namen der Schülerinnen und Schüler und ihrer Klassenstufe eine Liste für die Schule.",
   "exercise:grade-school:source": "Eine Pairing-Session mit Phil Battos bei gSchool",
   "exercise:isbn-verifier:blurb": "Prüfe, ob ein gegebener String eine gültige ISBN-10-Nummer ist.",
-  "exercise:isbn-verifier:source": "Umwandlung eines Strings in eine Zahl und etwas grundlegende Verarbeitung anhand eines anschaulichen Beispiels aus der realen Welt.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:linked-list:blurb": "Implementiere eine doppelt verkettete Liste.",
   "exercise:linked-list:source": "Klassisches Thema der Informatik",
   "exercise:luhn:blurb": "Bestimme für eine Zahl, ob sie nach der Luhn-Formel gültig ist.",
