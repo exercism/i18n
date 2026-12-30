@@ -713,7 +713,8 @@ This page is generated from [the index](../../json/es-419/x86-64-assembly.json) 
 
 ### Integers (Enteros)
 
-- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/es-419/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
+- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/es-419/content/12/95/9e445c01d4e8ed73fbdf262d7894ac26c253.md)
+  - [`1efba0c9ee`](../../../locales/es-419/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
 - `about.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/about.md)): [Latest](../../../locales/es-419/content/f8/ea/dc215a52ffab494fda83ed534a70449a1756.md)
 
 ### Interfacing with the C language: Primitive Types, Enums, Pointers and Arrays (Interfaz con el lenguaje C: tipos primitivos, enumeraciones, punteros y arrays)

@@ -713,7 +713,8 @@ This page is generated from [the index](../../json/ja/x86-64-assembly.json) by `
 
 ### Integers (整数)
 
-- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/ja/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
+- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/ja/content/12/95/9e445c01d4e8ed73fbdf262d7894ac26c253.md)
+  - [`1efba0c9ee`](../../../locales/ja/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
 - `about.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/about.md)): [Latest](../../../locales/ja/content/f8/ea/dc215a52ffab494fda83ed534a70449a1756.md)
 
 ### Interfacing with the C language: Primitive Types, Enums, Pointers and Arrays (C言語との連携：基本型、列挙型、ポインター、配列)

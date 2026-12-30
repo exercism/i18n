@@ -714,7 +714,8 @@ This page is generated from [the index](../../json/el/x86-64-assembly.json) by `
 
 ### Integers (Ακέραιοι)
 
-- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/el/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
+- `introduction.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/introduction.md)): [Latest](../../../locales/el/content/12/95/9e445c01d4e8ed73fbdf262d7894ac26c253.md)
+  - [`1efba0c9ee`](../../../locales/el/content/1e/fb/a0c9ee47a76c0d7dce902ba5539691104a9c.md)
 - `about.md` ([English](https://github.com/exercism/x86-64-assembly/blob/main/concepts/integers/about.md)): [Latest](../../../locales/el/content/f8/ea/dc215a52ffab494fda83ed534a70449a1756.md)
 
 ### Interfacing with the C language: Primitive Types, Enums, Pointers and Arrays (Διασύνδεση με τη γλώσσα C: πρωταρχικοί τύποι, απαριθμήσεις, δείκτες και πίνακες)

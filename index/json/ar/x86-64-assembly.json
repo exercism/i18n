@@ -177,7 +177,7 @@
     "concepts/floating-point-numbers/about.md": ["247c79125edb586d59ae78a689d9152804cb88f2"],
     "concepts/floating-point-numbers/introduction.md": ["545da8d318b8697cf5e463443d2274cd41cef132"],
     "concepts/integers/about.md": ["f8eadc215a52ffab494fda83ed534a70449a1756"],
-    "concepts/integers/introduction.md": ["1efba0c9ee47a76c0d7dce902ba5539691104a9c"],
+    "concepts/integers/introduction.md": ["12959e445c01d4e8ed73fbdf262d7894ac26c253","1efba0c9ee47a76c0d7dce902ba5539691104a9c"],
     "concepts/interfacing-with-c-structs/about.md": ["f6173323ec3096cd383c5232a85ecaa72c27fadb"],
     "concepts/interfacing-with-c-structs/introduction.md": ["47e27f26a12c295e5c398a82a90553c0872ea72c"],
     "concepts/interfacing-with-c-types/about.md": ["424baa2d495673294e88d016a1c1323220b9abed"],
