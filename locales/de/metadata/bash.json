@@ -375,5 +375,7 @@
   "exercise:museum-audit:name": "Museumsprüfung",
   "exercise:museum-audit:blurb": "Überprüfe die Ausstellungsstücke eines Museums mit Befehlsersetzung und Prozessersetzung.",
   "concept:environment:name": "Die Umgebung",
-  "concept:environment:blurb": "Übergib Einstellungen über Umgebungsvariablen an andere Programme und verstehe, was ein Kindprozess erbt."
+  "concept:environment:blurb": "Übergib Einstellungen über Umgebungsvariablen an andere Programme und verstehe, was ein Kindprozess erbt.",
+  "exercise:holiday-snaps:name": "Urlaubsfotos",
+  "exercise:holiday-snaps:blurb": "Räum die Namen deiner Urlaubsfotos mit Parametererweiterung auf."
 }

@@ -375,5 +375,7 @@
   "exercise:museum-audit:name": "박물관 점검",
   "exercise:museum-audit:blurb": "명령어 치환과 프로세스 치환으로 박물관의 전시물을 점검해요.",
   "concept:environment:name": "환경",
-  "concept:environment:blurb": "환경 변수로 다른 프로그램에 설정을 전달하고, 자식 프로세스가 무엇을 물려받는지 이해해요."
+  "concept:environment:blurb": "환경 변수로 다른 프로그램에 설정을 전달하고, 자식 프로세스가 무엇을 물려받는지 이해해요.",
+  "exercise:holiday-snaps:name": "휴가 사진",
+  "exercise:holiday-snaps:blurb": "매개변수 확장으로 휴가 사진의 이름을 정리해요."
 }

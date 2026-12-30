@@ -375,5 +375,7 @@
   "exercise:museum-audit:name": "Auditoria de Museu",
   "exercise:museum-audit:blurb": "Audite as exposições de um museu com substituição de comando e substituição de processo.",
   "concept:environment:name": "O ambiente",
-  "concept:environment:blurb": "Passe configurações para outros programas com variáveis de ambiente e entenda o que um processo filho herda."
+  "concept:environment:blurb": "Passe configurações para outros programas com variáveis de ambiente e entenda o que um processo filho herda.",
+  "exercise:holiday-snaps:name": "Fotos de Férias",
+  "exercise:holiday-snaps:blurb": "Organize os nomes das suas fotos de férias com expansão de parâmetros."
 }

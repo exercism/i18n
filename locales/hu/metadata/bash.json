@@ -378,5 +378,7 @@
   "exercise:museum-audit:name": "Múzeumi audit",
   "exercise:museum-audit:blurb": "Ellenőrizd egy múzeum kiállításait parancshelyettesítéssel és folyamathelyettesítéssel.",
   "concept:environment:name": "A környezet",
-  "concept:environment:blurb": "Környezeti változókkal adj át beállításokat más programoknak, és értsd meg, mit örököl egy gyermekfolyamat."
+  "concept:environment:blurb": "Környezeti változókkal adj át beállításokat más programoknak, és értsd meg, mit örököl egy gyermekfolyamat.",
+  "exercise:holiday-snaps:name": "Nyaralós fotók",
+  "exercise:holiday-snaps:blurb": "Tedd rendbe a nyaralós fotóid nevét paraméterbővítéssel."
 }

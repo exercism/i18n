@@ -375,5 +375,7 @@
   "exercise:museum-audit:name": "博物館の監査",
   "exercise:museum-audit:blurb": "コマンド置換とプロセス置換を使って、博物館の展示物を監査します。",
   "concept:environment:name": "環境",
-  "concept:environment:blurb": "環境変数を使ってほかのプログラムに設定を渡し、子プロセスが何を引き継ぐのかを理解しましょう。"
+  "concept:environment:blurb": "環境変数を使ってほかのプログラムに設定を渡し、子プロセスが何を引き継ぐのかを理解しましょう。",
+  "exercise:holiday-snaps:name": "休日のスナップ写真",
+  "exercise:holiday-snaps:blurb": "パラメーター展開を使って、休日の写真の名前を整理しましょう。"
 }

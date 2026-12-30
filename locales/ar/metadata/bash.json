@@ -375,5 +375,7 @@
   "exercise:museum-audit:name": "تدقيق المتحف",
   "exercise:museum-audit:blurb": "دقّق في معروضات متحف باستخدام استبدال الأوامر واستبدال العمليات.",
   "concept:environment:name": "البيئة",
-  "concept:environment:blurb": "مرّر الإعدادات إلى البرامج الأخرى عبر متغيرات البيئة، وافهم ما ترثه العملية الابنة."
+  "concept:environment:blurb": "مرّر الإعدادات إلى البرامج الأخرى عبر متغيرات البيئة، وافهم ما ترثه العملية الابنة.",
+  "exercise:holiday-snaps:name": "لقطات العطلة",
+  "exercise:holiday-snaps:blurb": "رتّب أسماء صور عطلتك باستخدام توسيع المعاملات."
 }

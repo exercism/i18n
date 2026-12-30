@@ -642,12 +642,12 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### Card Games (Juegos de cartas)
 
-- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
-  - [`63239d3da4`](../../../locales/es-ES/content/63/23/9d3da4afb68ef7a4a5b5868f0ccfe1fbf874.md)
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
-  - [`80521dc864`](../../../locales/es-ES/content/80/52/1dc864d05527991ccb2cc3448c536a6bbdea.md)
-- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/es-ES/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
-  - [`c440c142c6`](../../../locales/es-ES/content/c4/40/c142c6b46ebbb36075ed4a3d090fc6ca727a.md)
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/63/23/9d3da4afb68ef7a4a5b5868f0ccfe1fbf874.md)
+  - [`b805a52a2a`](../../../locales/es-ES/content/b8/05/a52a2a3aa985fbc4efcf4b0726ed8011ea37.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/80/52/1dc864d05527991ccb2cc3448c536a6bbdea.md)
+  - [`43f1916f9c`](../../../locales/es-ES/content/43/f1/916f9caa6da1a6522755f837e30c783c078d.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/es-ES/content/c4/40/c142c6b46ebbb36075ed4a3d090fc6ca727a.md)
+  - [`c6b77a52c7`](../../../locales/es-ES/content/c6/b7/7a52c75feb3a3ef62ed466787daa26753386.md)
 
 ### Cars Assemble (Montaje de coches)
 
@@ -672,6 +672,12 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/4d/90/97d870c1ad1cb86e1d3af5fa73ce0db3b9f4.md)
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/0f/e6/a7d532657ec16199f565e162dbeafd6e5272.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/ghost-gobble-arcade-game/.docs/hints.md)): [Latest](../../../locales/es-ES/content/37/f7/e4cc2af0fc1a81a6163b9398502230829523.md)
+
+### Holiday Snaps (Fotos de vacaciones)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/holiday-snaps/.docs/instructions.md)): [Latest](../../../locales/es-ES/content/f3/e0/d4d511ecbab7046fac382f075c1185be8887.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/holiday-snaps/.docs/introduction.md)): [Latest](../../../locales/es-ES/content/7e/c8/ad3db7f5ac93b7df28fcf22dd83961dc46ff.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/holiday-snaps/.docs/hints.md)): [Latest](../../../locales/es-ES/content/6f/62/5b06196dbebc4b806cd47d516fe6913bc02b.md)
 
 ### Inventory Management (Gestión de inventario)
 
@@ -815,10 +821,10 @@ This page is generated from [the index](../../json/es-ES/bash.json) by `scripts/
 
 ### More about Arrays (Más sobre los arrays)
 
-- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/es-ES/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
-  - [`cf035b7299`](../../../locales/es-ES/content/cf/03/5b72995c68eb784dd858fc9e47258a1c1174.md)
-- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/es-ES/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
-  - [`c76f5c0c77`](../../../locales/es-ES/content/c7/6f/5c0c77bba80fb293043698c2915979d87ce9.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/introduction.md)): [Latest](../../../locales/es-ES/content/cf/03/5b72995c68eb784dd858fc9e47258a1c1174.md)
+  - [`45f8a1105c`](../../../locales/es-ES/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/more-arrays/about.md)): [Latest](../../../locales/es-ES/content/c7/6f/5c0c77bba80fb293043698c2915979d87ce9.md)
+  - [`45f8a1105c`](../../../locales/es-ES/content/45/f8/a1105c3c18c5bcb241cde7a3251841dcaec8.md)
 
 ### Option Parsing with getopts (Análisis de opciones con getopts)
 
