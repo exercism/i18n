@@ -377,5 +377,7 @@
   "concept:environment:name": "環境",
   "concept:environment:blurb": "環境変数を使ってほかのプログラムに設定を渡し、子プロセスが何を引き継ぐのかを理解しましょう。",
   "exercise:holiday-snaps:name": "休日のスナップ写真",
-  "exercise:holiday-snaps:blurb": "パラメーター展開を使って、休日の写真の名前を整理しましょう。"
+  "exercise:holiday-snaps:blurb": "パラメーター展開を使って、休日の写真の名前を整理しましょう。",
+  "exercise:stage-manager:name": "舞台監督",
+  "exercise:stage-manager:blurb": "各コマンドが受け取る環境変数を制御して、劇場のスタッフを動かします。"
 }

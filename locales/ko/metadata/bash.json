@@ -377,5 +377,7 @@
   "concept:environment:name": "환경",
   "concept:environment:blurb": "환경 변수로 다른 프로그램에 설정을 전달하고, 자식 프로세스가 무엇을 물려받는지 이해해요.",
   "exercise:holiday-snaps:name": "휴가 사진",
-  "exercise:holiday-snaps:blurb": "매개변수 확장으로 휴가 사진의 이름을 정리해요."
+  "exercise:holiday-snaps:blurb": "매개변수 확장으로 휴가 사진의 이름을 정리해요.",
+  "exercise:stage-manager:name": "무대 감독",
+  "exercise:stage-manager:blurb": "각 명령이 받을 환경 변수를 제어해 극장의 스태프를 운영해요."
 }

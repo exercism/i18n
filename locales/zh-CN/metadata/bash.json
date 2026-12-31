@@ -377,5 +377,7 @@
   "concept:environment:name": "环境",
   "concept:environment:blurb": "通过环境变量把设置传递给其他程序，并理解子进程会继承哪些内容。",
   "exercise:holiday-snaps:name": "假期快照",
-  "exercise:holiday-snaps:blurb": "用参数展开整理你假期照片的文件名。"
+  "exercise:holiday-snaps:blurb": "用参数展开整理你假期照片的文件名。",
+  "exercise:stage-manager:name": "舞台监督",
+  "exercise:stage-manager:blurb": "通过控制每条命令接收哪些环境变量，来管理剧院的演出团队。"
 }

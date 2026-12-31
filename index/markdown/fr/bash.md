@@ -737,6 +737,12 @@ This page is generated from [the index](../../json/fr/bash.json) by `scripts/bui
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/introduction.md)): [Latest](../../../locales/fr/content/b9/00/c0c09596c6a0014079d8770044e8eecfce39.md)
 - `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/shopping/.docs/hints.md)): [Latest](../../../locales/fr/content/e5/96/8df315a9d3dd80a0ac348526350d382e8582.md)
 
+### Stage Manager (Régisseur de scène)
+
+- `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/stage-manager/.docs/instructions.md)): [Latest](../../../locales/fr/content/53/be/ef4122ea3be6218ab9b2519a2fb1b56b144a.md)
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/stage-manager/.docs/introduction.md)): [Latest](../../../locales/fr/content/c1/62/c67dcff625381f91706e7c640646ca58d1e5.md)
+- `hints.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/stage-manager/.docs/hints.md)): [Latest](../../../locales/fr/content/fa/ad/1a16cd0e827a3175277a7c898c3a9ce52fbc.md)
+
 ### Vehicle Purchase (Achat de véhicule)
 
 - `instructions.md` ([English](https://github.com/exercism/bash/blob/main/exercises/concept/vehicle-purchase/.docs/instructions.md)): [Latest](../../../locales/fr/content/80/a7/0050b0f4719997b36b9b6b1e1c2f9ffffa10.md)

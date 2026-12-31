@@ -377,5 +377,7 @@
   "concept:environment:name": "L'ambiente",
   "concept:environment:blurb": "Passa impostazioni ad altri programmi con le variabili d'ambiente e scopri cosa eredita un processo figlio.",
   "exercise:holiday-snaps:name": "Scatti delle vacanze",
-  "exercise:holiday-snaps:blurb": "Riordina i nomi delle foto delle vacanze con l'espansione dei parametri."
+  "exercise:holiday-snaps:blurb": "Riordina i nomi delle foto delle vacanze con l'espansione dei parametri.",
+  "exercise:stage-manager:name": "Direttore di scena",
+  "exercise:stage-manager:blurb": "Gestisci il personale di scena di un teatro controllando quali variabili d'ambiente riceve ogni comando."
 }

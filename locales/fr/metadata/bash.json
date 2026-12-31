@@ -380,5 +380,7 @@
   "concept:environment:name": "L'environnement",
   "concept:environment:blurb": "Transmets des paramètres à d'autres programmes avec des variables d'environnement, et comprends ce dont hérite un processus enfant.",
   "exercise:holiday-snaps:name": "Photos de vacances",
-  "exercise:holiday-snaps:blurb": "Remets de l'ordre dans les noms de tes photos de vacances grâce à l'expansion de paramètres."
+  "exercise:holiday-snaps:blurb": "Remets de l'ordre dans les noms de tes photos de vacances grâce à l'expansion de paramètres.",
+  "exercise:stage-manager:name": "Régisseur de scène",
+  "exercise:stage-manager:blurb": "Dirige l'équipe d'un théâtre en contrôlant les variables d'environnement que reçoit chaque commande."
 }

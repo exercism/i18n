@@ -377,5 +377,7 @@
   "concept:environment:name": "Die Umgebung",
   "concept:environment:blurb": "Übergib Einstellungen über Umgebungsvariablen an andere Programme und verstehe, was ein Kindprozess erbt.",
   "exercise:holiday-snaps:name": "Urlaubsfotos",
-  "exercise:holiday-snaps:blurb": "Räum die Namen deiner Urlaubsfotos mit Parametererweiterung auf."
+  "exercise:holiday-snaps:blurb": "Räum die Namen deiner Urlaubsfotos mit Parametererweiterung auf.",
+  "exercise:stage-manager:name": "Bühnenmanager",
+  "exercise:stage-manager:blurb": "Steuere die Crew eines Theaters, indem du festlegst, welche Umgebungsvariablen jeder Befehl erhält."
 }

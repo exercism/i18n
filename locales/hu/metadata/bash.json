@@ -380,5 +380,7 @@
   "concept:environment:name": "A környezet",
   "concept:environment:blurb": "Környezeti változókkal adj át beállításokat más programoknak, és értsd meg, mit örököl egy gyermekfolyamat.",
   "exercise:holiday-snaps:name": "Nyaralós fotók",
-  "exercise:holiday-snaps:blurb": "Tedd rendbe a nyaralós fotóid nevét paraméterbővítéssel."
+  "exercise:holiday-snaps:blurb": "Tedd rendbe a nyaralós fotóid nevét paraméterbővítéssel.",
+  "exercise:stage-manager:name": "Színpadmester",
+  "exercise:stage-manager:blurb": "Vezess egy színház stábját azzal, hogy meghatározod, melyik parancs milyen környezeti változókat kap."
 }

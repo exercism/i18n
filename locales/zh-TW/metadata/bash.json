@@ -377,5 +377,7 @@
   "concept:environment:name": "環境",
   "concept:environment:blurb": "使用環境變數將設定傳遞給其他程式，並了解子行程會繼承哪些設定。",
   "exercise:holiday-snaps:name": "假期快照",
-  "exercise:holiday-snaps:blurb": "用參數展開整理你假期照片的檔名。"
+  "exercise:holiday-snaps:blurb": "用參數展開整理你假期照片的檔名。",
+  "exercise:stage-manager:name": "舞台監督",
+  "exercise:stage-manager:blurb": "透過控制每個指令會接收到哪些環境變數，來調度劇場的工作團隊。"
 }

@@ -377,5 +377,7 @@
   "concept:environment:name": "محیط",
   "concept:environment:blurb": "تنظیمات را با متغیرهای محیطی به برنامه‌های دیگر منتقل کنید و بفهمید که فرایند فرزند چه چیزی را به ارث می‌برد.",
   "exercise:holiday-snaps:name": "عکس‌های تعطیلات",
-  "exercise:holiday-snaps:blurb": "اسم عکس‌های تعطیلاتتان را با «بسط پارامتر» مرتب کنید."
+  "exercise:holiday-snaps:blurb": "اسم عکس‌های تعطیلاتتان را با «بسط پارامتر» مرتب کنید.",
+  "exercise:stage-manager:name": "مدیر صحنه",
+  "exercise:stage-manager:blurb": "گروه یک تئاتر را با کنترل این‌که هر دستور کدام متغیرهای محیطی را دریافت می‌کند، اداره کنید."
 }
