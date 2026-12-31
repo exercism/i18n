@@ -246,7 +246,7 @@
   "exercise:series:blurb": "Gib für einen String aus Ziffern alle zusammenhängenden Teilstrings der Länge `n` aus.",
   "exercise:series:source": "Eine Teilmenge von Problem 8 bei Project Euler",
   "exercise:isbn-verifier:blurb": "Prüfe, ob ein gegebener String eine gültige ISBN-10-Nummer ist.",
-  "exercise:isbn-verifier:source": "Umwandlung eines Strings in eine Zahl und etwas grundlegende Verarbeitung anhand eines anschaulichen Beispiels aus der realen Welt.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "Bestimme anhand eines Diagramms, welche Pflanzen jedes Kind in der Kindergartengruppe betreut.",
   "exercise:kindergarten-garden:source": "Übung des JumpstartLab-Teams für Studierende der Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "Erstelle eine Implementierung der Atbash-Chiffre, eines alten Verschlüsselungssystems aus dem Nahen Osten.",

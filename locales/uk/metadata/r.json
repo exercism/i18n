@@ -246,7 +246,7 @@
   "exercise:series:blurb": "Дано рядок тексту (англ. string) з цифр, виведіть усі суміжні підрядки довжиною `n` у ньому.",
   "exercise:series:source": "Підмножина задачі 8 з Project Euler",
   "exercise:isbn-verifier:blurb": "Перевірте, чи поданий рядок тексту є коректним номером ISBN-10.",
-  "exercise:isbn-verifier:source": "Перетворення рядка тексту в число та деяке базове опрацювання на зрозумілому прикладі з реального життя.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "За поданою схемою визначте, за які рослини відповідає кожна дитина в групі дитячого садка.",
   "exercise:kindergarten-garden:source": "Вправа від команди JumpstartLab для студентів The Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "Створіть реалізацію шифру Атбаш, стародавньої системи шифрування, створеної на Близькому Сході.",

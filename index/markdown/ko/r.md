@@ -577,7 +577,8 @@ This page is generated from [the index](../../json/ko/r.json) by `scripts/build-
   - [`67d2517608`](../../../locales/ko/content/67/d2/5176087790a32827ec3e25079726f03275fd.md)
 - `introduction.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/mixed-juices/.docs/introduction.md)): [Latest](../../../locales/ko/content/43/05/43cde309735a688c8455252d7e90c7d34214.md)
   - [`738a83b798`](../../../locales/ko/content/73/8a/83b798a6c0339db2ae6d552a497ae7637a4d.md)
-- `hints.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/mixed-juices/.docs/hints.md)): [Latest](../../../locales/ko/content/a7/d1/96dd2a683078a12de3a9735eb1dc20ac1a3d.md)
+- `hints.md` ([English](https://github.com/exercism/r/blob/main/exercises/concept/mixed-juices/.docs/hints.md)): [Latest](../../../locales/ko/content/89/78/95cbfe0ae2da1ae16a0cec163d304c15d85a.md)
+  - [`a7d196dd2a`](../../../locales/ko/content/a7/d1/96dd2a683078a12de3a9735eb1dc20ac1a3d.md)
 
 ### Name Badges (이름표)
 

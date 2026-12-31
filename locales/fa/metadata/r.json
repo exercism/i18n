@@ -246,7 +246,7 @@
   "exercise:series:blurb": "اگر رشته‌ای از رقم‌ها داده شود، همه‌ی زیررشته‌های به‌هم‌پیوسته با طول `n` را در آن رشته خروجی بدهید.",
   "exercise:series:source": "زیرمجموعه‌ای از مسئله‌ی ۸ در Project Euler",
   "exercise:isbn-verifier:blurb": "بررسی کنید که آیا رشته‌ی داده‌شده یک شماره‌ی معتبر ISBN-10 است یا نه.",
-  "exercise:isbn-verifier:source": "تبدیل یک رشته به عدد و مقداری پردازش ساده، با بهره‌گیری از یک مثال ملموس از دنیای واقعی.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "با داشتن یک نمودار، مشخص کنید که هر کودک در کلاس کودکستان مسئول کدام گیاهان است.",
   "exercise:kindergarten-garden:source": "تمرینی از تیم JumpstartLab برای دانشجویان The Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "پیاده‌سازی‌ای از رمز آتباش، یک سامانه‌ی رمزنگاری باستانی که در خاورمیانه ساخته شد، بسازید.",

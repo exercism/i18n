@@ -246,7 +246,7 @@
   "exercise:series:blurb": "সংখ্যার একটি স্ট্রিং দেওয়া থাকলে সেই স্ট্রিংয়ের ভেতরে `n` দৈর্ঘ্যের সব সংলগ্ন সাবস্ট্রিং আউটপুট দিন।",
   "exercise:series:source": "Project Euler-এর Problem 8-এর একটি উপসেট।",
   "exercise:isbn-verifier:blurb": "প্রদত্ত স্ট্রিংটি একটি বৈধ ISBN-10 নম্বর কি না তা যাচাই করুন।",
-  "exercise:isbn-verifier:source": "একটি স্ট্রিংকে সংখ্যায় রূপান্তর এবং বাস্তব জগতের একটি পরিচিত উদাহরণ ব্যবহার করে কিছু মৌলিক প্রক্রিয়াকরণ।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "একটি ডায়াগ্রাম দেওয়া থাকলে, কিংডারগার্টেন ক্লাসের প্রতিটি শিশু কোন কোন গাছের দায়িত্বে আছে তা নির্ধারণ করুন।",
   "exercise:kindergarten-garden:source": "The Turing School of Software and Design-এর শিক্ষার্থীদের জন্য JumpstartLab দলের তৈরি অনুশীলনী।",
   "exercise:atbash-cipher:blurb": "মধ্যপ্রাচ্যে তৈরি প্রাচীন এনক্রিপশন ব্যবস্থা অ্যাটবাশ সাইফারের একটি ইমপ্লিমেন্টেশন তৈরি করুন।",

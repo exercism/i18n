@@ -246,7 +246,7 @@
   "exercise:series:blurb": "Dada uma string de dígitos, retorne todas as substrings contíguas de comprimento `n` nessa string.",
   "exercise:series:source": "Um subconjunto do Problema 8 do Project Euler",
   "exercise:isbn-verifier:blurb": "Verifique se uma string é um número ISBN-10 válido.",
-  "exercise:isbn-verifier:source": "Converter uma string em um número e fazer um processamento básico com um exemplo do mundo real fácil de entender.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "Dado um diagrama, determine de quais plantas cada criança da turma do jardim de infância é responsável.",
   "exercise:kindergarten-garden:source": "Exercício da equipe JumpstartLab para estudantes da Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "Crie uma implementação da cifra Atbash, um antigo sistema de criptografia criado no Oriente Médio.",

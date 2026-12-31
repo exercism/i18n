@@ -248,7 +248,7 @@
   "exercise:series:blurb": "À partir d'une _string_ de chiffres, renvoie toutes les sous-chaînes contiguës de longueur `n` qu'elle contient.",
   "exercise:series:source": "Un sous-ensemble du problème 8 de Project Euler",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "À partir d'un diagramme, déterminer quelles plantes chaque enfant de la classe de maternelle doit entretenir.",
   "exercise:kindergarten-garden:source": "Exercice proposé par l'équipe JumpstartLab pour les étudiants de The Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "Crée une implémentation du chiffrement Atbash, un ancien système de chiffrement créé au Moyen-Orient.",

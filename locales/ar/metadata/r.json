@@ -246,7 +246,7 @@
   "exercise:series:blurb": "بمعلومية سلسلة نصية من الأرقام، أخرج جميع السلاسل النصية الفرعية المتلاصقة ذات الطول `n` في تلك السلسلة النصية.",
   "exercise:series:source": "مجموعة فرعية من المسألة 8 في Project Euler",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "بمعلومية مخطط، حدّد النباتات التي يكون كل طفل في صف الروضة مسؤولًا عنها.",
   "exercise:kindergarten-garden:source": "تمرين من فريق JumpstartLab لطلاب The Turing School of Software and Design.",
   "exercise:atbash-cipher:blurb": "أنشئ تطبيقًا لشفرة أتبش، وهي نظام تشفير قديم نشأ في الشرق الأوسط.",

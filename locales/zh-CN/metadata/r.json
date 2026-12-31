@@ -246,7 +246,7 @@
   "exercise:series:blurb": "给定一个由数字组成的字符串，输出其中所有长度为`n`的连续子串。",
   "exercise:series:source": "Project Euler 第 8 题的一个子集",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "给定一张示意图，判断幼儿园班级里的每个孩子负责哪些植物。",
   "exercise:kindergarten-garden:source": "由 JumpstartLab 团队为 The Turing School of Software and Design 的学生编写的练习。",
   "exercise:atbash-cipher:blurb": "实现埃特巴什密码，这是一种源自中东的古老加密系统。",

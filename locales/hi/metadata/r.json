@@ -246,7 +246,7 @@
   "exercise:series:blurb": "अंकों की एक स्ट्रिंग दी गई है; उसमें लंबाई `n` वाले सभी क्रमागत सबस्ट्रिंग आउटपुट कीजिए।",
   "exercise:series:source": "Project Euler पर Problem 8 का एक उपसमूह",
   "exercise:isbn-verifier:blurb": "जाँचिए कि दी गई स्ट्रिंग एक मान्य ISBN-10 संख्या है या नहीं।",
-  "exercise:isbn-verifier:source": "एक स्ट्रिंग को संख्या में बदलना और जाने-पहचाने वास्तविक दुनिया के उदाहरण का उपयोग करके कुछ बुनियादी प्रोसेसिंग।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:kindergarten-garden:blurb": "एक आरेख दिया गया हो, तो पता कीजिए कि किंडरगार्टन कक्षा का हर बच्चा किन पौधों के लिए ज़िम्मेदार है।",
   "exercise:kindergarten-garden:source": "JumpstartLab टीम द्वारा The Turing School of Software and Design के छात्रों के लिए बनाया गया अभ्यास।",
   "exercise:atbash-cipher:blurb": "Atbash सिफर का कार्यान्वयन बनाइए। यह मध्य पूर्व में बनी एक प्राचीन एन्क्रिप्शन प्रणाली है।",
