@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Filtrado",
   "exercise:strain:blurb": "Implementa las operaciones `keep` y `discard` sobre colecciones.",
-  "exercise:strain:source": "Conversación con James Edward Gray II"
+  "exercise:strain:source": "Conversación con James Edward Gray II",
+  "exercise:two-bucket:name": "Dos baldes",
+  "exercise:two-bucket:blurb": "Dados dos baldes de distinto tamaño, demuestra cómo medir una cantidad exacta de litros.",
+  "exercise:two-bucket:source": "Problema del vertido de agua"
 }

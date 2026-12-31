@@ -378,6 +378,10 @@ This page is generated from [the index](../../json/hu/futhark.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/twelve-days/.docs/instructions.md)): [Latest](../../../locales/hu/content/83/bb/6e1926b68a987d8c4d600996261f49281067.md)
 
+### Two Bucket (Két vödör)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/two-bucket/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/d7/79aa9225cde761d6e21a3b8cae231d24e087.md)
+
 ### Two-Fer
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/two-fer/.docs/instructions.md)): [Latest](../../../locales/hu/content/ad/c5/3487981faa7797e5099ff92acffd3df180be.md)

@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Στράγγισμα",
   "exercise:strain:blurb": "Υλοποίησε τις λειτουργίες `keep` και `discard` πάνω σε συλλογές.",
-  "exercise:strain:source": "Συζήτηση με τον James Edward Gray II"
+  "exercise:strain:source": "Συζήτηση με τον James Edward Gray II",
+  "exercise:two-bucket:name": "Δύο κουβάδες",
+  "exercise:two-bucket:blurb": "Με δεδομένους δύο κουβάδες διαφορετικού μεγέθους, δείξε πώς να μετρήσεις μια ακριβή ποσότητα λίτρων.",
+  "exercise:two-bucket:source": "Πρόβλημα έκχυσης νερού"
 }

@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "छनाई",
   "exercise:strain:blurb": "कलेक्शन पर `keep` और `discard` ऑपरेशन लागू कीजिए।",
-  "exercise:strain:source": "James Edward Gray II के साथ बातचीत"
+  "exercise:strain:source": "James Edward Gray II के साथ बातचीत",
+  "exercise:two-bucket:name": "दो बाल्टियाँ",
+  "exercise:two-bucket:blurb": "अलग-अलग आकार की दो बाल्टियाँ दी गई हैं। दिखाइए कि लीटर की एक ठीक संख्या कैसे मापी जाए।",
+  "exercise:two-bucket:source": "पानी डालने की समस्या"
 }

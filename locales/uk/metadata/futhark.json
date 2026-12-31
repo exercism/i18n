@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Відбір",
   "exercise:strain:blurb": "Реалізуйте операції `keep` і `discard` над колекціями.",
-  "exercise:strain:source": "Розмова з James Edward Gray II"
+  "exercise:strain:source": "Розмова з James Edward Gray II",
+  "exercise:two-bucket:name": "Два відра",
+  "exercise:two-bucket:blurb": "Маючи два відра різного розміру, покажіть, як відміряти точну кількість літрів.",
+  "exercise:two-bucket:source": "Задача про переливання води"
 }

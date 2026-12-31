@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "選別",
   "exercise:strain:blurb": "コレクションに対する`keep`と`discard`の操作を実装します。",
-  "exercise:strain:source": "James Edward Gray IIとの会話"
+  "exercise:strain:source": "James Edward Gray IIとの会話",
+  "exercise:two-bucket:name": "2つのバケツ",
+  "exercise:two-bucket:blurb": "大きさの異なる2つのバケツを使い、決まった量の水を正確に量る方法を示します。",
+  "exercise:two-bucket:source": "水差し問題"
 }

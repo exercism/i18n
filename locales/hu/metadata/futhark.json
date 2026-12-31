@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Szűrés",
   "exercise:strain:blurb": "Valósítsd meg a `keep` és `discard` műveletet a kollekciókon.",
-  "exercise:strain:source": "Beszélgetés James Edward Gray II-vel"
+  "exercise:strain:source": "Beszélgetés James Edward Gray II-vel",
+  "exercise:two-bucket:name": "Két vödör",
+  "exercise:two-bucket:blurb": "Adott két különböző méretű vödör, mutasd meg, hogyan mérhetsz ki pontosan egy adott számú litert.",
+  "exercise:two-bucket:source": "Water Pouring Problem"
 }

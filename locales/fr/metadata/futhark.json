@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Filtrage",
   "exercise:strain:blurb": "Implémente les opérations `keep` et `discard` sur les collections.",
-  "exercise:strain:source": "Conversation avec James Edward Gray II"
+  "exercise:strain:source": "Conversation avec James Edward Gray II",
+  "exercise:two-bucket:name": "Deux seaux",
+  "exercise:two-bucket:blurb": "Étant donné deux seaux de tailles différentes, montre comment mesurer une quantité exacte de litres.",
+  "exercise:two-bucket:source": "Problème de transvasement d'eau"
 }

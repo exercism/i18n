@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "Strain",
   "exercise:strain:blurb": "Implementa le operazioni `keep` e `discard` sulle collezioni.",
-  "exercise:strain:source": "Conversazione con James Edward Gray II"
+  "exercise:strain:source": "Conversazione con James Edward Gray II",
+  "exercise:two-bucket:name": "Due secchi",
+  "exercise:two-bucket:blurb": "Dati due secchi di dimensioni diverse, dimostra come misurare un numero esatto di litri.",
+  "exercise:two-bucket:source": "Il problema del travaso dell'acqua"
 }

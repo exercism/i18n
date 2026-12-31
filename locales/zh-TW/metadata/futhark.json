@@ -269,5 +269,8 @@
   "exercise:resistor-color-tolerance:source": "@meatball133",
   "exercise:strain:name": "篩選",
   "exercise:strain:blurb": "在集合上實作`keep`和`discard`操作。",
-  "exercise:strain:source": "與 James Edward Gray II 的對話"
+  "exercise:strain:source": "與 James Edward Gray II 的對話",
+  "exercise:two-bucket:name": "兩個水桶",
+  "exercise:two-bucket:blurb": "給定兩個大小不同的水桶，示範如何量出確切公升數的水。",
+  "exercise:two-bucket:source": "倒水問題"
 }
