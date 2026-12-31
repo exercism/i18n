@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Számítsd ki a Pascal-háromszöget egy adott számú sorig.",
   "exercise:pascals-triangle:source": "Pascal's Triangle a Wolfram Math World oldalon",
   "exercise:parallel-letter-frequency:name": "Párhuzamos betűgyakoriság",
-  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással."
+  "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással.",
+  "exercise:word-search:name": "Szókereső",
+  "exercise:word-search:blurb": "Készíts egy programot, amely megold egy szókereső rejtvényt."
 }

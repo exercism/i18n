@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Berechne das Pascalsche Dreieck bis zu einer gegebenen Anzahl von Zeilen.",
   "exercise:pascals-triangle:source": "Pascal's Triangle bei Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Parallele Buchstabenhäufigkeit",
-  "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung."
+  "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung.",
+  "exercise:word-search:name": "Wortsuche",
+  "exercise:word-search:blurb": "Schreibe ein Programm, das ein Wortsuchrätsel löst."
 }

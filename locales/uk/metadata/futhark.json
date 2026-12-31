@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Обчисліть трикутник Паскаля до заданої кількості рядків.",
   "exercise:pascals-triangle:source": "Трикутник Паскаля на Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Паралельний підрахунок частоти літер",
-  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення."
+  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення.",
+  "exercise:word-search:name": "Пошук слів",
+  "exercise:word-search:blurb": "Створіть програму, яка розвʼязує головоломку з пошуку слів."
 }

@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "مثلث خیام را تا تعداد مشخصی سطر محاسبه کنید.",
   "exercise:pascals-triangle:source": "مثلث خیام در Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "فراوانی موازی حروف",
-  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید."
+  "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید.",
+  "exercise:word-search:name": "جست‌وجوی کلمه",
+  "exercise:word-search:blurb": "برنامه‌ای بسازید که یک پازل جست‌وجوی کلمه را حل کند."
 }

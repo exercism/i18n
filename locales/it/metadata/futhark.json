@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Calcola il triangolo di Tartaglia fino a un numero di righe dato.",
   "exercise:pascals-triangle:source": "Pascal's Triangle su Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Frequenza delle lettere in parallelo",
-  "exercise:parallel-letter-frequency:blurb": "Conta la frequenza delle lettere nei testi usando il calcolo parallelo."
+  "exercise:parallel-letter-frequency:blurb": "Conta la frequenza delle lettere nei testi usando il calcolo parallelo.",
+  "exercise:word-search:name": "Ricerca di parole",
+  "exercise:word-search:blurb": "Crea un programma che risolva un puzzle di ricerca di parole."
 }

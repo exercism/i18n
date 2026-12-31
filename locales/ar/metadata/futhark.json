@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "احسب مثلث باسكال حتى عدد معطى من الصفوف.",
   "exercise:pascals-triangle:source": "مثلث باسكال في Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "تكرار الحروف بالتوازي",
-  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية."
+  "exercise:parallel-letter-frequency:blurb": "احسب تكرار الحروف في النصوص باستخدام الحوسبة المتوازية.",
+  "exercise:word-search:name": "البحث عن الكلمات",
+  "exercise:word-search:blurb": "أنشئ برنامجًا لحل لعبة البحث عن الكلمات."
 }

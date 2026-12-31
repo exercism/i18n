@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Calcula o triângulo de Pascal até um determinado número de linhas.",
   "exercise:pascals-triangle:source": "Triângulo de Pascal no Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Frequência de letras em paralelo",
-  "exercise:parallel-letter-frequency:blurb": "Conta a frequência das letras em textos recorrendo a computação paralela."
+  "exercise:parallel-letter-frequency:blurb": "Conta a frequência das letras em textos recorrendo a computação paralela.",
+  "exercise:word-search:name": "Sopa de Letras",
+  "exercise:word-search:blurb": "Cria um programa para resolver uma sopa de letras."
 }

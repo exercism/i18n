@@ -401,6 +401,11 @@ This page is generated from [the index](../../json/hu/futhark.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/variable-length-quantity/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/12/548268111bd52081b3774efc2a51a0271fd3.md)
 
+### Word Search (Szókereső)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/word-search/.docs/instructions.md)): [Latest](../../../locales/hu/content/c4/f0/591f7121b168f142b709ecd57ff4cc281071.md)
+- `instructions.append.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/word-search/.docs/instructions.append.md)): [Latest](../../../locales/hu/content/84/de/abae024ce19ee058ccf3485150e5ae651801.md)
+
 ### Wordy (Szószátyár)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/wordy/.docs/instructions.md)): [Latest](../../../locales/hu/content/aa/fb/9ee54bf49aa33e99af41ba55cbe6f4e1a784.md)

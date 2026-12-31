@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "প্রদত্ত সংখ্যক সারি পর্যন্ত প্যাসকেলের ত্রিভুজ গণনা করুন।",
   "exercise:pascals-triangle:source": "Wolfram Math World-এ Pascal's Triangle",
   "exercise:parallel-letter-frequency:name": "প্যারালাল অক্ষর ফ্রিকোয়েন্সি",
-  "exercise:parallel-letter-frequency:blurb": "প্যারালাল কম্পিউটেশন ব্যবহার করে টেক্সটে অক্ষরগুলোর ফ্রিকোয়েন্সি গণনা করুন।"
+  "exercise:parallel-letter-frequency:blurb": "প্যারালাল কম্পিউটেশন ব্যবহার করে টেক্সটে অক্ষরগুলোর ফ্রিকোয়েন্সি গণনা করুন।",
+  "exercise:word-search:name": "শব্দ খোঁজা",
+  "exercise:word-search:blurb": "একটি শব্দ খোঁজার ধাঁধা সমাধান করার প্রোগ্রাম তৈরি করুন।"
 }

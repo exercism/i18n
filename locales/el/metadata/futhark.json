@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Υπολόγισε το τρίγωνο του Πασκάλ μέχρι έναν δεδομένο αριθμό σειρών.",
   "exercise:pascals-triangle:source": "Το τρίγωνο του Πασκάλ στο Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Παράλληλη συχνότητα γραμμάτων",
-  "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό."
+  "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό.",
+  "exercise:word-search:name": "Κρυπτόλεξο",
+  "exercise:word-search:blurb": "Δημιούργησε ένα πρόγραμμα που λύνει ένα κρυπτόλεξο."
 }

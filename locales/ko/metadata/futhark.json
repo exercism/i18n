@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "주어진 행 수까지 파스칼의 삼각형을 계산해요.",
   "exercise:pascals-triangle:source": "Wolfram Math World의 파스칼의 삼각형",
   "exercise:parallel-letter-frequency:name": "병렬 문자 빈도",
-  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요."
+  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요.",
+  "exercise:word-search:name": "단어 찾기",
+  "exercise:word-search:blurb": "단어 찾기 퍼즐을 푸는 프로그램을 만들어요."
 }

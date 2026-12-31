@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "指定された行数までのパスカルの三角形を計算します。",
   "exercise:pascals-triangle:source": "Wolfram Math Worldのパスカルの三角形",
   "exercise:parallel-letter-frequency:name": "並列文字頻度",
-  "exercise:parallel-letter-frequency:blurb": "並列計算を使って、テキスト中の文字の出現頻度を数えます。"
+  "exercise:parallel-letter-frequency:blurb": "並列計算を使って、テキスト中の文字の出現頻度を数えます。",
+  "exercise:word-search:name": "ワードサーチ",
+  "exercise:word-search:blurb": "ワードサーチのパズルを解くプログラムを作成します。"
 }

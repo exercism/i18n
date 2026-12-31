@@ -277,5 +277,7 @@
   "exercise:pascals-triangle:blurb": "Calcule le triangle de Pascal jusqu'à un nombre de lignes donné.",
   "exercise:pascals-triangle:source": "Triangle de Pascal sur Wolfram Math World",
   "exercise:parallel-letter-frequency:name": "Fréquence des lettres en parallèle",
-  "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle."
+  "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle.",
+  "exercise:word-search:name": "Mots mêlés",
+  "exercise:word-search:blurb": "Crée un programme pour résoudre une grille de mots mêlés."
 }

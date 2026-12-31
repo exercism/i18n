@@ -92,6 +92,7 @@
     "exercises/practice/two-bucket": {"en":"Two Bucket","it":"Due secchi"},
     "exercises/practice/two-fer": {"en":"Two-Fer","it":"Two-Fer"},
     "exercises/practice/variable-length-quantity": {"en":"Variable Length Quantity","it":"Quantità a lunghezza variabile"},
+    "exercises/practice/word-search": {"en":"Word Search","it":"Ricerca di parole"},
     "exercises/practice/wordy": {"en":"Wordy","it":"Parolaio"},
     "exercises/practice/yacht": {"en":"Yacht","it":"Yacht"},
     "exercises/practice/zebra-puzzle": {"en":"Zebra Puzzle","it":"Puzzle della zebra"}
@@ -234,6 +235,8 @@
     "exercises/practice/two-fer/.docs/instructions.md": ["adc53487981faa7797e5099ff92acffd3df180be"],
     "exercises/practice/two-fer/.docs/introduction.md": ["5947a2230bd8a36f4e653ca80f726386df06ccee"],
     "exercises/practice/variable-length-quantity/.docs/instructions.md": ["5012548268111bd52081b3774efc2a51a0271fd3"],
+    "exercises/practice/word-search/.docs/instructions.append.md": ["84deabae024ce19ee058ccf3485150e5ae651801"],
+    "exercises/practice/word-search/.docs/instructions.md": ["c4f0591f7121b168f142b709ecd57ff4cc281071"],
     "exercises/practice/wordy/.docs/instructions.md": ["aafb9ee54bf49aa33e99af41ba55cbe6f4e1a784"],
     "exercises/practice/yacht/.docs/instructions.md": ["519b7a68b876e58fc845cccc10ae1d28519db33a"],
     "exercises/practice/yacht/.docs/introduction.md": ["5b541f5625ce0d5916f9545a824de17a55d433f1"],
