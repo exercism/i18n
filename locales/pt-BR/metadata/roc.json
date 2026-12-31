@@ -219,7 +219,7 @@
   "exercise:hamming:blurb": "Calcule a distância de Hamming entre duas fitas de DNA.",
   "exercise:hamming:source": "O problema Calculating Point Mutations no Rosalind",
   "exercise:isbn-verifier:blurb": "Verifique se uma string é um número ISBN-10 válido.",
-  "exercise:isbn-verifier:source": "Converter uma string em um número e fazer um processamento básico com um exemplo do mundo real fácil de entender.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:largest-series-product:blurb": "Dada uma string de dígitos, calcule o maior produto de uma substring contígua de dígitos de comprimento n.",
   "exercise:largest-series-product:source": "Uma variação do Problema 8 do Project Euler",
   "exercise:matching-brackets:blurb": "Certifique-se de que todos os brackets e chaves formem pares.",

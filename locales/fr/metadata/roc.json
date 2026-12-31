@@ -219,7 +219,7 @@
   "exercise:hamming:blurb": "Calculer la distance de Hamming entre deux brins d'ADN.",
   "exercise:hamming:source": "Le problème Calculating Point Mutations sur Rosalind.",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:largest-series-product:blurb": "Étant donné une chaîne de chiffres, calcule le plus grand produit d'une sous-chaîne contiguë de n chiffres.",
   "exercise:largest-series-product:source": "Une variation du problème 8 de Project Euler",
   "exercise:matching-brackets:blurb": "Vérifie que toutes les parenthèses et les accolades correspondent.",
