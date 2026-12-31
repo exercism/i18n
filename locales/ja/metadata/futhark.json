@@ -272,5 +272,8 @@
   "exercise:strain:source": "James Edward Gray IIとの会話",
   "exercise:two-bucket:name": "2つのバケツ",
   "exercise:two-bucket:blurb": "大きさの異なる2つのバケツを使い、決まった量の水を正確に量る方法を示します。",
-  "exercise:two-bucket:source": "水差し問題"
+  "exercise:two-bucket:source": "水差し問題",
+  "exercise:pascals-triangle:name": "パスカルの三角形",
+  "exercise:pascals-triangle:blurb": "指定された行数までのパスカルの三角形を計算します。",
+  "exercise:pascals-triangle:source": "Wolfram Math Worldのパスカルの三角形"
 }

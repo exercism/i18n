@@ -272,5 +272,8 @@
   "exercise:strain:source": "Conversa com James Edward Gray II",
   "exercise:two-bucket:name": "Dois Baldes",
   "exercise:two-bucket:blurb": "Dados dois baldes de tamanhos diferentes, demonstra como medir uma quantidade exata de litros.",
-  "exercise:two-bucket:source": "Problema de Verter Água"
+  "exercise:two-bucket:source": "Problema de Verter Água",
+  "exercise:pascals-triangle:name": "Triângulo de Pascal",
+  "exercise:pascals-triangle:blurb": "Calcula o triângulo de Pascal até um determinado número de linhas.",
+  "exercise:pascals-triangle:source": "Triângulo de Pascal no Wolfram Math World"
 }

@@ -272,5 +272,8 @@
   "exercise:strain:source": "James Edward Gray II के साथ बातचीत",
   "exercise:two-bucket:name": "दो बाल्टियाँ",
   "exercise:two-bucket:blurb": "अलग-अलग आकार की दो बाल्टियाँ दी गई हैं। दिखाइए कि लीटर की एक ठीक संख्या कैसे मापी जाए।",
-  "exercise:two-bucket:source": "पानी डालने की समस्या"
+  "exercise:two-bucket:source": "पानी डालने की समस्या",
+  "exercise:pascals-triangle:name": "पास्कल का त्रिभुज",
+  "exercise:pascals-triangle:blurb": "दी गई पंक्तियों की संख्या तक पास्कल का त्रिभुज निकालिए।",
+  "exercise:pascals-triangle:source": "Wolfram Math World पर Pascal's Triangle"
 }

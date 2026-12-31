@@ -272,5 +272,8 @@
   "exercise:strain:source": "گفت‌وگو با James Edward Gray II",
   "exercise:two-bucket:name": "دو سطل",
   "exercise:two-bucket:blurb": "با داشتن دو سطل با اندازه‌های متفاوت، نشان دهید چگونه می‌توان مقدار دقیقی بر حسب لیتر اندازه گرفت.",
-  "exercise:two-bucket:source": "مسئله‌ی ریختن آب"
+  "exercise:two-bucket:source": "مسئله‌ی ریختن آب",
+  "exercise:pascals-triangle:name": "مثلث خیام",
+  "exercise:pascals-triangle:blurb": "مثلث خیام را تا تعداد مشخصی سطر محاسبه کنید.",
+  "exercise:pascals-triangle:source": "مثلث خیام در Wolfram Math World"
 }

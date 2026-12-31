@@ -272,5 +272,8 @@
   "exercise:strain:source": "محادثة مع James Edward Gray II",
   "exercise:two-bucket:name": "الدلوان",
   "exercise:two-bucket:blurb": "إذا كان لديك دلوان مختلفان في الحجم، فأوضح كيفية قياس عدد دقيق من اللترات.",
-  "exercise:two-bucket:source": "مسألة صب الماء"
+  "exercise:two-bucket:source": "مسألة صب الماء",
+  "exercise:pascals-triangle:name": "مثلث باسكال",
+  "exercise:pascals-triangle:blurb": "احسب مثلث باسكال حتى عدد معطى من الصفوف.",
+  "exercise:pascals-triangle:source": "مثلث باسكال في Wolfram Math World"
 }

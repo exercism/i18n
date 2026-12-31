@@ -272,5 +272,8 @@
   "exercise:strain:source": "James Edward Gray II-এর সাথে কথোপকথন",
   "exercise:two-bucket:name": "দুই বালতি",
   "exercise:two-bucket:blurb": "ভিন্ন আকারের দুটি বালতি দিয়ে নির্দিষ্ট পরিমাণ লিটার কীভাবে মাপা যায় তা দেখান।",
-  "exercise:two-bucket:source": "Water Pouring Problem"
+  "exercise:two-bucket:source": "Water Pouring Problem",
+  "exercise:pascals-triangle:name": "প্যাসকেলের ত্রিভুজ",
+  "exercise:pascals-triangle:blurb": "প্রদত্ত সংখ্যক সারি পর্যন্ত প্যাসকেলের ত্রিভুজ গণনা করুন।",
+  "exercise:pascals-triangle:source": "Wolfram Math World-এ Pascal's Triangle"
 }

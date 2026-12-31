@@ -272,5 +272,8 @@
   "exercise:strain:source": "Розмова з James Edward Gray II",
   "exercise:two-bucket:name": "Два відра",
   "exercise:two-bucket:blurb": "Маючи два відра різного розміру, покажіть, як відміряти точну кількість літрів.",
-  "exercise:two-bucket:source": "Задача про переливання води"
+  "exercise:two-bucket:source": "Задача про переливання води",
+  "exercise:pascals-triangle:name": "Трикутник Паскаля",
+  "exercise:pascals-triangle:blurb": "Обчисліть трикутник Паскаля до заданої кількості рядків.",
+  "exercise:pascals-triangle:source": "Трикутник Паскаля на Wolfram Math World"
 }

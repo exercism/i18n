@@ -272,5 +272,8 @@
   "exercise:strain:source": "Conversación con James Edward Gray II",
   "exercise:two-bucket:name": "Dos cubos",
   "exercise:two-bucket:blurb": "Dados dos cubos de distinto tamaño, demuestra cómo medir una cantidad exacta de litros.",
-  "exercise:two-bucket:source": "Problema del vertido de agua"
+  "exercise:two-bucket:source": "Problema del vertido de agua",
+  "exercise:pascals-triangle:name": "Triángulo de Pascal",
+  "exercise:pascals-triangle:blurb": "Calcula el triángulo de Pascal hasta un número de filas dado.",
+  "exercise:pascals-triangle:source": "Triángulo de Pascal en Wolfram Math World"
 }

@@ -207,6 +207,12 @@ This page is generated from [the index](../../json/ar/futhark.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/ar/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/ar/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
 
+### Pascal's Triangle (مثلث باسكال)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ar/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+- `instructions.append.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pascals-triangle/.docs/instructions.append.md)): [Latest](../../../locales/ar/content/b7/9a/69919f36778d4243715468a5c1d8e7f9963d.md)
+- `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ar/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+
 ### Perfect Numbers (الأعداد التامة)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/perfect-numbers/.docs/instructions.md)): [Latest](../../../locales/ar/content/b2/bc/82ca3e9110b4fd7c2c7501f5bca0f5214cd2.md)

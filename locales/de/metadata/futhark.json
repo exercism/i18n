@@ -272,5 +272,8 @@
   "exercise:strain:source": "Gespräch mit James Edward Gray II",
   "exercise:two-bucket:name": "Zwei Eimer",
   "exercise:two-bucket:blurb": "Zeige mit zwei unterschiedlich großen Eimern, wie man eine exakte Anzahl Liter abmisst.",
-  "exercise:two-bucket:source": "Water Pouring Problem"
+  "exercise:two-bucket:source": "Water Pouring Problem",
+  "exercise:pascals-triangle:name": "Pascalsches Dreieck",
+  "exercise:pascals-triangle:blurb": "Berechne das Pascalsche Dreieck bis zu einer gegebenen Anzahl von Zeilen.",
+  "exercise:pascals-triangle:source": "Pascal's Triangle bei Wolfram Math World"
 }

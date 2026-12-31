@@ -272,5 +272,8 @@
   "exercise:strain:source": "Conversazione con James Edward Gray II",
   "exercise:two-bucket:name": "Due secchi",
   "exercise:two-bucket:blurb": "Dati due secchi di dimensioni diverse, dimostra come misurare un numero esatto di litri.",
-  "exercise:two-bucket:source": "Il problema del travaso dell'acqua"
+  "exercise:two-bucket:source": "Il problema del travaso dell'acqua",
+  "exercise:pascals-triangle:name": "Triangolo di Tartaglia",
+  "exercise:pascals-triangle:blurb": "Calcola il triangolo di Tartaglia fino a un numero di righe dato.",
+  "exercise:pascals-triangle:source": "Pascal's Triangle su Wolfram Math World"
 }

@@ -272,5 +272,8 @@
   "exercise:strain:source": "Conversation avec James Edward Gray II",
   "exercise:two-bucket:name": "Deux seaux",
   "exercise:two-bucket:blurb": "Étant donné deux seaux de tailles différentes, montre comment mesurer une quantité exacte de litres.",
-  "exercise:two-bucket:source": "Problème de transvasement d'eau"
+  "exercise:two-bucket:source": "Problème de transvasement d'eau",
+  "exercise:pascals-triangle:name": "Triangle de Pascal",
+  "exercise:pascals-triangle:blurb": "Calcule le triangle de Pascal jusqu'à un nombre de lignes donné.",
+  "exercise:pascals-triangle:source": "Triangle de Pascal sur Wolfram Math World"
 }
