@@ -260,5 +260,7 @@
   "doc:debugging:title": "Comment déboguer en `jq`",
   "doc:debugging:blurb": "Quelques astuces pour utiliser la fonction `debug`",
   "concept:error-handling:name": "Gestion des erreurs",
-  "concept:error-handling:blurb": "Lever, intercepter et supprimer les erreurs d'exécution avec error, try-catch et l'opérateur ?."
+  "concept:error-handling:blurb": "Lever, intercepter et supprimer les erreurs d'exécution avec error, try-catch et l'opérateur ?.",
+  "exercise:the-farm:name": "La ferme",
+  "exercise:the-farm:blurb": "Apprends à gérer les erreurs en calculant le fourrage pour tes vaches."
 }

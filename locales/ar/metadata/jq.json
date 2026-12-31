@@ -260,5 +260,7 @@
   "doc:debugging:title": "كيفية تصحيح الأخطاء في `jq`",
   "doc:debugging:blurb": "بعض النصائح لاستخدام دالة `debug`",
   "concept:error-handling:name": "معالجة الأخطاء",
-  "concept:error-handling:blurb": "إثارة أخطاء وقت التشغيل والتقاطها وكبتها باستخدام `error` و`try-catch` وعامل `?`."
+  "concept:error-handling:blurb": "إثارة أخطاء وقت التشغيل والتقاطها وكبتها باستخدام `error` و`try-catch` وعامل `?`.",
+  "exercise:the-farm:name": "المزرعة",
+  "exercise:the-farm:blurb": "تعلّم معالجة الأخطاء من خلال حساب علف أبقارك."
 }

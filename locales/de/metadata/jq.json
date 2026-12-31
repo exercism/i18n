@@ -260,5 +260,7 @@
   "doc:debugging:title": "Wie du in `jq` debuggst",
   "doc:debugging:blurb": "Ein paar Tipps zur Verwendung der `debug`-Funktion",
   "concept:error-handling:name": "Fehlerbehandlung",
-  "concept:error-handling:blurb": "Laufzeitfehler mit error, try-catch und dem ?-Operator auslösen, abfangen und unterdrücken."
+  "concept:error-handling:blurb": "Laufzeitfehler mit error, try-catch und dem ?-Operator auslösen, abfangen und unterdrücken.",
+  "exercise:the-farm:name": "Der Bauernhof",
+  "exercise:the-farm:blurb": "Lerne die Fehlerbehandlung kennen, indem du das Futter für deine Kühe berechnest."
 }

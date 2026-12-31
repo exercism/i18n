@@ -260,5 +260,7 @@
   "doc:debugging:title": "Como depurar em `jq`",
   "doc:debugging:blurb": "Algumas dicas para usar a função `debug`",
   "concept:error-handling:name": "Tratamento de Erros",
-  "concept:error-handling:blurb": "Lançar, capturar e suprimir erros de execução com error, try-catch e o operador ?."
+  "concept:error-handling:blurb": "Lançar, capturar e suprimir erros de execução com error, try-catch e o operador ?.",
+  "exercise:the-farm:name": "A quinta",
+  "exercise:the-farm:blurb": "Aprende a lidar com erros ao calcular a forragem para as tuas vacas."
 }

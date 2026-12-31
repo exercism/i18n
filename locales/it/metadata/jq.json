@@ -260,5 +260,7 @@
   "doc:debugging:title": "Come eseguire il debug in `jq`",
   "doc:debugging:blurb": "Alcuni suggerimenti per usare la funzione `debug`",
   "concept:error-handling:name": "Gestione degli errori",
-  "concept:error-handling:blurb": "Sollevare, catturare e sopprimere errori di runtime con error, try-catch e l'operatore ?."
+  "concept:error-handling:blurb": "Sollevare, catturare e sopprimere errori di runtime con error, try-catch e l'operatore ?.",
+  "exercise:the-farm:name": "La fattoria",
+  "exercise:the-farm:blurb": "Impara la gestione degli errori calcolando il foraggio per le tue mucche."
 }

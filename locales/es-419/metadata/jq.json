@@ -260,5 +260,7 @@
   "concept:recursion:blurb": "Las funciones recursivas son funciones que se llaman a sí mismas. En lenguajes funcionales inmutables como jq, la recursión es útil para lograr el comportamiento que tienen los bucles en otros lenguajes.",
   "concept:regular-expressions:blurb": "jq admite expresiones regulares compatibles con Perl como una forma muy poderosa de probar y manipular strings.",
   "concept:error-handling:name": "Manejo de errores",
-  "concept:error-handling:blurb": "Lanzar, capturar y suprimir errores en tiempo de ejecución con error, try-catch y el operador ?."
+  "concept:error-handling:blurb": "Lanzar, capturar y suprimir errores en tiempo de ejecución con error, try-catch y el operador ?.",
+  "exercise:the-farm:name": "La granja",
+  "exercise:the-farm:blurb": "Aprende sobre el manejo de errores calculando el forraje para tus vacas."
 }

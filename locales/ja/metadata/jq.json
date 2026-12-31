@@ -260,5 +260,7 @@
   "doc:debugging:title": "`jq`でデバッグする方法",
   "doc:debugging:blurb": "`debug`関数を使うときのヒントを紹介します。",
   "concept:error-handling:name": "エラー処理",
-  "concept:error-handling:blurb": "`error`、`try-catch`、`?`演算子を使って、実行時エラーを発生・捕捉・抑制します。"
+  "concept:error-handling:blurb": "`error`、`try-catch`、`?`演算子を使って、実行時エラーを発生・捕捉・抑制します。",
+  "exercise:the-farm:name": "農場",
+  "exercise:the-farm:blurb": "牛の飼料を計算しながら、エラー処理について学びましょう。"
 }

@@ -260,5 +260,7 @@
   "doc:debugging:title": "Як налагоджувати код у `jq`",
   "doc:debugging:blurb": "Кілька порад щодо використання функції `debug`",
   "concept:error-handling:name": "Обробка помилок",
-  "concept:error-handling:blurb": "Генерування, перехоплення та придушення помилок часу виконання за допомогою error, try-catch і оператора ?."
+  "concept:error-handling:blurb": "Генерування, перехоплення та придушення помилок часу виконання за допомогою error, try-catch і оператора ?.",
+  "exercise:the-farm:name": "Ферма",
+  "exercise:the-farm:blurb": "Дізнайтеся, як обробляти помилки, обчислюючи корм для корів."
 }

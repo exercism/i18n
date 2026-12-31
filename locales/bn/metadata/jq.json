@@ -260,5 +260,7 @@
   "doc:debugging:title": "`jq`-এ কীভাবে ডিবাগ করবেন",
   "doc:debugging:blurb": "`debug` ফাংশন ব্যবহারের কিছু টিপস",
   "concept:error-handling:name": "এরর হ্যান্ডলিং",
-  "concept:error-handling:blurb": "error, try-catch এবং ? অপারেটরের মাধ্যমে রানটাইম এরর রেইজ করা, ক্যাচ করা ও সাপ্রেস করা।"
+  "concept:error-handling:blurb": "error, try-catch এবং ? অপারেটরের মাধ্যমে রানটাইম এরর রেইজ করা, ক্যাচ করা ও সাপ্রেস করা।",
+  "exercise:the-farm:name": "খামার",
+  "exercise:the-farm:blurb": "আপনার গরুগুলোর জন্য গোখাদ্য হিসাব করে এরর হ্যান্ডলিং সম্পর্কে শিখুন।"
 }

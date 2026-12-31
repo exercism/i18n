@@ -260,5 +260,7 @@
   "doc:debugging:title": "如何在`jq`中除錯",
   "doc:debugging:blurb": "使用`debug`函式的一些技巧",
   "concept:error-handling:name": "錯誤處理",
-  "concept:error-handling:blurb": "使用 error、try-catch 和 ? 運算子來引發、捕捉與抑制執行期錯誤。"
+  "concept:error-handling:blurb": "使用 error、try-catch 和 ? 運算子來引發、捕捉與抑制執行期錯誤。",
+  "exercise:the-farm:name": "農場",
+  "exercise:the-farm:blurb": "透過為乳牛計算飼料，學習如何處理錯誤。"
 }

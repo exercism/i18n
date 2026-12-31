@@ -260,5 +260,7 @@
   "doc:debugging:title": "Hogyan debugolj `jq`-ban?",
   "doc:debugging:blurb": "Néhány tipp a `debug` függvény használatához",
   "concept:error-handling:name": "Hibakezelés",
-  "concept:error-handling:blurb": "Futásidejű hibák kiváltása, elkapása és elnyomása az error, a try-catch és a ? operátor segítségével."
+  "concept:error-handling:blurb": "Futásidejű hibák kiváltása, elkapása és elnyomása az error, a try-catch és a ? operátor segítségével.",
+  "exercise:the-farm:name": "A farm",
+  "exercise:the-farm:blurb": "Tanulj a hibakezelésről úgy, hogy takarmányt számolsz a teheneidnek."
 }
