@@ -69,7 +69,8 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 ### Collatz Conjecture (콜라츠 추측)
 
 - `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ko/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
-- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ko/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ko/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/ko/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (복소수)
 
@@ -81,7 +82,8 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### D&D Character (D&D 캐릭터)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ko/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ko/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/ko/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/ko/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (다트)
@@ -169,7 +171,8 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### List Ops (배열 연산)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ko/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/list-ops/.docs/instructions.md)): [Latest](../../../locales/ko/content/f5/02/2032b6935cf6d8b897da723f67d379784338.md)
+  - [`ebc5dffed0`](../../../locales/ko/content/eb/c5/dffed02ecca9b62a12fd9c7327b58dd49bba.md)
 
 ### Luhn
 
@@ -207,8 +210,10 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Pascal's Triangle (파스칼의 삼각형)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ko/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
-- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ko/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/ko/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/ko/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/ko/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/ko/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Phone Number (전화번호)
 
@@ -217,7 +222,8 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Pig Latin
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ko/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pig-latin/.docs/instructions.md)): [Latest](../../../locales/ko/content/4e/e6/0a75d160a2d244d1169214a026d1728b6070.md)
+  - [`a9645ac236`](../../../locales/ko/content/a9/64/5ac236fe312760f0c7f6a3e5c8137114c92f.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/pig-latin/.docs/introduction.md)): [Latest](../../../locales/ko/content/04/ba/a47586f616a397cd8973490a67937af067cd.md)
 
 ### Protein Translation (단백질 번역)
@@ -249,11 +255,13 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Resistor Color Trio (저항 색상 트리오)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ko/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ko/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/ko/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### REST API
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/ko/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/rest-api/.docs/instructions.md)): [Latest](../../../locales/ko/content/6c/c5/c91ee67091420872d1c3cd4137337f8e5679.md)
+  - [`e889b1bf20`](../../../locales/ko/content/e8/89/b1bf20762398566d9811888616e8ee03cb54.md)
 
 ### Reverse String (문자열 뒤집기)
 
@@ -271,8 +279,10 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Roman Numerals (로마 숫자)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ko/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ko/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ko/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/ko/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ko/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/ko/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (회전 암호)
 
@@ -294,7 +304,8 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Secret Handshake (비밀 악수)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ko/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ko/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/ko/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/ko/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (수열)
@@ -303,16 +314,19 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### SGF Parsing (SGF 파싱)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ko/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ko/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/ko/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 
 ### Sieve (체)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ko/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/ko/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/ko/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
 - `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/ko/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
 ### Simple Cipher (간단한 암호)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ko/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/practice/simple-cipher/.docs/instructions.md)): [Latest](../../../locales/ko/content/46/0f/8761e98be9192e40453fc8733228d400b5da.md)
+  - [`afd0b57da9`](../../../locales/ko/content/af/d0/b57da930f59595d830df56eb0c9e891e83f4.md)
 
 ### Space Age (우주 시대)
 
@@ -483,9 +497,12 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Paola's Prestigious Pizza (Paola의 명성 높은 피자)
 
-- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/instructions.md)): [Latest](../../../locales/ko/content/cb/b5/b62d8026348eec53f0e8777d86d94950cd5b.md)
-- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/introduction.md)): [Latest](../../../locales/ko/content/7f/4c/a70d8067f7f8122d79a8421e35de1562b358.md)
-- `hints.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/hints.md)): [Latest](../../../locales/ko/content/c0/80/f508ee985f54fecc6230ba2663f5668ec19a.md)
+- `instructions.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/instructions.md)): [Latest](../../../locales/ko/content/85/dd/4fc45c692096c4ea8c9c47b6bf48eedb9fc6.md)
+  - [`cbb5b62d80`](../../../locales/ko/content/cb/b5/b62d8026348eec53f0e8777d86d94950cd5b.md)
+- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/introduction.md)): [Latest](../../../locales/ko/content/0a/0b/ded89296f89fc90fc0d7f02f222f469da6ae.md)
+  - [`7f4ca70d80`](../../../locales/ko/content/7f/4c/a70d8067f7f8122d79a8421e35de1562b358.md)
+- `hints.md` ([English](https://github.com/exercism/elm/blob/main/exercises/concept/paolas-prestigious-pizza/.docs/hints.md)): [Latest](../../../locales/ko/content/20/32/c4189669b3adcef3983b312f7ca5c82337a8.md)
+  - [`c080f508ee`](../../../locales/ko/content/c0/80/f508ee985f54fecc6230ba2663f5668ec19a.md)
 
 ### Paula's Palindromes (Paula의 회문)
 
@@ -639,8 +656,10 @@ This page is generated from [the index](../../json/ko/elm.json) by `scripts/buil
 
 ### Parsing (파싱)
 
-- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/concepts/parsing/introduction.md)): [Latest](../../../locales/ko/content/a2/4d/66134f2a858f002269155f7e55ab9c49d0c1.md)
-- `about.md` ([English](https://github.com/exercism/elm/blob/main/concepts/parsing/about.md)): [Latest](../../../locales/ko/content/74/1f/b1abd559412b0cc3a107394226c78f408783.md)
+- `introduction.md` ([English](https://github.com/exercism/elm/blob/main/concepts/parsing/introduction.md)): [Latest](../../../locales/ko/content/73/e9/90aaac8ed42304ce7a91238bd756c3257910.md)
+  - [`a24d66134f`](../../../locales/ko/content/a2/4d/66134f2a858f002269155f7e55ab9c49d0c1.md)
+- `about.md` ([English](https://github.com/exercism/elm/blob/main/concepts/parsing/about.md)): [Latest](../../../locales/ko/content/60/73/e56bba6964ee7a3256e367bf57ebfece723f.md)
+  - [`741fb1abd5`](../../../locales/ko/content/74/1f/b1abd559412b0cc3a107394226c78f408783.md)
 
 ### Partial Application and Function Composition (부분 적용과 함수 합성)
 
