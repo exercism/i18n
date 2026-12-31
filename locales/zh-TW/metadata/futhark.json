@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "平行字母頻率",
   "exercise:parallel-letter-frequency:blurb": "使用平行運算計算文本中字母出現的頻率。",
   "exercise:word-search:name": "單字搜尋",
-  "exercise:word-search:blurb": "建立一個程式來解單字搜尋謎題。"
+  "exercise:word-search:blurb": "建立一個程式來解單字搜尋謎題。",
+  "exercise:rational-numbers:name": "有理數",
+  "exercise:rational-numbers:blurb": "實作有理數。",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

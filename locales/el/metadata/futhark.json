@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Παράλληλη συχνότητα γραμμάτων",
   "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό.",
   "exercise:word-search:name": "Κρυπτόλεξο",
-  "exercise:word-search:blurb": "Δημιούργησε ένα πρόγραμμα που λύνει ένα κρυπτόλεξο."
+  "exercise:word-search:blurb": "Δημιούργησε ένα πρόγραμμα που λύνει ένα κρυπτόλεξο.",
+  "exercise:rational-numbers:name": "Ρητοί αριθμοί",
+  "exercise:rational-numbers:blurb": "Υλοποίησε ρητούς αριθμούς.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

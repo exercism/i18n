@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Fréquence des lettres en parallèle",
   "exercise:parallel-letter-frequency:blurb": "Compte la fréquence des lettres dans des textes en utilisant le calcul parallèle.",
   "exercise:word-search:name": "Mots mêlés",
-  "exercise:word-search:blurb": "Crée un programme pour résoudre une grille de mots mêlés."
+  "exercise:word-search:blurb": "Crée un programme pour résoudre une grille de mots mêlés.",
+  "exercise:rational-numbers:name": "Nombres rationnels",
+  "exercise:rational-numbers:blurb": "Implémente les nombres rationnels.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

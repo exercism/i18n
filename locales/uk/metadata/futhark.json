@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Паралельний підрахунок частоти літер",
   "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення.",
   "exercise:word-search:name": "Пошук слів",
-  "exercise:word-search:blurb": "Створіть програму, яка розвʼязує головоломку з пошуку слів."
+  "exercise:word-search:blurb": "Створіть програму, яка розвʼязує головоломку з пошуку слів.",
+  "exercise:rational-numbers:name": "Раціональні числа",
+  "exercise:rational-numbers:blurb": "Реалізувати раціональні числа.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

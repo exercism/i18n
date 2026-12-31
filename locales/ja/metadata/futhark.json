@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "並列文字頻度",
   "exercise:parallel-letter-frequency:blurb": "並列計算を使って、テキスト中の文字の出現頻度を数えます。",
   "exercise:word-search:name": "ワードサーチ",
-  "exercise:word-search:blurb": "ワードサーチのパズルを解くプログラムを作成します。"
+  "exercise:word-search:blurb": "ワードサーチのパズルを解くプログラムを作成します。",
+  "exercise:rational-numbers:name": "有理数",
+  "exercise:rational-numbers:blurb": "有理数を実装します。",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

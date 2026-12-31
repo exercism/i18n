@@ -262,6 +262,11 @@ This page is generated from [the index](../../json/zh-CN/futhark.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
 - `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/raindrops/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/ba/12/100f3b87d51b814910614974e4923fbe5a6e.md)
 
+### Rational Numbers (有理数)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+- `instructions.append.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/rational-numbers/.docs/instructions.append.md)): [Latest](../../../locales/zh-CN/content/10/22/642716937a7623683352fff0ee5dba63ec56.md)
+
 ### Rectangles (矩形)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/rectangles/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)

@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "فراوانی موازی حروف",
   "exercise:parallel-letter-frequency:blurb": "فراوانی حروف را در متن‌ها با استفاده از محاسبات موازی بشمارید.",
   "exercise:word-search:name": "جست‌وجوی کلمه",
-  "exercise:word-search:blurb": "برنامه‌ای بسازید که یک پازل جست‌وجوی کلمه را حل کند."
+  "exercise:word-search:blurb": "برنامه‌ای بسازید که یک پازل جست‌وجوی کلمه را حل کند.",
+  "exercise:rational-numbers:name": "اعداد گویا",
+  "exercise:rational-numbers:blurb": "اعداد گویا را پیاده‌سازی کنید.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

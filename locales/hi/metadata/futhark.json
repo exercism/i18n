@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "समानांतर अक्षर आवृत्ति",
   "exercise:parallel-letter-frequency:blurb": "समानांतर गणना का इस्तेमाल करके टेक्स्टों में अक्षरों की आवृत्ति गिनिए।",
   "exercise:word-search:name": "शब्द खोज",
-  "exercise:word-search:blurb": "शब्द खोज पहेली हल करने वाला एक प्रोग्राम बनाइए।"
+  "exercise:word-search:blurb": "शब्द खोज पहेली हल करने वाला एक प्रोग्राम बनाइए।",
+  "exercise:rational-numbers:name": "परिमेय संख्याएँ",
+  "exercise:rational-numbers:blurb": "परिमेय संख्याएँ बनाइए।",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

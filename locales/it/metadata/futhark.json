@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Frequenza delle lettere in parallelo",
   "exercise:parallel-letter-frequency:blurb": "Conta la frequenza delle lettere nei testi usando il calcolo parallelo.",
   "exercise:word-search:name": "Ricerca di parole",
-  "exercise:word-search:blurb": "Crea un programma che risolva un puzzle di ricerca di parole."
+  "exercise:word-search:blurb": "Crea un programma che risolva un puzzle di ricerca di parole.",
+  "exercise:rational-numbers:name": "Numeri razionali",
+  "exercise:rational-numbers:blurb": "Implementa i numeri razionali.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

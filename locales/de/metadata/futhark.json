@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Parallele Buchstabenhäufigkeit",
   "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung.",
   "exercise:word-search:name": "Wortsuche",
-  "exercise:word-search:blurb": "Schreibe ein Programm, das ein Wortsuchrätsel löst."
+  "exercise:word-search:blurb": "Schreibe ein Programm, das ein Wortsuchrätsel löst.",
+  "exercise:rational-numbers:name": "Rationale Zahlen",
+  "exercise:rational-numbers:blurb": "Implementiere rationale Zahlen.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

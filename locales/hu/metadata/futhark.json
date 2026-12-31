@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Párhuzamos betűgyakoriság",
   "exercise:parallel-letter-frequency:blurb": "Számold meg a betűk gyakoriságát szövegekben párhuzamos számítással.",
   "exercise:word-search:name": "Szókereső",
-  "exercise:word-search:blurb": "Készíts egy programot, amely megold egy szókereső rejtvényt."
+  "exercise:word-search:blurb": "Készíts egy programot, amely megold egy szókereső rejtvényt.",
+  "exercise:rational-numbers:name": "Racionális számok",
+  "exercise:rational-numbers:blurb": "Valósítsd meg a racionális számokat.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }

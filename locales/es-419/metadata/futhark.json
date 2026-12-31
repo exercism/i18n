@@ -279,5 +279,8 @@
   "exercise:parallel-letter-frequency:name": "Frecuencia de letras en paralelo",
   "exercise:parallel-letter-frequency:blurb": "Cuenta la frecuencia de las letras en textos usando computación en paralelo.",
   "exercise:word-search:name": "Sopa de letras",
-  "exercise:word-search:blurb": "Crea un programa que resuelva una sopa de letras."
+  "exercise:word-search:blurb": "Crea un programa que resuelva una sopa de letras.",
+  "exercise:rational-numbers:name": "Números racionales",
+  "exercise:rational-numbers:blurb": "Implementa los números racionales.",
+  "exercise:rational-numbers:source": "Wikipedia"
 }
