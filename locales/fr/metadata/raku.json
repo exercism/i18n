@@ -195,7 +195,7 @@
   "exercise:isogram:blurb": "Déterminer si une phrase est un isogramme, un mot où aucune lettre ne se répète.",
   "exercise:isogram:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "Vérifier si une chaîne de caractères donnée est un numéro ISBN-10 valide.",
-  "exercise:isbn-verifier:source": "Convertir une chaîne de caractères en nombre, avec quelques traitements de base s'appuyant sur un exemple concret du monde réel.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:darts:blurb": "Calcule les points marqués lors d'un lancer dans une partie de fléchettes.",
   "exercise:darts:source": "Inspiré par un exercice créé par un professeur Della Paolera en Argentine",
   "exercise:gigasecond:blurb": "À partir d'un instant donné, détermine l'instant qu'il sera une gigaseconde plus tard.",

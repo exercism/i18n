@@ -194,7 +194,7 @@
   "exercise:isogram:blurb": "判断一个短语是否是无重复字母词，也就是不含重复字母的词。",
   "exercise:isogram:source": "Wikipedia",
   "exercise:isbn-verifier:blurb": "检查给定的字符串是否是有效的 ISBN-10 数字。",
-  "exercise:isbn-verifier:source": "把字符串转换成数字，并用一个贴近生活的真实例子做一些基本处理。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:darts:blurb": "计算飞镖游戏中投掷一次所得的分数。",
   "exercise:darts:source": "灵感来自阿根廷的 Della Paolera 教授创作的一道练习",
   "exercise:gigasecond:blurb": "给定一个时刻，求出十亿秒之后的时刻。",

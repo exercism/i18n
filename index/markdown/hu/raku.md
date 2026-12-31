@@ -20,7 +20,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Affine Cipher (Affin-rejtjel)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/affine-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/0b/48/c1ac28ba81c281b253b590e2ef66925c1470.md)
+  - [`1603dbbce9`](../../../locales/hu/content/16/03/dbbce91dee78f8c1520ceb8bc96c6dc9528a.md)
 
 ### All Your Base
 
@@ -82,7 +83,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Book Store (Könyvesbolt)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/book-store/.docs/instructions.md)): [Latest](../../../locales/hu/content/30/c3/f056879d815af202362909a1ef676b9df62c.md)
+  - [`54403f17bf`](../../../locales/hu/content/54/40/3f17bf5c35e9b5d6c20503e87e02c232e1a7.md)
 
 ### Bottle Song (Üvegdal)
 
@@ -105,7 +107,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/hu/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/hu/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
   - [`f8c76e7f11`](../../../locales/hu/content/f8/c7/6e7f11ed42a07577ae6ef350d169de59bf76.md)
-- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/hu/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/hu/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Complex Numbers (Komplex számok)
 
@@ -114,7 +117,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Crypto Square (Kriptonégyzet)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/crypto-square/.docs/instructions.md)): [Latest](../../../locales/hu/content/e6/7d/b77b47ea2c6fe08a4c5d66a0bfe43073510d.md)
+  - [`6c3826ee55`](../../../locales/hu/content/6c/38/26ee558d8a2ef2b7d20a2b41f2eaf31ec5cd.md)
 
 ### Custom Set (Saját halmaz)
 
@@ -208,7 +212,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Killer Sudoku Helper (Killer Sudoku segéd)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hu/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/killer-sudoku-helper/.docs/instructions.md)): [Latest](../../../locales/hu/content/2a/2f/c5055018ea07784e54c0e0d04ca0d084c4fa.md)
+  - [`4153c3e9e1`](../../../locales/hu/content/41/53/c3e9e1cbc213191557d177cc695e9231aadd.md)
   - [`fdafdca8fb`](../../../locales/hu/content/fd/af/dca8fbe9d5dce2af6d9d19936eb02abd2906.md)
 
 ### Kindergarten Garden (Óvodakert)
@@ -278,11 +283,12 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### OCR Numbers (OCR-számok)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/ocr-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/ea/40/a4ecd36432db63c2a9769d44ad1763d21819.md)
+  - [`8a391ce4f6`](../../../locales/hu/content/8a/39/1ce4f6e1c32cd61c2140ed3e0e2e24299efd.md)
   - [`7beb257795`](../../../locales/hu/content/7b/eb/257795750af8a41226dc35558924106c5657.md)
 - `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/ocr-numbers/.docs/introduction.md)): [Latest](../../../locales/hu/content/36/6d/76062c7f4620198bfa95f32a8341b17493c4.md)
 
-### Pangram
+### Pangram (Pangramma)
 
 - `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/hu/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
   - [`d5698bc2a2`](../../../locales/hu/content/d5/69/8bc2a292baf2fb128de3543b748165088c4f.md)
@@ -294,9 +300,11 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Pascal's Triangle (Pascal-háromszög)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/hu/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)
+  - [`0f58f00696`](../../../locales/hu/content/0f/58/f0069688bc7dfd1a2705cc4382f27a0609dd.md)
   - [`f556785931`](../../../locales/hu/content/f5/56/785931c3674ec43dd8f4e47e202fa6523c5f.md)
-- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
+- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/pascals-triangle/.docs/introduction.md)): [Latest](../../../locales/hu/content/c2/bc/6f5d2113231f444250958019fc51738615de.md)
+  - [`eab454e5a6`](../../../locales/hu/content/ea/b4/54e5a6995c899f852bcd23d9af558ca9e7bd.md)
 
 ### Perfect Numbers (Tökéletes számok)
 
@@ -343,7 +351,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Rational Numbers (Racionális számok)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/rational-numbers/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/ed/bd0bd8a7031007e7a0f0cc85256af9db6824.md)
+  - [`f64fc0f28e`](../../../locales/hu/content/f6/4f/c0f28e5f84c9e991e52b275f5eef1ff7ea86.md)
 
 ### Resistor Color (Ellenállás színkódja)
 
@@ -355,7 +364,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Resistor Color Trio (Ellenállás színkódja: trió)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/hu/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/hu/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (String megfordítása)
 
@@ -375,8 +385,10 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Roman Numerals (Római számok)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/hu/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/hu/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/hu/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/hu/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Rotációs rejtjel)
 
@@ -403,7 +415,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Secret Handshake (Titkos kézfogás)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/hu/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/hu/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/hu/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### Series (Sorozat)
@@ -412,7 +425,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### Sieve (Szita)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/hu/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)
+  - [`71292e1782`](../../../locales/hu/content/71/29/2e1782dc95e0430ae2b614e1d740dd41639f.md)
   - [`085c0a57d9`](../../../locales/hu/content/08/5c/0a57d96c7cd846a7948241899ce46778f01d.md)
 - `introduction.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/sieve/.docs/introduction.md)): [Latest](../../../locales/hu/content/f6/c1/cf79a9d4ccf67f1ed34dabb8ab0a58030358.md)
 
@@ -435,7 +449,8 @@ This page is generated from [the index](../../json/hu/raku.json) by `scripts/bui
 
 ### State of Tic-Tac-Toe (Az amőba állása)
 
-- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
+- `instructions.md` ([English](https://github.com/exercism/raku/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/hu/content/37/99/94c5ebfd3f9d2491c9ad4f7ec30e6d86320e.md)
+  - [`1a03ebb6cb`](../../../locales/hu/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
 ### Strain (Szűrés)
 
