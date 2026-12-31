@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "Crea un programa que resuelva una sopa de letras.",
   "exercise:rational-numbers:name": "Números racionales",
   "exercise:rational-numbers:blurb": "Implementa los números racionales.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "Anagrama",
+  "exercise:anagram:blurb": "Encuentra las palabras que usan las mismas letras que otra palabra.",
+  "exercise:anagram:source": "Inspirado en el juego Extreme Startup"
 }

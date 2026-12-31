@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "أنشئ برنامجًا لحل لعبة البحث عن الكلمات.",
   "exercise:rational-numbers:name": "الأعداد النسبية",
   "exercise:rational-numbers:blurb": "نفّذ الأعداد النسبية.",
-  "exercise:rational-numbers:source": "ويكيبيديا"
+  "exercise:rational-numbers:source": "ويكيبيديا",
+  "exercise:anagram:name": "الأناغرام",
+  "exercise:anagram:blurb": "ابحث عن الكلمات التي تتكوّن من الحروف نفسها التي تتكوّن منها كلمة أخرى.",
+  "exercise:anagram:source": "مستوحى من لعبة Extreme Startup"
 }

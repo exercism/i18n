@@ -21,6 +21,12 @@ This page is generated from [the index](../../json/ar/futhark.json) by `scripts/
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/all-your-base/.docs/instructions.md)): [Latest](../../../locales/ar/content/1b/68/8b6915eb31f5ee6c3b67d2803024a353806e.md)
 - `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/all-your-base/.docs/introduction.md)): [Latest](../../../locales/ar/content/68/aa/ffbed953c276623458752955558a09819203.md)
 
+### Anagram (الأناغرام)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/anagram/.docs/instructions.md)): [Latest](../../../locales/ar/content/dc/a2/4f52627e3ba6b999322fb89d8c686c3ec634.md)
+- `instructions.append.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/anagram/.docs/instructions.append.md)): [Latest](../../../locales/ar/content/22/cb/0baf9dca14033a3a4152660ef0ca047d0980.md)
+- `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/anagram/.docs/introduction.md)): [Latest](../../../locales/ar/content/1a/cb/df00b059f44fb4ce4c00be743d24eda86d60.md)
+
 ### Armstrong Numbers (أعداد أرمسترونغ)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/armstrong-numbers/.docs/instructions.md)): [Latest](../../../locales/ar/content/5e/56/bbe4656fc837237e9d778b2d0d614554330b.md)

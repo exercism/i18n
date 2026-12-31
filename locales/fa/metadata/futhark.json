@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "برنامه‌ای بسازید که یک پازل جست‌وجوی کلمه را حل کند.",
   "exercise:rational-numbers:name": "اعداد گویا",
   "exercise:rational-numbers:blurb": "اعداد گویا را پیاده‌سازی کنید.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "آناگرام",
+  "exercise:anagram:blurb": "واژه‌هایی را پیدا کنید که از همان حروف یک واژه‌ی دیگر ساخته شده‌اند.",
+  "exercise:anagram:source": "با الهام از بازی Extreme Startup"
 }

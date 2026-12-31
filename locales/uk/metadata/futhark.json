@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "Створіть програму, яка розвʼязує головоломку з пошуку слів.",
   "exercise:rational-numbers:name": "Раціональні числа",
   "exercise:rational-numbers:blurb": "Реалізувати раціональні числа.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "Анаграма",
+  "exercise:anagram:blurb": "Знайдіть слова, які використовують ті самі літери, що й інше слово.",
+  "exercise:anagram:source": "За мотивами гри Extreme Startup"
 }

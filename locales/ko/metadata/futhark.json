@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "단어 찾기 퍼즐을 푸는 프로그램을 만들어요.",
   "exercise:rational-numbers:name": "유리수",
   "exercise:rational-numbers:blurb": "유리수를 구현해요.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "애너그램",
+  "exercise:anagram:blurb": "어떤 단어와 같은 글자를 사용하는 단어들을 찾아요.",
+  "exercise:anagram:source": "Extreme Startup 게임에서 영감을 받았어요."
 }

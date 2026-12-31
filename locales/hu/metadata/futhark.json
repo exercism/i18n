@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "Készíts egy programot, amely megold egy szókereső rejtvényt.",
   "exercise:rational-numbers:name": "Racionális számok",
   "exercise:rational-numbers:blurb": "Valósítsd meg a racionális számokat.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "Anagramma",
+  "exercise:anagram:blurb": "Keresd meg azokat a szavakat, amelyek ugyanazokat a betűket használják, mint egy másik szó.",
+  "exercise:anagram:source": "Az Extreme Startup játék ihlette"
 }

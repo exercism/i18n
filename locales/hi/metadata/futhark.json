@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "शब्द खोज पहेली हल करने वाला एक प्रोग्राम बनाइए।",
   "exercise:rational-numbers:name": "परिमेय संख्याएँ",
   "exercise:rational-numbers:blurb": "परिमेय संख्याएँ बनाइए।",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "विपर्यय",
+  "exercise:anagram:blurb": "वे शब्द ढूँढिए जो किसी दूसरे शब्द के वही अक्षर इस्तेमाल करते हैं।",
+  "exercise:anagram:source": "Extreme Startup गेम से प्रेरित"
 }

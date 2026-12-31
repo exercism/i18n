@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "Crée un programme pour résoudre une grille de mots mêlés.",
   "exercise:rational-numbers:name": "Nombres rationnels",
   "exercise:rational-numbers:blurb": "Implémente les nombres rationnels.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "Anagramme",
+  "exercise:anagram:blurb": "Trouve les mots qui utilisent les mêmes lettres qu'un autre mot.",
+  "exercise:anagram:source": "Inspiré du jeu Extreme Startup"
 }

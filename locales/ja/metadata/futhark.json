@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "ワードサーチのパズルを解くプログラムを作成します。",
   "exercise:rational-numbers:name": "有理数",
   "exercise:rational-numbers:blurb": "有理数を実装します。",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "アナグラム",
+  "exercise:anagram:blurb": "別の単語と同じ文字を使う単語を見つけてください。",
+  "exercise:anagram:source": "Extreme Startupゲームに着想を得たもの"
 }

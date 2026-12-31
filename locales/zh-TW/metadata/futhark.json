@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "建立一個程式來解單字搜尋謎題。",
   "exercise:rational-numbers:name": "有理數",
   "exercise:rational-numbers:blurb": "實作有理數。",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "變位詞",
+  "exercise:anagram:blurb": "找出與另一個詞使用相同字母的詞。",
+  "exercise:anagram:source": "靈感來自 Extreme Startup 這款遊戲"
 }

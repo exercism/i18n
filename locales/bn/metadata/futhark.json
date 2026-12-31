@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "একটি শব্দ খোঁজার ধাঁধা সমাধান করার প্রোগ্রাম তৈরি করুন।",
   "exercise:rational-numbers:name": "মূলদ সংখ্যা",
   "exercise:rational-numbers:blurb": "মূলদ সংখ্যা বাস্তবায়ন করুন।",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "অ্যানাগ্রাম",
+  "exercise:anagram:blurb": "অন্য একটি শব্দের মতো একই অক্ষর ব্যবহার করে এমন শব্দগুলো খুঁজে বের করুন।",
+  "exercise:anagram:source": "Extreme Startup গেম থেকে অনুপ্রাণিত"
 }

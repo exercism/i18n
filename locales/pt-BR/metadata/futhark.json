@@ -282,5 +282,8 @@
   "exercise:word-search:blurb": "Crie um programa para resolver um caça-palavras.",
   "exercise:rational-numbers:name": "Números racionais",
   "exercise:rational-numbers:blurb": "Implemente números racionais.",
-  "exercise:rational-numbers:source": "Wikipedia"
+  "exercise:rational-numbers:source": "Wikipedia",
+  "exercise:anagram:name": "Anagrama",
+  "exercise:anagram:blurb": "Encontre as palavras que usam as mesmas letras que outra palavra.",
+  "exercise:anagram:source": "Inspirado no jogo Extreme Startup"
 }
