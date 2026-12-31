@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Futhark-এ দক্ষতা অর্জনে সহায়ক প্রয়োজনীয় রিসোর্সের সংগ্রহ",
   "exercise:palindrome-products:name": "প্যালিনড্রোম গুণফল",
   "exercise:palindrome-products:blurb": "প্রদত্ত একটি পরিসরে প্যালিনড্রোম গুণফল শনাক্ত করুন।",
-  "exercise:palindrome-products:source": "Project Euler-এর Problem 4।"
+  "exercise:palindrome-products:source": "Project Euler-এর Problem 4।",
+  "exercise:resistor-color-tolerance:name": "রেজিস্টর কালার টলারেন্স",
+  "exercise:resistor-color-tolerance:blurb": "বিভিন্ন ব্যান্ডযুক্ত রেজিস্টরে ব্যবহৃত রঙের কোডকে মানুষের পড়ার উপযোগী লেবেলে রূপান্তর করুন।",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

@@ -265,6 +265,10 @@ This page is generated from [the index](../../json/zh-CN/futhark.json) by `scrip
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-duo/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/4a/e6/94da025b329a9e51e07c741aa41925253b1a.md)
 
+### Resistor Color Tolerance (电阻色环容差)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+
 ### Resistor Color Trio (电阻色环三重奏)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)

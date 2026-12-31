@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Eine Sammlung nützlicher Ressourcen, mit denen du Futhark meistern kannst",
   "exercise:palindrome-products:name": "Palindromprodukte",
   "exercise:palindrome-products:blurb": "Finde Palindromprodukte in einem gegebenen Bereich.",
-  "exercise:palindrome-products:source": "Problem 4 bei Project Euler"
+  "exercise:palindrome-products:source": "Problem 4 bei Project Euler",
+  "exercise:resistor-color-tolerance:name": "Farbtoleranz von Widerständen",
+  "exercise:resistor-color-tolerance:blurb": "Wandle Farbcodes, wie sie bei Widerständen mit unterschiedlichen Ringen verwendet werden, in eine für Menschen lesbare Bezeichnung um.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Hasznos források gyűjteménye, amelyek segítenek elsajátítani a Futharkot",
   "exercise:palindrome-products:name": "Palindrom szorzatok",
   "exercise:palindrome-products:blurb": "Keresd meg a palindrom szorzatokat egy adott tartományban.",
-  "exercise:palindrome-products:source": "A Project Euler 4. feladata"
+  "exercise:palindrome-products:source": "A Project Euler 4. feladata",
+  "exercise:resistor-color-tolerance:name": "Ellenállás színtűrése",
+  "exercise:resistor-color-tolerance:blurb": "Alakítsd át az ellenállásokon különböző sávokkal használt színkódokat ember számára olvasható címkévé.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

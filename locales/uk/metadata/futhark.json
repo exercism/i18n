@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Добірка корисних ресурсів для опанування Futhark",
   "exercise:palindrome-products:name": "Паліндромні добутки",
   "exercise:palindrome-products:blurb": "Знайдіть паліндромні добутки в заданому діапазоні.",
-  "exercise:palindrome-products:source": "Задача 4 з Project Euler"
+  "exercise:palindrome-products:source": "Задача 4 з Project Euler",
+  "exercise:resistor-color-tolerance:name": "Кольоровий допуск резистора",
+  "exercise:resistor-color-tolerance:blurb": "Перетворіть кольорові коди, які використовують на резисторах із різною кількістю смуг, у зрозумілу для людини позначку.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

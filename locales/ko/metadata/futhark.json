@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Futhark를 익히는 데 도움이 되는 유용한 자료 모음이에요",
   "exercise:palindrome-products:name": "회문 곱",
   "exercise:palindrome-products:blurb": "주어진 범위에서 회문이 되는 곱을 찾아내요.",
-  "exercise:palindrome-products:source": "Project Euler의 Problem 4"
+  "exercise:palindrome-products:source": "Project Euler의 Problem 4",
+  "exercise:resistor-color-tolerance:name": "저항 색 허용 오차",
+  "exercise:resistor-color-tolerance:blurb": "여러 띠가 있는 저항기에 사용되는 색상 코드를 사람이 읽을 수 있는 레이블로 변환해요.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

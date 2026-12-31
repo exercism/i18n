@@ -263,5 +263,8 @@
   "doc:resources:blurb": "Una colección de recursos útiles para ayudarte a dominar Futhark",
   "exercise:palindrome-products:name": "Productos palíndromos",
   "exercise:palindrome-products:blurb": "Detecta productos palíndromos en un rango dado.",
-  "exercise:palindrome-products:source": "Problema 4 de Project Euler"
+  "exercise:palindrome-products:source": "Problema 4 de Project Euler",
+  "exercise:resistor-color-tolerance:name": "Tolerancia de color de las resistencias",
+  "exercise:resistor-color-tolerance:blurb": "Convierte los códigos de color usados en resistencias con diferentes bandas en una etiqueta legible para humanos.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }

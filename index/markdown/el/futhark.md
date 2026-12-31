@@ -265,6 +265,10 @@ This page is generated from [the index](../../json/el/futhark.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-duo/.docs/instructions.md)): [Latest](../../../locales/el/content/4a/e6/94da025b329a9e51e07c741aa41925253b1a.md)
 
+### Resistor Color Tolerance (Ανοχή Χρώματος Αντίστασης)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-tolerance/.docs/instructions.md)): [Latest](../../../locales/el/content/35/0f/8b11f6731586b9dcc89452dcc7ca81b7914d.md)
+
 ### Resistor Color Trio (Τρία χρώματα αντίστασης)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/el/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)

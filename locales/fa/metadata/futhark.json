@@ -263,5 +263,8 @@
   "doc:resources:blurb": "مجموعه‌ای از منابع مفید برای تسلط بر Futhark",
   "exercise:palindrome-products:name": "حاصل‌ضرب‌های پالیندروم",
   "exercise:palindrome-products:blurb": "حاصل‌ضرب‌های پالیندروم را در یک بازه‌ی داده‌شده تشخیص دهید.",
-  "exercise:palindrome-products:source": "مسئله‌ی ۴ در Project Euler"
+  "exercise:palindrome-products:source": "مسئله‌ی ۴ در Project Euler",
+  "exercise:resistor-color-tolerance:name": "تلورانس رنگ مقاومت",
+  "exercise:resistor-color-tolerance:blurb": "کدهای رنگی به‌کاررفته روی مقاومت‌هایی با نوارهای مختلف را به برچسبی خوانا برای انسان تبدیل کنید.",
+  "exercise:resistor-color-tolerance:source": "@meatball133"
 }
