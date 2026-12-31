@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "倒水问题",
   "exercise:pascals-triangle:name": "帕斯卡三角形",
   "exercise:pascals-triangle:blurb": "计算帕斯卡三角形，直到给定的行数。",
-  "exercise:pascals-triangle:source": "Wolfram Math World 上的帕斯卡三角形"
+  "exercise:pascals-triangle:source": "Wolfram Math World 上的帕斯卡三角形",
+  "exercise:parallel-letter-frequency:name": "并行字母频率",
+  "exercise:parallel-letter-frequency:blurb": "使用并行计算统计文本中字母出现的频率。"
 }

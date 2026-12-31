@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "물 붓기 문제",
   "exercise:pascals-triangle:name": "파스칼의 삼각형",
   "exercise:pascals-triangle:blurb": "주어진 행 수까지 파스칼의 삼각형을 계산해요.",
-  "exercise:pascals-triangle:source": "Wolfram Math World의 파스칼의 삼각형"
+  "exercise:pascals-triangle:source": "Wolfram Math World의 파스칼의 삼각형",
+  "exercise:parallel-letter-frequency:name": "병렬 문자 빈도",
+  "exercise:parallel-letter-frequency:blurb": "병렬 연산을 사용해 텍스트에서 문자의 빈도를 세어요."
 }

@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "पानी डालने की समस्या",
   "exercise:pascals-triangle:name": "पास्कल का त्रिभुज",
   "exercise:pascals-triangle:blurb": "दी गई पंक्तियों की संख्या तक पास्कल का त्रिभुज निकालिए।",
-  "exercise:pascals-triangle:source": "Wolfram Math World पर Pascal's Triangle"
+  "exercise:pascals-triangle:source": "Wolfram Math World पर Pascal's Triangle",
+  "exercise:parallel-letter-frequency:name": "समानांतर अक्षर आवृत्ति",
+  "exercise:parallel-letter-frequency:blurb": "समानांतर गणना का इस्तेमाल करके टेक्स्टों में अक्षरों की आवृत्ति गिनिए।"
 }

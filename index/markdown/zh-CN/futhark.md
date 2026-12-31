@@ -207,6 +207,10 @@ This page is generated from [the index](../../json/zh-CN/futhark.json) by `scrip
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pangram/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/81/7c/872d90714d0a0ec02f76def55091630f7ff5.md)
 - `introduction.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pangram/.docs/introduction.md)): [Latest](../../../locales/zh-CN/content/32/b6/f1fc3178c36f2677b2d7bbeb35bafd6c786d.md)
 
+### Parallel Letter Frequency (并行字母频率)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/parallel-letter-frequency/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/61/47/b90af7ffabb5b826dc5a6d0a6439859335c7.md)
+
 ### Pascal's Triangle (帕斯卡三角形)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/pascals-triangle/.docs/instructions.md)): [Latest](../../../locales/zh-CN/content/4f/a8/8553825636eca6a9053583288e07ed0e1cda.md)

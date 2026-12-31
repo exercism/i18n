@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "Problema dos baldes de água",
   "exercise:pascals-triangle:name": "Triângulo de Pascal",
   "exercise:pascals-triangle:blurb": "Calcule o triângulo de Pascal até um determinado número de linhas.",
-  "exercise:pascals-triangle:source": "Triângulo de Pascal no Wolfram Math World"
+  "exercise:pascals-triangle:source": "Triângulo de Pascal no Wolfram Math World",
+  "exercise:parallel-letter-frequency:name": "Frequência de Letras em Paralelo",
+  "exercise:parallel-letter-frequency:blurb": "Conte a frequência de letras em textos usando computação paralela."
 }

@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "Πρόβλημα έκχυσης νερού",
   "exercise:pascals-triangle:name": "Τρίγωνο του Πασκάλ",
   "exercise:pascals-triangle:blurb": "Υπολόγισε το τρίγωνο του Πασκάλ μέχρι έναν δεδομένο αριθμό σειρών.",
-  "exercise:pascals-triangle:source": "Το τρίγωνο του Πασκάλ στο Wolfram Math World"
+  "exercise:pascals-triangle:source": "Το τρίγωνο του Πασκάλ στο Wolfram Math World",
+  "exercise:parallel-letter-frequency:name": "Παράλληλη συχνότητα γραμμάτων",
+  "exercise:parallel-letter-frequency:blurb": "Μέτρησε τη συχνότητα των γραμμάτων σε κείμενα χρησιμοποιώντας παράλληλο υπολογισμό."
 }

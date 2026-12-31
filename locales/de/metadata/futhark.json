@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "Water Pouring Problem",
   "exercise:pascals-triangle:name": "Pascalsches Dreieck",
   "exercise:pascals-triangle:blurb": "Berechne das Pascalsche Dreieck bis zu einer gegebenen Anzahl von Zeilen.",
-  "exercise:pascals-triangle:source": "Pascal's Triangle bei Wolfram Math World"
+  "exercise:pascals-triangle:source": "Pascal's Triangle bei Wolfram Math World",
+  "exercise:parallel-letter-frequency:name": "Parallele Buchstabenhäufigkeit",
+  "exercise:parallel-letter-frequency:blurb": "Zähle die Häufigkeit von Buchstaben in Texten mithilfe paralleler Berechnung."
 }

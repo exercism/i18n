@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "Задача про переливання води",
   "exercise:pascals-triangle:name": "Трикутник Паскаля",
   "exercise:pascals-triangle:blurb": "Обчисліть трикутник Паскаля до заданої кількості рядків.",
-  "exercise:pascals-triangle:source": "Трикутник Паскаля на Wolfram Math World"
+  "exercise:pascals-triangle:source": "Трикутник Паскаля на Wolfram Math World",
+  "exercise:parallel-letter-frequency:name": "Паралельний підрахунок частоти літер",
+  "exercise:parallel-letter-frequency:blurb": "Порахуйте частоту літер у текстах, використовуючи паралельні обчислення."
 }

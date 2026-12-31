@@ -275,5 +275,7 @@
   "exercise:two-bucket:source": "水差し問題",
   "exercise:pascals-triangle:name": "パスカルの三角形",
   "exercise:pascals-triangle:blurb": "指定された行数までのパスカルの三角形を計算します。",
-  "exercise:pascals-triangle:source": "Wolfram Math Worldのパスカルの三角形"
+  "exercise:pascals-triangle:source": "Wolfram Math Worldのパスカルの三角形",
+  "exercise:parallel-letter-frequency:name": "並列文字頻度",
+  "exercise:parallel-letter-frequency:blurb": "並列計算を使って、テキスト中の文字の出現頻度を数えます。"
 }
