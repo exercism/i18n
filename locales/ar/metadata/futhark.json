@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "المسألة 4 في Project Euler",
   "exercise:resistor-color-tolerance:name": "سماحية ألوان المقاومة",
   "exercise:resistor-color-tolerance:blurb": "حوّل أكواد الألوان المستخدمة في المقاومات ذات الأشرطة المختلفة إلى تسمية يمكن للبشر قراءتها.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "الترشيح",
+  "exercise:strain:blurb": "نفّذ عمليتي `keep` و`discard` على المجموعات.",
+  "exercise:strain:source": "محادثة مع James Edward Gray II"
 }

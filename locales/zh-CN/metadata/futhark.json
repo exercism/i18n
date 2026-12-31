@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Project Euler 第 4 题",
   "exercise:resistor-color-tolerance:name": "电阻色环容差",
   "exercise:resistor-color-tolerance:blurb": "把电阻上不同色环所用的色码转换成人类可读的标签。",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "筛选",
+  "exercise:strain:blurb": "在集合上实现`keep`和`discard`操作。",
+  "exercise:strain:source": "与 James Edward Gray II 的对话"
 }

@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Задача 4 з Project Euler",
   "exercise:resistor-color-tolerance:name": "Кольоровий допуск резистора",
   "exercise:resistor-color-tolerance:blurb": "Перетворіть кольорові коди, які використовують на резисторах із різною кількістю смуг, у зрозумілу для людини позначку.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "Відбір",
+  "exercise:strain:blurb": "Реалізуйте операції `keep` і `discard` над колекціями.",
+  "exercise:strain:source": "Розмова з James Edward Gray II"
 }

@@ -349,6 +349,10 @@ This page is generated from [the index](../../json/bn/futhark.json) by `scripts/
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/state-of-tic-tac-toe/.docs/instructions.md)): [Latest](../../../locales/bn/content/1a/03/ebb6cb4c4468e3c93f90e0a76e4f1812ec55.md)
 
+### Strain (স্ট্রেইন)
+
+- `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/strain/.docs/instructions.md)): [Latest](../../../locales/bn/content/34/69/ae6579d482e30ce3deac8cf0baf2a6a83cb2.md)
+
 ### Sublist (সাবলিস্ট)
 
 - `instructions.md` ([English](https://github.com/exercism/futhark/blob/main/exercises/practice/sublist/.docs/instructions.md)): [Latest](../../../locales/bn/content/82/28/edc6ce2f1aa9fd7171fa9d482b1fb5a50a62.md)

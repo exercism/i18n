@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Project Euler의 Problem 4",
   "exercise:resistor-color-tolerance:name": "저항 색 허용 오차",
   "exercise:resistor-color-tolerance:blurb": "여러 띠가 있는 저항기에 사용되는 색상 코드를 사람이 읽을 수 있는 레이블로 변환해요.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "거르기",
+  "exercise:strain:blurb": "컬렉션에 대한 `keep`과 `discard` 연산을 구현해요.",
+  "exercise:strain:source": "James Edward Gray II와의 대화"
 }

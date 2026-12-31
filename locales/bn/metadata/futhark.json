@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Project Euler-এর Problem 4।",
   "exercise:resistor-color-tolerance:name": "রেজিস্টর কালার টলারেন্স",
   "exercise:resistor-color-tolerance:blurb": "বিভিন্ন ব্যান্ডযুক্ত রেজিস্টরে ব্যবহৃত রঙের কোডকে মানুষের পড়ার উপযোগী লেবেলে রূপান্তর করুন।",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "স্ট্রেইন",
+  "exercise:strain:blurb": "কলেকশনের উপর `keep` ও `discard` অপারেশন বাস্তবায়ন করুন।",
+  "exercise:strain:source": "James Edward Gray II-এর সাথে কথোপকথন"
 }

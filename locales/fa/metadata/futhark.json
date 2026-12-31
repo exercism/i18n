@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "مسئله‌ی ۴ در Project Euler",
   "exercise:resistor-color-tolerance:name": "تلورانس رنگ مقاومت",
   "exercise:resistor-color-tolerance:blurb": "کدهای رنگی به‌کاررفته روی مقاومت‌هایی با نوارهای مختلف را به برچسبی خوانا برای انسان تبدیل کنید.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "صاف‌کردن",
+  "exercise:strain:blurb": "عمل‌های `keep` و `discard` را روی مجموعه‌ها پیاده‌سازی کنید.",
+  "exercise:strain:source": "گفت‌وگو با James Edward Gray II"
 }

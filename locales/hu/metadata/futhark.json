@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "A Project Euler 4. feladata",
   "exercise:resistor-color-tolerance:name": "Ellenállás színtűrése",
   "exercise:resistor-color-tolerance:blurb": "Alakítsd át az ellenállásokon különböző sávokkal használt színkódokat ember számára olvasható címkévé.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "Szűrés",
+  "exercise:strain:blurb": "Valósítsd meg a `keep` és `discard` műveletet a kollekciókon.",
+  "exercise:strain:source": "Beszélgetés James Edward Gray II-vel"
 }

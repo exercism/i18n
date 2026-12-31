@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Project EulerのProblem 4",
   "exercise:resistor-color-tolerance:name": "抵抗器のカラーコードの許容差",
   "exercise:resistor-color-tolerance:blurb": "異なるバンドを持つ抵抗器で使われるカラーコードを、人が読めるラベルに変換します。",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "選別",
+  "exercise:strain:blurb": "コレクションに対する`keep`と`discard`の操作を実装します。",
+  "exercise:strain:source": "James Edward Gray IIとの会話"
 }

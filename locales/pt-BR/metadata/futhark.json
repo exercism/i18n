@@ -266,5 +266,8 @@
   "exercise:palindrome-products:source": "Problema 4 do Project Euler",
   "exercise:resistor-color-tolerance:name": "Tolerância de cores de resistores",
   "exercise:resistor-color-tolerance:blurb": "Converta códigos de cores, como os usados em resistores com diferentes faixas, para um rótulo legível para humanos.",
-  "exercise:resistor-color-tolerance:source": "@meatball133"
+  "exercise:resistor-color-tolerance:source": "@meatball133",
+  "exercise:strain:name": "Filtragem",
+  "exercise:strain:blurb": "Implemente as operações `keep` e `discard` em coleções.",
+  "exercise:strain:source": "Conversa com James Edward Gray II"
 }
