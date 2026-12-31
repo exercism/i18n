@@ -470,7 +470,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:regular-expressions:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:rich-comparisons:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
-  "concept:sequences:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
+  "concept:sequences:blurb": "Dolgozz stringekkel, listákkal, tuple-ökkel és más típusokkal a Python közös szekvenciaműveleteivel.",
   "concept:string-methods-splitting:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:testing:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:text-processing:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",

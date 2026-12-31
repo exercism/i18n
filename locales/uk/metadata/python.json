@@ -470,7 +470,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: додати короткий опис для цієї концепції",
   "concept:regular-expressions:blurb": "TODO: додати короткий опис для цієї концепції",
   "concept:rich-comparisons:blurb": "TODO: додати короткий опис для цієї концепції",
-  "concept:sequences:blurb": "TODO: додати короткий опис для цієї концепції",
+  "concept:sequences:blurb": "Працюйте з рядками тексту, списками, кортежами та іншими типами, використовуючи спільні операції над послідовностями в Python.",
   "concept:string-methods-splitting:blurb": "TODO: додати короткий опис для цієї концепції",
   "concept:testing:blurb": "TODO: додати короткий опис для цієї концепції",
   "concept:text-processing:blurb": "TODO: додати короткий опис для цієї концепції",

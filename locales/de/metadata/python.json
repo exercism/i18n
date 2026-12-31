@@ -467,7 +467,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:regular-expressions:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:rich-comparisons:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
-  "concept:sequences:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
+  "concept:sequences:blurb": "Mit Strings, Listen, Tupeln und anderen Typen arbeiten, indem du die gemeinsamen Sequenzoperationen von Python nutzt.",
   "concept:string-methods-splitting:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:testing:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:text-processing:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",

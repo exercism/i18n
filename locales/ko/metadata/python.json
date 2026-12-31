@@ -468,7 +468,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:regular-expressions:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:rich-comparisons:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
-  "concept:sequences:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
+  "concept:sequences:blurb": "Python의 공통 시퀀스 연산을 사용해 문자열, 배열, 튜플 등 여러 타입을 다뤄요.",
   "concept:string-methods-splitting:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:testing:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:text-processing:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",

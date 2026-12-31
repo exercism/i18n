@@ -469,7 +469,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: この概念の説明文を追加してください",
   "concept:regular-expressions:blurb": "TODO: この概念の説明文を追加してください",
   "concept:rich-comparisons:blurb": "TODO: この概念の説明文を追加してください",
-  "concept:sequences:blurb": "TODO: この概念の説明文を追加してください",
+  "concept:sequences:blurb": "文字列、配列、タプルなど、さまざまな型を、Pythonの共通のシーケンス操作で扱います。",
   "concept:string-methods-splitting:blurb": "TODO: この概念の説明文を追加してください",
   "concept:testing:blurb": "TODO: この概念の説明文を追加してください",
   "concept:text-processing:blurb": "TODO: この概念の説明文を追加してください",

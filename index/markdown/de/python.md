@@ -1177,8 +1177,10 @@ This page is generated from [the index](../../json/de/python.json) by `scripts/b
 
 ### Sequences (Sequenzen)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/de/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/de/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/de/content/8c/3e/cd2d87cc6a8366b391d8963b1572bde08f88.md)
+  - [`fcde74642c`](../../../locales/de/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/de/content/d3/40/bdf3ce4dffe9038641dfcdd7b8d461423456.md)
+  - [`c628150d56`](../../../locales/de/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### Sets (Mengen)
 

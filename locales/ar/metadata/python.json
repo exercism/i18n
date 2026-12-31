@@ -468,7 +468,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:regular-expressions:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:rich-comparisons:blurb": "TODO: أضف وصفًا لهذا المفهوم",
-  "concept:sequences:blurb": "TODO: أضف وصفًا لهذا المفهوم",
+  "concept:sequences:blurb": "تعامل مع السلاسل النصية والمصفوفات والصفوف وأنواع أخرى باستخدام عمليات التسلسل المشتركة في Python.",
   "concept:string-methods-splitting:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:testing:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:text-processing:blurb": "TODO: أضف وصفًا لهذا المفهوم",

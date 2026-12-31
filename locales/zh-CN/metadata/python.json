@@ -468,7 +468,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO：为该概念添加简介",
   "concept:regular-expressions:blurb": "TODO：为该概念添加简介",
   "concept:rich-comparisons:blurb": "TODO：为该概念添加简介",
-  "concept:sequences:blurb": "TODO：为该概念添加简介",
+  "concept:sequences:blurb": "使用 Python 通用的序列操作，处理字符串、数组、元组和其他类型。",
   "concept:string-methods-splitting:blurb": "TODO：为该概念添加简介",
   "concept:testing:blurb": "TODO：为该概念添加简介",
   "concept:text-processing:blurb": "TODO：为该概念添加简介",

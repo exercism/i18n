@@ -469,7 +469,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO: adicionar uma descrição para este conceito",
   "concept:regular-expressions:blurb": "TODO: adicionar uma descrição para este conceito",
   "concept:rich-comparisons:blurb": "TODO: adicionar uma descrição para este conceito",
-  "concept:sequences:blurb": "TODO: adicionar uma descrição para este conceito",
+  "concept:sequences:blurb": "Trabalhe com strings, listas, tuplas e outros tipos usando as operações de sequência compartilhadas do Python.",
   "concept:string-methods-splitting:blurb": "TODO: adicionar uma descrição para este conceito",
   "concept:testing:blurb": "TODO: adicionar uma descrição para este conceito",
   "concept:text-processing:blurb": "TODO: adicionar uma descrição para este conceito",

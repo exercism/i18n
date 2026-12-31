@@ -1177,8 +1177,10 @@ This page is generated from [the index](../../json/uk/python.json) by `scripts/b
 
 ### Sequences (Послідовності)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/uk/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/uk/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/uk/content/8c/3e/cd2d87cc6a8366b391d8963b1572bde08f88.md)
+  - [`fcde74642c`](../../../locales/uk/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/uk/content/d3/40/bdf3ce4dffe9038641dfcdd7b8d461423456.md)
+  - [`c628150d56`](../../../locales/uk/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### Sets (Множини)
 

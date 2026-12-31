@@ -468,7 +468,7 @@
   "concept:raising-and-handling-errors:blurb": "TODO : ajouter une description pour ce concept",
   "concept:regular-expressions:blurb": "TODO : ajouter une description pour ce concept",
   "concept:rich-comparisons:blurb": "TODO : ajouter une description pour ce concept",
-  "concept:sequences:blurb": "TODO : ajouter une description pour ce concept",
+  "concept:sequences:blurb": "Travaille avec des chaînes de caractères, des tableaux, des tuples et d'autres types grâce aux opérations de séquence communes de Python.",
   "concept:string-methods-splitting:blurb": "TODO : ajouter une description pour ce concept",
   "concept:testing:blurb": "TODO : ajouter une description pour ce concept",
   "concept:text-processing:blurb": "TODO : ajouter une description pour ce concept",
