@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO : ajouter une description pour ce concept",
   "concept:unicode-regular-expressions:blurb": "TODO : ajouter une description pour ce concept",
   "concept:user-defined-errors:blurb": "TODO : ajouter une description pour ce concept",
-  "concept:walrus-operator:blurb": "TODO : ajouter une description pour ce concept",
+  "concept:walrus-operator:blurb": "L'opérateur walrus, dont le nom officiel est « expression d'affectation », affecte des valeurs à des noms au sein d'une expression plus vaste.",
   "concept:with-statement:blurb": "TODO : ajouter une description pour ce concept",
   "track:blurb": "Python est un langage de programmation orienté objet, clair et puissant, doté d'une syntaxe élégante et facile à lire. Il est idéal pour le prototypage et les tâches ponctuelles, mais il est aussi très utilisé en calcul scientifique, en développement web et en automatisation.",
   "key_feature:powerful:title": "Batteries incluses",

@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:unicode-regular-expressions:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:user-defined-errors:blurb": "TODO: أضف وصفًا لهذا المفهوم",
-  "concept:walrus-operator:blurb": "TODO: أضف وصفًا لهذا المفهوم",
+  "concept:walrus-operator:blurb": "يُعرف عامل الفظ رسميًا باسم تعبيرات الإسناد، وهو يُسند القيم إلى الأسماء في أثناء تعبير أكبر.",
   "concept:with-statement:blurb": "TODO: أضف وصفًا لهذا المفهوم",
   "concept:functions:blurb": "الدالة هي أي كائن في Python يمكن تطبيق عملية استدعاء الدالة عليه. يمكن للدوال أن تستقبل صفرًا أو أكثر من الوسائط من أي كائن صالح في Python، بما في ذلك دوال أو أصناف أخرى. تحتوي أجسام الدوال على عبارة واحدة أو أكثر، وتُرجع قيمة ما إلى المستدعي. أما الدوال التي لا تُرجع قيمًا صريحة، فستُرجع `None`.",
   "concept:functools:blurb": "توفّر وحدة `functools` أدوات للتعامل مع الدوال عالية الرتبة والكائنات القابلة للاستدعاء والتأثير عليها.",

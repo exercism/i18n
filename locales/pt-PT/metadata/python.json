@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO: adicionar descrição para este conceito",
   "concept:unicode-regular-expressions:blurb": "TODO: adicionar descrição para este conceito",
   "concept:user-defined-errors:blurb": "TODO: adicionar descrição para este conceito",
-  "concept:walrus-operator:blurb": "TODO: adicionar descrição para este conceito",
+  "concept:walrus-operator:blurb": "Chamado formalmente de expressões de atribuição, o operador morsa atribui valores a nomes como parte de uma expressão maior.",
   "concept:with-statement:blurb": "TODO: adicionar descrição para este conceito",
   "track:blurb": "O Python é uma linguagem de programação orientada a objetos, clara e poderosa, com uma sintaxe elegante e fácil de ler. É ideal para prototipagem e tarefas ad-hoc, mas também é muito usada em computação científica, desenvolvimento web e automação.",
   "key_feature:powerful:title": "Baterias incluídas",

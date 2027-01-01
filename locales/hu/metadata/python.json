@@ -477,7 +477,7 @@
   "concept:type-hinting:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:unicode-regular-expressions:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "concept:user-defined-errors:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
-  "concept:walrus-operator:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
+  "concept:walrus-operator:blurb": "Hivatalosan értékadó kifejezésnek nevezik: a walrus operátor egy nagyobb kifejezés részeként rendel értéket nevekhez.",
   "concept:with-statement:blurb": "TODO: adj hozzá ismertetőt ehhez a fogalomhoz",
   "track:blurb": "A Python egy letisztult és hatékony, objektumorientált programozási nyelv, elegáns és könnyen olvasható szintaxissal. Ideális prototípuskészítéshez és alkalmi feladatokhoz, de széles körben használják a tudományos számítástechnikában, a webfejlesztésben és az automatizálásban is.",
   "key_feature:powerful:title": "Beépített elemek",

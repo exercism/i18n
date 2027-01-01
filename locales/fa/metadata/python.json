@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO: توضیح کوتاه این مفهوم را اضافه کنید.",
   "concept:unicode-regular-expressions:blurb": "TODO: توضیح کوتاه این مفهوم را اضافه کنید.",
   "concept:user-defined-errors:blurb": "TODO: توضیح کوتاه این مفهوم را اضافه کنید.",
-  "concept:walrus-operator:blurb": "TODO: توضیح کوتاه این مفهوم را اضافه کنید.",
+  "concept:walrus-operator:blurb": "«عملگر walrus» که به‌درستی «عبارت‌های انتساب» نامیده می‌شود، مقادیر را در میانه‌ی یک عبارت بزرگ‌تر به اسم‌ها انتساب می‌دهد.",
   "concept:with-statement:blurb": "TODO: توضیح کوتاه این مفهوم را اضافه کنید.",
   "track:blurb": "Python یک زبان برنامه‌نویسی شیءگرا، شفاف و قدرتمند با نحوه‌ی نگارشی زیبا و آسان برای خواندن است. این زبان برای نمونه‌سازی و کارهای موردی ایده‌آل است، اما در محاسبات علمی، توسعه‌ی وب و خودکارسازی هم به‌طور گسترده به کار می‌رود.",
   "key_feature:powerful:title": "همه‌چیز همراه",

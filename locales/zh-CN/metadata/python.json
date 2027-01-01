@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO：为该概念添加简介",
   "concept:unicode-regular-expressions:blurb": "TODO：为该概念添加简介",
   "concept:user-defined-errors:blurb": "TODO：为该概念添加简介",
-  "concept:walrus-operator:blurb": "TODO：为该概念添加简介",
+  "concept:walrus-operator:blurb": "它的正式名称是赋值表达式，海象运算符可以在更大的表达式内部把值赋给名称。",
   "concept:with-statement:blurb": "TODO：为该概念添加简介",
   "track:blurb": "Python 是一门清晰而强大的面向对象编程语言，语法优雅、易读。它非常适合做原型开发和临时任务，在科学计算、Web 开发和自动化领域也应用广泛。",
   "key_feature:powerful:title": "开箱即用",

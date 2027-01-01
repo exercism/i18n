@@ -474,7 +474,7 @@
   "concept:type-hinting:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:unicode-regular-expressions:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "concept:user-defined-errors:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
-  "concept:walrus-operator:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
+  "concept:walrus-operator:blurb": "Korrekt heißen sie Zuweisungsausdrücke: Der Walrus-Operator weist Namen als Teil eines größeren Ausdrucks Werte zu.",
   "concept:with-statement:blurb": "TODO: Beschreibung für dieses Konzept hinzufügen",
   "track:blurb": "Python ist eine klare und mächtige objektorientierte Programmiersprache mit einer eleganten und leicht lesbaren Syntax. Sie eignet sich ideal für Prototyping und Ad-hoc-Aufgaben, wird aber auch häufig im wissenschaftlichen Rechnen, in der Webentwicklung und in der Automatisierung eingesetzt.",
   "key_feature:powerful:title": "Batterien inklusive",

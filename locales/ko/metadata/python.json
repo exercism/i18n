@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:unicode-regular-expressions:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "concept:user-defined-errors:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
-  "concept:walrus-operator:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
+  "concept:walrus-operator:blurb": "정식 명칭은 대입 표현식이고, 바다코끼리 연산자는 더 큰 표현식의 일부로 이름에 값을 대입해요.",
   "concept:with-statement:blurb": "TODO: 이 개념에 대한 설명을 추가해 주세요",
   "track:blurb": "Python은 우아하고 읽기 쉬운 문법을 갖춘, 명확하고 강력한 객체 지향 프로그래밍 언어예요. 프로토타이핑과 임시 작업에 이상적이면서도 과학 컴퓨팅, 웹 개발, 자동화 분야에서도 폭넓게 쓰여요.",
   "key_feature:powerful:title": "배터리 포함",

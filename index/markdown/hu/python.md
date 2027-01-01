@@ -1484,9 +1484,11 @@ This page is generated from [the index](../../json/hu/python.json) by `scripts/b
 
 ### Walrus Operator (Rozmár-operátor)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/hu/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/hu/content/d1/27/bc414bb1428df39b5e4eed6de7d3291cf5ab.md)
+  - [`fcde74642c`](../../../locales/hu/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/hu/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/hu/content/9a/51/e9629ea949ab009b45e546e32e08bab98949.md)
+  - [`c628150d56`](../../../locales/hu/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
   - [`e69de29bb2`](../../../locales/hu/content/e6/9d/e29bb2d1d6434b8b29ae775ad8c2e48c5391.md)
 
 ### With Statement (With utasítás)

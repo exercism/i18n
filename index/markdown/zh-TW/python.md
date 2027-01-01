@@ -1244,8 +1244,10 @@ This page is generated from [the index](../../json/zh-TW/python.json) by `script
 
 ### Walrus Operator (海象運算子)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/zh-TW/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/zh-TW/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/zh-TW/content/d1/27/bc414bb1428df39b5e4eed6de7d3291cf5ab.md)
+  - [`fcde74642c`](../../../locales/zh-TW/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/zh-TW/content/9a/51/e9629ea949ab009b45e546e32e08bab98949.md)
+  - [`c628150d56`](../../../locales/zh-TW/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### With Statement (\`with\` 敘述)
 

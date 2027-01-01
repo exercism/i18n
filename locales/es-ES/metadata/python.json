@@ -476,7 +476,7 @@
   "concept:type-hinting:blurb": "TODO: añadir una descripción para este concepto",
   "concept:unicode-regular-expressions:blurb": "TODO: añadir una descripción para este concepto",
   "concept:user-defined-errors:blurb": "TODO: añadir una descripción para este concepto",
-  "concept:walrus-operator:blurb": "TODO: añadir una descripción para este concepto",
+  "concept:walrus-operator:blurb": "El operador morsa, conocido formalmente como expresión de asignación, asigna valores a nombres como parte de una expresión más amplia.",
   "concept:with-statement:blurb": "TODO: añadir una descripción para este concepto",
   "track:blurb": "Python es un lenguaje de programación orientado a objetos, claro y potente, con una sintaxis elegante y fácil de leer. Es ideal para crear prototipos y para tareas puntuales, pero también se usa mucho en computación científica, desarrollo web y automatización.",
   "key_feature:powerful:title": "Pilas incluidas",

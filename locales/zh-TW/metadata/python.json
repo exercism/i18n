@@ -475,7 +475,7 @@
   "concept:type-hinting:blurb": "TODO：為這個概念加上簡介",
   "concept:unicode-regular-expressions:blurb": "TODO：為這個概念加上簡介",
   "concept:user-defined-errors:blurb": "TODO：為這個概念加上簡介",
-  "concept:walrus-operator:blurb": "TODO：為這個概念加上簡介",
+  "concept:walrus-operator:blurb": "海象運算子的正式名稱是賦值運算式，它會在較大的運算式中將值指定給名稱。",
   "concept:with-statement:blurb": "TODO：為這個概念加上簡介",
   "track:blurb": "Python 是一門清晰且強大的物件導向程式語言，語法優雅且易讀。它非常適合製作原型和臨時任務，也廣泛應用於科學運算、網頁開發與自動化。",
   "key_feature:powerful:title": "內建齊全",

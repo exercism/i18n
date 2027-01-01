@@ -476,7 +476,7 @@
   "concept:type-hinting:blurb": "TODO: aggiungere una descrizione per questo concetto",
   "concept:unicode-regular-expressions:blurb": "TODO: aggiungere una descrizione per questo concetto",
   "concept:user-defined-errors:blurb": "TODO: aggiungere una descrizione per questo concetto",
-  "concept:walrus-operator:blurb": "TODO: aggiungere una descrizione per questo concetto",
+  "concept:walrus-operator:blurb": "Chiamato propriamente «espressione di assegnazione», l'operatore walrus assegna valori a nomi come parte di un'espressione più grande.",
   "concept:with-statement:blurb": "TODO: aggiungere una descrizione per questo concetto",
   "track:blurb": "Python è un linguaggio di programmazione orientato agli oggetti, chiaro e potente, con una sintassi elegante e facile da leggere. È ideale per la prototipazione e le attività occasionali, ma è anche molto usato nel calcolo scientifico, nello sviluppo web e nell'automazione.",
   "key_feature:powerful:title": "Batterie incluse",

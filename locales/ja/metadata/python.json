@@ -476,7 +476,7 @@
   "concept:type-hinting:blurb": "TODO: この概念の説明文を追加してください",
   "concept:unicode-regular-expressions:blurb": "TODO: この概念の説明文を追加してください",
   "concept:user-defined-errors:blurb": "TODO: この概念の説明文を追加してください",
-  "concept:walrus-operator:blurb": "TODO: この概念の説明文を追加してください",
+  "concept:walrus-operator:blurb": "正式には代入式と呼ばれるセイウチ演算子は、より大きな式の一部として名前に値を代入します。",
   "concept:with-statement:blurb": "TODO: この概念の説明文を追加してください",
   "track:blurb": "Pythonは、すっきりとしていて強力なオブジェクト指向プログラミング言語で、洗練された読みやすい構文が特徴です。プロトタイピングやその場のちょっとした作業に最適ですが、科学技術計算、Web開発、自動化などでも広く使われています。",
   "key_feature:powerful:title": "バッテリー同梱",
