@@ -795,7 +795,8 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 ### Card Games (Giochi di carte)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/card-games/.docs/instructions.md)): [Latest](../../../locales/it/content/3b/60/d0b6fed2f24ebc97c4957b092f1e0184529e.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/it/content/bb/0c/23811710b86e14eb49196cb6ccde9cda7b3b.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/card-games/.docs/introduction.md)): [Latest](../../../locales/it/content/04/d4/dbee4e79700c8b7f8236869ec53eb6df4262.md)
+  - [`bb0c238117`](../../../locales/it/content/bb/0c/23811710b86e14eb49196cb6ccde9cda7b3b.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/card-games/.docs/hints.md)): [Latest](../../../locales/it/content/56/34/3b7b16d27c072d86952ae9390a9c6fc1ce9d.md)
 
 ### Cater Waiter (Cameriere di catering)
@@ -807,7 +808,8 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 ### Chaitana's Colossal Coaster (Le montagne russe colossali di Chaitana)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/chaitanas-colossal-coaster/.docs/instructions.md)): [Latest](../../../locales/it/content/0a/5b/f25ff0de3959f3e24ebbebfa7f1bf4f23d8d.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/chaitanas-colossal-coaster/.docs/introduction.md)): [Latest](../../../locales/it/content/bf/bf/05375226f2a066546ef21f93d8ee925baccf.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/chaitanas-colossal-coaster/.docs/introduction.md)): [Latest](../../../locales/it/content/57/ae/ce5534aecc742305c43e84f635b2c050f0d8.md)
+  - [`bfbf053752`](../../../locales/it/content/bf/bf/05375226f2a066546ef21f93d8ee925baccf.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/chaitanas-colossal-coaster/.docs/hints.md)): [Latest](../../../locales/it/content/36/16/fc4fbfee7217f112bd93c2751bd00273a1ef.md)
 
 ### Currency Exchange (Cambio valuta)
@@ -849,13 +851,15 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 ### Little Sister's Essay (Il tema della sorellina)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-essay/.docs/instructions.md)): [Latest](../../../locales/it/content/77/61/351314318f0d7c09a6d51f35b3194466bb43.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-essay/.docs/introduction.md)): [Latest](../../../locales/it/content/0e/ac/edfee07045d8fd53169a87d00d94fef0aeab.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-essay/.docs/introduction.md)): [Latest](../../../locales/it/content/39/17/a63fae915337f1bb100f31fd932590c5f4c0.md)
+  - [`0eacedfee0`](../../../locales/it/content/0e/ac/edfee07045d8fd53169a87d00d94fef0aeab.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-essay/.docs/hints.md)): [Latest](../../../locales/it/content/e8/42/b3ad8feb27adb7f064ff6df312955d69d179.md)
 
 ### Little Sister's Vocabulary (Il vocabolario della sorellina)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-vocab/.docs/instructions.md)): [Latest](../../../locales/it/content/99/18/45a704393d54a6981d269e340a5e508a15fd.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-vocab/.docs/introduction.md)): [Latest](../../../locales/it/content/db/60/90fa8adc9cf32e12e4a85f8cd30ed5cdbf80.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-vocab/.docs/introduction.md)): [Latest](../../../locales/it/content/4a/6e/40f7ec53e4288f2d95fb18858a6ea9c7d220.md)
+  - [`db6090fa8a`](../../../locales/it/content/db/60/90fa8adc9cf32e12e4a85f8cd30ed5cdbf80.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/little-sisters-vocab/.docs/hints.md)): [Latest](../../../locales/it/content/ea/bd/05e4734cf4038b3de8e9105be559e48930fc.md)
 
 ### Locomotive Engineer (Macchinista)
@@ -910,7 +914,8 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 ### Tisbury Treasure Hunt (La caccia al tesoro di Tisbury)
 
 - `instructions.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/instructions.md)): [Latest](../../../locales/it/content/b9/e5/14e512fec37de9ca9760337962f8425c1ada.md)
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/introduction.md)): [Latest](../../../locales/it/content/e4/88/57f20a9df00259bb999b1348b9bb1bb57ac2.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/introduction.md)): [Latest](../../../locales/it/content/c8/ed/9a7962991c17eab05960766bab55eebdfce8.md)
+  - [`e48857f20a`](../../../locales/it/content/e4/88/57f20a9df00259bb999b1348b9bb1bb57ac2.md)
 - `hints.md` ([English](https://github.com/exercism/python/blob/main/exercises/concept/tisbury-treasure-hunt/.docs/hints.md)): [Latest](../../../locales/it/content/16/8e/93ba7ff5212ecc32d5cd95fbef08272dda6d.md)
 
 ## Concepts
@@ -1102,13 +1107,17 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### List Methods (Metodi delle liste)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/list-methods/introduction.md)): [Latest](../../../locales/it/content/e7/05/4394370bc26df7ccc749aa9c6709910f77fe.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/list-methods/about.md)): [Latest](../../../locales/it/content/00/b4/1f325e5dc01e2442ea2411b148da41c29b14.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/list-methods/introduction.md)): [Latest](../../../locales/it/content/f7/df/a7d63a7e48878e1f4bf6788f3c1b4586db1f.md)
+  - [`e705439437`](../../../locales/it/content/e7/05/4394370bc26df7ccc749aa9c6709910f77fe.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/list-methods/about.md)): [Latest](../../../locales/it/content/d1/48/aca7e04f83299d5692f5cdb93204b1a70080.md)
+  - [`00b41f325e`](../../../locales/it/content/00/b4/1f325e5dc01e2442ea2411b148da41c29b14.md)
 
 ### Lists (Array)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/it/content/bd/68/b9a9d59773e17593fa6df626762b62bae959.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/lists/about.md)): [Latest](../../../locales/it/content/51/c4/4060d5c7aabd4c0be590e6d1097a3b290a65.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/it/content/ef/f6/f9a88c88d7d7788ee30db96d8ed80f59af67.md)
+  - [`bd68b9a9d5`](../../../locales/it/content/bd/68/b9a9d59773e17593fa6df626762b62bae959.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/lists/about.md)): [Latest](../../../locales/it/content/fe/52/0c0d71d637c68b675a03233a9262accd10d6.md)
+  - [`51c44060d5`](../../../locales/it/content/51/c4/4060d5c7aabd4c0be590e6d1097a3b290a65.md)
 
 ### Loops (Cicli)
 
@@ -1177,10 +1186,8 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### Sequences (Sequenze)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/it/content/8c/3e/cd2d87cc6a8366b391d8963b1572bde08f88.md)
-  - [`fcde74642c`](../../../locales/it/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/it/content/d3/40/bdf3ce4dffe9038641dfcdd7b8d461423456.md)
-  - [`c628150d56`](../../../locales/it/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/it/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/it/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### Sets (Insiemi)
 
@@ -1194,8 +1201,10 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### String Methods (Metodi delle stringhe)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/string-methods/introduction.md)): [Latest](../../../locales/it/content/94/1e/4e81bb170071a768f61651bf66b05117f4d1.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/string-methods/about.md)): [Latest](../../../locales/it/content/6c/9c/843b97c079c69e70c802c6ba9b6723b1f336.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/string-methods/introduction.md)): [Latest](../../../locales/it/content/74/0f/286590c6a8f7fa922ef52083ecb86ee73904.md)
+  - [`941e4e81bb`](../../../locales/it/content/94/1e/4e81bb170071a768f61651bf66b05117f4d1.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/string-methods/about.md)): [Latest](../../../locales/it/content/c8/bf/b17c65ff5cdb6f5b884b173277be0aa1b2ba.md)
+  - [`6c9c843b97`](../../../locales/it/content/6c/9c/843b97c079c69e70c802c6ba9b6723b1f336.md)
 
 ### String Methods Splitting (Suddivisione con i metodi delle stringhe)
 
@@ -1204,8 +1213,10 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### Strings (Stringhe)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/it/content/22/77/0fde4c84611d458a8df58b9d642a9a2c793d.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/strings/about.md)): [Latest](../../../locales/it/content/19/92/0adad31bd283deb0f6ed6b8db35572e5298c.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/strings/introduction.md)): [Latest](../../../locales/it/content/e7/ef/e065f124bfc7a6ad904e21306dd081bd37fa.md)
+  - [`22770fde4c`](../../../locales/it/content/22/77/0fde4c84611d458a8df58b9d642a9a2c793d.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/strings/about.md)): [Latest](../../../locales/it/content/bf/5f/1a9dd99ce8a7aaf2d32ecf295538382cd3e8.md)
+  - [`19920adad3`](../../../locales/it/content/19/92/0adad31bd283deb0f6ed6b8db35572e5298c.md)
 
 ### Testing
 
@@ -1219,8 +1230,10 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### Tuples (Tuple)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/tuples/introduction.md)): [Latest](../../../locales/it/content/42/71/336863ef188ecc4341b22c0bd694b670a687.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/tuples/about.md)): [Latest](../../../locales/it/content/e6/1c/d39eadbc9591a9fd472cb2bbfa22521635e8.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/tuples/introduction.md)): [Latest](../../../locales/it/content/a9/d9/1b70ddbb3cf6972ddcb846f3d4eb75592c11.md)
+  - [`4271336863`](../../../locales/it/content/42/71/336863ef188ecc4341b22c0bd694b670a687.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/tuples/about.md)): [Latest](../../../locales/it/content/ba/1c/2dfb7d2df6f3c92e6a0867678e27ed040c3c.md)
+  - [`e61cd39ead`](../../../locales/it/content/e6/1c/d39eadbc9591a9fd472cb2bbfa22521635e8.md)
 
 ### Type Hinting (Annotazioni di tipo)
 
@@ -1244,10 +1257,8 @@ This page is generated from [the index](../../json/it/python.json) by `scripts/b
 
 ### Walrus Operator (Operatore walrus)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/it/content/d1/27/bc414bb1428df39b5e4eed6de7d3291cf5ab.md)
-  - [`fcde74642c`](../../../locales/it/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/it/content/9a/51/e9629ea949ab009b45e546e32e08bab98949.md)
-  - [`c628150d56`](../../../locales/it/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/it/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/it/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### With Statement (Istruzione with)
 
