@@ -3723,5 +3723,8 @@
     "showDiagram": "Diagram megjelenítése",
     "tooLong": "A diagramok legfeljebb {{maxLength}} karakter hosszúak lehetnek.",
     "cantDraw": "Ezt a diagramot nem lehet megrajzolni:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} nem rendelkezik nyilvános profillal, de erről az említésről értesítést kapott."
   }
 }

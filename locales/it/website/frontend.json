@@ -3795,5 +3795,8 @@
     "showDiagram": "Mostra il diagramma",
     "tooLong": "I diagrammi possono avere fino a {{maxLength}} caratteri.",
     "cantDraw": "Questo diagramma non può essere disegnato:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} non ha un profilo pubblico, ma ha comunque ricevuto una notifica di questa menzione."
   }
 }

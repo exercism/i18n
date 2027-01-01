@@ -4068,5 +4068,8 @@
     "showDiagram": "إظهار المخطط",
     "tooLong": "يمكن أن يبلغ طول المخططات {{maxLength}} حرفًا كحد أقصى.",
     "cantDraw": "لا يمكن رسم هذا المخطط:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} لا يملك ملف تعريف عام، لكن أُبلِغ بهذه الإشارة."
   }
 }

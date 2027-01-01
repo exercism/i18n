@@ -3613,5 +3613,8 @@
     "showDiagram": "図を表示",
     "tooLong": "図は{{maxLength}}文字までです。",
     "cantDraw": "この図は描画できません："
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}}には公開プロフィールがありませんが、このメンションについては通知が届いています。"
   }
 }

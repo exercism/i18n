@@ -3613,5 +3613,8 @@
     "showDiagram": "다이어그램 보기",
     "tooLong": "다이어그램은 최대 {{maxLength}}자까지 만들 수 있어요.",
     "cantDraw": "이 다이어그램은 그릴 수 없어요:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} 님은 공개 프로필이 없지만, 이 멘션에 대한 알림을 받았어요."
   }
 }

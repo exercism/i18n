@@ -3613,5 +3613,8 @@
     "showDiagram": "顯示圖表",
     "tooLong": "圖表最多可有 {{maxLength}} 個字元。",
     "cantDraw": "無法繪製這張圖表："
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} 沒有公開的個人檔案，但他們已收到這則提及的通知。"
   }
 }

@@ -3704,5 +3704,8 @@
     "showDiagram": "نمایش نمودار",
     "tooLong": "طول نمودارها می‌تواند تا {{maxLength}} نویسه باشد.",
     "cantDraw": "این نمودار را نمی‌توان رسم کرد:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} پروفایل عمومی ندارد، اما از این منشن باخبر شده است."
   }
 }

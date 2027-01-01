@@ -3613,5 +3613,8 @@
     "showDiagram": "显示图表",
     "tooLong": "图表最多可以有 {{maxLength}} 个字符。",
     "cantDraw": "无法绘制这张图表："
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} 没有公开的个人资料，但已收到这条提及的通知。"
   }
 }

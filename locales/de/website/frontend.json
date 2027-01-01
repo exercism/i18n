@@ -3704,5 +3704,8 @@
     "showDiagram": "Diagramm anzeigen",
     "tooLong": "Diagramme können bis zu {{maxLength}} Zeichen lang sein.",
     "cantDraw": "Dieses Diagramm kann nicht gezeichnet werden:"
+  },
+  "utils/forum/mentions.ts": {
+    "unlinkedMention": "@{{handle}} hat kein öffentliches Profil, wurde aber über diese Erwähnung benachrichtigt."
   }
 }
