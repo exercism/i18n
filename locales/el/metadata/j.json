@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Δεδομένου ενός αλφαριθμητικού γρίφου, βρες τη σωστή λύση.",
   "exercise:grains:name": "Κόκκοι",
   "exercise:grains:blurb": "Υπολόγισε τον αριθμό των κόκκων σιταριού σε μια σκακιέρα, δεδομένου ότι ο αριθμός σε κάθε τετράγωνο διπλασιάζεται.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive, άσκηση 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive, άσκηση 6",
+  "exercise:flatten-array:name": "Ισοπέδωση Πίνακα",
+  "exercise:flatten-array:blurb": "Πάρε μια εμφωλευμένη λίστα και επέστρεψε μία μόνο λίστα με όλες τις τιμές εκτός από nil/null.",
+  "exercise:flatten-array:source": "Ερώτηση συνέντευξης"
 }

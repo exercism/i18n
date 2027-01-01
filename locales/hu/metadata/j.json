@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Adott egy alphametics rejtvény, keresd meg a helyes megoldást.",
   "exercise:grains:name": "Gabonaszemek",
   "exercise:grains:blurb": "Számítsd ki a sakktáblán lévő búzaszemek számát, feltéve, hogy a mezőkön lévő szemek száma megduplázódik.",
-  "exercise:grains:source": "A CodeRanch Cattle Drive, 6. feladat"
+  "exercise:grains:source": "A CodeRanch Cattle Drive, 6. feladat",
+  "exercise:flatten-array:name": "Tömb lapítása",
+  "exercise:flatten-array:blurb": "Vegyél egy egymásba ágyazott listát, és adj vissza egyetlen listát az összes értékkel, a nil/null kivételével.",
+  "exercise:flatten-array:source": "Interjúkérdés"
 }

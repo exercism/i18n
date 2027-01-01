@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Dado um quebra-cabeças de alfamética, encontra a solução correta.",
   "exercise:grains:name": "Grãos",
   "exercise:grains:blurb": "Calcula o número de grãos de trigo num tabuleiro de xadrez, sabendo que o número de cada casa duplica.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive, Tarefa 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Tarefa 6",
+  "exercise:flatten-array:name": "Achatar Array",
+  "exercise:flatten-array:blurb": "Recebe uma lista aninhada e devolve uma única lista com todos os valores exceto nil/null.",
+  "exercise:flatten-array:source": "Pergunta de entrevista"
 }

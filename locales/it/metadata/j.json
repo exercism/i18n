@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Dato un puzzle di alfametica, trova la soluzione corretta.",
   "exercise:grains:name": "Chicchi di grano",
   "exercise:grains:blurb": "Calcola il numero di chicchi di grano su una scacchiera, sapendo che il numero su ogni casella raddoppia.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
+  "exercise:flatten-array:name": "Appiattisci un array",
+  "exercise:flatten-array:blurb": "Prendi un array annidato e restituisci un unico array con tutti i valori tranne nil/null.",
+  "exercise:flatten-array:source": "Domanda di colloquio"
 }

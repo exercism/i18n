@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "給定一道字母算術謎題，找出正確解答。",
   "exercise:grains:name": "麥粒",
   "exercise:grains:blurb": "計算西洋棋盤上的麥粒總數，已知每一格的數量都是前一格的兩倍。",
-  "exercise:grains:source": "CodeRanch 的 Cattle Drive，作業 6"
+  "exercise:grains:source": "CodeRanch 的 Cattle Drive，作業 6",
+  "exercise:flatten-array:name": "攤平陣列",
+  "exercise:flatten-array:blurb": "接收一個巢狀陣列，回傳包含所有值（nil/null 除外）的單一陣列。",
+  "exercise:flatten-array:source": "面試題"
 }

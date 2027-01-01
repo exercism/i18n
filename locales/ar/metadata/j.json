@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "بالنظر إلى لغز Alphametics، ابحث عن الحل الصحيح.",
   "exercise:grains:name": "الحبوب",
   "exercise:grains:blurb": "احسب عدد حبوب القمح على رقعة شطرنج حيث يتضاعف العدد في كل خانة.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive، التكليف 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive، التكليف 6",
+  "exercise:flatten-array:name": "تسطيح المصفوفة",
+  "exercise:flatten-array:blurb": "خُذ قائمة متداخلة وأرجِع قائمة واحدة تضم كل القيم باستثناء `nil`/`null`.",
+  "exercise:flatten-array:source": "سؤال مقابلة عمل"
 }

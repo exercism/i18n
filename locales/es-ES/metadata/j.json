@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Dado un puzle de alfamética, encuentra la solución correcta.",
   "exercise:grains:name": "Granos",
   "exercise:grains:blurb": "Calcula el número de granos de trigo que hay en un tablero de ajedrez sabiendo que la cantidad de cada casilla se duplica.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
+  "exercise:flatten-array:name": "Aplanar un array",
+  "exercise:flatten-array:blurb": "Toma un array anidado y devuelve un único array con todos los valores excepto nil/null.",
+  "exercise:flatten-array:source": "Pregunta de entrevista"
 }

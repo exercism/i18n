@@ -90,6 +90,11 @@ This page is generated from [the index](../../json/ko/j.json) by `scripts/build-
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/eliuds-eggs/.docs/introduction.md)): [Latest](../../../locales/ko/content/2b/2e/5c43d8b2546885ba33bb6c3c8bdc88e3b0dc.md)
   - [`49eaffd8bc`](../../../locales/ko/content/49/ea/ffd8bc357c737e30533d0b97dce321657843.md)
 
+### Flatten Array (배열 평탄화)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/flatten-array/.docs/instructions.md)): [Latest](../../../locales/ko/content/b5/b8/2713d928a59e350e468d35c4ee92d49316cf.md)
+- `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/flatten-array/.docs/introduction.md)): [Latest](../../../locales/ko/content/a3/14/857465e75cc95c88b634ddd355f7393888ad.md)
+
 ### Flower Field (꽃밭)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/flower-field/.docs/instructions.md)): [Latest](../../../locales/ko/content/bb/da/e0c2cb1fa4a25852a885a02a4f42b9b677e7.md)

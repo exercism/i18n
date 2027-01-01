@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "Finde die richtige Lösung für ein Alphametik-Rätsel.",
   "exercise:grains:name": "Weizenkörner",
   "exercise:grains:blurb": "Berechne die Anzahl der Weizenkörner auf einem Schachbrett, wenn sich die Anzahl auf jedem Feld verdoppelt.",
-  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6"
+  "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
+  "exercise:flatten-array:name": "Array abflachen",
+  "exercise:flatten-array:blurb": "Nimm eine verschachtelte Liste und gib eine einzelne Liste mit allen Werten außer nil/null zurück.",
+  "exercise:flatten-array:source": "Interviewfrage"
 }

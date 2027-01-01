@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "알파메틱스 퍼즐이 주어지면 올바른 해답을 찾아요.",
   "exercise:grains:name": "밀알",
   "exercise:grains:blurb": "각 칸의 밀알 수가 두 배씩 늘어난다고 할 때, 체스판 위의 밀알 개수를 계산해요.",
-  "exercise:grains:source": "CodeRanch Cattle Drive, 과제 6"
+  "exercise:grains:source": "CodeRanch Cattle Drive, 과제 6",
+  "exercise:flatten-array:name": "배열 평탄화",
+  "exercise:flatten-array:blurb": "중첩된 배열을 받아서, nil/null을 제외한 모든 값을 담은 하나의 배열로 반환해요.",
+  "exercise:flatten-array:source": "면접 질문"
 }

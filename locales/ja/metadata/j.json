@@ -186,5 +186,8 @@
   "exercise:alphametics:blurb": "アルファメティックスのパズルが与えられたとき、正しい解答を見つけてください。",
   "exercise:grains:name": "穀物",
   "exercise:grains:blurb": "それぞれのマス目の数が2倍になっていくとして、チェス盤上の小麦の粒の数を計算します。",
-  "exercise:grains:source": "CodeRanchのCattle Drive、課題6"
+  "exercise:grains:source": "CodeRanchのCattle Drive、課題6",
+  "exercise:flatten-array:name": "配列の平坦化",
+  "exercise:flatten-array:blurb": "入れ子になった配列を受け取り、nil/null以外のすべての値を含む1つの配列を返します。",
+  "exercise:flatten-array:source": "面接の問題"
 }
