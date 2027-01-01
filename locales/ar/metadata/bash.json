@@ -379,5 +379,7 @@
   "exercise:holiday-snaps:name": "لقطات العطلة",
   "exercise:holiday-snaps:blurb": "رتّب أسماء صور عطلتك باستخدام توسيع المعاملات.",
   "exercise:stage-manager:name": "مدير المسرح",
-  "exercise:stage-manager:blurb": "أدر طاقم المسرح عبر التحكم في متغيرات البيئة التي يتلقاها كل أمر."
+  "exercise:stage-manager:blurb": "أدر طاقم المسرح عبر التحكم في متغيرات البيئة التي يتلقاها كل أمر.",
+  "concept:scope:name": "نطاق المتغيرات",
+  "concept:scope:blurb": "تحكّم في مكان رؤية متغيرات bash وإمكانية تغييرها، باستخدام المتغيرات المحلية والنطاق الديناميكي والأمر `declare`."
 }

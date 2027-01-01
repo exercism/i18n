@@ -379,5 +379,7 @@
   "exercise:holiday-snaps:name": "عکس‌های تعطیلات",
   "exercise:holiday-snaps:blurb": "اسم عکس‌های تعطیلاتتان را با «بسط پارامتر» مرتب کنید.",
   "exercise:stage-manager:name": "مدیر صحنه",
-  "exercise:stage-manager:blurb": "گروه یک تئاتر را با کنترل این‌که هر دستور کدام متغیرهای محیطی را دریافت می‌کند، اداره کنید."
+  "exercise:stage-manager:blurb": "گروه یک تئاتر را با کنترل این‌که هر دستور کدام متغیرهای محیطی را دریافت می‌کند، اداره کنید.",
+  "concept:scope:name": "دامنه‌ی متغیر",
+  "concept:scope:blurb": "کنترل کنید که متغیرهای bash کجا دیده و تغییر داده می‌شوند، با متغیرهای محلی، دامنه‌ی پویا و `declare`."
 }

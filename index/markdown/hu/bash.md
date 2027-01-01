@@ -819,6 +819,11 @@ This page is generated from [the index](../../json/hu/bash.json) by `scripts/bui
   - [`3828cc652f`](../../../locales/hu/content/38/28/cc652ffd4b811b9e7d17ae27d4890246da89.md)
   - [`28875ee6a8`](../../../locales/hu/content/28/87/5ee6a8404d5aae6534559d12ec20039a584e.md)
 
+### Variable Scope (Változó scope)
+
+- `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/scope/introduction.md)): [Latest](../../../locales/hu/content/cf/77/9a30b4535aefd3a9f928f5b2abbe04653837.md)
+- `about.md` ([English](https://github.com/exercism/bash/blob/main/concepts/scope/about.md)): [Latest](../../../locales/hu/content/1b/4c/fb00edd899c446aa0580f1c74b73d509715a.md)
+
 ### Variables (Változók)
 
 - `introduction.md` ([English](https://github.com/exercism/bash/blob/main/concepts/variables/introduction.md)): [Latest](../../../locales/hu/content/34/bb/023e31fa0c314dc6d92edd182efb1b9b93c6.md)

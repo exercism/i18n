@@ -382,5 +382,7 @@
   "exercise:holiday-snaps:name": "Photos de vacances",
   "exercise:holiday-snaps:blurb": "Remets de l'ordre dans les noms de tes photos de vacances grâce à l'expansion de paramètres.",
   "exercise:stage-manager:name": "Régisseur de scène",
-  "exercise:stage-manager:blurb": "Dirige l'équipe d'un théâtre en contrôlant les variables d'environnement que reçoit chaque commande."
+  "exercise:stage-manager:blurb": "Dirige l'équipe d'un théâtre en contrôlant les variables d'environnement que reçoit chaque commande.",
+  "concept:scope:name": "Portée des variables",
+  "concept:scope:blurb": "Contrôle où les variables Bash sont visibles et modifiables, grâce aux variables locales, à la portée dynamique et à la commande `declare`."
 }

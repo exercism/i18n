@@ -379,5 +379,7 @@
   "exercise:holiday-snaps:name": "假期快照",
   "exercise:holiday-snaps:blurb": "用參數展開整理你假期照片的檔名。",
   "exercise:stage-manager:name": "舞台監督",
-  "exercise:stage-manager:blurb": "透過控制每個指令會接收到哪些環境變數，來調度劇場的工作團隊。"
+  "exercise:stage-manager:blurb": "透過控制每個指令會接收到哪些環境變數，來調度劇場的工作團隊。",
+  "concept:scope:name": "變數作用域",
+  "concept:scope:blurb": "用區域變數、動態作用域和 declare 來控制 bash 變數可以在哪裡被看見和修改。"
 }

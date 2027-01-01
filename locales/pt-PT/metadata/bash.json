@@ -379,5 +379,7 @@
   "exercise:holiday-snaps:name": "Fotos de Férias",
   "exercise:holiday-snaps:blurb": "Arruma os nomes das tuas fotos de férias com expansão de parâmetros.",
   "exercise:stage-manager:name": "Diretor de cena",
-  "exercise:stage-manager:blurb": "Dirige a equipa de um teatro controlando as variáveis de ambiente que cada comando recebe."
+  "exercise:stage-manager:blurb": "Dirige a equipa de um teatro controlando as variáveis de ambiente que cada comando recebe.",
+  "concept:scope:name": "Âmbito de variáveis",
+  "concept:scope:blurb": "Controla onde as variáveis do bash podem ser vistas e alteradas, com variáveis locais, âmbito dinâmico e declare."
 }

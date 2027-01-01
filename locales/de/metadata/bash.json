@@ -379,5 +379,7 @@
   "exercise:holiday-snaps:name": "Urlaubsfotos",
   "exercise:holiday-snaps:blurb": "Räum die Namen deiner Urlaubsfotos mit Parametererweiterung auf.",
   "exercise:stage-manager:name": "Bühnenmanager",
-  "exercise:stage-manager:blurb": "Steuere die Crew eines Theaters, indem du festlegst, welche Umgebungsvariablen jeder Befehl erhält."
+  "exercise:stage-manager:blurb": "Steuere die Crew eines Theaters, indem du festlegst, welche Umgebungsvariablen jeder Befehl erhält.",
+  "concept:scope:name": "Variablen-Gültigkeitsbereich",
+  "concept:scope:blurb": "Steuere, wo bash-Variablen sichtbar sind und geändert werden können, mit lokalen Variablen, dynamischem Gültigkeitsbereich und declare."
 }

@@ -382,5 +382,7 @@
   "exercise:holiday-snaps:name": "Nyaralós fotók",
   "exercise:holiday-snaps:blurb": "Tedd rendbe a nyaralós fotóid nevét paraméterbővítéssel.",
   "exercise:stage-manager:name": "Színpadmester",
-  "exercise:stage-manager:blurb": "Vezess egy színház stábját azzal, hogy meghatározod, melyik parancs milyen környezeti változókat kap."
+  "exercise:stage-manager:blurb": "Vezess egy színház stábját azzal, hogy meghatározod, melyik parancs milyen környezeti változókat kap.",
+  "concept:scope:name": "Változó scope",
+  "concept:scope:blurb": "Szabályozd, hogy a bash-változók hol láthatók és módosíthatók: helyi változókkal, dynamic scopinggal és declare-rel."
 }
