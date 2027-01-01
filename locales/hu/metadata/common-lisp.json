@@ -186,7 +186,7 @@
   "exercise:book-store:blurb": "Hogy egy népszerű, öt részből álló könyvsorozat különböző köteteinek eladásait növelje, egy könyvesbolt úgy döntött, hogy kedvezményt ad a több könyv együttes vásárlására.",
   "exercise:book-store:source": "A Cyber-Dojo harry potter kata ihlette.",
   "exercise:isbn-verifier:blurb": "Ellenőrizd, hogy egy adott string érvényes ISBN-10 szám-e.",
-  "exercise:isbn-verifier:source": "Egy string számmá alakítása és némi alapvető feldolgozás egy hétköznapi, könnyen átérezhető példán keresztül.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "Adott egy szám; add meg a megadott számok összes többszörösének összegét a számig, de magát a számot nem beleértve.",
   "exercise:sum-of-multiples:source": "A Project Euler 1. feladatának egy változata",
   "exercise:matching-brackets:blurb": "Ügyelj rá, hogy minden zárójel és kapcsos zárójel párosuljon.",

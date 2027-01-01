@@ -181,7 +181,7 @@
   "exercise:book-store:blurb": "سعيًا إلى تشجيع بيع المزيد من النسخ المختلفة من مجموعة شائعة مؤلفة من خمسة كتب، قرر متجر كتب أن يقدّم خصومات على شراء عدة كتب في المرة الواحدة.",
   "exercise:book-store:source": "مستوحى من harry potter kata من Cyber-Dojo.",
   "exercise:isbn-verifier:blurb": "تحقّق مما إذا كانت سلسلة نصية معطاة تمثّل رقم ISBN-10 صالحًا.",
-  "exercise:isbn-verifier:source": "تحويل سلسلة نصية إلى عدد وبعض المعالجة الأساسية باستخدام مثال واقعي مألوف.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "إذا أُعطيت عددًا، فأوجد مجموع كل مضاعفات أعداد معيّنة حتى هذا العدد دون أن تشمله نفسه.",
   "exercise:sum-of-multiples:source": "تنويع على المسألة 1 في Project Euler",
   "exercise:matching-brackets:blurb": "تأكد من تطابق كل الأقواس والأقواس المعقوفة.",

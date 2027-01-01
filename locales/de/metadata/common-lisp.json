@@ -184,7 +184,7 @@
   "exercise:book-store:blurb": "Um den Verkauf verschiedener Bücher aus einer beliebten fünfbändigen Reihe anzukurbeln, hat ein Buchladen beschlossen, Rabatte beim Kauf mehrerer Bücher anzubieten.",
   "exercise:book-store:source": "Inspiriert von der Harry-Potter-Kata von Cyber-Dojo.",
   "exercise:isbn-verifier:blurb": "Prüfe, ob ein gegebener String eine gültige ISBN-10-Nummer ist.",
-  "exercise:isbn-verifier:source": "Umwandlung eines Strings in eine Zahl und etwas grundlegende Verarbeitung anhand eines anschaulichen Beispiels aus der realen Welt.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "Finde zu einer gegebenen Zahl die Summe aller Vielfachen bestimmter Zahlen bis ausschließlich dieser Zahl.",
   "exercise:sum-of-multiples:source": "Eine Variation von Problem 1 bei Project Euler",
   "exercise:matching-brackets:blurb": "Stelle sicher, dass alle Klammern und geschweiften Klammern zusammenpassen.",

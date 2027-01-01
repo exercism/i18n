@@ -181,7 +181,7 @@
   "exercise:book-store:blurb": "একটি জনপ্রিয় ৫-বইয়ের সিরিজের বিভিন্ন বইয়ের বিক্রি বাড়ানোর চেষ্টায় একটি বইয়ের দোকান একাধিক বই কেনার উপর ছাড় দেওয়ার সিদ্ধান্ত নিয়েছে।",
   "exercise:book-store:source": "Cyber-Dojo-এর harry potter kata থেকে অনুপ্রাণিত।",
   "exercise:isbn-verifier:blurb": "প্রদত্ত স্ট্রিংটি একটি বৈধ ISBN-10 নম্বর কি না তা যাচাই করুন।",
-  "exercise:isbn-verifier:source": "একটি স্ট্রিংকে সংখ্যায় রূপান্তর এবং বাস্তব জগতের একটি পরিচিত উদাহরণ ব্যবহার করে কিছু মৌলিক প্রক্রিয়াকরণ।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "একটি সংখ্যা দেওয়া হলে, সেই সংখ্যাটি পর্যন্ত কিন্তু তা ছাড়া নির্দিষ্ট কিছু সংখ্যার সব গুণিতকের যোগফল বের করুন।",
   "exercise:sum-of-multiples:source": "Project Euler-এর Problem 1-এর একটি ভিন্ন রূপ",
   "exercise:matching-brackets:blurb": "বন্ধনী ও ব্রেস সব ঠিকঠাক মিলছে কি না, তা নিশ্চিত করুন।",

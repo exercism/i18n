@@ -181,7 +181,7 @@
   "exercise:book-store:blurb": "인기 있는 5권 시리즈의 여러 책을 더 많이 팔려고, 어느 서점이 여러 권을 구매하면 할인을 제공하기로 했어요.",
   "exercise:book-store:source": "Cyber-Dojo의 harry potter kata에서 영감을 받았어요.",
   "exercise:isbn-verifier:blurb": "주어진 문자열이 유효한 ISBN-10 번호인지 확인해요.",
-  "exercise:isbn-verifier:source": "문자열을 숫자로 변환하고, 친숙한 실제 사례를 활용한 기본 처리",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "어떤 수가 주어졌을 때, 특정 수들의 배수 가운데 그 수 미만인 모든 배수의 합을 구해요.",
   "exercise:sum-of-multiples:source": "Project Euler의 1번 문제를 변형한 것입니다.",
   "exercise:matching-brackets:blurb": "괄호와 중괄호가 모두 짝을 이루도록 해요.",

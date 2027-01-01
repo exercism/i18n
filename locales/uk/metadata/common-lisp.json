@@ -184,7 +184,7 @@
   "exercise:book-store:blurb": "Щоб заохотити продажі різних книжок із популярної серії з пʼяти книг, книгарня вирішила давати знижки на купівлю кількох книжок одночасно.",
   "exercise:book-store:source": "За мотивами ката harry potter із Cyber-Dojo.",
   "exercise:isbn-verifier:blurb": "Перевірте, чи поданий рядок тексту є коректним номером ISBN-10.",
-  "exercise:isbn-verifier:source": "Перетворення рядка тексту в число та деяке базове опрацювання на зрозумілому прикладі з реального життя.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "Дано число, знайдіть суму всіх кратних заданих чисел до цього числа, не включаючи його.",
   "exercise:sum-of-multiples:source": "Варіація задачі 1 з Project Euler",
   "exercise:matching-brackets:blurb": "Переконайтеся, що дужки та фігурні дужки збігаються.",

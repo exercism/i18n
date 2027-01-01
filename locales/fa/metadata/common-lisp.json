@@ -184,7 +184,7 @@
   "exercise:book-store:blurb": "برای تشویق فروش بیشتر کتاب‌های مختلف از یک مجموعه‌ی محبوب ۵ جلدی، یک کتاب‌فروشی تصمیم گرفته است برای خرید چند کتاب به‌طور همزمان تخفیف ارائه دهد.",
   "exercise:book-store:source": "الهام‌گرفته از کاتای harry potter از Cyber-Dojo.",
   "exercise:isbn-verifier:blurb": "بررسی کنید که آیا رشته‌ی داده‌شده یک شماره‌ی معتبر ISBN-10 است یا نه.",
-  "exercise:isbn-verifier:source": "تبدیل یک رشته به عدد و مقداری پردازش ساده، با بهره‌گیری از یک مثال ملموس از دنیای واقعی.",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "با داشتن یک عدد، مجموع همه‌ی مضارب اعداد مشخصی را تا پیش از خود آن عدد پیدا کنید.",
   "exercise:sum-of-multiples:source": "گونه‌ای از مسئله‌ی ۱ در Project Euler",
   "exercise:matching-brackets:blurb": "مطمئن شوید که پرانتزها و آکولادها همه با هم جفت می‌شوند.",

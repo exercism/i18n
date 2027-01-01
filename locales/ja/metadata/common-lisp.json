@@ -184,7 +184,7 @@
   "exercise:book-store:blurb": "人気の5冊シリーズのさまざまな本をもっと売るために、ある書店が複数冊の購入に割引を付けることにしました。",
   "exercise:book-store:source": "Cyber-Dojoのharry potter kataに着想を得たものです。",
   "exercise:isbn-verifier:blurb": "与えられた文字列が有効なISBN-10かどうかを判定します。",
-  "exercise:isbn-verifier:source": "文字列を数値に変換することと、身近な実例を使った基本的な処理を題材にしています。",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "ある数が与えられたとき、その数を含まない範囲にある、特定のいくつかの数の倍数をすべて足し合わせた和を求めます。",
   "exercise:sum-of-multiples:source": "Project EulerのProblem 1のバリエーション",
   "exercise:matching-brackets:blurb": "括弧と波括弧がすべて対応しているか確認します。",

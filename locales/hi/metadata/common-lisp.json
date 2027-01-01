@@ -184,7 +184,7 @@
   "exercise:book-store:blurb": "एक लोकप्रिय 5 किताबों की सीरीज़ की अलग-अलग किताबों की बिक्री बढ़ाने के लिए एक किताबों की दुकान ने एक साथ कई किताबें खरीदने पर छूट देने का फैसला किया है।",
   "exercise:book-store:source": "Cyber-Dojo के harry potter kata से प्रेरित।",
   "exercise:isbn-verifier:blurb": "जाँचिए कि दी गई स्ट्रिंग एक मान्य ISBN-10 संख्या है या नहीं।",
-  "exercise:isbn-verifier:source": "एक स्ट्रिंग को संख्या में बदलना और जाने-पहचाने वास्तविक दुनिया के उदाहरण का उपयोग करके कुछ बुनियादी प्रोसेसिंग।",
+  "exercise:isbn-verifier:source": "ISBN - Wikipedia",
   "exercise:sum-of-multiples:blurb": "एक संख्या दी गई है; उससे छोटे, कुछ विशेष संख्याओं के सभी गुणजों का योग निकालिए।",
   "exercise:sum-of-multiples:source": "Project Euler पर Problem 1 का एक रूपांतर।",
   "exercise:matching-brackets:blurb": "ध्यान रखिए कि सारे ब्रैकेट और ब्रेस आपस में मेल खाएँ।",
