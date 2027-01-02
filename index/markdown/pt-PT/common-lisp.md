@@ -392,9 +392,11 @@ This page is generated from [the index](../../json/pt-PT/common-lisp.json) by `s
 
 ### Gigasecond Anniversary (Aniversário de um gigasegundo)
 
-- `instructions.md` ([English](https://github.com/exercism/common-lisp/blob/main/exercises/concept/gigasecond-anniversary/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/9e/0a/cb33c37af6c6c8929517e3e63314251033e5.md)
+- `instructions.md` ([English](https://github.com/exercism/common-lisp/blob/main/exercises/concept/gigasecond-anniversary/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/d7/ce/9f780f3052f3afe393dddfd11a74e843bc59.md)
+  - [`9e0acb33c3`](../../../locales/pt-PT/content/9e/0a/cb33c37af6c6c8929517e3e63314251033e5.md)
 - `introduction.md` ([English](https://github.com/exercism/common-lisp/blob/main/exercises/concept/gigasecond-anniversary/.docs/introduction.md)): [Latest](../../../locales/pt-PT/content/43/c1/d8f672b962ef900bed7969e17cae056a2840.md)
-- `hints.md` ([English](https://github.com/exercism/common-lisp/blob/main/exercises/concept/gigasecond-anniversary/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/b5/e6/db5addfdfde17aaa9b5915413d8d68d7b9d7.md)
+- `hints.md` ([English](https://github.com/exercism/common-lisp/blob/main/exercises/concept/gigasecond-anniversary/.docs/hints.md)): [Latest](../../../locales/pt-PT/content/3d/33/d9f1aa2b5399ced635fa21f8a53504cf322f.md)
+  - [`b5e6db5add`](../../../locales/pt-PT/content/b5/e6/db5addfdfde17aaa9b5915413d8d68d7b9d7.md)
 
 ### High Scores (Melhores pontuações)
 
