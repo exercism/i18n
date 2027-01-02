@@ -189,5 +189,8 @@
   "exercise:grains:source": "A CodeRanch Cattle Drive, 6. feladat",
   "exercise:flatten-array:name": "Tömb lapítása",
   "exercise:flatten-array:blurb": "Vegyél egy egymásba ágyazott listát, és adj vissza egyetlen listát az összes értékkel, a nil/null kivételével.",
-  "exercise:flatten-array:source": "Interjúkérdés"
+  "exercise:flatten-array:source": "Interjúkérdés",
+  "exercise:series:name": "Sorozat",
+  "exercise:series:blurb": "Egy számjegyekből álló string esetén add ki az összes `n` hosszú, összefüggő részstringet.",
+  "exercise:series:source": "A Project Euler 8. feladatának egy részhalmaza"
 }

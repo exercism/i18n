@@ -189,5 +189,8 @@
   "exercise:grains:source": "Le CodeRanch Cattle Drive, exercice 6",
   "exercise:flatten-array:name": "Aplatis un tableau",
   "exercise:flatten-array:blurb": "Prends un tableau imbriqué et renvoie un seul tableau contenant toutes les valeurs sauf nil/null.",
-  "exercise:flatten-array:source": "Question d'entretien"
+  "exercise:flatten-array:source": "Question d'entretien",
+  "exercise:series:name": "Séries",
+  "exercise:series:blurb": "À partir d'une _string_ de chiffres, renvoie toutes les sous-chaînes contiguës de longueur `n` qu'elle contient.",
+  "exercise:series:source": "Un sous-ensemble du problème 8 de Project Euler"
 }

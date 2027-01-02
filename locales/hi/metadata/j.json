@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive, Assignment 6",
   "exercise:flatten-array:name": "ऐरे को समतल कीजिए",
   "exercise:flatten-array:blurb": "नेस्टेड ऐरे लीजिए और nil/null को छोड़कर सभी वैल्यू वाला एक ही ऐरे लौटाइए।",
-  "exercise:flatten-array:source": "इंटरव्यू प्रश्न"
+  "exercise:flatten-array:source": "इंटरव्यू प्रश्न",
+  "exercise:series:name": "श्रेणी",
+  "exercise:series:blurb": "अंकों की एक स्ट्रिंग दी गई है; उसमें लंबाई `n` वाले सभी क्रमागत सबस्ट्रिंग आउटपुट कीजिए।",
+  "exercise:series:source": "Project Euler पर Problem 8 का एक उपसमूह"
 }

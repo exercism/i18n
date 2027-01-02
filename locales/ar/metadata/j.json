@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive، التكليف 6",
   "exercise:flatten-array:name": "تسطيح المصفوفة",
   "exercise:flatten-array:blurb": "خُذ قائمة متداخلة وأرجِع قائمة واحدة تضم كل القيم باستثناء `nil`/`null`.",
-  "exercise:flatten-array:source": "سؤال مقابلة عمل"
+  "exercise:flatten-array:source": "سؤال مقابلة عمل",
+  "exercise:series:name": "المتسلسلة",
+  "exercise:series:blurb": "بمعلومية سلسلة نصية من الأرقام، أخرج جميع السلاسل النصية الفرعية المتلاصقة ذات الطول `n` في تلك السلسلة النصية.",
+  "exercise:series:source": "مجموعة فرعية من المسألة 8 في Project Euler"
 }

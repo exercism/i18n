@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive, Tarea 6",
   "exercise:flatten-array:name": "Aplanar array",
   "exercise:flatten-array:blurb": "Toma un array anidado y devuelve un solo array con todos los valores excepto nil/null.",
-  "exercise:flatten-array:source": "Pregunta de entrevista"
+  "exercise:flatten-array:source": "Pregunta de entrevista",
+  "exercise:series:name": "Series",
+  "exercise:series:blurb": "Dado un string de dígitos, devuelve todas las subcadenas contiguas de longitud `n` en ese string.",
+  "exercise:series:source": "Un subconjunto del Problema 8 de Project Euler"
 }

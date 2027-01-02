@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive 的第 6 次作业",
   "exercise:flatten-array:name": "扁平化数组",
   "exercise:flatten-array:blurb": "接收一个嵌套数组，返回一个包含除 nil/null 之外所有值的单一数组。",
-  "exercise:flatten-array:source": "面试题"
+  "exercise:flatten-array:source": "面试题",
+  "exercise:series:name": "数列",
+  "exercise:series:blurb": "给定一个由数字组成的字符串，输出其中所有长度为`n`的连续子串。",
+  "exercise:series:source": "Project Euler 第 8 题的一个子集"
 }

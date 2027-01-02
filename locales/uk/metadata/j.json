@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive, завдання 6",
   "exercise:flatten-array:name": "Вирівнювання масиву",
   "exercise:flatten-array:blurb": "Возьміть вкладений масив і поверніть один масив з усіма значеннями, крім nil/null.",
-  "exercise:flatten-array:source": "Питання зі співбесіди"
+  "exercise:flatten-array:source": "Питання зі співбесіди",
+  "exercise:series:name": "Послідовність",
+  "exercise:series:blurb": "Дано рядок тексту (англ. string) з цифр, виведіть усі суміжні підрядки довжиною `n` у ньому.",
+  "exercise:series:source": "Підмножина задачі 8 з Project Euler"
 }

@@ -271,6 +271,11 @@ This page is generated from [the index](../../json/de/j.json) by `scripts/build-
   - [`d2120b9bf2`](../../../locales/de/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/de/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
+### Series (Serien)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/series/.docs/instructions.md)): [Latest](../../../locales/de/content/fd/97/a6706a66b377147ae91d1495db35a1b291e8.md)
+- `instructions.append.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/series/.docs/instructions.append.md)): [Latest](../../../locales/de/content/18/29/fef29c3076a9114776c8c33e9c0bce8fa3ea.md)
+
 ### Sieve (Sieb)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/sieve/.docs/instructions.md)): [Latest](../../../locales/de/content/4b/0f/47d4fafff7a8d2cde09247ad4fced7d73121.md)

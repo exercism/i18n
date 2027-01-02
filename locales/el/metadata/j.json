@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive, άσκηση 6",
   "exercise:flatten-array:name": "Ισοπέδωση Πίνακα",
   "exercise:flatten-array:blurb": "Πάρε μια εμφωλευμένη λίστα και επέστρεψε μία μόνο λίστα με όλες τις τιμές εκτός από nil/null.",
-  "exercise:flatten-array:source": "Ερώτηση συνέντευξης"
+  "exercise:flatten-array:source": "Ερώτηση συνέντευξης",
+  "exercise:series:name": "Σειρές",
+  "exercise:series:blurb": "Με δεδομένη μια συμβολοσειρά ψηφίων, δώσε όλες τις συνεχόμενες υποσυμβολοσειρές μήκους `n` μέσα σε αυτή τη συμβολοσειρά.",
+  "exercise:series:source": "Ένα υποσύνολο του Προβλήματος 8 στο Project Euler"
 }

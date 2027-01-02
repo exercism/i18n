@@ -189,5 +189,8 @@
   "exercise:grains:source": "The CodeRanch Cattle Drive, Tarefa 6",
   "exercise:flatten-array:name": "Achatar array",
   "exercise:flatten-array:blurb": "Pegue uma lista aninhada e retorne uma única lista com todos os valores, exceto nil/null.",
-  "exercise:flatten-array:source": "Pergunta de entrevista"
+  "exercise:flatten-array:source": "Pergunta de entrevista",
+  "exercise:series:name": "Séries",
+  "exercise:series:blurb": "Dada uma string de dígitos, retorne todas as substrings contíguas de comprimento `n` nessa string.",
+  "exercise:series:source": "Um subconjunto do Problema 8 do Project Euler"
 }

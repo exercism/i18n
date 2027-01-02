@@ -189,5 +189,8 @@
   "exercise:grains:source": "CodeRanch Cattle Drive, 과제 6",
   "exercise:flatten-array:name": "배열 평탄화",
   "exercise:flatten-array:blurb": "중첩된 배열을 받아서, nil/null을 제외한 모든 값을 담은 하나의 배열로 반환해요.",
-  "exercise:flatten-array:source": "면접 질문"
+  "exercise:flatten-array:source": "면접 질문",
+  "exercise:series:name": "수열",
+  "exercise:series:blurb": "숫자 문자열이 주어지면, 그 문자열에서 길이가 `n`인 모든 연속 부분 문자열을 출력해요.",
+  "exercise:series:source": "Project Euler Problem 8의 일부"
 }
