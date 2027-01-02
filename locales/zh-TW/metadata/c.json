@@ -250,7 +250,7 @@
   "exercise:palindrome-products:blurb": "找出給定範圍內的迴文乘積。",
   "exercise:palindrome-products:source": "Project Euler 第 4 題",
   "exercise:react:blurb": "實作一個基本的反應式系統。",
-  "exercise:intergalactic-transmission:blurb": "為訊息加入同位位元以供傳輸",
+  "exercise:intergalactic-transmission:blurb": "為訊息加入同位位元以供傳輸。",
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "track:blurb": "C 是一種小巧、通用、指令式的程式語言，具有靜態型別系統、作用域和結構。它通常用來取代組合語言程式設計，例如在作業系統中。",
   "key_feature:cross-platform:content": "C 具備可攜性，幾乎能在任何平台和晶片組上執行。",

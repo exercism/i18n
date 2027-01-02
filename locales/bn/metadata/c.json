@@ -251,7 +251,7 @@
   "exercise:palindrome-products:blurb": "প্রদত্ত একটি পরিসরে প্যালিনড্রোম গুণফল শনাক্ত করুন।",
   "exercise:palindrome-products:source": "Project Euler-এর Problem 4।",
   "exercise:react:blurb": "একটি মৌলিক রিঅ্যাকটিভ সিস্টেম বাস্তবায়ন করুন।",
-  "exercise:intergalactic-transmission:blurb": "প্রেরণের জন্য একটি মেসেজে প্যারিটি বিট যোগ করুন",
+  "exercise:intergalactic-transmission:blurb": "প্রেরণের জন্য একটি মেসেজে প্যারিটি বিট যোগ করুন।",
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "track:blurb": "C হলো একটি ছোট, সাধারণ উদ্দেশ্যে ব্যবহৃত, ইম্পারেটিভ প্রোগ্রামিং ভাষা, যাতে রয়েছে স্ট্যাটিক টাইপ সিস্টেম, স্কোপ ও স্ট্রাকচার। অ্যাসেম্বলি প্রোগ্রামিংয়ের বিকল্প হিসেবে এটি সাধারণত ব্যবহার করা হয়, যেমন অপারেটিং সিস্টেমে।",
   "key_feature:cross-platform:content": "C পোর্টেবল এবং প্রায় যেকোনো প্ল্যাটফর্ম ও চিপসেটে চলতে পারে।",

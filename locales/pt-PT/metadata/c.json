@@ -250,7 +250,7 @@
   "exercise:palindrome-products:blurb": "Deteta produtos palíndromos num determinado intervalo.",
   "exercise:palindrome-products:source": "Problema 4 do Project Euler",
   "exercise:react:blurb": "Implementa um sistema reativo básico.",
-  "exercise:intergalactic-transmission:blurb": "Adiciona bits de paridade a uma mensagem para transmissão",
+  "exercise:intergalactic-transmission:blurb": "Adiciona bits de paridade a uma mensagem para transmissão.",
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "track:blurb": "C é uma linguagem de programação imperativa, pequena e de uso geral, com um sistema de tipos estático, âmbitos e estruturas. Costuma ser usada como alternativa à programação em assembly, por exemplo em sistemas operativos.",
   "key_feature:cross-platform:content": "C é portável e corre em quase qualquer plataforma e chipset.",

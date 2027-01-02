@@ -254,7 +254,7 @@
   "exercise:palindrome-products:blurb": "Keresd meg a palindrom szorzatokat egy adott tartományban.",
   "exercise:palindrome-products:source": "A Project Euler 4. feladata",
   "exercise:react:blurb": "Valósíts meg egy alapvető reaktív rendszert.",
-  "exercise:intergalactic-transmission:blurb": "Adj paritásbiteket egy üzenethez az átvitelhez",
+  "exercise:intergalactic-transmission:blurb": "Adj paritásbiteket egy üzenethez az átvitelhez.",
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "track:blurb": "A C egy kicsi, általános célú, imperatív programozási nyelv statikus típustrendszerrel, scope-okkal és struktúrákkal. Jellemzően az assembly programozás alternatívájaként használják, például operációs rendszerekben.",
   "key_feature:cross-platform:content": "A C hordozható, és szinte bármilyen platformon és chipkészleten fut.",

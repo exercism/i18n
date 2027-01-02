@@ -251,7 +251,7 @@
   "exercise:palindrome-products:blurb": "Знайдіть паліндромні добутки в заданому діапазоні.",
   "exercise:palindrome-products:source": "Задача 4 з Project Euler",
   "exercise:react:blurb": "Реалізувати базову реактивну систему.",
-  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі",
+  "exercise:intergalactic-transmission:blurb": "Додайте біти парності до повідомлення для передачі.",
   "exercise:intergalactic-transmission:source": "Ка Го",
   "track:blurb": "C - це невелика універсальна імперативна мова програмування зі статичною системою типів, областями видимості та структурами. Зазвичай її використовують як альтернативу програмуванню мовою асемблера, наприклад в операційних системах.",
   "key_feature:cross-platform:content": "Мова C переносима, її можна запускати майже на будь-якій платформі та чипсеті.",

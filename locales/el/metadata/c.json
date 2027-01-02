@@ -251,7 +251,7 @@
   "exercise:palindrome-products:blurb": "Εντόπισε παλίνδρομα γινόμενα σε ένα δεδομένο εύρος.",
   "exercise:palindrome-products:source": "Το πρόβλημα 4 στο Project Euler",
   "exercise:react:blurb": "Υλοποίησε ένα βασικό αντιδραστικό σύστημα.",
-  "exercise:intergalactic-transmission:blurb": "Πρόσθεσε bits ισοτιμίας σε ένα μήνυμα για μετάδοση",
+  "exercise:intergalactic-transmission:blurb": "Πρόσθεσε bits ισοτιμίας σε ένα μήνυμα για μετάδοση.",
   "exercise:intergalactic-transmission:source": "Kah Goh",
   "doc:tests:blurb": "Μάθε πώς να δοκιμάζεις τις ασκήσεις σου σε C στο Exercism",
   "doc:resources:title": "Χρήσιμοι πόροι για τη C",
