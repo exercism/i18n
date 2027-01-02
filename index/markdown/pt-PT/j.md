@@ -211,6 +211,10 @@ This page is generated from [the index](../../json/pt-PT/j.json) by `scripts/bui
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
   - [`7dc34d2edf`](../../../locales/pt-PT/content/7d/c3/4d2edfda1f154ed75b7cc6371485d8b0b39d.md)
 
+### Rail Fence Cipher (Cifra de cerca)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/rail-fence-cipher/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/e3/11/de6cdfa562915e4d4090f3986732a6a6c76f.md)
+
 ### Raindrops (Gotas de chuva)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/pt-PT/content/df/64/41075165afbe92ecc878d674f6861777972d.md)

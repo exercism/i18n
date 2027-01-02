@@ -194,6 +194,10 @@ This page is generated from [the index](../../json/hu/j.json) by `scripts/build-
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/protein-translation/.docs/instructions.md)): [Latest](../../../locales/hu/content/35/c9/53b11f9642c30978222e743aff4dc38f1451.md)
 
+### Rail Fence Cipher (Sínkerítés-rejtjel)
+
+- `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/rail-fence-cipher/.docs/instructions.md)): [Latest](../../../locales/hu/content/e3/11/de6cdfa562915e4d4090f3986732a6a6c76f.md)
+
 ### Raindrops (Esőcseppek)
 
 - `instructions.md` ([English](https://github.com/exercism/j/blob/main/exercises/practice/raindrops/.docs/instructions.md)): [Latest](../../../locales/hu/content/df/64/41075165afbe92ecc878d674f6861777972d.md)
