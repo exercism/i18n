@@ -227,7 +227,7 @@
   "exercise:zebra-puzzle:blurb": "حل لغز الحمار الوحشي.",
   "exercise:zebra-puzzle:source": "ويكيبيديا",
   "track:blurb": "لغة تجميع ARM64/AArch64 هي لغة برمجة منخفضة المستوى، تُستخدم عادةً في برامج الإقلاع للهواتف الذكية والأجهزة اللوحية الحديثة، وفي نوى أنظمة التشغيل.",
-  "exercise:nucleotide-count:source": "مسألة Calculating DNA Nucleotides_problem على Rosalind",
+  "exercise:nucleotide-count:source": "مسألة عدّ نوكليوتيدات DNA في Rosalind",
   "doc:installation:title": "تثبيت ARM64 Assembly محليًا",
   "doc:installation:blurb": "تعرّف على كيفية تثبيت ARM64 Assembly محليًا لحل تمارين Exercism على جهازك الخاص",
   "doc:learning:title": "كيفية تعلّم ARM64 Assembly",

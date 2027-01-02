@@ -105,7 +105,7 @@
   "exercise:line-up:source": "mk-mxp, à partir d'un travail antérieur des contributeurs Exercism codedge et neenjaw",
   "exercise:micro-blog:blurb": "Étant donné une chaîne de caractères en entrée, tronque-la à 5 caractères.",
   "exercise:nucleotide-count:blurb": "À partir d'une chaîne d'ADN, calcule combien de fois chaque nucléotide apparaît dans la chaîne.",
-  "exercise:nucleotide-count:source": "Le problème Calculating DNA Nucleotides_problem sur Rosalind",
+  "exercise:nucleotide-count:source": "Le problème Counting DNA Nucleotides sur Rosalind",
   "exercise:pangram:blurb": "Détermine si une phrase utilise toutes les lettres de l'alphabet latin.",
   "exercise:pangram:source": "Wikipedia",
   "exercise:raindrops:blurb": "Convertis un nombre en sons de gouttes de pluie correspondants : Pling, Plang et Plong.",

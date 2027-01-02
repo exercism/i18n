@@ -227,7 +227,7 @@
   "exercise:zebra-puzzle:blurb": "解开斑马谜题。",
   "exercise:zebra-puzzle:source": "Wikipedia",
   "track:blurb": "ARM64/AArch64 汇编是一种低级编程语言，通常用于近年来的智能手机和平板电脑引导加载程序以及操作系统内核。",
-  "exercise:nucleotide-count:source": "出自 Rosalind 的 The Calculating DNA Nucleotides_problem",
+  "exercise:nucleotide-count:source": "Rosalind 上的 Counting DNA Nucleotides 问题",
   "doc:installation:title": "在本地安装 ARM64 汇编",
   "doc:installation:blurb": "了解如何在本地安装 ARM64 汇编，从而在自己的电脑上完成 Exercism 的练习",
   "doc:learning:title": "如何学习 ARM64 汇编",

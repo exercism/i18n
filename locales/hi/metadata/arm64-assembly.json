@@ -105,7 +105,7 @@
   "exercise:line-up:source": "mk-mxp, Exercism के योगदानकर्ताओं codedge और neenjaw के पिछले काम पर आधारित",
   "exercise:micro-blog:blurb": "एक इनपुट स्ट्रिंग दी गई है; उसे 5 अक्षरों तक छोटा कीजिए।",
   "exercise:nucleotide-count:blurb": "एक DNA स्ट्रिंग दी गई है; पता कीजिए कि उसमें हर न्यूक्लियोटाइड कितनी बार आता है।",
-  "exercise:nucleotide-count:source": "Rosalind पर The Calculating DNA Nucleotides_problem",
+  "exercise:nucleotide-count:source": "Rosalind की Counting DNA Nucleotides समस्या",
   "exercise:pangram:blurb": "पता कीजिए कि कोई वाक्यांश लैटिन वर्णमाला के हर अक्षर का इस्तेमाल करता है या नहीं।",
   "exercise:pangram:source": "Wikipedia",
   "exercise:raindrops:blurb": "संख्या को उसके संगत बूँदों की आवाज़ों में बदलिए: Pling, Plang और Plong।",

@@ -227,7 +227,7 @@
   "exercise:zebra-puzzle:blurb": "Resolve o enigma da zebra.",
   "exercise:zebra-puzzle:source": "Wikipedia",
   "track:blurb": "A linguagem assembly ARM64/AArch64 é uma linguagem de programação de baixo nível, normalmente usada em gestores de arranque recentes de telemóveis e tablets e em núcleos de sistemas operativos.",
-  "exercise:nucleotide-count:source": "O problema Calculating DNA Nucleotides, no Rosalind",
+  "exercise:nucleotide-count:source": "O problema Counting DNA Nucleotides da Rosalind",
   "doc:installation:title": "Instalar ARM64 Assembly localmente",
   "doc:installation:blurb": "Aprende a instalar ARM64 Assembly localmente para resolveres os exercícios do Exercism na tua própria máquina",
   "doc:learning:title": "Como aprender ARM64 Assembly",

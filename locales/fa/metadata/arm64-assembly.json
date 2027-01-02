@@ -227,7 +227,7 @@
   "exercise:zebra-puzzle:blurb": "معمای گورخر را حل کنید.",
   "exercise:zebra-puzzle:source": "Wikipedia",
   "track:blurb": "زبان اسمبلی ARM64/AArch64 زبانی سطح‌پایین است که معمولاً در بوت‌لودرهای گوشی‌های هوشمند و تبلت‌های جدید و در هسته‌های سیستم‌عامل به کار می‌رود.",
-  "exercise:nucleotide-count:source": "مسئله‌ی Calculating DNA Nucleotides_problem در Rosalind",
+  "exercise:nucleotide-count:source": "مسئله‌ی Counting DNA Nucleotides در Rosalind",
   "doc:installation:title": "نصب ARM64 Assembly به‌صورت محلی",
   "doc:installation:blurb": "بیاموزید چطور ARM64 Assembly را به‌صورت محلی نصب کنید تا تمرین‌های Exercism را روی دستگاه خودتان حل کنید",
   "doc:learning:title": "چگونه ARM64 Assembly را یاد بگیریم",

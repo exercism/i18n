@@ -227,7 +227,7 @@
   "exercise:zebra-puzzle:blurb": "জেব্রা ধাঁধাটি সমাধান করুন।",
   "exercise:zebra-puzzle:source": "Wikipedia",
   "track:blurb": "ARM64/AArch64 অ্যাসেম্বলি একটি নিম্ন-স্তরের প্রোগ্রামিং ভাষা, যা সাধারণত আধুনিক স্মার্টফোন ও ট্যাবলেটের বুটলোডার এবং অপারেটিং সিস্টেম কার্নেলে ব্যবহৃত হয়।",
-  "exercise:nucleotide-count:source": "Rosalind-এ Calculating DNA Nucleotides সমস্যাটি",
+  "exercise:nucleotide-count:source": "Rosalind-এর Counting DNA Nucleotides সমস্যা।",
   "doc:installation:title": "স্থানীয়ভাবে ARM64 Assembly ইনস্টল করা",
   "doc:installation:blurb": "নিজের মেশিনে Exercism-এর অনুশীলনীগুলো সমাধান করতে স্থানীয়ভাবে ARM64 Assembly ইনস্টল করার পদ্ধতি জানুন",
   "doc:learning:title": "ARM64 Assembly কীভাবে শিখবেন",

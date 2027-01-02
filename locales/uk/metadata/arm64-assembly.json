@@ -105,7 +105,7 @@
   "exercise:line-up:source": "mk-mxp, на основі попередньої роботи учасників Exercism codedge та neenjaw",
   "exercise:micro-blog:blurb": "Дано вхідний рядок тексту (англ. string); обріжте його до 5 символів.",
   "exercise:nucleotide-count:blurb": "Порахуйте, скільки разів кожен нуклеотид трапляється в заданому рядку тексту (англ. string) ДНК.",
-  "exercise:nucleotide-count:source": "Задача «Calculating DNA Nucleotides» на Rosalind",
+  "exercise:nucleotide-count:source": "Задача «Counting DNA Nucleotides» на Rosalind",
   "exercise:pangram:blurb": "Визначте, чи використовує фраза кожну літеру латинського алфавіту.",
   "exercise:pangram:source": "Wikipedia",
   "exercise:raindrops:blurb": "Перетворити число на відповідні звуки крапель: Pling, Plang і Plong.",

@@ -105,7 +105,7 @@
   "exercise:line-up:source": "mk-mxp, basado en el trabajo previo de los colaboradores de Exercism codedge y neenjaw",
   "exercise:micro-blog:blurb": "Dado un string como argumento, trúncalo a 5 caracteres.",
   "exercise:nucleotide-count:blurb": "Dado un string de ADN, calcula cuántas veces aparece cada nucleótido en el string.",
-  "exercise:nucleotide-count:source": "El problema Calculating DNA Nucleotides_problem en Rosalind",
+  "exercise:nucleotide-count:source": "El problema Counting DNA Nucleotides de Rosalind",
   "exercise:pangram:blurb": "Determina si una frase usa todas las letras del alfabeto latino.",
   "exercise:pangram:source": "Wikipedia",
   "exercise:raindrops:blurb": "Convierte un número en los sonidos de gota de lluvia que le corresponden: Pling, Plang y Plong.",
