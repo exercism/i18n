@@ -701,7 +701,8 @@ This page is generated from [the index](../../json/de/r.json) by `scripts/build-
 
 - `introduction.md` ([English](https://github.com/exercism/r/blob/main/concepts/lists/introduction.md)): [Latest](../../../locales/de/content/32/19/b760359da9865aa76cf74f2145c97a0d67b9.md)
   - [`7af1831bef`](../../../locales/de/content/7a/f1/831bef5e7bf4d92def7e840622c570435eb3.md)
-- `about.md` ([English](https://github.com/exercism/r/blob/main/concepts/lists/about.md)): [Latest](../../../locales/de/content/30/b0/2ff9760fc5b8f499b89a4a2cb96928aff1f4.md)
+- `about.md` ([English](https://github.com/exercism/r/blob/main/concepts/lists/about.md)): [Latest](../../../locales/de/content/e4/f7/9f7380a6cec319cc96e15c6c86130d0e0eb4.md)
+  - [`30b02ff976`](../../../locales/de/content/30/b0/2ff9760fc5b8f499b89a4a2cb96928aff1f4.md)
   - [`d0a3e7bf98`](../../../locales/de/content/d0/a3/e7bf9841bb46c71685201861d21f4bf97c55.md)
 
 ### Loops (Schleifen)
