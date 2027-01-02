@@ -754,7 +754,8 @@ This page is generated from [the index](../../json/ja/go.json) by `scripts/build
 
 - `instructions.md` ([English](https://github.com/exercism/go/blob/main/exercises/concept/blackjack/.docs/instructions.md)): [Latest](../../../locales/ja/content/69/6b/6cd6dc6cb4502bc35fcb340e87c133d12323.md)
 - `introduction.md` ([English](https://github.com/exercism/go/blob/main/exercises/concept/blackjack/.docs/introduction.md)): [Latest](../../../locales/ja/content/55/e2/31bcded4f25adec8d7c556bae093a449cdb8.md)
-- `hints.md` ([English](https://github.com/exercism/go/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/ja/content/b5/76/0f74c1f374343e55547b0a36aa69bd6a6ac6.md)
+- `hints.md` ([English](https://github.com/exercism/go/blob/main/exercises/concept/blackjack/.docs/hints.md)): [Latest](../../../locales/ja/content/cb/fa/a00e6782f53bd9684d8e5a041bd6e2c3ac57.md)
+  - [`b5760f74c1`](../../../locales/ja/content/b5/76/0f74c1f374343e55547b0a36aa69bd6a6ac6.md)
 
 ### Booking up for Beauty (美容院の予約)
 
