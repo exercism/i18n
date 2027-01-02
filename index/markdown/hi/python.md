@@ -1186,8 +1186,10 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### Sequences (अनुक्रम)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/hi/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/hi/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/introduction.md)): [Latest](../../../locales/hi/content/8c/3e/cd2d87cc6a8366b391d8963b1572bde08f88.md)
+  - [`fcde74642c`](../../../locales/hi/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/sequences/about.md)): [Latest](../../../locales/hi/content/17/b0/3d2900601912e165e053403d30322daff320.md)
+  - [`c628150d56`](../../../locales/hi/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### Sets (सेट)
 
@@ -1257,8 +1259,10 @@ This page is generated from [the index](../../json/hi/python.json) by `scripts/b
 
 ### Walrus Operator (वॉलरस ऑपरेटर)
 
-- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/hi/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
-- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/hi/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
+- `introduction.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/introduction.md)): [Latest](../../../locales/hi/content/d1/27/bc414bb1428df39b5e4eed6de7d3291cf5ab.md)
+  - [`fcde74642c`](../../../locales/hi/content/fc/de/74642ca5a5e34630175b80848e044d30df8c.md)
+- `about.md` ([English](https://github.com/exercism/python/blob/main/concepts/walrus-operator/about.md)): [Latest](../../../locales/hi/content/9a/51/e9629ea949ab009b45e546e32e08bab98949.md)
+  - [`c628150d56`](../../../locales/hi/content/c6/28/150d565559d63fbdb9813124fb5b8883a2da.md)
 
 ### With Statement (\`with\` स्टेटमेंट)
 
