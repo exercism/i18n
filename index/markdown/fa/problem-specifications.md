@@ -478,7 +478,8 @@ This page is generated from [the index](../../json/fa/problem-specifications.jso
 
 ### Rectangles (مستطیل‌ها)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/fa/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/fa/content/c8/b4/d99fe4a9bf035ee89f3e5b95af4d3cd51b65.md)
+  - [`8eb4ed470e`](../../../locales/fa/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
 
 ### Relative Distance (فاصله‌ی نسبی)
 

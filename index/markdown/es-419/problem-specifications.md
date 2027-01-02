@@ -478,7 +478,8 @@ This page is generated from [the index](../../json/es-419/problem-specifications
 
 ### Rectangles (Rectángulos)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/es-419/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/es-419/content/c8/b4/d99fe4a9bf035ee89f3e5b95af4d3cd51b65.md)
+  - [`8eb4ed470e`](../../../locales/es-419/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
 
 ### Relative Distance (Distancia relativa)
 

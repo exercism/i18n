@@ -478,7 +478,8 @@ This page is generated from [the index](../../json/de/problem-specifications.jso
 
 ### Rectangles (Rechtecke)
 
-- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/de/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
+- `description.md` ([English](https://github.com/exercism/problem-specifications/blob/main/exercises/rectangles/description.md)): [Latest](../../../locales/de/content/c8/b4/d99fe4a9bf035ee89f3e5b95af4d3cd51b65.md)
+  - [`8eb4ed470e`](../../../locales/de/content/8e/b4/ed470e6582ebdd8d9986eb46255aacd24425.md)
 
 ### Relative Distance (Verwandtschaftsabstand)
 
